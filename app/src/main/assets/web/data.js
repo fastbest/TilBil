@@ -1,0 +1,112 @@
+window.TILBIL_DATA = {
+  "til": "ar",
+  "items": [
+    {"id": "u1_salom", "ar": "السَّلَامُ عَلَيْكُمْ", "oq": "as-salaamu ʼalaykum", "uz": "Assalomu alaykum", "izoh": "Eng koʻp ishlatiladigan salomlashish. Javobi: «va ʼalaykumu-s-salaam»."},
+    {"id": "u1_vaalaykum", "ar": "وَعَلَيْكُمُ السَّلَامُ", "oq": "va ʼalaykumu-s-salaam", "uz": "Va alaykum assalom"},
+    {"id": "u1_marhaban", "ar": "مَرْحَبًا", "oq": "marhaban", "uz": "Salom"},
+    {"id": "u1_ahlan", "ar": "أَهْلًا", "oq": "ahlan", "uz": "Xush kelibsiz"},
+    {"id": "u1_sabah", "ar": "صَبَاحُ الْخَيْرِ", "oq": "sabaahul-xayr", "uz": "Xayrli tong"},
+    {"id": "u1_masa", "ar": "مَسَاءُ الْخَيْرِ", "oq": "masaaul-xayr", "uz": "Xayrli kech"},
+    {"id": "u1_kayfa", "ar": "كَيْفَ حَالُكَ؟", "oq": "kayfa haaluka?", "uz": "Ahvolingiz qanday?", "izoh": "Erkakka «kayfa haaluka», ayolga «kayfa haaluki» deyiladi."},
+    {"id": "u1_bixayr", "ar": "أَنَا بِخَيْرٍ", "oq": "ana bixayr", "uz": "Men yaxshiman"},
+    {"id": "u1_hamd", "ar": "الْحَمْدُ لِلَّهِ", "oq": "al-hamdu lillaah", "uz": "Allohga hamd boʻlsin"},
+    {"id": "u1_shukran", "ar": "شُكْرًا", "oq": "shukran", "uz": "Rahmat"},
+    {"id": "u1_afvan", "ar": "عَفْوًا", "oq": "ʼafvan", "uz": "Arzimaydi"},
+    {"id": "u1_xayr", "ar": "مَعَ السَّلَامَةِ", "oq": "maʼa-s-salaama", "uz": "Xayr, salomat boʻling"},
+    {"id": "u1_g1", "ar": "مَرْحَبًا كَيْفَ حَالُكَ؟", "oq": "marhaban, kayfa haaluka?", "uz": "Salom, ahvolingiz qanday?"},
+    {"id": "u1_g2", "ar": "أَنَا بِخَيْرٍ شُكْرًا", "oq": "ana bixayr, shukran", "uz": "Men yaxshiman, rahmat"},
+    {"id": "u1_g3", "ar": "صَبَاحُ الْخَيْرِ يَا أَحْمَدُ", "oq": "sabaahul-xayr yaa ahmad", "uz": "Xayrli tong, Ahmad", "izoh": "«yaa» — murojaat soʻzi: kimgadir gapirganda ismidan oldin keladi."},
+
+    {"id": "u2_ana", "ar": "أَنَا", "oq": "ana", "uz": "men"},
+    {"id": "u2_anta", "ar": "أَنْتَ", "oq": "anta", "uz": "sen (erkak)", "izoh": "Erkakka «anta», ayolga «anti» deyiladi."},
+    {"id": "u2_anti", "ar": "أَنْتِ", "oq": "anti", "uz": "sen (ayol)", "izoh": "Ayolga «anti», erkakka «anta» deyiladi."},
+    {"id": "u2_naam", "ar": "نَعَمْ", "oq": "naʼam", "uz": "ha"},
+    {"id": "u2_laa", "ar": "لَا", "oq": "laa", "uz": "yoʻq"},
+    {"id": "u2_masmuka", "ar": "مَا اسْمُكَ؟", "oq": "masmuka?", "uz": "Ismingiz nima?", "izoh": "Erkakka «masmuka», ayolga «masmuki» deyiladi."},
+    {"id": "u2_ismii", "ar": "اسْمِي أَحْمَدُ", "oq": "ismii ahmad", "uz": "Mening ismim Ahmad"},
+    {"id": "u2_minayna", "ar": "مِنْ أَيْنَ أَنْتَ؟", "oq": "min ayna anta?", "uz": "Qayerdansiz?"},
+    {"id": "u2_uzb", "ar": "أَنَا مِنْ أُوزْبَكِسْتَانَ", "oq": "ana min uzbakistaan", "uz": "Men Oʻzbekistondanman"},
+    {"id": "u2_talib", "ar": "أَنَا طَالِبٌ", "oq": "ana taalib", "uz": "Men talabaman", "izoh": "Erkak «taalib», ayol «taaliba» deydi."},
+    {"id": "u2_tashar", "ar": "تَشَرَّفْنَا", "oq": "tasharrafnaa", "uz": "Tanishganimdan xursandman"},
+    {"id": "u2_g1", "ar": "نَعَمْ أَنَا طَالِبٌ", "oq": "naʼam, ana taalib", "uz": "Ha, men talabaman"},
+    {"id": "u2_g2", "ar": "لَا أَنَا مِنْ أُوزْبَكِسْتَانَ", "oq": "laa, ana min uzbakistaan", "uz": "Yoʻq, men Oʻzbekistondanman"},
+
+    {"id": "u3_ab", "ar": "أَبٌ", "oq": "ab", "uz": "ota"},
+    {"id": "u3_umm", "ar": "أُمٌّ", "oq": "umm", "uz": "ona"},
+    {"id": "u3_ax", "ar": "أَخٌ", "oq": "ax", "uz": "aka, uka"},
+    {"id": "u3_uxt", "ar": "أُخْتٌ", "oq": "uxt", "uz": "opa, singil"},
+    {"id": "u3_ibn", "ar": "ابْنٌ", "oq": "ibn", "uz": "oʻgʻil"},
+    {"id": "u3_bint", "ar": "بِنْتٌ", "oq": "bint", "uz": "qiz"},
+    {"id": "u3_haza", "ar": "هَذَا", "oq": "haazaa", "uz": "bu (erkak uchun)", "izoh": "Erkak jinsidagi narsa yoki odamga «haazaa», ayol jinsidagiga «haazihi» deyiladi."},
+    {"id": "u3_hazihi", "ar": "هَذِهِ", "oq": "haazihi", "uz": "bu (ayol uchun)", "izoh": "Ayol jinsidagi narsa yoki odamga «haazihi», erkak jinsidagiga «haazaa» deyiladi."},
+    {"id": "u3_abii", "ar": "هَذَا أَبِي", "oq": "haazaa abii", "uz": "Bu mening otam", "izoh": "Soʻz oxiridagi «-ii» «mening» degan maʼnoni beradi: ab → abii (otam)."},
+    {"id": "u3_ummii", "ar": "هَذِهِ أُمِّي", "oq": "haazihi ummii", "uz": "Bu mening onam"},
+    {"id": "u3_axii", "ar": "هَذَا أَخِي", "oq": "haazaa axii", "uz": "Bu mening akam"},
+    {"id": "u3_uxtii", "ar": "هَذِهِ أُخْتِي", "oq": "haazihi uxtii", "uz": "Bu mening opam"},
+    {"id": "u3_bintii", "ar": "هَذِهِ بِنْتِي", "oq": "haazihi bintii", "uz": "Bu mening qizim"},
+
+    {"id": "u4_1", "ar": "وَاحِدٌ", "oq": "vaahid", "uz": "bir (1)"},
+    {"id": "u4_2", "ar": "اثْنَانِ", "oq": "isnaan", "uz": "ikki (2)", "izoh": "«ث» harfi tilni tishlar orasiga qoʻyib, ingliz tilidagi «th» kabi aytiladi."},
+    {"id": "u4_3", "ar": "ثَلَاثَةٌ", "oq": "salaasa", "uz": "uch (3)", "izoh": "«ث» harfi tilni tishlar orasiga qoʻyib aytiladi."},
+    {"id": "u4_4", "ar": "أَرْبَعَةٌ", "oq": "arbaʼa", "uz": "toʻrt (4)"},
+    {"id": "u4_5", "ar": "خَمْسَةٌ", "oq": "xamsa", "uz": "besh (5)"},
+    {"id": "u4_6", "ar": "سِتَّةٌ", "oq": "sitta", "uz": "olti (6)"},
+    {"id": "u4_7", "ar": "سَبْعَةٌ", "oq": "sabʼa", "uz": "yetti (7)"},
+    {"id": "u4_8", "ar": "ثَمَانِيَةٌ", "oq": "samaaniya", "uz": "sakkiz (8)"},
+    {"id": "u4_9", "ar": "تِسْعَةٌ", "oq": "tisʼa", "uz": "toʻqqiz (9)"},
+    {"id": "u4_10", "ar": "عَشَرَةٌ", "oq": "ʼashara", "uz": "oʻn (10)"},
+    {"id": "u4_kam", "ar": "كَمْ؟", "oq": "kam?", "uz": "nechta?"},
+    {"id": "u4_g1", "ar": "عِنْدِي ثَلَاثَةُ إِخْوَةٍ", "oq": "ʼindii salaasatu ixva", "uz": "Mening uchta aka-ukam bor", "izoh": "«ʼindii» — «menda bor». «ixva» — «ax» (aka) soʻzining koʻpligi."},
+
+    {"id": "u5_maa", "ar": "مَاءٌ", "oq": "maaʼ", "uz": "suv"},
+    {"id": "u5_xubz", "ar": "خُبْزٌ", "oq": "xubz", "uz": "non"},
+    {"id": "u5_shaay", "ar": "شَايٌ", "oq": "shaay", "uz": "choy"},
+    {"id": "u5_qahva", "ar": "قَهْوَةٌ", "oq": "qahva", "uz": "qahva"},
+    {"id": "u5_haliib", "ar": "حَلِيبٌ", "oq": "haliib", "uz": "sut"},
+    {"id": "u5_tuffaah", "ar": "تُفَّاحٌ", "oq": "tuffaah", "uz": "olma"},
+    {"id": "u5_uriid", "ar": "أُرِيدُ", "oq": "uriid", "uz": "xohlayman"},
+    {"id": "u5_minfadlik", "ar": "مِنْ فَضْلِكَ", "oq": "min fadlik", "uz": "iltimos", "izoh": "Erkakka «min fadlika», ayolga «min fadliki» deyiladi."},
+    {"id": "u5_uriidmaa", "ar": "أُرِيدُ مَاءً", "oq": "uriidu maaʼan", "uz": "Men suv xohlayman"},
+    {"id": "u5_jaai", "ar": "أَنَا جَائِعٌ", "oq": "ana jaaiʼ", "uz": "Men ochman", "izoh": "Erkak «jaaiʼ», ayol «jaaiʼa» deydi."},
+    {"id": "u5_atshaan", "ar": "أَنَا عَطْشَانُ", "oq": "ana ʼatshaan", "uz": "Men chanqadim"},
+    {"id": "u5_shaaymin", "ar": "شَايًا مِنْ فَضْلِكَ", "oq": "shaayan min fadlik", "uz": "Choy, iltimos"},
+    {"id": "u5_laziz", "ar": "الطَّعَامُ لَذِيذٌ", "oq": "at-taʼaamu laziiz", "uz": "Taom mazali"},
+    {"id": "u5_g1", "ar": "أُرِيدُ خُبْزًا وَشَايًا", "oq": "uriidu xubzan va shaayan", "uz": "Men non va choy xohlayman", "izoh": "«va» — «va» bogʻlovchisi, keyingi soʻzga qoʻshib yoziladi."}
+  ],
+  "units": [
+    {"id": 1, "nom": "Salomlashish", "tavsif": "Salom berish va hol-ahvol soʻrash", "rang": "#20B486", "ikon": "👋",
+     "darslar": [
+       ["u1_salom", "u1_vaalaykum", "u1_marhaban", "u1_ahlan"],
+       ["u1_sabah", "u1_masa", "u1_kayfa", "u1_bixayr", "u1_hamd"],
+       ["u1_shukran", "u1_afvan", "u1_xayr"],
+       ["u1_g1", "u1_g2", "u1_g3"]
+     ]},
+    {"id": 2, "nom": "Tanishuv", "tavsif": "Oʻzingizni tanishtirish", "rang": "#1CA0E2", "ikon": "🤝",
+     "darslar": [
+       ["u2_ana", "u2_anta", "u2_anti", "u2_naam", "u2_laa"],
+       ["u2_masmuka", "u2_ismii", "u2_tashar"],
+       ["u2_minayna", "u2_uzb", "u2_talib"],
+       ["u2_g1", "u2_g2"]
+     ]},
+    {"id": 3, "nom": "Oila", "tavsif": "Oila aʼzolari", "rang": "#CE82FF", "ikon": "👨‍👩‍👧",
+     "darslar": [
+       ["u3_ab", "u3_umm", "u3_ax", "u3_uxt"],
+       ["u3_ibn", "u3_bint", "u3_haza", "u3_hazihi"],
+       ["u3_abii", "u3_ummii", "u3_axii"],
+       ["u3_uxtii", "u3_bintii"]
+     ]},
+    {"id": 4, "nom": "Sonlar", "tavsif": "1 dan 10 gacha sanash", "rang": "#FF9600", "ikon": "🔢",
+     "darslar": [
+       ["u4_1", "u4_2", "u4_3", "u4_4", "u4_5"],
+       ["u4_6", "u4_7", "u4_8", "u4_9", "u4_10"],
+       ["u4_kam", "u4_g1"]
+     ]},
+    {"id": 5, "nom": "Taom va ichimlik", "tavsif": "Ovqat va ichimlik soʻrash", "rang": "#FF4B4B", "ikon": "🍞",
+     "darslar": [
+       ["u5_maa", "u5_xubz", "u5_shaay", "u5_qahva"],
+       ["u5_haliib", "u5_tuffaah", "u5_uriid", "u5_minfadlik"],
+       ["u5_uriidmaa", "u5_jaai", "u5_atshaan"],
+       ["u5_shaaymin", "u5_laziz", "u5_g1"]
+     ]}
+  ]
+};

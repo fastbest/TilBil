@@ -1,0 +1,52 @@
+name: APK Derle
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # --- Arabcha ovozlar (bir marta yaratiladi, keyin keshdan olinadi) ---
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Ovoz keshi
+        uses: actions/cache@v4
+        with:
+          path: ses-kesh
+          key: ses-${{ hashFiles('app/src/main/assets/web/data.js', 'tools/ses_yarat.py') }}
+          restore-keys: ses-
+      - name: Arabcha ovozlarni yaratish
+        continue-on-error: true
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install -q piper-tts==1.2.0
+          python tools/ses_yarat.py
+
+      # --- APK ---
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.7"
+      - name: APK derle
+        run: gradle assembleDebug --no-daemon
+      - name: APK adini ayarla
+        run: cp app/build/outputs/apk/debug/app-debug.apk TilBil.apk && ls -la TilBil.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TilBil-apk
+          path: TilBil.apk
+      - name: Surum yayinla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete son --yes --cleanup-tag || true
+          sleep 3
+          gh release create son TilBil.apk --title "TilBil" --notes "En son derlenen APK" --latest

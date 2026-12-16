@@ -1,0 +1,195 @@
+:root{
+  --yashil:#20B486; --yashil-q:#178F6A;
+  --kok:#1CA0E2; --kok-q:#1580B5;
+  --qizil:#FF4B4B; --qizil-q:#D63B3B;
+  --sariq:#FFC800; --olov:#FF9600;
+  --kul:#E5E5E5; --kul-q:#C9C9C9; --matn:#3C3C3C; --xira:#8A8A8A;
+  --fon:#FFFFFF;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;margin:0;padding:0}
+html,body{height:100%;background:var(--fon);color:var(--matn);
+  font-family:"Nunito","Segoe UI",Roboto,"Noto Sans",system-ui,sans-serif;overscroll-behavior:none}
+body{user-select:none;-webkit-user-select:none}
+button{font:inherit;border:none;background:none;color:inherit;cursor:pointer}
+.ar{font-family:"Noto Naskh Arabic","Amiri","Scheherazade New","Traditional Arabic",serif;direction:rtl;unicode-bidi:isolate}
+.ekran{min-height:100vh;display:flex;flex-direction:column}
+
+/* Tugmalar */
+.tugma{display:block;width:100%;padding:14px 16px;border-radius:16px;font-weight:800;font-size:16px;
+  letter-spacing:.5px;text-transform:uppercase;background:var(--yashil);color:#fff;
+  box-shadow:0 4px 0 var(--yashil-q);transition:transform .05s}
+.tugma:active{transform:translateY(3px);box-shadow:0 1px 0 var(--yashil-q)}
+.tugma.kok{background:var(--kok);box-shadow:0 4px 0 var(--kok-q)}
+.tugma.qizil{background:var(--qizil);box-shadow:0 4px 0 var(--qizil-q)}
+.tugma.oq{background:#fff;color:var(--kok);border:2px solid var(--kul);box-shadow:0 4px 0 var(--kul)}
+.tugma:disabled{background:var(--kul);color:#AFAFAF;box-shadow:0 4px 0 var(--kul-q)}
+
+/* Kirish */
+.kirish{padding:24px 20px;flex:1;display:flex;flex-direction:column}
+.kirish h1{font-size:24px;margin:12px 0 20px;text-align:center}
+.logo-katta{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:1;gap:14px}
+.logo-katta .belgi{width:120px;height:120px}
+.logo-katta .nom{font-size:42px;font-weight:900;color:var(--yashil);letter-spacing:1px}
+.logo-katta p{color:var(--xira);text-align:center;font-size:17px;max-width:280px}
+.tanlov{display:flex;align-items:center;gap:14px;padding:16px;border:2px solid var(--kul);border-radius:16px;
+  margin-bottom:12px;box-shadow:0 3px 0 var(--kul);font-weight:700;font-size:17px;width:100%;text-align:left}
+.tanlov .bayroq{font-size:30px;width:40px;text-align:center}
+.tanlov.tanlangan{border-color:#84D8FF;background:#DDF4FF;box-shadow:0 3px 0 #84D8FF;color:var(--kok-q)}
+.tanlov.yopiq{opacity:.45}
+.tanlov .yorliq{margin-left:auto;font-size:12px;font-weight:800;color:var(--xira);background:#F2F2F2;padding:4px 8px;border-radius:8px}
+.pastki{padding:16px 20px 24px;border-top:2px solid var(--kul)}
+.qadamlar{display:flex;gap:6px;justify-content:center;margin-top:4px}
+.qadamlar i{width:28px;height:6px;border-radius:3px;background:var(--kul)}
+.qadamlar i.on{background:var(--yashil)}
+
+/* Yuqori panel */
+.yuqori{position:sticky;top:0;z-index:5;background:#fff;border-bottom:2px solid var(--kul);
+  display:flex;align-items:center;justify-content:space-between;padding:10px 16px}
+.yuqori .til{display:flex;align-items:center;gap:6px;font-weight:800}
+.yuqori .til .harf{width:34px;height:28px;border-radius:8px;background:var(--yashil);color:#fff;display:flex;
+  align-items:center;justify-content:center;font-size:20px;padding-bottom:4px}
+.stat{display:flex;align-items:center;gap:4px;font-weight:800;font-size:16px}
+.stat.olov{color:var(--olov)} .stat.olov.xira{color:#C4C4C4}
+.stat.xp{color:var(--kok)} .stat.yurak{color:var(--qizil)}
+
+/* Xarita */
+.xarita{flex:1;padding:0 0 110px}
+.bolim{margin:16px 16px 6px;border-radius:16px;color:#fff;padding:16px 18px;display:flex;align-items:center;gap:12px}
+.bolim .matn{flex:1}
+.bolim small{opacity:.85;font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.5px}
+.bolim h2{font-size:20px;margin:2px 0}
+.bolim p{font-size:14px;opacity:.95}
+.bolim .ikon{font-size:34px}
+.yol{display:flex;flex-direction:column;align-items:center;padding:44px 0 8px;gap:30px}
+.tugun-joy{position:relative;display:flex;flex-direction:column;align-items:center}
+.tugun{width:72px;height:66px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;
+  color:#fff;position:relative}
+.tugun:active{transform:translateY(4px)}
+.tugun.yopiq{background:var(--kul)!important;box-shadow:0 6px 0 var(--kul-q)!important;color:#AFAFAF}
+.tugun.joriy{animation:sakra 1.6s ease-in-out infinite}
+@keyframes sakra{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.boshlash-yorliq{position:absolute;top:-38px;background:#fff;border:2px solid var(--kul);border-radius:10px;
+  padding:5px 10px;font-weight:900;font-size:13px;color:var(--yashil);white-space:nowrap;text-transform:uppercase}
+.boshlash-yorliq:after{content:"";position:absolute;left:50%;bottom:-8px;margin-left:-7px;border:7px solid transparent;
+  border-top-color:#fff;border-bottom:0}
+
+/* Pastki menyu */
+.menyu{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid var(--kul);display:flex;z-index:6;
+  padding-bottom:env(safe-area-inset-bottom)}
+.menyu button{flex:1;padding:10px 0 12px;display:flex;flex-direction:column;align-items:center;gap:2px;
+  font-size:12px;font-weight:800;color:var(--xira)}
+.menyu button span{font-size:24px;filter:grayscale(1);opacity:.6}
+.menyu button.faol{color:var(--kok)}
+.menyu button.faol span{filter:none;opacity:1}
+
+/* Varaq (sheet) */
+.parda{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:20;display:flex;align-items:flex-end;animation:ochil .15s}
+.parda.markaz{align-items:center;justify-content:center;padding:24px}
+@keyframes ochil{from{opacity:0}to{opacity:1}}
+.varaq{background:#fff;width:100%;border-radius:20px 20px 0 0;padding:22px 20px 26px;animation:chiq .2s ease-out}
+.parda.markaz .varaq{border-radius:20px;max-width:380px}
+@keyframes chiq{from{transform:translateY(40px)}to{transform:none}}
+.varaq h3{font-size:20px;margin-bottom:6px}
+.varaq p{color:var(--xira);margin-bottom:18px;font-size:15px}
+.varaq .tugma+.tugma{margin-top:12px}
+
+/* Dars */
+.dars{display:flex;flex-direction:column;min-height:100vh}
+.dars-yuqori{display:flex;align-items:center;gap:12px;padding:14px 16px}
+.yop{font-size:26px;color:#AFAFAF;width:32px;line-height:1}
+.chiziq{flex:1;height:16px;background:var(--kul);border-radius:8px;overflow:hidden}
+.chiziq i{display:block;height:100%;background:var(--yashil);border-radius:8px;transition:width .3s;
+  box-shadow:inset 0 -4px 0 rgba(0,0,0,.08)}
+.mashq{flex:1;padding:8px 18px 20px;display:flex;flex-direction:column}
+.savol{font-size:21px;font-weight:800;margin:6px 0 18px}
+.savol-qator{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.karnay{width:56px;height:56px;border-radius:14px;background:var(--kok);box-shadow:0 4px 0 var(--kok-q);
+  color:#fff;font-size:26px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.karnay:active{transform:translateY(3px);box-shadow:0 1px 0 var(--kok-q)}
+.karnay.katta{width:120px;height:110px;font-size:48px;border-radius:22px;margin:10px auto 24px}
+.pufak{border:2px solid var(--kul);border-radius:16px;padding:10px 14px;position:relative;flex:1}
+.pufak .ar{font-size:28px;line-height:1.6;display:block}
+.pufak .oq{color:var(--xira);font-size:14px}
+.variantlar{display:flex;flex-direction:column;gap:10px}
+.variant{border:2px solid var(--kul);border-radius:14px;box-shadow:0 3px 0 var(--kul);padding:14px 16px;
+  font-size:17px;font-weight:700;text-align:left;width:100%}
+.variant .ar{font-size:26px;display:block;text-align:center}
+.variant.tanlangan{border-color:#84D8FF;background:#DDF4FF;box-shadow:0 3px 0 #84D8FF;color:var(--kok-q)}
+.variant.togri{border-color:#79D634;background:#D7FFB8;box-shadow:0 3px 0 #79D634;color:#58A700}
+.variant.xato{border-color:#FF7A7A;background:#FFDFE0;box-shadow:0 3px 0 #FF7A7A;color:var(--qizil-q)}
+
+/* Tanishtirish kartasi */
+.karta{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px}
+.karta .yangi{background:#F3E8FF;color:#A55CE8;font-weight:900;font-size:13px;padding:5px 12px;border-radius:10px;letter-spacing:.5px}
+.karta .ar{font-size:46px;line-height:1.5}
+.karta .oq{font-size:18px;color:var(--xira)}
+.karta .uz{font-size:22px;font-weight:800}
+.karta .izoh{background:#F7F7F7;border-radius:12px;padding:10px 14px;font-size:15px;color:#555;max-width:340px}
+
+/* So'z tartibi */
+.javob-joy{min-height:64px;border-bottom:2px solid var(--kul);border-top:2px solid var(--kul);padding:8px 0;
+  display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;direction:rtl;margin-bottom:22px}
+.javob-joy+.javob-joy{border-top:0}
+.sozlar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;direction:rtl}
+.soz{border:2px solid var(--kul);border-radius:12px;box-shadow:0 3px 0 var(--kul);padding:6px 14px;background:#fff}
+.soz .ar{font-size:24px}
+.soz.ishlatilgan{background:var(--kul);color:transparent;box-shadow:none}
+.soz.ishlatilgan .ar{visibility:hidden}
+
+/* Juftlash */
+.juft{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.juft .variant{text-align:center;min-height:64px;display:flex;align-items:center;justify-content:center;padding:8px}
+.juft .variant .ar{font-size:24px}
+.juft .variant.tugadi{opacity:.35;box-shadow:none;border-color:var(--kul);background:#fff;color:var(--matn)}
+
+/* Javob paneli */
+.dars-past{padding:16px 18px 22px;border-top:2px solid var(--kul)}
+.dars-past.togri{background:#D7FFB8;border-top-color:transparent}
+.dars-past.xato{background:#FFDFE0;border-top-color:transparent}
+.natija-sarlavha{font-size:22px;font-weight:900;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.togri .natija-sarlavha{color:#58A700}
+.xato .natija-sarlavha{color:var(--qizil-q)}
+.natija-matn{font-size:16px;margin-bottom:6px}
+.xato .natija-matn{color:var(--qizil-q)}
+.togri .natija-matn{color:#58A700}
+.natija-matn .ar{font-size:22px}
+.natija-izoh{font-size:14px;color:#555;background:rgba(255,255,255,.6);border-radius:10px;padding:8px 10px;margin:6px 0 4px}
+.dars-past .tugma{margin-top:10px}
+.togri .tugma{background:#58CC02;box-shadow:0 4px 0 #58A700}
+.xato .tugma{background:var(--qizil);box-shadow:0 4px 0 var(--qizil-q)}
+
+/* Yakun */
+.yakun{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;gap:18px;text-align:center}
+.yakun .katta-ikon{font-size:84px}
+.yakun h1{font-size:28px;color:var(--olov)}
+.kartochkalar{display:flex;gap:12px;width:100%;max-width:360px}
+.kartochka{flex:1;border:2px solid;border-radius:16px;overflow:hidden}
+.kartochka b{display:block;color:#fff;font-size:12px;padding:5px;text-transform:uppercase;letter-spacing:.5px}
+.kartochka div{padding:12px 4px;font-size:22px;font-weight:900}
+
+/* Lug'at, profil */
+.sahifa{padding:16px 16px 110px;flex:1}
+.sahifa h2{font-size:22px;margin:4px 0 14px}
+.lugat-bolim{font-weight:900;color:var(--xira);text-transform:uppercase;font-size:13px;margin:18px 0 8px;letter-spacing:.5px}
+.lugat-qator{display:flex;align-items:center;gap:12px;padding:12px 4px;border-bottom:1px solid #EEE}
+.lugat-qator .karnay{width:42px;height:42px;font-size:20px;border-radius:12px}
+.lugat-qator .chap{flex:1}
+.lugat-qator .uz{font-weight:800}
+.lugat-qator .oq{color:var(--xira);font-size:13px}
+.lugat-qator .ar{font-size:24px}
+.bosh{color:var(--xira);text-align:center;padding:48px 20px;font-size:16px}
+.bosh div{font-size:56px;margin-bottom:10px}
+.statlar{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:22px}
+.statlar>div{border:2px solid var(--kul);border-radius:14px;padding:12px;display:flex;gap:10px;align-items:center}
+.statlar span{font-size:26px}
+.statlar b{display:block;font-size:20px}
+.statlar small{color:var(--xira);font-weight:700}
+.sozlama{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid #EEE;font-weight:700}
+.almash{display:flex;border:2px solid var(--kul);border-radius:12px;overflow:hidden}
+.almash button{padding:7px 12px;font-weight:800;font-size:14px;color:var(--xira)}
+.almash button.on{background:var(--kok);color:#fff}
+.ai-karta{border:2px dashed #CE82FF;background:#FAF3FF;border-radius:16px;padding:14px;margin:20px 0;font-size:14px;color:#7a3fb0}
+.ai-karta b{display:block;font-size:16px;margin-bottom:4px}
+.havola{color:var(--qizil);font-weight:800;padding:16px 0;display:block;width:100%;text-align:left}
+.yurak-yoq{text-align:center}
+.yurak-yoq .katta{font-size:64px}
