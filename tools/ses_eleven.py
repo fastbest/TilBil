@@ -23,6 +23,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "app", "src", "main", "assets", "web", "data.js")
 OUT = os.path.join(ROOT, "app", "src", "main", "assets", "web", "audio")
 MANIFEST = os.path.join(OUT, "manifest.json")
+ISHLOV = "2"  # kesish sozlamasi oʻzgarsa oshiriladi (hammasi qayta yaratiladi)
 HARAKAT = re.compile("[ً-ْٰـ]")
 
 
@@ -65,7 +66,7 @@ def main():
 
     yangi = 0
     for it in items:
-        h = hashlib.sha1((MODEL + OVOZ + it["ar"]).encode("utf-8")).hexdigest()[:12]
+        h = hashlib.sha1((MODEL + OVOZ + ISHLOV + it["ar"]).encode("utf-8")).hexdigest()[:12]
         mp3 = os.path.join(OUT, it["id"] + ".mp3")
         if man.get(it["id"], {}).get("h") == h and os.path.exists(mp3):
             continue
@@ -74,9 +75,9 @@ def main():
             raw_mp3 = tts(it["ar"])
             tmp = os.path.join(OUT, "_tmp%d.mp3" % urinish)
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "-",
-                            "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
-                                   "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
-                                   "adelay=120,apad=pad_dur=0.25,loudnorm=I=-18:TP=-2",
+                            "-af", "silenceremove=start_periods=1:start_threshold=-60dB:start_silence=0.05,areverse,"
+                                   "silenceremove=start_periods=1:start_threshold=-60dB:start_silence=0.20,areverse,"
+                                   "adelay=100,apad=pad_dur=0.35,loudnorm=I=-18:TP=-2",
                             "-ac", "1", "-ar", "44100", "-b:a", "64k", tmp], input=raw_mp3, check=True)
             segs, _ = whisper.transcribe(tmp, language="ar", beam_size=5)
             eshitildi = " ".join(s.text.strip() for s in segs)
