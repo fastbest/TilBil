@@ -11,7 +11,10 @@ jobs:
       - name: Ovozlarni yaratish
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY2 || secrets.ELEVENLABS_API_KEY }}
-        run: python3 tools/eleven_deneme.py
+          KEY2_BOR: ${{ secrets.ELEVENLABS_API_KEY2 != '' }}
+        run: |
+          echo "KEY2 bor: $KEY2_BOR, uzunlik: ${#ELEVENLABS_API_KEY}"
+          python3 tools/eleven_deneme.py
       - name: Yayinla
         env:
           GH_TOKEN: ${{ github.token }}
