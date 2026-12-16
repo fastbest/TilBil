@@ -343,7 +343,7 @@
       '<div class="ai-karta"><b>🤖 ' + t("Sunʼiy intellekt — tez kunda") + '</b>' +
       t("Keyingi versiyada telefonning oʻzida, internetsiz ishlaydigan yordamchi qoʻshiladi: xatolaringizni tushuntiradi va yangi mashqlar tuzadi.") + '</div>' +
       '<button class="havola" id="tozala">' + t("Taraqqiyotni oʻchirish") + '</button>' +
-      '<div style="color:#AFAFAF;font-size:12px;text-align:center">TilBil 0.2.2</div>' +
+      '<div style="color:#AFAFAF;font-size:12px;text-align:center">TilBil 0.2.3</div>' +
       '</div>' + menyu() + '</div>';
     app.innerHTML = html;
     menyuUlash();
@@ -530,7 +530,7 @@
         L.javob = b.getAttribute("data-id");
         $("#tekshir").disabled = false;
         var m = L.navbat[0];
-        if (m.tur === "uz2ar" || m.tur === "tingla") oyna(L.javob);
+        if (m.tur === "uz2ar") oyna(L.javob);
       };
     });
   }
