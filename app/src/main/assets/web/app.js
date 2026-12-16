@@ -274,19 +274,40 @@
 
   // --- Xarita ---
   var OFSET = [0, -60, -85, -60, 0, 60, 85, 60];
+  function darsNomi(d) {
+    var l = D.units[d.u].darslar[d.d], u = D.units[d.u];
+    if (String(u.id).charAt(0) === "h") {
+      return l.map(function (id) { return ITEM[id].ar; }).filter(function (x) { return x.length <= 2; }).slice(0, 4).join(" ") ||
+        l.slice(0, 3).map(function (id) { return ITEM[id].ar; }).join(" ");
+    }
+    var n = t(ITEM[l[0]].uz);
+    return n.length > 26 ? n.slice(0, 24) + "…" : n;
+  }
+  function yulduzlar(k) {
+    var n = (S.yulduz || {})[k] || 0, h = "";
+    for (var j = 1; j <= 3; j++) h += '<i class="' + (j <= n ? "on" : "") + '">★</i>';
+    return '<div class="yulduz">' + h + '</div>';
+  }
+  var ARI = [0, 46, 92, 46, 0, -46, -92, -46]; // asalari uyasi zigzagi
   function xaritaEkran() {
-    var joriy = joriyIndeks(), html = '<div class="ekran">' + yuqoriPanel() + '<div class="xarita">', k = 0;
+    var joriy = joriyIndeks(), html = '<div class="ekran">' + yuqoriPanel() +
+      '<div class="modul" id="modul"><div class="m-matn"><small id="m-raqam"></small><b id="m-nom"></b>' +
+      '<div class="m-bar"><div id="m-tola"></div></div></div><div class="m-foiz" id="m-foiz"></div></div><div class="xarita">', k = 0;
     D.units.forEach(function (u, ui) {
-      html += '<div class="bolim" style="background:' + u.rang + '"><div class="matn"><small>' + bolimNomi(ui) + " " + cefrBelgi(u.cefr) +
-        '</small><h2>' + t(u.nom) + '</h2><p>' + t(u.tavsif) + '</p></div><div class="ikon">' + u.ikon + '</div></div><div class="yol">';
+      html += '<div class="ajrat" data-u="' + ui + '"><span>' + bolimNomi(ui) + " · " + esc(t(u.nom)) + " " + cefrBelgi(u.cefr) + '</span></div><div class="uya">';
       u.darslar.forEach(function (_, di) {
         var idx = k++, holat = idx < joriy ? "tugagan" : idx === joriy ? "joriy" : "yopiq";
-        var oxirgi = di === u.darslar.length - 1;
-        var belgi = holat === "tugagan" ? "✓" : holat === "yopiq" ? (oxirgi ? "🏆" : "🔒") : (oxirgi ? "🏆" : "★");
-        var soya = qoraytir(u.rang);
-        html += '<div class="tugun-joy" style="transform:translateX(' + OFSET[di % OFSET.length] + 'px)">' +
+        var x = ARI[idx % ARI.length], chap = x > 0 || (x === 0 && idx % 8 === 0);
+        var harf = String(u.id).charAt(0) === "h";
+        var ichi = holat === "tugagan" ? "✓" : holat === "joriy" ? "▶" : "🔒";
+        if (harf && holat !== "yopiq") ichi = '<span class="ar">' + ITEM[u.darslar[di][0]].ar + '</span>';
+        var yorliq = '<div class="hq-yorliq ' + (chap ? "chapda" : "ongda") + '"><small>' + (idx + 1) + "-" + t("dars") + '</small><b' + (harf ? ' class="ar"' : "") + '>' +
+          (harf ? darsNomi(DARSLAR[idx]) : esc(darsNomi(DARSLAR[idx]))) + '</b>' +
+          (holat === "tugagan" ? yulduzlar(DARSLAR[idx].kalit) : holat === "joriy" ? '<div class="xp-y">⚡ +10 XP</div>' : '<div class="qulf">🔒 ' + t("Qulflangan") + '</div>') + '</div>';
+        html += '<div class="hq" style="transform:translateX(' + x + 'px)">' +
           (holat === "joriy" ? '<div class="boshlash-yorliq">' + t("Boshlash") + '</div>' : "") +
-          '<button class="tugun ' + holat + '" data-i="' + idx + '" style="background:' + u.rang + ';box-shadow:0 6px 0 ' + soya + '">' + belgi + '</button></div>';
+          '<button class="tugun olti ' + holat + '" data-i="' + idx + '" style="--r:' + u.rang + ';--rq:' + qoraytir(u.rang) + '"><span class="yon"></span><span class="yuz">' + ichi + '</span></button>' +
+          yorliq + '</div>';
       });
       html += '</div>';
     });
@@ -304,8 +325,25 @@
         darsVaraq(i, i < joriy);
       };
     });
+    // yuqoridagi modul kartasi: koʻrinib turgan boʻlim va uning foizi
+    var ajratlar = $$(".ajrat"), oxirgiU = -1;
+    function modulYangila() {
+      var chegara = ($("#modul").getBoundingClientRect().bottom || 120) + 30, ui = 0;
+      ajratlar.forEach(function (a) { if (a.getBoundingClientRect().top < chegara) ui = +a.getAttribute("data-u"); });
+      if (ui === oxirgiU) return; oxirgiU = ui;
+      var u = D.units[ui], jami = u.darslar.length, bitdi = 0;
+      u.darslar.forEach(function (_, di) { if (S.tugagan[u.id + "-" + di]) bitdi++; });
+      var foiz = Math.round(100 * bitdi / jami);
+      $("#modul").style.setProperty("--r", u.rang); $("#modul").style.setProperty("--rq", qoraytir(u.rang));
+      $("#m-raqam").innerHTML = bolimNomi(ui) + " " + cefrBelgi(u.cefr);
+      $("#m-nom").textContent = t(u.nom);
+      $("#m-tola").style.width = foiz + "%"; $("#m-foiz").textContent = foiz + "%";
+      cefrUlash($("#modul"));
+    }
+    window.onscroll = function () { if (sahifa === "xarita" && $("#modul")) modulYangila(); };
     var j = $(".tugun.joriy");
-    if (j && !chiz.birinchi) { chiz.birinchi = true; setTimeout(function () { j.scrollIntoView({ block: "center" }); }, 50); }
+    if (j && !chiz.birinchi) { chiz.birinchi = true; setTimeout(function () { j.scrollIntoView({ block: "center" }); modulYangila(); }, 50); }
+    modulYangila();
   }
   function qoraytir(hex) {
     var n = parseInt(hex.slice(1), 16), r = (n >> 16) * 0.8, g = ((n >> 8) & 255) * 0.8, b = (n & 255) * 0.8;
@@ -885,7 +923,11 @@
     var eskiSeriya = joriySeriya(), b = bugun();
     if (S.oxirgiKun !== b) { S.seriya = (S.oxirgiKun === kecha()) ? S.seriya + 1 : 1; S.oxirgiKun = b; }
     S.xp += xp; S.darsSoni++;
-    if (L.takror) { S.yurak = Math.min(MAX_YURAK, S.yurak + 1); }
+    if (L.takror) {
+      S.yurak = Math.min(MAX_YURAK, S.yurak + 1);
+      var dt = DARSLAR[L.i]; S.yulduz = S.yulduz || {};
+      if (dt) S.yulduz[dt.kalit] = Math.max(S.yulduz[dt.kalit] || 0, L.xato === 0 ? 3 : L.xato <= 2 ? 2 : 1);
+    }
     else if (L.sakrash) {
       for (var k = 0; k < L.i; k++) {
         var dk = DARSLAR[k];
@@ -896,6 +938,8 @@
     else {
       var d = DARSLAR[L.i];
       S.tugagan[d.kalit] = true;
+      S.yulduz = S.yulduz || {};
+      S.yulduz[d.kalit] = Math.max(S.yulduz[d.kalit] || 0, L.xato === 0 ? 3 : L.xato <= 2 ? 2 : 1);
       D.units[d.u].darslar[d.d].forEach(function (id) { S.organilgan[id] = true; });
     }
     saqla();

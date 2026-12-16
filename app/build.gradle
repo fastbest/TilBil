@@ -6,7 +6,7 @@ android {
         applicationId 'uz.fastbest.tilbil'
         minSdk 24
         targetSdk 34
-        versionCode 8
+        versionCode 9
         versionName '0.5'
     }
     signingConfigs {

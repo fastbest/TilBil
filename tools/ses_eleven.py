@@ -90,14 +90,19 @@ def main():
         chegara, urinishlar = (0.75, 2) if suhbat else (0.85, 3)
         if it.get("tekshirma"):
             chegara, urinishlar = 0, 1
+        if it.get("harfnom"):
+            chegara, urinishlar = 0.6, 3
         for urinish in range(urinishlar):
             raw_mp3 = tts(matn, ovoz)
             tmp = os.path.join(OUT, "_tmp%d.mp3" % urinish)
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "-",
+            try:
+              subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "-",
                             "-af", "silenceremove=start_periods=1:start_threshold=-60dB:start_silence=0.05,areverse,"
                                    "silenceremove=start_periods=1:start_threshold=-60dB:start_silence=0.20,areverse,"
                                    "adelay=100,apad=pad_dur=0.35,loudnorm=I=-18:TP=-2",
                             "-ac", "1", "-ar", "44100", "-b:a", "64k", tmp], input=raw_mp3, check=True)
+            except subprocess.CalledProcessError:
+              print("  ffmpeg xatosi, qayta", it["id"], flush=True); continue
             segs, _ = whisper.transcribe(tmp, language="ar", beam_size=5)
             eshitildi = " ".join(s.text.strip() for s in segs)
             skor = difflib.SequenceMatcher(None, norm(matn), norm(eshitildi)).ratio()
@@ -106,6 +111,8 @@ def main():
                 eng = (skor, tmp, eshitildi)
             if skor >= chegara:
                 break
+        if eng is None:
+            print("  OʻTKAZIB YUBORILDI", it["id"], flush=True); continue
         os.replace(eng[1], mp3)
         for f in os.listdir(OUT):
             if f.startswith("_tmp"):

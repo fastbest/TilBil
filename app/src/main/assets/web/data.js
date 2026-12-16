@@ -4,241 +4,241 @@ window.TILBIL_DATA = {
   {
    "id": "h_alif",
    "ar": "ا",
-   "ses": "أَلِفْ",
+   "ses": "أَلِف",
    "oq": "alif",
    "uz": "Alif (a)",
-   "tekshirma": true,
-   "izoh": "Choʻziq «a» tovushi va hamza uchun tayanch."
+   "izoh": "Choʻziq «a» tovushi va hamza uchun tayanch.",
+   "harfnom": true
   },
   {
    "id": "h_ba",
    "ar": "ب",
-   "ses": "بَاءْ",
+   "ses": "بَاء",
    "oq": "bā",
    "uz": "Bā (b)",
-   "tekshirma": true
+   "harfnom": true
   },
   {
    "id": "h_ta",
    "ar": "ت",
-   "ses": "تَاءْ",
+   "ses": "تَاء",
    "oq": "tā",
    "uz": "Tā (t)",
-   "tekshirma": true
+   "harfnom": true
   },
   {
    "id": "h_tha",
    "ar": "ث",
-   "ses": "ثَاءْ",
+   "ses": "ثَاء",
    "oq": "sā",
    "uz": "Sā (s̱)",
-   "tekshirma": true,
-   "izoh": "Inglizcha «think» soʻzidagi «th» kabi: til uchi tishlar orasida."
+   "izoh": "Inglizcha «think» soʻzidagi «th» kabi: til uchi tishlar orasida.",
+   "harfnom": true
   },
   {
    "id": "h_jim",
    "ar": "ج",
-   "ses": "جِيمْ",
+   "ses": "جِيم",
    "oq": "jīm",
    "uz": "Jīm (j)",
-   "tekshirma": true
+   "harfnom": true
   },
   {
    "id": "h_ha",
    "ar": "ح",
-   "ses": "حَاءْ",
+   "ses": "حَاء",
    "oq": "ḥā",
    "uz": "Ḥā (ḥ)",
-   "tekshirma": true,
-   "izoh": "Boʻgʻizdan chiqadigan kuchli, xirildoqsiz «h»."
+   "izoh": "Boʻgʻizdan chiqadigan kuchli, xirildoqsiz «h».",
+   "harfnom": true
   },
   {
    "id": "h_xa",
    "ar": "خ",
-   "ses": "خَاءْ",
+   "ses": "خَاء",
    "oq": "xā",
    "uz": "Xā (x)",
-   "tekshirma": true,
-   "izoh": "Oʻzbekcha «x» kabi."
+   "izoh": "Oʻzbekcha «x» kabi.",
+   "harfnom": true
   },
   {
    "id": "h_dal",
    "ar": "د",
-   "ses": "دَالْ",
+   "ses": "دَال",
    "oq": "dāl",
    "uz": "Dāl (d)",
-   "tekshirma": true
+   "harfnom": true
   },
   {
    "id": "h_zal",
    "ar": "ذ",
-   "ses": "ذَالْ",
+   "ses": "ذَال",
    "oq": "ẕāl",
    "uz": "Ẕāl (ẕ)",
-   "tekshirma": true,
-   "izoh": "Inglizcha «this» soʻzidagi «th» kabi."
+   "izoh": "Inglizcha «this» soʻzidagi «th» kabi.",
+   "harfnom": true
   },
   {
    "id": "h_ra",
    "ar": "ر",
-   "ses": "رَاءْ",
+   "ses": "رَاء",
    "oq": "rā",
    "uz": "Rā (r)",
-   "tekshirma": true
+   "harfnom": true
   },
   {
    "id": "h_zay",
    "ar": "ز",
-   "ses": "زَايْ",
+   "ses": "زَاي",
    "oq": "zāy",
    "uz": "Zāy (z)",
-   "tekshirma": true
+   "harfnom": true
   },
   {
    "id": "h_sin",
    "ar": "س",
-   "ses": "سِينْ",
+   "ses": "سِين",
    "oq": "sīn",
    "uz": "Sīn (s)",
-   "tekshirma": true
+   "harfnom": true
   },
   {
    "id": "h_shin",
    "ar": "ش",
-   "ses": "شِينْ",
+   "ses": "شِين",
    "oq": "shīn",
    "uz": "Shīn (sh)",
-   "tekshirma": true
+   "harfnom": true
   },
   {
    "id": "h_sod",
    "ar": "ص",
-   "ses": "صَادْ",
+   "ses": "صَاد",
    "oq": "ṣād",
    "uz": "Ṣād (qalin s)",
-   "tekshirma": true,
-   "izoh": "Qalin, ogʻiz toʻla aytiladigan «s»."
+   "izoh": "Qalin, ogʻiz toʻla aytiladigan «s».",
+   "harfnom": true
   },
   {
    "id": "h_zod",
    "ar": "ض",
-   "ses": "ضَادْ",
+   "ses": "ضَاد",
    "oq": "ḍād",
    "uz": "Ḍād (qalin d)",
-   "tekshirma": true,
-   "izoh": "Qalin «d». Arab tiliga xos harf."
+   "izoh": "Qalin «d». Arab tiliga xos harf.",
+   "harfnom": true
   },
   {
    "id": "h_to",
    "ar": "ط",
-   "ses": "طَاءْ",
+   "ses": "طَاء",
    "oq": "ṭā",
    "uz": "Ṭā (qalin t)",
-   "tekshirma": true,
-   "izoh": "Qalin «t»."
+   "izoh": "Qalin «t».",
+   "harfnom": true
   },
   {
    "id": "h_zo",
    "ar": "ظ",
-   "ses": "ظَاءْ",
+   "ses": "ظَاء",
    "oq": "ẓā",
    "uz": "Ẓā (qalin z)",
-   "tekshirma": true,
-   "izoh": "Qalin «ẕ»."
+   "izoh": "Qalin «ẕ».",
+   "harfnom": true
   },
   {
    "id": "h_ayn",
    "ar": "ع",
-   "ses": "عَيْنْ",
+   "ses": "عَين",
    "oq": "ʼayn",
    "uz": "ʼAyn (ʼ)",
-   "tekshirma": true,
-   "izoh": "Boʻgʻizni siqib chiqariladigan tovush. Oʻzbek tilida yoʻq."
+   "izoh": "Boʻgʻizni siqib chiqariladigan tovush. Oʻzbek tilida yoʻq.",
+   "harfnom": true
   },
   {
    "id": "h_gayn",
    "ar": "غ",
-   "ses": "غَيْنْ",
+   "ses": "غَين",
    "oq": "gʻayn",
    "uz": "Gʻayn (gʻ)",
-   "tekshirma": true,
-   "izoh": "Oʻzbekcha «gʻ» kabi."
+   "izoh": "Oʻzbekcha «gʻ» kabi.",
+   "harfnom": true
   },
   {
    "id": "h_fa",
    "ar": "ف",
-   "ses": "فَاءْ",
+   "ses": "فَاء",
    "oq": "fā",
    "uz": "Fā (f)",
-   "tekshirma": true
+   "harfnom": true
   },
   {
    "id": "h_qof",
    "ar": "ق",
-   "ses": "قَافْ",
+   "ses": "قَاف",
    "oq": "qāf",
    "uz": "Qāf (q)",
-   "tekshirma": true,
-   "izoh": "Til orqasidan aytiladigan chuqur «q». «g» emas!"
+   "izoh": "Til orqasidan aytiladigan chuqur «q». «g» emas!",
+   "harfnom": true
   },
   {
    "id": "h_kof",
    "ar": "ك",
-   "ses": "كَافْ",
+   "ses": "كَاف",
    "oq": "kāf",
    "uz": "Kāf (k)",
-   "tekshirma": true
+   "harfnom": true
   },
   {
    "id": "h_lam",
    "ar": "ل",
-   "ses": "لَامْ",
+   "ses": "لَام",
    "oq": "lām",
    "uz": "Lām (l)",
-   "tekshirma": true
+   "harfnom": true
   },
   {
    "id": "h_mim",
    "ar": "م",
-   "ses": "مِيمْ",
+   "ses": "مِيم",
    "oq": "mīm",
    "uz": "Mīm (m)",
-   "tekshirma": true
+   "harfnom": true
   },
   {
    "id": "h_nun",
    "ar": "ن",
-   "ses": "نُونْ",
+   "ses": "نُون",
    "oq": "nūn",
    "uz": "Nūn (n)",
-   "tekshirma": true
+   "harfnom": true
   },
   {
    "id": "h_hha",
    "ar": "ه",
-   "ses": "هَاءْ",
+   "ses": "هَاء",
    "oq": "hā",
    "uz": "Hā (h)",
-   "tekshirma": true,
-   "izoh": "Yengil «h», nafas bilan."
+   "izoh": "Yengil «h», nafas bilan.",
+   "harfnom": true
   },
   {
    "id": "h_vav",
    "ar": "و",
-   "ses": "وَاوْ",
+   "ses": "وَاو",
    "oq": "vāv",
    "uz": "Vāv (v / ū)",
-   "tekshirma": true,
-   "izoh": "Undosh «v» yoki choʻziq «ū»."
+   "izoh": "Undosh «v» yoki choʻziq «ū».",
+   "harfnom": true
   },
   {
    "id": "h_ya",
    "ar": "ي",
-   "ses": "يَاءْ",
+   "ses": "يَاء",
    "oq": "yā",
    "uz": "Yā (y / ī)",
-   "tekshirma": true,
-   "izoh": "Undosh «y» yoki choʻziq «ī»."
+   "izoh": "Undosh «y» yoki choʻziq «ī».",
+   "harfnom": true
   },
   {
    "id": "h_ba_a",
@@ -246,7 +246,8 @@ window.TILBIL_DATA = {
    "oq": "ba",
    "uz": "ba (fatha — «a»)",
    "tekshirma": true,
-   "izoh": "Harf ustidagi qiya chiziq — fatha, «a» deb oʻqiladi."
+   "izoh": "Harf ustidagi qiya chiziq — fatha, «a» deb oʻqiladi.",
+   "ses": "بَ، بَ، بَ"
   },
   {
    "id": "h_ba_i",
@@ -254,7 +255,8 @@ window.TILBIL_DATA = {
    "oq": "bi",
    "uz": "bi (kasra — «i»)",
    "tekshirma": true,
-   "izoh": "Harf ostidagi chiziq — kasra, «i» deb oʻqiladi."
+   "izoh": "Harf ostidagi chiziq — kasra, «i» deb oʻqiladi.",
+   "ses": "بِ، بِ، بِ"
   },
   {
    "id": "h_ba_u",
@@ -262,49 +264,56 @@ window.TILBIL_DATA = {
    "oq": "bu",
    "uz": "bu (zamma — «u»)",
    "tekshirma": true,
-   "izoh": "Harf ustidagi kichik vav — zamma, «u» deb oʻqiladi."
+   "izoh": "Harf ustidagi kichik vav — zamma, «u» deb oʻqiladi.",
+   "ses": "بُ، بُ، بُ"
   },
   {
    "id": "h_ma_a",
    "ar": "مَ",
    "oq": "ma",
    "uz": "ma",
-   "tekshirma": true
+   "tekshirma": true,
+   "ses": "مَ، مَ، مَ"
   },
   {
    "id": "h_ma_i",
    "ar": "مِ",
    "oq": "mi",
    "uz": "mi",
-   "tekshirma": true
+   "tekshirma": true,
+   "ses": "مِ، مِ، مِ"
   },
   {
    "id": "h_ma_u",
    "ar": "مُ",
    "oq": "mu",
    "uz": "mu",
-   "tekshirma": true
+   "tekshirma": true,
+   "ses": "مُ، مُ، مُ"
   },
   {
    "id": "h_ka_a",
    "ar": "كَ",
    "oq": "ka",
    "uz": "ka",
-   "tekshirma": true
+   "tekshirma": true,
+   "ses": "كَ، كَ، كَ"
   },
   {
    "id": "h_ka_i",
    "ar": "كِ",
    "oq": "ki",
    "uz": "ki",
-   "tekshirma": true
+   "tekshirma": true,
+   "ses": "كِ، كِ، كِ"
   },
   {
    "id": "h_ka_u",
    "ar": "كُ",
    "oq": "ku",
    "uz": "ku",
-   "tekshirma": true
+   "tekshirma": true,
+   "ses": "كُ، كُ، كُ"
   },
   {
    "id": "h_bab",
