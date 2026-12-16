@@ -1,0 +1,22 @@
+name: ElevenLabs variant
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  v:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Variantlar
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY2 || secrets.ELEVENLABS_API_KEY }}
+        run: python3 tools/eleven_variant.py
+      - name: Yayinla
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete eleven-variant --yes --cleanup-tag || true
+          sleep 3
+          gh release create eleven-variant variant/* --title "ElevenLabs variant" --notes "Sinov" --prerelease
