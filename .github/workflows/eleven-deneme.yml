@@ -1,0 +1,21 @@
+name: ElevenLabs deneme
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ovozlarni yaratish
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python3 tools/eleven_deneme.py
+      - name: Yayinla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete eleven-deneme --yes --cleanup-tag || true
+          sleep 3
+          gh release create eleven-deneme eleven/* --title "ElevenLabs deneme" --notes "Namunalar" --prerelease
