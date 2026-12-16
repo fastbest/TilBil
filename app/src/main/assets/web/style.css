@@ -251,3 +251,36 @@ body.qora .soz.ishlatilgan{background:var(--kul)}
 body.qora .tugma:disabled{background:var(--kul);color:#6F8691;box-shadow:0 4px 0 var(--kul-q)}
 body.qora .tugun.yopiq{background:var(--kul)!important;box-shadow:0 6px 0 var(--kul-q)!important}
 body.qora .stat.olov.xira{color:#52656E}
+
+/* Suhbatlar */
+.izoh-matn{color:var(--xira);margin:-4px 0 14px;font-size:14px}
+.mavzu-karta{display:flex;align-items:center;gap:14px;width:100%;padding:14px;margin-bottom:12px;border:2px solid var(--kul);border-radius:16px;background:#fff;text-align:left;box-shadow:0 3px 0 var(--kul)}
+.mavzu-karta .ikon{font-size:32px}
+.mavzu-karta .nom{flex:1;display:flex;flex-direction:column}
+.mavzu-karta .nom .ar{font-size:20px;color:var(--xira);text-align:left}
+.mavzu-karta .belgi{font-size:22px;color:var(--xira)}
+.mavzu-bosh{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;padding:12px 14px;background:#fff;border-bottom:2px solid var(--kul)}
+.mavzu-bosh>div{flex:1;display:flex;flex-direction:column}
+.mavzu-bosh .ar{font-size:18px;color:var(--xira);text-align:left}
+.mavzu-bosh .yop{font-size:24px;width:40px;height:40px;border-radius:12px;background:none}
+.tarjima-tugma{border:2px solid var(--kul);border-radius:12px;padding:6px 10px;font-weight:800;background:#fff;color:var(--kok)}
+.mavzu .sahifa{padding-bottom:40px}
+.suhbat-blok{margin:6px 0 22px}
+.suhbat-bosh{display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:900;color:var(--xira);font-size:14px;margin-bottom:10px}
+.tinglash{background:var(--kok);color:#fff;border-radius:12px;padding:8px 12px;font-weight:800;box-shadow:0 3px 0 var(--kok-q);white-space:nowrap}
+.qator{max-width:86%;padding:8px 14px 10px;border-radius:18px;margin-bottom:10px;border:2px solid var(--kul);background:#fff;cursor:pointer;transition:background .2s,border-color .2s}
+.qator.chap{margin-right:auto;border-bottom-left-radius:6px}
+.qator.ong{margin-left:auto;border-bottom-right-radius:6px;background:#F2F9FF}
+.qator .kim{font-size:12px;font-weight:900;color:var(--kok)}
+.qator.ayol .kim{color:#C2569B}
+.qator .ar{font-size:24px;line-height:1.6;text-align:right}
+.qator .uz,.oqish-matn .uz{font-size:14px;color:var(--xira)}
+.tarjimasiz .qator .uz,.tarjimasiz .oqish-matn .uz{display:none}
+.qator.oqilmoqda,.oqish-matn.oqilmoqda{border-color:var(--kok);background:#E3F4FF}
+.oqish-matn{padding:12px 14px;border:2px solid var(--kul);border-radius:16px;cursor:pointer}
+.oqish-matn .ar{font-size:24px;line-height:1.9;text-align:right}
+.keyingi-mavzu{width:100%}
+body.qora .mavzu-karta,body.qora .mavzu-bosh,body.qora .qator,body.qora .tarjima-tugma{background:#1F2A30;border-color:#37464F}
+body.qora .qator.ong{background:#22333D}
+body.qora .qator.oqilmoqda,body.qora .oqish-matn.oqilmoqda{background:#173A4F}
+body.qora .mavzu-karta{box-shadow:0 3px 0 #37464F}

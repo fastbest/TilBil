@@ -18,9 +18,11 @@ import urllib.request
 
 KEY = os.environ.get("ELEVENLABS_API_KEY", "")
 OVOZ = os.environ.get("ELEVEN_OVOZ", "5vgOKWGgEq9TRKRaWSH0")
+OVOZ_AYOL = os.environ.get("ELEVEN_OVOZ_AYOL", "JpgAFkHByDkdB64SHJSU")
 MODEL = os.environ.get("ELEVEN_MODEL", "eleven_v3")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "app", "src", "main", "assets", "web", "data.js")
+SUHBAT = os.path.join(ROOT, "app", "src", "main", "assets", "web", "suhbat.js")
 OUT = os.path.join(ROOT, "app", "src", "main", "assets", "web", "audio")
 MANIFEST = os.path.join(OUT, "manifest.json")
 ISHLOV = "2"  # kesish sozlamasi oʻzgarsa oshiriladi (hammasi qayta yaratiladi)
@@ -33,13 +35,13 @@ def norm(s):
     return re.sub("[^ء-ي]", "", s)
 
 
-def tts(matn):
+def tts(matn, ovoz=OVOZ):
     body = {"text": matn, "model_id": MODEL}
     if MODEL != "eleven_v3":
         body["voice_settings"] = {"stability": 0.6, "similarity_boost": 0.8}
     for urinish in range(5):
         r = urllib.request.Request(
-            "https://api.elevenlabs.io/v1/text-to-speech/%s?output_format=mp3_44100_128" % OVOZ,
+            "https://api.elevenlabs.io/v1/text-to-speech/%s?output_format=mp3_44100_128" % ovoz,
             data=json.dumps(body).encode(), headers={"xi-api-key": KEY, "Content-Type": "application/json"})
         try:
             with urllib.request.urlopen(r, timeout=120) as resp:
@@ -58,6 +60,12 @@ def main():
         print("ELEVENLABS_API_KEY yoʻq"); return 1
     raw = open(DATA, encoding="utf-8").read()
     items = json.loads(raw[raw.index("{"): raw.rindex("}") + 1])["items"]
+    if os.path.exists(SUHBAT):
+        sr = open(SUHBAT, encoding="utf-8").read()
+        for m in json.loads(sr[sr.index("{"): sr.rindex("}") + 1])["mavzular"]:
+            for sb in m["suhbatlar"]:
+                items += sb["qatorlar"]
+            items.append(m["matn"])
     os.makedirs(OUT, exist_ok=True)
     man = json.load(open(MANIFEST, encoding="utf-8")) if os.path.exists(MANIFEST) else {}
 
@@ -66,13 +74,14 @@ def main():
 
     yangi = 0
     for it in items:
-        h = hashlib.sha1((MODEL + OVOZ + ISHLOV + it["ar"]).encode("utf-8")).hexdigest()[:12]
+        ovoz = OVOZ_AYOL if it.get("jins") == "a" else OVOZ
+        h = hashlib.sha1((MODEL + ovoz + ISHLOV + it["ar"]).encode("utf-8")).hexdigest()[:12]
         mp3 = os.path.join(OUT, it["id"] + ".mp3")
         if man.get(it["id"], {}).get("h") == h and os.path.exists(mp3):
             continue
         eng = None
         for urinish in range(3):
-            raw_mp3 = tts(it["ar"])
+            raw_mp3 = tts(it["ar"], ovoz)
             tmp = os.path.join(OUT, "_tmp%d.mp3" % urinish)
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "-",
                             "-af", "silenceremove=start_periods=1:start_threshold=-60dB:start_silence=0.05,areverse,"

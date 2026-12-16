@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - app/src/main/assets/web/data.js
+      - app/src/main/assets/web/suhbat.js
       - tools/ses_eleven.py
 permissions:
   contents: write
@@ -30,6 +31,7 @@ jobs:
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY2 || secrets.ELEVENLABS_API_KEY }}
           ELEVEN_OVOZ: "5vgOKWGgEq9TRKRaWSH0"
+          ELEVEN_OVOZ_AYOL: "JpgAFkHByDkdB64SHJSU"
           ELEVEN_MODEL: "eleven_v3"
         run: python tools/ses_eleven.py
       - name: Omborga saqlash
