@@ -1,0 +1,30 @@
+name: DLI kesif
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - tools/dli_kesif.py
+      - .github/workflows/dli-kesif.yml
+permissions:
+  contents: write
+jobs:
+  dli:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Kurulum
+        run: pip install -q faster-whisper
+      - name: Indir va yozuvga oʻgir
+        run: python tools/dli_kesif.py
+      - name: Yayinla
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete dli-kesif --yes --cleanup-tag || true
+          sleep 3
+          gh release create dli-kesif dli/* --title "DLI kesif" --notes "DLI ilk darslar + Whisper" --prerelease

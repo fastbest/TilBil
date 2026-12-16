@@ -4,6 +4,8 @@ on:
     paths-ignore:
       - tools/ses_deneme.py
       - .github/workflows/ses-deneme.yml
+      - tools/dli_kesif.py
+      - .github/workflows/dli-kesif.yml
   workflow_dispatch:
 permissions:
   contents: write
