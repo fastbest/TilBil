@@ -8,6 +8,7 @@ import json
 import os
 import sys
 import urllib.parse
+import urllib.error
 import urllib.request
 
 KEY = os.environ.get("ELEVENLABS_API_KEY", "")
@@ -23,8 +24,12 @@ def req(method, path, body=None, raw=False):
     data = json.dumps(body).encode() if body is not None else None
     r = urllib.request.Request(API + path, data=data, method=method,
                                headers={"xi-api-key": KEY, "Content-Type": "application/json"})
-    with urllib.request.urlopen(r, timeout=120) as resp:
-        b = resp.read()
+    try:
+        with urllib.request.urlopen(r, timeout=120) as resp:
+            b = resp.read()
+    except urllib.error.HTTPError as e:
+        print("API xatosi", method, path.split("?")[0], e.code, e.read()[:400].decode("utf-8", "ignore"), flush=True)
+        raise
     return b if raw else json.loads(b)
 
 
@@ -48,8 +53,12 @@ def ovozlar_tanla():
     except Exception as e:
         print("kutubxona xatosi:", e)
     if not tanlangan:  # zaxira: tayyor ovozlar
-        for v in req("GET", "/voices")["voices"][:3]:
-            tanlangan.append({"id": v["voice_id"], "nom": v["name"], "jins": v.get("labels", {}).get("gender"), "aksent": "premade"})
+        try:
+            for v in req("GET", "/voices")["voices"][:3]:
+                tanlangan.append({"id": v["voice_id"], "nom": v["name"], "jins": v.get("labels", {}).get("gender"), "aksent": "premade"})
+        except Exception:
+            tanlangan = [{"id": "JBFqnCBsd6RMkjVDRZzb", "nom": "George", "jins": "male", "aksent": "premade"},
+                         {"id": "onwK4e9ZLuTAKqWW03F9", "nom": "Daniel", "jins": "male", "aksent": "premade"}]
     return tanlangan
 
 
