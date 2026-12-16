@@ -78,10 +78,12 @@ def main():
     json.dump(ovozlar, open(os.path.join(OUT, "ovozlar.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for k, ov in enumerate(ovozlar, 1):
         print("Ovoz", k, ov, flush=True)
-        for n, iid in enumerate(NAMUNA, 1):
-            audio = req("POST", "/text-to-speech/%s?output_format=mp3_44100_128" % ov["id"],
-                        {"text": items[iid]["ar"], "model_id": MODEL,
-                         "voice_settings": {"stability": 0.6, "similarity_boost": 0.8}}, raw=True)
+        matnlar = [m.strip() for m in os.environ.get("NAMUNA_MATN", "").split("|") if m.strip()] or [items[i]["ar"] for i in NAMUNA]
+        for n, matn in enumerate(matnlar, 1):
+            body = {"text": matn, "model_id": MODEL}
+            if MODEL != "eleven_v3":
+                body["voice_settings"] = {"stability": 0.6, "similarity_boost": 0.8}
+            audio = req("POST", "/text-to-speech/%s?output_format=mp3_44100_128" % ov["id"], body, raw=True)
             open(os.path.join(OUT, "ovoz%d_%d.mp3" % (k, n)), "wb").write(audio)
     print("Tayyor")
 

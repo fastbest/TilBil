@@ -1,6 +1,13 @@
 name: ElevenLabs deneme
 on:
   workflow_dispatch:
+    inputs:
+      ovoz:
+        default: "5vgOKWGgEq9TRKRaWSH0"
+      model:
+        default: "eleven_v3"
+      matn:
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -11,7 +18,9 @@ jobs:
       - name: Ovozlarni yaratish
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY2 || secrets.ELEVENLABS_API_KEY }}
-          ELEVEN_OVOZ: "5vgOKWGgEq9TRKRaWSH0"
+          ELEVEN_OVOZ: ${{ inputs.ovoz }}
+          ELEVEN_MODEL: ${{ inputs.model }}
+          NAMUNA_MATN: ${{ inputs.matn }}
           KEY2_BOR: ${{ secrets.ELEVENLABS_API_KEY2 != '' }}
         run: |
           echo "KEY2 bor: $KEY2_BOR, uzunlik: ${#ELEVENLABS_API_KEY}"
