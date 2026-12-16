@@ -254,14 +254,12 @@
     orqaga = function () { yopModal(); return true; };
   }
   function sakrashTaklif(i, joriy) {
-    var d = DARSLAR[i];
-    if (joriy < DARSLAR.length && DARSLAR[joriy].u === d.u)
-      return xabar("🔒", t("Hali yopiq"), t("Avval oldingi darslarni tugating."));
-    var ilk = 0;
-    for (var k = 0; k < DARSLAR.length; k++) if (DARSLAR[k].u === d.u) { ilk = k; break; }
-    var u = D.units[d.u];
-    var p = el('<div class="parda"><div class="varaq"><h3>🚀 ' + (d.u + 1) + "-" + t("boʻlimga sakrash") + '</h3><p>' +
-      t("Oldingi boʻlimlarni bilsangiz, test topshirib «") + esc(t(u.nom)) + t("» boʻlimidan boshlang. 3 ta xato qilsangiz, test tugaydi.") +
+    var d = DARSLAR[i], u = D.units[d.u];
+    var ilk = i;
+    var sarlavha = d.d === 0 ? (d.u + 1) + "-" + t("boʻlimga sakrash")
+                             : (d.u + 1) + "-" + t("boʻlim, ") + (d.d + 1) + "-" + t("darsga sakrash");
+    var p = el('<div class="parda"><div class="varaq"><h3>🚀 ' + sarlavha + '</h3><p>' +
+      t("Oldingi darslarni bilsangiz, test topshirib «") + esc(t(u.nom)) + "» — " + (d.d + 1) + "-" + t("darsdan boshlang. 3 ta xato qilsangiz, test tugaydi.") +
       '</p><button class="tugma kok" id="test">' + t("Testni boshlash") + '</button>' +
       '<button class="tugma oq" id="yoq">' + t("Bekor qilish") + '</button></div></div>');
     modalRoot.innerHTML = ""; modalRoot.appendChild(p);
@@ -271,9 +269,12 @@
     orqaga = function () { yopModal(); return true; };
   }
   function sakrashTesti(ilk) {
-    var ids = [];
-    for (var k = 0; k < ilk; k++) { var d = DARSLAR[k]; ids = ids.concat(D.units[d.u].darslar[d.d]); }
-    var yangi = ids.filter(function (x) { return !S.organilgan[x]; });
+    var ids = [], yangi = [], boshi = joriyIndeks();
+    for (var k = 0; k < ilk; k++) {
+      var d = DARSLAR[k], l = D.units[d.u].darslar[d.d];
+      ids = ids.concat(l);
+      if (k >= boshi) yangi = yangi.concat(l.filter(function (x) { return !S.organilgan[x]; }));
+    }
     var tanlov = aralash(yangi).slice(0, 12);
     if (tanlov.length < 12) tanlov = tanlov.concat(aralash(ids.filter(function (x) { return tanlov.indexOf(x) < 0; })).slice(0, 12 - tanlov.length));
     var m = tanlov.map(function (id) {
@@ -342,7 +343,7 @@
       '<div class="ai-karta"><b>🤖 ' + t("Sunʼiy intellekt — tez kunda") + '</b>' +
       t("Keyingi versiyada telefonning oʻzida, internetsiz ishlaydigan yordamchi qoʻshiladi: xatolaringizni tushuntiradi va yangi mashqlar tuzadi.") + '</div>' +
       '<button class="havola" id="tozala">' + t("Taraqqiyotni oʻchirish") + '</button>' +
-      '<div style="color:#AFAFAF;font-size:12px;text-align:center">TilBil 0.2</div>' +
+      '<div style="color:#AFAFAF;font-size:12px;text-align:center">TilBil 0.2.1</div>' +
       '</div>' + menyu() + '</div>';
     app.innerHTML = html;
     menyuUlash();
@@ -587,17 +588,16 @@
       var maqtov = ["Ajoyib!", "Barakalla!", "Zoʻr!", "Toʻgʻri!", "Juda yaxshi!"][Math.floor(Math.random() * 5)];
       past.className = "dars-past togri";
       past.innerHTML = '<div class="natija-sarlavha">✅ ' + t(maqtov) + '</div>' +
-        '<div class="natija-matn"><span class="ar">' + it.ar + '</span> — ' + esc(t(it.oq)) + '</div>' +
+        '<div class="natija-matn"><span class="ar">' + it.ar + '</span> — ' + esc(t(it.uz)) + '</div>' +
         '<button class="tugma" id="davom">' + t("Davom etish") + '</button>';
     } else {
       L.xato++;
       if (L.sakrash) { var yx = $(".dars-yuqori .yurak"); if (yx) yx.textContent = "❌ " + L.xato + "/3"; }
       else if (!L.takror) { S.yurak = Math.max(0, S.yurak - 1); if (S.yurak === MAX_YURAK - 1) S.yurakVaqt = Date.now(); saqla(); var y = $(".dars-yuqori .yurak"); if (y) y.textContent = "❤️ " + S.yurak; }
-      var tj = (m.tur === "ar2uz") ? esc(t(it.uz)) : '<span class="ar">' + it.ar + '</span> (' + esc(t(it.oq)) + ')';
+      var tj = '<span class="ar">' + it.ar + '</span> — ' + esc(t(it.uz));
       past.className = "dars-past xato";
       past.innerHTML = '<div class="natija-sarlavha">❌ ' + t("Notoʻgʻri") + '</div>' +
         '<div class="natija-matn">' + t("Toʻgʻri javob:") + ' ' + tj + '</div>' +
-        (m.tur !== "ar2uz" ? '<div class="natija-matn" style="font-size:14px">' + esc(t(it.uz)) + '</div>' : "") +
         (it.izoh ? '<div class="natija-izoh">💡 ' + esc(t(it.izoh)) + '</div>' : "") +
         '<button class="tugma" id="davom">' + t("Tushunarli") + '</button>';
       var qayta = {}; for (var k in m) qayta[k] = m[k];
