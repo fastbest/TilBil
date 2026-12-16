@@ -156,7 +156,7 @@
       '<div class="stat yurak">❤️ ' + S.yurak + '</div></div>';
   }
   function menyu() {
-    var m = [["xarita", "🏠", "Darslar"], ["lugat", "📖", "Lugʻat"], ["profil", "👤", "Profil"]];
+    var m = [["xarita", "🏠", "Darslar"], ["lugat", "📖", "Lugʻat"], ["profil", "📊", "Profil"]];
     return '<nav class="menyu">' + m.map(function (x) {
       return '<button data-s="' + x[0] + '" class="' + (sahifa === x[0] ? "faol" : "") + '"><span>' + x[1] + '</span>' + t(x[2]) + '</button>';
     }).join("") + '</nav>';
@@ -465,7 +465,7 @@
       (bor ? [[t("Takrorlab yurak olish"), "kok", function () { darsniBoshla(-1, true); }]] : []).concat([[t("Keyinroq"), "oq", null]]));
   }
   function darsdanChiq() {
-    xabar("😢", t("Chiqib ketasizmi?"), t("Bu darsdagi natijangiz saqlanmaydi."),
+    xabar("🚪", t("Chiqib ketasizmi?"), t("Bu darsdagi natijangiz saqlanmaydi."),
       [[t("Darsda qolish"), "", function () { orqaga = darsdanChiq; }], [t("Chiqish"), "oq", function () { L = null; chiz(); }]]);
     return true;
   }
@@ -626,7 +626,7 @@
       L.tekshirildi = false;
       if (L.sakrash && L.xato >= 3) {
         L = null;
-        return xabar("😕", t("Test tugadi"), t("3 ta xato qildingiz. Darslarni ketma-ket oʻting yoki keyinroq yana urinib koʻring."),
+        return xabar("⛔", t("Test tugadi"), t("3 ta xato qildingiz. Darslarni ketma-ket oʻting yoki keyinroq yana urinib koʻring."),
           [[t("Bosh sahifa"), "", function () { chiz(); }]]);
       }
       if (!L.takror && !L.sakrash && S.yurak <= 0) {

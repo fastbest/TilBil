@@ -110,3 +110,9 @@ TilBil uchun qilingan qaydlar. Kitobdagi gaplar koʻchirilmaydi; TilBil dialogla
 - Kundalik tabiiy iboralar qoladi: assalomu alaykum, alhamdulillah, inshaalloh, masjid va h.k.
 - Makka, Madina boshqa shaharlar qatori oddiy joy nomi sifatida ishlatilishi mumkin.
 - Alohida «Diniy suhbatlar» boʻlimi qilinmaydi. Faqat tabiiy, kundalik arab tili.
+
+## Qaror: rasm siyosati
+- Jonli mavjudot (odam, hayvon, qush, baliq, yuzli emoji/personaj) rasmi YOʻQ — rasmli lugʻatda ham, ikonlarda ham.
+- Faqat jonsiz narsalar: buyumlar, binolar, transport, meva-sabzavot, oʻsimlik, tabiat, ranglar, shakllar.
+- Odam bildiruvchi soʻzlar (ota, oʻqituvchi, shifokor) — kasb buyumi yoki joy belgisi (stetoskop, doska) yoki faqat yozuv.
+- Hayvon soʻzlari — rasm oʻrniga yozuv + ovoz.

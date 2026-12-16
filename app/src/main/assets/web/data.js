@@ -786,7 +786,7 @@ window.TILBIL_DATA = {
    "nom": "Salomlashish",
    "tavsif": "Salom berish va hol-ahvol soʻrash",
    "rang": "#20B486",
-   "ikon": "👋",
+   "ikon": "💬",
    "darslar": [
     [
      "u1_salom",
@@ -848,7 +848,7 @@ window.TILBIL_DATA = {
    "nom": "Oila",
    "tavsif": "Oila aʼzolari",
    "rang": "#CE82FF",
-   "ikon": "👨‍👩‍👧",
+   "ikon": "🌳",
    "darslar": [
     [
      "u3_ab",
