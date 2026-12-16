@@ -1,0 +1,23 @@
+name: Gemini deneme
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: ffmpeg
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - name: Ovozlarni yaratish
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 tools/gemini_deneme.py
+      - name: Yayinla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete gemini-deneme --yes --cleanup-tag || true
+          sleep 3
+          gh release create gemini-deneme gemini/* --title "Gemini deneme" --notes "Namunalar" --prerelease

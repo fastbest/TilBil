@@ -8,6 +8,8 @@ on:
       - .github/workflows/dli-kesif.yml
       - tools/eleven_deneme.py
       - .github/workflows/eleven-deneme.yml
+      - tools/gemini_deneme.py
+      - .github/workflows/gemini-deneme.yml
   workflow_dispatch:
 permissions:
   contents: write
