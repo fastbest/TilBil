@@ -1,0 +1,13 @@
+name: Kredi
+on: workflow_dispatch
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          K: ${{ secrets.ELEVENLABS_API_KEY2 || secrets.ELEVENLABS_API_KEY }}
+        run: |
+          curl -s -H "xi-api-key: $K" https://api.elevenlabs.io/v1/user/subscription | python3 -c "
+          import sys,json; d=json.load(sys.stdin)
+          if 'character_count' in d: print('KREDI', d['character_count'], d['character_limit'], d.get('tier'), d.get('next_character_count_reset_unix'))
+          else: print('XATO', str(d)[:300])"
