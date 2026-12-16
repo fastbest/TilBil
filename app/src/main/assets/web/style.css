@@ -225,3 +225,29 @@ button{font:inherit;border:none;background:none;color:inherit;cursor:pointer}
   .pufak .ar{font-size:22px}
   .karta .ar{font-size:34px}
 }
+
+/* --- Mavzular: asosiy rang --- */
+body.rang-kok{--yashil:#1CB0F6;--yashil-q:#1899D6}
+body.rang-binafsha{--yashil:#A560E8;--yashil-q:#8A47CB}
+body.rang-olov{--yashil:#FF9600;--yashil-q:#E08600}
+.rang-tanlov{display:flex;gap:10px}
+.rang-tanlov button{width:30px;height:30px;border-radius:50%;border:3px solid transparent}
+.rang-tanlov button.on{border-color:var(--matn)}
+
+/* --- Mavzular: qorongʻi rejim --- */
+body.qora{--fon:#131F24;--matn:#F1F7FB;--xira:#8FA3AD;--kul:#37464F;--kul-q:#2A373E}
+body.qora,body.qora .yuqori,body.qora .menyu,body.qora .varaq,body.qora .soz,body.qora .boshlash-yorliq,
+body.qora .tugma.oq,body.qora .juft .variant.tugadi{background:var(--fon);color:var(--matn)}
+body.qora .boshlash-yorliq:after{border-top-color:var(--fon)}
+body.qora .karta .izoh,body.qora .tanlov .yorliq{background:#1C2B32;color:var(--matn)}
+body.qora .karta .yangi{background:#2E2240}
+body.qora .lugat-qator,body.qora .sozlama{border-bottom-color:var(--kul)}
+body.qora .ai-karta{background:#22182E;color:#D7B4FF}
+body.qora .variant.tanlangan,body.qora .tanlov.tanlangan{background:#12313F;color:#84D8FF}
+body.qora .variant.togri,body.qora .dars-past.togri{background:#1E3512}
+body.qora .variant.xato,body.qora .dars-past.xato{background:#3B1D20}
+body.qora .natija-izoh{background:rgba(0,0,0,.25);color:#DDE7EC}
+body.qora .soz.ishlatilgan{background:var(--kul)}
+body.qora .tugma:disabled{background:var(--kul);color:#6F8691;box-shadow:0 4px 0 var(--kul-q)}
+body.qora .tugun.yopiq{background:var(--kul)!important;box-shadow:0 6px 0 var(--kul-q)!important}
+body.qora .stat.olov.xira{color:#52656E}

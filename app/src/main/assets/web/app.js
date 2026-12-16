@@ -14,7 +14,7 @@
   function yangiHolat() {
     return { kirgan: false, anaTil: "uz", oTil: "ar", alifbo: "lotin", ovoz: true,
       xp: 0, seriya: 0, oxirgiKun: "", yurak: MAX_YURAK, yurakVaqt: Date.now(),
-      tugagan: {}, organilgan: {}, darsSoni: 0 };
+      tugagan: {}, organilgan: {}, darsSoni: 0, qora: false, rang: "yashil" };
   }
   function yukla() {
     var h = yangiHolat();
@@ -130,7 +130,15 @@
   var sahifa = "xarita";
   var orqaga = null; // Android orqaga tugmasi uchun
 
+  var RANGLAR = { yashil: "#20B486", kok: "#1CB0F6", binafsha: "#A560E8", olov: "#FF9600" };
+  function mavzuQoy() {
+    var b = document.body;
+    b.classList.toggle("qora", !!S.qora);
+    Object.keys(RANGLAR).forEach(function (r) { b.classList.toggle("rang-" + r, S.rang === r && r !== "yashil"); });
+    try { if (window.Android && Android.ranglar) Android.ranglar(S.qora ? "#131F24" : "#FFFFFF", !!S.qora); } catch (e) {}
+  }
   function chiz() {
+    mavzuQoy();
     yurakTikla();
     modalRoot.innerHTML = "";
     if (!S.kirgan) return kirishEkran(0);
@@ -339,15 +347,22 @@
       '">Lotin</button><button data-a="kirill" class="' + (S.alifbo === "kirill" ? "on" : "") + '">Кирилл</button></div></div>' +
       '<div class="sozlama">' + t("Ovoz") + '<div class="almash"><button data-o="1" class="' + (S.ovoz ? "on" : "") + '">' + t("Yoqiq") +
       '</button><button data-o="0" class="' + (S.ovoz ? "" : "on") + '">' + t("Oʻchiq") + '</button></div></div>' +
+      '<div class="sozlama">' + t("Koʻrinish") + '<div class="almash"><button data-q="0" class="' + (S.qora ? "" : "on") + '">☀️ ' + t("Yorugʻ") +
+      '</button><button data-q="1" class="' + (S.qora ? "on" : "") + '">🌙 ' + t("Qorongʻi") + '</button></div></div>' +
+      '<div class="sozlama">' + t("Asosiy rang") + '<div class="rang-tanlov">' + Object.keys(RANGLAR).map(function (r) {
+        return '<button data-r="' + r + '" class="' + (S.rang === r ? "on" : "") + '" style="background:' + RANGLAR[r] + '"></button>';
+      }).join("") + '</div></div>' +
       '<div class="sozlama">' + t("Til") + '<span>🇺🇿 → <span class="ar">ع</span> ' + t("Arab tili") + '</span></div>' +
       '<div class="ai-karta"><b>🤖 ' + t("Sunʼiy intellekt — tez kunda") + '</b>' +
       t("Keyingi versiyada telefonning oʻzida, internetsiz ishlaydigan yordamchi qoʻshiladi: xatolaringizni tushuntiradi va yangi mashqlar tuzadi.") + '</div>' +
       '<button class="havola" id="tozala">' + t("Taraqqiyotni oʻchirish") + '</button>' +
-      '<div style="color:#AFAFAF;font-size:12px;text-align:center">TilBil 0.2.3</div>' +
+      '<div style="color:#AFAFAF;font-size:12px;text-align:center">TilBil 0.3</div>' +
       '</div>' + menyu() + '</div>';
     app.innerHTML = html;
     menyuUlash();
     $$("[data-a]").forEach(function (b) { b.onclick = function () { S.alifbo = b.getAttribute("data-a"); saqla(); chiz(); }; });
+    $$("[data-q]").forEach(function (b) { b.onclick = function () { S.qora = b.getAttribute("data-q") === "1"; saqla(); chiz(); }; });
+    $$("[data-r]").forEach(function (b) { b.onclick = function () { S.rang = b.getAttribute("data-r"); saqla(); chiz(); }; });
     $$("[data-o]").forEach(function (b) { b.onclick = function () { S.ovoz = b.getAttribute("data-o") === "1"; saqla(); chiz(); }; });
     $("#tozala").onclick = function () {
       xabar("⚠️", t("Ishonchingiz komilmi?"), t("Barcha XP, seriya va oʻtilgan darslar oʻchib ketadi."),
