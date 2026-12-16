@@ -58,7 +58,7 @@ def main():
     print("Model:", model, flush=True)
     for k, ovoz in enumerate(OVOZLAR, 1):
         for n, iid in enumerate(NAMUNA, 1):
-            body = {"contents": [{"parts": [{"text": KOʻRSATMA + items[iid]["ar"]}]}],
+            body = {"contents": [{"parts": [{"text": items[iid]["ar"]}]}],
                     "generationConfig": {"responseModalities": ["AUDIO"],
                                          "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": ovoz}}}}}
             for urinish in range(8):
