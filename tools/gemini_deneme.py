@@ -39,9 +39,12 @@ def tts_model():
         if not sahifa:
             break
     print("TTS modellari:", nomlar)
+    import re
     def ball(n):
-        return (("pro" in n) * 2 + ("flash" in n) - ("lite" in n), n)
-    return sorted(nomlar, key=ball, reverse=True)[0]
+        v = re.search(r"(\d+)\.(\d+)", n)
+        ver = (int(v.group(1)), int(v.group(2))) if v else (0, 0)
+        return (("pro" not in n), ("lite" not in n), ("preview" not in n), ver)
+    return sorted(nomlar, key=ball, reverse=True)
 
 
 def main():
@@ -50,19 +53,24 @@ def main():
     raw = open(DATA, encoding="utf-8").read()
     items = {it["id"]: it for it in json.loads(raw[raw.index("{"): raw.rindex("}") + 1])["items"]}
     os.makedirs(OUT, exist_ok=True)
-    model = os.environ.get("GEMINI_TTS_MODEL") or tts_model()
+    modellar = [os.environ["GEMINI_TTS_MODEL"]] if os.environ.get("GEMINI_TTS_MODEL") else tts_model()
+    model = modellar.pop(0)
     print("Model:", model, flush=True)
     for k, ovoz in enumerate(OVOZLAR, 1):
         for n, iid in enumerate(NAMUNA, 1):
             body = {"contents": [{"parts": [{"text": KOʻRSATMA + items[iid]["ar"]}]}],
                     "generationConfig": {"responseModalities": ["AUDIO"],
                                          "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": ovoz}}}}}
-            for urinish in range(4):
+            for urinish in range(8):
                 try:
                     res = req("POST", "/models/%s:generateContent" % model, body)
                     break
                 except urllib.error.HTTPError as e:
-                    print("xato", e.code, e.read()[:300], flush=True)
+                    print("xato", model, e.code, e.read()[:200], flush=True)
+                    if e.code in (429, 404, 400) and k == 1 and n == 1 and modellar:
+                        model = modellar.pop(0)
+                        print("Boshqa model:", model, flush=True)
+                        continue
                     time.sleep(20 * (urinish + 1))
             else:
                 return 1
