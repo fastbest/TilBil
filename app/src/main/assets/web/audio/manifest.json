@@ -1,756 +1,756 @@
 {
  "u1_salom": {
-  "h": "4c77b1d8ffa4",
+  "h": "c0dd430e25d6",
   "ar": "السَّلَامُ عَلَيْكُمْ",
   "eshitildi": "السلام عليكم",
   "skor": 1.0
  },
  "u1_vaalaykum": {
-  "h": "68874d344677",
+  "h": "fb01353baef9",
   "ar": "وَعَلَيْكُمُ السَّلَامُ",
   "eshitildi": "وعليكم السلام",
   "skor": 1.0
  },
  "u1_marhaban": {
-  "h": "f3676d9c8797",
+  "h": "ddccd25c76d8",
   "ar": "مَرْحَبًا",
-  "eshitildi": "مرحباً",
+  "eshitildi": "مرحبا",
   "skor": 1.0
  },
  "u1_ahlan": {
-  "h": "8449f182c6d4",
+  "h": "e0b115639b32",
   "ar": "أَهْلًا",
   "eshitildi": "أهلاً",
   "skor": 1.0
  },
  "u1_sabah": {
-  "h": "515fde15083a",
+  "h": "30c77f914748",
   "ar": "صَبَاحُ الْخَيْرِ",
   "eshitildi": "صباح الخير",
   "skor": 1.0
  },
  "u1_masa": {
-  "h": "b0153ec024be",
+  "h": "e2aabff3135a",
   "ar": "مَسَاءُ الْخَيْرِ",
   "eshitildi": "مساء الخير",
   "skor": 1.0
  },
  "u1_kayfa": {
-  "h": "e7a650ed54d5",
+  "h": "65bff2185e94",
   "ar": "كَيْفَ حَالُكَ؟",
   "eshitildi": "كيف حالك؟",
   "skor": 1.0
  },
  "u1_bixayr": {
-  "h": "1b16189d1909",
+  "h": "7b3de7387ae0",
   "ar": "أَنَا بِخَيْرٍ",
   "eshitildi": "أنا بخير",
   "skor": 1.0
  },
  "u1_hamd": {
-  "h": "eeca61c69888",
+  "h": "9c2abbf483d2",
   "ar": "الْحَمْدُ لِلَّهِ",
   "eshitildi": "الحمد لله",
   "skor": 1.0
  },
  "u1_shukran": {
-  "h": "ad619c3f9788",
+  "h": "b409bfe5c5db",
   "ar": "شُكْرًا",
   "eshitildi": "شكرا",
   "skor": 1.0
  },
  "u1_afvan": {
-  "h": "d115ea6e9b12",
+  "h": "39416f43920e",
   "ar": "عَفْوًا",
-  "eshitildi": "أفوان",
+  "eshitildi": "أعفون",
   "skor": 0.67
  },
  "u1_xayr": {
-  "h": "e70f5ca3f5ca",
+  "h": "3dc3b48e1cb0",
   "ar": "مَعَ السَّلَامَةِ",
   "eshitildi": "مع السلامة",
   "skor": 1.0
  },
  "u1_g1": {
-  "h": "537574eaef24",
+  "h": "5a9fb2d94523",
   "ar": "مَرْحَبًا كَيْفَ حَالُكَ؟",
-  "eshitildi": "مرحبا كيف حالكة",
-  "skor": 0.96
+  "eshitildi": "مرحبا كيف حالك",
+  "skor": 1.0
  },
  "u1_g2": {
-  "h": "eee748d824d3",
+  "h": "9359969be113",
   "ar": "أَنَا بِخَيْرٍ شُكْرًا",
   "eshitildi": "أنا بخير شكرا",
   "skor": 1.0
  },
  "u1_g3": {
-  "h": "d03055aa2733",
+  "h": "1e1e3e61cfa1",
   "ar": "صَبَاحُ الْخَيْرِ يَا أَحْمَدُ",
   "eshitildi": "صباح الخير يا أحمد",
   "skor": 1.0
  },
  "u2_ana": {
-  "h": "1cb7733af235",
+  "h": "bef9176fb103",
   "ar": "أَنَا",
   "eshitildi": "أنا",
   "skor": 1.0
  },
  "u2_anta": {
-  "h": "036d608cb6e7",
+  "h": "d97ef194c41f",
   "ar": "أَنْتَ",
   "eshitildi": "أنت",
   "skor": 1.0
  },
  "u2_anti": {
-  "h": "45cf4280a71b",
+  "h": "8dec56deb6e5",
   "ar": "أَنْتِ",
-  "eshitildi": "انتي",
+  "eshitildi": "أنتي",
   "skor": 0.86
  },
  "u2_naam": {
-  "h": "25fcf97308e6",
+  "h": "730ac64e5440",
   "ar": "نَعَمْ",
   "eshitildi": "نعم",
   "skor": 1.0
  },
  "u2_laa": {
-  "h": "e08bf9b34009",
+  "h": "8721433f6282",
   "ar": "لَا",
   "eshitildi": "لا",
   "skor": 1.0
  },
  "u2_masmuka": {
-  "h": "cec1ac141aef",
+  "h": "48e7ed5972ab",
   "ar": "مَا اسْمُكَ؟",
-  "eshitildi": "مسموك",
-  "skor": 0.73
+  "eshitildi": "ما اسمك",
+  "skor": 1.0
  },
  "u2_ismii": {
-  "h": "bd8a017acbeb",
+  "h": "60ede72eef91",
   "ar": "اسْمِي أَحْمَدُ",
   "eshitildi": "اسمي أحمد",
   "skor": 1.0
  },
  "u2_minayna": {
-  "h": "7d4fe38cab29",
+  "h": "2b317f6aecf1",
   "ar": "مِنْ أَيْنَ أَنْتَ؟",
   "eshitildi": "من أين أنت؟",
   "skor": 1.0
  },
  "u2_uzb": {
-  "h": "5c440c6042a9",
+  "h": "32dcdbc302ce",
   "ar": "أَنَا مِنْ أُوزْبَكِسْتَانَ",
   "eshitildi": "أنا من أزبكستان",
   "skor": 0.96
  },
  "u2_talib": {
-  "h": "ed49ac3e5d54",
+  "h": "3eb795dac854",
   "ar": "أَنَا طَالِبٌ",
   "eshitildi": "أنا طالب",
   "skor": 1.0
  },
  "u2_tashar": {
-  "h": "75425b10cfbc",
+  "h": "39a29e25e57c",
   "ar": "تَشَرَّفْنَا",
   "eshitildi": "تشرفنا",
   "skor": 1.0
  },
  "u2_g1": {
-  "h": "a8754108ae59",
+  "h": "0864a16ef198",
   "ar": "نَعَمْ أَنَا طَالِبٌ",
   "eshitildi": "نعم أنا طالب",
   "skor": 1.0
  },
  "u2_g2": {
-  "h": "ccdf6d921e12",
+  "h": "c9f58caaccaa",
   "ar": "لَا أَنَا مِنْ أُوزْبَكِسْتَانَ",
-  "eshitildi": "لا أنا من أزبكستان",
-  "skor": 0.97
+  "eshitildi": "لا أنا من أزباكستان",
+  "skor": 0.94
  },
  "u3_ab": {
-  "h": "862ba0bd96c4",
+  "h": "9c7fd1900281",
   "ar": "أَبٌ",
-  "eshitildi": "أبن",
-  "skor": 0.8
+  "eshitildi": "أب",
+  "skor": 1.0
  },
  "u3_umm": {
-  "h": "5d3c52d04717",
+  "h": "c50d2ff2bfb7",
   "ar": "أُمٌّ",
-  "eshitildi": "أم ون",
-  "skor": 0.67
+  "eshitildi": "أمو",
+  "skor": 0.8
  },
  "u3_ax": {
-  "h": "92a383cf00d3",
+  "h": "96dbec4c4d11",
   "ar": "أَخٌ",
-  "eshitildi": "أخون",
-  "skor": 0.67
+  "eshitildi": "أخن",
+  "skor": 0.8
  },
  "u3_uxt": {
-  "h": "e8e3b59aaab9",
+  "h": "15d5e9a3ff22",
   "ar": "أُخْتٌ",
   "eshitildi": "اختن",
   "skor": 0.86
  },
  "u3_ibn": {
-  "h": "a34a829d0872",
+  "h": "57a6a54580da",
   "ar": "ابْنٌ",
-  "eshitildi": "إبنن",
-  "skor": 0.86
+  "eshitildi": "ابنون",
+  "skor": 0.75
  },
  "u3_bint": {
-  "h": "d6be41aa1f52",
+  "h": "cafe35f275d2",
   "ar": "بِنْتٌ",
   "eshitildi": "بنتن",
   "skor": 0.86
  },
  "u3_haza": {
-  "h": "e8ff2643fa5f",
+  "h": "82cc8cffc8a9",
   "ar": "هَذَا",
   "eshitildi": "هذا",
   "skor": 1.0
  },
  "u3_hazihi": {
-  "h": "933c2b9d0f15",
+  "h": "9d8f1b6acf70",
   "ar": "هَذِهِ",
-  "eshitildi": "ها ذهي",
-  "skor": 0.75
+  "eshitildi": "هذه",
+  "skor": 1.0
  },
  "u3_abii": {
-  "h": "215791f4a3d7",
+  "h": "953130f1a8e0",
   "ar": "هَذَا أَبِي",
   "eshitildi": "هذا أبي",
   "skor": 1.0
  },
  "u3_ummii": {
-  "h": "13dc1b2e6df1",
+  "h": "09f81c97eb3f",
   "ar": "هَذِهِ أُمِّي",
   "eshitildi": "هذه أمي",
   "skor": 1.0
  },
  "u3_axii": {
-  "h": "237981a01b94",
+  "h": "0600abc59f48",
   "ar": "هَذَا أَخِي",
   "eshitildi": "هذا أخي",
   "skor": 1.0
  },
  "u3_uxtii": {
-  "h": "197236b117dd",
+  "h": "d480f2641018",
   "ar": "هَذِهِ أُخْتِي",
   "eshitildi": "هذه أختي",
   "skor": 1.0
  },
  "u3_bintii": {
-  "h": "1fcab8d90252",
+  "h": "812c74eb09a1",
   "ar": "هَذِهِ بِنْتِي",
-  "eshitildi": "هذه بنتي",
-  "skor": 1.0
+  "eshitildi": "هذه هي بنتي",
+  "skor": 0.88
  },
  "u4_1": {
-  "h": "8bb13b03bc68",
+  "h": "beb4e4786d2d",
   "ar": "وَاحِدٌ",
   "eshitildi": "واحد",
   "skor": 1.0
  },
  "u4_2": {
-  "h": "f97b3282a43a",
+  "h": "a3b65606a85d",
   "ar": "اثْنَانِ",
-  "eshitildi": "إثناني",
-  "skor": 0.91
+  "eshitildi": "إثنان",
+  "skor": 1.0
  },
  "u4_3": {
-  "h": "97fb8a0f5e82",
+  "h": "e5f9ca662853",
   "ar": "ثَلَاثَةٌ",
   "eshitildi": "ثلاثة",
   "skor": 1.0
  },
  "u4_4": {
-  "h": "30ec3cfc9aa9",
+  "h": "0c7fc06e4ccc",
   "ar": "أَرْبَعَةٌ",
   "eshitildi": "أربعة",
   "skor": 1.0
  },
  "u4_5": {
-  "h": "187c8b3c120e",
+  "h": "c74f06a4dbad",
   "ar": "خَمْسَةٌ",
-  "eshitildi": "خمسة تن",
-  "skor": 0.8
+  "eshitildi": "خمسة",
+  "skor": 1.0
  },
  "u4_6": {
-  "h": "172eb32ecf7d",
+  "h": "cc2293fd48cf",
   "ar": "سِتَّةٌ",
   "eshitildi": "ستة",
   "skor": 1.0
  },
  "u4_7": {
-  "h": "4a5554f63073",
+  "h": "a7d7542a06b8",
   "ar": "سَبْعَةٌ",
   "eshitildi": "سبعة",
   "skor": 1.0
  },
  "u4_8": {
-  "h": "82f39f534cbe",
+  "h": "aa22d5ad2c40",
   "ar": "ثَمَانِيَةٌ",
   "eshitildi": "ثمانية",
   "skor": 1.0
  },
  "u4_9": {
-  "h": "bf1d29f4d0ef",
+  "h": "9302828c46af",
   "ar": "تِسْعَةٌ",
-  "eshitildi": "تسعة",
-  "skor": 1.0
+  "eshitildi": "تسع",
+  "skor": 0.86
  },
  "u4_10": {
-  "h": "70830da210e9",
+  "h": "7adea49548b9",
   "ar": "عَشَرَةٌ",
   "eshitildi": "عشرة",
   "skor": 1.0
  },
  "u4_kam": {
-  "h": "658d3a510e1b",
+  "h": "3021789d0b5f",
   "ar": "كَمْ؟",
-  "eshitildi": "هم?",
-  "skor": 0.5
+  "eshitildi": "كم؟",
+  "skor": 1.0
  },
  "u4_g1": {
-  "h": "a39e60ab78b9",
+  "h": "331db64fb728",
   "ar": "عِنْدِي ثَلَاثَةُ إِخْوَةٍ",
-  "eshitildi": "عندي ثلاثة إخوة",
+  "eshitildi": "عندي ثلاثة أخوة",
   "skor": 1.0
  },
  "u5_maa": {
-  "h": "a6e8e55227c7",
+  "h": "885abd07413e",
   "ar": "مَاءٌ",
-  "eshitildi": "ماءون",
+  "eshitildi": "ماء ون",
   "skor": 0.75
  },
  "u5_xubz": {
-  "h": "b6d7a0ff0521",
+  "h": "5bdebb0d2c34",
   "ar": "خُبْزٌ",
-  "eshitildi": "خوب زن",
-  "skor": 0.75
+  "eshitildi": "خبز",
+  "skor": 1.0
  },
  "u5_shaay": {
-  "h": "539a1702f4a4",
+  "h": "d7694d44c570",
   "ar": "شَايٌ",
   "eshitildi": "شا يون",
   "skor": 0.75
  },
  "u5_qahva": {
-  "h": "d4b00591d0e6",
+  "h": "cc8ee076a5af",
   "ar": "قَهْوَةٌ",
-  "eshitildi": "قهوة",
-  "skor": 1.0
+  "eshitildi": "طهوة",
+  "skor": 0.75
  },
  "u5_haliib": {
-  "h": "574f9a8d59d8",
+  "h": "98cc1ff52ab6",
   "ar": "حَلِيبٌ",
   "eshitildi": "حليب",
   "skor": 1.0
  },
  "u5_tuffaah": {
-  "h": "9e2a92b3e57f",
+  "h": "ba2f93d003f9",
   "ar": "تُفَّاحٌ",
-  "eshitildi": "وفاح",
-  "skor": 0.75
+  "eshitildi": "تفح",
+  "skor": 0.86
  },
  "u5_uriid": {
-  "h": "f3c96a985621",
+  "h": "479ad9d8f983",
   "ar": "أُرِيدُ",
-  "eshitildi": "أريد",
-  "skor": 1.0
- },
- "u5_minfadlik": {
-  "h": "e2fd67122be7",
-  "ar": "مِنْ فَضْلِكَ",
-  "eshitildi": "من فضلكة",
-  "skor": 0.92
- },
- "u5_uriidmaa": {
-  "h": "470eb353b4d4",
-  "ar": "أُرِيدُ مَاءً",
-  "eshitildi": "أريد ما أن",
+  "eshitildi": "أوريدو",
   "skor": 0.8
  },
+ "u5_minfadlik": {
+  "h": "21e99134c2ee",
+  "ar": "مِنْ فَضْلِكَ",
+  "eshitildi": "من فبلك",
+  "skor": 0.83
+ },
+ "u5_uriidmaa": {
+  "h": "c202080a5e29",
+  "ar": "أُرِيدُ مَاءً",
+  "eshitildi": "أريد ماءً",
+  "skor": 1.0
+ },
  "u5_jaai": {
-  "h": "41ffbc8d14de",
+  "h": "85a100362b3e",
   "ar": "أَنَا جَائِعٌ",
   "eshitildi": "أنا جائع",
   "skor": 1.0
  },
  "u5_atshaan": {
-  "h": "c384e15bfa72",
+  "h": "24db5942ff53",
   "ar": "أَنَا عَطْشَانُ",
-  "eshitildi": "أنا عطشانو",
-  "skor": 0.94
+  "eshitildi": "أنا عطانه",
+  "skor": 0.88
  },
  "u5_shaaymin": {
-  "h": "53d6d31db43a",
+  "h": "b7db816779c7",
   "ar": "شَايًا مِنْ فَضْلِكَ",
-  "eshitildi": "شاياً من فضلكة",
-  "skor": 0.95
+  "eshitildi": "شاياً من فضلك",
+  "skor": 1.0
  },
  "u5_laziz": {
-  "h": "b57e709914dd",
+  "h": "2cb0788a8a93",
   "ar": "الطَّعَامُ لَذِيذٌ",
-  "eshitildi": "الطعام لذيذ",
-  "skor": 1.0
+  "eshitildi": "الطعام لديذ",
+  "skor": 0.9
  },
  "u5_g1": {
-  "h": "03086df0aa3e",
+  "h": "effff15d71e4",
   "ar": "أُرِيدُ خُبْزًا وَشَايًا",
-  "eshitildi": "وريد خبزاً وشاياً",
-  "skor": 0.92
+  "eshitildi": "وريدوا خبزاً وشاياً",
+  "skor": 0.86
  },
  "u6_lavn": {
-  "h": "185754e36ee1",
+  "h": "ae2fe37d1889",
   "ar": "لَوْنٌ",
-  "eshitildi": "لون",
-  "skor": 1.0
+  "eshitildi": "لونن",
+  "skor": 0.86
  },
  "u6_ahmar": {
-  "h": "0fcf05b81475",
+  "h": "88f2f102f3a4",
   "ar": "أَحْمَرُ",
-  "eshitildi": "أحمر",
-  "skor": 1.0
+  "eshitildi": "أحمرو",
+  "skor": 0.89
  },
  "u6_azraq": {
-  "h": "3a17129d0ada",
+  "h": "4063103f68fe",
   "ar": "أَزْرَقُ",
   "eshitildi": "أزرق",
   "skor": 1.0
  },
  "u6_axdar": {
-  "h": "f6271ef447f3",
+  "h": "5206af5aa736",
   "ar": "أَخْضَرُ",
-  "eshitildi": "أخضر",
-  "skor": 1.0
+  "eshitildi": "أخوارو",
+  "skor": 0.6
  },
  "u6_asfar": {
-  "h": "f974577a203c",
+  "h": "2a5a79bf802d",
   "ar": "أَصْفَرُ",
-  "eshitildi": "أصفر",
-  "skor": 1.0
+  "eshitildi": "أسفر",
+  "skor": 0.75
  },
  "u6_abyad": {
-  "h": "818d18983528",
+  "h": "d62ff205afeb",
   "ar": "أَبْيَضُ",
-  "eshitildi": "أبيضل",
-  "skor": 0.89
+  "eshitildi": "أبيب",
+  "skor": 0.75
  },
  "u6_asvad": {
-  "h": "e36715e2bdf1",
+  "h": "a8985cd2cea1",
   "ar": "أَسْوَدُ",
-  "eshitildi": "أسودو",
-  "skor": 0.89
+  "eshitildi": "أسود",
+  "skor": 1.0
  },
  "u6_malavnuhu": {
-  "h": "a6118ecba734",
+  "h": "0091c95b75e8",
   "ar": "مَا لَوْنُهُ؟",
-  "eshitildi": "ما لونه",
+  "eshitildi": "ما لونه؟",
   "skor": 1.0
  },
  "u6_baababyad": {
-  "h": "8b44d104fb30",
+  "h": "03edafb26d28",
   "ar": "الْبَابُ أَبْيَضُ",
   "eshitildi": "الباب أبيض",
   "skor": 1.0
  },
  "u6_kitaabahmar": {
-  "h": "9ad1ddcdb4a4",
+  "h": "6fff87f0ce26",
   "ar": "الْكِتَابُ أَحْمَرُ",
   "eshitildi": "الكتاب أحمر",
   "skor": 1.0
  },
  "u6_sayyaara": {
-  "h": "f8434eb07ff1",
+  "h": "bb1f91db41e8",
   "ar": "السَّيَّارَةُ زَرْقَاءُ",
   "eshitildi": "السيارة زرقاء",
   "skor": 1.0
  },
  "u6_tuffaahaxdar": {
-  "h": "cec2ad4d8701",
+  "h": "a0cbe964f68b",
   "ar": "التُّفَّاحُ أَخْضَرُ",
-  "eshitildi": "التفاح أخضر",
-  "skor": 1.0
+  "eshitildi": "التفاح أخبر",
+  "skor": 0.9
  },
  "u7_yavm": {
-  "h": "3f9021cd0f39",
+  "h": "1dad1dd17523",
   "ar": "الْيَوْمَ",
-  "eshitildi": "اليومة",
-  "skor": 0.91
+  "eshitildi": "اليوم",
+  "skor": 1.0
  },
  "u7_gadan": {
-  "h": "3c6b157e7043",
+  "h": "ff9b98e545bd",
   "ar": "غَدًا",
   "eshitildi": "ردن",
   "skor": 0.33
  },
  "u7_amsi": {
-  "h": "9551bbb89865",
+  "h": "4447af8d7b7f",
   "ar": "أَمْسِ",
-  "eshitildi": "أمسي",
+  "eshitildi": "امسي",
   "skor": 0.86
  },
  "u7_sabaahan": {
-  "h": "20afead41809",
+  "h": "7595205cfbc4",
   "ar": "صَبَاحًا",
-  "eshitildi": "صباحا",
+  "eshitildi": "صباحاً",
   "skor": 1.0
  },
  "u7_masaaan": {
-  "h": "97e7542ba176",
+  "h": "3a266442bb54",
   "ar": "مَسَاءً",
-  "eshitildi": "مساء",
+  "eshitildi": "مساءً",
   "skor": 1.0
  },
  "u7_juma": {
-  "h": "ee54162e7843",
+  "h": "11d3615174c1",
   "ar": "يَوْمُ الْجُمُعَةِ",
-  "eshitildi": "يوم الجمعة",
-  "skor": 1.0
+  "eshitildi": "يوم الجموعة",
+  "skor": 0.95
  },
  "u7_sabt": {
-  "h": "7bade4f284dd",
+  "h": "c48c27126834",
   "ar": "يَوْمُ السَّبْتِ",
   "eshitildi": "يوم السبتي",
   "skor": 0.94
  },
  "u7_ahad": {
-  "h": "61abcd5fb936",
+  "h": "e0f460d6d4e0",
   "ar": "يَوْمُ الْأَحَدِ",
   "eshitildi": "يوم الأحد",
   "skor": 1.0
  },
  "u7_mataa": {
-  "h": "5662c6c3d46d",
+  "h": "d352d7a34787",
   "ar": "مَتَى؟",
-  "eshitildi": "متى؟",
-  "skor": 1.0
+  "eshitildi": "مطة",
+  "skor": 0.33
  },
  "u7_kamsaa": {
-  "h": "3638ea3001ce",
+  "h": "6485d5ac3b16",
   "ar": "كَمِ السَّاعَةُ؟",
-  "eshitildi": "كم الساعة؟",
-  "skor": 1.0
+  "eshitildi": "كما الساعة",
+  "skor": 0.94
  },
  "u7_saa3": {
-  "h": "c5e651669725",
+  "h": "9e01d580cfef",
   "ar": "السَّاعَةُ الثَّالِثَةُ",
   "eshitildi": "الساعة الثالثة",
   "skor": 1.0
  },
  "u7_mashgul": {
-  "h": "6b169763add9",
+  "h": "411805c6960c",
   "ar": "أَنَا مَشْغُولٌ الْيَوْمَ",
-  "eshitildi": "أنا مشغول اليومة",
-  "skor": 0.96
+  "eshitildi": "أنا مشغولون اليوم",
+  "skor": 0.93
  },
  "u8_bayt": {
-  "h": "1473d3336a23",
+  "h": "b647b43ff5ca",
   "ar": "بَيْتٌ",
   "eshitildi": "بيتن",
   "skor": 0.86
  },
  "u8_gurfa": {
-  "h": "23b5c191c605",
+  "h": "1f6ef3db7f75",
   "ar": "غُرْفَةٌ",
-  "eshitildi": "غرفة",
-  "skor": 1.0
+  "eshitildi": "غورفة",
+  "skor": 0.89
  },
  "u8_matbax": {
-  "h": "d0037fb5122f",
+  "h": "689aa597773a",
   "ar": "مَطْبَخٌ",
-  "eshitildi": "مطبخون",
-  "skor": 0.8
+  "eshitildi": "مطبخن",
+  "skor": 0.89
  },
  "u8_sariir": {
-  "h": "f440727364aa",
+  "h": "569bd24205f9",
   "ar": "سَرِيرٌ",
-  "eshitildi": "سرير",
-  "skor": 1.0
+  "eshitildi": "سريرو",
+  "skor": 0.89
  },
  "u8_taavila": {
-  "h": "5b9e8c336de7",
+  "h": "8abaab3dd6bf",
   "ar": "طَاوِلَةٌ",
-  "eshitildi": "باولة",
-  "skor": 0.8
+  "eshitildi": "با ويلة",
+  "skor": 0.73
  },
  "u8_naafiza": {
-  "h": "599c9fa254f9",
+  "h": "e5d46c8815c1",
   "ar": "نَافِذَةٌ",
-  "eshitildi": "نفيدة",
-  "skor": 0.6
+  "eshitildi": "نافذة",
+  "skor": 1.0
  },
  "u8_ayna": {
-  "h": "0147b62a5b80",
+  "h": "bb905cc4a73d",
   "ar": "أَيْنَ؟",
   "eshitildi": "أينه؟",
   "skor": 0.86
  },
  "u8_fii": {
-  "h": "08edbea7dead",
+  "h": "ca7d6b392bb7",
   "ar": "فِي",
-  "eshitildi": "بي",
-  "skor": 0.5
+  "eshitildi": "في",
+  "skor": 1.0
  },
  "u8_alaa": {
-  "h": "b0eae8dda476",
+  "h": "5d073b3134e7",
   "ar": "عَلَى",
   "eshitildi": "على",
   "skor": 1.0
  },
  "u8_aynalkitaab": {
-  "h": "9a5a8646f58a",
+  "h": "37f61babf617",
   "ar": "أَيْنَ الْكِتَابُ؟",
   "eshitildi": "أين الكتاب؟",
   "skor": 1.0
  },
  "u8_alattaavila": {
-  "h": "152236396eae",
+  "h": "7419a6d53ca5",
   "ar": "الْكِتَابُ عَلَى الطَّاوِلَةِ",
   "eshitildi": "الكتاب على الطاولة",
   "skor": 1.0
  },
  "u8_ummiifil": {
-  "h": "7f6db3eab7a6",
+  "h": "4d4b8a69363b",
   "ar": "أُمِّي فِي الْمَطْبَخِ",
-  "eshitildi": "أمي في المطبخي",
-  "skor": 0.96
+  "eshitildi": "أمي في المطبخ",
+  "skor": 1.0
  },
  "u8_baytii": {
-  "h": "45660bca62de",
+  "h": "e36d5207d617",
   "ar": "هَذَا بَيْتِي",
   "eshitildi": "هذا بيتي",
   "skor": 1.0
  },
  "u9_suuq": {
-  "h": "fa1227dbfa56",
+  "h": "3cf3a3316ad4",
   "ar": "سُوقٌ",
-  "eshitildi": "سوقن",
-  "skor": 0.86
+  "eshitildi": "سوك",
+  "skor": 0.67
  },
  "u9_nuquud": {
-  "h": "90243522a3fa",
+  "h": "3395e0725601",
   "ar": "نُقُودٌ",
   "eshitildi": "نقود",
   "skor": 1.0
  },
  "u9_gaalin": {
-  "h": "dd09fb425241",
+  "h": "4a08be147499",
   "ar": "غَالٍ",
   "eshitildi": "غالن",
   "skor": 0.86
  },
  "u9_raxiis": {
-  "h": "99c233a702eb",
+  "h": "18b74002d2da",
   "ar": "رَخِيصٌ",
-  "eshitildi": "رخيصن",
-  "skor": 0.89
+  "eshitildi": "رخيس",
+  "skor": 0.75
  },
  "u9_jiddan": {
-  "h": "50614ba36e52",
+  "h": "777f183ae955",
   "ar": "جِدًّا",
-  "eshitildi": "جدًا",
-  "skor": 1.0
+  "eshitildi": "جد",
+  "skor": 0.8
  },
  "u9_bikam": {
-  "h": "34a8e533b050",
+  "h": "010a7a17e3bd",
   "ar": "بِكَمْ هَذَا؟",
   "eshitildi": "بكم هذا",
   "skor": 1.0
  },
  "u9_gaalinjiddan": {
-  "h": "cadc8f341aea",
+  "h": "d04a76ae3ce3",
   "ar": "هَذَا غَالٍ جِدًّا",
   "eshitildi": "هذا غال جدا",
   "skor": 1.0
  },
  "u9_halindaka": {
-  "h": "1d55b2d68272",
+  "h": "74a22aa4c472",
   "ar": "هَلْ عِنْدَكَ حَلِيبٌ؟",
   "eshitildi": "هل عندك حليب؟",
   "skor": 1.0
  },
  "u9_laysa": {
-  "h": "eaa2c0c89a00",
+  "h": "9fb75fb8a901",
   "ar": "لَا، لَيْسَ عِنْدِي",
   "eshitildi": "لا ليس عندي",
   "skor": 1.0
  },
  "u9_ashtarii": {
-  "h": "7f327e6c0ba5",
+  "h": "efeecf542496",
   "ar": "أُرِيدُ أَنْ أَشْتَرِيَ خُبْزًا",
-  "eshitildi": "وريد أن أشتري خبزا",
-  "skor": 0.93
- },
- "u10_tariiq": {
-  "h": "1fcecca676fd",
-  "ar": "طَرِيقٌ",
-  "eshitildi": "طريق",
+  "eshitildi": "أريد أن أشتري خبزا",
   "skor": 1.0
  },
+ "u10_tariiq": {
+  "h": "9944ac2a193e",
+  "ar": "طَرِيقٌ",
+  "eshitildi": "طريقن",
+  "skor": 0.89
+ },
  "u10_madrasa": {
-  "h": "b183b0d80dba",
+  "h": "32145ec74d00",
   "ar": "مَدْرَسَةٌ",
   "eshitildi": "مدرسة",
   "skor": 1.0
  },
  "u10_masjid": {
-  "h": "e8ed4067385d",
+  "h": "58a0a6c9f96f",
   "ar": "مَسْجِدٌ",
   "eshitildi": "مسجد",
   "skor": 1.0
  },
  "u10_mustashfaa": {
-  "h": "f012801293e2",
+  "h": "c962ab7127f8",
   "ar": "مُسْتَشْفًى",
   "eshitildi": "مستشفى",
   "skor": 1.0
  },
  "u10_yamiin": {
-  "h": "9dae742b1c79",
+  "h": "86d376179d7e",
   "ar": "يَمِينٌ",
-  "eshitildi": "يمين",
-  "skor": 1.0
- },
- "u10_yasaar": {
-  "h": "bcc02024a249",
-  "ar": "يَسَارٌ",
-  "eshitildi": "يسار",
-  "skor": 1.0
- },
- "u10_qariib": {
-  "h": "dda3633c0be4",
-  "ar": "قَرِيبٌ",
-  "eshitildi": "قريباً",
+  "eshitildi": "يمينو",
   "skor": 0.89
  },
+ "u10_yasaar": {
+  "h": "dcda0e68ad80",
+  "ar": "يَسَارٌ",
+  "eshitildi": "yes sir",
+  "skor": 0.0
+ },
+ "u10_qariib": {
+  "h": "0bf27fc577ee",
+  "ar": "قَرِيبٌ",
+  "eshitildi": "قريب",
+  "skor": 1.0
+ },
  "u10_baiid": {
-  "h": "ce2643254211",
+  "h": "1bbbe4ba62d2",
   "ar": "بَعِيدٌ",
   "eshitildi": "بعيد",
   "skor": 1.0
  },
  "u10_aynalmasjid": {
-  "h": "b3f796ce5752",
+  "h": "81e0e155a7ce",
   "ar": "أَيْنَ الْمَسْجِدُ؟",
   "eshitildi": "أين المسجد؟",
   "skor": 1.0
  },
  "u10_masjidqariib": {
-  "h": "04955a100514",
+  "h": "2f131f0d713b",
   "ar": "الْمَسْجِدُ قَرِيبٌ",
   "eshitildi": "المسجد قريب",
   "skor": 1.0
  },
  "u10_izhab": {
-  "h": "3093324dcd66",
+  "h": "55bca754c5b8",
   "ar": "اذْهَبْ يَمِينًا",
-  "eshitildi": "اذها بيمينان",
-  "skor": 0.9
+  "eshitildi": "إذهب يميناً",
+  "skor": 1.0
  },
  "u10_zaahib": {
-  "h": "7331222609a3",
+  "h": "25e75790f6cf",
   "ar": "أَنَا ذَاهِبٌ إِلَى الْمَدْرَسَةِ",
   "eshitildi": "أنا ذاهب إلى المدرسة",
   "skor": 1.0
