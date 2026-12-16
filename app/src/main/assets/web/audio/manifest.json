@@ -3250,5 +3250,269 @@
   "ar": "الصِّحَّةُ تَاجٌ عَلَى رُؤُوسِ الْأَصِحَّاءِ. لِكَيْ نَبْقَى أَصِحَّاءَ يَجِبُ أَنْ نَأْكُلَ طَعَامًا مُفِيدًا، وَنَشْرَبَ الْمَاءَ، وَنَنَامَ مُبَكِّرًا، وَنَمْشِيَ كُلَّ يَوْمٍ. وَإِذَا مَرِضْنَا ذَهَبْنَا إِلَى الطَّبِيبِ.",
   "eshitildi": "الصحة تاج على رؤوس الأصحاء لكي نبقى أصحاء يجب أن نأكل فعام مفيدا ونشرب الماء وننام مبكرا ونمشي كل يوم وإذا مرضنا ذهبنا إلى الطبيب",
   "skor": 0.99
+ },
+ "h_alif": {
+  "h": "751f12909418",
+  "ar": "ا",
+  "eshitildi": "ألف",
+  "skor": 1.0
+ },
+ "h_ba": {
+  "h": "6a97ed190f88",
+  "ar": "ب",
+  "eshitildi": "بأ",
+  "skor": 0.8
+ },
+ "h_ta": {
+  "h": "48b8b4bfba02",
+  "ar": "ت",
+  "eshitildi": "تأ",
+  "skor": 0.8
+ },
+ "h_tha": {
+  "h": "4fbe0ec777e3",
+  "ar": "ث",
+  "eshitildi": "سأ",
+  "skor": 0.4
+ },
+ "h_jim": {
+  "h": "cfd34f12b992",
+  "ar": "ج",
+  "eshitildi": "جيم",
+  "skor": 1.0
+ },
+ "h_ha": {
+  "h": "ae63c56c3a84",
+  "ar": "ح",
+  "eshitildi": "حق",
+  "skor": 0.4
+ },
+ "h_xa": {
+  "h": "0f48b7bd8b9b",
+  "ar": "خ",
+  "eshitildi": "خأ",
+  "skor": 0.8
+ },
+ "h_dal": {
+  "h": "a31a75e2cd04",
+  "ar": "د",
+  "eshitildi": "دل",
+  "skor": 0.8
+ },
+ "h_zal": {
+  "h": "8c6a754d1e81",
+  "ar": "ذ",
+  "eshitildi": "ذل",
+  "skor": 0.8
+ },
+ "h_ra": {
+  "h": "53a17521cf38",
+  "ar": "ر",
+  "eshitildi": "رأ",
+  "skor": 0.8
+ },
+ "h_zay": {
+  "h": "721e7db4b4af",
+  "ar": "ز",
+  "eshitildi": "زاي",
+  "skor": 1.0
+ },
+ "h_sin": {
+  "h": "f8fd2bd09bb5",
+  "ar": "س",
+  "eshitildi": "سين",
+  "skor": 1.0
+ },
+ "h_shin": {
+  "h": "4a923f6dddff",
+  "ar": "ش",
+  "eshitildi": "شين",
+  "skor": 1.0
+ },
+ "h_sod": {
+  "h": "5531f8998244",
+  "ar": "ص",
+  "eshitildi": "صد",
+  "skor": 0.8
+ },
+ "h_zod": {
+  "h": "60f71e9d763a",
+  "ar": "ض",
+  "eshitildi": "ود",
+  "skor": 0.4
+ },
+ "h_to": {
+  "h": "82e46b2b9cc4",
+  "ar": "ط",
+  "eshitildi": "بأ",
+  "skor": 0.4
+ },
+ "h_zo": {
+  "h": "06525cc65401",
+  "ar": "ظ",
+  "eshitildi": "وع",
+  "skor": 0.0
+ },
+ "h_ayn": {
+  "h": "76f5837dcc9e",
+  "ar": "ع",
+  "eshitildi": "عين",
+  "skor": 1.0
+ },
+ "h_gayn": {
+  "h": "14eaf99d8d95",
+  "ar": "غ",
+  "eshitildi": "رين",
+  "skor": 0.67
+ },
+ "h_fa": {
+  "h": "aa22d95c2562",
+  "ar": "ف",
+  "eshitildi": "فأ",
+  "skor": 0.8
+ },
+ "h_qof": {
+  "h": "2971f18e8197",
+  "ar": "ق",
+  "eshitildi": "باف",
+  "skor": 0.67
+ },
+ "h_kof": {
+  "h": "7c8a56169441",
+  "ar": "ك",
+  "eshitildi": "كاف",
+  "skor": 1.0
+ },
+ "h_lam": {
+  "h": "71dc67587347",
+  "ar": "ل",
+  "eshitildi": "لَم",
+  "skor": 0.8
+ },
+ "h_mim": {
+  "h": "60a36aa8813a",
+  "ar": "م",
+  "eshitildi": "ميم",
+  "skor": 1.0
+ },
+ "h_nun": {
+  "h": "b39eaf06f332",
+  "ar": "ن",
+  "eshitildi": "نون",
+  "skor": 1.0
+ },
+ "h_hha": {
+  "h": "b78bb2ff11bb",
+  "ar": "ه",
+  "eshitildi": "ها",
+  "skor": 0.8
+ },
+ "h_vav": {
+  "h": "7c3cbe8e3593",
+  "ar": "و",
+  "eshitildi": "ووه",
+  "skor": 0.67
+ },
+ "h_ya": {
+  "h": "adec7cc9d3f8",
+  "ar": "ي",
+  "eshitildi": "يأ",
+  "skor": 0.8
+ },
+ "h_ba_a": {
+  "h": "dd602b774b1c",
+  "ar": "بَ",
+  "eshitildi": "ب ب ب",
+  "skor": 1.0
+ },
+ "h_ba_i": {
+  "h": "70437278c402",
+  "ar": "بِ",
+  "eshitildi": "ده ده ده",
+  "skor": 0.0
+ },
+ "h_ba_u": {
+  "h": "977be5a75f4c",
+  "ar": "بُ",
+  "eshitildi": "بأ بأ بأ",
+  "skor": 0.67
+ },
+ "h_ma_a": {
+  "h": "547d824f6c01",
+  "ar": "مَ",
+  "eshitildi": "مه, مه, مه",
+  "skor": 0.67
+ },
+ "h_ma_i": {
+  "h": "fc94e26570ce",
+  "ar": "مِ",
+  "eshitildi": "مي مي مي",
+  "skor": 0.67
+ },
+ "h_ma_u": {
+  "h": "d8c05e7b2d38",
+  "ar": "مُ",
+  "eshitildi": "مأ مأ مأ",
+  "skor": 0.67
+ },
+ "h_ka_a": {
+  "h": "eb69cc638d9e",
+  "ar": "كَ",
+  "eshitildi": "ك .. ك .. ك ..",
+  "skor": 1.0
+ },
+ "h_ka_i": {
+  "h": "02369e9aaabb",
+  "ar": "كِ",
+  "eshitildi": "كيكيكي",
+  "skor": 0.67
+ },
+ "h_ka_u": {
+  "h": "ef521b595a31",
+  "ar": "كُ",
+  "eshitildi": "ك",
+  "skor": 0.5
+ },
+ "h_bab": {
+  "h": "4e0954937a17",
+  "ar": "بَابٌ",
+  "eshitildi": "بب",
+  "skor": 0.8
+ },
+ "h_qalam": {
+  "h": "7dffa4c6aeba",
+  "ar": "قَلَمٌ",
+  "eshitildi": "قلمون",
+  "skor": 0.75
+ },
+ "h_bint": {
+  "h": "cafe35f275d2",
+  "ar": "بِنْتٌ",
+  "eshitildi": "بنتن",
+  "skor": 0.86
+ },
+ "h_umm": {
+  "h": "c50d2ff2bfb7",
+  "ar": "أُمٌّ",
+  "eshitildi": "أمون",
+  "skor": 0.67
+ },
+ "h_shams": {
+  "h": "e2e2de1e5698",
+  "ar": "شَمْسٌ",
+  "eshitildi": "شمسون",
+  "skor": 0.75
+ },
+ "h_ward": {
+  "h": "6b9c694ad949",
+  "ar": "وَرْدٌ",
+  "eshitildi": "وردو",
+  "skor": 0.86
+ },
+ "h_kitab": {
+  "h": "3f1ec82da5d2",
+  "ar": "كِتَابٌ",
+  "eshitildi": "كتابون",
+  "skor": 0.8
  }
 }
