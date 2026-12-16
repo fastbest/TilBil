@@ -101,3 +101,6 @@ TilBil uchun qilingan qaydlar. Kitobdagi gaplar koʻchirilmaydi; TilBil dialogla
   → munozara savollari (fikr bildir, tajribangni aytib ber) → qisqa yozma topshiriq → yakuniy lugʻat roʻyxati.
 - Yangi elementlar: fikr va munozara, yozish, matn tushunish; mavzular tarixiy, diniy, ijtimoiy.
 - TilBil uchun: 4-darajada «fikr tanla va asosla», matnni oʻqib savolga javob, qisqa yozma javob (AI tekshiradi).
+- 12–15-darslar (ijtimoiy tarmoq odobi, texnologiya, hayotdan zavq va boshqalar): dialog oʻrnida
+  monolog/maktub shaklidagi oʻqish matni → savollar → toʻgʻri/notoʻgʻri → lugʻat → «gap / uslub / misol»
+  qolip mashqi (idha, kam, inna/in, ahyanan kabi uslublar). Daraja oxirida dialogdan matnga oʻtiladi.
