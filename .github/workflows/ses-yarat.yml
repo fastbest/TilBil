@@ -16,7 +16,7 @@ concurrency:
 jobs:
   ses:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,6 +33,7 @@ jobs:
           ELEVEN_OVOZ: "5vgOKWGgEq9TRKRaWSH0"
           ELEVEN_OVOZ_AYOL: "JpgAFkHByDkdB64SHJSU"
           ELEVEN_MODEL: "eleven_v3"
+          ELEVEN_BUTJET: "21000"
         run: python tools/ses_eleven.py
       - name: Omborga saqlash
         if: always()

@@ -26,6 +26,8 @@ SUHBAT = os.path.join(ROOT, "app", "src", "main", "assets", "web", "suhbat.js")
 OUT = os.path.join(ROOT, "app", "src", "main", "assets", "web", "audio")
 MANIFEST = os.path.join(OUT, "manifest.json")
 ISHLOV = "2"  # kesish sozlamasi oʻzgarsa oshiriladi (hammasi qayta yaratiladi)
+BUTJET = int(os.environ.get("ELEVEN_BUTJET", "0") or 0)  # bir ishga belgi chegarasi (0 = cheksiz)
+SARFLANDI = [0]
 HARAKAT = re.compile("[ً-ْٰـ]")
 
 
@@ -36,6 +38,9 @@ def norm(s):
 
 
 def tts(matn, ovoz=OVOZ):
+    if BUTJET and SARFLANDI[0] + len(matn) > BUTJET:
+        raise SystemExit("Byudjet tugadi: %d belgi sarflandi" % SARFLANDI[0])
+    SARFLANDI[0] += len(matn)
     body = {"text": matn, "model_id": MODEL}
     if MODEL != "eleven_v3":
         body["voice_settings"] = {"stability": 0.6, "similarity_boost": 0.8}
@@ -80,7 +85,9 @@ def main():
         if man.get(it["id"], {}).get("h") == h and os.path.exists(mp3):
             continue
         eng = None
-        for urinish in range(3):
+        suhbat = it["id"].startswith("s") and "_" in it["id"] and it["id"][1].isdigit()
+        chegara, urinishlar = (0.75, 2) if suhbat else (0.85, 3)
+        for urinish in range(urinishlar):
             raw_mp3 = tts(it["ar"], ovoz)
             tmp = os.path.join(OUT, "_tmp%d.mp3" % urinish)
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "-",
@@ -94,7 +101,7 @@ def main():
             print("%-14s %.2f | %s | %s" % (it["id"], skor, it["ar"], eshitildi), flush=True)
             if eng is None or skor > eng[0]:
                 eng = (skor, tmp, eshitildi)
-            if skor >= 0.85:
+            if skor >= chegara:
                 break
         os.replace(eng[1], mp3)
         for f in os.listdir(OUT):
@@ -104,6 +111,7 @@ def main():
         json.dump(man, open(MANIFEST, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         yangi += 1
     past = [k for k, v in man.items() if v.get("skor", 1) < 0.85]
+    print("Sarflangan belgi:", SARFLANDI[0])
     print("NATIJA: %d/%d tayyor, %d yangi. Past skor: %s" % (len(man), len(items), yangi, past), flush=True)
 
 
