@@ -92,3 +92,12 @@ TilBil uchun qilingan qaydlar. Kitobdagi gaplar koʻchirilmaydi; TilBil dialogla
 - 2-daraja: ovqat, shakl, uy-joy, xobbi, hayvon, ob-havo, qiyoslash, taajjub, safar/ziyorat.
 - 3-daraja: transport (bekat, poyezd, samolyot), mehmonxona, savdo, zavod, shikoyat, uchrashuv.
 - 4-daraja: munozara mavzulari (taʼlim, sogʻliq, ekologiya, texnologiya, ijtimoiy tarmoq odobi).
+
+## 4-jild — PDF boʻyicha batafsil
+- Har dars: tinglab-takrorlash dialogi (asosan 2 kishi, 8–15 qator: ota-oʻgʻil, ustoz-talaba, doʻstlar)
+  → dialog boʻyicha savollar → lugʻat ishi (maʼno moslash, boʻsh joy, soʻz bilan gap tuzish)
+  → grammatik qolip (namuna gap + jadval, keyin boshqa gapni oʻzgartirish; bogʻlovchi va yuklamalar,
+  son-sanoq moslashuvi) → uzunroq rasmiy oʻqish matni + savollar + toʻgʻri/notoʻgʻri
+  → munozara savollari (fikr bildir, tajribangni aytib ber) → qisqa yozma topshiriq → yakuniy lugʻat roʻyxati.
+- Yangi elementlar: fikr va munozara, yozish, matn tushunish; mavzular tarixiy, diniy, ijtimoiy.
+- TilBil uchun: 4-darajada «fikr tanla va asosla», matnni oʻqib savolga javob, qisqa yozma javob (AI tekshiradi).
