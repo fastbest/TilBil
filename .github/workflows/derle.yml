@@ -1,6 +1,7 @@
 name: APK Derle
 on:
   push:
+    branches: [main]
     paths-ignore:
       - tools/ses_deneme.py
       - .github/workflows/ses-deneme.yml
@@ -10,6 +11,8 @@ on:
       - .github/workflows/eleven-deneme.yml
       - tools/gemini_deneme.py
       - .github/workflows/gemini-deneme.yml
+      - tools/ses_gemini.py
+      - .github/workflows/ses-yarat.yml
   workflow_dispatch:
 permissions:
   contents: write
@@ -18,23 +21,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      # --- Arabcha ovozlar (bir marta yaratiladi, keyin keshdan olinadi) ---
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-      - name: Ovoz keshi
-        uses: actions/cache@v4
-        with:
-          path: ses-kesh
-          key: ses-${{ hashFiles('app/src/main/assets/web/data.js', 'tools/ses_yarat.py') }}
-          restore-keys: ses-
-      - name: Arabcha ovozlarni yaratish
-        continue-on-error: true
-        run: |
-          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
-          pip install -q piper-tts==1.2.0
-          python tools/ses_yarat.py
 
       # --- APK ---
       - uses: actions/setup-java@v4

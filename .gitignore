@@ -1,5 +1,4 @@
 build/
 .gradle/
 ses-kesh/
-app/src/main/assets/web/audio/
 local.properties
