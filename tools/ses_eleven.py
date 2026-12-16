@@ -80,15 +80,18 @@ def main():
     yangi = 0
     for it in items:
         ovoz = OVOZ_AYOL if it.get("jins") == "a" else OVOZ
-        h = hashlib.sha1((MODEL + ovoz + ISHLOV + it["ar"]).encode("utf-8")).hexdigest()[:12]
+        matn = it.get("ses", it["ar"])
+        h = hashlib.sha1((MODEL + ovoz + ISHLOV + matn).encode("utf-8")).hexdigest()[:12]
         mp3 = os.path.join(OUT, it["id"] + ".mp3")
         if man.get(it["id"], {}).get("h") == h and os.path.exists(mp3):
             continue
         eng = None
         suhbat = it["id"].startswith("s") and "_" in it["id"] and it["id"][1].isdigit()
         chegara, urinishlar = (0.75, 2) if suhbat else (0.85, 3)
+        if it.get("tekshirma"):
+            chegara, urinishlar = 0, 1
         for urinish in range(urinishlar):
-            raw_mp3 = tts(it["ar"], ovoz)
+            raw_mp3 = tts(matn, ovoz)
             tmp = os.path.join(OUT, "_tmp%d.mp3" % urinish)
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "-",
                             "-af", "silenceremove=start_periods=1:start_threshold=-60dB:start_silence=0.05,areverse,"
@@ -97,7 +100,7 @@ def main():
                             "-ac", "1", "-ar", "44100", "-b:a", "64k", tmp], input=raw_mp3, check=True)
             segs, _ = whisper.transcribe(tmp, language="ar", beam_size=5)
             eshitildi = " ".join(s.text.strip() for s in segs)
-            skor = difflib.SequenceMatcher(None, norm(it["ar"]), norm(eshitildi)).ratio()
+            skor = difflib.SequenceMatcher(None, norm(matn), norm(eshitildi)).ratio()
             print("%-14s %.2f | %s | %s" % (it["id"], skor, it["ar"], eshitildi), flush=True)
             if eng is None or skor > eng[0]:
                 eng = (skor, tmp, eshitildi)

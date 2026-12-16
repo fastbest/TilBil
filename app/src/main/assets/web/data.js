@@ -2,6 +2,364 @@ window.TILBIL_DATA = {
  "til": "ar",
  "items": [
   {
+   "id": "h_alif",
+   "ar": "ا",
+   "ses": "أَلِفْ",
+   "oq": "alif",
+   "uz": "Alif (a)",
+   "tekshirma": true,
+   "izoh": "Choʻziq «a» tovushi va hamza uchun tayanch."
+  },
+  {
+   "id": "h_ba",
+   "ar": "ب",
+   "ses": "بَاءْ",
+   "oq": "bā",
+   "uz": "Bā (b)",
+   "tekshirma": true
+  },
+  {
+   "id": "h_ta",
+   "ar": "ت",
+   "ses": "تَاءْ",
+   "oq": "tā",
+   "uz": "Tā (t)",
+   "tekshirma": true
+  },
+  {
+   "id": "h_tha",
+   "ar": "ث",
+   "ses": "ثَاءْ",
+   "oq": "sā",
+   "uz": "Sā (s̱)",
+   "tekshirma": true,
+   "izoh": "Inglizcha «think» soʻzidagi «th» kabi: til uchi tishlar orasida."
+  },
+  {
+   "id": "h_jim",
+   "ar": "ج",
+   "ses": "جِيمْ",
+   "oq": "jīm",
+   "uz": "Jīm (j)",
+   "tekshirma": true
+  },
+  {
+   "id": "h_ha",
+   "ar": "ح",
+   "ses": "حَاءْ",
+   "oq": "ḥā",
+   "uz": "Ḥā (ḥ)",
+   "tekshirma": true,
+   "izoh": "Boʻgʻizdan chiqadigan kuchli, xirildoqsiz «h»."
+  },
+  {
+   "id": "h_xa",
+   "ar": "خ",
+   "ses": "خَاءْ",
+   "oq": "xā",
+   "uz": "Xā (x)",
+   "tekshirma": true,
+   "izoh": "Oʻzbekcha «x» kabi."
+  },
+  {
+   "id": "h_dal",
+   "ar": "د",
+   "ses": "دَالْ",
+   "oq": "dāl",
+   "uz": "Dāl (d)",
+   "tekshirma": true
+  },
+  {
+   "id": "h_zal",
+   "ar": "ذ",
+   "ses": "ذَالْ",
+   "oq": "ẕāl",
+   "uz": "Ẕāl (ẕ)",
+   "tekshirma": true,
+   "izoh": "Inglizcha «this» soʻzidagi «th» kabi."
+  },
+  {
+   "id": "h_ra",
+   "ar": "ر",
+   "ses": "رَاءْ",
+   "oq": "rā",
+   "uz": "Rā (r)",
+   "tekshirma": true
+  },
+  {
+   "id": "h_zay",
+   "ar": "ز",
+   "ses": "زَايْ",
+   "oq": "zāy",
+   "uz": "Zāy (z)",
+   "tekshirma": true
+  },
+  {
+   "id": "h_sin",
+   "ar": "س",
+   "ses": "سِينْ",
+   "oq": "sīn",
+   "uz": "Sīn (s)",
+   "tekshirma": true
+  },
+  {
+   "id": "h_shin",
+   "ar": "ش",
+   "ses": "شِينْ",
+   "oq": "shīn",
+   "uz": "Shīn (sh)",
+   "tekshirma": true
+  },
+  {
+   "id": "h_sod",
+   "ar": "ص",
+   "ses": "صَادْ",
+   "oq": "ṣād",
+   "uz": "Ṣād (qalin s)",
+   "tekshirma": true,
+   "izoh": "Qalin, ogʻiz toʻla aytiladigan «s»."
+  },
+  {
+   "id": "h_zod",
+   "ar": "ض",
+   "ses": "ضَادْ",
+   "oq": "ḍād",
+   "uz": "Ḍād (qalin d)",
+   "tekshirma": true,
+   "izoh": "Qalin «d». Arab tiliga xos harf."
+  },
+  {
+   "id": "h_to",
+   "ar": "ط",
+   "ses": "طَاءْ",
+   "oq": "ṭā",
+   "uz": "Ṭā (qalin t)",
+   "tekshirma": true,
+   "izoh": "Qalin «t»."
+  },
+  {
+   "id": "h_zo",
+   "ar": "ظ",
+   "ses": "ظَاءْ",
+   "oq": "ẓā",
+   "uz": "Ẓā (qalin z)",
+   "tekshirma": true,
+   "izoh": "Qalin «ẕ»."
+  },
+  {
+   "id": "h_ayn",
+   "ar": "ع",
+   "ses": "عَيْنْ",
+   "oq": "ʼayn",
+   "uz": "ʼAyn (ʼ)",
+   "tekshirma": true,
+   "izoh": "Boʻgʻizni siqib chiqariladigan tovush. Oʻzbek tilida yoʻq."
+  },
+  {
+   "id": "h_gayn",
+   "ar": "غ",
+   "ses": "غَيْنْ",
+   "oq": "gʻayn",
+   "uz": "Gʻayn (gʻ)",
+   "tekshirma": true,
+   "izoh": "Oʻzbekcha «gʻ» kabi."
+  },
+  {
+   "id": "h_fa",
+   "ar": "ف",
+   "ses": "فَاءْ",
+   "oq": "fā",
+   "uz": "Fā (f)",
+   "tekshirma": true
+  },
+  {
+   "id": "h_qof",
+   "ar": "ق",
+   "ses": "قَافْ",
+   "oq": "qāf",
+   "uz": "Qāf (q)",
+   "tekshirma": true,
+   "izoh": "Til orqasidan aytiladigan chuqur «q». «g» emas!"
+  },
+  {
+   "id": "h_kof",
+   "ar": "ك",
+   "ses": "كَافْ",
+   "oq": "kāf",
+   "uz": "Kāf (k)",
+   "tekshirma": true
+  },
+  {
+   "id": "h_lam",
+   "ar": "ل",
+   "ses": "لَامْ",
+   "oq": "lām",
+   "uz": "Lām (l)",
+   "tekshirma": true
+  },
+  {
+   "id": "h_mim",
+   "ar": "م",
+   "ses": "مِيمْ",
+   "oq": "mīm",
+   "uz": "Mīm (m)",
+   "tekshirma": true
+  },
+  {
+   "id": "h_nun",
+   "ar": "ن",
+   "ses": "نُونْ",
+   "oq": "nūn",
+   "uz": "Nūn (n)",
+   "tekshirma": true
+  },
+  {
+   "id": "h_hha",
+   "ar": "ه",
+   "ses": "هَاءْ",
+   "oq": "hā",
+   "uz": "Hā (h)",
+   "tekshirma": true,
+   "izoh": "Yengil «h», nafas bilan."
+  },
+  {
+   "id": "h_vav",
+   "ar": "و",
+   "ses": "وَاوْ",
+   "oq": "vāv",
+   "uz": "Vāv (v / ū)",
+   "tekshirma": true,
+   "izoh": "Undosh «v» yoki choʻziq «ū»."
+  },
+  {
+   "id": "h_ya",
+   "ar": "ي",
+   "ses": "يَاءْ",
+   "oq": "yā",
+   "uz": "Yā (y / ī)",
+   "tekshirma": true,
+   "izoh": "Undosh «y» yoki choʻziq «ī»."
+  },
+  {
+   "id": "h_ba_a",
+   "ar": "بَ",
+   "oq": "ba",
+   "uz": "ba (fatha — «a»)",
+   "tekshirma": true,
+   "izoh": "Harf ustidagi qiya chiziq — fatha, «a» deb oʻqiladi."
+  },
+  {
+   "id": "h_ba_i",
+   "ar": "بِ",
+   "oq": "bi",
+   "uz": "bi (kasra — «i»)",
+   "tekshirma": true,
+   "izoh": "Harf ostidagi chiziq — kasra, «i» deb oʻqiladi."
+  },
+  {
+   "id": "h_ba_u",
+   "ar": "بُ",
+   "oq": "bu",
+   "uz": "bu (zamma — «u»)",
+   "tekshirma": true,
+   "izoh": "Harf ustidagi kichik vav — zamma, «u» deb oʻqiladi."
+  },
+  {
+   "id": "h_ma_a",
+   "ar": "مَ",
+   "oq": "ma",
+   "uz": "ma",
+   "tekshirma": true
+  },
+  {
+   "id": "h_ma_i",
+   "ar": "مِ",
+   "oq": "mi",
+   "uz": "mi",
+   "tekshirma": true
+  },
+  {
+   "id": "h_ma_u",
+   "ar": "مُ",
+   "oq": "mu",
+   "uz": "mu",
+   "tekshirma": true
+  },
+  {
+   "id": "h_ka_a",
+   "ar": "كَ",
+   "oq": "ka",
+   "uz": "ka",
+   "tekshirma": true
+  },
+  {
+   "id": "h_ka_i",
+   "ar": "كِ",
+   "oq": "ki",
+   "uz": "ki",
+   "tekshirma": true
+  },
+  {
+   "id": "h_ka_u",
+   "ar": "كُ",
+   "oq": "ku",
+   "uz": "ku",
+   "tekshirma": true
+  },
+  {
+   "id": "h_bab",
+   "ar": "بَابٌ",
+   "oq": "baabun",
+   "uz": "eshik",
+   "tekshirma": true,
+   "izoh": "Oxiridagi ikki chiziq — tanvin, «-un» deb oʻqiladi."
+  },
+  {
+   "id": "h_qalam",
+   "ar": "قَلَمٌ",
+   "oq": "qalamun",
+   "uz": "qalam",
+   "tekshirma": true
+  },
+  {
+   "id": "h_bint",
+   "ar": "بِنْتٌ",
+   "oq": "bintun",
+   "uz": "qiz",
+   "tekshirma": true,
+   "izoh": "Harf ustidagi kichik doira — sukun: unli yoʻq."
+  },
+  {
+   "id": "h_umm",
+   "ar": "أُمٌّ",
+   "oq": "ummun",
+   "uz": "ona",
+   "tekshirma": true,
+   "izoh": "Harf ustidagi «w» belgisi — shadda: harf ikki marta aytiladi."
+  },
+  {
+   "id": "h_shams",
+   "ar": "شَمْسٌ",
+   "oq": "shamsun",
+   "uz": "quyosh",
+   "tekshirma": true
+  },
+  {
+   "id": "h_ward",
+   "ar": "وَرْدٌ",
+   "oq": "vardun",
+   "uz": "gul",
+   "tekshirma": true
+  },
+  {
+   "id": "h_kitab",
+   "ar": "كِتَابٌ",
+   "oq": "kitaabun",
+   "uz": "kitob",
+   "tekshirma": true,
+   "izoh": "Choʻziq «aa» alif bilan yoziladi."
+  },
+  {
    "id": "u1_salom",
    "ar": "السَّلَامُ عَلَيْكُمْ",
    "oq": "as-salaamu ʼalaykum",
@@ -782,6 +1140,122 @@ window.TILBIL_DATA = {
  ],
  "units": [
   {
+   "id": "h1",
+   "nom": "Alifbo 1",
+   "tavsif": "ا ب ت ث ج ح خ",
+   "rang": "#58CC02",
+   "ikon": "ا",
+   "cefr": "Pre-A1",
+   "darslar": [
+    [
+     "h_alif",
+     "h_ba",
+     "h_ta",
+     "h_tha"
+    ],
+    [
+     "h_jim",
+     "h_ha",
+     "h_xa"
+    ]
+   ]
+  },
+  {
+   "id": "h2",
+   "nom": "Alifbo 2",
+   "tavsif": "د ذ ر ز س ش ص",
+   "rang": "#1CB0F6",
+   "ikon": "د",
+   "cefr": "Pre-A1",
+   "darslar": [
+    [
+     "h_dal",
+     "h_zal",
+     "h_ra",
+     "h_zay"
+    ],
+    [
+     "h_sin",
+     "h_shin",
+     "h_sod"
+    ]
+   ]
+  },
+  {
+   "id": "h3",
+   "nom": "Alifbo 3",
+   "tavsif": "ض ط ظ ع غ ف ق",
+   "rang": "#CE82FF",
+   "ikon": "ع",
+   "cefr": "Pre-A1",
+   "darslar": [
+    [
+     "h_zod",
+     "h_to",
+     "h_zo",
+     "h_ayn"
+    ],
+    [
+     "h_gayn",
+     "h_fa",
+     "h_qof"
+    ]
+   ]
+  },
+  {
+   "id": "h4",
+   "nom": "Alifbo 4",
+   "tavsif": "ك ل م ن ه و ي",
+   "rang": "#FF9600",
+   "ikon": "ك",
+   "cefr": "Pre-A1",
+   "darslar": [
+    [
+     "h_kof",
+     "h_lam",
+     "h_mim",
+     "h_nun"
+    ],
+    [
+     "h_hha",
+     "h_vav",
+     "h_ya"
+    ]
+   ]
+  },
+  {
+   "id": "h5",
+   "nom": "Harakatlar",
+   "tavsif": "Fatha, kasra, zamma, tanvin, sukun, shadda",
+   "rang": "#FF4B4B",
+   "ikon": "بَ",
+   "cefr": "Pre-A1",
+   "darslar": [
+    [
+     "h_ba_a",
+     "h_ba_i",
+     "h_ba_u",
+     "h_ma_a",
+     "h_ma_i",
+     "h_ma_u"
+    ],
+    [
+     "h_ka_a",
+     "h_ka_i",
+     "h_ka_u",
+     "h_bab",
+     "h_qalam"
+    ],
+    [
+     "h_bint",
+     "h_umm",
+     "h_shams",
+     "h_ward",
+     "h_kitab"
+    ]
+   ]
+  },
+  {
    "id": 1,
    "nom": "Salomlashish",
    "tavsif": "Salom berish va hol-ahvol soʻrash",
@@ -811,7 +1285,8 @@ window.TILBIL_DATA = {
      "u1_g2",
      "u1_g3"
     ]
-   ]
+   ],
+   "cefr": "A1"
   },
   {
    "id": 2,
@@ -841,7 +1316,8 @@ window.TILBIL_DATA = {
      "u2_g1",
      "u2_g2"
     ]
-   ]
+   ],
+   "cefr": "A1"
   },
   {
    "id": 3,
@@ -871,7 +1347,8 @@ window.TILBIL_DATA = {
      "u3_uxtii",
      "u3_bintii"
     ]
-   ]
+   ],
+   "cefr": "A1"
   },
   {
    "id": 4,
@@ -898,7 +1375,8 @@ window.TILBIL_DATA = {
      "u4_kam",
      "u4_g1"
     ]
-   ]
+   ],
+   "cefr": "A1"
   },
   {
    "id": 5,
@@ -929,7 +1407,8 @@ window.TILBIL_DATA = {
      "u5_laziz",
      "u5_g1"
     ]
-   ]
+   ],
+   "cefr": "A1"
   },
   {
    "id": 6,
@@ -958,7 +1437,8 @@ window.TILBIL_DATA = {
      "u6_sayyaara",
      "u6_tuffaahaxdar"
     ]
-   ]
+   ],
+   "cefr": "A1+"
   },
   {
    "id": 7,
@@ -987,7 +1467,8 @@ window.TILBIL_DATA = {
      "u7_saa3",
      "u7_mashgul"
     ]
-   ]
+   ],
+   "cefr": "A1+"
   },
   {
    "id": 8,
@@ -1017,7 +1498,8 @@ window.TILBIL_DATA = {
      "u8_ummiifil",
      "u8_baytii"
     ]
-   ]
+   ],
+   "cefr": "A1+"
   },
   {
    "id": 9,
@@ -1042,7 +1524,8 @@ window.TILBIL_DATA = {
      "u9_laysa",
      "u9_ashtarii"
     ]
-   ]
+   ],
+   "cefr": "A1+"
   },
   {
    "id": 10,
@@ -1071,7 +1554,19 @@ window.TILBIL_DATA = {
     [
      "u10_zaahib"
     ]
-   ]
+   ],
+   "cefr": "A1+"
   }
- ]
+ ],
+ "cefr": {
+  "Pre-A1": "Harflar va tovushlar: arabcha oʻqishni boshlash.",
+  "A1": "Oddiy kundalik iboralar: salomlashish, tanishuv, oila, narsalar.",
+  "A1+": "Raqamlar, vaqt, bozor, yoʻl soʻrash: oddiy savol-javoblar.",
+  "A2": "Kundalik mavzular: ovqat, uy-joy, xarid, mashgʻulotlar; oʻtgan zamonda gapirish.",
+  "A2+": "Qiyoslash, hayratni ifodalash, ob-havo, sogʻliq; qisqa matnlarni tushunish.",
+  "B1": "Tanish mavzularda asosiy fikrni tushunish, safarda muloqot qilish.",
+  "B1+": "Uzunroq matn va suhbatlar, voqeani hikoya qilish.",
+  "B2": "Murakkab matnlar, munozara, fikrni asoslab bildirish.",
+  "B2+": "Erkin muloqot, ijtimoiy va ilmiy mavzularda bahs."
+ }
 };

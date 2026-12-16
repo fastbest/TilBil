@@ -40,6 +40,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s1",
    "daraja": 1,
+   "cefr": "A1",
    "nom": "Tanishuv",
    "ar": "التَّعَارُفُ",
    "ikon": "🤝",
@@ -177,6 +178,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s2",
    "daraja": 1,
+   "cefr": "A1",
    "nom": "Sinfda",
    "ar": "فِي الْفَصْلِ",
    "ikon": "📚",
@@ -314,6 +316,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s3",
    "daraja": 1,
+   "cefr": "A1",
    "nom": "Uyda",
    "ar": "فِي الْبَيْتِ",
    "ikon": "🏡",
@@ -430,6 +433,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s4",
    "daraja": 1,
+   "cefr": "A1",
    "nom": "Oila",
    "ar": "الْعَائِلَةُ",
    "ikon": "🌳",
@@ -553,6 +557,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s5",
    "daraja": 1,
+   "cefr": "A1",
    "nom": "Kasblar",
    "ar": "الْمِهَنُ",
    "ikon": "🧰",
@@ -669,6 +674,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s6",
    "daraja": 1,
+   "cefr": "A1",
    "nom": "Qurilmalar",
    "ar": "الْأَجْهِزَةُ",
    "ikon": "📱",
@@ -778,6 +784,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s7",
    "daraja": 1,
+   "cefr": "A1",
    "nom": "Ranglar va kiyim",
    "ar": "الْأَلْوَانُ وَالْمَلَابِسُ",
    "ikon": "🎨",
@@ -887,6 +894,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s8",
    "daraja": 1,
+   "cefr": "A1",
    "nom": "Sonlar va yosh",
    "ar": "الْأَعْدَادُ",
    "ikon": "🔢",
@@ -1003,6 +1011,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s9",
    "daraja": 1,
+   "cefr": "A1+",
    "nom": "Bozorda",
    "ar": "فِي السُّوقِ",
    "ikon": "🛒",
@@ -1119,6 +1128,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s10",
    "daraja": 1,
+   "cefr": "A1+",
    "nom": "Vaqt",
    "ar": "الْوَقْتُ",
    "ikon": "⏰",
@@ -1221,6 +1231,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s11",
    "daraja": 1,
+   "cefr": "A1+",
    "nom": "Kun tartibi",
    "ar": "يَوْمِي",
    "ikon": "📅",
@@ -1330,6 +1341,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s12",
    "daraja": 1,
+   "cefr": "A1+",
    "nom": "Yoʻl soʻrash",
    "ar": "الِاتِّجَاهَاتُ",
    "ikon": "🧭",
@@ -1439,6 +1451,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s13",
    "daraja": 1,
+   "cefr": "A1+",
    "nom": "Shaharda",
    "ar": "فِي الْمَدِينَةِ",
    "ikon": "🏙️",
@@ -1548,6 +1561,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s14",
    "daraja": 1,
+   "cefr": "A1+",
    "nom": "Taʼtil",
    "ar": "الْعُطْلَةُ",
    "ikon": "🏞️",
@@ -1657,6 +1671,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s15",
    "daraja": 1,
+   "cefr": "A1+",
    "nom": "Mehmondoʻstlik",
    "ar": "الضِّيَافَةُ",
    "ikon": "☕",
@@ -1766,6 +1781,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s16",
    "daraja": 2,
+   "cefr": "A2",
    "nom": "Restoranda",
    "ar": "فِي الْمَطْعَمِ",
    "ikon": "🍽️",
@@ -1896,6 +1912,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s17",
    "daraja": 2,
+   "cefr": "A2",
    "nom": "Shakl va oʻlcham",
    "ar": "الْأَشْكَالُ وَالْأَحْجَامُ",
    "ikon": "🔷",
@@ -2012,6 +2029,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s18",
    "daraja": 2,
+   "cefr": "A2",
    "nom": "Turar joy",
    "ar": "السَّكَنُ",
    "ikon": "🏢",
@@ -2135,6 +2153,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s19",
    "daraja": 2,
+   "cefr": "A2",
    "nom": "Dam olish kuni",
    "ar": "عُطْلَةُ نِهَايَةِ الْأُسْبُوعِ",
    "ikon": "🌤️",
@@ -2244,6 +2263,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s20",
    "daraja": 2,
+   "cefr": "A2",
    "nom": "Keling, oʻynaymiz",
    "ar": "هَيَّا نَلْعَبْ",
    "ikon": "⚽",
@@ -2360,6 +2380,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s21",
    "daraja": 2,
+   "cefr": "A2",
    "nom": "Sevimli mashgʻulot",
    "ar": "الْهِوَايَاتُ",
    "ikon": "🧩",
@@ -2476,6 +2497,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s22",
    "daraja": 2,
+   "cefr": "A2",
    "nom": "Kiyim doʻkonida",
    "ar": "فِي مَحَلِّ الْمَلَابِسِ",
    "ikon": "🛍️",
@@ -2599,6 +2621,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s23",
    "daraja": 2,
+   "cefr": "A2+",
    "nom": "Hayvonlar",
    "ar": "الْحَيَوَانَاتُ",
    "ikon": "🌾",
@@ -2701,6 +2724,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s24",
    "daraja": 2,
+   "cefr": "A2+",
    "nom": "Ob-havo",
    "ar": "الطَّقْسُ",
    "ikon": "⛅",
@@ -2803,6 +2827,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s25",
    "daraja": 2,
+   "cefr": "A2+",
    "nom": "Qiyoslash",
    "ar": "مَنْ أَطْوَلُ؟",
    "ikon": "📏",
@@ -2905,6 +2930,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s26",
    "daraja": 2,
+   "cefr": "A2+",
    "nom": "Hayrat",
    "ar": "مَا أَجْمَلَ!",
    "ikon": "🌸",
@@ -3014,6 +3040,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s27",
    "daraja": 2,
+   "cefr": "A2+",
    "nom": "Bemorni yoʻqlash",
    "ar": "زِيَارَةُ الْمَرِيضِ",
    "ikon": "💐",
@@ -3130,6 +3157,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s28",
    "daraja": 2,
+   "cefr": "A2+",
    "nom": "Kutubxonada",
    "ar": "فِي الْمَكْتَبَةِ",
    "ikon": "📖",
@@ -3253,6 +3281,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s29",
    "daraja": 2,
+   "cefr": "A2+",
    "nom": "Oʻzbekiston",
    "ar": "أُوزْبَكِسْتَان",
    "ikon": "🗺️",
@@ -3369,6 +3398,7 @@ window.TILBIL_SUHBAT = {
   {
    "id": "s30",
    "daraja": 2,
+   "cefr": "A2+",
    "nom": "Shifokor qabulida",
    "ar": "عِنْدَ الطَّبِيبِ",
    "ikon": "🩺",

@@ -284,3 +284,47 @@ body.qora .mavzu-karta,body.qora .mavzu-bosh,body.qora .qator,body.qora .tarjima
 body.qora .qator.ong{background:#22333D}
 body.qora .qator.oqilmoqda,body.qora .oqish-matn.oqilmoqda{background:#173A4F}
 body.qora .mavzu-karta{box-shadow:0 3px 0 #37464F}
+
+.daraja-bosh{font-weight:900;color:var(--xira);text-transform:uppercase;font-size:13px;letter-spacing:.5px;margin:18px 0 8px}
+.mashq-tugma{width:100%;margin-bottom:12px}
+.mashq-bosh{display:flex;align-items:center;gap:12px;padding:12px 14px}
+.mashq-bosh .yop{font-size:22px;width:40px;height:40px;background:none;color:var(--xira)}
+.mashq-bosh .progress{flex:1;height:14px;border-radius:8px;background:var(--kul);overflow:hidden}
+.mashq-bosh .progress div{height:100%;background:var(--yashil, #58CC02);border-radius:8px}
+.mashq-tana{padding-bottom:220px}
+.mashq-tana h3{margin:4px 0 14px}
+.m-variant{display:block;width:100%;text-align:left;padding:14px;margin-bottom:10px;border:2px solid var(--kul);border-radius:14px;background:#fff;font-weight:700;box-shadow:0 3px 0 var(--kul)}
+.m-variant.ar-v{text-align:right}
+.m-variant .ar{font-size:23px;line-height:1.5}
+.m-variant.togri{border-color:#58CC02;background:#E9FBD9}
+.m-variant.xato{border-color:#FF4B4B;background:#FFE3E3}
+.tarjima-matn{font-weight:800;font-size:18px;margin-bottom:12px}
+.javob-qator{min-height:62px;border-bottom:2px solid var(--kul);display:flex;flex-wrap:wrap;gap:8px;padding:8px 0;margin-bottom:18px;direction:rtl}
+.soz-bank{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:20px;direction:rtl}
+.m-soz{font-size:22px;padding:6px 12px;border:2px solid var(--kul);border-radius:12px;background:#fff;box-shadow:0 3px 0 var(--kul);font-family:inherit}
+.fikr-panel{position:fixed;left:0;right:0;bottom:0;padding:16px 18px 20px;z-index:8}
+.fikr-panel.ok{background:#D7FFB8;color:#3C8A00}
+.fikr-panel.yoq{background:#FFDFE0;color:#C9302C}
+.fikr-panel .ar{font-size:22px;text-align:right}
+.fikr-panel .tugma{width:100%;margin-top:10px}
+body.qora .m-variant,body.qora .m-soz{background:#1F2A30;border-color:#37464F;box-shadow:0 3px 0 #37464F;color:#fff}
+body.qora .m-variant.togri{background:#1E3A12}
+body.qora .m-variant.xato{background:#4A1A1A}
+body.qora .fikr-panel.ok{background:#203A10;color:#9BE36D}
+body.qora .fikr-panel.yoq{background:#40191B;color:#FF8A8A}
+
+.cefr{display:inline-block;background:rgba(255,255,255,.28);color:inherit;border-radius:8px;padding:1px 7px;font-size:11px;font-weight:900;letter-spacing:.3px;margin-left:4px;vertical-align:middle;border:0}
+.mavzu-karta .cefr{background:#E8F4FF;color:var(--kok)}
+body.qora .mavzu-karta .cefr{background:#173A4F}
+.daraja-izoh{color:var(--xira);font-size:13px;margin:-4px 0 10px}
+.daraja-tanlov{text-align:left}
+.daraja-tanlov>span:last-child{display:flex;flex-direction:column}
+.daraja-tanlov small{font-weight:600;color:var(--xira);font-size:13px;margin-top:2px}
+
+html.qora{background:#131F24}
+body{min-height:100%;height:auto}
+body.qora .variant{background:#1F2A30;color:var(--matn)}
+body.qora .variant.tanlangan{background:#12313F;color:#84D8FF}
+body.qora .variant.togri{background:#1E3512}
+body.qora .variant.xato{background:#3B1D20}
+body.qora .pufak{color:var(--matn)}
