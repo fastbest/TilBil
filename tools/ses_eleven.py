@@ -18,7 +18,7 @@ import urllib.request
 
 KEY = os.environ.get("ELEVENLABS_API_KEY", "")
 OVOZ = os.environ.get("ELEVEN_OVOZ", "5vgOKWGgEq9TRKRaWSH0")
-MODEL = os.environ.get("ELEVEN_MODEL", "eleven_multilingual_v2")
+MODEL = os.environ.get("ELEVEN_MODEL", "eleven_v3")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "app", "src", "main", "assets", "web", "data.js")
 OUT = os.path.join(ROOT, "app", "src", "main", "assets", "web", "audio")
@@ -33,7 +33,9 @@ def norm(s):
 
 
 def tts(matn):
-    body = {"text": matn, "model_id": MODEL, "voice_settings": {"stability": 0.6, "similarity_boost": 0.8}}
+    body = {"text": matn, "model_id": MODEL}
+    if MODEL != "eleven_v3":
+        body["voice_settings"] = {"stability": 0.6, "similarity_boost": 0.8}
     for urinish in range(5):
         r = urllib.request.Request(
             "https://api.elevenlabs.io/v1/text-to-speech/%s?output_format=mp3_44100_128" % OVOZ,

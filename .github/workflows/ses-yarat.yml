@@ -30,6 +30,7 @@ jobs:
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY2 || secrets.ELEVENLABS_API_KEY }}
           ELEVEN_OVOZ: "5vgOKWGgEq9TRKRaWSH0"
+          ELEVEN_MODEL: "eleven_v3"
         run: python tools/ses_eleven.py
       - name: Omborga saqlash
         if: always()
