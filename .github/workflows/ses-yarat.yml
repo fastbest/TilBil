@@ -1,11 +1,11 @@
-name: Ses yarat (Gemini)
+name: Ses yarat (ElevenLabs)
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - app/src/main/assets/web/data.js
-      - tools/ses_gemini.py
+      - tools/ses_eleven.py
 permissions:
   contents: write
   actions: write
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   ses:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,9 +28,9 @@ jobs:
       - name: Ovozlarni yaratish
         continue-on-error: true
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          VAQT_DAQIQA: "100"
-        run: python tools/ses_gemini.py
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY2 || secrets.ELEVENLABS_API_KEY }}
+          ELEVEN_OVOZ: "5vgOKWGgEq9TRKRaWSH0"
+        run: python tools/ses_eleven.py
       - name: Omborga saqlash
         if: always()
         run: |
@@ -38,11 +38,12 @@ jobs:
           git config user.email "fastbest@users.noreply.github.com"
           git add app/src/main/assets/web/audio
           if git diff --cached --quiet; then echo "Oʻzgarish yoʻq"; exit 0; fi
-          git commit -m "Arabcha ovozlar (Gemini Charon)"
+          git commit -m "Arabcha ovozlar (ElevenLabs)"
           git pull --rebase -q origin main
           git push origin HEAD:main
+          echo "YANGI=1" >> $GITHUB_ENV
       - name: APK derlashni boshlash
-        if: always()
+        if: always() && env.YANGI == '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run derle.yml --ref main

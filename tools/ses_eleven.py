@@ -1,0 +1,99 @@
+"""Dars matnlaridan arabcha ovozlarni ElevenLabs bilan yaratadi.
+
+- Ovozlar app/src/main/assets/web/audio/<id>.mp3 ga yoziladi va omborda saqlanadi
+  (matn oʻzgarmasa qayta yaratilmaydi).
+- audio/manifest.json: matn xeshi, Whisper eshitgan matn va moslik balli.
+- Har bir yangi ovoz Whisper bilan tekshiriladi; mos kelmasa 3 martagacha qayta yaratiladi.
+"""
+import difflib
+import hashlib
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.request
+
+KEY = os.environ.get("ELEVENLABS_API_KEY", "")
+OVOZ = os.environ.get("ELEVEN_OVOZ", "5vgOKWGgEq9TRKRaWSH0")
+MODEL = os.environ.get("ELEVEN_MODEL", "eleven_multilingual_v2")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "app", "src", "main", "assets", "web", "data.js")
+OUT = os.path.join(ROOT, "app", "src", "main", "assets", "web", "audio")
+MANIFEST = os.path.join(OUT, "manifest.json")
+HARAKAT = re.compile("[ً-ْٰـ]")
+
+
+def norm(s):
+    s = HARAKAT.sub("", s)
+    s = re.sub("[إأآٱ]", "ا", s).replace("ى", "ي").replace("ة", "ه").replace("ؤ", "و").replace("ئ", "ي")
+    return re.sub("[^ء-ي]", "", s)
+
+
+def tts(matn):
+    body = {"text": matn, "model_id": MODEL, "voice_settings": {"stability": 0.6, "similarity_boost": 0.8}}
+    for urinish in range(5):
+        r = urllib.request.Request(
+            "https://api.elevenlabs.io/v1/text-to-speech/%s?output_format=mp3_44100_128" % OVOZ,
+            data=json.dumps(body).encode(), headers={"xi-api-key": KEY, "Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(r, timeout=120) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as e:
+            x = e.read()[:300].decode("utf-8", "ignore")
+            print("  xato", e.code, x, flush=True)
+            if e.code in (401, 402, 403):
+                raise SystemExit("Kalit/obuna muammosi")
+            time.sleep(10 * (urinish + 1))
+    raise SystemExit("Koʻp xato")
+
+
+def main():
+    if not KEY:
+        print("ELEVENLABS_API_KEY yoʻq"); return 1
+    raw = open(DATA, encoding="utf-8").read()
+    items = json.loads(raw[raw.index("{"): raw.rindex("}") + 1])["items"]
+    os.makedirs(OUT, exist_ok=True)
+    man = json.load(open(MANIFEST, encoding="utf-8")) if os.path.exists(MANIFEST) else {}
+
+    from faster_whisper import WhisperModel
+    whisper = WhisperModel("small", device="cpu", compute_type="int8")
+
+    yangi = 0
+    for it in items:
+        h = hashlib.sha1((MODEL + OVOZ + it["ar"]).encode("utf-8")).hexdigest()[:12]
+        mp3 = os.path.join(OUT, it["id"] + ".mp3")
+        if man.get(it["id"], {}).get("h") == h and os.path.exists(mp3):
+            continue
+        eng = None
+        for urinish in range(3):
+            raw_mp3 = tts(it["ar"])
+            tmp = os.path.join(OUT, "_tmp%d.mp3" % urinish)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "-",
+                            "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                                   "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                                   "adelay=120,apad=pad_dur=0.25,loudnorm=I=-18:TP=-2",
+                            "-ac", "1", "-ar", "44100", "-b:a", "64k", tmp], input=raw_mp3, check=True)
+            segs, _ = whisper.transcribe(tmp, language="ar", beam_size=5)
+            eshitildi = " ".join(s.text.strip() for s in segs)
+            skor = difflib.SequenceMatcher(None, norm(it["ar"]), norm(eshitildi)).ratio()
+            print("%-14s %.2f | %s | %s" % (it["id"], skor, it["ar"], eshitildi), flush=True)
+            if eng is None or skor > eng[0]:
+                eng = (skor, tmp, eshitildi)
+            if skor >= 0.85:
+                break
+        os.replace(eng[1], mp3)
+        for f in os.listdir(OUT):
+            if f.startswith("_tmp"):
+                os.remove(os.path.join(OUT, f))
+        man[it["id"]] = {"h": h, "ar": it["ar"], "eshitildi": eng[2], "skor": round(eng[0], 2)}
+        json.dump(man, open(MANIFEST, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        yangi += 1
+    past = [k for k, v in man.items() if v.get("skor", 1) < 0.85]
+    print("NATIJA: %d/%d tayyor, %d yangi. Past skor: %s" % (len(man), len(items), yangi, past), flush=True)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
