@@ -35,7 +35,7 @@ jobs:
           ELEVEN_OVOZ: "5vgOKWGgEq9TRKRaWSH0"
           ELEVEN_OVOZ_AYOL: "JpgAFkHByDkdB64SHJSU"
           ELEVEN_MODEL: "eleven_v3"
-          ELEVEN_BUTJET: "21000"
+          ELEVEN_BUTJET: "40000"
         run: python tools/ses_eleven.py
       - name: Omborga saqlash
         if: always()

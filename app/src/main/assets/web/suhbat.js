@@ -3518,6 +3518,3390 @@ window.TILBIL_SUHBAT = {
     "ar": "الصِّحَّةُ تَاجٌ عَلَى رُؤُوسِ الْأَصِحَّاءِ. لِكَيْ نَبْقَى أَصِحَّاءَ يَجِبُ أَنْ نَأْكُلَ طَعَامًا مُفِيدًا، وَنَشْرَبَ الْمَاءَ، وَنَنَامَ مُبَكِّرًا، وَنَمْشِيَ كُلَّ يَوْمٍ. وَإِذَا مَرِضْنَا ذَهَبْنَا إِلَى الطَّبِيبِ.",
     "uz": "Sogʻliq — sogʻlomlar boshidagi toj. Sogʻlom qolish uchun foydali ovqat yeyishimiz, suv ichishimiz, erta uxlashimiz va har kuni piyoda yurishimiz kerak. Kasal boʻlsak, shifokorga boramiz."
    }
+  },
+  {
+   "id": "s31",
+   "daraja": 3,
+   "cefr": "B1",
+   "nom": "Arab tili",
+   "ar": "اللُّغَةُ الْعَرَبِيَّةُ",
+   "ikon": "✍️",
+   "suhbatlar": [
+    {
+     "nom": "Nega arab tili?",
+     "qatorlar": [
+      {
+       "id": "s31_1_1",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "لِمَاذَا تَتَعَلَّمُ اللُّغَةَ الْعَرَبِيَّةَ يَا جَاسُور؟",
+       "uz": "Nega arab tilini oʻrganyapsiz, Jasur?"
+      },
+      {
+       "id": "s31_1_2",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "لِأَنَّهَا لُغَةٌ جَمِيلَةٌ وَغَنِيَّةٌ، وَيَتَكَلَّمُ بِهَا مِئَاتُ الْمَلَايِينِ مِنَ النَّاسِ.",
+       "uz": "Chunki u goʻzal va boy til, unda yuz millionlab odamlar gapiradi."
+      },
+      {
+       "id": "s31_1_3",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "وَأَنَا أُرِيدُ أَنْ أَعْمَلَ فِي شَرِكَةٍ عَرَبِيَّةٍ فِي الْمُسْتَقْبَلِ.",
+       "uz": "Men esa kelajakda arab kompaniyasida ishlamoqchiman."
+      },
+      {
+       "id": "s31_1_4",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "هَلِ الْقَوَاعِدُ صَعْبَةٌ فِي رَأْيِكُمَا؟",
+       "uz": "Sizningcha grammatika qiyinmi?"
+      },
+      {
+       "id": "s31_1_5",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "فِي الْبِدَايَةِ كَانَتْ صَعْبَةً، وَلَكِنَّهَا الْآنَ أَسْهَلُ.",
+       "uz": "Boshida qiyin edi, lekin hozir osonroq."
+      },
+      {
+       "id": "s31_1_6",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "الْمُهِمُّ أَنْ نَتَكَلَّمَ كُلَّ يَوْمٍ وَلَا نَخَافَ مِنَ الْأَخْطَاءِ.",
+       "uz": "Muhimi har kuni gapirish va xatolardan qoʻrqmaslik."
+      },
+      {
+       "id": "s31_1_7",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "صَدَقْتَ! سَأَتَكَلَّمُ مَعَكُمَا بِالْعَرَبِيَّةِ مِنَ الْيَوْمِ.",
+       "uz": "Toʻgʻri aytdingiz! Bugundan sizlar bilan arabcha gaplashaman."
+      }
+     ]
+    },
+    {
+     "nom": "Lugʻat daftari",
+     "qatorlar": [
+      {
+       "id": "s31_2_1",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "كَيْفَ تَحْفَظِينَ الْكَلِمَاتِ الْجَدِيدَةَ يَا مَدِينَة؟",
+       "uz": "Yangi soʻzlarni qanday yodlaysiz, Madina?"
+      },
+      {
+       "id": "s31_2_2",
+       "k": "madina",
+       "jins": "a",
+       "ar": "أَكْتُبُهَا فِي دَفْتَرٍ صَغِيرٍ، وَأُرَاجِعُهَا كُلَّ مَسَاءٍ.",
+       "uz": "Kichik daftarga yozaman va har kechqurun takrorlayman."
+      },
+      {
+       "id": "s31_2_3",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "وَأَنَا أَسْتَمِعُ إِلَى الْأَخْبَارِ بِالْعَرَبِيَّةِ.",
+       "uz": "Men esa arabcha yangiliklarni tinglayman."
+      },
+      {
+       "id": "s31_2_4",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "هَلْ تَفْهَمِينَ كُلَّ شَيْءٍ؟",
+       "uz": "Hammasini tushunasizmi?"
+      },
+      {
+       "id": "s31_2_5",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "لَا، أَفْهَمُ الْفِكْرَةَ الْعَامَّةَ فَقَطْ، وَهَذَا يَكْفِي الْآنَ.",
+       "uz": "Yoʻq, faqat umumiy fikrni tushunaman, hozircha bu yetarli."
+      },
+      {
+       "id": "s31_2_6",
+       "k": "madina",
+       "jins": "a",
+       "ar": "سَنَتَحَسَّنُ مَعَ الْوَقْتِ، إِنْ شَاءَ اللَّهُ.",
+       "uz": "Vaqt oʻtib yaxshilanamiz, inshaalloh."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s31_m",
+    "jins": "e",
+    "ar": "اللُّغَةُ الْعَرَبِيَّةُ مِنْ أَقْدَمِ اللُّغَاتِ الْحَيَّةِ فِي الْعَالَمِ. هِيَ لُغَةٌ رَسْمِيَّةٌ فِي أَكْثَرَ مِنْ عِشْرِينَ دَوْلَةً، وَهِيَ إِحْدَى اللُّغَاتِ السِّتِّ الرَّسْمِيَّةِ فِي الْأُمَمِ الْمُتَّحِدَةِ. تُكْتَبُ مِنَ الْيَمِينِ إِلَى الْيَسَارِ، وَفِيهَا ثَمَانِيَةٌ وَعِشْرُونَ حَرْفًا. وَقَدْ دَخَلَتْ كَلِمَاتٌ عَرَبِيَّةٌ كَثِيرَةٌ إِلَى اللُّغَةِ الْأُوزْبَكِيَّةِ، مِثْلُ: كِتَاب، وَمَكْتَب، وَوَقْت.",
+    "uz": "Arab tili dunyodagi eng qadimiy tirik tillardan biri. U yigirmadan ortiq davlatda rasmiy til va BMTning olti rasmiy tilidan biri. Oʻngdan chapga yoziladi va unda 28 ta harf bor. Oʻzbek tiliga koʻplab arabcha soʻzlar kirgan, masalan: kitob, maktab, vaqt."
+   }
+  },
+  {
+   "id": "s32",
+   "daraja": 3,
+   "cefr": "B1",
+   "nom": "Tirbandlik",
+   "ar": "الِازْدِحَامُ",
+   "ikon": "🚦",
+   "suhbatlar": [
+    {
+     "nom": "Majlisga kechikish",
+     "qatorlar": [
+      {
+       "id": "s32_1_1",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "أَيْنَ أَنْتَ يَا جَاسُور؟ الِاجْتِمَاعُ بَدَأَ!",
+       "uz": "Qayerdasiz, Jasur? Majlis boshlandi!"
+      },
+      {
+       "id": "s32_1_2",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "آسِفٌ جِدًّا، أَنَا عَالِقٌ فِي زَحْمَةِ السَّيْرِ.",
+       "uz": "Juda uzr, tirbandlikda qolib ketdim."
+      },
+      {
+       "id": "s32_1_3",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "مَاذَا حَدَثَ؟",
+       "uz": "Nima boʻldi?"
+      },
+      {
+       "id": "s32_1_4",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "هُنَاكَ حَادِثٌ صَغِيرٌ عِنْدَ الْجِسْرِ، وَالسَّيَّارَاتُ لَا تَتَحَرَّكُ.",
+       "uz": "Koʻprik oldida kichik avariya bor, mashinalar qimirlamayapti."
+      },
+      {
+       "id": "s32_1_5",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "لِمَاذَا لَا تَتْرُكُ السَّيَّارَةَ وَتَأْخُذُ الْمِتْرُو؟",
+       "uz": "Nega mashinani qoldirib, metroga oʻtirmaysiz?"
+      },
+      {
+       "id": "s32_1_6",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "فِكْرَةٌ جَيِّدَةٌ، الْمَحَطَّةُ قَرِيبَةٌ مِنِّي.",
+       "uz": "Yaxshi fikr, bekat yaqinimda."
+      },
+      {
+       "id": "s32_1_7",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "سَنَنْتَظِرُكَ، لَا تَقْلَقْ.",
+       "uz": "Sizni kutamiz, xavotir olmang."
+      }
+     ]
+    },
+    {
+     "nom": "Yomgʻirli kun",
+     "qatorlar": [
+      {
+       "id": "s32_2_1",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "لِمَاذَا تَأَخَّرْتِ الْيَوْمَ يَا نِيلُوفَر؟",
+       "uz": "Bugun nega kechikdingiz, Nilufar?"
+      },
+      {
+       "id": "s32_2_2",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "الطَّرِيقُ كَانَ مُزْدَحِمًا جِدًّا بِسَبَبِ الْمَطَرِ.",
+       "uz": "Yomgʻir tufayli yoʻl juda tirband edi."
+      },
+      {
+       "id": "s32_2_3",
+       "k": "madina",
+       "jins": "a",
+       "ar": "أَنَا أَخْرُجُ مِنَ الْبَيْتِ مُبَكِّرًا لِكَيْ لَا أَتَأَخَّرَ.",
+       "uz": "Men kechikmaslik uchun uydan erta chiqaman."
+      },
+      {
+       "id": "s32_2_4",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "مَعَكِ حَقٌّ. مِنَ الْغَدِ سَأَخْرُجُ قَبْلَ نِصْفِ سَاعَةٍ.",
+       "uz": "Haqsiz. Ertadan yarim soat oldin chiqaman."
+      },
+      {
+       "id": "s32_2_5",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "وَيُمْكِنُكِ أَنْ تَسْتَخْدِمِي تَطْبِيقَ الْخَرَائِطِ لِتَعْرِفِي الطَّرِيقَ الْأَسْرَعَ.",
+       "uz": "Eng tez yoʻlni bilish uchun xarita ilovasidan foydalanishingiz ham mumkin."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s32_m",
+    "jins": "e",
+    "ar": "أَصْبَحَ الِازْدِحَامُ مُشْكِلَةً كَبِيرَةً فِي الْمُدُنِ الْكَبِيرَةِ. يَقْضِي النَّاسُ سَاعَاتٍ طَوِيلَةً فِي الطَّرِيقِ، فَيَتَأَخَّرُونَ عَنْ أَعْمَالِهِمْ وَيَتْعَبُونَ. وَمِنَ الْحُلُولِ الْمُفِيدَةِ: اسْتِخْدَامُ الْمُوَاصَلَاتِ الْعَامَّةِ، وَالْمَشْيُ أَوْ رُكُوبُ الدَّرَّاجَةِ لِلْمَسَافَاتِ الْقَصِيرَةِ، وَالْخُرُوجُ مِنَ الْبَيْتِ مُبَكِّرًا.",
+    "uz": "Tirbandlik katta shaharlarda katta muammoga aylandi. Odamlar yoʻlda uzoq soatlar oʻtkazadi, ishlaridan kechikadi va charchaydi. Foydali yechimlar: jamoat transportidan foydalanish, qisqa masofalarga piyoda yurish yoki velosiped minish va uydan erta chiqish."
+   }
+  },
+  {
+   "id": "s33",
+   "daraja": 3,
+   "cefr": "B1",
+   "nom": "Vokzalda",
+   "ar": "فِي الْمَحَطَّةِ",
+   "ikon": "🎫",
+   "suhbatlar": [
+    {
+     "nom": "Chipta olish",
+     "qatorlar": [
+      {
+       "id": "s33_1_1",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "مِنْ فَضْلِكَ، أُرِيدُ تَذْكِرَةً إِلَى سَمَرْقَنْد.",
+       "uz": "Iltimos, Samarqandga bitta chipta."
+      },
+      {
+       "id": "s33_1_2",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "ذَهَابًا فَقَطْ أَمْ ذَهَابًا وَإِيَابًا؟",
+       "uz": "Faqat borishgami yoki borib-kelishga?"
+      },
+      {
+       "id": "s33_1_3",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "ذَهَابًا وَإِيَابًا. مَتَى يَنْطَلِقُ الْقِطَارُ الْقَادِمُ؟",
+       "uz": "Borib-kelishga. Keyingi poyezd qachon joʻnaydi?"
+      },
+      {
+       "id": "s33_1_4",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "يَنْطَلِقُ فِي السَّاعَةِ التَّاسِعَةِ، مِنَ الرَّصِيفِ الثَّالِثِ.",
+       "uz": "Soat toʻqqizda, uchinchi platformadan joʻnaydi."
+      },
+      {
+       "id": "s33_1_5",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "كَمْ سَاعَةً تَسْتَغْرِقُ الرِّحْلَةُ؟",
+       "uz": "Safar necha soat davom etadi?"
+      },
+      {
+       "id": "s33_1_6",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "سَاعَتَيْنِ تَقْرِيبًا بِالْقِطَارِ السَّرِيعِ.",
+       "uz": "Tezyurar poyezdda taxminan ikki soat."
+      },
+      {
+       "id": "s33_1_7",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "مُمْتَازٌ. تَفَضَّلْ، هَذَا هُوَ الْمَبْلَغُ.",
+       "uz": "Ajoyib. Marhamat, mana pul."
+      }
+     ]
+    },
+    {
+     "nom": "Poyezdni kutish",
+     "qatorlar": [
+      {
+       "id": "s33_2_1",
+       "k": "madina",
+       "jins": "a",
+       "ar": "لَقَدْ تَأَخَّرَ الْقِطَارُ عِشْرِينَ دَقِيقَةً!",
+       "uz": "Poyezd yigirma daqiqa kechikdi!"
+      },
+      {
+       "id": "s33_2_2",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "سَمِعْتُ فِي الْإِعْلَانِ أَنَّهُ سَيَصِلُ بَعْدَ قَلِيلٍ.",
+       "uz": "Eʼlonda tez orada yetib keladi deb eshitdim."
+      },
+      {
+       "id": "s33_2_3",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "هَيَّا نَجْلِسْ فِي قَاعَةِ الِانْتِظَارِ، الْجَوُّ بَارِدٌ هُنَا.",
+       "uz": "Keling, kutish zalida oʻtiraylik, bu yer sovuq."
+      },
+      {
+       "id": "s33_2_4",
+       "k": "madina",
+       "jins": "a",
+       "ar": "وَأَيْنَ حَقَائِبُنَا؟",
+       "uz": "Sumkalarimiz qayerda?"
+      },
+      {
+       "id": "s33_2_5",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "هِيَ هُنَا بِجَانِبِي. لَا تَقْلَقِي.",
+       "uz": "Mana, yonimda. Xavotir olmang."
+      },
+      {
+       "id": "s33_2_6",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "اُنْظُرَا! الْقِطَارُ وَصَلَ أَخِيرًا.",
+       "uz": "Qaranglar! Poyezd nihoyat keldi."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s33_m",
+    "jins": "e",
+    "ar": "مَحَطَّةُ الْقِطَارِ فِي طَشْقَنْد كَبِيرَةٌ وَحَدِيثَةٌ. فِيهَا شَبَابِيكُ لِبَيْعِ التَّذَاكِرِ، وَقَاعَةٌ لِلِانْتِظَارِ، وَمَقْهًى صَغِيرٌ. تَنْطَلِقُ مِنْهَا الْقِطَارَاتُ إِلَى مُدُنٍ كَثِيرَةٍ. وَيُمْكِنُ لِلْمُسَافِرِ أَنْ يَشْتَرِيَ التَّذْكِرَةَ مِنَ الْإِنْتَرْنِتْ قَبْلَ السَّفَرِ.",
+    "uz": "Toshkentdagi temir yoʻl vokzali katta va zamonaviy. Unda chipta kassalari, kutish zali va kichik qahvaxona bor. U yerdan koʻplab shaharlarga poyezdlar joʻnaydi. Yoʻlovchi chiptani safardan oldin internetdan ham sotib olishi mumkin."
+   }
+  },
+  {
+   "id": "s34",
+   "daraja": 3,
+   "cefr": "B1",
+   "nom": "Poyezdda",
+   "ar": "فِي الْقِطَارِ",
+   "ikon": "🚆",
+   "suhbatlar": [
+    {
+     "nom": "Chiptalarni tekshirish",
+     "qatorlar": [
+      {
+       "id": "s34_1_1",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "التَّذَاكِرَ، مِنْ فَضْلِكُمْ.",
+       "uz": "Chiptalaringizni, iltimos."
+      },
+      {
+       "id": "s34_1_2",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "تَفَضَّلْ، هَذِهِ تَذْكِرَتِي، وَهَذِهِ تَذْكِرَةُ صَدِيقِي.",
+       "uz": "Marhamat, bu mening chiptam, bu doʻstimning chiptasi."
+      },
+      {
+       "id": "s34_1_3",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "شُكْرًا. مَقْعَدَاكُمَا فِي الْعَرَبَةِ الْخَامِسَةِ.",
+       "uz": "Rahmat. Oʻrinlaringiz beshinchi vagonda."
+      },
+      {
+       "id": "s34_1_4",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "هَلْ فِي الْقِطَارِ عَرَبَةٌ لِلطَّعَامِ؟",
+       "uz": "Poyezdda vagon-restoran bormi?"
+      },
+      {
+       "id": "s34_1_5",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "نَعَمْ، فِي الْعَرَبَةِ الثَّالِثَةِ.",
+       "uz": "Ha, uchinchi vagonda."
+      },
+      {
+       "id": "s34_1_6",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "وَمَتَى نَصِلُ إِلَى بُخَارَى؟",
+       "uz": "Buxoroga qachon yetamiz?"
+      },
+      {
+       "id": "s34_1_7",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "بَعْدَ أَرْبَعِ سَاعَاتٍ تَقْرِيبًا. رِحْلَةً سَعِيدَةً!",
+       "uz": "Taxminan toʻrt soatdan keyin. Oq yoʻl!"
+      }
+     ]
+    },
+    {
+     "nom": "Deraza oldida",
+     "qatorlar": [
+      {
+       "id": "s34_2_1",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "مَا أَجْمَلَ الْمَنَاظِرَ مِنْ نَافِذَةِ الْقِطَارِ!",
+       "uz": "Poyezd derazasidan manzaralar naqadar goʻzal!"
+      },
+      {
+       "id": "s34_2_2",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "نَعَمْ، الْحُقُولُ خَضْرَاءُ وَالْجِبَالُ بَعِيدَةٌ.",
+       "uz": "Ha, dalalar yam-yashil, togʻlar esa uzoqda."
+      },
+      {
+       "id": "s34_2_3",
+       "k": "madina",
+       "jins": "a",
+       "ar": "أَنَا أُفَضِّلُ الْقِطَارَ عَلَى الْحَافِلَةِ.",
+       "uz": "Men poyezdni avtobusdan afzal koʻraman."
+      },
+      {
+       "id": "s34_2_4",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "لِمَاذَا؟",
+       "uz": "Nega?"
+      },
+      {
+       "id": "s34_2_5",
+       "k": "madina",
+       "jins": "a",
+       "ar": "لِأَنَّهُ أَسْرَعُ وَأَكْثَرُ رَاحَةً، وَيُمْكِنُنِي أَنْ أَقْرَأَ فِيهِ.",
+       "uz": "Chunki u tezroq va qulayroq, unda kitob ham oʻqiy olaman."
+      },
+      {
+       "id": "s34_2_6",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "وَأَنَا أُحِبُّ أَنْ أَنَامَ فِي الطَّرِيقِ!",
+       "uz": "Men esa yoʻlda uxlashni yaxshi koʻraman!"
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s34_m",
+    "jins": "e",
+    "ar": "سَافَرْتُ الشَّهْرَ الْمَاضِيَ بِالْقِطَارِ السَّرِيعِ مِنْ طَشْقَنْد إِلَى بُخَارَى. كَانَتِ الْمَقَاعِدُ مُرِيحَةً وَالْعَرَبَاتُ نَظِيفَةً. فِي الطَّرِيقِ شَرِبْتُ الشَّايَ وَقَرَأْتُ كِتَابًا، وَتَحَدَّثْتُ مَعَ رَجُلٍ مُسِنٍّ عَنْ تَارِيخِ الْمَدِينَةِ. وَصَلْنَا فِي الْمَوْعِدِ تَمَامًا.",
+    "uz": "Oʻtgan oy Toshkentdan Buxoroga tezyurar poyezdda bordim. Oʻrindiqlar qulay, vagonlar toza edi. Yoʻlda choy ichdim, kitob oʻqidim va bir keksa kishi bilan shahar tarixi haqida suhbatlashdim. Aynan oʻz vaqtida yetib keldik."
+   }
+  },
+  {
+   "id": "s35",
+   "daraja": 3,
+   "cefr": "B1",
+   "nom": "Samolyotda",
+   "ar": "السَّفَرُ بِالطَّائِرَةِ",
+   "ikon": "✈️",
+   "suhbatlar": [
+    {
+     "nom": "Roʻyxatdan oʻtish",
+     "qatorlar": [
+      {
+       "id": "s35_1_1",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "جَوَازَ السَّفَرِ وَالتَّذْكِرَةَ، مِنْ فَضْلِكَ.",
+       "uz": "Pasport va chiptangiz, iltimos."
+      },
+      {
+       "id": "s35_1_2",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "تَفَضَّلْ. هَلْ يُمْكِنُ أَنْ أَجْلِسَ بِجَانِبِ النَّافِذَةِ؟",
+       "uz": "Marhamat. Deraza yonida oʻtirsam boʻladimi?"
+      },
+      {
+       "id": "s35_1_3",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "نَعَمْ، مَقْعَدُكَ بِجَانِبِ النَّافِذَةِ فِي الصَّفِّ الثَّانِيَ عَشَرَ. كَمْ حَقِيبَةً مَعَكَ؟",
+       "uz": "Ha, oʻrningiz oʻn ikkinchi qatorda, deraza yonida. Nechta sumkangiz bor?"
+      },
+      {
+       "id": "s35_1_4",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "حَقِيبَةٌ وَاحِدَةٌ لِلشَّحْنِ، وَحَقِيبَةُ يَدٍ صَغِيرَةٌ.",
+       "uz": "Bitta topshiriladigan sumka va kichik qoʻl yuki."
+      },
+      {
+       "id": "s35_1_5",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "وَزْنُ الْحَقِيبَةِ عِشْرُونَ كِيلُو. لَا بَأْسَ.",
+       "uz": "Sumka vazni yigirma kilo. Muammo yoʻq."
+      },
+      {
+       "id": "s35_1_6",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "مِنْ أَيِّ بَوَّابَةٍ نَصْعَدُ إِلَى الطَّائِرَةِ؟",
+       "uz": "Samolyotga qaysi darvozadan chiqamiz?"
+      },
+      {
+       "id": "s35_1_7",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "مِنَ الْبَوَّابَةِ السَّابِعَةِ. يَبْدَأُ الصُّعُودُ بَعْدَ سَاعَةٍ.",
+       "uz": "Yettinchi darvozadan. Chiqish bir soatdan keyin boshlanadi."
+      }
+     ]
+    },
+    {
+     "nom": "Birinchi parvoz",
+     "qatorlar": [
+      {
+       "id": "s35_2_1",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "هَذِهِ أَوَّلُ مَرَّةٍ أُسَافِرُ فِيهَا بِالطَّائِرَةِ. أَنَا خَائِفَةٌ قَلِيلًا.",
+       "uz": "Bu samolyotdagi birinchi safarim. Biroz qoʻrqyapman."
+      },
+      {
+       "id": "s35_2_2",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "لَا تَخَافِي، الطَّائِرَةُ مِنْ أَكْثَرِ وَسَائِلِ النَّقْلِ أَمَانًا.",
+       "uz": "Qoʻrqmang, samolyot eng xavfsiz transport turlaridan biri."
+      },
+      {
+       "id": "s35_2_3",
+       "k": "madina",
+       "jins": "a",
+       "ar": "اِرْبِطِي حِزَامَ الْأَمَانِ، الطَّائِرَةُ سَتُقْلِعُ الْآنَ.",
+       "uz": "Xavfsizlik kamarini taqing, samolyot hozir uchadi."
+      },
+      {
+       "id": "s35_2_4",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "كَمْ تَسْتَغْرِقُ الرِّحْلَةُ إِلَى دُبَيّ؟",
+       "uz": "Dubayga parvoz qancha davom etadi?"
+      },
+      {
+       "id": "s35_2_5",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "حَوَالَيْ ثَلَاثِ سَاعَاتٍ وَنِصْفٍ.",
+       "uz": "Taxminan uch yarim soat."
+      },
+      {
+       "id": "s35_2_6",
+       "k": "madina",
+       "jins": "a",
+       "ar": "سَنَصِلُ قَبْلَ غُرُوبِ الشَّمْسِ.",
+       "uz": "Quyosh botishidan oldin yetib boramiz."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s35_m",
+    "jins": "e",
+    "ar": "قَبْلَ السَّفَرِ بِالطَّائِرَةِ يَجِبُ أَنْ نَصِلَ إِلَى الْمَطَارِ قَبْلَ الْإِقْلَاعِ بِسَاعَتَيْنِ عَلَى الْأَقَلِّ. نُقَدِّمُ جَوَازَ السَّفَرِ، وَنَشْحَنُ الْحَقَائِبَ الْكَبِيرَةَ، ثُمَّ نَمُرُّ بِالتَّفْتِيشِ. وَفِي الطَّائِرَةِ نَسْتَمِعُ إِلَى تَعْلِيمَاتِ الْمُضِيفِينَ، وَنَرْبِطُ حِزَامَ الْأَمَانِ.",
+    "uz": "Samolyotda safar qilishdan oldin aeroportga parvozdan kamida ikki soat oldin yetib borishimiz kerak. Pasportni koʻrsatamiz, katta sumkalarni topshiramiz, keyin tekshiruvdan oʻtamiz. Samolyotda styuardlarning koʻrsatmalarini tinglaymiz va xavfsizlik kamarini taqamiz."
+   }
+  },
+  {
+   "id": "s36",
+   "daraja": 3,
+   "cefr": "B1",
+   "nom": "Mehmonxonada",
+   "ar": "فِي الْفُنْدُقِ",
+   "ikon": "🏨",
+   "suhbatlar": [
+    {
+     "nom": "Bron",
+     "qatorlar": [
+      {
+       "id": "s36_1_1",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "مَسَاءَ الْخَيْرِ. عِنْدِي حَجْزٌ بِاسْمِ عَزِيز كَرِيمُوف.",
+       "uz": "Xayrli kech. Aziz Karimov nomiga bron bor."
+      },
+      {
+       "id": "s36_1_2",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "أَهْلًا بِكَ. نَعَمْ، غُرْفَةٌ لِشَخْصَيْنِ لِمُدَّةِ ثَلَاثِ لَيَالٍ.",
+       "uz": "Xush kelibsiz. Ha, ikki kishilik xona, uch kechaga."
+      },
+      {
+       "id": "s36_1_3",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "هَلِ الْفُطُورُ مَشْمُولٌ فِي السِّعْرِ؟",
+       "uz": "Nonushta narxga kiradimi?"
+      },
+      {
+       "id": "s36_1_4",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "نَعَمْ، الْفُطُورُ مِنَ السَّابِعَةِ إِلَى الْعَاشِرَةِ فِي الْمَطْعَمِ.",
+       "uz": "Ha, nonushta restoranda, soat yettidan oʻngacha."
+      },
+      {
+       "id": "s36_1_5",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "وَهَلْ فِي الْغُرْفَةِ إِنْتَرْنِتْ؟",
+       "uz": "Xonada internet bormi?"
+      },
+      {
+       "id": "s36_1_6",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "طَبْعًا، وَكَلِمَةُ السِّرِّ مَكْتُوبَةٌ عَلَى الْبِطَاقَةِ. هَذَا مِفْتَاحُ الْغُرْفَةِ.",
+       "uz": "Albatta, parol kartada yozilgan. Mana xona kaliti."
+      },
+      {
+       "id": "s36_1_7",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "شُكْرًا. فِي أَيِّ طَابَقٍ الْغُرْفَةُ؟",
+       "uz": "Rahmat. Xona nechanchi qavatda?"
+      },
+      {
+       "id": "s36_1_8",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "فِي الطَّابَقِ الْخَامِسِ، رَقْمُ خَمْسِمِئَةٍ وَعَشَرَةٍ.",
+       "uz": "Beshinchi qavatda, 510-xona."
+      }
+     ]
+    },
+    {
+     "nom": "Konditsioner ishlamayapti",
+     "qatorlar": [
+      {
+       "id": "s36_2_1",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "آلُو، أَنَا فِي الْغُرْفَةِ ثَلَاثِمِئَةٍ وَأَرْبَعَةٍ. الْمُكَيِّفُ لَا يَعْمَلُ.",
+       "uz": "Allo, men 304-xonadaman. Konditsioner ishlamayapti."
+      },
+      {
+       "id": "s36_2_2",
+       "k": "madina",
+       "jins": "a",
+       "ar": "آسِفَةٌ جِدًّا. سَنُرْسِلُ الْفَنِّيَّ حَالًا.",
+       "uz": "Juda uzr. Hozir texnik yuboramiz."
+      },
+      {
+       "id": "s36_2_3",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "وَأَحْتَاجُ إِلَى مِنْشَفَةٍ إِضَافِيَّةٍ، مِنْ فَضْلِكِ.",
+       "uz": "Yana qoʻshimcha sochiq kerak, iltimos."
+      },
+      {
+       "id": "s36_2_4",
+       "k": "madina",
+       "jins": "a",
+       "ar": "حَاضِرٌ. هَلْ تَحْتَاجِينَ شَيْئًا آخَرَ؟",
+       "uz": "Xoʻp. Yana biror narsa kerakmi?"
+      },
+      {
+       "id": "s36_2_5",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "مَتَى يَجِبُ أَنْ نُغَادِرَ الْغُرْفَةَ غَدًا؟",
+       "uz": "Ertaga xonani qachon boʻshatishimiz kerak?"
+      },
+      {
+       "id": "s36_2_6",
+       "k": "madina",
+       "jins": "a",
+       "ar": "قَبْلَ السَّاعَةِ الثَّانِيَةَ عَشْرَةَ ظُهْرًا.",
+       "uz": "Peshin soat oʻn ikkigacha."
+      },
+      {
+       "id": "s36_2_7",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "الْغُرْفَةُ أَصْبَحَتْ بَارِدَةً الْآنَ، الْحَمْدُ لِلَّهِ!",
+       "uz": "Xona endi salqin boʻldi, Allohga shukr!"
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s36_m",
+    "jins": "e",
+    "ar": "نَزَلْنَا فِي فُنْدُقٍ صَغِيرٍ فِي وَسَطِ سَمَرْقَنْد. كَانَ الْمُوَظَّفُونَ لُطَفَاءَ، وَالْغُرْفَةُ نَظِيفَةً وَهَادِئَةً. مِنْ نَافِذَتِنَا كُنَّا نَرَى قِبَابَ الرِّيجِسْتَانِ الزَّرْقَاءَ. وَفِي الصَّبَاحِ قَدَّمُوا لَنَا فُطُورًا لَذِيذًا فِيهِ خُبْزٌ سَاخِنٌ وَعَسَلٌ وَفَوَاكِهُ.",
+    "uz": "Samarqand markazidagi kichik mehmonxonaga joylashdik. Xodimlar xushmuomala, xona toza va tinch edi. Derazamizdan Registonning moviy gumbazlarini koʻrardik. Ertalab bizga issiq non, asal va mevalardan iborat mazali nonushta berishdi."
+   }
+  },
+  {
+   "id": "s37",
+   "daraja": 3,
+   "cefr": "B1",
+   "nom": "Bankda",
+   "ar": "فِي الْبَنْكِ",
+   "ikon": "🏦",
+   "suhbatlar": [
+    {
+     "nom": "Hisob ochish",
+     "qatorlar": [
+      {
+       "id": "s37_1_1",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "أُرِيدُ أَنْ أَفْتَحَ حِسَابًا جَدِيدًا.",
+       "uz": "Yangi hisob ochmoqchiman."
+      },
+      {
+       "id": "s37_1_2",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "أَهْلًا. هَلْ مَعَكَ بِطَاقَةُ الْهُوِيَّةِ؟",
+       "uz": "Xush kelibsiz. Shaxsiy guvohnomangiz bormi?"
+      },
+      {
+       "id": "s37_1_3",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "نَعَمْ، تَفَضَّلْ.",
+       "uz": "Ha, marhamat."
+      },
+      {
+       "id": "s37_1_4",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "اِمْلَأْ هَذِهِ الِاسْتِمَارَةَ، وَوَقِّعْ هُنَا فِي الْأَسْفَلِ.",
+       "uz": "Bu anketani toʻldiring va pastda imzo qoʻying."
+      },
+      {
+       "id": "s37_1_5",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "هَلْ يُمْكِنُهُ أَنْ يَحْصُلَ عَلَى بِطَاقَةٍ بَنْكِيَّةٍ الْيَوْمَ؟",
+       "uz": "Bugun bank kartasini ola oladimi?"
+      },
+      {
+       "id": "s37_1_6",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "نَعَمْ، سَتَكُونُ جَاهِزَةً بَعْدَ عِشْرِينَ دَقِيقَةً.",
+       "uz": "Ha, yigirma daqiqadan keyin tayyor boʻladi."
+      },
+      {
+       "id": "s37_1_7",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "وَهَلْ أَسْتَطِيعُ أَنْ أَسْتَخْدِمَ التَّطْبِيقَ عَلَى الْهَاتِفِ؟",
+       "uz": "Telefondagi ilovadan foydalana olamanmi?"
+      },
+      {
+       "id": "s37_1_8",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "طَبْعًا، وَيُمْكِنُكَ أَنْ تَدْفَعَ الْفَوَاتِيرَ مِنْهُ أَيْضًا.",
+       "uz": "Albatta, u orqali toʻlovlarni ham qilishingiz mumkin."
+      }
+     ]
+    },
+    {
+     "nom": "Pul almashtirish",
+     "qatorlar": [
+      {
+       "id": "s37_2_1",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "أُرِيدُ أَنْ أُحَوِّلَ مِئَةَ دُولَارٍ إِلَى السُّومِ.",
+       "uz": "Yuz dollarni soʻmga almashtirmoqchiman."
+      },
+      {
+       "id": "s37_2_2",
+       "k": "madina",
+       "jins": "a",
+       "ar": "سِعْرُ الصَّرْفِ الْيَوْمَ مَكْتُوبٌ عَلَى الشَّاشَةِ.",
+       "uz": "Bugungi kurs ekranda yozilgan."
+      },
+      {
+       "id": "s37_2_3",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "هَلْ هُنَاكَ عُمُولَةٌ؟",
+       "uz": "Komissiya bormi?"
+      },
+      {
+       "id": "s37_2_4",
+       "k": "madina",
+       "jins": "a",
+       "ar": "لَا، لَا تُوجَدُ عُمُولَةٌ. تَفَضَّلِي الْمَبْلَغَ وَالْإِيصَالَ.",
+       "uz": "Yoʻq, komissiya yoʻq. Mana pul va kvitansiya."
+      },
+      {
+       "id": "s37_2_5",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "عُدِّي النُّقُودَ قَبْلَ أَنْ تَخْرُجِي.",
+       "uz": "Chiqishdan oldin pulni sanang."
+      },
+      {
+       "id": "s37_2_6",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "عَدَدْتُهَا، كُلُّ شَيْءٍ صَحِيحٌ.",
+       "uz": "Sanadim, hammasi toʻgʻri."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s37_m",
+    "jins": "e",
+    "ar": "الْبُنُوكُ الْيَوْمَ تُقَدِّمُ خِدْمَاتٍ كَثِيرَةً عَبْرَ الْهَاتِفِ. يَسْتَطِيعُ الْإِنْسَانُ أَنْ يُرْسِلَ الْمَالَ، وَيَدْفَعَ فَوَاتِيرَ الْكَهْرَبَاءِ وَالْمَاءِ، دُونَ أَنْ يَذْهَبَ إِلَى الْبَنْكِ. وَلَكِنْ يَجِبُ أَنْ نَحْفَظَ كَلِمَةَ السِّرِّ، وَأَلَّا نُعْطِيَهَا لِأَيِّ شَخْصٍ.",
+    "uz": "Bugun banklar telefon orqali koʻp xizmat koʻrsatadi. Inson bankka bormasdan pul joʻnata oladi, elektr va suv toʻlovlarini qila oladi. Lekin parolni sir saqlashimiz va uni hech kimga bermasligimiz kerak."
+   }
+  },
+  {
+   "id": "s38",
+   "daraja": 3,
+   "cefr": "B1",
+   "nom": "Ish suhbati",
+   "ar": "مُقَابَلَةُ عَمَلٍ",
+   "ikon": "💼",
+   "suhbatlar": [
+    {
+     "nom": "Oʻzingiz haqingizda",
+     "qatorlar": [
+      {
+       "id": "s38_1_1",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "حَدِّثْنِي عَنْ نَفْسِكَ قَلِيلًا.",
+       "uz": "Oʻzingiz haqingizda biroz gapirib bering."
+      },
+      {
+       "id": "s38_1_2",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "اِسْمِي جَاسُور. تَخَرَّجْتُ فِي كُلِّيَّةِ الِاقْتِصَادِ قَبْلَ سَنَتَيْنِ.",
+       "uz": "Ismim Jasur. Ikki yil oldin iqtisod fakultetini tugatganman."
+      },
+      {
+       "id": "s38_1_3",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "هَلْ عِنْدَكَ خِبْرَةٌ فِي الْعَمَلِ؟",
+       "uz": "Ish tajribangiz bormi?"
+      },
+      {
+       "id": "s38_1_4",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "نَعَمْ، عَمِلْتُ مُحَاسِبًا فِي شَرِكَةٍ صَغِيرَةٍ.",
+       "uz": "Ha, kichik kompaniyada hisobchi boʻlib ishlaganman."
+      },
+      {
+       "id": "s38_1_5",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "لِمَاذَا تُرِيدُ أَنْ تَعْمَلَ مَعَنَا؟",
+       "uz": "Nega biz bilan ishlamoqchisiz?"
+      },
+      {
+       "id": "s38_1_6",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "لِأَنَّ شَرِكَتَكُمْ كَبِيرَةٌ، وَأُرِيدُ أَنْ أَتَعَلَّمَ وَأَتَطَوَّرَ.",
+       "uz": "Chunki kompaniyangiz katta, men oʻrganib, rivojlanmoqchiman."
+      },
+      {
+       "id": "s38_1_7",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "وَهَلْ تَتَكَلَّمُ لُغَاتٍ أُخْرَى؟",
+       "uz": "Boshqa tillarda gapirasizmi?"
+      },
+      {
+       "id": "s38_1_8",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "أَتَكَلَّمُ الرُّوسِيَّةَ وَالْإِنْجِلِيزِيَّةَ، وَأَتَعَلَّمُ الْعَرَبِيَّةَ الْآنَ.",
+       "uz": "Ruscha va inglizcha gapiraman, hozir arab tilini oʻrganyapman."
+      },
+      {
+       "id": "s38_1_9",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "مُمْتَازٌ. سَنَتَّصِلُ بِكَ خِلَالَ أُسْبُوعٍ.",
+       "uz": "Ajoyib. Bir hafta ichida siz bilan bogʻlanamiz."
+      }
+     ]
+    },
+    {
+     "nom": "Suhbatdan keyin",
+     "qatorlar": [
+      {
+       "id": "s38_2_1",
+       "k": "madina",
+       "jins": "a",
+       "ar": "كَيْفَ كَانَتْ مُقَابَلَةُ الْعَمَلِ يَا زَرِينَة؟",
+       "uz": "Ish suhbati qanday oʻtdi, Zarina?"
+      },
+      {
+       "id": "s38_2_2",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "كَانَتْ جَيِّدَةً، وَلَكِنَّنِي كُنْتُ مُتَوَتِّرَةً.",
+       "uz": "Yaxshi oʻtdi, lekin hayajonlandim."
+      },
+      {
+       "id": "s38_2_3",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "مَاذَا سَأَلُوكِ؟",
+       "uz": "Sizdan nimalarni soʻrashdi?"
+      },
+      {
+       "id": "s38_2_4",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "سَأَلُونِي عَنْ دِرَاسَتِي وَخِبْرَتِي وَأَهْدَافِي.",
+       "uz": "Oʻqishim, tajribam va maqsadlarim haqida soʻrashdi."
+      },
+      {
+       "id": "s38_2_5",
+       "k": "madina",
+       "jins": "a",
+       "ar": "وَمَتَى سَيُخْبِرُونَكِ بِالنَّتِيجَةِ؟",
+       "uz": "Natijani qachon aytishadi?"
+      },
+      {
+       "id": "s38_2_6",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "بَعْدَ أُسْبُوعٍ. أَتَمَنَّى أَنْ يَقْبَلُونِي.",
+       "uz": "Bir haftadan keyin. Qabul qilishlarini istayman."
+      },
+      {
+       "id": "s38_2_7",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "سَيَقْبَلُونَكِ إِنْ شَاءَ اللَّهُ، فَأَنْتِ مُجْتَهِدَةٌ.",
+       "uz": "Inshaalloh qabul qilishadi, siz tirishqoqsiz."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s38_m",
+    "jins": "e",
+    "ar": "قَبْلَ مُقَابَلَةِ الْعَمَلِ يَجِبُ أَنْ تَسْتَعِدَّ جَيِّدًا. اِقْرَأْ عَنِ الشَّرِكَةِ، وَحَضِّرْ سِيرَتَكَ الذَّاتِيَّةَ، وَالْبَسْ مَلَابِسَ مُرَتَّبَةً. فِي الْمُقَابَلَةِ تَكَلَّمْ بِوُضُوحٍ وَثِقَةٍ، وَلَا تَتَأَخَّرْ عَنِ الْمَوْعِدِ. وَفِي النِّهَايَةِ اشْكُرْ مَنْ قَابَلَكَ.",
+    "uz": "Ish suhbatidan oldin yaxshi tayyorlanishingiz kerak. Kompaniya haqida oʻqing, rezyumeingizni tayyorlang va ozoda kiyining. Suhbatda aniq va ishonch bilan gapiring, belgilangan vaqtdan kechikmang. Oxirida suhbatdoshingizga rahmat ayting."
+   }
+  },
+  {
+   "id": "s39",
+   "daraja": 3,
+   "cefr": "B1+",
+   "nom": "Zavodda",
+   "ar": "فِي الْمَصْنَعِ",
+   "ikon": "🏭",
+   "suhbatlar": [
+    {
+     "nom": "Poyabzal zavodi",
+     "qatorlar": [
+      {
+       "id": "s39_1_1",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "أَهْلًا بِكُمَا فِي مَصْنَعِنَا. هُنَا نَصْنَعُ الْأَحْذِيَةَ.",
+       "uz": "Zavodimizga xush kelibsizlar. Bu yerda poyabzal ishlab chiqaramiz."
+      },
+      {
+       "id": "s39_1_2",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "كَمْ زَوْجًا تَصْنَعُونَ فِي الْيَوْمِ؟",
+       "uz": "Kuniga necha juft ishlab chiqarasizlar?"
+      },
+      {
+       "id": "s39_1_3",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "نَحْوَ أَلْفِ زَوْجٍ.",
+       "uz": "Taxminan ming juft."
+      },
+      {
+       "id": "s39_1_4",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "وَمِنْ أَيْنَ تَشْتَرُونَ الْجِلْدَ؟",
+       "uz": "Terini qayerdan sotib olasizlar?"
+      },
+      {
+       "id": "s39_1_5",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "نَشْتَرِي أَغْلَبَهُ مِنَ السُّوقِ الْمَحَلِّيِّ.",
+       "uz": "Asosan mahalliy bozordan olamiz."
+      },
+      {
+       "id": "s39_1_6",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "وَأَيْنَ تَبِيعُونَ الْمُنْتَجَاتِ؟",
+       "uz": "Mahsulotlarni qayerda sotasizlar?"
+      },
+      {
+       "id": "s39_1_7",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "نَبِيعُهَا فِي أُوزْبَكِسْتَان، وَنُصَدِّرُ جُزْءًا مِنْهَا إِلَى الْخَارِجِ.",
+       "uz": "Oʻzbekistonda sotamiz, bir qismini chet elga eksport qilamiz."
+      },
+      {
+       "id": "s39_1_8",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "عَمَلٌ رَائِعٌ! هَلْ يُمْكِنُ أَنْ نَرَى خَطَّ الْإِنْتَاجِ؟",
+       "uz": "Ajoyib ish! Ishlab chiqarish liniyasini koʻrsak boʻladimi?"
+      },
+      {
+       "id": "s39_1_9",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "طَبْعًا، تَفَضَّلَا مَعِي.",
+       "uz": "Albatta, men bilan yuringlar."
+      }
+     ]
+    },
+    {
+     "nom": "Toʻqimachilik fabrikasi",
+     "qatorlar": [
+      {
+       "id": "s39_2_1",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "تَعْمَلُ أُخْتِي فِي مَصْنَعٍ لِلنَّسِيجِ.",
+       "uz": "Opam toʻqimachilik fabrikasida ishlaydi."
+      },
+      {
+       "id": "s39_2_2",
+       "k": "madina",
+       "jins": "a",
+       "ar": "هَلْ عَمَلُهَا مُتْعِبٌ؟",
+       "uz": "Ishi charchatadimi?"
+      },
+      {
+       "id": "s39_2_3",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "قَلِيلًا، لِأَنَّهَا تَقِفُ سَاعَاتٍ طَوِيلَةً. وَلَكِنَّهَا تُحِبُّ عَمَلَهَا.",
+       "uz": "Biroz, chunki uzoq soat tik turadi. Lekin ishini yaxshi koʻradi."
+      },
+      {
+       "id": "s39_2_4",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "مَا الَّذِي يَصْنَعُونَهُ هُنَاكَ؟",
+       "uz": "U yerda nima ishlab chiqarishadi?"
+      },
+      {
+       "id": "s39_2_5",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "يَصْنَعُونَ الْأَقْمِشَةَ الْقُطْنِيَّةَ، وَيُصَدِّرُونَهَا إِلَى دُوَلٍ كَثِيرَةٍ.",
+       "uz": "Paxta matolari ishlab chiqarib, koʻp davlatlarga eksport qilishadi."
+      },
+      {
+       "id": "s39_2_6",
+       "k": "madina",
+       "jins": "a",
+       "ar": "الْقُطْنُ الْأُوزْبَكِيُّ مَشْهُورٌ فِي الْعَالَمِ.",
+       "uz": "Oʻzbek paxtasi dunyoda mashhur."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s39_m",
+    "jins": "e",
+    "ar": "تَطَوَّرَتِ الصِّنَاعَةُ فِي أُوزْبَكِسْتَان كَثِيرًا فِي السَّنَوَاتِ الْأَخِيرَةِ. فُتِحَتْ مَصَانِعُ جَدِيدَةٌ لِلسَّيَّارَاتِ وَالنَّسِيجِ وَالْأَغْذِيَةِ. هَذِهِ الْمَصَانِعُ تُوَفِّرُ فُرَصَ عَمَلٍ لِلشَّبَابِ، وَتُصَدِّرُ مُنْتَجَاتِهَا إِلَى الْخَارِجِ. وَهَكَذَا يَنْمُو اقْتِصَادُ الْبِلَادِ.",
+    "uz": "Soʻnggi yillarda Oʻzbekistonda sanoat ancha rivojlandi. Avtomobil, toʻqimachilik va oziq-ovqat uchun yangi zavodlar ochildi. Bu zavodlar yoshlarga ish oʻrinlari yaratadi va mahsulotlarini chet elga eksport qiladi. Shu tariqa mamlakat iqtisodi oʻsadi."
+   }
+  },
+  {
+   "id": "s40",
+   "daraja": 3,
+   "cefr": "B1+",
+   "nom": "Internetdan xarid",
+   "ar": "التَّسَوُّقُ عَبْرَ الْإِنْتَرْنِتْ",
+   "ikon": "📦",
+   "suhbatlar": [
+    {
+     "nom": "Yangi soat",
+     "qatorlar": [
+      {
+       "id": "s40_1_1",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "اِشْتَرَيْتُ هَذِهِ السَّاعَةَ مِنَ الْإِنْتَرْنِتْ.",
+       "uz": "Bu soatni internetdan sotib oldim."
+      },
+      {
+       "id": "s40_1_2",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "جَمِيلَةٌ! كَمْ يَوْمًا اسْتَغْرَقَ التَّوْصِيلُ؟",
+       "uz": "Chiroyli! Yetkazib berish necha kun oldi?"
+      },
+      {
+       "id": "s40_1_3",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "ثَلَاثَةَ أَيَّامٍ فَقَطْ، وَوَصَلَتْ إِلَى بَابِ الْبَيْتِ.",
+       "uz": "Atigi uch kun, uyning eshigigacha keldi."
+      },
+      {
+       "id": "s40_1_4",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "أَنَا لَا أَثِقُ بِالشِّرَاءِ مِنَ الْإِنْتَرْنِتْ.",
+       "uz": "Men internetdan xarid qilishga ishonmayman."
+      },
+      {
+       "id": "s40_1_5",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "لِمَاذَا؟",
+       "uz": "Nega?"
+      },
+      {
+       "id": "s40_1_6",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "مَرَّةً طَلَبْتُ قَمِيصًا، فَوَصَلَنِي مَقَاسٌ آخَرُ.",
+       "uz": "Bir marta koʻylak buyurtma qilgandim, boshqa oʻlcham keldi."
+      },
+      {
+       "id": "s40_1_7",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "يُمْكِنُكَ أَنْ تُرْجِعَهُ وَتَسْتَبْدِلَهُ. أَغْلَبُ الْمَوَاقِعِ تَسْمَحُ بِذَلِكَ.",
+       "uz": "Uni qaytarib almashtirishingiz mumkin. Aksar saytlar bunga ruxsat beradi."
+      },
+      {
+       "id": "s40_1_8",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "وَاقْرَأْ تَعْلِيقَاتِ الْمُشْتَرِينَ قَبْلَ الشِّرَاءِ.",
+       "uz": "Xariddan oldin xaridorlarning sharhlarini ham oʻqing."
+      }
+     ]
+    },
+    {
+     "nom": "Qanday toʻlaysiz?",
+     "qatorlar": [
+      {
+       "id": "s40_2_1",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "هَلْ تَدْفَعِينَ بِالْبِطَاقَةِ أَمْ نَقْدًا عِنْدَ الِاسْتِلَامِ؟",
+       "uz": "Karta bilan toʻlaysizmi yoki olganda naqd?"
+      },
+      {
+       "id": "s40_2_2",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "أُفَضِّلُ الدَّفْعَ عِنْدَ الِاسْتِلَامِ، فَهُوَ أَكْثَرُ أَمَانًا.",
+       "uz": "Olganda toʻlashni afzal koʻraman, u xavfsizroq."
+      },
+      {
+       "id": "s40_2_3",
+       "k": "madina",
+       "jins": "a",
+       "ar": "وَأَنَا أَدْفَعُ بِالْبِطَاقَةِ لِأَنَّهُ أَسْهَلُ.",
+       "uz": "Men esa karta bilan toʻlayman, chunki osonroq."
+      },
+      {
+       "id": "s40_2_4",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "مَاذَا طَلَبْتِ هَذِهِ الْمَرَّةَ يَا مَدِينَة؟",
+       "uz": "Bu safar nima buyurtma qildingiz, Madina?"
+      },
+      {
+       "id": "s40_2_5",
+       "k": "madina",
+       "jins": "a",
+       "ar": "طَلَبْتُ كُتُبًا لِلْأَطْفَالِ بِاللُّغَةِ الْعَرَبِيَّةِ.",
+       "uz": "Arab tilidagi bolalar kitoblarini buyurtma qildim."
+      },
+      {
+       "id": "s40_2_6",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "فِكْرَةٌ جَمِيلَةٌ! أَرْسِلِي لِي رَابِطَ الْمَوْقِعِ.",
+       "uz": "Ajoyib fikr! Sayt havolasini menga yuboring."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s40_m",
+    "jins": "e",
+    "ar": "أَصْبَحَ التَّسَوُّقُ عَبْرَ الْإِنْتَرْنِتْ جُزْءًا مِنْ حَيَاتِنَا الْيَوْمِيَّةِ. فَهُوَ يُوَفِّرُ الْوَقْتَ، وَيُمَكِّنُنَا مِنْ مُقَارَنَةِ الْأَسْعَارِ بِسُهُولَةٍ. وَلَكِنْ يَجِبُ أَنْ نَشْتَرِيَ مِنْ مَوَاقِعَ مَعْرُوفَةٍ، وَأَنْ نَقْرَأَ شُرُوطَ الْإِرْجَاعِ قَبْلَ الدَّفْعِ.",
+    "uz": "Internet orqali xarid kundalik hayotimizning bir qismiga aylandi. U vaqtni tejaydi va narxlarni osongina solishtirish imkonini beradi. Lekin taniqli saytlardan xarid qilishimiz va toʻlovdan oldin qaytarish shartlarini oʻqishimiz kerak."
+   }
+  },
+  {
+   "id": "s41",
+   "daraja": 3,
+   "cefr": "B1+",
+   "nom": "Shikoyat",
+   "ar": "الشَّكْوَى",
+   "ikon": "📝",
+   "suhbatlar": [
+    {
+     "nom": "Buzilgan mashina",
+     "qatorlar": [
+      {
+       "id": "s41_1_1",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "لَوْ سَمَحْتَ، أُرِيدُ أَنْ أُقَدِّمَ شَكْوَى.",
+       "uz": "Ruxsat bersangiz, shikoyat bildirmoqchiman."
+      },
+      {
+       "id": "s41_1_2",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "تَفَضَّلْ، مَا الْمُشْكِلَةُ؟",
+       "uz": "Marhamat, muammo nima?"
+      },
+      {
+       "id": "s41_1_3",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "اِشْتَرَيْتُ هَذِهِ الْغَسَّالَةَ قَبْلَ أُسْبُوعٍ، وَهِيَ لَا تَعْمَلُ الْآنَ.",
+       "uz": "Bu kir yuvish mashinasini bir hafta oldin olgandim, hozir ishlamayapti."
+      },
+      {
+       "id": "s41_1_4",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "أَنَا آسِفٌ. هَلْ مَعَكَ فَاتُورَةُ الشِّرَاءِ؟",
+       "uz": "Uzr. Xarid cheki yoningizdami?"
+      },
+      {
+       "id": "s41_1_5",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "نَعَمْ، وَالضَّمَانُ لِمُدَّةِ سَنَتَيْنِ.",
+       "uz": "Ha, kafolati esa ikki yil."
+      },
+      {
+       "id": "s41_1_6",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "سَنُرْسِلُ فَنِّيًّا إِلَى بَيْتِكَ غَدًا لِيُصْلِحَهَا.",
+       "uz": "Ertaga tuzatish uchun uyingizga texnik yuboramiz."
+      },
+      {
+       "id": "s41_1_7",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "وَإِذَا لَمْ يَسْتَطِعْ إِصْلَاحَهَا؟",
+       "uz": "Agar tuzata olmasa-chi?"
+      },
+      {
+       "id": "s41_1_8",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "فِي هَذِهِ الْحَالَةِ نُبَدِّلُهَا بِغَسَّالَةٍ جَدِيدَةٍ.",
+       "uz": "Bu holda yangisiga almashtiramiz."
+      }
+     ]
+    },
+    {
+     "nom": "Restoranda",
+     "qatorlar": [
+      {
+       "id": "s41_2_1",
+       "k": "madina",
+       "jins": "a",
+       "ar": "لَوْ سَمَحْتِ، طَلَبْنَا الطَّعَامَ قَبْلَ سَاعَةٍ وَلَمْ يَصِلْ بَعْدُ.",
+       "uz": "Kechirasiz, bir soat oldin ovqat buyurtma qilgandik, haligacha kelmadi."
+      },
+      {
+       "id": "s41_2_2",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "أَعْتَذِرُ مِنْكُمَا. الْمَطْبَخُ مَشْغُولٌ جِدًّا الْيَوْمَ.",
+       "uz": "Ikkalangizdan uzr soʻrayman. Bugun oshxona juda band."
+      },
+      {
+       "id": "s41_2_3",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "وَالْحَسَاءُ الَّذِي وَصَلَ كَانَ بَارِدًا.",
+       "uz": "Kelgan shoʻrva esa sovuq edi."
+      },
+      {
+       "id": "s41_2_4",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "سَأُغَيِّرُهُ فَوْرًا، وَالْحَلْوَى عَلَى حِسَابِ الْمَطْعَمِ.",
+       "uz": "Darhol almashtiraman, shirinlik esa restoran hisobidan."
+      },
+      {
+       "id": "s41_2_5",
+       "k": "madina",
+       "jins": "a",
+       "ar": "شُكْرًا عَلَى تَفَهُّمِكِ.",
+       "uz": "Tushunganingiz uchun rahmat."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s41_m",
+    "jins": "e",
+    "ar": "عِنْدَمَا نُقَدِّمُ شَكْوَى، يَجِبُ أَنْ نَتَكَلَّمَ بِهُدُوءٍ وَأَدَبٍ. نَشْرَحُ الْمُشْكِلَةَ بِوُضُوحٍ، وَنَحْتَفِظُ بِالْفَاتُورَةِ وَالْوَثَائِقِ. الصُّرَاخُ لَا يَحُلُّ الْمُشْكِلَةَ، أَمَّا الْكَلَامُ الْهَادِئُ فَيُسَاعِدُ عَلَى الْوُصُولِ إِلَى حَلٍّ سَرِيعٍ.",
+    "uz": "Shikoyat qilganimizda xotirjam va odob bilan gapirishimiz kerak. Muammoni aniq tushuntiramiz, chek va hujjatlarni saqlaymiz. Baqirish muammoni hal qilmaydi, xotirjam gap esa tez yechim topishga yordam beradi."
+   }
+  },
+  {
+   "id": "s42",
+   "daraja": 3,
+   "cefr": "B1+",
+   "nom": "Uchrashuv",
+   "ar": "الْمَوْعِدُ",
+   "ikon": "📆",
+   "suhbatlar": [
+    {
+     "nom": "Payshanba kuni",
+     "qatorlar": [
+      {
+       "id": "s42_1_1",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "هَلْ أَنْتَ مَشْغُولٌ يَوْمَ الْخَمِيسِ؟",
+       "uz": "Payshanba kuni bandmisiz?"
+      },
+      {
+       "id": "s42_1_2",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "فِي الصَّبَاحِ نَعَمْ، وَلَكِنَّنِي فَارِغٌ بَعْدَ الظُّهْرِ. لِمَاذَا؟",
+       "uz": "Ertalab bandman, lekin tushdan keyin boʻshman. Nega?"
+      },
+      {
+       "id": "s42_1_3",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "أُرِيدُ أَنْ نَلْتَقِيَ لِنَتَحَدَّثَ عَنِ الْمَشْرُوعِ الْجَدِيدِ.",
+       "uz": "Yangi loyiha haqida gaplashish uchun uchrashmoqchiman."
+      },
+      {
+       "id": "s42_1_4",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "حَسَنًا. أَيْنَ نَلْتَقِي؟",
+       "uz": "Yaxshi. Qayerda uchrashamiz?"
+      },
+      {
+       "id": "s42_1_5",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "فِي الْمَقْهَى الْقَرِيبِ مِنَ الْجَامِعَةِ، فِي السَّاعَةِ الثَّالِثَةِ.",
+       "uz": "Universitet yaqinidagi qahvaxonada, soat uchda."
+      },
+      {
+       "id": "s42_1_6",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "هَلْ يُمْكِنُنِي أَنْ أَحْضُرَ مَعَكُمَا؟",
+       "uz": "Sizlar bilan kelsam boʻladimi?"
+      },
+      {
+       "id": "s42_1_7",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "بِالطَّبْعِ، سَيَكُونُ رَأْيُكَ مُفِيدًا.",
+       "uz": "Albatta, fikringiz foydali boʻladi."
+      },
+      {
+       "id": "s42_1_8",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "اِتَّفَقْنَا إِذَنْ. إِلَى اللِّقَاءِ يَوْمَ الْخَمِيسِ.",
+       "uz": "Kelishdik unda. Payshanba kuni koʻrishguncha."
+      }
+     ]
+    },
+    {
+     "nom": "Keyinga qoldirish",
+     "qatorlar": [
+      {
+       "id": "s42_2_1",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "يَا مَدِينَة، هَلْ يُمْكِنُ أَنْ نُؤَجِّلَ مَوْعِدَنَا؟",
+       "uz": "Madina, uchrashuvimizni keyinga qoldirsak boʻladimi?"
+      },
+      {
+       "id": "s42_2_2",
+       "k": "madina",
+       "jins": "a",
+       "ar": "لِمَاذَا؟ هَلْ حَدَثَ شَيْءٌ؟",
+       "uz": "Nega? Biror narsa boʻldimi?"
+      },
+      {
+       "id": "s42_2_3",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "عِنْدِي امْتِحَانٌ غَدًا، وَيَجِبُ أَنْ أُذَاكِرَ.",
+       "uz": "Ertaga imtihonim bor, tayyorlanishim kerak."
+      },
+      {
+       "id": "s42_2_4",
+       "k": "madina",
+       "jins": "a",
+       "ar": "لَا مُشْكِلَةَ. مَا رَأْيُكِ فِي يَوْمِ السَّبْتِ؟",
+       "uz": "Muammo yoʻq. Shanba kuniga nima deysiz?"
+      },
+      {
+       "id": "s42_2_5",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "السَّبْتُ مُنَاسِبٌ جِدًّا. وَنَدْعُو نِيلُوفَر أَيْضًا.",
+       "uz": "Shanba juda mos. Nilufarni ham chaqiramiz."
+      },
+      {
+       "id": "s42_2_6",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "سَأَكُونُ مَعَكُمَا بِكُلِّ سُرُورٍ!",
+       "uz": "Jon deb sizlar bilan boʻlaman!"
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s42_m",
+    "jins": "e",
+    "ar": "احْتِرَامُ الْمَوَاعِيدِ مِنَ الْأَخْلَاقِ الْحَسَنَةِ. الْإِنْسَانُ الَّذِي يَصِلُ فِي الْوَقْتِ يُظْهِرُ احْتِرَامَهُ لِلْآخَرِينَ. وَإِذَا لَمْ نَسْتَطِعِ الْحُضُورَ، يَجِبُ أَنْ نَتَّصِلَ وَنَعْتَذِرَ قَبْلَ الْمَوْعِدِ، لَا بَعْدَهُ.",
+    "uz": "Vaqtni hurmat qilish yaxshi axloqdandir. Oʻz vaqtida kelgan inson boshqalarga hurmatini koʻrsatadi. Agar kela olmasak, uchrashuvdan keyin emas, oldin qoʻngʻiroq qilib uzr soʻrashimiz kerak."
+   }
+  },
+  {
+   "id": "s43",
+   "daraja": 3,
+   "cefr": "B1+",
+   "nom": "Yaxshi soʻz",
+   "ar": "الْكَلِمَةُ الطَّيِّبَةُ",
+   "ikon": "🌷",
+   "suhbatlar": [
+    {
+     "nom": "Muloyim gap",
+     "qatorlar": [
+      {
+       "id": "s43_1_1",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "لَاحَظْتُ أَنَّ الْمُدِيرَ غَاضِبٌ الْيَوْمَ.",
+       "uz": "Bugun direktor jahldor ekanini payqadim."
+      },
+      {
+       "id": "s43_1_2",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "نَعَمْ، وَلَكِنَّ سَرْدَار تَكَلَّمَ مَعَهُ بِلُطْفٍ، فَهَدَأَ.",
+       "uz": "Ha, lekin Sardor u bilan muloyim gaplashdi va u tinchlandi."
+      },
+      {
+       "id": "s43_1_3",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "الْكَلِمَةُ الطَّيِّبَةُ تَفْتَحُ الْقُلُوبَ.",
+       "uz": "Yaxshi soʻz qalblarni ochadi."
+      },
+      {
+       "id": "s43_1_4",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "صَحِيحٌ. أَحْيَانًا نَنْسَى أَنْ نَقُولَ: شُكْرًا، وَمِنْ فَضْلِكَ.",
+       "uz": "Toʻgʻri. Baʼzan «rahmat» va «iltimos» deyishni unutamiz."
+      },
+      {
+       "id": "s43_1_5",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "وَهَذِهِ الْكَلِمَاتُ الصَّغِيرَةُ لَهَا أَثَرٌ كَبِيرٌ.",
+       "uz": "Bu kichik soʻzlarning taʼsiri esa katta."
+      },
+      {
+       "id": "s43_1_6",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "سَأُحَاوِلُ أَنْ أَبْتَسِمَ دَائِمًا، حَتَّى فِي الْأَيَّامِ الصَّعْبَةِ.",
+       "uz": "Qiyin kunlarda ham doim tabassum qilishga harakat qilaman."
+      }
+     ]
+    },
+    {
+     "nom": "Maqtov va tanqid",
+     "qatorlar": [
+      {
+       "id": "s43_2_1",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "أَمْسِ قَالَتْ لِي مُعَلِّمَتِي: أَنْتِ طَالِبَةٌ مُمْتَازَةٌ.",
+       "uz": "Kecha ustozim menga: «Siz aʼlo talabasiz», dedi."
+      },
+      {
+       "id": "s43_2_2",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "مَا أَجْمَلَ هَذَا الْكَلَامَ! كَيْفَ شَعَرْتِ؟",
+       "uz": "Naqadar goʻzal gap! Oʻzingizni qanday his qildingiz?"
+      },
+      {
+       "id": "s43_2_3",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "فَرِحْتُ كَثِيرًا، وَدَرَسْتُ بِنَشَاطٍ أَكْبَرَ.",
+       "uz": "Juda xursand boʻldim va yanada gʻayrat bilan oʻqidim."
+      },
+      {
+       "id": "s43_2_4",
+       "k": "madina",
+       "jins": "a",
+       "ar": "الْمَدْحُ الصَّادِقُ يُشَجِّعُ الْإِنْسَانَ.",
+       "uz": "Samimiy maqtov insonni ruhlantiradi."
+      },
+      {
+       "id": "s43_2_5",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "وَالنَّقْدُ الْجَارِحُ يُحْزِنُهُ. لِذَلِكَ يَجِبُ أَنْ نَخْتَارَ كَلِمَاتِنَا.",
+       "uz": "Ogʻritadigan tanqid esa xafa qiladi. Shuning uchun soʻzlarimizni tanlashimiz kerak."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s43_m",
+    "jins": "e",
+    "ar": "الْكَلِمَةُ لَهَا قُوَّةٌ عَجِيبَةٌ. كَلِمَةٌ وَاحِدَةٌ قَدْ تُسْعِدُ إِنْسَانًا طَوَالَ الْيَوْمِ، وَكَلِمَةٌ أُخْرَى قَدْ تُحْزِنُهُ. لِذَلِكَ يَخْتَارُ الْعَاقِلُ كَلِمَاتِهِ بِعِنَايَةٍ، وَيَتَكَلَّمُ مَعَ النَّاسِ بِاحْتِرَامٍ، حَتَّى إِذَا اخْتَلَفَ مَعَهُمْ.",
+    "uz": "Soʻzning ajib kuchi bor. Bitta soʻz insonni kun boʻyi xursand qilishi, boshqasi esa uni xafa qilishi mumkin. Shuning uchun aqlli odam soʻzlarini ehtiyotkorlik bilan tanlaydi va odamlar bilan, hatto kelishmasa ham, hurmat bilan gaplashadi."
+   }
+  },
+  {
+   "id": "s44",
+   "daraja": 3,
+   "cefr": "B1+",
+   "nom": "Toʻy",
+   "ar": "حَفْلُ الزِّفَافِ",
+   "ikon": "🎊",
+   "suhbatlar": [
+    {
+     "nom": "Taklifnoma",
+     "qatorlar": [
+      {
+       "id": "s44_1_1",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "هَلْ وَصَلَتْكَ دَعْوَةُ زِفَافِ أَخِي؟",
+       "uz": "Akamning toʻyiga taklifnoma oldingizmi?"
+      },
+      {
+       "id": "s44_1_2",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "نَعَمْ، مُبَارَكٌ! مَتَى الْحَفْلُ بِالضَّبْطِ؟",
+       "uz": "Ha, muborak boʻlsin! Toʻy aniq qachon?"
+      },
+      {
+       "id": "s44_1_3",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "يَوْمَ السَّبْتِ الْقَادِمِ، فِي قَاعَةِ الْوَرْدَةِ.",
+       "uz": "Kelasi shanba, «Gul» toʻyxonasida."
+      },
+      {
+       "id": "s44_1_4",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "مَاذَا نُهْدِي الْعَرُوسَيْنِ؟",
+       "uz": "Kelin-kuyovga nima sovgʻa qilamiz?"
+      },
+      {
+       "id": "s44_1_5",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "مَا رَأْيُكُمَا فِي جِهَازٍ لِلْمَطْبَخِ؟",
+       "uz": "Oshxona jihoziga nima deysizlar?"
+      },
+      {
+       "id": "s44_1_6",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "فِكْرَةٌ جَيِّدَةٌ، فَهُمَا سَيَسْكُنَانِ فِي شَقَّةٍ جَدِيدَةٍ.",
+       "uz": "Yaxshi fikr, ular yangi kvartirada yashashadi."
+      },
+      {
+       "id": "s44_1_7",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "إِذَنْ نَشْتَرِي الْهَدِيَّةَ مَعًا غَدًا.",
+       "uz": "Unda sovgʻani ertaga birga olamiz."
+      }
+     ]
+    },
+    {
+     "nom": "Toʻyxonada",
+     "qatorlar": [
+      {
+       "id": "s44_2_1",
+       "k": "madina",
+       "jins": "a",
+       "ar": "مَا أَجْمَلَ الْقَاعَةَ! وَالزِّينَةُ رَائِعَةٌ.",
+       "uz": "Zal naqadar chiroyli! Bezaklar ajoyib."
+      },
+      {
+       "id": "s44_2_2",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "وَالْعَرُوسُ تَلْبَسُ فُسْتَانًا أَبْيَضَ تَقْلِيدِيًّا.",
+       "uz": "Kelin esa anʼanaviy oq koʻylak kiygan."
+      },
+      {
+       "id": "s44_2_3",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "فِي أَعْرَاسِنَا يُقَدِّمُونَ الْبِلَافَ دَائِمًا، أَلَيْسَ كَذَلِكَ؟",
+       "uz": "Bizning toʻylarimizda doim palov tortishadi, shunday emasmi?"
+      },
+      {
+       "id": "s44_2_4",
+       "k": "madina",
+       "jins": "a",
+       "ar": "بَلَى، فِي الصَّبَاحِ يُقَدِّمُونَ بِلَافَ الْعُرْسِ لِلضُّيُوفِ.",
+       "uz": "Albatta, ertalab mehmonlarga toʻy oshi tortishadi."
+      },
+      {
+       "id": "s44_2_5",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "عَادَاتُنَا جَمِيلَةٌ، وَيَجِبُ أَنْ نُحَافِظَ عَلَيْهَا.",
+       "uz": "Urf-odatlarimiz goʻzal, ularni asrashimiz kerak."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s44_m",
+    "jins": "e",
+    "ar": "الْعُرْسُ فِي أُوزْبَكِسْتَان مُنَاسَبَةٌ كَبِيرَةٌ. يَبْدَأُ الِاسْتِعْدَادُ لَهُ قَبْلَ أَشْهُرٍ. يَجْتَمِعُ الْأَقَارِبُ وَالْجِيرَانُ، وَيُسَاعِدُ بَعْضُهُمْ بَعْضًا. فِي الصَّبَاحِ يُطْبَخُ بِلَافُ الْعُرْسِ فِي قُدُورٍ كَبِيرَةٍ، وَفِي الْمَسَاءِ يُقَامُ الْحَفْلُ فِي قَاعَةٍ وَاسِعَةٍ.",
+    "uz": "Oʻzbekistonda toʻy katta tadbir. Unga tayyorgarlik oylar oldin boshlanadi. Qarindoshlar va qoʻshnilar yigʻilib, bir-biriga yordam beradi. Ertalab katta qozonlarda toʻy oshi damlanadi, kechqurun esa keng zalda bazm boʻladi."
+   }
+  },
+  {
+   "id": "s45",
+   "daraja": 3,
+   "cefr": "B1+",
+   "nom": "Kelajak rejalari",
+   "ar": "خُطَطُ الْمُسْتَقْبَلِ",
+   "ikon": "🎯",
+   "suhbatlar": [
+    {
+     "nom": "Bitirgandan keyin",
+     "qatorlar": [
+      {
+       "id": "s45_1_1",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "مَاذَا سَتَفْعَلُ بَعْدَ التَّخَرُّجِ يَا عَزِيز؟",
+       "uz": "Oʻqishni bitirgach nima qilasiz, Aziz?"
+      },
+      {
+       "id": "s45_1_2",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "سَأُكْمِلُ دِرَاسَتِي فِي الْمَاجِسْتِيرِ، إِنْ شَاءَ اللَّهُ.",
+       "uz": "Inshaalloh, magistraturada oʻqishni davom ettiraman."
+      },
+      {
+       "id": "s45_1_3",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "فِي أُوزْبَكِسْتَان أَمْ فِي الْخَارِجِ؟",
+       "uz": "Oʻzbekistondami yoki chet eldami?"
+      },
+      {
+       "id": "s45_1_4",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "أَتَمَنَّى أَنْ أَدْرُسَ فِي الْخَارِجِ سَنَتَيْنِ، ثُمَّ أَرْجِعَ إِلَى بَلَدِي.",
+       "uz": "Ikki yil chet elda oʻqib, keyin yurtimga qaytishni orzu qilaman."
+      },
+      {
+       "id": "s45_1_5",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "وَأَنَا سَأَفْتَحُ مَشْرُوعًا صَغِيرًا مَعَ أَخِي.",
+       "uz": "Men esa akam bilan kichik biznes ochaman."
+      },
+      {
+       "id": "s45_1_6",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "أَيُّ مَشْرُوعٍ؟",
+       "uz": "Qanday biznes?"
+      },
+      {
+       "id": "s45_1_7",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "مَحَلًّا لِبَيْعِ الْهَوَاتِفِ وَإِصْلَاحِهَا.",
+       "uz": "Telefon sotish va taʼmirlash doʻkoni."
+      },
+      {
+       "id": "s45_1_8",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "بِالتَّوْفِيقِ! الْمُهِمُّ أَنْ نَعْمَلَ بِجِدٍّ وَصَبْرٍ.",
+       "uz": "Omad! Muhimi tirishqoqlik va sabr bilan ishlash."
+      }
+     ]
+    },
+    {
+     "nom": "Oʻn yildan keyin",
+     "qatorlar": [
+      {
+       "id": "s45_2_1",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "أَيْنَ تَرَيْنَ نَفْسَكِ بَعْدَ عَشْرِ سَنَوَاتٍ؟",
+       "uz": "Oʻn yildan keyin oʻzingizni qayerda koʻrasiz?"
+      },
+      {
+       "id": "s45_2_2",
+       "k": "madina",
+       "jins": "a",
+       "ar": "سَأَكُونُ طَبِيبَةَ أَطْفَالٍ، وَسَأَفْتَحُ عِيَادَتِي الْخَاصَّةَ.",
+       "uz": "Bolalar shifokori boʻlaman va oʻz klinikamni ochaman."
+      },
+      {
+       "id": "s45_2_3",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "وَأَنَا أُرِيدُ أَنْ أَكْتُبَ كُتُبًا لِلْأَطْفَالِ.",
+       "uz": "Men esa bolalar uchun kitoblar yozmoqchiman."
+      },
+      {
+       "id": "s45_2_4",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "وَسَوْفَ أُسَافِرُ إِلَى بُلْدَانٍ كَثِيرَةٍ وَأَتَعَلَّمُ لُغَاتِهَا.",
+       "uz": "Men esa koʻp mamlakatlarga sayohat qilib, ularning tillarini oʻrganaman."
+      },
+      {
+       "id": "s45_2_5",
+       "k": "madina",
+       "jins": "a",
+       "ar": "أَحْلَامُنَا جَمِيلَةٌ، وَسَنُحَقِّقُهَا بِالْعَمَلِ.",
+       "uz": "Orzularimiz goʻzal, ularni mehnat bilan amalga oshiramiz."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s45_m",
+    "jins": "e",
+    "ar": "لِكُلِّ إِنْسَانٍ أَحْلَامٌ، وَلَكِنَّ الْحُلْمَ وَحْدَهُ لَا يَكْفِي. يَجِبُ أَنْ نَضَعَ خُطَّةً وَاضِحَةً، وَأَنْ نُقَسِّمَ الْهَدَفَ الْكَبِيرَ إِلَى خُطُوَاتٍ صَغِيرَةٍ. سَأَتَعَلَّمُ كُلَّ يَوْمٍ عَشْرَ كَلِمَاتٍ عَرَبِيَّةٍ، وَبَعْدَ سَنَةٍ سَأَعْرِفُ أَكْثَرَ مِنْ ثَلَاثَةِ آلَافِ كَلِمَةٍ.",
+    "uz": "Har bir insonning orzulari bor, lekin faqat orzu yetarli emas. Aniq reja tuzishimiz va katta maqsadni kichik qadamlarga boʻlishimiz kerak. Men har kuni oʻnta arabcha soʻz oʻrganaman va bir yildan keyin uch mingdan ortiq soʻzni bilaman."
+   }
+  },
+  {
+   "id": "s46",
+   "daraja": 4,
+   "cefr": "B2",
+   "nom": "Masofaviy taʼlim",
+   "ar": "التَّعْلِيمُ عَنْ بُعْدٍ",
+   "ikon": "💻",
+   "suhbatlar": [
+    {
+     "nom": "Fikr almashish",
+     "qatorlar": [
+      {
+       "id": "s46_1_1",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "مَا رَأْيُكَ فِي التَّعْلِيمِ عَنْ بُعْدٍ يَا جَاسُور؟",
+       "uz": "Masofaviy taʼlim haqida fikringiz qanday, Jasur?"
+      },
+      {
+       "id": "s46_1_2",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "أَرَى أَنَّ لَهُ فَوَائِدَ كَثِيرَةً؛ فَهُوَ يُوَفِّرُ الْوَقْتَ وَالْمَالَ.",
+       "uz": "Menimcha, uning foydasi koʻp: vaqt va pulni tejaydi."
+      },
+      {
+       "id": "s46_1_3",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "وَلَكِنَّ الطَّالِبَ يَفْقِدُ التَّوَاصُلَ الْمُبَاشِرَ مَعَ الْمُعَلِّمِ وَزُمَلَائِهِ.",
+       "uz": "Lekin talaba ustoz va kursdoshlari bilan bevosita muloqotni yoʻqotadi."
+      },
+      {
+       "id": "s46_1_4",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "هَذَا صَحِيحٌ، وَلَكِنَّ الدُّرُوسَ الْمُسَجَّلَةَ تَسْمَحُ لَهُ بِأَنْ يُرَاجِعَ مَتَى شَاءَ.",
+       "uz": "Toʻgʻri, lekin yozib olingan darslar xohlagan vaqtda takrorlash imkonini beradi."
+      },
+      {
+       "id": "s46_1_5",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "فِي رَأْيِي، يَحْتَاجُ هَذَا النَّوْعُ مِنَ التَّعْلِيمِ إِلَى إِرَادَةٍ قَوِيَّةٍ.",
+       "uz": "Menimcha, bu turdagi taʼlim kuchli iroda talab qiladi."
+      },
+      {
+       "id": "s46_1_6",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "أَتَّفِقُ مَعَكَ، وَلِذَلِكَ أَعْتَقِدُ أَنَّ الْأَفْضَلَ هُوَ الْجَمْعُ بَيْنَ النَّوْعَيْنِ.",
+       "uz": "Qoʻshilaman, shuning uchun eng yaxshisi ikki turni birlashtirish deb oʻylayman."
+      }
+     ]
+    },
+    {
+     "nom": "Onlayn kurs",
+     "qatorlar": [
+      {
+       "id": "s46_2_1",
+       "k": "madina",
+       "jins": "a",
+       "ar": "هَلْ تَعَلَّمْتِ شَيْئًا مِنَ الْإِنْتَرْنِتْ يَا نِيلُوفَر؟",
+       "uz": "Internetdan biror narsa oʻrgandingizmi, Nilufar?"
+      },
+      {
+       "id": "s46_2_2",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "نَعَمْ، أَخَذْتُ دَوْرَةً فِي التَّصْمِيمِ، وَكَانَتْ مُفِيدَةً جِدًّا.",
+       "uz": "Ha, dizayn kursini oʻtdim, juda foydali boʻldi."
+      },
+      {
+       "id": "s46_2_3",
+       "k": "madina",
+       "jins": "a",
+       "ar": "أَلَمْ تَشْعُرِي بِالْمَلَلِ وَأَنْتِ تَدْرُسِينَ وَحْدَكِ؟",
+       "uz": "Yolgʻiz oʻqiyotganda zerikmadingizmi?"
+      },
+      {
+       "id": "s46_2_4",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "أَحْيَانًا، وَلَكِنَّنِي وَضَعْتُ جَدْوَلًا ثَابِتًا، وَالْتَزَمْتُ بِهِ.",
+       "uz": "Baʼzan, lekin doimiy jadval tuzib, unga amal qildim."
+      },
+      {
+       "id": "s46_2_5",
+       "k": "madina",
+       "jins": "a",
+       "ar": "هَذَا هُوَ سِرُّ النَّجَاحِ: التَّنْظِيمُ وَالِاسْتِمْرَارُ.",
+       "uz": "Muvaffaqiyat siri shu: tartib va izchillik."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s46_m",
+    "jins": "e",
+    "ar": "انْتَشَرَ التَّعْلِيمُ عَنْ بُعْدٍ انْتِشَارًا وَاسِعًا فِي السَّنَوَاتِ الْأَخِيرَةِ. وَيَرَى مُؤَيِّدُوهُ أَنَّهُ يَفْتَحُ أَبْوَابَ الْمَعْرِفَةِ أَمَامَ الْجَمِيعِ، وَخَاصَّةً سُكَّانَ الْقُرَى الْبَعِيدَةِ. أَمَّا مُعَارِضُوهُ فَيَرَوْنَ أَنَّ الشَّاشَةَ لَا تُغْنِي عَنِ الْفَصْلِ الْحَقِيقِيِّ. وَالْحَقِيقَةُ أَنَّ نَجَاحَهُ يَعْتَمِدُ عَلَى الطَّالِبِ نَفْسِهِ قَبْلَ كُلِّ شَيْءٍ.",
+    "uz": "Soʻnggi yillarda masofaviy taʼlim keng tarqaldi. Tarafdorlari u bilim eshiklarini hammaga, ayniqsa uzoq qishloqlar aholisiga ochadi deb hisoblaydi. Muxoliflari esa ekran haqiqiy sinf oʻrnini bosa olmaydi deb biladi. Haqiqat shuki, uning muvaffaqiyati avvalo talabaning oʻziga bogʻliq."
+   }
+  },
+  {
+   "id": "s47",
+   "daraja": 4,
+   "cefr": "B2",
+   "nom": "Yoshlar",
+   "ar": "الشَّبَابُ",
+   "ikon": "🌱",
+   "suhbatlar": [
+    {
+     "nom": "Umumlashtirmaylik",
+     "qatorlar": [
+      {
+       "id": "s47_1_1",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "يُقَالُ إِنَّ الشَّبَابَ الْيَوْمَ لَا يَقْرَؤُونَ وَلَا يَعْمَلُونَ. مَا رَأْيُكَ؟",
+       "uz": "Aytishlaricha, bugungi yoshlar oʻqimaydi ham, ishlamaydi ham. Fikringiz?"
+      },
+      {
+       "id": "s47_1_2",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "لَا أُوَافِقُ عَلَى هَذَا التَّعْمِيمِ. كَثِيرٌ مِنَ الشَّبَابِ يَدْرُسُونَ وَيَعْمَلُونَ فِي وَقْتٍ وَاحِدٍ.",
+       "uz": "Bu umumlashtirishga qoʻshilmayman. Koʻp yoshlar bir vaqtda ham oʻqiydi, ham ishlaydi."
+      },
+      {
+       "id": "s47_1_3",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "وَلَكِنَّ بَعْضَهُمْ يُضَيِّعُ سَاعَاتٍ طَوِيلَةً أَمَامَ الشَّاشَاتِ.",
+       "uz": "Lekin baʼzilari ekran oldida uzoq soatlarni behuda oʻtkazadi."
+      },
+      {
+       "id": "s47_1_4",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "هَذَا صَحِيحٌ، وَالْحَلُّ لَيْسَ فِي اللَّوْمِ، بَلْ فِي تَوْفِيرِ فُرَصٍ مُفِيدَةٍ لَهُمْ.",
+       "uz": "Toʻgʻri, yechim esa ayblashda emas, ularga foydali imkoniyatlar yaratishda."
+      },
+      {
+       "id": "s47_1_5",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "مِثْلَ مَاذَا؟",
+       "uz": "Masalan?"
+      },
+      {
+       "id": "s47_1_6",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "مِثْلَ الْأَنْدِيَةِ الرِّيَاضِيَّةِ، وَدَوْرَاتِ اللُّغَاتِ وَالْبَرْمَجَةِ.",
+       "uz": "Sport klublari, til va dasturlash kurslari kabi."
+      }
+     ]
+    },
+    {
+     "nom": "Bloger ukam",
+     "qatorlar": [
+      {
+       "id": "s47_2_1",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "أَخِي الصَّغِيرُ يُرِيدُ أَنْ يَصِيرَ مُدَوِّنًا مَشْهُورًا.",
+       "uz": "Ukam mashhur bloger boʻlmoqchi."
+      },
+      {
+       "id": "s47_2_2",
+       "k": "madina",
+       "jins": "a",
+       "ar": "هَذَا لَيْسَ سَيِّئًا إِذَا كَانَ يُقَدِّمُ مُحْتَوًى مُفِيدًا.",
+       "uz": "Agar foydali kontent bersa, bu yomon emas."
+      },
+      {
+       "id": "s47_2_3",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "أَخْشَى أَنْ يَتْرُكَ دِرَاسَتَهُ مِنْ أَجْلِ الشُّهْرَةِ.",
+       "uz": "Shuhrat uchun oʻqishini tashlab qoʻyishidan qoʻrqaman."
+      },
+      {
+       "id": "s47_2_4",
+       "k": "madina",
+       "jins": "a",
+       "ar": "تَحَدَّثِي مَعَهُ بِهُدُوءٍ، وَاشْرَحِي لَهُ أَنَّ الْعِلْمَ أَسَاسُ كُلِّ نَجَاحٍ.",
+       "uz": "U bilan xotirjam gaplashing va ilm har qanday muvaffaqiyat asosi ekanini tushuntiring."
+      },
+      {
+       "id": "s47_2_5",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "مَعَكِ حَقٌّ، سَأُشَجِّعُهُ عَلَى الْجَمْعِ بَيْنَ الْأَمْرَيْنِ.",
+       "uz": "Haqsiz, uni ikkalasini birga olib borishga undayman."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s47_m",
+    "jins": "e",
+    "ar": "الشَّبَابُ هُمْ عِمَادُ الْمُجْتَمَعِ وَأَمَلُ الْمُسْتَقْبَلِ. وَفِي أُوزْبَكِسْتَان نَحْوُ نِصْفِ السُّكَّانِ تَحْتَ سِنِّ الثَّلَاثِينَ، وَهَذِهِ طَاقَةٌ كَبِيرَةٌ إِذَا وُجِّهَتْ تَوْجِيهًا صَحِيحًا. فَالتَّعْلِيمُ الْجَيِّدُ، وَفُرَصُ الْعَمَلِ، وَالْقُدْوَةُ الْحَسَنَةُ تَصْنَعُ جِيلًا قَوِيًّا وَمُبْدِعًا.",
+    "uz": "Yoshlar — jamiyatning tayanchi va kelajak umidi. Oʻzbekistonda aholining qariyb yarmi oʻttiz yoshdan kichik, bu toʻgʻri yoʻnaltirilsa, katta kuch. Yaxshi taʼlim, ish oʻrinlari va yaxshi ibrat kuchli va ijodkor avlodni yaratadi."
+   }
+  },
+  {
+   "id": "s48",
+   "daraja": 4,
+   "cefr": "B2",
+   "nom": "Dunyo moʻjizalari",
+   "ar": "عَجَائِبُ الدُّنْيَا",
+   "ikon": "🏛️",
+   "suhbatlar": [
+    {
+     "nom": "Yetti moʻjiza",
+     "qatorlar": [
+      {
+       "id": "s48_1_1",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "هَلْ تَعْرِفُ عَجَائِبَ الدُّنْيَا السَّبْعَ الْجَدِيدَةَ؟",
+       "uz": "Dunyoning yangi yetti moʻjizasini bilasizmi?"
+      },
+      {
+       "id": "s48_1_2",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "أَعْرِفُ بَعْضَهَا، مِثْلَ سُورِ الصِّينِ الْعَظِيمِ وَتَاجِ مَحَلّ.",
+       "uz": "Baʼzilarini bilaman, masalan Buyuk Xitoy devori va Toj Mahal."
+      },
+      {
+       "id": "s48_1_3",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "وَمِنْهَا أَيْضًا مَدِينَةُ الْبَتْرَاءِ فِي الْأُرْدُنِّ.",
+       "uz": "Ular orasida Iordaniyadagi Petra shahri ham bor."
+      },
+      {
+       "id": "s48_1_4",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "سَمِعْتُ أَنَّهَا مَنْحُوتَةٌ فِي الصُّخُورِ الْوَرْدِيَّةِ.",
+       "uz": "Pushti qoyalarga oʻyib ishlangan deb eshitganman."
+      },
+      {
+       "id": "s48_1_5",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "نَعَمْ، وَأَتَمَنَّى أَنْ أَزُورَهَا يَوْمًا مَا.",
+       "uz": "Ha, bir kun uni koʻrishni orzu qilaman."
+      },
+      {
+       "id": "s48_1_6",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "أَمَّا أَنَا فَأَعْتَقِدُ أَنَّ سَمَرْقَنْد تَسْتَحِقُّ أَنْ تَكُونَ فِي هَذِهِ الْقَائِمَةِ!",
+       "uz": "Menimcha esa Samarqand bu roʻyxatga loyiq!"
+      }
+     ]
+    },
+    {
+     "nom": "Piramidalar",
+     "qatorlar": [
+      {
+       "id": "s48_2_1",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "لِمَاذَا بُنِيَتِ الْأَهْرَامَاتُ فِي رَأْيِكِ؟",
+       "uz": "Sizningcha piramidalar nima uchun qurilgan?"
+      },
+      {
+       "id": "s48_2_2",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "بُنِيَتْ قُبُورًا لِلْمُلُوكِ فِي مِصْرَ الْقَدِيمَةِ.",
+       "uz": "Qadimgi Misrda shohlar uchun qabr sifatida qurilgan."
+      },
+      {
+       "id": "s48_2_3",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "وَكَيْفَ رَفَعُوا تِلْكَ الْحِجَارَةَ الضَّخْمَةَ؟",
+       "uz": "Bu ulkan toshlarni qanday koʻtarishgan?"
+      },
+      {
+       "id": "s48_2_4",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "مَا زَالَ الْعُلَمَاءُ يَبْحَثُونَ فِي ذَلِكَ، وَلَهُمْ نَظَرِيَّاتٌ مُخْتَلِفَةٌ.",
+       "uz": "Olimlar hali ham buni tadqiq qilmoqda, ularning turli nazariyalari bor."
+      },
+      {
+       "id": "s48_2_5",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "إِنَّهَا حَقًّا مِنْ أَعْظَمِ مَا صَنَعَ الْإِنْسَانُ.",
+       "uz": "Bu chindan ham inson yaratgan eng buyuk narsalardan."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s48_m",
+    "jins": "e",
+    "ar": "فِي عَامِ أَلْفَيْنِ وَسَبْعَةٍ اخْتَارَ النَّاسُ فِي تَصْوِيتٍ عَالَمِيٍّ عَجَائِبَ الدُّنْيَا السَّبْعَ الْجَدِيدَةَ، وَمِنْهَا: سُورُ الصِّينِ الْعَظِيمُ، وَمَدِينَةُ الْبَتْرَاءِ، وَالْكُولُوسِيُوم فِي رُومَا، وَتَاجُ مَحَلّ فِي الْهِنْدِ. هَذِهِ الْمَبَانِي تَشْهَدُ عَلَى عَبْقَرِيَّةِ الْإِنْسَانِ وَصَبْرِهِ عَبْرَ الْعُصُورِ.",
+    "uz": "2007-yilda odamlar jahon ovoz berishida dunyoning yangi yetti moʻjizasini tanladi, jumladan: Buyuk Xitoy devori, Petra shahri, Rimdagi Kolizey va Hindistondagi Toj Mahal. Bu inshootlar asrlar davomida insonning dahosi va sabriga guvohlik beradi."
+   }
+  },
+  {
+   "id": "s49",
+   "daraja": 4,
+   "cefr": "B2",
+   "nom": "Sogʻlom turmush",
+   "ar": "الصِّحَّةُ وَنَمَطُ الْحَيَاةِ",
+   "ikon": "🥗",
+   "suhbatlar": [
+    {
+     "nom": "Shifokor maslahati",
+     "qatorlar": [
+      {
+       "id": "s49_1_1",
+       "k": "shifokor",
+       "jins": "e",
+       "ar": "نَتَائِجُ تَحَالِيلِكَ جَيِّدَةٌ، وَلَكِنَّ وَزْنَكَ زَادَ قَلِيلًا.",
+       "uz": "Tahlillaringiz natijasi yaxshi, lekin vazningiz biroz oshgan."
+      },
+      {
+       "id": "s49_1_2",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "نَعَمْ، فَأَنَا أَجْلِسُ أَمَامَ الْحَاسُوبِ طَوَالَ الْيَوْمِ.",
+       "uz": "Ha, kun boʻyi kompyuter oldida oʻtiraman."
+      },
+      {
+       "id": "s49_1_3",
+       "k": "shifokor",
+       "jins": "e",
+       "ar": "أَنْصَحُكَ بِأَنْ تَمْشِيَ ثَلَاثِينَ دَقِيقَةً يَوْمِيًّا عَلَى الْأَقَلِّ.",
+       "uz": "Sizga kuniga kamida oʻttiz daqiqa piyoda yurishni maslahat beraman."
+      },
+      {
+       "id": "s49_1_4",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "وَمَاذَا عَنِ الطَّعَامِ؟",
+       "uz": "Ovqat-chi?"
+      },
+      {
+       "id": "s49_1_5",
+       "k": "shifokor",
+       "jins": "e",
+       "ar": "قَلِّلْ مِنَ السُّكَّرِ وَالْخُبْزِ الْأَبْيَضِ، وَأَكْثِرْ مِنَ الْخُضَارِ.",
+       "uz": "Shakar va oq nonni kamaytiring, sabzavotni koʻpaytiring."
+      },
+      {
+       "id": "s49_1_6",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "سَأُحَاوِلُ. هَلْ تَكْفِي سَبْعُ سَاعَاتٍ مِنَ النَّوْمِ؟",
+       "uz": "Harakat qilaman. Yetti soat uyqu yetarlimi?"
+      },
+      {
+       "id": "s49_1_7",
+       "k": "shifokor",
+       "jins": "e",
+       "ar": "نَعَمْ، مِنْ سَبْعٍ إِلَى ثَمَانِي سَاعَاتٍ مُنَاسِبَةٌ لِلْكِبَارِ.",
+       "uz": "Ha, kattalar uchun yetti-sakkiz soat mos."
+      }
+     ]
+    },
+    {
+     "nom": "Stress",
+     "qatorlar": [
+      {
+       "id": "s49_2_1",
+       "k": "madina",
+       "jins": "a",
+       "ar": "قَرَأْتُ أَنَّ التَّوَتُّرَ يُؤَثِّرُ فِي الصِّحَّةِ مِثْلَ الطَّعَامِ السَّيِّئِ.",
+       "uz": "Stress sogʻliqqa yomon ovqat kabi taʼsir qiladi deb oʻqidim."
+      },
+      {
+       "id": "s49_2_2",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "هَذَا صَحِيحٌ. وَأَنَا أُخَفِّفُ التَّوَتُّرَ بِالْمَشْيِ فِي الطَّبِيعَةِ.",
+       "uz": "Toʻgʻri. Men stressni tabiatda sayr qilib kamaytiraman."
+      },
+      {
+       "id": "s49_2_3",
+       "k": "madina",
+       "jins": "a",
+       "ar": "وَأَنَا أَتَحَدَّثُ مَعَ صَدِيقَاتِي، فَأَشْعُرُ بِالرَّاحَةِ.",
+       "uz": "Men esa dugonalarim bilan gaplashaman va yengil tortaman."
+      },
+      {
+       "id": "s49_2_4",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "الصِّحَّةُ النَّفْسِيَّةُ لَا تَقِلُّ أَهَمِّيَّةً عَنِ الصِّحَّةِ الْجِسْمِيَّةِ.",
+       "uz": "Ruhiy salomatlik jismoniy salomatlikdan kam ahamiyatli emas."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s49_m",
+    "jins": "e",
+    "ar": "يَقُولُ الْأَطِبَّاءُ إِنَّ كَثِيرًا مِنَ الْأَمْرَاضِ الْحَدِيثَةِ تَرْتَبِطُ بِنَمَطِ الْحَيَاةِ. فَالْجُلُوسُ الطَّوِيلُ، وَقِلَّةُ النَّوْمِ، وَالْأَكْلُ السَّرِيعُ تُضْعِفُ الْجِسْمَ مَعَ الْوَقْتِ. وَفِي الْمُقَابِلِ، فَإِنَّ عَادَاتٍ بَسِيطَةً، كَالْمَشْيِ وَشُرْبِ الْمَاءِ وَالنَّوْمِ الْمُنْتَظِمِ، تَصْنَعُ فَرْقًا كَبِيرًا.",
+    "uz": "Shifokorlarning aytishicha, koʻplab zamonaviy kasalliklar turmush tarziga bogʻliq. Uzoq oʻtirish, uyqu yetishmasligi va fastfud vaqt oʻtib tanani zaiflashtiradi. Aksincha, piyoda yurish, suv ichish va muntazam uyqu kabi oddiy odatlar katta farq yaratadi."
+   }
+  },
+  {
+   "id": "s50",
+   "daraja": 4,
+   "cefr": "B2",
+   "nom": "Iqlim oʻzgarishi",
+   "ar": "الِاحْتِبَاسُ الْحَرَارِيُّ",
+   "ikon": "🌡️",
+   "suhbatlar": [
+    {
+     "nom": "Issiq yoz",
+     "qatorlar": [
+      {
+       "id": "s50_1_1",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "هَلْ لَاحَظْتَ أَنَّ الصَّيْفَ أَصْبَحَ أَحَرَّ مِنْ قَبْلُ؟",
+       "uz": "Yoz avvalgidan issiqroq boʻlib qolganini payqadingizmi?"
+      },
+      {
+       "id": "s50_1_2",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "نَعَمْ، وَيَقُولُ الْعُلَمَاءُ إِنَّ السَّبَبَ هُوَ الِاحْتِبَاسُ الْحَرَارِيُّ.",
+       "uz": "Ha, olimlar sababi global isish deyishadi."
+      },
+      {
+       "id": "s50_1_3",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "وَمَا الَّذِي يُسَبِّبُهُ؟",
+       "uz": "Unga nima sabab boʻladi?"
+      },
+      {
+       "id": "s50_1_4",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "الْغَازَاتُ الَّتِي تَخْرُجُ مِنَ الْمَصَانِعِ وَالسَّيَّارَاتِ، وَقَطْعُ الْغَابَاتِ.",
+       "uz": "Zavod va mashinalardan chiqadigan gazlar hamda oʻrmonlarning kesilishi."
+      },
+      {
+       "id": "s50_1_5",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "وَهَلْ يَسْتَطِيعُ الْفَرْدُ أَنْ يُغَيِّرَ شَيْئًا؟",
+       "uz": "Bir kishi biror narsani oʻzgartira oladimi?"
+      },
+      {
+       "id": "s50_1_6",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "طَبْعًا. نُوَفِّرُ الْكَهْرَبَاءَ، وَنَزْرَعُ الْأَشْجَارَ، وَنَسْتَخْدِمُ الْمُوَاصَلَاتِ الْعَامَّةَ.",
+       "uz": "Albatta. Elektrni tejaymiz, daraxt ekamiz, jamoat transportidan foydalanamiz."
+      },
+      {
+       "id": "s50_1_7",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "إِذَا فَعَلَ كُلُّ وَاحِدٍ شَيْئًا صَغِيرًا، فَسَتَكُونُ النَّتِيجَةُ كَبِيرَةً.",
+       "uz": "Agar har kim kichik bir narsa qilsa, natija katta boʻladi."
+      }
+     ]
+    },
+    {
+     "nom": "Orol dengizi",
+     "qatorlar": [
+      {
+       "id": "s50_2_1",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "سَمِعْتُ أَنَّ بَحْرَ آرَالَ قَدْ جَفَّ أَغْلَبُهُ.",
+       "uz": "Orol dengizining katta qismi qurib qolgan deb eshitdim."
+      },
+      {
+       "id": "s50_2_2",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "نَعَمْ، وَهَذِهِ مِنْ أَكْبَرِ الْكَوَارِثِ الْبِيئِيَّةِ فِي الْعَالَمِ.",
+       "uz": "Ha, bu dunyodagi eng katta ekologik falokatlardan biri."
+      },
+      {
+       "id": "s50_2_3",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "وَمَا السَّبَبُ؟",
+       "uz": "Sababi nima?"
+      },
+      {
+       "id": "s50_2_4",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "السَّبَبُ الرَّئِيسِيُّ هُوَ أَخْذُ مِيَاهِ النَّهْرَيْنِ لِلزِّرَاعَةِ بِكَمِّيَّاتٍ كَبِيرَةٍ.",
+       "uz": "Asosiy sababi ikki daryo suvining dehqonchilik uchun katta miqdorda olinishi."
+      },
+      {
+       "id": "s50_2_5",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "أَتَمَنَّى أَنْ تَنْجَحَ مَشَارِيعُ زِرَاعَةِ الْأَشْجَارِ فِي قَاعِ الْبَحْرِ الْجَافِّ.",
+       "uz": "Qurigan dengiz tubida daraxt ekish loyihalari muvaffaqiyatli boʻlishini istayman."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s50_m",
+    "jins": "e",
+    "ar": "الِاحْتِبَاسُ الْحَرَارِيُّ هُوَ ارْتِفَاعُ مُتَوَسِّطِ حَرَارَةِ الْأَرْضِ. وَمِنْ نَتَائِجِهِ: ذَوَبَانُ الْجَلِيدِ، وَارْتِفَاعُ مُسْتَوَى الْبِحَارِ، وَقِلَّةُ الْمَاءِ فِي بَعْضِ الْمَنَاطِقِ. وَلِذَلِكَ تَتَعَاوَنُ دُوَلُ الْعَالَمِ لِتَقْلِيلِ الْغَازَاتِ الضَّارَّةِ، وَالِاعْتِمَادِ عَلَى الطَّاقَةِ النَّظِيفَةِ مِثْلَ طَاقَةِ الشَّمْسِ وَالرِّيَاحِ.",
+    "uz": "Global isish — Yer oʻrtacha haroratining koʻtarilishi. Uning oqibatlaridan: muzlarning erishi, dengizlar sathining koʻtarilishi va baʼzi hududlarda suv tanqisligi. Shuning uchun dunyo davlatlari zararli gazlarni kamaytirish va quyosh, shamol kabi toza energiyaga tayanish uchun hamkorlik qilmoqda."
+   }
+  },
+  {
+   "id": "s51",
+   "daraja": 4,
+   "cefr": "B2",
+   "nom": "Tabiiy ofatlar",
+   "ar": "الْكَوَارِثُ الطَّبِيعِيَّةُ",
+   "ikon": "🌋",
+   "suhbatlar": [
+    {
+     "nom": "Zilzila",
+     "qatorlar": [
+      {
+       "id": "s51_1_1",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "هَلْ شَعَرْتَ بِالزِّلْزَالِ الْبَارِحَةَ؟",
+       "uz": "Kecha zilzilani sezdingizmi?"
+      },
+      {
+       "id": "s51_1_2",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "نَعَمْ، اهْتَزَّتِ النَّوَافِذُ قَلِيلًا، وَاسْتَيْقَظَ الْأَطْفَالُ.",
+       "uz": "Ha, derazalar biroz silkindi, bolalar uygʻonib ketdi."
+      },
+      {
+       "id": "s51_1_3",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "الْحَمْدُ لِلَّهِ أَنَّهُ كَانَ خَفِيفًا.",
+       "uz": "Allohga shukr, yengil boʻldi."
+      },
+      {
+       "id": "s51_1_4",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "هَلْ تَعْرِفُ مَاذَا نَفْعَلُ إِذَا حَدَثَ زِلْزَالٌ قَوِيٌّ؟",
+       "uz": "Kuchli zilzila boʻlsa nima qilishni bilasizmi?"
+      },
+      {
+       "id": "s51_1_5",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "نَبْتَعِدُ عَنِ النَّوَافِذِ، وَنَخْتَبِئُ تَحْتَ طَاوِلَةٍ قَوِيَّةٍ، وَلَا نَسْتَخْدِمُ الْمِصْعَدَ.",
+       "uz": "Derazalardan uzoqlashamiz, mustahkam stol ostiga yashirinamiz va liftdan foydalanmaymiz."
+      },
+      {
+       "id": "s51_1_6",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "وَبَعْدَ أَنْ تَتَوَقَّفَ الْهَزَّةُ نَخْرُجُ إِلَى مَكَانٍ مَفْتُوحٍ.",
+       "uz": "Silkinish toʻxtagach, ochiq joyga chiqamiz."
+      },
+      {
+       "id": "s51_1_7",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "يَجِبُ أَنْ نُعَلِّمَ أَطْفَالَنَا هَذِهِ الْقَوَاعِدَ.",
+       "uz": "Bu qoidalarni bolalarimizga oʻrgatishimiz kerak."
+      }
+     ]
+    },
+    {
+     "nom": "Suv toshqini",
+     "qatorlar": [
+      {
+       "id": "s51_2_1",
+       "k": "madina",
+       "jins": "a",
+       "ar": "هَلْ شَاهَدْتِ الْأَخْبَارَ عَنِ الْفَيَضَانَاتِ؟",
+       "uz": "Suv toshqinlari haqidagi yangiliklarni koʻrdingizmi?"
+      },
+      {
+       "id": "s51_2_2",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "نَعَمْ، كَانَتِ الْمَشَاهِدُ مُؤْلِمَةً. آلَافُ النَّاسِ فَقَدُوا بُيُوتَهُمْ.",
+       "uz": "Ha, manzaralar ogʻriqli edi. Minglab odamlar uyidan ayrildi."
+      },
+      {
+       "id": "s51_2_3",
+       "k": "madina",
+       "jins": "a",
+       "ar": "وَلَكِنَّ الْمُتَطَوِّعِينَ سَاعَدُوهُمْ بِسُرْعَةٍ.",
+       "uz": "Lekin koʻngillilar ularga tezda yordam berishdi."
+      },
+      {
+       "id": "s51_2_4",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "هَذَا مَا يُعْطِينَا الْأَمَلَ: تَعَاوُنُ النَّاسِ فِي الْأَوْقَاتِ الصَّعْبَةِ.",
+       "uz": "Bizga umid beradigan narsa shu: qiyin paytlarda odamlarning hamkorligi."
+      },
+      {
+       "id": "s51_2_5",
+       "k": "madina",
+       "jins": "a",
+       "ar": "هَيَّا نَتَبَرَّعْ بِشَيْءٍ لِلْمُتَضَرِّرِينَ.",
+       "uz": "Keling, jabrlanganlarga biror narsa xayriya qilaylik."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s51_m",
+    "jins": "e",
+    "ar": "الْكَوَارِثُ الطَّبِيعِيَّةُ كَالزَّلَازِلِ وَالْفَيَضَانَاتِ وَالْبَرَاكِينِ لَا يُمْكِنُ مَنْعُهَا، وَلَكِنْ يُمْكِنُ تَقْلِيلُ أَضْرَارِهَا. فَالْمَبَانِي الْقَوِيَّةُ، وَأَنْظِمَةُ الْإِنْذَارِ الْمُبَكِّرِ، وَتَدْرِيبُ النَّاسِ عَلَى التَّصَرُّفِ الصَّحِيحِ تُنْقِذُ آلَافَ الْأَرْوَاحِ. وَقَدْ شَهِدَتْ طَشْقَنْد زِلْزَالًا كَبِيرًا سَنَةَ أَلْفٍ وَتِسْعِمِئَةٍ وَسِتٍّ وَسِتِّينَ، ثُمَّ أُعِيدَ بِنَاؤُهَا.",
+    "uz": "Zilzila, suv toshqini va vulqon kabi tabiiy ofatlarning oldini olib boʻlmaydi, lekin ularning zararini kamaytirish mumkin. Mustahkam binolar, erta ogohlantirish tizimlari va odamlarni toʻgʻri harakat qilishga oʻrgatish minglab hayotni saqlab qoladi. Toshkent 1966-yilda kuchli zilzilani boshdan kechirgan, keyin qayta qurilgan."
+   }
+  },
+  {
+   "id": "s52",
+   "daraja": 4,
+   "cefr": "B2",
+   "nom": "Telefon zararlari",
+   "ar": "أَضْرَارُ الْهَاتِفِ الْمَحْمُولِ",
+   "ikon": "📵",
+   "suhbatlar": [
+    {
+     "nom": "Uch soat ekranda",
+     "qatorlar": [
+      {
+       "id": "s52_1_1",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "يَا جَاسُور، أَنْتَ تَنْظُرُ إِلَى هَاتِفِكَ مُنْذُ ثَلَاثِ سَاعَاتٍ!",
+       "uz": "Jasur, uch soatdan beri telefoningizga qarab oʻtiribsiz!"
+      },
+      {
+       "id": "s52_1_2",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "كُنْتُ أُشَاهِدُ مَقَاطِعَ قَصِيرَةً، وَلَمْ أَشْعُرْ بِالْوَقْتِ.",
+       "uz": "Qisqa videolar koʻrayotgandim, vaqtni sezmay qolibman."
+      },
+      {
+       "id": "s52_1_3",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "هَذِهِ هِيَ الْمُشْكِلَةُ. بَعْضُ التَّطْبِيقَاتِ مُصَمَّمَةٌ لِتَسْرِقَ انْتِبَاهَنَا.",
+       "uz": "Muammo ham shunda. Baʼzi ilovalar diqqatimizni oʻgʻirlash uchun yaratilgan."
+      },
+      {
+       "id": "s52_1_4",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "وَلَكِنَّنِي أَتَعَلَّمُ مِنْهَا أَحْيَانًا.",
+       "uz": "Lekin baʼzan ulardan oʻrganaman."
+      },
+      {
+       "id": "s52_1_5",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "لَا أُنْكِرُ ذَلِكَ، وَلَكِنَّ الْإِفْرَاطَ يَضُرُّ بِالْعَيْنَيْنِ وَالنَّوْمِ وَالتَّرْكِيزِ.",
+       "uz": "Buni inkor etmayman, lekin haddan oshirish koʻz, uyqu va diqqatga zarar beradi."
+      },
+      {
+       "id": "s52_1_6",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "مَعَكَ حَقٌّ. سَأُحَدِّدُ لِنَفْسِي سَاعَةً وَاحِدَةً فِي الْيَوْمِ.",
+       "uz": "Haqsiz. Oʻzimga kuniga bir soat belgilayman."
+      }
+     ]
+    },
+    {
+     "nom": "Dasturxonda telefon",
+     "qatorlar": [
+      {
+       "id": "s52_2_1",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "ابْنِي لَا يُرِيدُ أَنْ يَأْكُلَ إِلَّا وَالْهَاتِفُ فِي يَدِهِ.",
+       "uz": "Oʻgʻlim faqat qoʻlida telefon bilan ovqat yeydi."
+      },
+      {
+       "id": "s52_2_2",
+       "k": "madina",
+       "jins": "a",
+       "ar": "هَذِهِ عَادَةٌ مُنْتَشِرَةٌ، وَلَكِنَّهَا تَضُرُّ بِالْأَطْفَالِ.",
+       "uz": "Bu keng tarqalgan odat, lekin bolalarga zarar."
+      },
+      {
+       "id": "s52_2_3",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "مَاذَا أَفْعَلُ؟",
+       "uz": "Nima qilay?"
+      },
+      {
+       "id": "s52_2_4",
+       "k": "madina",
+       "jins": "a",
+       "ar": "ضَعِي قَاعِدَةً لِلْبَيْتِ كُلِّهِ: لَا هَوَاتِفَ عَلَى مَائِدَةِ الطَّعَامِ، حَتَّى لِلْكِبَارِ.",
+       "uz": "Butun uy uchun qoida qoʻying: ovqat dasturxonida telefon yoʻq, hatto kattalar uchun ham."
+      },
+      {
+       "id": "s52_2_5",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "فِكْرَةٌ حَكِيمَةٌ. الْأَطْفَالُ يُقَلِّدُونَنَا قَبْلَ أَنْ يَسْمَعُوا كَلَامَنَا.",
+       "uz": "Dono fikr. Bolalar gapimizni eshitishdan oldin bizga taqlid qiladi."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s52_m",
+    "jins": "e",
+    "ar": "لَا شَكَّ أَنَّ الْهَاتِفَ الذَّكِيَّ سَهَّلَ حَيَاتَنَا كَثِيرًا. وَلَكِنَّ الِاسْتِخْدَامَ الْمُفْرِطَ لَهُ أَضْرَارٌ: فَهُوَ يُتْعِبُ الْعَيْنَيْنِ، وَيُؤْذِي الرَّقَبَةَ، وَيَسْرِقُ سَاعَاتِ النَّوْمِ، وَيُضْعِفُ الْعَلَاقَاتِ بَيْنَ أَفْرَادِ الْأُسْرَةِ. فَالْهَاتِفُ خَادِمٌ جَيِّدٌ، وَلَكِنَّهُ سَيِّدٌ سَيِّئٌ.",
+    "uz": "Shubhasiz, smartfon hayotimizni ancha osonlashtirdi. Lekin undan haddan ortiq foydalanishning zararlari bor: u koʻzni charchatadi, boʻyinga zarar beradi, uyqu soatlarini oʻgʻirlaydi va oila aʼzolari orasidagi munosabatlarni susaytiradi. Telefon yaxshi xizmatkor, lekin yomon xoʻjayin."
+   }
+  },
+  {
+   "id": "s53",
+   "daraja": 4,
+   "cefr": "B2",
+   "nom": "Ijtimoiy tarmoq odobi",
+   "ar": "آدَابُ وَسَائِلِ التَّوَاصُلِ",
+   "ikon": "🌐",
+   "suhbatlar": [
+    {
+     "nom": "Yolgʻon xabar",
+     "qatorlar": [
+      {
+       "id": "s53_1_1",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "هَلْ قَرَأْتَ الْخَبَرَ الَّذِي يَنْتَشِرُ فِي الْمَجْمُوعَاتِ الْيَوْمَ؟",
+       "uz": "Bugun guruhlarda tarqalayotgan xabarni oʻqidingizmi?"
+      },
+      {
+       "id": "s53_1_2",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "نَعَمْ، وَلَكِنَّنِي لَمْ أَنْشُرْهُ، لِأَنَّنِي لَا أَعْرِفُ مَصْدَرَهُ.",
+       "uz": "Ha, lekin tarqatmadim, chunki manbasini bilmayman."
+      },
+      {
+       "id": "s53_1_3",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "أَحْسَنْتَ. كَثِيرٌ مِنَ الْأَخْبَارِ عَلَى الْإِنْتَرْنِتْ غَيْرُ صَحِيحٍ.",
+       "uz": "Barakalla. Internetdagi koʻp xabarlar toʻgʻri emas."
+      },
+      {
+       "id": "s53_1_4",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "قَاعِدَتِي بَسِيطَةٌ: لَا أُشَارِكُ شَيْئًا قَبْلَ أَنْ أَتَأَكَّدَ مِنْهُ.",
+       "uz": "Qoidam oddiy: biror narsani tekshirmay turib ulashmayman."
+      },
+      {
+       "id": "s53_1_5",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "وَأَنَا لَا أَكْتُبُ تَعْلِيقًا لَا أَسْتَطِيعُ أَنْ أَقُولَهُ أَمَامَ صَاحِبِهِ.",
+       "uz": "Men esa egasining yuziga ayta olmaydigan izohni yozmayman."
+      },
+      {
+       "id": "s53_1_6",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "هَذِهِ قَاعِدَةٌ ذَهَبِيَّةٌ!",
+       "uz": "Bu oltin qoida!"
+      }
+     ]
+    },
+    {
+     "nom": "Shaxsiy surat",
+     "qatorlar": [
+      {
+       "id": "s53_2_1",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "نَشَرَتْ صَدِيقَتِي صُورَتِي دُونَ أَنْ تَسْأَلَنِي.",
+       "uz": "Dugonam mendan soʻramay suratimni joylabdi."
+      },
+      {
+       "id": "s53_2_2",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "هَذَا لَيْسَ مِنَ الْأَدَبِ. لِكُلِّ إِنْسَانٍ الْحَقُّ فِي خُصُوصِيَّتِهِ.",
+       "uz": "Bu odobdan emas. Har bir insonning shaxsiy hayotiga haqqi bor."
+      },
+      {
+       "id": "s53_2_3",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "هَلْ أَطْلُبُ مِنْهَا أَنْ تَحْذِفَهَا؟",
+       "uz": "Uni oʻchirishini soʻraymi?"
+      },
+      {
+       "id": "s53_2_4",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "نَعَمْ، اطْلُبِي ذَلِكَ بِلُطْفٍ، وَفِي رِسَالَةٍ خَاصَّةٍ.",
+       "uz": "Ha, buni muloyimlik bilan va shaxsiy xabarda soʻrang."
+      },
+      {
+       "id": "s53_2_5",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "سَأَفْعَلُ، وَسَأَكُونُ أَنَا أَيْضًا أَكْثَرَ حَذَرًا فِيمَا أَنْشُرُ.",
+       "uz": "Shunday qilaman, oʻzim ham joylaydigan narsalarimda ehtiyotkorroq boʻlaman."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s53_m",
+    "jins": "e",
+    "ar": "وَسَائِلُ التَّوَاصُلِ الِاجْتِمَاعِيِّ نَافِذَةٌ عَلَى الْعَالَمِ، وَلَهَا آدَابٌ كَآدَابِ الْمَجَالِسِ. فَمِنْ آدَابِهَا: التَّأَكُّدُ مِنَ الْأَخْبَارِ قَبْلَ نَشْرِهَا، وَاحْتِرَامُ خُصُوصِيَّةِ الْآخَرِينَ، وَاخْتِيَارُ الْكَلِمَاتِ الْمُهَذَّبَةِ فِي النِّقَاشِ، وَعَدَمُ إِضَاعَةِ الْوَقْتِ فِيمَا لَا يَنْفَعُ.",
+    "uz": "Ijtimoiy tarmoqlar — dunyoga ochilgan deraza, ularning ham majlislar kabi odobi bor. Ulardan: xabarlarni tarqatishdan oldin tekshirish, boshqalarning shaxsiy hayotini hurmat qilish, bahsda odobli soʻzlarni tanlash va foydasiz narsalarga vaqt sarflamaslik."
+   }
+  },
+  {
+   "id": "s54",
+   "daraja": 4,
+   "cefr": "B2+",
+   "nom": "Sunʼiy intellekt",
+   "ar": "الذَّكَاءُ الِاصْطِنَاعِيُّ",
+   "ikon": "🤖",
+   "suhbatlar": [
+    {
+     "nom": "Tarjima",
+     "qatorlar": [
+      {
+       "id": "s54_1_1",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "اسْتَخْدَمْتُ الذَّكَاءَ الِاصْطِنَاعِيَّ لِأُتَرْجِمَ رِسَالَةً إِلَى الْعَرَبِيَّةِ.",
+       "uz": "Xatni arab tiliga tarjima qilish uchun sunʼiy intellektdan foydalandim."
+      },
+      {
+       "id": "s54_1_2",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "وَهَلْ كَانَتِ التَّرْجَمَةُ دَقِيقَةً؟",
+       "uz": "Tarjima aniq boʻldimi?"
+      },
+      {
+       "id": "s54_1_3",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "كَانَتْ جَيِّدَةً، وَلَكِنَّنِي صَحَّحْتُ بَعْضَ الْكَلِمَاتِ بِنَفْسِي.",
+       "uz": "Yaxshi edi, lekin baʼzi soʻzlarni oʻzim tuzatdim."
+      },
+      {
+       "id": "s54_1_4",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "هَذَا هُوَ الْأُسْلُوبُ الصَّحِيحُ: الْآلَةُ تُسَاعِدُ، وَالْإِنْسَانُ يُرَاجِعُ.",
+       "uz": "Toʻgʻri usul shu: mashina yordam beradi, inson tekshiradi."
+      },
+      {
+       "id": "s54_1_5",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "بَعْضُ النَّاسِ يَخَافُونَ أَنْ يَأْخُذَ الذَّكَاءُ الِاصْطِنَاعِيُّ وَظَائِفَهُمْ.",
+       "uz": "Baʼzi odamlar sunʼiy intellekt ishlarini olib qoʻyishidan qoʻrqadi."
+      },
+      {
+       "id": "s54_1_6",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "أَظُنُّ أَنَّهُ سَيُغَيِّرُ طَبِيعَةَ الْوَظَائِفِ، وَمَنْ يَتَعَلَّمُ بِاسْتِمْرَارٍ لَنْ يَخْسَرَ.",
+       "uz": "Menimcha u ishlarning tabiatini oʻzgartiradi, doim oʻrganib boradigan esa yutqazmaydi."
+      }
+     ]
+    },
+    {
+     "nom": "Uy vazifasi",
+     "qatorlar": [
+      {
+       "id": "s54_2_1",
+       "k": "madina",
+       "jins": "a",
+       "ar": "هَلْ تَسْمَحِينَ لِأَوْلَادِكِ بِاسْتِخْدَامِ الذَّكَاءِ الِاصْطِنَاعِيِّ فِي الْوَاجِبَاتِ؟",
+       "uz": "Bolalaringizga uy vazifasida sunʼiy intellektdan foydalanishga ruxsat berasizmi?"
+      },
+      {
+       "id": "s54_2_2",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "أَسْمَحُ لَهُمْ بِأَنْ يَسْأَلُوهُ لِيَفْهَمُوا، لَا لِيَنْسَخُوا الْجَوَابَ.",
+       "uz": "Tushunish uchun soʻrashlariga ruxsat beraman, javobni koʻchirish uchun emas."
+      },
+      {
+       "id": "s54_2_3",
+       "k": "madina",
+       "jins": "a",
+       "ar": "وَكَيْفَ تَعْرِفِينَ الْفَرْقَ؟",
+       "uz": "Farqini qanday bilasiz?"
+      },
+      {
+       "id": "s54_2_4",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "أَطْلُبُ مِنْهُمْ أَنْ يَشْرَحُوا لِي الْحَلَّ بِكَلِمَاتِهِمْ.",
+       "uz": "Yechimni menga oʻz soʻzlari bilan tushuntirib berishlarini soʻrayman."
+      },
+      {
+       "id": "s54_2_5",
+       "k": "madina",
+       "jins": "a",
+       "ar": "طَرِيقَةٌ ذَكِيَّةٌ!",
+       "uz": "Aqlli usul!"
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s54_m",
+    "jins": "e",
+    "ar": "الذَّكَاءُ الِاصْطِنَاعِيُّ هُوَ قُدْرَةُ الْحَاسُوبِ عَلَى أَدَاءِ مَهَامَّ تَحْتَاجُ عَادَةً إِلَى ذَكَاءِ الْإِنْسَانِ، كَالتَّرْجَمَةِ وَفَهْمِ الْكَلَامِ. وَقَدْ دَخَلَ فِي الطِّبِّ وَالتَّعْلِيمِ وَالصِّنَاعَةِ. وَمَعَ فَوَائِدِهِ الْكَبِيرَةِ، يَطْرَحُ أَسْئِلَةً مُهِمَّةً عَنِ الْخُصُوصِيَّةِ وَالْعَمَلِ وَالْمَسْؤُولِيَّةِ، يَجِبُ أَنْ يُجِيبَ عَنْهَا الْمُجْتَمَعُ بِحِكْمَةٍ.",
+    "uz": "Sunʼiy intellekt — kompyuterning odatda inson aqlini talab qiladigan vazifalarni, masalan tarjima va nutqni tushunishni bajarish qobiliyati. U tibbiyot, taʼlim va sanoatga kirib keldi. Katta foydalari bilan birga u shaxsiy hayot, mehnat va masʼuliyat haqida muhim savollarni oʻrtaga qoʻyadi, jamiyat ularga donolik bilan javob berishi kerak."
+   }
+  },
+  {
+   "id": "s55",
+   "daraja": 4,
+   "cefr": "B2+",
+   "nom": "Shahar yoki qishloq?",
+   "ar": "الْمَدِينَةُ أَمِ الْقَرْيَةُ؟",
+   "ikon": "🏘️",
+   "suhbatlar": [
+    {
+     "nom": "Bahs",
+     "qatorlar": [
+      {
+       "id": "s55_1_1",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "لَوْ خُيِّرْتَ، هَلْ تَعِيشُ فِي الْمَدِينَةِ أَمْ فِي الْقَرْيَةِ؟",
+       "uz": "Tanlash imkoni boʻlsa, shaharda yashardingizmi yoki qishloqda?"
+      },
+      {
+       "id": "s55_1_2",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "أَخْتَارُ الْقَرْيَةَ بِلَا تَرَدُّدٍ؛ فَالْهَوَاءُ نَقِيٌّ وَالْحَيَاةُ هَادِئَةٌ.",
+       "uz": "Ikkilanmay qishloqni tanlayman: havo toza, hayot sokin."
+      },
+      {
+       "id": "s55_1_3",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "وَلَكِنَّ فِي الْمَدِينَةِ فُرَصَ عَمَلٍ أَكْثَرَ، وَجَامِعَاتٍ وَمُسْتَشْفَيَاتٍ أَفْضَلَ.",
+       "uz": "Lekin shaharda ish imkoniyatlari koʻproq, universitet va kasalxonalar yaxshiroq."
+      },
+      {
+       "id": "s55_1_4",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "هَذَا صَحِيحٌ، وَلَكِنَّ الْإِنْتَرْنِتْ الْيَوْمَ يَسْمَحُ لَنَا بِالْعَمَلِ مِنْ أَيِّ مَكَانٍ.",
+       "uz": "Toʻgʻri, lekin bugun internet istalgan joydan ishlash imkonini beradi."
+      },
+      {
+       "id": "s55_1_5",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "لَيْسَتْ كُلُّ الْأَعْمَالِ كَذَلِكَ. الطَّبِيبُ وَالْمُهَنْدِسُ يَحْتَاجَانِ إِلَى الْحُضُورِ.",
+       "uz": "Hamma ishlar unday emas. Shifokor va muhandis joyida boʻlishi kerak."
+      },
+      {
+       "id": "s55_1_6",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "إِذَنْ لِكُلٍّ مِنْهُمَا مَزَايَا وَعُيُوبٌ، وَالِاخْتِيَارُ يَعْتَمِدُ عَلَى الْإِنْسَانِ نَفْسِهِ.",
+       "uz": "Demak, ikkalasining ham afzallik va kamchiliklari bor, tanlov insonning oʻziga bogʻliq."
+      }
+     ]
+    },
+    {
+     "nom": "Qishloqni sogʻinish",
+     "qatorlar": [
+      {
+       "id": "s55_2_1",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "انْتَقَلَتْ أُسْرَتِي مِنَ الْقَرْيَةِ إِلَى طَشْقَنْد قَبْلَ خَمْسِ سَنَوَاتٍ.",
+       "uz": "Oilam besh yil oldin qishloqdan Toshkentga koʻchib keldi."
+      },
+      {
+       "id": "s55_2_2",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "وَهَلْ تَشْتَاقِينَ إِلَى الْقَرْيَةِ؟",
+       "uz": "Qishloqni sogʻinasizmi?"
+      },
+      {
+       "id": "s55_2_3",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "كَثِيرًا. أَشْتَاقُ إِلَى الْجِيرَانِ الَّذِينَ كَانُوا كَأَهْلِنَا.",
+       "uz": "Juda. Xuddi oilamizdek boʻlgan qoʻshnilarni sogʻinaman."
+      },
+      {
+       "id": "s55_2_4",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "فِي الْمَدِينَةِ قَدْ لَا يَعْرِفُ الْجَارُ جَارَهُ.",
+       "uz": "Shaharda qoʻshni qoʻshnisini bilmasligi mumkin."
+      },
+      {
+       "id": "s55_2_5",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "لِذَلِكَ أَزُورُ الْقَرْيَةَ فِي كُلِّ عُطْلَةٍ، لِأُحَافِظَ عَلَى جُذُورِي.",
+       "uz": "Shuning uchun ildizlarimni saqlash uchun har taʼtilda qishloqqa boraman."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s55_m",
+    "jins": "e",
+    "ar": "يَنْتَقِلُ مَلَايِينُ النَّاسِ كُلَّ عَامٍ مِنَ الْقُرَى إِلَى الْمُدُنِ بَحْثًا عَنِ الْعَمَلِ وَالتَّعْلِيمِ. وَهَذَا يُسَبِّبُ ازْدِحَامَ الْمُدُنِ مِنْ جِهَةٍ، وَخُلُوَّ الْقُرَى مِنَ الشَّبَابِ مِنْ جِهَةٍ أُخْرَى. وَيَرَى الْخُبَرَاءُ أَنَّ تَطْوِيرَ الْقُرَى وَتَوْفِيرَ الْخِدْمَاتِ فِيهَا هُوَ الْحَلُّ الْأَمْثَلُ.",
+    "uz": "Har yili millionlab odamlar ish va taʼlim izlab qishloqlardan shaharlarga koʻchadi. Bu bir tomondan shaharlarning gavjumligiga, ikkinchi tomondan qishloqlarning yoshlardan boʻshab qolishiga sabab boʻladi. Mutaxassislar qishloqlarni rivojlantirish va u yerda xizmatlarni yaratishni eng maqbul yechim deb biladi."
+   }
+  },
+  {
+   "id": "s56",
+   "daraja": 4,
+   "cefr": "B2+",
+   "nom": "Kitob oʻqish",
+   "ar": "أَهَمِّيَّةُ الْقِرَاءَةِ",
+   "ikon": "📚",
+   "suhbatlar": [
+    {
+     "nom": "Har oy bitta kitob",
+     "qatorlar": [
+      {
+       "id": "s56_1_1",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "كَمْ كِتَابًا قَرَأْتَ هَذِهِ السَّنَةَ؟",
+       "uz": "Bu yil nechta kitob oʻqidingiz?"
+      },
+      {
+       "id": "s56_1_2",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "اثْنَيْ عَشَرَ كِتَابًا، كِتَابًا كُلَّ شَهْرٍ.",
+       "uz": "Oʻn ikkita, har oy bitta kitob."
+      },
+      {
+       "id": "s56_1_3",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "مِنْ أَيْنَ تَجِدُ الْوَقْتَ؟",
+       "uz": "Vaqtni qayerdan topasiz?"
+      },
+      {
+       "id": "s56_1_4",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "أَقْرَأُ عِشْرِينَ دَقِيقَةً قَبْلَ النَّوْمِ، وَفِي الْحَافِلَةِ.",
+       "uz": "Uxlashdan oldin va avtobusda yigirma daqiqa oʻqiyman."
+      },
+      {
+       "id": "s56_1_5",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "أَنَا أَبْدَأُ الْكِتَابَ، ثُمَّ أَمَلُّ وَأَتْرُكُهُ.",
+       "uz": "Men kitobni boshlayman, keyin zerikib tashlab qoʻyaman."
+      },
+      {
+       "id": "s56_1_6",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "ابْدَأْ بِكُتُبٍ قَصِيرَةٍ فِي مَوْضُوعٍ تُحِبُّهُ، وَسَتَتَعَوَّدُ تَدْرِيجِيًّا.",
+       "uz": "Oʻzingiz yoqtirgan mavzudagi qisqa kitoblardan boshlang, asta-sekin oʻrganib qolasiz."
+      }
+     ]
+    },
+    {
+     "nom": "Qogʻozmi, elektronmi?",
+     "qatorlar": [
+      {
+       "id": "s56_2_1",
+       "k": "madina",
+       "jins": "a",
+       "ar": "أَيُّهُمَا تُفَضِّلِينَ: الْكِتَابَ الْوَرَقِيَّ أَمِ الْإِلِكْتُرُونِيَّ؟",
+       "uz": "Qaysi birini afzal koʻrasiz: qogʻoz kitobnimi yoki elektronni?"
+      },
+      {
+       "id": "s56_2_2",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "أُحِبُّ رَائِحَةَ الْوَرَقِ، وَلَكِنَّ الْكِتَابَ الْإِلِكْتُرُونِيَّ أَخَفُّ فِي السَّفَرِ.",
+       "uz": "Qogʻoz hidini yaxshi koʻraman, lekin elektron kitob safarda yengilroq."
+      },
+      {
+       "id": "s56_2_3",
+       "k": "madina",
+       "jins": "a",
+       "ar": "وَالْكُتُبُ الصَّوْتِيَّةُ؟",
+       "uz": "Audio kitoblar-chi?"
+      },
+      {
+       "id": "s56_2_4",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "أَسْتَمِعُ إِلَيْهَا وَأَنَا أَطْبُخُ. إِنَّهَا تُحَوِّلُ الْوَقْتَ الضَّائِعَ إِلَى وَقْتٍ مُفِيدٍ.",
+       "uz": "Ovqat pishirayotganda tinglayman. Ular behuda vaqtni foydali vaqtga aylantiradi."
+      },
+      {
+       "id": "s56_2_5",
+       "k": "madina",
+       "jins": "a",
+       "ar": "الْمُهِمُّ أَنْ نَقْرَأَ، أَيًّا كَانَتِ الْوَسِيلَةُ.",
+       "uz": "Muhimi oʻqish, vositasi qanday boʻlmasin."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s56_m",
+    "jins": "e",
+    "ar": "الْقِرَاءَةُ غِذَاءُ الْعَقْلِ. فَهِيَ تُوَسِّعُ الْمَعْرِفَةَ، وَتُثْرِي اللُّغَةَ، وَتُعَلِّمُنَا أَنْ نَفْهَمَ الْآخَرِينَ. وَمَنْ يَقْرَأُ يَعِيشُ حَيَوَاتٍ كَثِيرَةً فِي حَيَاةٍ وَاحِدَةٍ. وَقَدْ قِيلَ قَدِيمًا: خَيْرُ جَلِيسٍ فِي الزَّمَانِ كِتَابٌ.",
+    "uz": "Oʻqish — aql ozuqasi. U bilimni kengaytiradi, tilni boyitadi va boshqalarni tushunishga oʻrgatadi. Oʻqigan odam bir hayotda koʻp hayotlarni yashaydi. Qadimda aytilgan: zamonaning eng yaxshi hamsuhbati — kitob."
+   }
+  },
+  {
+   "id": "s57",
+   "daraja": 4,
+   "cefr": "B2+",
+   "nom": "Ish va oila",
+   "ar": "التَّوَازُنُ بَيْنَ الْعَمَلِ وَالْأُسْرَةِ",
+   "ikon": "⚖️",
+   "suhbatlar": [
+    {
+     "nom": "Oʻn ikki soat ish",
+     "qatorlar": [
+      {
+       "id": "s57_1_1",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "أَعْمَلُ اثْنَتَيْ عَشْرَةَ سَاعَةً يَوْمِيًّا، وَلَا أَرَى أَوْلَادِي إِلَّا نَائِمِينَ.",
+       "uz": "Kuniga oʻn ikki soat ishlayman, bolalarimni faqat uxlab yotganda koʻraman."
+      },
+      {
+       "id": "s57_1_2",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "هَذَا مُتْعِبٌ لَكَ وَلَهُمْ. هَلْ يَحْتَاجُ الْعَمَلُ إِلَى كُلِّ هَذَا الْوَقْتِ؟",
+       "uz": "Bu siz uchun ham, ular uchun ham ogʻir. Ish shuncha vaqtni talab qiladimi?"
+      },
+      {
+       "id": "s57_1_3",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "أُرِيدُ أَنْ أُوَفِّرَ لَهُمْ حَيَاةً أَفْضَلَ.",
+       "uz": "Ularga yaxshiroq hayot taʼminlamoqchiman."
+      },
+      {
+       "id": "s57_1_4",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "وَلَكِنَّ الْأَطْفَالَ يَحْتَاجُونَ إِلَى وَقْتِكَ أَكْثَرَ مِنْ هَدَايَاكَ.",
+       "uz": "Lekin bolalarga sovgʻalaringizdan koʻra vaqtingiz koʻproq kerak."
+      },
+      {
+       "id": "s57_1_5",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "كَلَامُكَ يُؤْلِمُنِي، وَلَكِنَّهُ صَحِيحٌ.",
+       "uz": "Gapingiz ogʻritadi, lekin toʻgʻri."
+      },
+      {
+       "id": "s57_1_6",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "جَرِّبْ أَنْ تُخَصِّصَ يَوْمَ الْأَحَدِ كُلَّهُ لِلْأُسْرَةِ، بِلَا هَاتِفٍ وَلَا عَمَلٍ.",
+       "uz": "Yakshanba kunini toʻliq oilaga ajratib koʻring, telefonsiz va ishsiz."
+      }
+     ]
+    },
+    {
+     "nom": "Tartib va hamkorlik",
+     "qatorlar": [
+      {
+       "id": "s57_2_1",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "كَيْفَ تُوَفِّقِينَ بَيْنَ عَمَلِكِ وَبَيْتِكِ يَا مَدِينَة؟",
+       "uz": "Ish va uyni qanday muvofiqlashtirasiz, Madina?"
+      },
+      {
+       "id": "s57_2_2",
+       "k": "madina",
+       "jins": "a",
+       "ar": "بِالتَّنْظِيمِ وَالتَّعَاوُنِ. زَوْجِي يُسَاعِدُنِي فِي أَعْمَالِ الْبَيْتِ.",
+       "uz": "Tartib va hamkorlik bilan. Turmush oʻrtogʻim uy ishlarida yordam beradi."
+      },
+      {
+       "id": "s57_2_3",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "وَالْأَطْفَالُ؟",
+       "uz": "Bolalar-chi?"
+      },
+      {
+       "id": "s57_2_4",
+       "k": "madina",
+       "jins": "a",
+       "ar": "لِكُلِّ طِفْلٍ مُهِمَّةٌ صَغِيرَةٌ، فَيَتَعَلَّمُ الْمَسْؤُولِيَّةَ.",
+       "uz": "Har bir bolaning kichik vazifasi bor, shu bilan masʼuliyatni oʻrganadi."
+      },
+      {
+       "id": "s57_2_5",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "وَهَلْ تَجِدِينَ وَقْتًا لِنَفْسِكِ؟",
+       "uz": "Oʻzingiz uchun vaqt topasizmi?"
+      },
+      {
+       "id": "s57_2_6",
+       "k": "madina",
+       "jins": "a",
+       "ar": "نِصْفَ سَاعَةٍ كُلَّ صَبَاحٍ لِلْقِرَاءَةِ وَالْهُدُوءِ. إِنَّهَا تُعْطِينِي طَاقَةً لِلْيَوْمِ كُلِّهِ.",
+       "uz": "Har tong yarim soat oʻqish va sokinlik uchun. Bu menga butun kunga quvvat beradi."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s57_m",
+    "jins": "e",
+    "ar": "يَقَعُ كَثِيرٌ مِنَ النَّاسِ فِي فَخِّ الْعَمَلِ الْمُسْتَمِرِّ، ظَنًّا مِنْهُمْ أَنَّ السَّعَادَةَ فِي الْمَالِ وَحْدَهُ. وَلَكِنَّ الدِّرَاسَاتِ تُشِيرُ إِلَى أَنَّ الْعَلَاقَاتِ الْأُسَرِيَّةَ الْقَوِيَّةَ مِنْ أَهَمِّ أَسْبَابِ السَّعَادَةِ. فَالتَّوَازُنُ لَيْسَ تَرَفًا، بَلْ ضَرُورَةٌ لِلصِّحَّةِ وَالنَّجَاحِ مَعًا.",
+    "uz": "Koʻp odamlar baxt faqat pulda deb oʻylab, toʻxtovsiz ish tuzogʻiga tushadi. Lekin tadqiqotlar mustahkam oilaviy munosabatlar baxtning eng muhim sabablaridan biri ekanini koʻrsatadi. Muvozanat hashamat emas, balki sogʻliq va muvaffaqiyat uchun zarurat."
+   }
+  },
+  {
+   "id": "s58",
+   "daraja": 4,
+   "cefr": "B2+",
+   "nom": "Turizm",
+   "ar": "السِّيَاحَةُ",
+   "ikon": "🧳",
+   "suhbatlar": [
+    {
+     "nom": "Sayyohlar koʻpaydi",
+     "qatorlar": [
+      {
+       "id": "s58_1_1",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "لِمَاذَا ازْدَادَ عَدَدُ السُّيَّاحِ فِي أُوزْبَكِسْتَان؟",
+       "uz": "Nega Oʻzbekistonda sayyohlar soni koʻpaydi?"
+      },
+      {
+       "id": "s58_1_2",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "لِأَسْبَابٍ عِدَّةٍ: تَسْهِيلُ التَّأْشِيرَاتِ، وَتَحْسِينُ الْفَنَادِقِ، وَالْقِطَارَاتُ السَّرِيعَةُ بَيْنَ الْمُدُنِ.",
+       "uz": "Bir necha sabab bilan: vizaning yengillashtirilishi, mehmonxonalarning yaxshilanishi va shaharlar orasidagi tezyurar poyezdlar."
+      },
+      {
+       "id": "s58_1_3",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "وَمَا الَّذِي يَجْذِبُ السُّيَّاحَ أَكْثَرَ؟",
+       "uz": "Sayyohlarni koʻproq nima jalb qiladi?"
+      },
+      {
+       "id": "s58_1_4",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "الْمُدُنُ التَّارِيخِيَّةُ عَلَى طَرِيقِ الْحَرِيرِ، وَالطَّعَامُ، وَكَرَمُ النَّاسِ.",
+       "uz": "Ipak yoʻlidagi tarixiy shaharlar, taomlar va odamlarning saxiyligi."
+      },
+      {
+       "id": "s58_1_5",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "وَهَلْ لِلسِّيَاحَةِ سَلْبِيَّاتٌ؟",
+       "uz": "Turizmning salbiy tomonlari ham bormi?"
+      },
+      {
+       "id": "s58_1_6",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "قَدْ تَرْتَفِعُ الْأَسْعَارُ، وَقَدْ تَتَضَرَّرُ الْآثَارُ إِذَا لَمْ تُحْمَ جَيِّدًا.",
+       "uz": "Narxlar oshishi, yaxshi himoya qilinmasa yodgorliklar zarar koʻrishi mumkin."
+      },
+      {
+       "id": "s58_1_7",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "إِذَنْ نَحْتَاجُ إِلَى سِيَاحَةٍ مَسْؤُولَةٍ.",
+       "uz": "Demak, bizga masʼuliyatli turizm kerak."
+      }
+     ]
+    },
+    {
+     "nom": "Gid boʻlib ishlash",
+     "qatorlar": [
+      {
+       "id": "s58_2_1",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "سَأَعْمَلُ مُرْشِدَةً سِيَاحِيَّةً فِي الصَّيْفِ.",
+       "uz": "Yozda gid boʻlib ishlayman."
+      },
+      {
+       "id": "s58_2_2",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "رَائِعٌ! وَبِأَيِّ لُغَةٍ؟",
+       "uz": "Ajoyib! Qaysi tilda?"
+      },
+      {
+       "id": "s58_2_3",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "بِالْعَرَبِيَّةِ وَالْإِنْجِلِيزِيَّةِ. كَثِيرٌ مِنَ الزُّوَّارِ يَأْتُونَ مِنَ الدُّوَلِ الْعَرَبِيَّةِ.",
+       "uz": "Arab va ingliz tilida. Koʻp mehmonlar arab davlatlaridan keladi."
+      },
+      {
+       "id": "s58_2_4",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "مَاذَا سَتُرِيهِمْ فِي بُخَارَى؟",
+       "uz": "Buxoroda ularga nimalarni koʻrsatasiz?"
+      },
+      {
+       "id": "s58_2_5",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "الْقَلْعَةَ الْقَدِيمَةَ، وَالْمَنَارَةَ الْعَالِيَةَ، وَأَسْوَاقَ الْحِرَفِيِّينَ.",
+       "uz": "Qadimiy qalʼani, baland minorani va hunarmandlar bozorlarini."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s58_m",
+    "jins": "e",
+    "ar": "كَانَتْ أُوزْبَكِسْتَان فِي قَلْبِ طَرِيقِ الْحَرِيرِ الْعَظِيمِ، الَّذِي رَبَطَ الصِّينَ بِأُورُوبَّا قُرُونًا طَوِيلَةً، وَلِذَلِكَ تَمْتَلِئُ مُدُنُهَا بِالْآثَارِ التَّارِيخِيَّةِ. وَالسِّيَاحَةُ الْيَوْمَ مَصْدَرُ دَخْلٍ مُهِمٌّ، وَلَكِنَّهَا أَيْضًا مَسْؤُولِيَّةٌ: فَعَلَيْنَا أَنْ نَحْمِيَ تُرَاثَنَا لِلْأَجْيَالِ الْقَادِمَةِ.",
+    "uz": "Oʻzbekiston asrlar davomida Xitoyni Yevropa bilan bogʻlagan Buyuk Ipak yoʻlining markazida boʻlgan, shuning uchun uning shaharlari tarixiy obidalarga toʻla. Bugun turizm muhim daromad manbai, lekin u masʼuliyat ham: merosimizni kelajak avlodlar uchun asrashimiz kerak."
+   }
+  },
+  {
+   "id": "s59",
+   "daraja": 4,
+   "cefr": "B2+",
+   "nom": "Vaqtni boshqarish",
+   "ar": "إِدَارَةُ الْوَقْتِ",
+   "ikon": "⏳",
+   "suhbatlar": [
+    {
+     "nom": "Kun yetmaydi",
+     "qatorlar": [
+      {
+       "id": "s59_1_1",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "أَشْعُرُ دَائِمًا أَنَّ الْيَوْمَ لَا يَكْفِي لِكُلِّ أَعْمَالِي.",
+       "uz": "Doim kun barcha ishlarimga yetmayotgandek tuyuladi."
+      },
+      {
+       "id": "s59_1_2",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "هَلْ تَكْتُبُ قَائِمَةً بِالْمَهَامِّ كُلَّ صَبَاحٍ؟",
+       "uz": "Har tong vazifalar roʻyxatini yozasizmi?"
+      },
+      {
+       "id": "s59_1_3",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "لَا، أَبْدَأُ بِمَا يَأْتِي أَمَامِي.",
+       "uz": "Yoʻq, oldimga kelgan ishdan boshlayman."
+      },
+      {
+       "id": "s59_1_4",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "جَرِّبْ أَنْ تُرَتِّبَ الْمَهَامَّ حَسَبَ أَهَمِّيَّتِهَا، وَابْدَأْ بِالْأَصْعَبِ.",
+       "uz": "Vazifalarni muhimligiga qarab tartiblab koʻring va eng qiyinidan boshlang."
+      },
+      {
+       "id": "s59_1_5",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "وَمَاذَا أَفْعَلُ بِالرَّسَائِلِ الَّتِي تَقْطَعُ عَمَلِي؟",
+       "uz": "Ishimni boʻladigan xabarlarni nima qilay?"
+      },
+      {
+       "id": "s59_1_6",
+       "k": "jasur",
+       "jins": "e",
+       "ar": "أَغْلِقِ الْإِشْعَارَاتِ، وَرُدَّ عَلَى الرَّسَائِلِ مَرَّتَيْنِ فِي الْيَوْمِ فَقَطْ.",
+       "uz": "Bildirishnomalarni oʻchiring va xabarlarga kuniga faqat ikki marta javob bering."
+      },
+      {
+       "id": "s59_1_7",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "نَصِيحَةٌ بَسِيطَةٌ، وَلَكِنَّهَا قَدْ تُغَيِّرُ يَوْمِي كُلَّهُ.",
+       "uz": "Oddiy maslahat, lekin butun kunimni oʻzgartirishi mumkin."
+      }
+     ]
+    },
+    {
+     "nom": "Kechiktirish odati",
+     "qatorlar": [
+      {
+       "id": "s59_2_1",
+       "k": "madina",
+       "jins": "a",
+       "ar": "كَيْفَ أَنْهَيْتِ بَحْثَكِ قَبْلَ الْمَوْعِدِ؟",
+       "uz": "Tadqiqotingizni muddatdan oldin qanday tugatdingiz?"
+      },
+      {
+       "id": "s59_2_2",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "قَسَّمْتُهُ إِلَى أَجْزَاءٍ صَغِيرَةٍ، وَأَنْجَزْتُ جُزْءًا كُلَّ يَوْمٍ.",
+       "uz": "Uni kichik qismlarga boʻlib, har kuni bir qismini bajardim."
+      },
+      {
+       "id": "s59_2_3",
+       "k": "madina",
+       "jins": "a",
+       "ar": "وَأَنَا أُؤَجِّلُ كُلَّ شَيْءٍ إِلَى اللَّحْظَةِ الْأَخِيرَةِ!",
+       "uz": "Men esa hamma narsani soʻnggi daqiqaga qoldiraman!"
+      },
+      {
+       "id": "s59_2_4",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "التَّأْجِيلُ عَادَةٌ، وَيُمْكِنُ تَغْيِيرُهَا. ابْدَئِي بِخَمْسِ دَقَائِقَ فَقَطْ.",
+       "uz": "Kechiktirish — odat, uni oʻzgartirish mumkin. Atigi besh daqiqadan boshlang."
+      },
+      {
+       "id": "s59_2_5",
+       "k": "madina",
+       "jins": "a",
+       "ar": "خَمْسُ دَقَائِقَ؟",
+       "uz": "Besh daqiqa?"
+      },
+      {
+       "id": "s59_2_6",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "نَعَمْ، فَأَصْعَبُ شَيْءٍ هُوَ الْبِدَايَةُ، وَبَعْدَهَا يَسْهُلُ الِاسْتِمْرَارُ.",
+       "uz": "Ha, eng qiyini boshlash, keyin davom etish oson."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s59_m",
+    "jins": "e",
+    "ar": "الْوَقْتُ أَثْمَنُ مَا نَمْلِكُ؛ فَالْمَالُ إِذَا ضَاعَ يُمْكِنُ أَنْ يَعُودَ، أَمَّا الْوَقْتُ فَلَا يَعُودُ أَبَدًا. وَالنَّاجِحُونَ لَا يَمْلِكُونَ سَاعَاتٍ أَكْثَرَ مِنْ غَيْرِهِمْ، وَلَكِنَّهُمْ يَعْرِفُونَ كَيْفَ يَسْتَخْدِمُونَهَا: يُحَدِّدُونَ أَهْدَافَهُمْ، وَيُرَتِّبُونَ أَوْلَوِيَّاتِهِمْ، وَيَقُولُونَ لَا لِمَا يُضَيِّعُ وَقْتَهُمْ.",
+    "uz": "Vaqt — bizdagi eng qimmatli narsa: pul yoʻqolsa qaytishi mumkin, vaqt esa hech qachon qaytmaydi. Muvaffaqiyatli odamlarning soatlari boshqalarnikidan koʻp emas, lekin ular ulardan qanday foydalanishni biladi: maqsadlarini belgilaydi, ustuvorliklarini tartiblaydi va vaqtini behuda ketkazadigan narsalarga «yoʻq» deydi."
+   }
+  },
+  {
+   "id": "s60",
+   "daraja": 4,
+   "cefr": "B2+",
+   "nom": "Hayotdan zavqlan",
+   "ar": "اِسْتَمْتِعْ بِحَيَاتِكَ",
+   "ikon": "☀️",
+   "suhbatlar": [
+    {
+     "nom": "Umidni yoʻqotma",
+     "qatorlar": [
+      {
+       "id": "s60_1_1",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "مَا لَكَ حَزِينًا يَا سَرْدَار؟",
+       "uz": "Nega xafasiz, Sardor?"
+      },
+      {
+       "id": "s60_1_2",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "لَمْ أَنْجَحْ فِي الِامْتِحَانِ، وَأَشْعُرُ أَنَّنِي فَشِلْتُ فِي كُلِّ شَيْءٍ.",
+       "uz": "Imtihondan oʻtolmadim, hamma narsada yutqazgandek his qilyapman."
+      },
+      {
+       "id": "s60_1_3",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "امْتِحَانٌ وَاحِدٌ لَا يُحَدِّدُ قِيمَتَكَ. كُلُّ نَاجِحٍ تَعَثَّرَ مَرَّاتٍ كَثِيرَةً.",
+       "uz": "Bitta imtihon qadringizni belgilamaydi. Har bir muvaffaqiyatli odam koʻp marta qoqilgan."
+      },
+      {
+       "id": "s60_1_4",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "وَلَكِنَّنِي تَعِبْتُ كَثِيرًا.",
+       "uz": "Lekin juda charchadim."
+      },
+      {
+       "id": "s60_1_5",
+       "k": "aziz",
+       "jins": "e",
+       "ar": "إِذَنْ خُذْ يَوْمَ رَاحَةٍ، ثُمَّ ابْدَأْ مِنْ جَدِيدٍ بِخُطَّةٍ أَفْضَلَ. وَأَنَا مَعَكَ.",
+       "uz": "Unda bir kun dam oling, keyin yaxshiroq reja bilan qaytadan boshlang. Men siz bilanman."
+      },
+      {
+       "id": "s60_1_6",
+       "k": "sardor",
+       "jins": "e",
+       "ar": "شُكْرًا لَكَ. كَلَامُكَ أَعَادَ إِلَيَّ الْأَمَلَ.",
+       "uz": "Rahmat sizga. Gapingiz menga umid qaytardi."
+      }
+     ]
+    },
+    {
+     "nom": "Oddiy baxt",
+     "qatorlar": [
+      {
+       "id": "s60_2_1",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "مَا الَّذِي يُسْعِدُكِ فِي الْحَيَاةِ يَا نِيلُوفَر؟",
+       "uz": "Hayotda sizni nima xursand qiladi, Nilufar?"
+      },
+      {
+       "id": "s60_2_2",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "أَشْيَاءُ بَسِيطَةٌ: كُوبُ شَايٍ مَعَ أُمِّي، وَالْمَشْيُ بَعْدَ الْمَطَرِ، وَكِتَابٌ جَيِّدٌ.",
+       "uz": "Oddiy narsalar: onam bilan bir piyola choy, yomgʻirdan keyin sayr va yaxshi kitob."
+      },
+      {
+       "id": "s60_2_3",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "أَمَّا أَنَا فَكُنْتُ أَنْتَظِرُ دَائِمًا شَيْئًا كَبِيرًا لِأَكُونَ سَعِيدَةً.",
+       "uz": "Men esa baxtli boʻlish uchun doim katta bir narsani kutardim."
+      },
+      {
+       "id": "s60_2_4",
+       "k": "nilufar",
+       "jins": "a",
+       "ar": "السَّعَادَةُ لَيْسَتْ مَحَطَّةً نَصِلُ إِلَيْهَا، بَلْ طَرِيقَةٌ فِي السَّفَرِ.",
+       "uz": "Baxt biz yetib boradigan bekat emas, balki safar qilish usuli."
+      },
+      {
+       "id": "s60_2_5",
+       "k": "zarina",
+       "jins": "a",
+       "ar": "سَأَتَعَلَّمُ أَنْ أَرَى الْجَمَالَ فِي الْيَوْمِ الْعَادِيِّ.",
+       "uz": "Oddiy kunda goʻzallikni koʻrishni oʻrganaman."
+      }
+     ]
+    }
+   ],
+   "matn": {
+    "id": "s60_m",
+    "jins": "e",
+    "ar": "عَزِيزِي الْقَارِئَ، لَا تُؤَجِّلْ سَعَادَتَكَ إِلَى الْغَدِ. اشْكُرْ عَلَى مَا عِنْدَكَ، وَاعْتَنِ بِصِحَّتِكَ، وَاقْضِ وَقْتًا مَعَ مَنْ تُحِبُّ. تَعَلَّمْ شَيْئًا جَدِيدًا كُلَّ يَوْمٍ، وَلَا تَخَفْ مِنَ الْأَخْطَاءِ؛ فَهِيَ دُرُوسٌ. وَتَذَكَّرْ أَنَّكَ وَصَلْتَ إِلَى هُنَا، وَأَنْتَ تَقْرَأُ الْآنَ بِالْعَرَبِيَّةِ. أَلَيْسَ هَذَا إِنْجَازًا جَمِيلًا؟",
+    "uz": "Aziz oʻquvchi, baxtingizni ertaga qoldirmang. Borligingizga shukr qiling, sogʻligʻingizni asrang va yaxshi koʻrganlaringiz bilan vaqt oʻtkazing. Har kuni yangi narsa oʻrganing va xatolardan qoʻrqmang, ular — saboqlar. Shu yergacha yetib kelganingizni va hozir arabcha oʻqiyotganingizni eslang. Bu goʻzal yutuq emasmi?"
+   }
   }
  ]
 };
