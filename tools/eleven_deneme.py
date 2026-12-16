@@ -68,7 +68,11 @@ def main():
     raw = open(DATA, encoding="utf-8").read()
     items = {it["id"]: it for it in json.loads(raw[raw.index("{"): raw.rindex("}") + 1])["items"]}
     os.makedirs(OUT, exist_ok=True)
-    ovozlar = ovozlar_tanla()
+    if os.environ.get("ELEVEN_OVOZ"):
+        ovozlar = [{"id": v.strip(), "nom": v.strip(), "jins": "male", "aksent": "tanlangan"}
+                   for v in os.environ["ELEVEN_OVOZ"].split(",") if v.strip()]
+    else:
+        ovozlar = ovozlar_tanla()
     if os.environ.get("FAQAT_ARABCHA", "1") == "1" and all(o["aksent"] == "premade" for o in ovozlar):
         print("Arabcha ovozlar topilmadi (ruxsat yoʻq) — toʻxtadim"); return 1
     json.dump(ovozlar, open(os.path.join(OUT, "ovozlar.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

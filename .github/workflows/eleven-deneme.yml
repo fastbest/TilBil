@@ -11,6 +11,7 @@ jobs:
       - name: Ovozlarni yaratish
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY2 || secrets.ELEVENLABS_API_KEY }}
+          ELEVEN_OVOZ: "5vgOKWGgEq9TRKRaWSH0"
           KEY2_BOR: ${{ secrets.ELEVENLABS_API_KEY2 != '' }}
         run: |
           echo "KEY2 bor: $KEY2_BOR, uzunlik: ${#ELEVENLABS_API_KEY}"
