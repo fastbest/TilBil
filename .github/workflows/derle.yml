@@ -1,6 +1,9 @@
 name: APK Derle
 on:
   push:
+    paths-ignore:
+      - tools/ses_deneme.py
+      - .github/workflows/ses-deneme.yml
   workflow_dispatch:
 permissions:
   contents: write

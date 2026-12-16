@@ -1,0 +1,32 @@
+name: Ses deneme (Chatterbox)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - tools/ses_deneme.py
+      - .github/workflows/ses-deneme.yml
+permissions:
+  contents: write
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Kurulum
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts
+      - name: Namunalar
+        run: python tools/ses_deneme.py
+      - name: Yayinla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete ses-deneme --yes --cleanup-tag || true
+          sleep 3
+          gh release create ses-deneme ses-deneme/*.mp3 --title "Ses deneme" --notes "Chatterbox namunalari" --prerelease
