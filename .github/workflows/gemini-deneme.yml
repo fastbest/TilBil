@@ -11,10 +11,13 @@ jobs:
       - name: ffmpeg
         run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
       - name: Ovozlarni yaratish
+        timeout-minutes: 25
+        continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 tools/gemini_deneme.py
       - name: Yayinla
+        if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

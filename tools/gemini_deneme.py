@@ -18,7 +18,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "app", "src", "main", "assets", "web", "data.js")
 OUT = os.path.join(ROOT, "gemini")
 NAMUNA = ["u1_salom", "u1_kayfa", "u2_uzb", "u3_abii", "u5_uriidmaa", "u4_3"]
-OVOZLAR = ["Charon", "Kore", "Orus"]
+OVOZLAR = ["Charon", "Kore"]
 KOʻRSATMA = "Read aloud in clear Modern Standard Arabic (fusha), calmly and a little slowly, for language learners. Pronounce every short vowel (haraka) exactly as written: "
 
 
@@ -79,7 +79,7 @@ def main():
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "-",
                             "-b:a", "96k", mp3], input=pcm, check=True)
             print("tayyor:", mp3, flush=True)
-            time.sleep(7)  # bepul limitdan oshmaslik uchun
+            time.sleep(10)  # bepul limitdan oshmaslik uchun
     print("Tayyor")
 
 
