@@ -765,3 +765,35 @@ body.qora .eslatma-ekran,body.qora .es-past{background:#131F24;border-color:#374
 body.qora .es-pm{background:#1F2A30;border-color:#37464F;color:#fff}body.qora .es-tanlov b{color:#3FD9A0}
 body.qora .es-bildirish{background:#1F2A30;color:#fff}body.qora .es-bq{color:#bbb}
 body.qora .es-chiziq{background:#2B3A42}
+/* ===== Yangi dars yakuni (Duolingo uslubida) ===== */
+.yangi-yakun{gap:10px;justify-content:center}
+.yakun-qahramon{position:relative;width:150px;height:150px;animation:sakra 2s ease-in-out infinite}
+.yakun-qahramon svg{width:100%;height:100%;filter:drop-shadow(0 8px 8px rgba(0,0,0,.12))}
+.uchqun-y{position:absolute;width:14px;height:14px;background:#7ED957;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:yaltira 1.4s ease-in-out infinite}
+.uchqun-y.u1{top:8px;right:-6px}.uchqun-y.u2{top:56px;left:-14px;background:#FFC800;animation-delay:.4s}.uchqun-y.u3{bottom:20px;right:-16px;width:10px;height:10px;animation-delay:.8s}
+@keyframes yaltira{50%{transform:scale(.4) rotate(45deg);opacity:.5}}
+.yangi-yakun h1{color:#FFB100!important;font-size:30px;margin:6px 0 0}
+.yakun-gap{color:#777;font-weight:700;font-size:15.5px;max-width:300px;margin:0}
+.yangi-yakun .kartochkalar{flex-wrap:nowrap;gap:8px}
+.yangi-yakun .kartochka{opacity:0;transform:scale(.4)}
+.yangi-yakun .kartochka.chiq{animation:karta-chiq .45s cubic-bezier(.3,1.6,.5,1) forwards}
+@keyframes karta-chiq{to{opacity:1;transform:none}}
+.yakun-past{display:flex;gap:10px}
+.yakun-past .ulash-kv{flex:0 0 56px;padding:0;display:flex;align-items:center;justify-content:center}
+.yakun-past #davom{flex:1}
+.yakun-intro{position:fixed;inset:0;z-index:80;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;transition:opacity .4s}
+.yakun-intro.ket{opacity:0}
+.intro-tasma{position:absolute;left:-20%;right:-20%;top:22%;height:42%;background:var(--r);transform:rotate(-14deg) scaleX(0);transform-origin:left;animation:tasma .45s .05s ease-out forwards;opacity:.9}
+@keyframes tasma{to{transform:rotate(-14deg) scaleX(1)}}
+.intro-qahramon{position:relative;width:62vw;max-width:260px;aspect-ratio:1;transform:scale(0) rotate(-12deg);animation:qahramon-kir .6s .25s cubic-bezier(.3,1.5,.5,1) forwards}
+.intro-qahramon svg{width:100%;height:100%;filter:drop-shadow(0 12px 10px rgba(0,0,0,.18))}
+@keyframes qahramon-kir{to{transform:none}}
+.intro-yozuv{position:relative;margin-top:26px;font-size:34px;font-weight:900;color:#FFB100;text-align:center;opacity:0;transform:translateY(20px);animation:yozuv .4s .6s ease-out forwards;text-shadow:0 2px 0 #fff}
+@keyframes yozuv{to{opacity:1;transform:none}}
+.intro-yulduz{position:absolute;width:18px;height:18px;background:#FFC800;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);opacity:0;animation:yulduz-p 1.2s .5s ease-out forwards}
+.intro-yulduz.y1{top:18%;left:14%}.intro-yulduz.y2{top:26%;right:12%;background:#7ED957}.intro-yulduz.y3{top:64%;left:10%;background:#1CB0F6}
+.intro-yulduz.y4{top:70%;right:16%}.intro-yulduz.y5{top:12%;left:52%;background:#CE82FF}.intro-yulduz.y6{top:78%;left:46%;background:#7ED957}
+@keyframes yulduz-p{0%{opacity:0;transform:scale(0)}40%{opacity:1;transform:scale(1.3) rotate(30deg)}100%{opacity:0;transform:scale(.6) rotate(90deg) translateY(-30px)}}
+body.qora .yakun-intro{background:#131F24}
+body.qora .intro-yozuv{text-shadow:none}
+body.qora .yakun-gap{color:#bbb}

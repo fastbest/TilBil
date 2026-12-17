@@ -1694,6 +1694,7 @@
   }
 
   function mashqChiz() {
+    if (L && !L.boshVaqt) L.boshVaqt = Date.now();
     orqaga = darsdanChiq;
     var m = L.navbat[0];
     L.javob = null;
@@ -2088,21 +2089,51 @@
     effekt(mqBajarildi ? "maqsad" : "yakun"); titrat([30, 60, 30]);
     var sdG = S.sindarov === false ? null : sdTanla(L.afsona != null ? "afsona" : L.xato === 0 ? "mukammal" : (yangiSeriya && Math.random() < 0.4) ? "seriya" : "yakun");
     sdYoqot(); sdOvoz(sdG, 1300);
-    app.innerHTML = '<div class="dars"><div class="yakun"><div class="katta-ikon">' + ik(L.xato === 0 ? "trophy" : "party-popper") + '</div>' +
-      '<h1>' + t(L.afsona != null ? "Afsonaviy daraja!" : L.sakrash ? "Test topshirildi!" : L.takror ? "Takrorlash tugadi!" : "Dars tugadi!") + '</h1>' +
+    var sarlavha = t(L.afsona != null ? "Afsonaviy daraja!" : L.sakrash ? "Test topshirildi!" : L.takror ? "Takrorlash tugadi!" : L.xato === 0 ? "Mukammal dars!" : "Dars tugadi!");
+    var soniya = L.boshVaqt ? Math.max(1, Math.round((Date.now() - L.boshVaqt) / 1000)) : 0;
+    var mukammal = L.xato === 0;
+    app.innerHTML = '<div class="dars"><div class="yakun yangi-yakun"><div class="yakun-qahramon">' + qahramonSvg("sindarov", false, true) +
+      '<i class="uchqun-y u1"></i><i class="uchqun-y u2"></i><i class="uchqun-y u3"></i></div>' +
+      '<h1>' + (mukammal && !L.afsona && !L.sakrash ? t("0 ta xato!") : sarlavha) + '</h1>' +
+      (sdG ? '<p class="yakun-gap">' + esc(sdG.matn) + '</p>' : "") +
       (L.sakrash ? '<p>' + t("Lugʻatga qoʻshildi: ") + qoshildi + t(" ta soʻz va ibora") + '</p>' : "") +
       (L.takror ? '<p>' + t("+1 yurak oldingiz") + '</p>' : "") +
       '<div class="kartochkalar">' +
-      '<div class="kartochka" style="border-color:#FFC800"><b style="background:#FFC800">' + t("Jami") + " XP" + '</b><div style="color:#E5A800">' + ik("zap") + ' ' + xp + '</div></div>' +
-      '<div class="kartochka" style="border-color:#20B486"><b style="background:#20B486">' + t("Aniqlik") + '</b><div style="color:#20B486">' + ik("target") + ' ' + aniqlik + '%</div></div>' +
-      '<div class="kartochka" style="border-color:#FF9600"><b style="background:#FF9600">' + t("Seriya") + '</b><div style="color:#FF9600">' + ik("flame") + ' ' + S.seriya + '</div></div>' +
-      '<div class="kartochka" style="border-color:#1CB0F6"><b style="background:#1CB0F6">' + t("Elmas") + '</b><div style="color:#1CB0F6">' + ik("gem") + ' +' + elmasOldi + '</div></div>' +
-      '</div>' + (sdG ? sdHtml(sdG, "yakun-sd") : "") + rozetHtml(rz) + (mqBajarildi ? '<div class="maqsad-banner">' + ik("target") + ' ' + t("Kunlik maqsad bajarildi!") + ' ' + S.maqsad + ' XP</div>' : "") +
+      '<div class="kartochka" style="border-color:#FFC800"><b style="background:#FFC800">' + t("Jami") + " XP" + '</b><div style="color:#E5A800">' + ik("zap") + ' <span data-son="' + xp + '">0</span></div></div>' +
+      '<div class="kartochka" style="border-color:#20B486"><b style="background:#20B486">' + t(mukammal ? "Aʼlo" : "Aniqlik") + '</b><div style="color:#20B486">' + ik("target") + ' <span data-son="' + aniqlik + '" data-qosh="%">0%</span></div></div>' +
+      (soniya ? '<div class="kartochka" style="border-color:#1CB0F6"><b style="background:#1CB0F6">' + t("Vaqt") + '</b><div style="color:#1CB0F6">' + ik("clock") + ' <span data-vaqt="' + soniya + '">0:00</span></div></div>' : "") +
+      '<div class="kartochka" style="border-color:#CE82FF"><b style="background:#CE82FF">' + t("Elmas") + '</b><div style="color:#A560E8">' + ik("gem") + ' +<span data-son="' + elmasOldi + '">0</span></div></div>' +
+      '</div>' + rozetHtml(rz) + (mqBajarildi ? '<div class="maqsad-banner">' + ik("target") + ' ' + t("Kunlik maqsad bajarildi!") + ' ' + S.maqsad + ' XP</div>' : "") +
       (bosqich ? '<div class="seriya-bosqich">' + ik("flame") + '<b>' + yangiKunSeriya + '</b><span>' + t("kunlik seriya! Ajoyib natija.") + '</span></div>' :
         yangiSeriya ? '<p style="color:#FF9600;font-weight:800">' + t("Kunlik seriya davom etmoqda! Ertaga ham keling.") + '</p>' : "") +
-      '</div><div class="dars-past" style="border:0"><button class="tugma" id="davom">' + t("Davom etish") + '</button></div></div>';
-    orqaga = function () { L = null; chiz(); return true; };
-    $("#davom").onclick = function () { L = null; sahifa = "xarita"; chiz.birinchi = false; chiz(); };
+      '</div><div class="dars-past yakun-past" style="border:0"><button class="tugma oq ulash-kv" id="yakun-ulash">' + ik("share-2") + '</button><button class="tugma" id="davom">' + t("Davom etish") + '</button></div></div>';
+    // Duolingo uslubidagi kirish animatsiyasi: qiyshiq tasma, qahramon va katta yozuv
+    var rang = L.afsona != null ? "#FFC800" : mukammal ? "#58CC02" : "#1CB0F6";
+    var intro = el('<div class="yakun-intro" style="--r:' + rang + '"><div class="intro-tasma"></div><div class="intro-qahramon">' + qahramonSvg("sindarov", true, true) + '</div>' +
+      '<div class="intro-yozuv">' + esc(sarlavha) + '</div>' + [1, 2, 3, 4, 5, 6].map(function (k) { return '<i class="intro-yulduz y' + k + '"></i>'; }).join("") + '</div>');
+    document.body.appendChild(intro);
+    var tugadi = false;
+    function davomi() {
+      if (tugadi) return; tugadi = true;
+      intro.classList.add("ket"); setTimeout(function () { intro.remove(); }, 450);
+      $$(".kartochkalar .kartochka").forEach(function (k, n) { setTimeout(function () { k.classList.add("chiq"); effekt("togri"); sanash(k); }, 450 + n * 320); });
+    }
+    function sanash(k) {
+      var s = $("[data-son]", k), v = $("[data-vaqt]", k), b = performance.now();
+      (function q(now) {
+        var p = Math.min(1, (now - b) / 650);
+        if (s) s.textContent = Math.round(+s.getAttribute("data-son") * p) + (s.getAttribute("data-qosh") || "");
+        if (v) { var x = Math.round(+v.getAttribute("data-vaqt") * p); v.textContent = Math.floor(x / 60) + ":" + ("0" + x % 60).slice(-2); }
+        if (p < 1) requestAnimationFrame(q);
+      })(b);
+    }
+    intro.onclick = davomi; setTimeout(davomi, 1700);
+    $("#yakun-ulash").onclick = function () {
+      var m = t("TilBil'da arab tili darsini tugatdim!") + " " + xp + " XP, " + aniqlik + "% " + t("aniqlik") + (soniya ? ", " + Math.floor(soniya / 60) + ":" + ("0" + soniya % 60).slice(-2) : "") + ". " + joriySeriya() + " " + t("kunlik seriya!");
+      if (window.Android && Android.ulash) Android.ulash(m, "TilBil"); else if (navigator.share) navigator.share({ text: m }).catch(function () {});
+    };
+    orqaga = function () { intro.remove(); L = null; chiz(); return true; };
+    $("#davom").onclick = function () { intro.remove(); L = null; sahifa = "xarita"; chiz.birinchi = false; chiz(); };
   }
 
   // ---------- Logo ----------
