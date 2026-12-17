@@ -43,7 +43,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A1",
    "nom": "Tanishuv",
    "ar": "التَّعَارُفُ",
-   "ikon": "🤝",
+   "ikon": "handshake",
    "suhbatlar": [
     {
      "nom": "Ikki doʻst tanishadi",
@@ -181,7 +181,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A1",
    "nom": "Sinfda",
    "ar": "فِي الْفَصْلِ",
-   "ikon": "📚",
+   "ikon": "library",
    "suhbatlar": [
     {
      "nom": "Bu nima?",
@@ -319,7 +319,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A1",
    "nom": "Uyda",
    "ar": "فِي الْبَيْتِ",
-   "ikon": "🏡",
+   "ikon": "house",
    "suhbatlar": [
     {
      "nom": "Uying qayerda?",
@@ -436,7 +436,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A1",
    "nom": "Oila",
    "ar": "الْعَائِلَةُ",
-   "ikon": "🌳",
+   "ikon": "tree-deciduous",
    "suhbatlar": [
     {
      "nom": "Oila surati",
@@ -560,7 +560,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A1",
    "nom": "Kasblar",
    "ar": "الْمِهَنُ",
-   "ikon": "🧰",
+   "ikon": "wrench",
    "suhbatlar": [
     {
      "nom": "Nima ish qilasiz?",
@@ -677,7 +677,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A1",
    "nom": "Qurilmalar",
    "ar": "الْأَجْهِزَةُ",
-   "ikon": "📱",
+   "ikon": "smartphone",
    "suhbatlar": [
     {
      "nom": "Yangi telefon",
@@ -787,7 +787,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A1",
    "nom": "Ranglar va kiyim",
    "ar": "الْأَلْوَانُ وَالْمَلَابِسُ",
-   "ikon": "🎨",
+   "ikon": "palette",
    "suhbatlar": [
     {
      "nom": "Qanday rangda?",
@@ -897,7 +897,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A1",
    "nom": "Sonlar va yosh",
    "ar": "الْأَعْدَادُ",
-   "ikon": "🔢",
+   "ikon": "hash",
    "suhbatlar": [
     {
      "nom": "Necha yoshdasiz?",
@@ -1014,7 +1014,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A1+",
    "nom": "Bozorda",
    "ar": "فِي السُّوقِ",
-   "ikon": "🛒",
+   "ikon": "shopping-cart",
    "suhbatlar": [
     {
      "nom": "Olma necha pul?",
@@ -1131,7 +1131,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A1+",
    "nom": "Vaqt",
    "ar": "الْوَقْتُ",
-   "ikon": "⏰",
+   "ikon": "alarm-clock",
    "suhbatlar": [
     {
      "nom": "Soat necha?",
@@ -1234,7 +1234,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A1+",
    "nom": "Kun tartibi",
    "ar": "يَوْمِي",
-   "ikon": "📅",
+   "ikon": "calendar-days",
    "suhbatlar": [
     {
      "nom": "Ertalab nima qilasiz?",
@@ -1344,7 +1344,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A1+",
    "nom": "Yoʻl soʻrash",
    "ar": "الِاتِّجَاهَاتُ",
-   "ikon": "🧭",
+   "ikon": "compass",
    "suhbatlar": [
     {
      "nom": "Kutubxona qayerda?",
@@ -1454,7 +1454,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A1+",
    "nom": "Shaharda",
    "ar": "فِي الْمَدِينَةِ",
-   "ikon": "🏙️",
+   "ikon": "building-2",
    "suhbatlar": [
     {
      "nom": "Samarqand",
@@ -1564,7 +1564,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A1+",
    "nom": "Taʼtil",
    "ar": "الْعُطْلَةُ",
-   "ikon": "🏞️",
+   "ikon": "mountain",
    "suhbatlar": [
     {
      "nom": "Bobomning qishlogʻi",
@@ -1674,7 +1674,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A1+",
    "nom": "Mehmondoʻstlik",
    "ar": "الضِّيَافَةُ",
-   "ikon": "☕",
+   "ikon": "coffee",
    "suhbatlar": [
     {
      "nom": "Marhamat, kiring",
@@ -1784,7 +1784,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A2",
    "nom": "Restoranda",
    "ar": "فِي الْمَطْعَمِ",
-   "ikon": "🍽️",
+   "ikon": "utensils",
    "suhbatlar": [
     {
      "nom": "Nima yeymiz?",
@@ -1915,7 +1915,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A2",
    "nom": "Shakl va oʻlcham",
    "ar": "الْأَشْكَالُ وَالْأَحْجَامُ",
-   "ikon": "🔷",
+   "ikon": "shapes",
    "suhbatlar": [
     {
      "nom": "Qaysi stol?",
@@ -2032,7 +2032,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A2",
    "nom": "Turar joy",
    "ar": "السَّكَنُ",
-   "ikon": "🏢",
+   "ikon": "building",
    "suhbatlar": [
     {
      "nom": "Ijaraga kvartira",
@@ -2156,7 +2156,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A2",
    "nom": "Dam olish kuni",
    "ar": "عُطْلَةُ نِهَايَةِ الْأُسْبُوعِ",
-   "ikon": "🌤️",
+   "ikon": "cloud-sun",
    "suhbatlar": [
     {
      "nom": "Yakshanba kuni",
@@ -2266,7 +2266,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A2",
    "nom": "Keling, oʻynaymiz",
    "ar": "هَيَّا نَلْعَبْ",
-   "ikon": "⚽",
+   "ikon": "volleyball",
    "suhbatlar": [
     {
      "nom": "Futbol",
@@ -2383,7 +2383,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A2",
    "nom": "Sevimli mashgʻulot",
    "ar": "الْهِوَايَاتُ",
-   "ikon": "🧩",
+   "ikon": "puzzle",
    "suhbatlar": [
     {
      "nom": "Kitob va xattotlik",
@@ -2500,7 +2500,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A2",
    "nom": "Kiyim doʻkonida",
    "ar": "فِي مَحَلِّ الْمَلَابِسِ",
-   "ikon": "🛍️",
+   "ikon": "shopping-bag",
    "suhbatlar": [
     {
      "nom": "Oq koʻylak",
@@ -2624,7 +2624,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A2+",
    "nom": "Hayvonlar",
    "ar": "الْحَيَوَانَاتُ",
-   "ikon": "🌾",
+   "ikon": "wheat",
    "suhbatlar": [
     {
      "nom": "Qishloqda",
@@ -2727,7 +2727,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A2+",
    "nom": "Ob-havo",
    "ar": "الطَّقْسُ",
-   "ikon": "⛅",
+   "ikon": "cloud",
    "suhbatlar": [
     {
      "nom": "Ertaga qor",
@@ -2830,7 +2830,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A2+",
    "nom": "Qiyoslash",
    "ar": "مَنْ أَطْوَلُ؟",
-   "ikon": "📏",
+   "ikon": "ruler",
    "suhbatlar": [
     {
      "nom": "Kim balandroq?",
@@ -2933,7 +2933,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A2+",
    "nom": "Hayrat",
    "ar": "مَا أَجْمَلَ!",
-   "ikon": "🌸",
+   "ikon": "flower-2",
    "suhbatlar": [
     {
      "nom": "Togʻda",
@@ -3043,7 +3043,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A2+",
    "nom": "Bemorni yoʻqlash",
    "ar": "زِيَارَةُ الْمَرِيضِ",
-   "ikon": "💐",
+   "ikon": "flower",
    "suhbatlar": [
     {
      "nom": "Akasi kasalxonada",
@@ -3160,7 +3160,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A2+",
    "nom": "Kutubxonada",
    "ar": "فِي الْمَكْتَبَةِ",
-   "ikon": "📖",
+   "ikon": "book-open-text",
    "suhbatlar": [
     {
      "nom": "Kitob olish",
@@ -3284,7 +3284,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A2+",
    "nom": "Oʻzbekiston",
    "ar": "أُوزْبَكِسْتَان",
-   "ikon": "🗺️",
+   "ikon": "map",
    "suhbatlar": [
     {
      "nom": "Yurtimiz haqida",
@@ -3401,7 +3401,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "A2+",
    "nom": "Shifokor qabulida",
    "ar": "عِنْدَ الطَّبِيبِ",
-   "ikon": "🩺",
+   "ikon": "stethoscope",
    "suhbatlar": [
     {
      "nom": "Nimadan shikoyat qilasiz?",
@@ -3525,7 +3525,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B1",
    "nom": "Arab tili",
    "ar": "اللُّغَةُ الْعَرَبِيَّةُ",
-   "ikon": "✍️",
+   "ikon": "pen-line",
    "suhbatlar": [
     {
      "nom": "Nega arab tili?",
@@ -3642,7 +3642,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B1",
    "nom": "Tirbandlik",
    "ar": "الِازْدِحَامُ",
-   "ikon": "🚦",
+   "ikon": "traffic-cone",
    "suhbatlar": [
     {
      "nom": "Majlisga kechikish",
@@ -3752,7 +3752,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B1",
    "nom": "Vokzalda",
    "ar": "فِي الْمَحَطَّةِ",
-   "ikon": "🎫",
+   "ikon": "ticket",
    "suhbatlar": [
     {
      "nom": "Chipta olish",
@@ -3869,7 +3869,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B1",
    "nom": "Poyezdda",
    "ar": "فِي الْقِطَارِ",
-   "ikon": "🚆",
+   "ikon": "train-front",
    "suhbatlar": [
     {
      "nom": "Chiptalarni tekshirish",
@@ -3986,7 +3986,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B1",
    "nom": "Samolyotda",
    "ar": "السَّفَرُ بِالطَّائِرَةِ",
-   "ikon": "✈️",
+   "ikon": "plane",
    "suhbatlar": [
     {
      "nom": "Roʻyxatdan oʻtish",
@@ -4103,7 +4103,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B1",
    "nom": "Mehmonxonada",
    "ar": "فِي الْفُنْدُقِ",
-   "ikon": "🏨",
+   "ikon": "bed-double",
    "suhbatlar": [
     {
      "nom": "Bron",
@@ -4234,7 +4234,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B1",
    "nom": "Bankda",
    "ar": "فِي الْبَنْكِ",
-   "ikon": "🏦",
+   "ikon": "landmark",
    "suhbatlar": [
     {
      "nom": "Hisob ochish",
@@ -4358,7 +4358,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B1",
    "nom": "Ish suhbati",
    "ar": "مُقَابَلَةُ عَمَلٍ",
-   "ikon": "💼",
+   "ikon": "briefcase",
    "suhbatlar": [
     {
      "nom": "Oʻzingiz haqingizda",
@@ -4496,7 +4496,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B1+",
    "nom": "Zavodda",
    "ar": "فِي الْمَصْنَعِ",
-   "ikon": "🏭",
+   "ikon": "factory",
    "suhbatlar": [
     {
      "nom": "Poyabzal zavodi",
@@ -4627,7 +4627,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B1+",
    "nom": "Internetdan xarid",
    "ar": "التَّسَوُّقُ عَبْرَ الْإِنْتَرْنِتْ",
-   "ikon": "📦",
+   "ikon": "package",
    "suhbatlar": [
     {
      "nom": "Yangi soat",
@@ -4751,7 +4751,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B1+",
    "nom": "Shikoyat",
    "ar": "الشَّكْوَى",
-   "ikon": "📝",
+   "ikon": "message-square-warning",
    "suhbatlar": [
     {
      "nom": "Buzilgan mashina",
@@ -4868,7 +4868,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B1+",
    "nom": "Uchrashuv",
    "ar": "الْمَوْعِدُ",
-   "ikon": "📆",
+   "ikon": "calendar-check",
    "suhbatlar": [
     {
      "nom": "Payshanba kuni",
@@ -4992,7 +4992,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B1+",
    "nom": "Yaxshi soʻz",
    "ar": "الْكَلِمَةُ الطَّيِّبَةُ",
-   "ikon": "🌷",
+   "ikon": "message-circle-heart",
    "suhbatlar": [
     {
      "nom": "Muloyim gap",
@@ -5095,7 +5095,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B1+",
    "nom": "Toʻy",
    "ar": "حَفْلُ الزِّفَافِ",
-   "ikon": "🎊",
+   "ikon": "gift",
    "suhbatlar": [
     {
      "nom": "Taklifnoma",
@@ -5205,7 +5205,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B1+",
    "nom": "Kelajak rejalari",
    "ar": "خُطَطُ الْمُسْتَقْبَلِ",
-   "ikon": "🎯",
+   "ikon": "target",
    "suhbatlar": [
     {
      "nom": "Bitirgandan keyin",
@@ -5322,7 +5322,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B2",
    "nom": "Masofaviy taʼlim",
    "ar": "التَّعْلِيمُ عَنْ بُعْدٍ",
-   "ikon": "💻",
+   "ikon": "laptop",
    "suhbatlar": [
     {
      "nom": "Fikr almashish",
@@ -5425,7 +5425,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B2",
    "nom": "Yoshlar",
    "ar": "الشَّبَابُ",
-   "ikon": "🌱",
+   "ikon": "sprout",
    "suhbatlar": [
     {
      "nom": "Umumlashtirmaylik",
@@ -5528,7 +5528,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B2",
    "nom": "Dunyo moʻjizalari",
    "ar": "عَجَائِبُ الدُّنْيَا",
-   "ikon": "🏛️",
+   "ikon": "landmark",
    "suhbatlar": [
     {
      "nom": "Yetti moʻjiza",
@@ -5631,7 +5631,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B2",
    "nom": "Sogʻlom turmush",
    "ar": "الصِّحَّةُ وَنَمَطُ الْحَيَاةِ",
-   "ikon": "🥗",
+   "ikon": "salad",
    "suhbatlar": [
     {
      "nom": "Shifokor maslahati",
@@ -5734,7 +5734,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B2",
    "nom": "Iqlim oʻzgarishi",
    "ar": "الِاحْتِبَاسُ الْحَرَارِيُّ",
-   "ikon": "🌡️",
+   "ikon": "thermometer-sun",
    "suhbatlar": [
     {
      "nom": "Issiq yoz",
@@ -5844,7 +5844,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B2",
    "nom": "Tabiiy ofatlar",
    "ar": "الْكَوَارِثُ الطَّبِيعِيَّةُ",
-   "ikon": "🌋",
+   "ikon": "triangle-alert",
    "suhbatlar": [
     {
      "nom": "Zilzila",
@@ -5954,7 +5954,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B2",
    "nom": "Telefon zararlari",
    "ar": "أَضْرَارُ الْهَاتِفِ الْمَحْمُولِ",
-   "ikon": "📵",
+   "ikon": "phone-off",
    "suhbatlar": [
     {
      "nom": "Uch soat ekranda",
@@ -6057,7 +6057,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B2",
    "nom": "Ijtimoiy tarmoq odobi",
    "ar": "آدَابُ وَسَائِلِ التَّوَاصُلِ",
-   "ikon": "🌐",
+   "ikon": "globe",
    "suhbatlar": [
     {
      "nom": "Yolgʻon xabar",
@@ -6160,7 +6160,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B2+",
    "nom": "Sunʼiy intellekt",
    "ar": "الذَّكَاءُ الِاصْطِنَاعِيُّ",
-   "ikon": "🤖",
+   "ikon": "cpu",
    "suhbatlar": [
     {
      "nom": "Tarjima",
@@ -6263,7 +6263,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B2+",
    "nom": "Shahar yoki qishloq?",
    "ar": "الْمَدِينَةُ أَمِ الْقَرْيَةُ؟",
-   "ikon": "🏘️",
+   "ikon": "trees",
    "suhbatlar": [
     {
      "nom": "Bahs",
@@ -6366,7 +6366,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B2+",
    "nom": "Kitob oʻqish",
    "ar": "أَهَمِّيَّةُ الْقِرَاءَةِ",
-   "ikon": "📚",
+   "ikon": "library",
    "suhbatlar": [
     {
      "nom": "Har oy bitta kitob",
@@ -6469,7 +6469,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B2+",
    "nom": "Ish va oila",
    "ar": "التَّوَازُنُ بَيْنَ الْعَمَلِ وَالْأُسْرَةِ",
-   "ikon": "⚖️",
+   "ikon": "scale",
    "suhbatlar": [
     {
      "nom": "Oʻn ikki soat ish",
@@ -6579,7 +6579,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B2+",
    "nom": "Turizm",
    "ar": "السِّيَاحَةُ",
-   "ikon": "🧳",
+   "ikon": "luggage",
    "suhbatlar": [
     {
      "nom": "Sayyohlar koʻpaydi",
@@ -6689,7 +6689,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B2+",
    "nom": "Vaqtni boshqarish",
    "ar": "إِدَارَةُ الْوَقْتِ",
-   "ikon": "⏳",
+   "ikon": "hourglass",
    "suhbatlar": [
     {
      "nom": "Kun yetmaydi",
@@ -6806,7 +6806,7 @@ window.TILBIL_SUHBAT = {
    "cefr": "B2+",
    "nom": "Hayotdan zavqlan",
    "ar": "اِسْتَمْتِعْ بِحَيَاتِكَ",
-   "ikon": "☀️",
+   "ikon": "sunrise",
    "suhbatlar": [
     {
      "nom": "Umidni yoʻqotma",

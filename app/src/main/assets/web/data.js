@@ -1269,7 +1269,7 @@ window.TILBIL_DATA = {
    "nom": "Salomlashish",
    "tavsif": "Salom berish va hol-ahvol soʻrash",
    "rang": "#20B486",
-   "ikon": "💬",
+   "ikon": "message-circle",
    "darslar": [
     [
      "u1_salom",
@@ -1302,7 +1302,7 @@ window.TILBIL_DATA = {
    "nom": "Tanishuv",
    "tavsif": "Oʻzingizni tanishtirish",
    "rang": "#1CA0E2",
-   "ikon": "🤝",
+   "ikon": "handshake",
    "darslar": [
     [
      "u2_ana",
@@ -1333,7 +1333,7 @@ window.TILBIL_DATA = {
    "nom": "Oila",
    "tavsif": "Oila aʼzolari",
    "rang": "#CE82FF",
-   "ikon": "🌳",
+   "ikon": "tree-deciduous",
    "darslar": [
     [
      "u3_ab",
@@ -1364,7 +1364,7 @@ window.TILBIL_DATA = {
    "nom": "Sonlar",
    "tavsif": "1 dan 10 gacha sanash",
    "rang": "#FF9600",
-   "ikon": "🔢",
+   "ikon": "hash",
    "darslar": [
     [
      "u4_1",
@@ -1392,7 +1392,7 @@ window.TILBIL_DATA = {
    "nom": "Taom va ichimlik",
    "tavsif": "Ovqat va ichimlik soʻrash",
    "rang": "#FF4B4B",
-   "ikon": "🍞",
+   "ikon": "croissant",
    "darslar": [
     [
      "u5_maa",
@@ -1424,7 +1424,7 @@ window.TILBIL_DATA = {
    "nom": "Ranglar",
    "tavsif": "Ranglarni aytish",
    "rang": "#FF86D0",
-   "ikon": "🎨",
+   "ikon": "palette",
    "darslar": [
     [
      "u6_lavn",
@@ -1454,7 +1454,7 @@ window.TILBIL_DATA = {
    "nom": "Vaqt",
    "tavsif": "Kunlar va soat",
    "rang": "#7C5CFF",
-   "ikon": "⏰",
+   "ikon": "alarm-clock",
    "darslar": [
     [
      "u7_yavm",
@@ -1484,7 +1484,7 @@ window.TILBIL_DATA = {
    "nom": "Uy",
    "tavsif": "Uy va xonalar",
    "rang": "#00B8A9",
-   "ikon": "🏠",
+   "ikon": "house",
    "darslar": [
     [
      "u8_bayt",
@@ -1515,7 +1515,7 @@ window.TILBIL_DATA = {
    "nom": "Xarid",
    "tavsif": "Bozorda savdo qilish",
    "rang": "#FFB020",
-   "ikon": "🛒",
+   "ikon": "shopping-cart",
    "darslar": [
     [
      "u9_suuq",
@@ -1541,7 +1541,7 @@ window.TILBIL_DATA = {
    "nom": "Yoʻlda",
    "tavsif": "Joy va yoʻl soʻrash",
    "rang": "#2B70E4",
-   "ikon": "🧭",
+   "ikon": "compass",
    "darslar": [
     [
      "u10_tariiq",

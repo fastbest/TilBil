@@ -381,3 +381,71 @@ body.qora .yulduz i.on{color:#FFC800}
 .tugun-belgi{position:absolute;right:2px;top:6px;width:26px;height:26px;border-radius:50%;background:#58CC02;color:#fff;font-size:15px;font-weight:900;display:flex;align-items:center;justify-content:center;border:2px solid #fff;z-index:2}
 .maslahat-yolak{background:#FFF4D6;border:2px solid #FFD66B;color:#8A5A00;border-radius:14px;padding:10px 12px;font-size:14px;font-weight:700;margin:4px 0 12px}
 body.qora .maslahat-yolak{background:#3A2E0E;border-color:#7A5B12;color:#FFD66B}
+
+/* ===== SVG ikonlar (emoji oʻrniga) ===== */
+.ik{width:1.15em;height:1.15em;display:inline-block;vertical-align:-0.2em;flex:none}
+.stat .ik{width:22px;height:22px}
+.stat.olov .ik{fill:currentColor;fill-opacity:.18}
+.stat.yurak .ik{fill:currentColor}
+.menyu button span{filter:none;opacity:1;color:#AFAFAF;font-size:0;line-height:0}
+.menyu button span .ik{width:26px;height:26px}
+.menyu button.faol span{color:var(--kok)}
+.tanlov .bayroq{font-size:0;width:44px;height:44px;border-radius:12px;background:#EEF6FF;color:var(--kok);display:flex;align-items:center;justify-content:center}
+.tanlov .bayroq .ik{width:24px;height:24px}
+.tanlov .bayroq:not(:has(svg)){font-size:15px;font-weight:900;letter-spacing:.5px}
+.til-kod{font-size:12px;background:#EEF6FF;color:var(--kok);border-radius:6px;padding:2px 6px}
+.yop .ik{width:26px;height:26px}
+.karnay{display:flex;align-items:center;justify-content:center;color:#fff}
+.karnay .ik{width:26px;height:26px}
+.karnay.katta .ik{width:46px;height:46px}
+.lugat-qator .karnay .ik{width:20px;height:20px}
+.olti .yuz .ik{width:38px;height:38px;stroke-width:2.4}
+.olti.yopiq .yuz .ik{width:28px;height:28px}
+.olti.suhbat-tugun .yuz .ik{width:40px;height:40px;stroke-width:2}
+.tugun-belgi .ik{width:16px;height:16px;stroke-width:3}
+.hq-yorliq small .ik,.xp-y .ik,.qulf .ik{width:12px;height:12px;vertical-align:-1px}
+.yulduz i{font-size:0}
+.yulduz i .ik{width:14px;height:14px;fill:currentColor;stroke:none}
+.xabar-ikon{width:76px;height:76px;margin:4px auto 10px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#EEF6FF;color:var(--kok)}
+.xabar-ikon .ik{width:40px;height:40px}
+.xabar-ikon.ik-trophy,.xabar-ikon.ik-party-popper{background:#FFF4D6;color:#E5A800}
+.xabar-ikon.ik-heart-crack,.xabar-ikon.ik-octagon-x,.xabar-ikon.ik-triangle-alert,.xabar-ikon.ik-door-open{background:#FFE6E6;color:var(--qizil)}
+.xabar-ikon.ik-lock{background:#F1ECE2;color:#A08C6A}
+.yakun .katta-ikon{width:120px;height:120px;margin:0 auto;border-radius:50%;background:#FFF4D6;color:#F0B400;display:flex;align-items:center;justify-content:center}
+.yakun .katta-ikon .ik{width:64px;height:64px}
+.kartochka .ik{width:20px;height:20px}
+.bosh .bosh-ikon{width:84px;height:84px;margin:0 auto 12px;border-radius:50%;background:#EEF6FF;color:var(--kok);display:flex;align-items:center;justify-content:center;font-size:0}
+.bosh .bosh-ikon .ik{width:44px;height:44px}
+.statlar span{font-size:0;width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:#EEF6FF;color:var(--kok)}
+.statlar span .ik{width:24px;height:24px}
+.statlar span.r-olov{background:#FFF0E0;color:var(--olov)}
+.statlar span.r-xp{background:#FFF7D6;color:#E5A800}
+.statlar span.r-yashil{background:#E7F8EE;color:#20B486}
+.mavzu-karta .ikon{font-size:0;width:52px;height:52px;border-radius:14px;background:#FFF4D6;color:#D99100;display:flex;align-items:center;justify-content:center;flex:none}
+.mavzu-karta .ikon .ik{width:28px;height:28px}
+.mavzu-karta .belgi{font-size:0;color:var(--xira)}
+.mavzu-karta .belgi .ik{width:22px;height:22px}
+.ik.sariq{color:#FFC800;fill:#FFC800}
+.ik.yashil{color:#20B486}
+.tinglash .ik,.tugma .ik{width:18px;height:18px;vertical-align:-3px}
+.tarjima-tugma{display:flex;align-items:center;gap:4px}
+.tarjima-tugma .ik{width:18px;height:18px}
+.natija-sarlavha .ik{width:26px;height:26px;vertical-align:-5px}
+.izoh .ik,.natija-izoh .ik{width:16px;height:16px;color:#E5A800}
+.almash .ik{width:16px;height:16px;vertical-align:-3px}
+.lugat-bolim .ik{width:18px;height:18px;vertical-align:-3px;color:var(--kok)}
+.ai-karta .ik{width:18px;height:18px;vertical-align:-3px;color:#7C5CFF}
+.maslahat-yolak .ik{width:18px;height:18px;vertical-align:-3px}
+.suhbat-bosh .ik{width:16px;height:16px;vertical-align:-3px}
+.daraja-tanlov .bayroq{background:#E7F8EE;color:#20B486}
+/* Suhbat: yuzsiz avatarlar */
+.satr{display:flex;align-items:flex-end;gap:8px;margin-bottom:10px}
+.satr.ong{flex-direction:row-reverse}
+.satr .qator{margin:0;max-width:calc(100% - 52px)}
+.avatar{width:44px;height:44px;border-radius:50%;overflow:hidden;flex:none;box-shadow:0 0 0 2px #fff,0 2px 6px rgba(0,0,0,.12)}
+.avatar svg{width:100%;height:100%;display:block}
+body.qora .avatar{box-shadow:0 0 0 2px #1F2A30}
+body.qora .tanlov .bayroq,body.qora .statlar span,body.qora .xabar-ikon,body.qora .bosh .bosh-ikon,body.qora .til-kod{background:#173A4F;color:#84D8FF}
+body.qora .mavzu-karta .ikon{background:#3A2E0E;color:#FFC84A}
+body.qora .menyu button span{color:#6F8691}
+body.qora .menyu button.faol span{color:#84D8FF}
