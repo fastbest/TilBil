@@ -4,8 +4,8 @@ from suhbat_data2 import D1, D2
 from suhbat_data3 import D3, D4
 O = {"aziz": ["عَزِيز", "Aziz", "e"], "sardor": ["سَرْدَار", "Sardor", "e"], "jasur": ["جَاسُور", "Jasur", "e"],
      "madina": ["مَدِينَة", "Madina", "a"], "zarina": ["زَرِينَة", "Zarina", "a"], "nilufar": ["نِيلُوفَر", "Nilufar", "a"],
-     "shifokor": ["الطَّبِيبُ", "Shifokor", "e"], "sindarov": ["سِنْدَارُوف", "Sindarov", "e"]}
-KOD = {"a": "aziz", "s": "sardor", "j": "jasur", "m": "madina", "z": "zarina", "n": "nilufar", "sh": "shifokor", "sd": "sindarov"}
+     "shifokor": ["الطَّبِيبُ", "Shifokor", "e"]}
+KOD = {"a": "aziz", "s": "sardor", "j": "jasur", "m": "madina", "z": "zarina", "n": "nilufar", "sh": "shifokor"}
 def kod(lst):
     return [(m[0], m[1], m[2], m[3], [(sn, [(KOD[k], a, u) for k, a, u in q]) for sn, q in m[4]], m[5]) for m in lst]
 M = [

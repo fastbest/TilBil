@@ -16,9 +16,7 @@ public class EslatmaReceiver extends BroadcastReceiver {
         "Arab tilida bugun bitta yangi soʻz oʻrganamizmi?",
         "Kichik qadam — katta natija. Darsni boshlaymizmi?",
         "Suhbatdoshlaringiz sizni kutyapti: bugungi suhbatni tinglang.",
-        "Bugungi maqsadingizga oz qoldi. Davom etamiz!",
-        "Doska tayyor! Sindarov sizni kutyapti. Qani, bir partiya — bitta dars!",
-        "Sindarov: «Hmm... bugun hali birorta yurish qilmadik-ku!»"
+        "Bugungi maqsadingizga oz qoldi. Davom etamiz!"
     };
 
     @Override

@@ -12,8 +12,6 @@ on:
       - tools/gemini_deneme.py
       - .github/workflows/gemini-deneme.yml
       - tools/ses_gemini.py
-      - tools/sindarov_namuna.py
-      - .github/workflows/sindarov-namuna.yml
       - tools/ses_eleven.py
       - .github/workflows/ses-yarat.yml
   workflow_dispatch:

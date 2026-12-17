@@ -299,9 +299,9 @@ D2 = [
    ("Shaxmat", [
     ("n", "هَلْ تُحِبِّينَ لُعْبَةَ الشِّطْرَنْجِ؟", "Shaxmat oʻyinini yoqtirasizmi?"),
     ("m", "نَعَمْ، وَلَكِنَّنِي لَا أَلْعَبُ جَيِّدًا.", "Ha, lekin yaxshi oʻynamayman."),
-    ("sd", "أَنَا أُعَلِّمُكِ. هَذَا الْمَلِكُ، وَهَذَا الْوَزِيرُ.", "Men sizga oʻrgataman. Bu shoh, bu farzin."),
+    ("z", "أَنَا أُعَلِّمُكِ. هَذَا الْمَلِكُ، وَهَذَا الْوَزِيرُ.", "Men sizga oʻrgataman. Bu shoh, bu farzin."),
     ("m", "وَكَيْفَ يَتَحَرَّكُ الْحِصَانُ؟", "Ot qanday yuradi?"),
-    ("sd", "يَتَحَرَّكُ خُطْوَتَيْنِ، ثُمَّ خُطْوَةً إِلَى الْجَانِبِ.", "Ikki qadam, keyin bir qadam yonga yuradi."),
+    ("z", "يَتَحَرَّكُ خُطْوَتَيْنِ، ثُمَّ خُطْوَةً إِلَى الْجَانِبِ.", "Ikki qadam, keyin bir qadam yonga yuradi."),
     ("n", "اللُّعْبَةُ صَعْبَةٌ، وَلَكِنَّهَا مُمْتِعَةٌ!", "Oʻyin qiyin, lekin qiziqarli!")])],
   ("e", "الرِّيَاضَةُ مُفِيدَةٌ لِلْجِسْمِ. أَخِي يَلْعَبُ كُرَةَ السَّلَّةِ، وَأُخْتِي تَسْبَحُ فِي الْمَسْبَحِ. أَمَّا أَنَا فَأَجْرِي كُلَّ صَبَاحٍ فِي الْحَدِيقَةِ. الرِّيَاضَةُ تَجْعَلُنَا أَقْوِيَاءَ وَنَشِيطِينَ.",
    "Sport tana uchun foydali. Akam basketbol oʻynaydi, opam basseynda suzadi. Men esa har tong bogʻda yuguraman. Sport bizni kuchli va gʻayratli qiladi.")),

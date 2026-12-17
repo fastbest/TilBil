@@ -34,11 +34,6 @@ window.TILBIL_SUHBAT = {
    "ar": "الطَّبِيبُ",
    "uz": "Shifokor",
    "jins": "e"
-  },
-  "sindarov": {
-   "ar": "سِنْدَارُوف",
-   "uz": "Sindarov",
-   "jins": "e"
   }
  },
  "mavzular": [
@@ -2346,8 +2341,8 @@ window.TILBIL_SUHBAT = {
       },
       {
        "id": "s20_2_3",
-       "k": "sindarov",
-       "jins": "e",
+       "k": "zarina",
+       "jins": "a",
        "ar": "أَنَا أُعَلِّمُكِ. هَذَا الْمَلِكُ، وَهَذَا الْوَزِيرُ.",
        "uz": "Men sizga oʻrgataman. Bu shoh, bu farzin."
       },
@@ -2360,8 +2355,8 @@ window.TILBIL_SUHBAT = {
       },
       {
        "id": "s20_2_5",
-       "k": "sindarov",
-       "jins": "e",
+       "k": "zarina",
+       "jins": "a",
        "ar": "يَتَحَرَّكُ خُطْوَتَيْنِ، ثُمَّ خُطْوَةً إِلَى الْجَانِبِ.",
        "uz": "Ikki qadam, keyin bir qadam yonga yuradi."
       },

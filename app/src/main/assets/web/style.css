@@ -797,3 +797,9 @@ body.qora .es-chiziq{background:#2B3A42}
 body.qora .yakun-intro{background:#131F24}
 body.qora .intro-yozuv{text-shadow:none}
 body.qora .yakun-gap{color:#bbb}
+.yakun-kubok{width:130px;height:130px;margin:10px auto;border-radius:50%;background:#FFF4D6;color:#F0B400;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 0 #F5DFA0}
+.yakun-kubok .ik{width:70px;height:70px}
+.yakun-kubok.katta{width:100%;height:100%;margin:0;background:#fff;box-shadow:0 10px 0 rgba(0,0,0,.12)}
+.yakun-kubok.katta .ik{width:55%;height:55%}
+.yakun-qahramon{width:150px;height:150px}
+body.qora .yakun-kubok{background:#3A3420;box-shadow:0 6px 0 #2A2616}

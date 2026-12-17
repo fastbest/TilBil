@@ -2406,9 +2406,9 @@
   "skor": 0.92
  },
  "s20_2_3": {
-  "h": "718cdc102e8b",
+  "h": "76abdf5def4f",
   "ar": "أَنَا أُعَلِّمُكِ. هَذَا الْمَلِكُ، وَهَذَا الْوَزِيرُ.",
-  "eshitildi": "أنا أُعلِمُكِ هذا الملك وهذا الوزير",
+  "eshitildi": "أنا أعلمك هذا الملك وهذا الوزير",
   "skor": 1.0
  },
  "s20_2_4": {
@@ -2418,10 +2418,10 @@
   "skor": 1.0
  },
  "s20_2_5": {
-  "h": "ea5792540fcf",
+  "h": "85a5d6df476b",
   "ar": "يَتَحَرَّكُ خُطْوَتَيْنِ، ثُمَّ خُطْوَةً إِلَى الْجَانِبِ.",
-  "eshitildi": "يتحرك خطوةين ثم خطوة إلى الجانب",
-  "skor": 0.96
+  "eshitildi": "اتحركوا خطواتين ثم خطوة الى الجانب",
+  "skor": 0.91
  },
  "s20_2_6": {
   "h": "77a98205f2be",
@@ -11818,191 +11818,5 @@
   "ar": "إِنْجَازٌ",
   "eshitildi": "انجز",
   "skor": 0.89
- },
- "sd_salom_1": {
-  "h": "522d04a2f00e",
-  "ar": "[cheerfully] Assalomu alaykum! Qani, bugun ham bir partiya oʻynaymizmi?",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_salom_2": {
-  "h": "7f50e0af4b43",
-  "ar": "[warmly] Xush kelibsiz! Doskani tayyorlab qoʻydim, birinchi yurish sizdan.",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_salom_3": {
-  "h": "ca0beccc63f0",
-  "ar": "[thoughtful] Hmm... Bugun qaysi soʻzlarni oʻrganamiz ekan? Qani, boshladik!",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_salom_4": {
-  "h": "abd856bc37d9",
-  "ar": "[excited] Voy, yana keldingizmi? Qoyil! Shaxmatda ham, tilda ham eng muhimi har kungi mashq.",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_kombo_1": {
-  "h": "4c966e8ec58b",
-  "ar": "[excited] Ana bu boshqa gap! Xuddi shaxmatdagidek, chiroyli yurish qildingiz!",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_kombo_2": {
-  "h": "ab5bcc9dfa8c",
-  "ar": "[laughs] Voy-boʻ, ketma-ket beshta! Raqibingiz qochib qoldi-ku!",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_kombo_3": {
-  "h": "2aece3fee8ae",
-  "ar": "[impressed] Qoyil! Bunaqa oʻyinni grossmeysterlar ham maqtaydi.",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_kombo_4": {
-  "h": "1c5cd1cd1780",
-  "ar": "[cheerfully] Zoʻr ketyapsiz! Toʻxtamang, hujumni davom ettiramiz!",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_kombo_5": {
-  "h": "b4cc8fff16da",
-  "ar": "[proudly] Mana bu haqiqiy kombinatsiya! Barakalla!",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_xato_1": {
-  "h": "53c51cc84a88",
-  "ar": "[warmly] Hechqisi yoʻq, doʻstim. Eng zoʻr shaxmatchilar ham xato qiladi. Muhimi, keyingi yurish.",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_xato_2": {
-  "h": "99fc2b2911c6",
-  "ar": "[thoughtful] Hmm... Shoshilmang. Bir nafas oling, keyin yana oʻylab koʻring.",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_xato_3": {
-  "h": "bbd887abd1dd",
-  "ar": "[sighs] Ehh, bu safar sal adashdik. Lekin xatodan oʻrganganni hech kim yengolmaydi.",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_xato_4": {
-  "h": "4b86be377f4d",
-  "ar": "[gently] Qoʻrqmang. Har bir xato keyingi gʻalabaga bir qadam.",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_xato_5": {
-  "h": "e8202a51e21d",
-  "ar": "[thoughtful] Hmm, qiziq... Toʻgʻri javobni yana bir marta oʻqib qoʻying, esda qoladi.",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_xato_6": {
-  "h": "fbeffaf74845",
-  "ar": "[encouragingly] Shaxmatda ham baʼzan dona boy beramiz. Oʻyin hali tugamadi!",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_yakun_1": {
-  "h": "2f4b52b8758e",
-  "ar": "[proudly] Barakalla! Bugungi darsni aʼlo bitirdingiz. Ertaga yana kutaman!",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_yakun_2": {
-  "h": "a03458fc3c51",
-  "ar": "[cheerfully] Yaxshi partiya boʻldi! Dam oling, ertaga davom ettiramiz.",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_yakun_3": {
-  "h": "14cd51149f9c",
-  "ar": "[warmly] Rahmat, bugun ham mehnat qildingiz. Har bir dars oldinga bir yurish.",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_yakun_4": {
-  "h": "c252aad211d5",
-  "ar": "[satisfied] Hmm, yomon emas, yomon emas! Sekin-asta, lekin ishonch bilan oldinga.",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_mukammal_1": {
-  "h": "789c62dd7ddb",
-  "ar": "[excited] Voy! Birorta ham xato yoʻq! Bu toza gʻalaba, mat!",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_mukammal_2": {
-  "h": "22b4b1dcd5fb",
-  "ar": "[laughs] Ha-ha, mukammal! Men ham bunaqa oʻynay olmasdim.",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_mukammal_3": {
-  "h": "b889f6a09188",
-  "ar": "[proudly] Xatosiz dars! Siz bilan faxrlanaman, doʻstim.",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_mukammal_4": {
-  "h": "8035bc857ee9",
-  "ar": "[amazed] Qoyil qoldim! Xuddi chempionlardek oʻynadingiz.",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_seriya_1": {
-  "h": "852d03f86fae",
-  "ar": "[excited] Seriya davom etyapti! Har kungi kichik yurish katta gʻalabaga olib boradi.",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_seriya_2": {
-  "h": "ceff2bf85f1e",
-  "ar": "[warmly] Bugun ham keldingiz. Mana shu sabr hammasidan muhim.",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_seriya_3": {
-  "h": "06ec9ce4570d",
-  "ar": "[cheerfully] Olovni oʻchirmang! Ertaga ham shu yerda uchrashamiz.",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_sandiq_1": {
-  "h": "ca46bfc95bc1",
-  "ar": "[excited] Sandiq ochildi! Mana sizga mukofot, halol topgansiz!",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_sandiq_2": {
-  "h": "70f2ada1c682",
-  "ar": "[curious] Hmm, ichida nima bor ekan? Voy, elmaslar!",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_sandiq_3": {
-  "h": "67fbb7dc6e36",
-  "ar": "[cheerfully] Sovgʻa! Mehnatning mevasi shirin boʻladi.",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_afsona_1": {
-  "h": "303b920c09ed",
-  "ar": "[excited] Afsonaviy! Bu boʻlimni toʻliq zabt etdingiz!",
-  "eshitildi": "",
-  "skor": 1.0
- },
- "sd_afsona_2": {
-  "h": "69a7ae2e760d",
-  "ar": "[proudly] Oltin toj sizniki! Endi bu boʻlim sizning shohligingiz.",
-  "eshitildi": "",
-  "skor": 1.0
  }
 }
