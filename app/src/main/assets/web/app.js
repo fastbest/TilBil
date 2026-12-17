@@ -800,6 +800,8 @@
     return '<div class="yulduz">' + h + '</div>';
   }
   var ARI = [0, 46, 92, 46, 0, -46, -92, -46]; // asalari uyasi zigzagi
+  // tor ekranlarda (360px va kichik) zigzag biroz qisqaradi, yorliqlar ekrandan chiqmasin
+  (function () { var w = Math.min(window.innerWidth || 400, screen.width || 400); if (w < 400) { var k = Math.max(0.6, (w - 130) / 270); ARI = ARI.map(function (x) { return Math.round(x * k); }); } })();
   // Duolingo kabi: har boʻlim oxirida mavzuga mos suhbat (hikoya) tuguni
   var BOLIM_SUHBAT = { "1": ["s1"], "2": ["s2", "s5"], "3": ["s4"], "4": ["s8"], "5": ["s15"], "6": ["s7", "s6"],
     "7": ["s10", "s11"], "8": ["s3"], "9": ["s9"], "10": ["s12", "s13", "s14"] };
