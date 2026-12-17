@@ -1891,6 +1891,64 @@
     }
   }
 
+  // ================= Konfetti: ketma-ket toʻgʻri javoblarda ekran pastidan ikki tomondan otiladi =================
+  var KONF = null;
+  function konfetti(kuch) {
+    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var dpr = Math.min(2, window.devicePixelRatio || 1), W = innerWidth, H = innerHeight;
+    if (!KONF) {
+      var cv = document.createElement("canvas"); cv.className = "konfetti-qatlam"; document.body.appendChild(cv);
+      KONF = { cv: cv, g: cv.getContext("2d"), p: [], ish: false };
+    }
+    var K = KONF; K.cv.width = W * dpr; K.cv.height = H * dpr; K.g.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var RANG = kuch > 1 ? ["#FFC800", "#FFDE59", "#FF9600", "#58CC02", "#1CB0F6", "#CE82FF", "#FF4B4B", "#FFFFFF"] : ["#FF4B4B", "#FFC800", "#58CC02", "#1CB0F6", "#CE82FF", "#FF9600", "#FFFFFF"];
+    function oq(x, burchak, soni, kech) {
+      for (var i = 0; i < soni; i++) {
+        var a = (burchak + (Math.random() - .5) * 28) * Math.PI / 180, v = (H * 0.025 + Math.random() * H * 0.014) * (kuch > 1 ? 1.08 : 1);
+        var tur = Math.random(); tur = kuch > 1 && tur < .18 ? "y" : tur < .22 ? "d" : tur < .36 ? "l" : "t";
+        K.p.push({ kech: kech + Math.random() * 90, x: x + (Math.random() - .5) * 24, y: H + 10, vx: Math.cos(a) * v, vy: Math.sin(a) * v,
+          r: Math.random() * 6.28, vr: (Math.random() - .5) * .35, w: 7 + Math.random() * 6, h: 4 + Math.random() * 5, c: RANG[Math.floor(Math.random() * RANG.length)],
+          tur: tur, f: Math.random() * 6.28, umr: 0 });
+      }
+    }
+    var n = kuch > 1 ? 90 : 55;
+    oq(W * 0.12, -76, n, 0); oq(W * 0.88, -104, n, 0);
+    oq(W * 0.28, -82, n * 0.6, 260); oq(W * 0.72, -98, n * 0.6, 260);
+    if (kuch > 1) { oq(W * 0.5, -90, n * 0.5, 520); }
+    titrat(kuch > 1 ? [20, 40, 20, 40, 30] : [20, 40, 20]);
+    if (K.ish) return; K.ish = true;
+    var oldingi = performance.now(), bosh = oldingi;
+    (function kadr(hozir) {
+      var dt = Math.min(48, hozir - oldingi) / 16.67; oldingi = hozir;
+      var g = K.g; g.clearRect(0, 0, W, H);
+      var tirik = 0, otgan = hozir - bosh;
+      K.p.forEach(function (p) {
+        if (p.kech > 0) { p.kech -= dt * 16.67; tirik++; return; }
+        p.umr += dt;
+        p.vx *= Math.pow(0.975, dt); p.vy = p.vy * Math.pow(0.975, dt) + 0.32 * dt;
+        p.x += (p.vx + Math.sin(p.f + p.umr * 0.12) * 0.6) * dt; p.y += p.vy * dt; p.r += p.vr * dt;
+        var al = p.umr > 110 ? Math.max(0, 1 - (p.umr - 110) / 30) : 1;
+        if (al <= 0 || p.y > H + 30) return; tirik++;
+        g.save(); g.globalAlpha = al; g.translate(p.x, p.y); g.rotate(p.r); g.scale(1, Math.cos(p.umr * 0.22 + p.f)); g.fillStyle = p.c;
+        if (p.tur === "d") { g.beginPath(); g.arc(0, 0, p.w / 2.6, 0, 6.283); g.fill(); }
+        else if (p.tur === "l") { g.fillRect(-p.w, -1.4, p.w * 2, 2.8); }
+        else if (p.tur === "y") { g.beginPath(); for (var i = 0; i < 10; i++) { var rr = i % 2 ? p.w * .32 : p.w * .8, aa = i * Math.PI / 5 - Math.PI / 2; g.lineTo(Math.cos(aa) * rr, Math.sin(aa) * rr); } g.closePath(); g.fill(); }
+        else g.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+        g.restore();
+      });
+      K.p = K.p.filter(function (p) { return p.kech > 0 || (p.umr <= 140 && p.y <= H + 30); });
+      if (K.p.length && otgan < 6000) requestAnimationFrame(kadr);
+      else { g.clearRect(0, 0, W, H); K.p = []; K.ish = false; }
+    })(oldingi);
+  }
+  function komboBelgi(n) {
+    var eski = document.querySelector(".kombo-belgi"); if (eski) eski.remove();
+    var e = el('<div class="kombo-belgi' + (n >= 10 ? " oltin" : "") + '">' + ik("flame") + '<b>' + n + '</b><span>' + t("ta ketma-ket toʻgʻri!") + '</span></div>');
+    document.body.appendChild(e);
+    setTimeout(function () { e.classList.add("ket"); setTimeout(function () { e.remove(); }, 400); }, 1900);
+  }
+  window.__tbKombo = function (n) { konfetti(n >= 10 ? 2 : 1); komboBelgi(n); };
+
   function variantUlash() {
     $$(".variant").forEach(function (b) {
       b.onclick = function () {
@@ -1959,7 +2017,7 @@
       var maqtov = ["Ajoyib!", "Barakalla!", "Zoʻr!", "Toʻgʻri!", "Juda yaxshi!"][Math.floor(Math.random() * 5)];
       past.className = "dars-past togri";
       L.kombo = (L.kombo || 0) + 1;
-      if (L.kombo > 0 && L.kombo % 5 === 0) { setTimeout(function () { effekt("kombo"); }, 250); maqtov = L.kombo + " " + t("ta ketma-ket toʻgʻri!"); hisob("kombo", 1); }
+      if (L.kombo > 0 && L.kombo % 5 === 0) { setTimeout(function () { effekt("kombo"); }, 250); maqtov = L.kombo + " " + t("ta ketma-ket toʻgʻri!"); hisob("kombo", 1); konfetti(L.kombo >= 10 ? 2 : 1); komboBelgi(L.kombo); }
       past.innerHTML = '<div class="natija-sarlavha">' + ik("circle-check") + ' ' + t(maqtov) + '</div>' +
         '<div class="natija-matn"><span class="ar">' + it.ar + '</span> — ' + esc(t(it.uz)) + '</div>' +
         '<button class="tugma" id="davom">' + t("Davom etish") + '</button>';
