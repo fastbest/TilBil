@@ -1,0 +1,991 @@
+# mavzu|arabcha|oʻzbekcha  (o' g' -> ʻ ; boshqa ' -> ʼ)
+s1|مَدِينَةٌ|shahar
+s1|هُوَ|u (erkak)
+s1|أَيْضًا|ham
+s1|جَدِيدٌ|yangi
+s1|طَالِبَةٌ|talaba (qiz)
+s1|صَدِيقٌ|do'st
+s1|الشَّرَفُ لِي|Men ham sharafdorman
+s2|مَا|nima
+s2|ذَلِكَ|ana u (erkak jins)
+s2|تِلْكَ|ana u (ayol jins)
+s2|حَقِيبَةٌ|sumka
+s2|فَصْلٌ|sinf xonasi
+s2|سَبُّورَةٌ|doska
+s2|أُسْتَاذٌ|ustoz
+s2|مِسْطَرَةٌ|chizg'ich
+s2|دَفْتَرٌ|daftar
+s2|هَلْ|...mi? (so'roq yuklamasi)
+s3|جَمِيلٌ|chiroyli
+s3|صَغِيرٌ|kichik
+s3|كَبِيرٌ|katta
+s3|حَدِيقَةٌ|bog'
+s3|أَمَامَ|oldida
+s3|غُرْفَةٌ|xona
+s3|وَاسِعٌ|keng
+s3|حَمَّامٌ|vannaxona
+s3|لَكِنْ|lekin
+s3|مَا شَاءَ اللَّهُ|Mashaalloh (zavq bildirish)
+s4|هِيَ|u (ayol)
+s4|نَحْنُ|biz
+s4|كَثِيرًا|ko'p
+s4|مَنْ|kim
+s4|أُسْرَةٌ|oila
+s4|مُهَنْدِسٌ|muhandis
+s4|مُعَلِّمَةٌ|o'qituvchi (ayol)
+s4|جَدٌّ|bobo
+s4|جَدَّةٌ|buvi
+s4|يَسْكُنُ|yashaydi
+s5|كُلُّ|har bir, hamma
+s5|مَاذَا|nima (fe'l bilan)
+s5|عَمَلٌ|ish
+s5|يَعْمَلُ|ishlaydi
+s5|طَبِيبٌ|shifokor
+s5|مُهِمٌّ|muhim
+s5|مَصْنَعٌ|zavod, fabrika
+s5|مَخْبَزٌ|novvoyxona
+s5|سَائِقٌ|haydovchi
+s5|مُمَرِّضَةٌ|hamshira
+s5|نَجَّارٌ|duradgor
+s5|رَجُلٌ|erkak kishi
+s5|امْرَأَةٌ|ayol kishi
+s5|جَارٌ|qo'shni
+s6|كَثِيرٌ|ko'p
+s6|هَاتِفٌ|telefon
+s6|بِجَانِبِ|yonida
+s6|غَالٍ|qimmat
+s6|شَاحِنٌ|quvvatlagich
+s6|تِلْفَازٌ|televizor
+s6|بِدُونِ|...siz
+s6|حَاسُوبٌ|kompyuter
+s6|ثَلَّاجَةٌ|muzlatkich
+s6|غَسَّالَةٌ|kir yuvish mashinasi
+s6|سَمَّاعَاتٌ|quloqchin
+s7|أُحِبُّ|yaxshi ko'raman
+s7|جَوٌّ|havo (ob-havo)
+s7|بَارِدٌ|sovuq
+s7|هَدِيَّةٌ|sovg'a
+s7|قَمِيصٌ|ko'ylak (erkaklar)
+s7|فُسْتَانٌ|ko'ylak (ayollar)
+s7|بِنْطَالٌ|shim
+s7|حِذَاءٌ|poyabzal
+s7|مِعْطَفٌ|palto
+s7|مُرِيحٌ|qulay
+s7|لِأَنَّ|chunki
+s8|سَنَةٌ|yil
+s8|عِشْرُونَ|yigirma
+s8|ثَلَاثُونَ|o'ttiz
+s8|أَرْبَعُونَ|qirq
+s8|عُمْرٌ|yosh (umr)
+s8|كَمْ عُمْرُكَ؟|Necha yoshdasan?
+s8|رَقْمٌ|raqam
+s8|دَرْسٌ|dars
+s8|الْأَوَّلُ|birinchi
+s8|يَبْدَأُ|boshlanadi
+s9|هُنَاكَ|u yerda
+s9|تَفَضَّلْ|marhamat
+s9|أَلْفٌ|ming
+s9|فَوَاكِهُ|mevalar
+s9|خُضَارٌ|sabzavotlar
+s9|طَازَجٌ|yangi uzilgan
+s9|كِيلُو|kilogramm
+s9|تَخْفِيضٌ|chegirma
+s9|شُكْرًا جَزِيلًا|Katta rahmat
+s9|رَغِيفٌ|bir dona non
+s9|نَشْتَرِي|sotib olamiz
+s10|إِذَنْ|unda, demak
+s10|نِصْفٌ|yarim
+s10|هَيَّا|qani, ketdik
+s10|أُسْبُوعٌ|hafta
+s10|مُبَكِّرًا|erta
+s10|أَنَامُ|uxlayman
+s10|أَسْتَيْقِظُ|uyg'onaman
+s10|لَيْلًا|kechasi
+s10|يَوْمُ الْخَمِيسِ|payshanba
+s10|يَوْمُ الِاثْنَيْنِ|dushanba
+s11|بَعْدَ|...dan keyin
+s11|ثُمَّ|so'ng
+s11|فَقَطْ|faqat
+s11|أَقْرَأُ|o'qiyman
+s11|جَامِعَةٌ|universitet
+s11|فُطُورٌ|nonushta
+s11|حَافِلَةٌ|avtobus
+s11|أَطْبُخُ|ovqat pishiraman
+s11|أَرْجِعُ|qaytaman
+s11|أَغْسِلُ|yuvaman
+s11|أُنَظِّفُ|tozalayman
+s12|دَقِيقَةٌ|daqiqa
+s12|مَكْتَبَةٌ|kutubxona
+s12|عِنْدَ|...da, yonida
+s12|مَحَطَّةٌ|bekat
+s12|مُسْتَقِيمًا|to'g'riga
+s12|خُذْ|ol
+s12|مِتْرُو|metro
+s12|أَمْشِي|piyoda yuraman
+s12|مَشْيًا|piyoda
+s13|نَاسٌ|odamlar
+s13|سَيَّارَةٌ|mashina
+s13|قَدِيمٌ|eski, qadimiy
+s13|زُرْتُ|borib ko'rdim
+s13|رَأَيْتُ|ko'rdim
+s13|وَسَطٌ|markaz, o'rta
+s13|سُوقٌ|bozor
+s13|مُزْدَحِمٌ|gavjum
+s13|مَتْحَفٌ|muzey
+s13|أَسْكُنُ|yashayman
+s13|كَرِيمٌ|saxiy
+s14|كَانَ|edi
+s14|قَرْيَةٌ|qishloq
+s14|صَيْفٌ|yoz
+s14|جَبَلٌ|tog'
+s14|عُطْلَةٌ|ta'til
+s14|طَوِيلٌ|uzun
+s14|أُسَافِرُ|safar qilaman
+s14|حَارٌّ|issiq
+s14|هَوَاءٌ|havo
+s14|نَقِيٌّ|toza
+s14|بُسْتَانٌ|mevali bog'
+s14|نَلْعَبُ|o'ynaymiz
+s15|هُنَا|bu yerda
+s15|لَمْ|...madi (inkor)
+s15|عَادَةٌ|odat
+s15|ضَيْفٌ|mehmon
+s15|اِجْلِسْ|o'tir
+s15|اُدْخُلْ|kir
+s15|عِنْدَمَا|...ganda, qachonki
+s15|يَأْتِي|keladi
+s15|ضِيَافَةٌ|mehmondo'stlik
+s15|سَلِمَتْ يَدَاكَ|Qo'lingiz dard ko'rmasin
+s15|لَا دَاعِيَ|Hojati yo'q
+s16|أُفَضِّلُ|afzal ko'raman
+s16|فِكْرَةٌ|fikr, g'oya
+s16|مَطْعَمٌ|restoran
+s16|جَيِّدٌ|yaxshi
+s16|نَجْلِسُ|o'tiramiz
+s16|أَلَيْسَ كَذَلِكَ؟|Shunday emasmi?
+s16|بَلَى|Ha, albatta (inkorli savolga)
+s16|حَلْوَى|shirinlik
+s16|عَصِيرٌ|sharbat
+s16|حَسَاءٌ|sho'rva
+s16|سُكَّرٌ|shakar
+s16|سَمَكٌ|baliq
+s16|لَحْمٌ|go'sht
+s16|سَلَطَةٌ|salat
+s16|نَادِلٌ|ofitsiant
+s16|مُمْتَازٌ|a'lo
+s17|لَكِنَّ|lekin, ammo
+s17|الَّذِي|...gan (qaysiki)
+s17|أَيُّهُمَا|qaysi biri (ikkitadan)
+s17|مُسْتَدِيرٌ|dumaloq
+s17|مُنَاسِبٌ|mos
+s17|شَكْلٌ|shakl
+s17|مُرَبَّعٌ|kvadrat
+s17|أَرْخَصُ|arzonroq
+s17|أَصْغَرُ|kichikroq
+s17|مُسْتَطِيلٌ|to'rtburchak
+s17|مُثَلَّثٌ|uchburchak
+s17|دَائِرَةٌ|doira
+s17|طُولٌ|uzunlik
+s17|عَرْضٌ|kenglik
+s17|مِتْرٌ|metr
+s17|سَجَّادَةٌ|gilam
+s18|عَنْ|haqida
+s18|أَطْفَالٌ|bolalar
+s18|قَلِيلًا|ozgina
+s18|طَابِقٌ|qavat
+s18|دَائِمًا|doim
+s18|شَقَّةٌ|kvartira
+s18|نَظِيفٌ|toza
+s18|أَعْرِفُ|bilaman
+s18|شَهْرٌ|oy
+s18|لِلْإِيجَارِ|ijaraga
+s18|مِصْعَدٌ|lift
+s18|عِمَارَةٌ|ko'p qavatli uy
+s18|أَبْحَثُ عَنْ|...ni qidiryapman
+s18|مَطْبَخٌ|oshxona
+s18|ضَيِّقٌ|tor
+s18|دَرَجٌ|zinapoya
+s19|شَيْءٌ|narsa
+s19|أَمَّا|...ga kelsak
+s19|مَرَّةٌ|marta
+s19|شَجَرَةٌ|daraxt
+s19|مَعًا|birga
+s19|رَاحَةٌ|dam olish
+s19|ذَهَبْتُ|bordim
+s19|كُرَةُ الْقَدَمِ|futbol
+s19|الْقَادِمُ|kelasi
+s19|نَخْرُجُ|chiqamiz
+s19|فَعَلْتُ|qildim
+s19|بَقِيتُ|qoldim
+s19|أَصْدِقَاءُ|do'stlar
+s19|خَالَةٌ|xola
+s19|مِشْمِشٌ|o'rik
+s20|صَعْبٌ|qiyin
+s20|مُفِيدٌ|foydali
+s20|لَا بَأْسَ|Mayli, hechqisi yo'q
+s20|هَدَفٌ|gol; maqsad
+s20|أَحْسَنْتَ|Barakalla
+s20|لُعْبَةٌ|o'yin
+s20|رِيَاضَةٌ|sport
+s20|جِسْمٌ|tana
+s20|ضِدَّ|...ga qarshi
+s20|شِطْرَنْجٌ|shaxmat
+s20|أَلْعَبُ|o'ynayman
+s20|خُطْوَةٌ|qadam
+s20|مُمْتِعٌ|qiziqarli
+s20|كُرَةُ السَّلَّةِ|basketbol
+s20|يَسْبَحُ|suzadi
+s20|مَسْبَحٌ|basseyn
+s21|وَقْتٌ|vaqt
+s21|أَكْثَرُ|ko'proq
+s21|إِنْسَانٌ|inson
+s21|أَيُّ|qaysi
+s21|كُتُبٌ|kitoblar
+s21|مَشْيٌ|piyoda yurish
+s21|قِرَاءَةٌ|kitob o'qish
+s21|تَارِيخٌ|tarix
+s21|هِوَايَةٌ|sevimli mashg'ulot
+s21|خَطٌّ|xattotlik
+s21|دَرَّاجَةٌ|velosiped
+s21|وَقْتُ الْفَرَاغِ|bo'sh vaqt
+s21|أَزْرَعُ|ekaman
+s21|زُهُورٌ|gullar
+s21|طَبْخٌ|ovqat pishirish
+s21|طَابَعٌ|pochta markasi
+s22|قَبْلَ|...dan oldin
+s22|أَجْمَلُ|chiroyliroq
+s22|يُمْكِنُ|mumkin
+s22|طَبْعًا|albatta
+s22|آخَرُ|boshqa
+s22|قُطْنٌ|paxta
+s22|اِشْتَرَيْتُ|sotib oldim
+s22|بِدَايَةٌ|boshlanish
+s22|مَقَاسٌ|o'lcham (razmer)
+s22|أُجَرِّبُ|sinab ko'raman
+s22|غُرْفَةُ الْقِيَاسِ|kiyinib ko'rish xonasi
+s22|دِرَاسَةٌ|o'qish, tahsil
+s22|رَجَعْنَا|qaytdik
+s22|مَسْرُورٌ|xursand
+s23|أَكْبَرُ|kattaroq
+s23|أَطْوَلُ|uzunroq
+s23|صَحْرَاءُ|cho'l
+s23|يَسْتَطِيعُ|qila oladi
+s23|قَوِيٌّ|kuchli
+s23|حَيَوَانٌ|hayvon
+s23|فِيلٌ|fil
+s23|زَرَافَةٌ|jirafa
+s23|يَعِيشُ|yashaydi
+s23|ثَقِيلٌ|og'ir
+s23|بَقَرَةٌ|sigir
+s23|غَنَمٌ|qo'ylar
+s23|قِطَّةٌ|mushuk
+s23|طُيُورٌ|qushlar
+s23|جَمَلٌ|tuya
+s23|صَبُورٌ|sabrli
+s23|يَحْمِلُ|ko'taradi, tashiydi
+s24|يَجِبُ|kerak, shart
+s24|سَمِعْتُ|eshitdim
+s24|ثَلْجٌ|qor
+s24|حَرَارَةٌ|harorat
+s24|مَلَابِسُ|kiyimlar
+s24|شِتَاءٌ|qish
+s24|رَبِيعٌ|bahor
+s24|خَرِيفٌ|kuz
+s24|طَقْسٌ|ob-havo
+s24|سَمَاءٌ|osmon
+s24|غَائِمٌ|bulutli
+s24|زَلِقٌ|sirpanchiq
+s24|مُعْتَدِلٌ|mo'tadil
+s24|فُصُولُ السَّنَةِ|yil fasllari
+s24|دَرَجَةٌ|daraja
+s24|أَوْرَاقٌ|barglar
+s24|يَنْزِلُ الْمَطَرُ|Yomg'ir yog'adi
+s25|قِطَارٌ|poyezd
+s25|مُدُنٌ|shaharlar
+s25|عَالَمٌ|dunyo
+s25|طَائِرَةٌ|samolyot
+s25|رَأْيٌ|fikr, nazar
+s25|أَسْرَعُ|tezroq
+s25|أَقْدَمُ|qadimiyroq
+s25|نَهْرٌ|daryo
+s25|أَعْلَى|balandroq
+s25|هَادِئٌ|tinch, sokin
+s25|أَقْوَى|kuchliroq
+s25|مُحِيطٌ|okean
+s25|فِي رَأْيِكَ|Sening fikringcha
+s26|مَكَانٌ|joy
+s26|قَالَ|aytdi
+s26|عَالٍ|baland
+s26|نُحَافِظُ عَلَى|...ni asraymiz
+s26|اُنْظُرْ|qara
+s26|مَنْظَرٌ|manzara
+s26|أَصْفَى|tiniqroq
+s26|أَلْطَفُ|yoqimliroq
+s26|مَاهِرٌ|mohir
+s26|زُرْنَا|borib ko'rdik
+s26|بُحَيْرَةٌ|ko'l
+s26|صَافٍ|tiniq
+s26|حَوْلَ|atrofida
+s26|بِلَادٌ|yurt, mamlakat
+s26|مَا أَجْمَلَ هَذَا!|Bu naqadar go'zal!
+s27|حَدَثَ|sodir bo'ldi
+s27|مَرِيضٌ|kasal
+s27|مُنْذُ|...dan beri
+s27|زِيَارَةٌ|ziyorat, borib ko'rish
+s27|كَسَرَ|sindirdi
+s27|رِجْلٌ|oyoq
+s27|مُبَارَاةٌ|musobaqa
+s27|سَلَامَتُكَ|Tezroq tuzalib keting
+s27|زُكَامٌ|tumov
+s27|اِسْتَرِحْ|dam ol
+s27|بُرْتُقَالٌ|apelsin
+s27|أَحْسَنُ|yaxshiroq
+s27|شِفَاءٌ|shifo
+s27|نَتَمَنَّى|tilaymiz
+s27|طَوِيلًا|uzoq vaqt
+s28|إِذَا|agar
+s28|مَعَكَ|yoningda
+s28|لُغَةٌ|til
+s28|بِطَاقَةٌ|karta, guvohnoma
+s28|آسِفٌ|Kechirasiz (uzr)
+s28|بِهُدُوءٍ|jimgina
+s28|أَسْتَعِيرُ|vaqtincha olaman
+s28|الثَّانِي|ikkinchi
+s28|الثَّالِثُ|uchinchi
+s28|عِلْمٌ|ilm, fan
+s28|رَفٌّ|javon
+s28|اِخْفِضْ صَوْتَكَ|Ovozingni pasaytir
+s28|غَرَامَةٌ|jarima
+s28|تَأَخَّرْنَا|kechikdik
+s29|مِثْلُ|kabi, ...dek
+s29|سُكَّانٌ|aholi
+s29|أَشْهَرُ|eng mashhur
+s29|سُيَّاحٌ|sayyohlar
+s29|عَدَدٌ|son, miqdor
+s29|حَوَالَيْ|taxminan
+s29|عَاصِمَةٌ|poytaxt
+s29|وِلَايَةٌ|viloyat
+s29|مِلْيُونٌ|million
+s29|تَقَعُ|joylashgan
+s29|آسِيَا الْوُسْطَى|Markaziy Osiyo
+s29|يَشْتَهِرُ بِـ|...bilan mashhur
+s29|بَلَدٌ|mamlakat
+s29|بِطِّيخٌ|tarvuz, qovun
+s29|عِنَبٌ|uzum
+s29|رُمَّانٌ|anor
+s29|كَرَمٌ|saxiylik
+s29|مَعْرُوفٌ|taniqli
+s30|نَوْمٌ|uyqu
+s30|صِحَّةٌ|sog'liq
+s30|لَيْسَ|emas
+s30|تَاجٌ|toj
+s30|اِفْتَحْ|och
+s30|دَوَاءٌ|dori
+s30|عَسَلٌ|asal
+s30|لِكَيْ|...ish uchun
+s30|مِمَّ تَشْكُو؟|Nimadan shikoyat qilyapsiz?
+s30|صُدَاعٌ|bosh og'rig'i
+s30|فَمٌ|og'iz
+s30|خَطِيرٌ|xavfli, jiddiy
+s30|سُعَالٌ|yo'tal
+s30|وَصْفَةٌ|retsept
+s30|مِلْعَقَةٌ|qoshiq
+s30|نَبْقَى|qolamiz
+s31|لِمَاذَا|nega
+s31|كَلِمَةٌ|so'z
+s31|قَدْ|(o'tgan zamonda) allaqachon
+s31|أَخْبَارٌ|yangiliklar
+s31|لُغَاتٌ|tillar
+s31|شَرِكَةٌ|kompaniya
+s31|الْعَامِّيَّةُ|so'zlashuv lahjasi
+s31|يَكْفِي|yetarli
+s31|يَتَكَلَّمُ|gapiradi
+s31|مُسْتَقْبَلٌ|kelajak
+s31|قَوَاعِدُ|qoidalar, grammatika
+s31|أَسْهَلُ|osonroq
+s31|أَخْطَاءٌ|xatolar
+s31|أَسْتَمِعُ إِلَى|...ni tinglayman
+s31|رَسْمِيٌّ|rasmiy
+s31|أَحْفَظُ|yodlayman
+s31|أُرَاجِعُ|takrorlayman
+s31|أَفْهَمُ|tushunaman
+s31|دَوْلَةٌ|davlat
+s31|لَا تَخَفْ|Qo'rqma
+s32|مُشْكِلَةٌ|muammo
+s32|مَعَكَ حَقٌّ|Haqsan
+s32|أَصْبَحَ|bo'ldi, aylandi
+s32|قَصِيرٌ|qisqa
+s32|مَطَرٌ|yomg'ir
+s32|تَطْبِيقٌ|ilova
+s32|اِزْدِحَامٌ|tirbandlik
+s32|اِسْتِخْدَامٌ|foydalanish
+s32|مُوَاصَلَاتٌ|transport
+s32|اِجْتِمَاعٌ|yig'ilish
+s32|بَدَأَ|boshlandi
+s32|عَالِقٌ|tiqilib qolgan
+s32|حَادِثٌ|avariya, hodisa
+s32|جِسْرٌ|ko'prik
+s32|لَا تَقْلَقْ|Xavotir olma
+s32|بِسَبَبِ|...sababli
+s32|خَرِيطَةٌ|xarita
+s32|حَلٌّ|yechim
+s33|سَفَرٌ|safar
+s33|قَاعَةُ الِانْتِظَارِ|kutish zali
+s33|تَذْكِرَةٌ|chipta
+s33|سَرِيعٌ|tez
+s33|ذَهَابًا وَإِيَابًا|borish-qaytish
+s33|رِحْلَةٌ|sayohat, reys
+s33|يَنْطَلِقُ|jo'naydi
+s33|تَسْتَغْرِقُ|vaqt oladi, davom etadi
+s33|تَقْرِيبًا|taxminan
+s33|مَبْلَغٌ|summa
+s33|وَصَلَ|yetib keldi
+s33|حَدِيثٌ|zamonaviy
+s33|مَقْهًى|kafe
+s33|رَصِيفٌ|perron
+s33|إِعْلَانٌ|e'lon
+s33|أَخِيرًا|nihoyat
+s33|شُبَّاكُ التَّذَاكِرِ|chipta kassasi
+s33|مُسَافِرٌ|yo'lovchi
+s34|مَوْعِدٌ|belgilangan vaqt
+s34|عَرَبَةٌ|vagon
+s34|نَصِلُ|yetib boramiz
+s34|سَعِيدٌ|baxtli
+s34|مَقْعَدٌ|o'rindiq
+s34|حَقْلٌ|dala
+s34|سَافَرْتُ|safar qildim
+s34|الْمَاضِي|o'tgan
+s34|تَحَدَّثْتُ|gaplashdim
+s34|مُسِنٌّ|keksa
+s34|رِحْلَةً سَعِيدَةً|Oq yo'l!
+s35|جَوَازُ السَّفَرِ|pasport
+s35|بَوَّابَةٌ|darvoza (gate)
+s35|وَسَائِلُ النَّقْلِ|transport vositalari
+s35|آمِنٌ|xavfsiz
+s35|حِزَامُ الْأَمَانِ|xavfsizlik kamari
+s35|أَقَلُّ|kamroq
+s35|حَقِيبَةُ يَدٍ|qo'l yuki
+s35|وَزْنٌ|og'irlik, vazn
+s35|خَائِفٌ|qo'rqib turgan
+s35|تُقْلِعُ|havoga ko'tariladi
+s35|مَطَارٌ|aeroport
+s35|غُرُوبُ الشَّمْسِ|quyosh botishi
+s35|تَفْتِيشٌ|tekshiruv
+s35|تَعْلِيمَاتٌ|ko'rsatmalar
+s35|مُضِيفٌ|styuard
+s36|كَلِمَةُ السِّرِّ|parol
+s36|لِمُدَّةِ|...davomida
+s36|سِعْرٌ|narx
+s36|نُرْسِلُ|yuboramiz
+s36|حَجْزٌ|bron
+s36|لِشَخْصَيْنِ|ikki kishi uchun
+s36|لَيْلَةٌ|tun
+s36|مَشْمُولٌ|narxga kiritilgan
+s36|مِفْتَاحٌ|kalit
+s36|مُكَيِّفٌ|konditsioner
+s36|فَنِّيٌّ|texnik usta
+s36|حَالًا|darhol
+s36|أَحْتَاجُ|menga kerak
+s36|مِنْشَفَةٌ|sochiq
+s36|إِضَافِيٌّ|qo'shimcha
+s36|حَاضِرٌ|Xo'p
+s36|نُغَادِرُ|jo'nab ketamiz
+s36|فُنْدُقٌ|mehmonxona
+s36|مُوَظَّفٌ|xodim
+s36|نَافِذَةٌ|deraza
+s37|صَحِيحٌ|to'g'ri
+s37|مَالٌ|pul
+s37|عَبْرَ|orqali
+s37|أَسْتَطِيعُ|qila olaman
+s37|شَاشَةٌ|ekran
+s37|عُمُولَةٌ|komissiya
+s37|خِدْمَةٌ|xizmat
+s37|كَهْرَبَاءُ|elektr
+s37|دُونَ|...siz
+s37|حِسَابٌ|hisob raqam
+s37|هُوِيَّةٌ|shaxsiy guvohnoma
+s37|اِسْتِمَارَةٌ|anketa, blanka
+s37|وَقِّعْ|imzo qo'y
+s37|يَحْصُلُ عَلَى|...ga ega bo'ladi
+s37|بِطَاقَةٌ بَنْكِيَّةٌ|bank kartasi
+s37|جَاهِزٌ|tayyor
+s37|فَاتُورَةٌ|to'lov hisobi
+s37|أُحَوِّلُ|o'tkazaman
+s37|دُولَارٌ|dollar
+s37|سِعْرُ الصَّرْفِ|valyuta kursi
+s37|إِيصَالٌ|kvitansiya
+s38|أَتَمَنَّى|umid qilaman
+s38|أُخْرَى|boshqa (ayol jins)
+s38|مُقَابَلَةُ عَمَلٍ|ish suhbati
+s38|اِقْتِصَادٌ|iqtisod
+s38|الْإِنْجِلِيزِيَّةُ|ingliz tili
+s38|نَتِيجَةٌ|natija
+s38|بِوُضُوحٍ|aniq-ravshan
+s38|تَخَرَّجْتُ|bitirdim
+s38|كُلِّيَّةٌ|fakultet
+s38|خِبْرَةٌ|tajriba
+s38|مُحَاسِبٌ|buxgalter
+s38|أَتَطَوَّرُ|rivojlanaman
+s38|الرُّوسِيَّةُ|rus tili
+s38|خِلَالَ|...davomida, ichida
+s38|مُتَوَتِّرٌ|hayajonli, asabiy
+s38|مُجْتَهِدٌ|tirishqoq
+s38|سِيرَةٌ ذَاتِيَّةٌ|rezyume
+s38|تَسْتَعِدُّ|tayyorlanasan
+s39|شَبَابٌ|yoshlar
+s39|الْخَارِجُ|chet el
+s39|فُرْصَةٌ|imkoniyat
+s39|جُزْءٌ|qism
+s39|دُوَلٌ|davlatlar
+s39|الْأَخِيرُ|oxirgi
+s39|فُتِحَتْ|ochildi
+s39|نَحْوَ|tomon; taxminan
+s39|أَغْلَبُ|ko'pchiligi
+s39|رَائِعٌ|ajoyib
+s39|نَسِيجٌ|to'qimachilik
+s39|مُتْعِبٌ|charchatadigan
+s39|صِنَاعَةٌ|sanoat
+s39|نَصْنَعُ|ishlab chiqaramiz
+s39|أَحْذِيَةٌ|poyabzallar
+s39|جِلْدٌ|charm, teri
+s39|مَحَلِّيٌّ|mahalliy
+s39|نَبِيعُ|sotamiz
+s39|مُنْتَجَاتٌ|mahsulotlar
+s39|نُصَدِّرُ|eksport qilamiz
+s39|إِنْتَاجٌ|ishlab chiqarish
+s39|أَقْمِشَةٌ|matolar
+s39|مَشْهُورٌ|mashhur
+s40|شِرَاءٌ|xarid
+s40|مَوْقِعٌ|sayt
+s40|تَسْمَحُ|ruxsat beradi
+s40|اِسْتِلَامٌ|qabul qilib olish
+s40|دَفْعٌ|to'lov
+s40|حَيَاةٌ|hayot
+s40|يُوَفِّرُ|tejaydi
+s40|أَسْعَارٌ|narxlar
+s40|تَوْصِيلٌ|yetkazib berish
+s40|أَثِقُ|ishonaman
+s40|تُرْجِعُ|qaytarasan
+s40|تَسْتَبْدِلُ|almashtirasan
+s40|تَعْلِيقٌ|izoh, sharh
+s40|مُشْتَرٍ|xaridor
+s40|نَقْدًا|naqd pulda
+s40|رَابِطٌ|havola
+s40|تَسَوُّقٌ|xarid qilish
+s40|يَوْمِيٌّ|kundalik
+s40|مُقَارَنَةٌ|solishtirish
+s40|بِسُهُولَةٍ|osonlik bilan
+s40|شُرُوطٌ|shartlar
+s41|لَوْ سَمَحْتَ|Ruxsat bersangiz
+s41|شَكْوَى|shikoyat
+s41|إِصْلَاحٌ|ta'mirlash
+s41|لَمْ يَصِلْ|yetib kelmadi
+s41|أَدَبٌ|odob
+s41|ضَمَانٌ|kafolat
+s41|حَالَةٌ|holat
+s41|نُبَدِّلُ|almashtiramiz
+s41|أَعْتَذِرُ|uzr so'rayman
+s41|فَوْرًا|darhol
+s41|عَلَى حِسَابِ|...hisobidan
+s41|تَفَهُّمٌ|tushunish
+s41|نَشْرَحُ|tushuntiramiz
+s41|نَحْتَفِظُ بِـ|...ni saqlaymiz
+s41|وَثَائِقُ|hujjatlar
+s41|صُرَاخٌ|baqirish
+s41|يَحُلُّ|hal qiladi
+s41|كَلَامٌ|gap, nutq
+s42|اِمْتِحَانٌ|imtihon
+s42|سَأَكُونُ|bo'laman
+s42|الْآخَرُونَ|boshqalar
+s42|نَلْتَقِي|uchrashamiz
+s42|مَشْرُوعٌ|loyiha
+s42|اِحْتِرَامٌ|hurmat
+s42|حُضُورٌ|qatnashish
+s42|فَارِغٌ|bo'sh
+s42|نَتَحَدَّثُ|gaplashamiz
+s42|حَسَنًا|Xo'p, yaxshi
+s42|بِالطَّبْعِ|albatta
+s42|اِتَّفَقْنَا|Kelishdik
+s42|لِقَاءٌ|uchrashuv
+s42|نُؤَجِّلُ|ortga suramiz
+s42|أُذَاكِرُ|dars tayyorlayman
+s42|أَخْلَاقٌ|axloq
+s42|يُظْهِرُ|ko'rsatadi
+s42|نَعْتَذِرُ|uzr so'raymiz
+s43|لِذَلِكَ|shuning uchun
+s43|أَحْيَانًا|ba'zan
+s43|حَتَّى|hatto; ...gacha
+s43|لَاحَظْتُ|payqadim
+s43|بِلُطْفٍ|muloyimlik bilan
+s43|سَأُحَاوِلُ|harakat qilaman
+s43|شَعَرْتُ|his qildim
+s43|طَوَالَ|butun ... davomida
+s43|مُدِيرٌ|rahbar, direktor
+s43|غَاضِبٌ|jahli chiqqan
+s43|هَدَأَ|tinchlandi
+s43|قَلْبٌ|qalb, yurak
+s43|نَنْسَى|unutamiz
+s43|أَثَرٌ|ta'sir, iz
+s43|أَبْتَسِمُ|jilmayaman
+s43|فَرِحْتُ|xursand bo'ldim
+s43|مَدْحٌ|maqtov
+s43|صَادِقٌ|samimiy, rostgo'y
+s43|يُشَجِّعُ|rag'batlantiradi
+s43|نَقْدٌ|tanqid
+s43|قُوَّةٌ|kuch
+s43|عَاقِلٌ|aqlli
+s44|حَفْلٌ|bazm, tantana
+s44|يُقَدِّمُونَ|taqdim etadilar
+s44|بَعْضُهُمْ|ularning ba'zilari
+s44|دَعْوَةٌ|taklifnoma
+s44|زِفَافٌ|to'y
+s44|مُبَارَكٌ|Muborak bo'lsin
+s44|بِالضَّبْطِ|aynan
+s44|نُهْدِي|sovg'a qilamiz
+s44|الْعَرُوسَانِ|kelin-kuyov
+s44|جِهَازٌ|jihoz, asbob
+s44|زِينَةٌ|bezak
+s44|عَرُوسٌ|kelin
+s44|تَقْلِيدِيٌّ|an'anaviy
+s44|عَادَاتٌ|urf-odatlar
+s44|اِسْتِعْدَادٌ|tayyorgarlik
+s44|يَجْتَمِعُ|yig'iladi
+s44|أَقَارِبُ|qarindoshlar
+s44|قِدْرٌ|qozon
+s44|يُقَامُ|o'tkaziladi
+s45|خَاصٌّ|xususiy, o'z
+s45|تَخَرُّجٌ|bitirish
+s45|سَأَفْتَحُ|ochaman
+s45|سَأَتَعَلَّمُ|o'rganaman
+s45|سَأُكْمِلُ|davom ettiraman
+s45|مَاجِسْتِيرٌ|magistratura
+s45|مَحَلٌّ|do'kon
+s45|بِالتَّوْفِيقِ|Omad yor bo'lsin!
+s45|بِجِدٍّ|astoydil
+s45|صَبْرٌ|sabr
+s45|عِيَادَةٌ|klinika
+s45|سَوْفَ|...ajak (kelasi zamon)
+s45|حُلْمٌ|orzu
+s45|نُحَقِّقُ|amalga oshiramiz
+s45|خُطَّةٌ|reja
+s45|وَاضِحٌ|aniq
+s45|خُطُوَاتٌ|qadamlar
+s45|وَحْدَهُ|yolg'iz o'zi
+s46|تَعْلِيمٌ|ta'lim
+s46|بَيْنَ|orasida
+s46|قُرًى|qishloqlar
+s46|أَرَى|ko'raman; deb hisoblayman
+s46|نَجَاحٌ|muvaffaqiyat
+s46|تَوَاصُلٌ|muloqot
+s46|يَحْتَاجُ إِلَى|...ga muhtoj
+s46|أَعْتَقِدُ|o'ylayman, ishonaman
+s46|تَنْظِيمٌ|tartib, tashkillik
+s46|اِسْتِمْرَارٌ|davomiylik
+s46|مَعْرِفَةٌ|bilim
+s46|يَعْتَمِدُ عَلَى|...ga tayanadi
+s46|فَوَائِدُ|foydalar
+s46|يَفْقِدُ|yo'qotadi
+s46|مُبَاشِرٌ|bevosita, jonli
+s46|زُمَلَاءُ|hamkasblar, sinfdoshlar
+s46|إِرَادَةٌ|iroda
+s46|أَتَّفِقُ مَعَ|...ga qo'shilaman
+s46|دَوْرَةٌ|kurs
+s46|تَصْمِيمٌ|dizayn
+s46|مَلَلٌ|zerikish
+s46|جَدْوَلٌ|jadval
+s46|ثَابِتٌ|doimiy, barqaror
+s46|اِلْتَزَمْتُ|rioya qildim
+s47|طَاقَةٌ|quvvat, energiya
+s47|أَمَلٌ|umid
+s47|بَلْ|balki
+s47|يُضَيِّعُ|behuda sarflaydi
+s47|تَوْفِيرٌ|ta'minlash, tejash
+s47|مُجْتَمَعٌ|jamiyat
+s47|أُوَافِقُ|roziman
+s47|تَعْمِيمٌ|umumlashtirish
+s47|لَوْمٌ|ayblash
+s47|نَادٍ|klub
+s47|بَرْمَجَةٌ|dasturlash
+s47|مُدَوِّنٌ|bloger
+s47|سَيِّئٌ|yomon
+s47|مُحْتَوًى|kontent, mazmun
+s47|أَخْشَى|xavotirdaman
+s47|مِنْ أَجْلِ|...uchun
+s47|شُهْرَةٌ|shuhrat
+s47|أَسَاسٌ|asos
+s47|عِمَادٌ|tayanch, ustun
+s48|عَجَائِبُ|mo'jizalar
+s48|الدُّنْيَا|dunyo
+s48|سُورٌ|qal'a devori
+s48|عَظِيمٌ|buyuk
+s48|قَائِمَةٌ|ro'yxat
+s48|بُنِيَ|qurildi
+s48|عُلَمَاءُ|olimlar
+s48|عَامٌ|yil
+s48|اِخْتَارَ|tanladi
+s48|مَبَانٍ|binolar
+s48|مَنْحُوتٌ|o'yib ishlangan
+s48|صُخُورٌ|qoyalar
+s48|تَسْتَحِقُّ|arziydi
+s48|أَهْرَامَاتٌ|ehromlar
+s48|قُبُورٌ|qabrlar
+s48|مُلُوكٌ|podshohlar
+s48|حِجَارَةٌ|toshlar
+s48|ضَخْمٌ|ulkan
+s48|لَا يَزَالُ|hali ham
+s48|نَظَرِيَّةٌ|nazariya
+s48|مُخْتَلِفٌ|turli, boshqacha
+s48|حَقًّا|rostdan
+s48|تَصْوِيتٌ|ovoz berish
+s48|عَالَمِيٌّ|jahon miqyosidagi
+s49|بَسِيطٌ|oddiy
+s49|يَوْمِيًّا|har kuni
+s49|تَوَتُّرٌ|stress
+s49|طَبِيعَةٌ|tabiat
+s49|قِلَّةٌ|kamlik, yetishmaslik
+s49|تَحَالِيلُ|tahlillar
+s49|زَادَ|oshdi
+s49|أَنْصَحُكَ|senga maslahat beraman
+s49|قَلِّلْ|kamaytir
+s49|يُؤَثِّرُ عَلَى|...ga ta'sir qiladi
+s49|أُخَفِّفُ|yengillashtiraman
+s49|نَفْسِيٌّ|ruhiy
+s49|أَهَمِّيَّةٌ|ahamiyat
+s49|أَمْرَاضٌ|kasalliklar
+s49|تَرْتَبِطُ بِـ|...ga bog'liq
+s49|نَمَطُ الْحَيَاةِ|turmush tarzi
+s49|تُضْعِفُ|zaiflashtiradi
+s49|فِي الْمُقَابِلِ|aksincha
+s49|مُنْتَظِمٌ|muntazam
+s49|أَشْعُرُ|his qilaman
+s50|سَبَبٌ|sabab
+s50|اِحْتِبَاسٌ حَرَارِيٌّ|global isish
+s50|غَازَاتٌ|gazlar
+s50|نَسْتَخْدِمُ|foydalanamiz
+s50|بَحْرٌ|dengiz
+s50|كَوَارِثُ|ofatlar
+s50|زِرَاعَةٌ|dehqonchilik
+s50|اِرْتِفَاعٌ|ko'tarilish
+s50|يُسَبِّبُ|sabab bo'ladi
+s50|قَطْعٌ|kesish
+s50|غَابَاتٌ|o'rmonlar
+s50|فَرْدٌ|alohida shaxs
+s50|يُغَيِّرُ|o'zgartiradi
+s50|جَفَّ|qurib qoldi
+s50|بِيئِيٌّ|ekologik
+s50|رَئِيسِيٌّ|asosiy
+s50|مِيَاهٌ|suvlar
+s50|كَمِّيَّةٌ|miqdor
+s50|تَنْجَحُ|muvaffaq bo'ladi
+s50|الْأَرْضُ|Yer
+s50|ذَوَبَانٌ|erish
+s50|جَلِيدٌ|muz
+s50|مُسْتَوًى|daraja, sath
+s50|مَنْطِقَةٌ|hudud
+s50|تَتَعَاوَنُ|hamkorlik qiladi
+s51|زِلْزَالٌ|zilzila
+s51|نَوَافِذُ|derazalar
+s51|فَيَضَانٌ|toshqin
+s51|تَعَاوُنٌ|hamkorlik
+s51|الْبَارِحَةَ|kecha
+s51|اِهْتَزَّ|tebrandi
+s51|خَفِيفٌ|yengil
+s51|نَبْتَعِدُ عَنْ|...dan uzoqlashamiz
+s51|نَخْتَبِئُ|yashirinamiz
+s51|تَتَوَقَّفُ|to'xtaydi
+s51|مَفْتُوحٌ|ochiq
+s51|شَاهَدْتُ|tomosha qildim
+s51|مَشَاهِدُ|lavhalar
+s51|مُؤْلِمٌ|og'riqli
+s51|فَقَدُوا|yo'qotdilar
+s51|مُتَطَوِّعٌ|ko'ngilli
+s51|بِسُرْعَةٍ|tezda
+s51|نَتَبَرَّعُ|xayriya qilamiz
+s51|مُتَضَرِّرٌ|zarar ko'rgan
+s51|بُرْكَانٌ|vulqon
+s51|مَنْعٌ|oldini olish
+s51|تَقْلِيلٌ|kamaytirish
+s51|أَضْرَارٌ|zararlar
+s51|إِنْذَارٌ مُبَكِّرٌ|erta ogohlantirish
+s51|تَدْرِيبٌ|mashg'ulot, trening
+s51|تُنْقِذُ|qutqaradi
+s52|كُلُّهُ|hammasi
+s52|إِلَّا|...dan tashqari
+s52|قَاعِدَةٌ|qoida
+s52|عَلَاقَاتٌ|munosabatlar
+s52|أُشَاهِدُ|tomosha qilaman
+s52|مَقَاطِعُ|videolavhalar
+s52|تَطْبِيقَاتٌ|ilovalar
+s52|مُصَمَّمٌ|ishlab chiqilgan
+s52|اِنْتِبَاهٌ|diqqat
+s52|أُنْكِرُ|inkor qilaman
+s52|إِفْرَاطٌ|haddan oshish
+s52|يَضُرُّ|zarar qiladi
+s52|تَرْكِيزٌ|diqqatni jamlash
+s52|أُحَدِّدُ|belgilayman
+s52|مُنْتَشِرٌ|keng tarqalgan
+s52|مَائِدَةٌ|dasturxon
+s52|حَكِيمٌ|dono
+s52|يُقَلِّدُ|taqlid qiladi
+s52|لَا شَكَّ|Shubhasiz
+s52|ذَكِيٌّ|aqlli
+s52|سَهَّلَ|osonlashtirdi
+s52|يُؤْذِي|ziyon yetkazadi
+s52|رَقَبَةٌ|bo'yin
+s53|رِسَالَةٌ|xat, xabar
+s53|خُصُوصِيَّةٌ|shaxsiy hayot daxlsizligi
+s53|اِخْتِيَارٌ|tanlov
+s53|خَبَرٌ|yangilik
+s53|يَنْتَشِرُ|tarqaladi
+s53|مَجْمُوعَةٌ|guruh
+s53|أَنْشُرُ|joylayman, tarqataman
+s53|مَصْدَرٌ|manba
+s53|غَيْرُ|...emas, boshqa
+s53|أُشَارِكُ|ulashaman
+s53|أَتَأَكَّدُ|ishonch hosil qilaman
+s53|ذَهَبِيٌّ|oltin (sifat)
+s53|صُورَةٌ|surat
+s53|تَحْذِفُ|o'chirasan
+s53|حَذِرٌ|ehtiyotkor
+s53|آدَابٌ|odoblar
+s53|مَجَالِسُ|davralar, majlislar
+s53|مُهَذَّبٌ|odobli
+s53|نِقَاشٌ|munozara
+s53|عَدَمُ|...maslik
+s54|الذَّكَاءُ الِاصْطِنَاعِيُّ|sun'iy intellekt
+s54|مَهَامُّ|vazifalar
+s54|مَسْؤُولِيَّةٌ|mas'uliyat
+s54|تَرْجَمَةٌ|tarjima
+s54|يَتَعَلَّمُ|o'rganadi
+s54|طَرِيقَةٌ|usul
+s54|دَخَلَ|kirdi
+s54|مُهِمَّةٌ|vazifa
+s54|اِسْتَخْدَمْتُ|foydalandim
+s54|صَحَّحْتُ|tuzatdim
+s54|بِنَفْسِي|o'zim
+s54|أُسْلُوبٌ|uslub
+s54|آلَةٌ|mashina, apparat
+s54|وَظَائِفُ|ish o'rinlari
+s54|أَظُنُّ|o'ylayman
+s54|بِاسْتِمْرَارٍ|doimiy ravishda
+s54|لَنْ|...maydi (kelasida inkor)
+s54|يَخْسَرُ|yutqazadi
+s54|وَاجِبَاتٌ|uy vazifalari
+s54|يَنْسَخُ|ko'chiradi
+s54|جَوَابٌ|javob
+s54|الْفَرْقُ|farq
+s55|بِلَا|...siz
+s55|جِهَةٌ|tomon
+s55|تَرَدُّدٌ|ikkilanish
+s55|مَزَايَا|afzalliklar
+s55|عُيُوبٌ|kamchiliklar
+s55|اِنْتَقَلَ|ko'chdi
+s55|أَشْتَاقُ إِلَى|...ni sog'inaman
+s55|الَّذِينَ|...ganlar (ko'plik)
+s55|يَعْرِفُ|biladi
+s55|أَزُورُ|borib turaman
+s55|جُذُورٌ|ildizlar
+s55|بَحْثًا عَنْ|...ni izlab
+s55|خُبَرَاءُ|mutaxassislar
+s55|تَطْوِيرٌ|rivojlantirish
+s55|الْأَمْثَلُ|eng maqbul
+s56|أَبْدَأُ|boshlayman
+s56|إِلِكْتُرُونِيٌّ|elektron
+s56|أَتْرُكُ|tashlab qo'yaman
+s56|مَوْضُوعٌ|mavzu
+s56|سَتَتَعَوَّدُ|o'rganib qolasan
+s56|تَدْرِيجِيًّا|asta-sekin
+s56|وَرَقِيٌّ|qog'oz (sifat)
+s56|رَائِحَةٌ|hid
+s56|وَرَقٌ|qog'oz
+s56|أَخَفُّ|yengilroq
+s56|صَوْتِيٌّ|ovozli (audio)
+s56|ضَائِعٌ|behuda, yo'qolgan
+s56|وَسِيلَةٌ|vosita
+s56|غِذَاءٌ|ozuqa
+s56|عَقْلٌ|aql
+s56|تُوَسِّعُ|kengaytiradi
+s56|تُثْرِي|boyitadi
+s56|قَدِيمًا|qadimda
+s56|جَلِيسٌ|hamsuhbat
+s56|الزَّمَانُ|zamon
+s57|سَعَادَةٌ|baxt
+s57|جَرِّبْ|sinab ko'r
+s57|أَوْلَادٌ|bolalar
+s57|نَائِمٌ|uxlab yotgan
+s57|أُوَفِّرُ|ta'minlayman
+s57|هَدَايَا|sovg'alar
+s57|يُؤْلِمُنِي|meni og'ritadi
+s57|تُخَصِّصُ|ajratasan
+s57|تُوَفِّقُ بَيْنَ|...ni muvofiqlashtirasan
+s57|زَوْجِي|erim
+s57|طِفْلٌ|go'dak
+s57|هُدُوءٌ|osoyishtalik
+s57|فَخٌّ|tuzoq
+s57|مُسْتَمِرٌّ|uzluksiz
+s57|دِرَاسَاتٌ|tadqiqotlar
+s57|تُشِيرُ إِلَى|...ga ishora qiladi
+s57|أُسَرِيٌّ|oilaviy
+s57|أَسْبَابٌ|sabablar
+s57|تَوَازُنٌ|muvozanat
+s57|تَرَفٌ|hashamat
+s57|ضَرُورَةٌ|zarurat
+s58|سِيَاحَةٌ|turizm
+s58|تَارِيخِيٌّ|tarixiy
+s58|حَرِيرٌ|ipak
+s58|آثَارٌ|obidalar
+s58|اِزْدَادَ|ko'paydi
+s58|عِدَّةٌ|bir necha
+s58|تَسْهِيلٌ|osonlashtirish
+s58|تَأْشِيرَةٌ|viza
+s58|تَحْسِينٌ|yaxshilash
+s58|يَجْذِبُ|jalb qiladi
+s58|سَلْبِيَّاتٌ|salbiy tomonlar
+s58|تَرْتَفِعُ|ko'tariladi
+s58|مَسْؤُولٌ|mas'uliyatli
+s58|مُرْشِدٌ|gid
+s58|زُوَّارٌ|tashrif buyuruvchilar
+s58|قَلْعَةٌ|qal'a
+s58|مَنَارَةٌ|minora
+s58|حِرَفِيٌّ|hunarmand
+s58|رَبَطَ|bog'ladi
+s58|قُرُونٌ|asrlar
+s58|تُرَاثٌ|meros
+s58|أَجْيَالٌ|avlodlar
+s58|نَحْمِي|himoya qilamiz
+s59|أَصْعَبُ|qiyinroq
+s59|يَعُودُ|qaytadi
+s59|حَسَبَ|...ga ko'ra
+s59|أَغْلِقْ|yop
+s59|إِشْعَارَاتٌ|bildirishnomalar
+s59|مَرَّتَيْنِ|ikki marta
+s59|نَصِيحَةٌ|maslahat
+s59|أَنْهَيْتُ|tugatdim
+s59|أَجْزَاءٌ|qismlar
+s59|أَنْجَزْتُ|bajardim
+s59|أُؤَجِّلُ|ortga suraman
+s59|لَحْظَةٌ|lahza
+s59|تَأْجِيلٌ|kechiktirish
+s59|اِبْدَأْ|boshla
+s59|يَسْهُلُ|osonlashadi
+s59|أَثْمَنُ|eng qimmatli
+s59|نَمْلِكُ|egamiz
+s59|ضَاعَ|yo'qoldi
+s59|النَّاجِحُونَ|muvaffaqiyatli odamlar
+s59|يُحَدِّدُونَ|belgilaydilar
+s60|حَزِينٌ|g'amgin
+s60|فَشِلْتُ|muvaffaqiyatsizlikka uchradim
+s60|قِيمَةٌ|qadr, qiymat
+s60|نَاجِحٌ|muvaffaqiyatli
+s60|تَعَثَّرَ|qoqildi
+s60|تَعِبْتُ|charchadim
+s60|أَعَادَ|qaytadan qildi
+s60|كُوبٌ|stakan
+s60|أَنْتَظِرُ|kutaman
+s60|جَمَالٌ|go'zallik
+s60|عَادِيٌّ|oddiy
+s60|قَارِئٌ|kitobxon
+s60|اِعْتَنِ بِـ|...ga g'amxo'rlik qil
+s60|لَا تُؤَجِّلْ|Ortga surma
+s60|تَذَكَّرْ|eslab qol
+s60|إِنْجَازٌ|yutuq

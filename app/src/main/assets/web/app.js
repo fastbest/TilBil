@@ -739,7 +739,7 @@
     });
     saqla(); sahifa = "xarita"; chiz();
     if (dj >= 2) {
-      var maqsad = dj === 2 ? birinchiDars(6) : DARSLAR.length;
+      var maqsad = dj === 2 ? birinchiDars(6) : birinchiDars("A2");
       xabar("notebook-pen", t("Darajani aniqlash testi"), t("12 ta savol. 3 ta xato qilsangiz, test tugaydi va oʻzingizga mos joydan boshlaysiz."),
         [[t("Testni boshlash"), "kok", function () { sakrashTesti(maqsad); }],
          [t("Keyinroq"), "oq", null]]);
@@ -777,14 +777,23 @@
   function suhbatBitdi(id) { return (S.suhbatMashq || {})[id] >= 60 || !!(S.suhbatOtildi || {})[id]; }
   function yolQur() {
     var bolimlar = [], k = 0;
+    var ishlatilgan = {}; for (var b in BOLIM_SUHBAT) BOLIM_SUHBAT[b].forEach(function (id) { ishlatilgan[id] = 1; });
     D.units.forEach(function (u, ui) {
-      var q = [];
-      u.darslar.forEach(function () { q.push({ tur: "d", i: k++ }); });
+      var q = [], bosh = k, dm = u.darsMavzu || [];
+      k += u.darslar.length;
+      // mavzusiz (asosiy) darslar
+      u.darslar.forEach(function (_, di) { if (!dm[di]) q.push({ tur: "d", i: bosh + di }); });
+      // har bir suhbat oldidan uning soʻz darslari
+      var mavzular = (BOLIM_SUHBAT[String(u.id)] || []).slice();
+      if (u.sozlar) SH.mavzular.forEach(function (m) { if (m.cefr === u.cefr && mavzular.indexOf(m.id) < 0) mavzular.push(m.id); });
+      mavzular.forEach(function (id) {
+        ishlatilgan[id] = 1;
+        u.darslar.forEach(function (_, di) { if (dm[di] === id) q.push({ tur: "d", i: bosh + di }); });
+        var mi = mavzuIdx(id); if (mi >= 0) q.push({ tur: "s", m: mi });
+      });
       q.push({ tur: "a", ui: ui });
-      (BOLIM_SUHBAT[String(u.id)] || []).forEach(function (id) { var mi = mavzuIdx(id); if (mi >= 0) q.push({ tur: "s", m: mi }); });
       bolimlar.push({ nom: u.nom, cefr: u.cefr, rang: u.rang, raqam: bolimNomi(ui), qadam: q, kalit: String(u.id) });
     });
-    var ishlatilgan = {}; for (var b in BOLIM_SUHBAT) BOLIM_SUHBAT[b].forEach(function (id) { ishlatilgan[id] = 1; });
     SUHBAT_BOLIM.forEach(function (sb) {
       var q = [];
       SH.mavzular.forEach(function (m, mi) { if (m.cefr === sb[0] && !ishlatilgan[m.id]) q.push({ tur: "s", m: mi }); });
