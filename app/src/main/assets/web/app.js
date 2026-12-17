@@ -624,7 +624,7 @@
       '<div class="stat yurak">' + ik("heart") + ' ' + S.yurak + '</div></div>';
   }
   function menyu() {
-    var m = [["xarita", "house", "Darslar"], ["suhbat", "message-circle", "Suhbat"], ["vazifa", "target", "Vazifa"], ["lugat", "book-open", "Lugʻat"], ["profil", "chart-column", "Profil"]];
+    var m = [["xarita", "house", "Darslar"], ["suhbat", "message-circle", "Suhbat"], ["vazifa", "list-checks", "Vazifa"], ["lugat", "book-open", "Lugʻat"], ["profil", "chart-column", "Profil"]];
     return '<nav class="menyu">' + m.map(function (x) {
       var nuqta = x[0] === "vazifa" && (S.vazifaBelgi || (S.vazifa && S.vazifa.sana === bugun() && S.vazifa.royxat.some(function (v) { return v.tayyor && !v.ochildi; })));
       return '<button data-s="' + x[0] + '" class="' + (sahifa === x[0] ? "faol" : "") + '"><span>' + ik(x[1]) + (nuqta ? '<i class="nuqta"></i>' : "") + '</span>' + t(x[2]) + '</button>';
