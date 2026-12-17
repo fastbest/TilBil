@@ -294,16 +294,15 @@
         if (q >= n && !S.rozet[id]) { S.rozet[id] = bugun(); yangi.push([r, n, daraja]); }
       });
     });
-    if (yangi.length) {
-      var mukofot = 0; yangi.forEach(function (y) { mukofot += 10 * (y[2] + 1); });
-      S.elmas = (S.elmas || 0) + mukofot; saqla();
-      var y = yangi[yangi.length - 1];
-      setTimeout(function () {
-        effekt("maqsad");
-        xabar("medal", t("Yangi yutuq!"), '<span class="rozet-katta d' + y[2] + '">' + ik(y[0][3]) + '</span><b>' + t(y[0][2]).replace("{n}", y[1]) + '</b><br>' +
-          ik("gem") + " +" + mukofot + " " + t("elmas"));
-      }, 900);
-    }
+    var mukofot = 0; yangi.forEach(function (y) { mukofot += 10 * (y[2] + 1); });
+    if (mukofot) { S.elmas = (S.elmas || 0) + mukofot; saqla(); }
+    return { yangi: yangi, mukofot: mukofot };
+  }
+  function rozetHtml(r) {
+    if (!r || !r.yangi.length) return "";
+    return '<div class="yangi-rozet">' + r.yangi.map(function (y) {
+      return '<div class="yr"><span class="rozet-ikon d' + y[2] + '">' + ik(y[0][3]) + '</span><b>' + t(y[0][2]).replace("{n}", y[1]) + '</b></div>';
+    }).join("") + '<small>' + t("Yangi yutuq!") + " " + ik("gem") + " +" + r.mukofot + '</small></div>';
   }
   var SERIYA_BOSQICH = [3, 7, 14, 30, 50, 100, 150, 200, 365, 500, 1000];
 
@@ -980,8 +979,8 @@
       var mqBajarildi = xpQosh(togriN * 2);
       seriyaUzayt(); if (foiz >= 60) hisob("suhbat", 1);
       S.elmas = (S.elmas || 0) + (foiz >= 60 ? 5 : 1) + (mqBajarildi ? 10 : 0);
-      saqla(); rozetlarTekshir();
-      xabar(foiz >= 80 ? "trophy" : "notebook-pen", t("Mashq tugadi"), togriN + "/" + sav.length + " · " + foiz + "% · +" + (togriN * 2) + " XP",
+      saqla(); var rz = rozetlarTekshir();
+      xabar(foiz >= 80 ? "trophy" : "notebook-pen", t("Mashq tugadi"), togriN + "/" + sav.length + " · " + foiz + "% · +" + (togriN * 2) + " XP" + rozetHtml(rz),
         [[t("Davom etish"), "", function () {
           if (manba === "xarita") { sahifa = "xarita"; chiz.birinchi = false; return chiz(); }
           if (mi + 1 < SH.mavzular.length) mavzuEkran(mi + 1, manba); else { sahifa = "suhbat"; chiz(); } }],
@@ -1342,7 +1341,7 @@
       S.yulduz[d.kalit] = Math.max(S.yulduz[d.kalit] || 0, L.xato === 0 ? 3 : L.xato <= 2 ? 2 : 1);
       D.units[d.u].darslar[d.d].forEach(function (id) { S.organilgan[id] = true; });
     }
-    saqla(); rozetlarTekshir();
+    saqla(); var rz = rozetlarTekshir();
     var yangiSeriya = !!yangiKunSeriya, bosqich = SERIYA_BOSQICH.indexOf(yangiKunSeriya) >= 0;
     effekt(mqBajarildi ? "maqsad" : "yakun"); titrat([30, 60, 30]);
     app.innerHTML = '<div class="dars"><div class="yakun"><div class="katta-ikon">' + ik(L.xato === 0 ? "trophy" : "party-popper") + '</div>' +
@@ -1354,7 +1353,7 @@
       '<div class="kartochka" style="border-color:#20B486"><b style="background:#20B486">' + t("Aniqlik") + '</b><div style="color:#20B486">' + ik("target") + ' ' + aniqlik + '%</div></div>' +
       '<div class="kartochka" style="border-color:#FF9600"><b style="background:#FF9600">' + t("Seriya") + '</b><div style="color:#FF9600">' + ik("flame") + ' ' + S.seriya + '</div></div>' +
       '<div class="kartochka" style="border-color:#1CB0F6"><b style="background:#1CB0F6">' + t("Elmas") + '</b><div style="color:#1CB0F6">' + ik("gem") + ' +' + elmasOldi + '</div></div>' +
-      '</div>' + (mqBajarildi ? '<div class="maqsad-banner">' + ik("target") + ' ' + t("Kunlik maqsad bajarildi!") + ' ' + S.maqsad + ' XP</div>' : "") +
+      '</div>' + rozetHtml(rz) + (mqBajarildi ? '<div class="maqsad-banner">' + ik("target") + ' ' + t("Kunlik maqsad bajarildi!") + ' ' + S.maqsad + ' XP</div>' : "") +
       (bosqich ? '<div class="seriya-bosqich">' + ik("flame") + '<b>' + yangiKunSeriya + '</b><span>' + t("kunlik seriya! Ajoyib natija.") + '</span></div>' :
         yangiSeriya ? '<p style="color:#FF9600;font-weight:800">' + t("Kunlik seriya davom etmoqda! Ertaga ham keling.") + '</p>' : "") +
       '</div><div class="dars-past" style="border:0"><button class="tugma" id="davom">' + t("Davom etish") + '</button></div></div>';

@@ -551,3 +551,11 @@ body.qora .vazifa,body.qora .himoya-k,body.qora .rozet,body.qora .vz-sandiq{back
 body.qora .vazifa.tayyor{background:#3A2E0E;border-color:#7A5B12}
 body.qora .vz-bar span{color:#fff}
 body.qora .menyu .nuqta{border-color:#131F24}
+.yangi-rozet{margin:14px auto 0;max-width:320px;border:2px solid #FFD84D;background:#FFFBEA;border-radius:16px;padding:10px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center}
+.yangi-rozet .yr{display:flex;align-items:center;gap:6px}
+.yangi-rozet .rozet-ikon{width:34px;height:34px}
+.yangi-rozet .rozet-ikon .ik{width:18px;height:18px}
+.yangi-rozet b{font-size:13px}
+.yangi-rozet small{width:100%;text-align:center;font-weight:800;color:#B88600}
+.yangi-rozet small .ik{width:14px;height:14px}
+body.qora .yangi-rozet{background:#3A2E0E;border-color:#7A5B12}
