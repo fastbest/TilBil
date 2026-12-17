@@ -375,3 +375,9 @@ body.qora .yulduz i.on{color:#FFC800}
 .tugun.olti,.tugun.olti.yopiq,body.qora .tugun.olti.yopiq{background:none!important;box-shadow:none!important}
 .hq{margin-bottom:-10px}
 .hq:has(.joriy){margin-top:34px}
+
+.olti.suhbat-tugun .yuz{font-size:36px}
+.olti.suhbat-tugun.yopiq .yuz{font-size:24px}
+.tugun-belgi{position:absolute;right:2px;top:6px;width:26px;height:26px;border-radius:50%;background:#58CC02;color:#fff;font-size:15px;font-weight:900;display:flex;align-items:center;justify-content:center;border:2px solid #fff;z-index:2}
+.maslahat-yolak{background:#FFF4D6;border:2px solid #FFD66B;color:#8A5A00;border-radius:14px;padding:10px 12px;font-size:14px;font-weight:700;margin:4px 0 12px}
+body.qora .maslahat-yolak{background:#3A2E0E;border-color:#7A5B12;color:#FFD66B}
