@@ -28,7 +28,7 @@
                 <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
             </intent-filter>
         </receiver>
-        <receiver android:name=".SeriyaWidget" android:exported="false" android:label="TilBil seriya">
+        <receiver android:name=".SeriyaWidget" android:exported="true" android:label="TilBil seriya">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>

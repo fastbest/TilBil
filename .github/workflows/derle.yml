@@ -35,6 +35,12 @@ jobs:
         run: gradle assembleDebug --no-daemon
       - name: APK adini ayarla
         run: cp app/build/outputs/apk/debug/app-debug.apk TilBil.apk && ls -la TilBil.apk
+      - name: APK tekshiruvi (imzo va manifest)
+        run: |
+          BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
+          $BT/apksigner verify --verbose --print-certs TilBil.apk | head -20
+          $BT/aapt2 dump badging TilBil.apk | head -15
+          $BT/aapt2 dump xmltree TilBil.apk --file AndroidManifest.xml | grep -iE "testOnly|debuggable|exported|minSdk|target" || true
       - uses: actions/upload-artifact@v4
         with:
           name: TilBil-apk
