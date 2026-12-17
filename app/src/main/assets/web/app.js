@@ -869,7 +869,8 @@
     var olindi = 10 + (urug % 3) * 5;
     S.maxsus = S.maxsus || {}; S.maxsus[q.kalit] = true; S.elmas = (S.elmas || 0) + olindi; saqla();
     effekt("maqsad"); titrat([20, 40, 20]);
-    xabar("gem", t("Sandiq ochildi!"), '<div class="sandiq-katta">' + SANDIQ_SVG(true) + '</div><b class="sandiq-mukofot">+' + olindi + ' ' + t("elmas") + '</b>',
+    var sdS = S.sindarov === false ? null : sdTanla("sandiq"); sdOvoz(sdS, 900);
+    xabar("gem", t("Sandiq ochildi!"), '<div class="sandiq-katta">' + SANDIQ_SVG(true) + '</div><b class="sandiq-mukofot">+' + olindi + ' ' + t("elmas") + '</b>' + (sdS ? sdHtml(sdS, "yakun-sd") : ""),
       [[t("Ajoyib!"), "", function () { chiz.birinchi = false; chiz(); }]]);
   }
   function SANDIQ_SVG(ochiq) {
@@ -1100,6 +1101,39 @@
   // Suhbatdoshlar uchun yuzsiz (koʻz, burun, qoshsiz) avatarlar
   var AV_RANG = { aziz: "#1CB0F6", sardor: "#20B486", jasur: "#7C5CFF", shifokor: "#0B7285", madina: "#B65FE0", zarina: "#E8478B", nilufar: "#F08A00", sindarov: "#5B6B7A" };
   var QH = window.TILBIL_QAHRAMON || {};
+  // ===== Sindarov — oʻzbekcha rahbar (ovozli, hissiyot bilan) =====
+  var SDG = window.TILBIL_SINDAROV || {}, sdAudio = null, sdTimer = null;
+  function sdTanla(tur) {
+    var l = SDG[tur]; if (!l || !l.length) return null;
+    S.sdOxirgi = S.sdOxirgi || {};
+    var n, urin = 0;
+    do { n = Math.floor(Math.random() * l.length); } while (l.length > 1 && n === S.sdOxirgi[tur] && ++urin < 5);
+    S.sdOxirgi[tur] = n; return l[n];
+  }
+  function sdOvoz(g, kechikish) {
+    if (!S.ovoz || S.sindarov === false || !g) return;
+    setTimeout(function () {
+      try { if (sdAudio) sdAudio.pause(); sdAudio = new Audio("audio/" + g.id + ".mp3"); sdAudio.play().catch(function () {}); } catch (e) {}
+    }, kechikish || 0);
+  }
+  function sdHtml(g, kls) {
+    return '<div class="sd-pufak ' + (kls || "") + '"><div class="sd-rasm">' + qahramonSvg("sindarov", false, false) + '</div>' +
+      '<div class="sd-matn"><b>Sindarov</b><span>' + esc(g.matn) + '</span></div></div>';
+  }
+  // ekran pastida qisqa chiqib, yoʻqoladigan pufak
+  function sindarovAyt(tur, kechikish) {
+    if (S.sindarov === false) return;
+    var g = sdTanla(tur); if (!g) return;
+    var eski = document.querySelector(".sd-toast"); if (eski) eski.remove();
+    clearTimeout(sdTimer);
+    var e = el('<div class="sd-toast">' + sdHtml(g) + '</div>');
+    document.body.appendChild(e);
+    e.onclick = function () { e.remove(); };
+    setTimeout(function () { e.classList.add("chiq"); }, 20);
+    sdOvoz(g, kechikish);
+    sdTimer = setTimeout(function () { e.classList.remove("chiq"); setTimeout(function () { e.remove(); }, 400); }, 4800);
+  }
+  function sdYoqot() { var e = document.querySelector(".sd-toast"); if (e) e.remove(); }
   function avatar(k, jins) {
     if (!QH[k]) k = jins === "a" ? "madina" : "aziz";
     return '<span class="avatar">' + qahramonSvg(k, false, true) + '</span>';
@@ -1461,6 +1495,7 @@
       '<div class="sozlama">' + t("Ovoz") + '<div class="almash"><button data-o="1" class="' + (S.ovoz ? "on" : "") + '">' + t("Yoqiq") +
       '</button><button data-o="0" class="' + (S.ovoz ? "" : "on") + '">' + t("Oʻchiq") + '</button></div></div>' +
       '<div class="sozlama">' + t("Effekt tovushlari") + almash("ef", S.effekt) + '</div>' +
+      '<div class="sozlama"><span>' + t("Sindarov maslahatlari") + '<small class="sozlama-izoh">' + t("Oʻzbekcha ruhlantiruvchi gaplar") + '</small></span>' + almash("sd", S.sindarov !== false) + '</div>' +
       '<div class="sozlama">' + t("Titrash") + almash("ti", S.titroq) + '</div>' +
       '<div class="sozlama"><span>' + t("Yumshoq rejim") + '<small class="sozlama-izoh">' + t("Xato qilganda yurak kamaymaydi") + '</small></span>' + almash("yu", S.yumshoq) + '</div>' +
       '<div class="sozlama">' + t("Kunlik maqsad") + '<button class="havola-kichik" id="maqsad-s">' + S.maqsad + ' XP ' + ik("chevron-right") + '</button></div>' +
@@ -1486,6 +1521,7 @@
     $$("[data-r]").forEach(function (b) { b.onclick = function () { S.rang = b.getAttribute("data-r"); saqla(); chiz(); }; });
     $$("[data-o]").forEach(function (b) { b.onclick = function () { S.ovoz = b.getAttribute("data-o") === "1"; saqla(); chiz(); }; });
     $$("[data-ef]").forEach(function (b) { b.onclick = function () { S.effekt = b.getAttribute("data-ef") === "1"; saqla(); chiz(); if (S.effekt) effekt("togri"); }; });
+    $$("[data-sd]").forEach(function (b) { b.onclick = function () { S.sindarov = b.getAttribute("data-sd") === "1"; saqla(); chiz(); if (S.sindarov) sindarovAyt("salom"); }; });
     $$("[data-ti]").forEach(function (b) { b.onclick = function () { S.titroq = b.getAttribute("data-ti") === "1"; saqla(); chiz(); titrat(40); }; });
     $$("[data-yu]").forEach(function (b) { b.onclick = function () { S.yumshoq = b.getAttribute("data-yu") === "1"; saqla(); chiz(); }; });
     $("#maqsad-s").onclick = maqsadOyna; $("#tatil-s").onclick = tatilOyna; $("#zaxira-s").onclick = zaxiraOyna;
@@ -1611,6 +1647,7 @@
     if (!m.length) return xabar("book-open", t(rejim === "xato" ? "Xatolar yoʻq" : "Takrorlash uchun soʻz yoʻq"), t(rejim === "xato" ? "Ajoyib! Hozircha tuzatiladigan xato yoʻq." : "Avval bir nechta dars oʻting."));
     L = { i: i, takror: takror, rejim: rejim, navbat: m, jami: m.length, bajarildi: 0, xato: 0, javob: null };
     mashqChiz();
+    if (S.sdSalom !== bugun()) { S.sdSalom = bugun(); saqla(); setTimeout(function () { sindarovAyt("salom", 1200); }, 300); }
   }
   function yurakYoq() {
     var bor = Object.keys(S.organilgan).length > 0;
@@ -1620,7 +1657,7 @@
   }
   function darsdanChiq() {
     xabar("door-open", t("Chiqib ketasizmi?"), t("Bu darsdagi natijangiz saqlanmaydi."),
-      [[t("Darsda qolish"), "", function () { orqaga = darsdanChiq; }], [t("Chiqish"), "oq", function () { L = null; chiz(); }]]);
+      [[t("Darsda qolish"), "", function () { orqaga = darsdanChiq; }], [t("Chiqish"), "oq", function () { L = null; sdYoqot(); chiz(); }]]);
     return true;
   }
 
@@ -1928,12 +1965,13 @@
       var maqtov = ["Ajoyib!", "Barakalla!", "Zoʻr!", "Toʻgʻri!", "Juda yaxshi!"][Math.floor(Math.random() * 5)];
       past.className = "dars-past togri";
       L.kombo = (L.kombo || 0) + 1;
-      if (L.kombo > 0 && L.kombo % 5 === 0) { setTimeout(function () { effekt("kombo"); }, 250); maqtov = L.kombo + " " + t("ta ketma-ket toʻgʻri!"); hisob("kombo", 1); }
+      if (L.kombo > 0 && L.kombo % 5 === 0) { setTimeout(function () { effekt("kombo"); }, 250); maqtov = L.kombo + " " + t("ta ketma-ket toʻgʻri!"); hisob("kombo", 1); sindarovAyt("kombo", 1500); }
       past.innerHTML = '<div class="natija-sarlavha">' + ik("circle-check") + ' ' + t(maqtov) + '</div>' +
         '<div class="natija-matn"><span class="ar">' + it.ar + '</span> — ' + esc(t(it.uz)) + '</div>' +
         '<button class="tugma" id="davom">' + t("Davom etish") + '</button>';
     } else {
       L.xato++; L.kombo = 0;
+      if (L.xato === 1 || Math.random() < 0.4) sindarovAyt("xato", 500);
       if (L.afsona != null) { var ya = $(".dars-yuqori .yurak"); if (ya) ya.innerHTML = ik("crown") + " " + L.xato + "/2"; }
       else if (L.sakrash) { var yx = $(".dars-yuqori .yurak"); if (yx) yx.innerHTML = ik("circle-x") + " " + L.xato + "/3"; }
       else if (!L.takror && !S.yumshoq) { S.yurak = Math.max(0, S.yurak - 1); if (S.yurak === MAX_YURAK - 1) S.yurakVaqt = Date.now(); saqla(); var y = $(".dars-yuqori .yurak"); if (y) y.innerHTML = ik("heart") + " " + S.yurak; }
@@ -1974,6 +2012,7 @@
   }
 
   function keyingi() {
+    sdYoqot();
     if (L.navbat.length) return mashqChiz();
     darsTugadi();
   }
@@ -2015,6 +2054,8 @@
     saqla(); var rz = rozetlarTekshir();
     var yangiSeriya = !!yangiKunSeriya, bosqich = SERIYA_BOSQICH.indexOf(yangiKunSeriya) >= 0;
     effekt(mqBajarildi ? "maqsad" : "yakun"); titrat([30, 60, 30]);
+    var sdG = S.sindarov === false ? null : sdTanla(L.afsona != null ? "afsona" : L.xato === 0 ? "mukammal" : (yangiSeriya && Math.random() < 0.4) ? "seriya" : "yakun");
+    sdYoqot(); sdOvoz(sdG, 1300);
     app.innerHTML = '<div class="dars"><div class="yakun"><div class="katta-ikon">' + ik(L.xato === 0 ? "trophy" : "party-popper") + '</div>' +
       '<h1>' + t(L.afsona != null ? "Afsonaviy daraja!" : L.sakrash ? "Test topshirildi!" : L.takror ? "Takrorlash tugadi!" : "Dars tugadi!") + '</h1>' +
       (L.sakrash ? '<p>' + t("Lugʻatga qoʻshildi: ") + qoshildi + t(" ta soʻz va ibora") + '</p>' : "") +
@@ -2024,7 +2065,7 @@
       '<div class="kartochka" style="border-color:#20B486"><b style="background:#20B486">' + t("Aniqlik") + '</b><div style="color:#20B486">' + ik("target") + ' ' + aniqlik + '%</div></div>' +
       '<div class="kartochka" style="border-color:#FF9600"><b style="background:#FF9600">' + t("Seriya") + '</b><div style="color:#FF9600">' + ik("flame") + ' ' + S.seriya + '</div></div>' +
       '<div class="kartochka" style="border-color:#1CB0F6"><b style="background:#1CB0F6">' + t("Elmas") + '</b><div style="color:#1CB0F6">' + ik("gem") + ' +' + elmasOldi + '</div></div>' +
-      '</div>' + rozetHtml(rz) + (mqBajarildi ? '<div class="maqsad-banner">' + ik("target") + ' ' + t("Kunlik maqsad bajarildi!") + ' ' + S.maqsad + ' XP</div>' : "") +
+      '</div>' + (sdG ? sdHtml(sdG, "yakun-sd") : "") + rozetHtml(rz) + (mqBajarildi ? '<div class="maqsad-banner">' + ik("target") + ' ' + t("Kunlik maqsad bajarildi!") + ' ' + S.maqsad + ' XP</div>' : "") +
       (bosqich ? '<div class="seriya-bosqich">' + ik("flame") + '<b>' + yangiKunSeriya + '</b><span>' + t("kunlik seriya! Ajoyib natija.") + '</span></div>' :
         yangiSeriya ? '<p style="color:#FF9600;font-weight:800">' + t("Kunlik seriya davom etmoqda! Ertaga ham keling.") + '</p>' : "") +
       '</div><div class="dars-past" style="border:0"><button class="tugma" id="davom">' + t("Davom etish") + '</button></div></div>';

@@ -6,6 +6,7 @@ on:
     paths:
       - app/src/main/assets/web/data.js
       - app/src/main/assets/web/suhbat.js
+      - app/src/main/assets/web/sindarov.js
       - tools/ses_eleven.py
 permissions:
   contents: write

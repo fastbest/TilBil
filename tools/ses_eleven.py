@@ -71,6 +71,15 @@ def main():
             for sb in m["suhbatlar"]:
                 items += sb["qatorlar"]
             items.append(m["matn"])
+    # Sindarov (oʻzbekcha rahbar gaplari) — tekshiruvsiz
+    SD = os.path.join(os.path.dirname(DATA), "sindarov.js")
+    if os.path.exists(SD):
+        import re as _re
+        sdtxt = open(SD, encoding="utf-8").read()
+        bloklar = _re.findall(r'(\w+): \[(.*?)\]\s*[,}]', sdtxt[sdtxt.index("var G"):], _re.S)
+        for tur, ichi in bloklar:
+            for n, gap in enumerate(_re.findall(r'"([^"]+)"', ichi), 1):
+                items.append({"id": "sd_%s_%d" % (tur, n), "ar": gap, "ses": gap, "tekshirma": True, "jins": "e"})
     os.makedirs(OUT, exist_ok=True)
     man = json.load(open(MANIFEST, encoding="utf-8")) if os.path.exists(MANIFEST) else {}
 
@@ -103,9 +112,12 @@ def main():
                             "-ac", "1", "-ar", "44100", "-b:a", "64k", tmp], input=raw_mp3, check=True)
             except subprocess.CalledProcessError:
               print("  ffmpeg xatosi, qayta", it["id"], flush=True); continue
-            segs, _ = whisper.transcribe(tmp, language="ar", beam_size=5)
-            eshitildi = " ".join(s.text.strip() for s in segs)
-            skor = difflib.SequenceMatcher(None, norm(matn), norm(eshitildi)).ratio()
+            if it.get("tekshirma") and it["id"].startswith("sd_"):
+                eshitildi, skor = "", 1.0
+            else:
+                segs, _ = whisper.transcribe(tmp, language="ar", beam_size=5)
+                eshitildi = " ".join(s.text.strip() for s in segs)
+                skor = difflib.SequenceMatcher(None, norm(matn), norm(eshitildi)).ratio()
             print("%-14s %.2f | %s | %s" % (it["id"], skor, it["ar"], eshitildi), flush=True)
             if eng is None or skor > eng[0]:
                 eng = (skor, tmp, eshitildi)

@@ -726,3 +726,15 @@ body.qora .qahramon-tugma{background:#1F2A30;border-color:#37464F;box-shadow:0 3
 body.qora .qahramon-k{border-color:#37464F}body.qora .qahramon-k p,body.qora .qahramon-k .ar{color:#aaa}
 .yol-qahramon::after{content:"";position:absolute;left:18%;right:18%;bottom:-6px;height:12px;border-radius:50%;background:rgba(0,0,0,.1);z-index:-1}
 body.qora .yol-qahramon::after{background:rgba(0,0,0,.35)}
+/* Sindarov pufagi */
+.sd-pufak{display:flex;align-items:center;gap:10px;text-align:left}
+.sd-rasm{width:58px;height:58px;flex:none}.sd-rasm svg{width:100%;height:100%}
+.sd-matn{background:#fff;border:2px solid var(--kul);border-radius:16px;padding:8px 12px;position:relative;font-size:14.5px;line-height:1.35;flex:1}
+.sd-matn::before{content:"";position:absolute;left:-8px;top:50%;margin-top:-7px;border:7px solid transparent;border-right-color:var(--kul);border-left:0}
+.sd-matn b{display:block;font-size:11px;letter-spacing:.5px;color:#5B6B7A;text-transform:uppercase}
+.sd-toast{position:fixed;left:12px;right:12px;top:62px;z-index:60;transform:translateY(-30px);opacity:0;transition:.35s;pointer-events:auto}
+.sd-toast.chiq{transform:none;opacity:1}
+.sd-toast .sd-matn{box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.yakun-sd{margin:14px 4px 4px}
+body.qora .sd-matn{background:#1F2A30;border-color:#37464F;color:#fff}
+body.qora .sd-matn::before{border-right-color:#37464F}
