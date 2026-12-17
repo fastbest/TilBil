@@ -12,9 +12,22 @@ import android.webkit.JavascriptInterface;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.webkit.WebChromeClient;
+import android.webkit.PermissionRequest;
+import android.content.pm.PackageManager;
 
 public class MainActivity extends Activity {
     private WebView web;
+    private PermissionRequest kutilayotgan;
+
+    @Override
+    public void onRequestPermissionsResult(int kod, String[] r, int[] natija) {
+        if (kod == 9 && kutilayotgan != null) {
+            if (natija.length > 0 && natija[0] == PackageManager.PERMISSION_GRANTED) kutilayotgan.grant(new String[]{PermissionRequest.RESOURCE_AUDIO_CAPTURE});
+            else kutilayotgan.deny();
+            kutilayotgan = null;
+        }
+    }
 
     @Override
     protected void onCreate(Bundle saved) {
@@ -37,6 +50,20 @@ public class MainActivity extends Activity {
         web.setOverScrollMode(View.OVER_SCROLL_NEVER);
         web.setBackgroundColor(Color.WHITE);
         web.setWebViewClient(new WebViewClient());
+        web.setWebChromeClient(new WebChromeClient() {
+            @Override
+            public void onPermissionRequest(final PermissionRequest req) {
+                runOnUiThread(() -> {
+                    boolean ovoz = false;
+                    for (String r : req.getResources()) if (PermissionRequest.RESOURCE_AUDIO_CAPTURE.equals(r)) ovoz = true;
+                    if (!ovoz) { req.deny(); return; }
+                    if (Build.VERSION.SDK_INT >= 23 && checkSelfPermission("android.permission.RECORD_AUDIO") != PackageManager.PERMISSION_GRANTED) {
+                        kutilayotgan = req;
+                        requestPermissions(new String[]{"android.permission.RECORD_AUDIO"}, 9);
+                    } else req.grant(new String[]{PermissionRequest.RESOURCE_AUDIO_CAPTURE});
+                });
+            }
+        });
         web.addJavascriptInterface(new Koprik(), "Android");
         setContentView(web);
 

@@ -614,3 +614,34 @@ body.qora .xabar-ikon.ik-crown{background:#2E2050;color:#C9B0FF}
 .eslatma-q input[type=time]{border:2px solid var(--kul);border-radius:10px;padding:5px 6px;font-family:inherit;font-weight:700;background:#fff;color:inherit}
 .varaq textarea{width:100%;min-height:70px;border:2px solid var(--kul);border-radius:12px;padding:8px;font-family:monospace;font-size:12px;margin:10px 0 6px;box-sizing:border-box;background:transparent;color:inherit}
 body.qora .eslatma-q input[type=time]{background:#1F2A30;border-color:#37464F;color:#fff}
+/* F: harf shakllari, yozish, chizish, talaffuz */
+.shakllar{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px;direction:rtl}
+.shakl{border:2px solid var(--kul);border-radius:12px;padding:6px 2px;display:flex;flex-direction:column;align-items:center;gap:2px}
+.shakl .ar{font-size:30px;line-height:1.5}
+.shakl small{font-size:11px;color:#777;font-weight:700;direction:ltr;text-align:center}
+.shakl-pufak{display:flex;flex-direction:column;align-items:center}
+.shakl-pufak .ar{font-size:54px;line-height:1.4}
+.shakl-pufak small{color:#777;font-weight:700}
+.katta-harf{font-size:34px}
+.yoz-joy{min-height:56px;border:2px solid var(--kul);border-radius:14px;margin:14px 0 4px;padding:8px 12px;font-size:30px;text-align:right;background:#F7F7F7}
+.yoz-joy.bosh::before{content:"|";color:#bbb}
+.yoz-izoh{font-size:12px;color:#999;font-weight:700;margin-bottom:8px}
+.klav{display:flex;flex-direction:column;gap:5px;direction:rtl}
+.klav-q{display:flex;gap:4px;justify-content:center}
+.kl{flex:1;max-width:36px;height:42px;border:0;border-radius:8px;background:#fff;box-shadow:0 2px 0 var(--kul);border:1px solid var(--kul);font-family:"Noto Naskh Arabic","Amiri",serif;font-size:20px;padding:0;color:inherit}
+.kl:active{transform:translateY(2px);box-shadow:none}
+.kl-bosh{max-width:none;flex:4;font-family:inherit;font-size:13px;font-weight:700}
+.kl-del{max-width:none;flex:1.4;display:flex;align-items:center;justify-content:center}
+.chiz-quti{position:relative;margin:12px auto 6px;width:260px;max-width:80vw}
+.chiz-quti canvas{width:100%;aspect-ratio:1;border:2px dashed var(--kul);border-radius:20px;touch-action:none;background:#fff;display:block}
+.chiz-tozala{position:absolute;top:8px;right:8px;border:0;background:none;color:#999}
+.chiz-xabar{min-height:22px;font-weight:800;text-align:center;font-size:14px;display:flex;align-items:center;justify-content:center;gap:4px}
+.chiz-xabar.togri{color:#58A700}.chiz-xabar.xato{color:#E07B00}
+.chiz-otkaz{margin:4px auto 0}
+.mik-qator{display:flex;gap:8px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+.mik-tugma{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--kul);border-radius:14px;background:#fff;padding:8px 12px;font-weight:800;color:var(--kok);font-family:inherit;font-size:14px}
+.mik-tugma.yozmoqda{background:#FF4B4B;border-color:#FF4B4B;color:#fff;animation:puls 1s infinite}
+@keyframes puls{50%{opacity:.7}}
+body.qora .shakl,body.qora .mik-tugma,body.qora .kl,body.qora .chiz-quti canvas{background:#1F2A30;border-color:#37464F;color:#fff}
+body.qora .yoz-joy{background:#131F24;border-color:#37464F}
+.mik-tugma[hidden]{display:none}

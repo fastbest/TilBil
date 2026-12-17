@@ -1276,11 +1276,19 @@
       if (!S.organilgan[id]) boshi.push({ tur: "tanishtir", id: id });
       boshi.push({ tur: "ar2uz", id: id });
     });
+    var yozildi = 0;
     yangi.forEach(function (id) {
       var it = ITEM[id];
+      if (yakkaHarf(id)) {
+        qolgan.push({ tur: "chiz", id: id });
+        if (BOGLANMAS.indexOf(it.ar) < 0 || Math.random() < 0.5) qolgan.push({ tur: "shakl", id: id });
+        return;
+      }
       qolgan.push({ tur: Math.random() < 0.5 ? "tingla" : "uz2ar", id: id });
       if (kopSozli(it)) qolgan.push({ tur: "tartib", id: id });
+      if (!yozildi && id.slice(0, 2) !== "h_" && yozsaBoladi(it) && S.organilgan[id]) { qolgan.push({ tur: "yoz", id: id }); yozildi++; }
     });
+    if (!yozildi) aralash(oldin).some(function (id) { if (id.slice(0, 2) !== "h_" && yozsaBoladi(ITEM[id])) { qolgan.push({ tur: "yoz", id: id }); return true; } });
     if (yangi.length + oldin.length >= 3) {
       var j = yangi.slice(0, 4);
       aralash(oldin).forEach(function (x) { if (j.length < 4 && j.indexOf(x) < 0) j.push(x); });
@@ -1299,8 +1307,10 @@
       if (tanlov.length < 8) aralash(ids).sort(function (x, y) { return sozKuchi(x) - sozKuchi(y); }).forEach(function (id) { if (tanlov.length < 8 && tanlov.indexOf(id) < 0) tanlov.push(id); });
     }
     var m = aralash(tanlov).map(function (id) {
-      var r = Math.random(), tur = r < 0.3 ? "ar2uz" : r < 0.55 ? "uz2ar" : r < 0.8 ? "tingla" : "tartib";
+      var r = Math.random(), tur = r < 0.25 ? "ar2uz" : r < 0.45 ? "uz2ar" : r < 0.65 ? "tingla" : r < 0.82 ? "yoz" : "tartib";
       if (tur === "tartib" && !kopSozli(ITEM[id])) tur = "ar2uz";
+      if (tur === "yoz" && (id.slice(0, 2) === "h_" || !yozsaBoladi(ITEM[id]))) tur = "uz2ar";
+      if (yakkaHarf(id) && Math.random() < 0.4) tur = "shakl";
       return { tur: tur, id: id };
     });
     return tayyorla(m, ids);
@@ -1310,6 +1320,13 @@
       if (m.tur === "tingla" && !S.ovoz) m.tur = "ar2uz";
       if (m.tur === "ar2uz") m.var = aralash([m.id].concat(chalgituvchi(m.id, 3, hovuz, "uz")));
       if (m.tur === "uz2ar" || m.tur === "tingla") m.var = aralash([m.id].concat(chalgituvchi(m.id, 3, hovuz, "ar")));
+      if (m.tur === "shakl") {
+        var harflar = hovuz.concat(D.items.map(function (x) { return x.id; })).filter(function (x) { return yakkaHarf(x) && x !== m.id; });
+        var tv = [m.id]; aralash(harflar).forEach(function (x) { if (tv.length < 4 && tv.indexOf(x) < 0) tv.push(x); });
+        m.var = aralash(tv);
+        var sh = BOGLANMAS.indexOf(ITEM[m.id].ar) >= 0 ? [1, 3] : [1, 2, 3];
+        m.shakl = sh[Math.floor(Math.random() * sh.length)];
+      }
       if (m.tur === "tartib") {
         var togri = sozlar(ITEM[m.id].ar), qosh = [];
         aralash(hovuz).forEach(function (x) {
@@ -1361,8 +1378,9 @@
     if (m.tur === "tanishtir") {
       joy.innerHTML = '<div class="karta"><span class="yangi">' + t("YANGI SOʻZ") + '</span>' +
         '<button class="karnay" id="k">' + ik("volume-2") + '</button><div class="ar">' + it.ar + '</div><div class="oq">' + esc(t(it.oq)) +
-        '</div><div class="uz">' + esc(t(it.uz)) + '</div>' + (it.izoh ? '<div class="izoh">' + ik("lightbulb") + ' ' + esc(t(it.izoh)) + '</div>' : "") + '</div>';
-      $("#k").onclick = function () { oyna(it.id); }; sekinQosh(it.id);
+        '</div><div class="uz">' + esc(t(it.uz)) + '</div>' + (it.izoh ? '<div class="izoh">' + ik("lightbulb") + ' ' + esc(t(it.izoh)) + '</div>' : "") +
+        (yakkaHarf(it.id) ? shakllarHtml(it.ar) : "") + mikHtml() + '</div>';
+      $("#k").onclick = function () { oyna(it.id); }; sekinQosh(it.id); mikUlash(it.id);
       oyna(it.id);
       var b = $("#tekshir"); b.disabled = false; b.textContent = t("Davom etish");
       b.onclick = function () { L.navbat.shift(); L.bajarildi++; keyingi(); };
@@ -1407,8 +1425,167 @@
     } else if (m.tur === "juft") {
       juftChiz(m, joy);
       return;
+    } else if (m.tur === "chiz") {
+      chizishChiz(m, joy, it);
+      return;
+    } else if (m.tur === "shakl") {
+      joy.innerHTML = '<div class="savol">' + t("Bu shakl qaysi harfniki?") + '</div><div class="savol-qator"><div class="pufak shakl-pufak"><span class="ar">' + harfShakli(it.ar, m.shakl) + '</span>' +
+        '<small>' + t(SHAKL_NOM[m.shakl]) + '</small></div></div><div class="variantlar">' +
+        m.var.map(function (id) { return '<button class="variant" data-id="' + id + '"><span class="ar katta-harf">' + ITEM[id].ar + '</span></button>'; }).join("") + '</div>';
+      variantUlash();
+    } else if (m.tur === "yoz") {
+      yozishChiz(m, joy, it);
+      return;
     }
     $("#tekshir").onclick = function () { tekshir(L.javob === it.id, it); };
+  }
+
+  // ================= F: yozish, harf shakllari, chizish, talaffuz =================
+  var BOGLANMAS = ["ا", "د", "ذ", "ر", "ز", "و"];
+  var SHAKL_NOM = ["Alohida", "Soʻz boshida", "Soʻz oʻrtasida", "Soʻz oxirida"];
+  function yakkaHarf(id) { return id && id.slice(0, 2) === "h_" && ITEM[id] && ITEM[id].ar.length === 1; }
+  function harfShakli(h, n) {
+    var T = "\u0640", bog = BOGLANMAS.indexOf(h) < 0;
+    if (n === 0) return h;
+    if (n === 1) return bog ? h + T : h;
+    if (n === 2) return bog ? T + h + T : T + h;
+    return T + h;
+  }
+  function shakllarHtml(h) {
+    return '<div class="shakllar">' + [0, 1, 2, 3].map(function (n) {
+      return '<div class="shakl"><span class="ar">' + harfShakli(h, n) + '</span><small>' + t(SHAKL_NOM[n]) + '</small></div>';
+    }).join("") + '</div>' + (BOGLANMAS.indexOf(h) >= 0 ? '<div class="izoh">' + ik("info") + ' ' + t("Bu harf oʻzidan keyingi harfga ulanmaydi.") + '</div>' : "");
+  }
+  // Yozma javobni yumshoq solishtirish: harakat, hamza shakllari, ة/ه, ى/ي farqi hisobga olinmaydi
+  function arNormYoz(s) {
+    return String(s || "").replace(/[\u064B-\u065F\u0670\u0640]/g, "").replace(/[أإآٱ]/g, "ا").replace(/ة/g, "ه").replace(/[ىئ]/g, "ي").replace(/ؤ/g, "و")
+      .replace(/[؟،.!?,:؛«»"]/g, " ").replace(/\s+/g, " ").trim();
+  }
+  function yozsaBoladi(it) { var n = arNormYoz(it.ar); return n.length >= 2 && n.length <= 14 && n.split(" ").length <= 2; }
+  var KLAVIATURA = [["ض", "ص", "ث", "ق", "ف", "غ", "ع", "ه", "خ", "ح", "ج"], ["ش", "س", "ي", "ب", "ل", "ا", "ت", "ن", "م", "ك", "ط"], ["ذ", "ء", "ر", "ى", "ة", "و", "ز", "ظ", "د", "أ", "إ"]];
+  function yozishChiz(m, joy, it) {
+    var eshit = S.ovoz;
+    joy.innerHTML = '<div class="savol">' + t(eshit ? "Eshitganingizni arabcha yozing" : "Arab tilida yozing") + '</div><div class="savol-qator">' +
+      (eshit ? '<button class="karnay" id="k">' + ik("volume-2") + '</button>' : "") + '<div class="pufak" style="font-size:18px;font-weight:800">' + esc(t(it.uz)) + '</div></div>' +
+      '<div class="yoz-joy ar" id="yj"></div><div class="yoz-izoh">' + t("Harakatlar (zabar, zer, pesh) shart emas") + '</div>' +
+      '<div class="klav">' + KLAVIATURA.map(function (q) { return '<div class="klav-q">' + q.map(function (h) { return '<button class="kl" data-h="' + h + '">' + h + '</button>'; }).join("") + '</div>'; }).join("") +
+      '<div class="klav-q"><button class="kl kl-del" data-h="del">' + ik("delete") + '</button><button class="kl kl-bosh" data-h=" ">' + t("boʻsh joy") + '</button></div></div>';
+    if (eshit) { $("#k").onclick = function () { oyna(it.id); }; sekinQosh(it.id); oyna(it.id); }
+    var matn = "";
+    var yangila = function () { $("#yj").textContent = matn; $("#yj").classList.toggle("bosh", !matn); L.javob = matn; $("#tekshir").disabled = !arNormYoz(matn); };
+    $$(".kl").forEach(function (b) {
+      b.onclick = function () {
+        if (L.tekshirildi) return;
+        var h = b.getAttribute("data-h");
+        if (h === "del") matn = matn.slice(0, -1); else if (h === " ") { if (matn && matn.slice(-1) !== " ") matn += " "; } else matn += h;
+        yangila();
+      };
+    });
+    yangila();
+    $("#tekshir").onclick = function () { tekshir(arNormYoz(matn) === arNormYoz(it.ar), it); };
+  }
+  window.__tbYozJavob = function () { var m = L && L.navbat[0]; return m && m.tur === "yoz" ? arNormYoz(ITEM[m.id].ar) : null; };
+
+  // Harfni barmoq bilan chizish: chizilgan chiziq harf shaklini qanchalik qoplaganini tekshiradi
+  function chizishChiz(m, joy, it) {
+    var O = 260;
+    joy.innerHTML = '<div class="savol">' + t("Harfni barmogʻingiz bilan chizing") + '</div><div class="savol-qator"><button class="karnay" id="k">' + ik("volume-2") + '</button>' +
+      '<div class="pufak" style="font-weight:800">' + esc(t(it.uz)) + '</div></div>' +
+      '<div class="chiz-quti"><canvas id="cz" width="' + O + '" height="' + O + '"></canvas><button class="chiz-tozala" id="czt">' + ik("rotate-ccw") + '</button></div>' +
+      '<div class="chiz-xabar" id="czx"></div><button class="havola-kichik chiz-otkaz" id="czo">' + t("Hozir chiza olmayman") + '</button>';
+    $("#k").onclick = function () { oyna(it.id); }; oyna(it.id);
+    var cv = $("#cz"), g = cv.getContext("2d"), shrift = "190px 'Noto Naskh Arabic','Amiri',serif";
+    var foydalanuvchi = document.createElement("canvas"); foydalanuvchi.width = foydalanuvchi.height = O;
+    var fg = foydalanuvchi.getContext("2d"), chizildi = false, urinish = 0;
+    function harfniChiz(ctx, rang, qalin) {
+      ctx.font = shrift; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.direction = "rtl";
+      ctx.fillStyle = rang; ctx.fillText(it.ar, O / 2, O / 2 + 10);
+      if (qalin) { ctx.lineWidth = qalin; ctx.strokeStyle = rang; ctx.lineJoin = "round"; ctx.strokeText(it.ar, O / 2, O / 2 + 10); }
+    }
+    function qayta() {
+      g.clearRect(0, 0, O, O); harfniChiz(g, document.body.classList.contains("qora") ? "#37464F" : "#E5E5E5");
+      g.drawImage(foydalanuvchi, 0, 0);
+    }
+    qayta();
+    var oldingi = null;
+    function nuqta(e) { var r = cv.getBoundingClientRect(), p = e.touches ? e.touches[0] : e; return [(p.clientX - r.left) * O / r.width, (p.clientY - r.top) * O / r.height]; }
+    function chiz(a, b) {
+      fg.strokeStyle = "#1CB0F6"; fg.lineWidth = 20; fg.lineCap = fg.lineJoin = "round";
+      fg.beginPath(); fg.moveTo(a[0], a[1]); fg.lineTo(b[0] + 0.01, b[1]); fg.stroke(); qayta();
+    }
+    function bos(e) { if (L.tekshirildi) return; e.preventDefault(); oldingi = nuqta(e); chiz(oldingi, oldingi); chizildi = true; $("#tekshir").disabled = false; }
+    function sur(e) { if (!oldingi) return; e.preventDefault(); var n = nuqta(e); chiz(oldingi, n); oldingi = n; }
+    function qoy() { oldingi = null; }
+    cv.addEventListener("pointerdown", bos); cv.addEventListener("pointermove", sur); window.addEventListener("pointerup", qoy);
+    cv.addEventListener("touchstart", bos, { passive: false }); cv.addEventListener("touchmove", sur, { passive: false }); cv.addEventListener("touchend", qoy);
+    function tozala() { fg.clearRect(0, 0, O, O); chizildi = false; $("#tekshir").disabled = true; qayta(); }
+    $("#czt").onclick = tozala;
+    window.__tbChizTest = function (yaxshi) { // testlar uchun
+      if (yaxshi) { harfniChiz(fg, "#1CB0F6", 8); } else { fg.fillStyle = "#1CB0F6"; fg.fillRect(10, 10, 60, 240); }
+      chizildi = true; $("#tekshir").disabled = false; qayta();
+    };
+    function baho() {
+      var nm = document.createElement("canvas"); nm.width = nm.height = O; var ng = nm.getContext("2d"); harfniChiz(ng, "#000");
+      var zm = document.createElement("canvas"); zm.width = zm.height = O; var zg = zm.getContext("2d"); harfniChiz(zg, "#000", 34);
+      var n = ng.getImageData(0, 0, O, O).data, z = zg.getImageData(0, 0, O, O).data, f = fg.getImageData(0, 0, O, O).data;
+      var harf = 0, qop = 0, chz = 0, tashqi = 0;
+      for (var i = 3; i < n.length; i += 4) {
+        var fb = f[i] > 40;
+        if (n[i] > 100) { harf++; if (fb) qop++; }
+        if (fb) { chz++; if (z[i] < 60) tashqi++; }
+      }
+      return { qoplash: harf ? qop / harf : 0, tashqi: chz ? tashqi / chz : 1 };
+    }
+    function otish() { var b = $("#tekshir"); b.textContent = t("Davom etish"); b.disabled = false; b.onclick = function () { L.navbat.shift(); L.bajarildi++; keyingi(); }; }
+    $("#czo").onclick = function () { L.navbat = L.navbat.filter(function (x) { return x.tur !== "chiz"; }); L.bajarildi++; keyingi(); };
+    $("#tekshir").onclick = function () {
+      if (!chizildi) return;
+      var b = baho(), ok = b.qoplash >= 0.5 && b.tashqi <= 0.4;
+      urinish++;
+      if (ok) {
+        signal(true); L.tekshirildi = true; oyna(it.id);
+        $("#czx").className = "chiz-xabar togri"; $("#czx").innerHTML = ik("circle-check") + " " + t("Ajoyib! Harf toʻgʻri chizildi.");
+        otish(); L.tekshirildi = false;
+      } else {
+        signal(false);
+        $("#czx").className = "chiz-xabar xato";
+        $("#czx").innerHTML = ik("lightbulb") + " " + t(b.qoplash < 0.5 ? "Harfning kulrang shaklini toʻliqroq bosib chizing." : "Chiziq harf shaklidan chiqib ketdi. Kulrang izdan yuring.");
+        if (urinish >= 2) otish(); else { setTimeout(tozala, 700); }
+      }
+    };
+  }
+
+  // Talaffuzni yozib olib, asl ovoz bilan solishtirish
+  var mikYozuv = null, mikUrl = null;
+  function mikHtml() {
+    return '<div class="mik-qator"><button class="mik-tugma" id="mik">' + ik("mic") + '<span>' + t("Oʻzim aytib koʻray") + '</span></button>' +
+      '<button class="mik-tugma oq" id="mik-men" hidden>' + ik("play") + '<span>' + t("Mening ovozim") + '</span></button></div>';
+  }
+  function mikUlash(id) {
+    var b = $("#mik"); if (!b) return;
+    if (!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder)) { b.parentNode.style.display = "none"; return; }
+    mikUrl = null;
+    b.onclick = function () {
+      if (mikYozuv && mikYozuv.state === "recording") { mikYozuv.stop(); return; }
+      navigator.mediaDevices.getUserMedia({ audio: true }).then(function (oqim) {
+        var bolak = [], r = new MediaRecorder(oqim); mikYozuv = r;
+        r.ondataavailable = function (e) { if (e.data.size) bolak.push(e.data); };
+        r.onstop = function () {
+          oqim.getTracks().forEach(function (tr) { tr.stop(); });
+          b.classList.remove("yozmoqda"); b.querySelector("span").textContent = t("Qayta yozish");
+          if (!bolak.length) return;
+          mikUrl = URL.createObjectURL(new Blob(bolak, { type: r.mimeType || "audio/webm" }));
+          var men = $("#mik-men"); if (men) { men.hidden = false; men.onclick = solishtir; }
+          solishtir();
+        };
+        r.start(); b.classList.add("yozmoqda"); b.querySelector("span").textContent = t("Toʻxtatish");
+        setTimeout(function () { if (r.state === "recording") r.stop(); }, 4000);
+      }).catch(function () { xabar("mic-off", t("Mikrofon ruxsati yoʻq"), t("Talaffuzni yozib olish uchun mikrofonga ruxsat bering.")); });
+    };
+    function solishtir() {
+      if (!mikUrl) return;
+      try { if (audio) audio.pause(); audio = new Audio(mikUrl); audio.onended = function () { setTimeout(function () { oyna(id); }, 300); }; audio.play().catch(function () {}); } catch (e) {}
+    }
   }
 
   function variantUlash() {
