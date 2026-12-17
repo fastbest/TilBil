@@ -26,7 +26,13 @@
     } catch (e) {}
     return h;
   }
-  function saqla() { try { localStorage.setItem(KALIT, JSON.stringify(S)); } catch (e) {} }
+  function saqla() {
+    try { localStorage.setItem(KALIT, JSON.stringify(S)); } catch (e) {}
+    try { // eslatma va bosh ekran vidjeti uchun qisqa holat
+      if (window.Android && Android.holat) Android.holat(JSON.stringify({ seriya: (S.oxirgiKun === bugun() || S.oxirgiKun === kecha()) ? S.seriya : 0,
+        oxirgiKun: S.oxirgiKun, xp: (S.xpKun || {})[bugun()] || 0, maqsad: S.maqsad || 20, tatil: !!(S.tatil && S.tatil.oxiri) }));
+    } catch (e) {}
+  }
 
   function bugun(d) {
     d = d || new Date();
@@ -548,6 +554,33 @@
     });
     L = { i: -1, afsona: ui, navbat: tayyorla(m, ids), jami: m.length, bajarildi: 0, xato: 0, javob: null };
     mashqChiz();
+  }
+
+  // ================= Zaxira nusxa (ilovalar orasida koʻchirish) =================
+  function zaxiraOyna() {
+    var kod = "TILBIL1:" + btoa(unescape(encodeURIComponent(JSON.stringify(S))));
+    var p = el('<div class="parda"><div class="varaq"><div class="xabar-ikon">' + ik("refresh-cw") + '</div><h3>' + t("Zaxira nusxa") + '</h3><p>' +
+      t("Taraqqiyotingiz internetsiz, faqat shu telefonda saqlanadi. Yangi telefonga oʻtsangiz, quyidagi kodni saqlab qoʻying (masalan, Telegramdagi «Saqlangan xabarlar»ga yuboring).") + '</p>' +
+      '<button class="tugma" id="zx-ulash">' + ik("arrow-right") + ' ' + t("Kodni ulashish / nusxalash") + '</button>' +
+      '<textarea id="zx-matn" placeholder="' + t("Tiklash uchun kodni shu yerga joylang") + '"></textarea>' +
+      '<button class="tugma kok" id="zx-tikla">' + t("Taraqqiyotni tiklash") + '</button><button class="tugma oq" id="zx-yop">' + t("Yopish") + '</button></div></div>');
+    modalRoot.innerHTML = ""; modalRoot.appendChild(p);
+    $("#zx-yop", p).onclick = function () { yopModal(); };
+    $("#zx-ulash", p).onclick = function () {
+      if (window.Android && Android.ulash) return Android.ulash(kod, "TilBil zaxira nusxa");
+      try { navigator.clipboard.writeText(kod); xabar("check", t("Nusxalandi"), t("Kod nusxalandi. Uni xavfsiz joyga saqlang.")); } catch (e) {}
+    };
+    $("#zx-tikla", p).onclick = function () {
+      var m = ($("#zx-matn", p).value || "").trim();
+      try {
+        if (m.indexOf("TILBIL1:") !== 0) throw 0;
+        var yangi = JSON.parse(decodeURIComponent(escape(atob(m.slice(8)))));
+        if (!yangi || typeof yangi !== "object" || !("xp" in yangi)) throw 0;
+        xabar("triangle-alert", t("Tiklansinmi?"), t("Hozirgi taraqqiyot oʻrniga kod ichidagisi yoziladi: ") + yangi.xp + " XP, " + Object.keys(yangi.tugagan || {}).length + t(" ta dars."),
+          [[t("Ha, tiklash"), "kok", function () { S = yukla(); for (var k in yangi) S[k] = yangi[k]; S.kirgan = true; saqla(); sahifa = "xarita"; chiz(); }], [t("Bekor qilish"), "oq", null]]);
+      } catch (e) { xabar("circle-x", t("Kod notoʻgʻri"), t("Kodni toʻliq va oʻzgartirmasdan joylang.")); }
+    };
+    orqaga = function () { yopModal(); return true; };
   }
 
   // ---------- Ekranlar ----------
@@ -1170,6 +1203,9 @@
       '<div class="sozlama">' + t("Titrash") + almash("ti", S.titroq) + '</div>' +
       '<div class="sozlama"><span>' + t("Yumshoq rejim") + '<small class="sozlama-izoh">' + t("Xato qilganda yurak kamaymaydi") + '</small></span>' + almash("yu", S.yumshoq) + '</div>' +
       '<div class="sozlama">' + t("Kunlik maqsad") + '<button class="havola-kichik" id="maqsad-s">' + S.maqsad + ' XP ' + ik("chevron-right") + '</button></div>' +
+      '<div class="sozlama"><span>' + t("Kunlik eslatma") + '<small class="sozlama-izoh">' + (window.Android && Android.eslatma ? t("Har kuni belgilangan vaqtda") : t("Faqat Android ilovada ishlaydi")) + '</small></span>' +
+        '<div class="eslatma-q"><input type="time" id="es-vaqt" value="' + (S.eslatmaVaqt || "19:00") + '">' + almash("es", S.eslatma) + '</div></div>' +
+      '<div class="sozlama">' + t("Zaxira nusxa") + '<button class="havola-kichik" id="zaxira-s">' + ik("refresh-cw") + ' ' + t("Saqlash / tiklash") + '</button></div>' +
       '<div class="sozlama">' + t("Dam olish rejimi") + '<button class="havola-kichik" id="tatil-s">' + (tatilFaol() ? t("Yoqiq") : t("Oʻchiq")) + ' ' + ik("chevron-right") + '</button></div>' +
       '<div class="sozlama">' + t("Koʻrinish") + '<div class="almash"><button data-q="0" class="' + (S.qora ? "" : "on") + '">' + ik("sun") + ' ' + t("Yorugʻ") +
       '</button><button data-q="1" class="' + (S.qora ? "on" : "") + '">' + ik("moon") + ' ' + t("Qorongʻi") + '</button></div></div>' +
@@ -1191,7 +1227,13 @@
     $$("[data-ef]").forEach(function (b) { b.onclick = function () { S.effekt = b.getAttribute("data-ef") === "1"; saqla(); chiz(); if (S.effekt) effekt("togri"); }; });
     $$("[data-ti]").forEach(function (b) { b.onclick = function () { S.titroq = b.getAttribute("data-ti") === "1"; saqla(); chiz(); titrat(40); }; });
     $$("[data-yu]").forEach(function (b) { b.onclick = function () { S.yumshoq = b.getAttribute("data-yu") === "1"; saqla(); chiz(); }; });
-    $("#maqsad-s").onclick = maqsadOyna; $("#tatil-s").onclick = tatilOyna;
+    $("#maqsad-s").onclick = maqsadOyna; $("#tatil-s").onclick = tatilOyna; $("#zaxira-s").onclick = zaxiraOyna;
+    function eslatmaQoy() {
+      var v = ($("#es-vaqt").value || "19:00").split(":"); S.eslatmaVaqt = $("#es-vaqt").value || "19:00"; saqla();
+      try { if (window.Android && Android.eslatma) Android.eslatma(!!S.eslatma, +v[0], +v[1]); } catch (e) {}
+    }
+    $$("[data-es]").forEach(function (b) { b.onclick = function () { S.eslatma = b.getAttribute("data-es") === "1"; eslatmaQoy(); chiz(); }; });
+    $("#es-vaqt").onchange = eslatmaQoy;
     $("#tozala").onclick = function () {
       xabar("triangle-alert", t("Ishonchingiz komilmi?"), t("Barcha XP, seriya va oʻtilgan darslar oʻchib ketadi."),
         [[t("Ha, oʻchirish"), "qizil", function () { var a = S.alifbo; S = yangiHolat(); S.alifbo = a; S.kirgan = true; saqla(); sahifa = "xarita"; chiz(); }],

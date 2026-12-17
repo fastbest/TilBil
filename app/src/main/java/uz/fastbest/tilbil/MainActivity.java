@@ -1,6 +1,9 @@
 package uz.fastbest.tilbil;
 
 import android.app.Activity;
+import android.content.Intent;
+import android.content.SharedPreferences;
+import org.json.JSONObject;
 import android.graphics.Color;
 import android.os.Build;
 import android.os.Bundle;
@@ -43,6 +46,35 @@ public class MainActivity extends Activity {
 
     /** Ilovadan (JS) tizim panellari rangini oʻzgartirish: yorugʻ / qorongʻi mavzu. */
     private class Koprik {
+        /** Ilova holatini (seriya, bugungi XP) eslatma va vidjet uchun saqlash. */
+        @JavascriptInterface
+        public void holat(String json) {
+            try {
+                JSONObject o = new JSONObject(json);
+                SharedPreferences.Editor e = Eslatma.prefs(MainActivity.this).edit();
+                e.putInt("seriya", o.optInt("seriya", 0)).putString("oxirgiKun", o.optString("oxirgiKun", ""))
+                 .putInt("bugunXp", o.optInt("xp", 0)).putInt("maqsad", o.optInt("maqsad", 20)).putBoolean("tatil", o.optBoolean("tatil", false)).apply();
+                SeriyaWidget.yangila(MainActivity.this);
+            } catch (Exception ignored) {}
+        }
+        /** Kunlik eslatmani yoqish/oʻchirish. */
+        @JavascriptInterface
+        public void eslatma(boolean yoqiq, int soat, int daqiqa) {
+            Eslatma.prefs(MainActivity.this).edit().putBoolean("yoqiq", yoqiq).putInt("soat", soat).putInt("daqiqa", daqiqa).apply();
+            if (yoqiq && Build.VERSION.SDK_INT >= 33 && checkSelfPermission("android.permission.POST_NOTIFICATIONS") != android.content.pm.PackageManager.PERMISSION_GRANTED) {
+                runOnUiThread(() -> requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"}, 7));
+            }
+            Eslatma.rejala(MainActivity.this);
+        }
+        /** Matnni boshqa ilovaga ulashish (zaxira nusxa). */
+        @JavascriptInterface
+        public void ulash(String matn, String sarlavha) {
+            Intent i = new Intent(Intent.ACTION_SEND);
+            i.setType("text/plain");
+            i.putExtra(Intent.EXTRA_TEXT, matn);
+            i.putExtra(Intent.EXTRA_SUBJECT, sarlavha);
+            runOnUiThread(() -> startActivity(Intent.createChooser(i, sarlavha)));
+        }
         @JavascriptInterface
         public void ranglar(final String fon, final boolean qora) {
             runOnUiThread(() -> {
