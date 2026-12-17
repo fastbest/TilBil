@@ -580,3 +580,33 @@ body.qora .yangi-rozet{background:#3A2E0E;border-color:#7A5B12}
 body.qora .tm-karta{background:#1F2A30;border-color:#37464F;box-shadow:0 3px 0 #37464F}
 .gloss .qism{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;margin-top:4px}
 .gloss .qism i{font-style:normal;font-size:11px;background:rgba(255,255,255,.15);border-radius:6px;padding:1px 6px}
+/* ===== Qoʻllanma va afsonaviy ===== */
+.ql-tugma{width:40px;height:40px;border-radius:12px;border:2px solid rgba(255,255,255,.45);background:rgba(0,0,0,.12);color:#fff;display:flex;align-items:center;justify-content:center;flex:none}
+.ql-tugma .ik{width:22px;height:22px}
+.varaq.qollanma{max-height:86vh;overflow:auto;text-align:left}
+.ql-bosh{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.ql-bosh small{font-weight:900;font-size:11px;letter-spacing:.6px;text-transform:uppercase;color:var(--kok)}
+.ql-bosh h3{margin:0}
+.ql-ikon{width:48px;height:48px;border-radius:14px;background:#E3F4FF;color:var(--kok);display:flex;align-items:center;justify-content:center;flex:none}
+.ql-ikon .ik{width:26px;height:26px}
+.ql-qoida{border:2px solid var(--kul);border-radius:16px;padding:12px;margin-bottom:10px}
+.ql-qoida>b{display:flex;align-items:center;gap:8px;font-size:15px}
+.ql-qoida>b i{font-style:normal;width:24px;height:24px;border-radius:50%;background:var(--kok);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center;flex:none}
+.ql-qoida p{margin:6px 0 8px;font-size:14px;line-height:1.5;color:var(--matn)}
+.ql-misol{display:flex;align-items:center;gap:10px;padding:6px 0;border-top:1px dashed var(--kul)}
+.ql-misol .ar{font-size:22px;line-height:1.5}
+.ql-misol small{color:var(--xira);font-size:13px}
+.ql-karnay{width:36px;height:36px;border-radius:10px;background:var(--kok);color:#fff;border:0;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 3px 0 var(--kok-q)}
+.ql-karnay .ik{width:18px;height:18px}
+.ql-bosh-joy{width:36px;flex:none}
+.nega-tugma{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;background:none;border:2px solid currentColor;border-radius:14px;padding:8px;margin:2px 0 10px;font-weight:800;color:inherit;font-family:inherit}
+.nega-tugma .ik{width:18px;height:18px}
+.olti.afsona-tugun .yuz{background-image:linear-gradient(160deg,rgba(255,255,255,.45),rgba(255,255,255,0) 55%)}
+.olti.afsona-tugun.ochiq{animation:sakra 2s ease-in-out infinite}
+.olti.oltin .yuz{background-color:#FFC800}
+.olti.oltin .yon{background:#E0A800}
+.oltin-y{color:#E0A800}
+.tugma.binafsha{background:#9B6BFF;box-shadow:0 4px 0 #7444E0;color:#fff}
+.xabar-ikon.ik-crown{background:#F1EAFF;color:#9B6BFF}
+body.qora .ql-ikon{background:#173A4F;color:#84D8FF}
+body.qora .xabar-ikon.ik-crown{background:#2E2050;color:#C9B0FF}

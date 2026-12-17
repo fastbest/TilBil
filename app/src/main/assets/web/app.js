@@ -507,6 +507,49 @@
     if (s) glossKorsat(s); else $$(".gloss").forEach(function (g) { g.remove(); });
   }, true);
 
+
+  // ================= Qoʻllanma (grammatika), afsonaviy sinov =================
+  var QL = window.TILBIL_QOLLANMA || {};
+  function qollanmaOyna(kalit) {
+    var q = QL[kalit]; if (!q) return;
+    var html = '<div class="parda"><div class="varaq qollanma"><div class="ql-bosh"><span class="ql-ikon">' + ik("book-open-text") + '</span><div><small>' + t("Qoʻllanma") + '</small><h3>' + esc(t(q.sarlavha)) + '</h3></div></div>';
+    q.qoidalar.forEach(function (r, i) {
+      html += '<div class="ql-qoida"><b><i>' + (i + 1) + '</i>' + esc(t(r.nom)) + '</b><p>' + esc(t(r.izoh)) + '</p>' +
+        r.misollar.map(function (m) {
+          return '<div class="ql-misol">' + (m.id ? '<button class="ql-karnay" data-id="' + m.id + '">' + ik("volume-2") + '</button>' : '<span class="ql-bosh-joy"></span>') +
+            '<div><div class="ar">' + m.ar + '</div><small>' + esc(t(m.uz)) + '</small></div></div>';
+        }).join("") + '</div>';
+    });
+    html += '<button class="tugma" id="ql-yop">' + t("Tushunarli") + '</button></div></div>';
+    var p = el(html); modalRoot.innerHTML = ""; modalRoot.appendChild(p);
+    p.onclick = function (e) { if (e.target === p) yopModal(); };
+    $$(".ql-karnay", p).forEach(function (b) { b.onclick = function () { oyna(b.getAttribute("data-id")); }; });
+    $("#ql-yop", p).onclick = function () { yopModal(); };
+    var eski = orqaga; orqaga = function () { yopModal(); orqaga = eski; return true; };
+  }
+  function unitKalit(id) { // item qaysi boʻlimga tegishli
+    for (var k = 0; k < D.units.length; k++) if ([].concat.apply([], D.units[k].darslar).indexOf(id) >= 0) return String(D.units[k].id);
+    return null;
+  }
+  function unitTugadi(ui) { var u = D.units[ui]; return u.darslar.every(function (_, di) { return S.tugagan[u.id + "-" + di]; }); }
+  function afsonaTaklif(ui) {
+    var u = D.units[ui], bor = (S.afsona || {})[u.id];
+    if (!unitTugadi(ui)) return xabar("lock", t("Afsonaviy sinov yopiq"), t("Avval «") + esc(t(u.nom)) + t("» boʻlimining barcha darslarini tugating."));
+    xabar("crown", t("Afsonaviy sinov") + " — " + esc(t(u.nom)),
+      t("15 ta qiyin savol, tanishtiruv va maslahatsiz. 2 ta xato qilsangiz, sinov tugaydi. Yurak sarflanmaydi.") + (bor ? "<br><br>" + ik("crown") + " " + t("Bu boʻlim allaqachon afsonaviy!") : "<br><br>" + t("Mukofot: 40 XP, 30 elmas va oltin boʻlim.")),
+      [[t("Boshlash"), "binafsha", function () { afsonaBoshla(ui); }], [t("Keyinroq"), "oq", null]]);
+  }
+  function afsonaBoshla(ui) {
+    var u = D.units[ui], ids = [].concat.apply([], u.darslar), harf = String(u.id).charAt(0) === "h";
+    var m = aralash(ids.concat(aralash(ids))).slice(0, 15).map(function (id) {
+      var tur = harf ? (Math.random() < 0.5 ? "tingla" : "uz2ar") : ["uz2ar", "tingla", "tartib", "ar2uz"][Math.floor(Math.random() * 4)];
+      if (tur === "tartib" && !kopSozli(ITEM[id])) tur = "uz2ar";
+      return { tur: tur, id: id };
+    });
+    L = { i: -1, afsona: ui, navbat: tayyorla(m, ids), jami: m.length, bajarildi: 0, xato: 0, javob: null };
+    mashqChiz();
+  }
+
   // ---------- Ekranlar ----------
   var sahifa = "xarita";
   var orqaga = null; // Android orqaga tugmasi uchun
@@ -702,20 +745,21 @@
     D.units.forEach(function (u, ui) {
       var q = [];
       u.darslar.forEach(function () { q.push({ tur: "d", i: k++ }); });
+      q.push({ tur: "a", ui: ui });
       (BOLIM_SUHBAT[String(u.id)] || []).forEach(function (id) { var mi = mavzuIdx(id); if (mi >= 0) q.push({ tur: "s", m: mi }); });
-      bolimlar.push({ nom: u.nom, cefr: u.cefr, rang: u.rang, raqam: bolimNomi(ui), qadam: q });
+      bolimlar.push({ nom: u.nom, cefr: u.cefr, rang: u.rang, raqam: bolimNomi(ui), qadam: q, kalit: String(u.id) });
     });
     var ishlatilgan = {}; for (var b in BOLIM_SUHBAT) BOLIM_SUHBAT[b].forEach(function (id) { ishlatilgan[id] = 1; });
     SUHBAT_BOLIM.forEach(function (sb) {
       var q = [];
       SH.mavzular.forEach(function (m, mi) { if (m.cefr === sb[0] && !ishlatilgan[m.id]) q.push({ tur: "s", m: mi }); });
-      if (q.length) bolimlar.push({ nom: sb[1], cefr: sb[0], rang: sb[2], raqam: t("Suhbatlar"), qadam: q });
+      if (q.length) bolimlar.push({ nom: sb[1], cefr: sb[0], rang: sb[2], raqam: t("Suhbatlar"), qadam: q, kalit: sb[0] });
     });
     var tekis = [];
     bolimlar.forEach(function (bo, bi) { bo.qadam.forEach(function (q) { q.b = bi; q.n = tekis.length; tekis.push(q); }); });
     return { bolimlar: bolimlar, tekis: tekis };
   }
-  function qadamBitdi(q) { return q.tur === "d" ? !!S.tugagan[DARSLAR[q.i].kalit] : suhbatBitdi(SH.mavzular[q.m].id); }
+  function qadamBitdi(q) { return q.tur === "a" ? true : q.tur === "d" ? !!S.tugagan[DARSLAR[q.i].kalit] : suhbatBitdi(SH.mavzular[q.m].id); }
   function joriyQadam(Y) { for (var k = 0; k < Y.tekis.length; k++) if (!qadamBitdi(Y.tekis[k])) return k; return Y.tekis.length; }
   // sakrash testidan keyin: yetib kelingan joydan oldingi suhbatlar ham oʻtilgan hisoblanadi
   function suhbatlarniOtkaz(darsI) {
@@ -738,14 +782,21 @@
     yolKochir();
     var Y = yolQur(), jq = joriyQadam(Y), joriy = joriyIndeks(), html = '<div class="ekran">' + yuqoriPanel() +
       '<div class="modul" id="modul"><div class="m-matn"><small id="m-raqam"></small><b id="m-nom"></b>' +
-      '<div class="m-bar"><div id="m-tola"></div></div></div><div class="m-foiz" id="m-foiz"></div></div><div class="xarita">';
+      '<div class="m-bar"><div id="m-tola"></div></div></div><div class="m-foiz" id="m-foiz"></div><button class="ql-tugma" id="ql-b" aria-label="Qoʻllanma">' + ik("book-open-text") + '</button></div><div class="xarita">';
     Y.bolimlar.forEach(function (bo, bi) {
       html += '<div class="ajrat" data-u="' + bi + '"><span>' + bo.raqam + " · " + esc(t(bo.nom)) + " " + cefrBelgi(bo.cefr) + '</span></div><div class="uya">';
       bo.qadam.forEach(function (q) {
         var n = q.n, holat = qadamBitdi(q) ? "tugagan" : n === jq ? "joriy" : "yopiq";
         var x = ARI[n % ARI.length], chap = x > 0 || (x === 0 && n % 8 === 0), ichi, yorliq, rang = bo.rang, kls = "";
-        if (q.tur === "d") {
+        if (q.tur === "a") {
+          var ua = D.units[q.ui], afs = (S.afsona || {})[ua.id], och = unitTugadi(q.ui);
+          holat = afs ? "tugagan" : och ? "ochiq" : "yopiq"; kls = " afsona-tugun" + (afs ? " oltin" : ""); rang = afs ? "#FFC800" : "#9B6BFF";
+          ichi = holat === "yopiq" ? ik("lock") : ik("crown");
+          yorliq = '<small>' + ik("crown") + ' ' + t("Afsonaviy") + '</small><b>' + t("Boʻlim sinovi") + '</b>' +
+            (afs ? '<div class="xp-y oltin-y">' + ik("crown") + ' ' + t("Afsonaviy!") + '</div>' : och ? '<div class="xp-y">' + ik("zap") + ' +40 XP</div>' : '<div class="qulf">' + ik("lock") + ' ' + t("Qulflangan") + '</div>');
+        } else if (q.tur === "d") {
           var d = DARSLAR[q.i], u = D.units[d.u], harf = String(u.id).charAt(0) === "h";
+          if ((S.afsona || {})[u.id]) { kls = " oltin"; rang = "#FFC800"; }
           ichi = holat === "tugagan" ? ik("check") : holat === "joriy" ? ik("play") : ik("lock");
           if (harf && holat !== "yopiq") ichi = '<span class="ar">' + ITEM[u.darslar[d.d][0]].ar + '</span>';
           yorliq = '<small>' + (q.i + 1) + "-" + t("dars") + '</small><b' + (harf ? ' class="ar"' : "") + '>' +
@@ -776,6 +827,8 @@
       if (q.tur === "d") b.setAttribute("data-i", q.i);
       b.onclick = function () {
         var holat = b.classList.contains("yopiq") ? "yopiq" : b.classList.contains("joriy") ? "joriy" : "tugagan";
+        if (q.tur === "a") return afsonaTaklif(q.ui);
+        if (q.tur === "a") return afsonaTaklif(q.ui);
         if (q.tur === "s") {
           if (holat !== "yopiq") return mavzuEkran(q.m, "xarita");
           return xabar("lock", t("Bu suhbat hali yopiq"), t("Avval oldingi dars va suhbatlarni tugating."),
@@ -789,12 +842,14 @@
         darsVaraq(q.i, false);
       };
     });
-    var ajratlar = $$(".ajrat"), oxirgiU = -1;
+    var ajratlar = $$(".ajrat"), oxirgiU = -1, modulKalit = null;
+    $("#ql-b").onclick = function () { if (modulKalit) qollanmaOyna(modulKalit); };
     function modulYangila() {
       var chegara = ($("#modul").getBoundingClientRect().bottom || 120) + 30, bi = 0;
       ajratlar.forEach(function (a) { if (a.getBoundingClientRect().top < chegara) bi = +a.getAttribute("data-u"); });
       if (bi === oxirgiU) return; oxirgiU = bi;
-      var bo = Y.bolimlar[bi], bitdi = bo.qadam.filter(qadamBitdi).length, foiz = Math.round(100 * bitdi / bo.qadam.length);
+      var bo = Y.bolimlar[bi], asosiy = bo.qadam.filter(function (q) { return q.tur !== "a"; }), bitdi = asosiy.filter(qadamBitdi).length, foiz = Math.round(100 * bitdi / asosiy.length);
+      modulKalit = bo.kalit; $("#ql-b").style.display = QL[bo.kalit] ? "" : "none";
       $("#modul").style.setProperty("--r", bo.rang); $("#modul").style.setProperty("--rq", qoraytir(bo.rang));
       $("#m-raqam").innerHTML = bo.raqam + " " + cefrBelgi(bo.cefr);
       $("#m-nom").textContent = t(bo.nom);
@@ -814,10 +869,12 @@
     var d = DARSLAR[i], u = D.units[d.u];
     var p = el('<div class="parda"><div class="varaq"><h3>' + t(u.nom) + " — " + (d.d + 1) + "-" + t("dars") + '</h3><p>' +
       (takror ? t("Bu darsni tugatgansiz. Takrorlab, yana XP toʻplang!") : t("Yangi soʻzlar: ") + u.darslar[d.d].length) +
-      '</p><button class="tugma" id="bosh">' + (takror ? t("Takrorlash") : t("Boshlash")) + ' (+10 XP)</button></div></div>');
+      '</p><button class="tugma" id="bosh">' + (takror ? t("Takrorlash") : t("Boshlash")) + ' (+10 XP)</button>' +
+      (QL[String(u.id)] ? '<button class="tugma oq" id="ql-d">' + ik("book-open-text") + ' ' + t("Qoʻllanmani oʻqish") + '</button>' : "") + '</div></div>');
     modalRoot.appendChild(p);
     p.onclick = function (e) { if (e.target === p) yopModal(); };
     $("#bosh", p).onclick = function () { yopModal(); darsniBoshla(i, false); };
+    if ($("#ql-d", p)) $("#ql-d", p).onclick = function () { qollanmaOyna(String(u.id)); };
     orqaga = function () { yopModal(); return true; };
   }
   function sakrashTaklif(i, joriy) {
@@ -1253,7 +1310,7 @@
     var foiz = Math.round(100 * L.bajarildi / (L.bajarildi + L.navbat.length));
     var html = '<div class="dars"><div class="dars-yuqori"><button class="yop" id="yop">' + ik("x") + '</button>' +
       '<div class="chiziq"><i style="width:' + foiz + '%"></i></div>' +
-      '<div class="stat yurak">' + (L.takror ? ik("repeat") : L.sakrash ? ik("circle-x") + " " + L.xato + "/3" : ik("heart") + " " + S.yurak) + '</div></div><div class="mashq" id="mashq"></div>' +
+      '<div class="stat yurak">' + (L.takror ? ik("repeat") : L.afsona != null ? ik("crown") + " " + L.xato + "/2" : L.sakrash ? ik("circle-x") + " " + L.xato + "/3" : ik("heart") + " " + S.yurak) + '</div></div><div class="mashq" id="mashq"></div>' +
       '<div class="dars-past" id="past"><button class="tugma" id="tekshir" disabled>' + t("Tekshirish") + '</button></div></div>';
     app.innerHTML = html;
     $("#yop").onclick = darsdanChiq;
@@ -1386,29 +1443,37 @@
         '<button class="tugma" id="davom">' + t("Davom etish") + '</button>';
     } else {
       L.xato++; L.kombo = 0;
-      if (L.sakrash) { var yx = $(".dars-yuqori .yurak"); if (yx) yx.innerHTML = ik("circle-x") + " " + L.xato + "/3"; }
+      if (L.afsona != null) { var ya = $(".dars-yuqori .yurak"); if (ya) ya.innerHTML = ik("crown") + " " + L.xato + "/2"; }
+      else if (L.sakrash) { var yx = $(".dars-yuqori .yurak"); if (yx) yx.innerHTML = ik("circle-x") + " " + L.xato + "/3"; }
       else if (!L.takror && !S.yumshoq) { S.yurak = Math.max(0, S.yurak - 1); if (S.yurak === MAX_YURAK - 1) S.yurakVaqt = Date.now(); saqla(); var y = $(".dars-yuqori .yurak"); if (y) y.innerHTML = ik("heart") + " " + S.yurak; }
       var tj = '<span class="ar">' + it.ar + '</span> — ' + esc(t(it.uz));
       past.className = "dars-past xato";
       past.innerHTML = '<div class="natija-sarlavha">' + ik("circle-x") + ' ' + t("Notoʻgʻri") + '</div>' +
         '<div class="natija-matn">' + t("Toʻgʻri javob:") + ' ' + tj + '</div>' +
         (it.izoh ? '<div class="natija-izoh">' + ik("lightbulb") + ' ' + esc(t(it.izoh)) + '</div>' : "") +
+        (QL[unitKalit(it.id)] ? '<button class="nega-tugma" id="nega">' + ik("book-open-text") + ' ' + t("Nega? Qoidani koʻrish") + '</button>' : "") +
         '<button class="tugma" id="davom">' + t("Tushunarli") + '</button>';
       var qayta = {}; for (var k in m) qayta[k] = m[k];
       if (qayta.var) qayta.var = aralash(qayta.var);
       if (qayta.sozlar) qayta.sozlar = aralash(qayta.sozlar);
-      if (!L.sakrash) L.navbat.push(qayta);
+      if (!L.sakrash && L.afsona == null) L.navbat.push(qayta);
     }
+    if ($("#nega")) $("#nega").onclick = function () { qollanmaOyna(unitKalit(it.id)); };
     $("#davom").onclick = function () {
       L.navbat.shift();
       if (togri) L.bajarildi++;
       L.tekshirildi = false;
+      if (L.afsona != null && L.xato >= 2) {
+        L = null;
+        return xabar("crown", t("Sinov tugadi"), t("2 ta xato qildingiz. Darslarni takrorlab, yana urinib koʻring — siz albatta uddalaysiz!"),
+          [[t("Bosh sahifa"), "", function () { chiz(); }]]);
+      }
       if (L.sakrash && L.xato >= 3) {
         L = null;
         return xabar("octagon-x", t("Test tugadi"), t("3 ta xato qildingiz. Darslarni ketma-ket oʻting yoki keyinroq yana urinib koʻring."),
           [[t("Bosh sahifa"), "", function () { chiz(); }]]);
       }
-      if (!L.takror && !L.sakrash && !S.yumshoq && S.yurak <= 0) {
+      if (!L.takror && !L.sakrash && L.afsona == null && !S.yumshoq && S.yurak <= 0) {
         L = null;
         return xabar("heart-crack", t("Yuraklar tugadi"), t("Dars tugatilmadi. Yuraklar vaqt oʻtishi bilan tiklanadi yoki takrorlash orqali olinadi."),
           [[t("Bosh sahifa"), "", function () { chiz(); }]]);
@@ -1423,19 +1488,22 @@
   }
 
   function darsTugadi() {
-    var xp = L.sakrash ? 20 : L.takror ? 5 : 10 + (L.xato === 0 ? 5 : 0);
+    var xp = L.afsona != null ? 40 : L.sakrash ? 20 : L.takror ? 5 : 10 + (L.xato === 0 ? 5 : 0);
     var qoshildi = 0;
     var aniqlik = Math.round(100 * L.jami / (L.jami + L.xato));
     var yangiKunSeriya = seriyaUzayt();
     var mqBajarildi = xpQosh(xp); S.darsSoni++;
     hisob("dars", 1); if (L.takror) hisob("takror", 1); if (aniqlik >= 90) hisob("aniq", 1);
-    if (L.xato === 0 && !L.sakrash) { hisob("hatosiz", 1); S.hatosizJami = (S.hatosizJami || 0) + 1; }
+    if (L.xato === 0 && !L.sakrash && L.afsona == null) { hisob("hatosiz", 1); S.hatosizJami = (S.hatosizJami || 0) + 1; }
     var elmasOldi = (L.xato === 0 ? 10 : 5) + (mqBajarildi ? 10 : 0); S.elmas = (S.elmas || 0) + elmasOldi;
     if (L.takror) {
       if (L.rejim === "xato" && L.tuzatildi) S.xatolar = (S.xatolar || []).filter(function (id) { return !L.tuzatildi[id]; });
       S.yurak = Math.min(MAX_YURAK, S.yurak + 1);
       var dt = DARSLAR[L.i]; S.yulduz = S.yulduz || {};
       if (dt) S.yulduz[dt.kalit] = Math.max(S.yulduz[dt.kalit] || 0, L.xato === 0 ? 3 : L.xato <= 2 ? 2 : 1);
+    }
+    else if (L.afsona != null) {
+      S.afsona = S.afsona || {}; S.afsona[D.units[L.afsona].id] = bugun(); elmasOldi += 30; S.elmas += 30;
     }
     else if (L.sakrash) {
       suhbatlarniOtkaz(L.i);
@@ -1456,7 +1524,7 @@
     var yangiSeriya = !!yangiKunSeriya, bosqich = SERIYA_BOSQICH.indexOf(yangiKunSeriya) >= 0;
     effekt(mqBajarildi ? "maqsad" : "yakun"); titrat([30, 60, 30]);
     app.innerHTML = '<div class="dars"><div class="yakun"><div class="katta-ikon">' + ik(L.xato === 0 ? "trophy" : "party-popper") + '</div>' +
-      '<h1>' + t(L.sakrash ? "Test topshirildi!" : L.takror ? "Takrorlash tugadi!" : "Dars tugadi!") + '</h1>' +
+      '<h1>' + t(L.afsona != null ? "Afsonaviy daraja!" : L.sakrash ? "Test topshirildi!" : L.takror ? "Takrorlash tugadi!" : "Dars tugadi!") + '</h1>' +
       (L.sakrash ? '<p>' + t("Lugʻatga qoʻshildi: ") + qoshildi + t(" ta soʻz va ibora") + '</p>' : "") +
       (L.takror ? '<p>' + t("+1 yurak oldingiz") + '</p>' : "") +
       '<div class="kartochkalar">' +
