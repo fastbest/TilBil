@@ -1,0 +1,21 @@
+name: Sindarov ovoz namunasi
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Namunalar
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY2 || secrets.ELEVENLABS_API_KEY }}
+        run: python3 tools/sindarov_namuna.py
+      - name: Yayinla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete sindarov-namuna --yes --cleanup-tag || true
+          sleep 3
+          gh release create sindarov-namuna sindarov_namuna/* --title "Sindarov namunalari" --notes "Namunalar" --prerelease
