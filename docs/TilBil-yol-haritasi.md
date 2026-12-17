@@ -228,16 +228,16 @@ Eleştirmenlere göre Duolingo eğlenceli ama dilbilgisi açıklaması zayıf. B
 
 ## 8. Uygulama sırası (öneri)
 
-| Aşama | İşler | Tahmini süre |
+| Aşama | İşler | Durum |
 |---|---|---|
-| **A** | Günlük hedef + halka · seri 1 dersle uzar · ses efektleri ve titreşim · yavaş dinleme · ayarlar (ses, titreşim, yumuşak mod) | 1 oturum |
-| **B** | Elmas · günlük görevler ve sandık · seri koruyucu · tatil modu · seri onarma · rozetler · seri kutlamaları | 1 oturum |
-| **C** | Aralıklı tekrar · Hatalarım · Kelimelerim (güç çubuğu) · kelimeye dokununca çeviri | 1 oturum |
-| **D** | Bölüm başı dilbilgisi notları · "Nega?" açıklaması · bölüm sonu testi · Afsonaviy seviye | 1–2 oturum (içerik yazımı) |
-| **E** | Günlük hatırlatma bildirimi (Android) · ana ekran widget'ı · ilerleme yedekleme | 1 oturum |
-| **F** | Harf iz sürme · harf biçimleri · Arapça yazma ve dikte · ses kaydet-karşılaştır | 1–2 oturum |
-| **G** | TilBil Radio · rol oynama · okuma soruları · harekesiz mod · istatistik ve paylaşma kartı | 1–2 oturum |
-| **H** | Sosyal özellikler (sunucu) · Play Store yayını · yeni kurslar | Daha sonra |
+| **A** | Günlük hedef + halka · seri 1 dersle uzar · ses efektleri ve titreşim · yavaş dinleme · ayarlar (ses, titreşim, yumuşak mod) | ✅ Yapıldı (v0.8) |
+| **B** | Elmas · günlük görevler ve sandık · seri koruyucu · tatil modu · seri onarma · rozetler · seri kutlamaları | ✅ Yapıldı (v0.9) |
+| **C** | Aralıklı tekrar · Hatalarım · Kelimelerim (güç çubuğu) · kelimeye dokununca çeviri | ✅ Yapıldı (v0.9) |
+| **D** | Bölüm başı dilbilgisi notları · "Nega?" açıklaması · bölüm sonu testi · Afsonaviy seviye | ✅ Yapıldı (v0.9) |
+| **E** | Günlük hatırlatma bildirimi (Android) · ana ekran widget'ı · ilerleme yedekleme | ✅ Yapıldı (v0.9) |
+| **F** | Harf iz sürme · harf biçimleri · Arapça yazma ve dikte · ses kaydet-karşılaştır | ✅ Yapıldı (v0.9) |
+| **G** | TilBil Radio · rol oynama · okuma soruları · harekesiz mod · istatistik ve paylaşma kartı | ✅ Yapıldı (v0.9) |
+| **H** | Sosyal özellikler (sunucu) · Play Store yayını · yeni kurslar | Bekliyor — senin kararın gerekiyor |
 
 ---
 
