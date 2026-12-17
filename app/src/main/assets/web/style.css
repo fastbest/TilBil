@@ -449,3 +449,34 @@ body.qora .tanlov .bayroq,body.qora .statlar span,body.qora .xabar-ikon,body.qor
 body.qora .mavzu-karta .ikon{background:#3A2E0E;color:#FFC84A}
 body.qora .menyu button span{color:#6F8691}
 body.qora .menyu button.faol span{color:#84D8FF}
+/* ===== Kunlik maqsad, sekin tinglash, sozlamalar ===== */
+.maqsad-tugma{background:none;border:0;padding:0;display:flex;align-items:center;gap:6px;color:var(--kok);font-weight:800;font-size:16px;font-family:inherit}
+.maqsad-tugma small{font-size:11px;color:var(--xira);font-weight:700}
+.halqa{width:28px;height:28px;transform:rotate(-90deg)}
+.halqa circle{fill:none;stroke-width:4.5}
+.halqa .iz{stroke:var(--kul)}
+.halqa .tola{stroke:var(--kok);stroke-linecap:round;transition:stroke-dasharray .4s}
+.maqsad-katta{position:relative;width:110px;height:110px;margin:0 auto 6px}
+.maqsad-katta .halqa{width:110px;height:110px}
+.maqsad-katta .halqa circle{stroke-width:3.2}
+.maqsad-katta b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--kok)}
+.maqsad-tanlov small{display:block;font-weight:600;color:var(--xira);font-size:13px;margin-top:2px}
+.maqsad-tanlov>span:last-child{display:flex;flex-direction:column}
+.varaq .maqsad-tanlov{margin-bottom:8px;padding:10px 12px}
+.maqsad-banner{margin:14px auto 0;max-width:320px;background:#E8F7FF;border:2px solid #84D8FF;color:#1480B8;border-radius:14px;padding:10px 14px;font-weight:800;display:flex;align-items:center;justify-content:center;gap:8px}
+.maqsad-banner .ik{width:22px;height:22px}
+.hafta{display:flex;justify-content:space-between;gap:6px;margin:14px 0 12px}
+.hafta .kun{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px}
+.hafta .ustun{height:70px;width:100%;max-width:26px;background:var(--kul);border-radius:8px;display:flex;align-items:flex-end;overflow:hidden}
+.hafta .ustun i{display:block;width:100%;background:#84D8FF;border-radius:8px}
+.hafta .ustun i.toldi{background:var(--kok)}
+.hafta small{font-size:11px;color:var(--xira);font-weight:700}
+.hafta .bugun small{color:var(--kok)}
+.sekin-tugma{display:inline-flex;align-items:center;gap:4px;margin-left:8px;padding:6px 10px;border-radius:12px;border:2px solid var(--kul);background:#fff;color:var(--kok);font-weight:800;font-size:13px;font-family:inherit;vertical-align:middle}
+.sekin-tugma .ik{width:16px;height:16px}
+.karnay.katta + .sekin-tugma{display:flex;margin:-8px auto 14px;width:max-content}
+.tarjima-tugma.on{background:var(--kok);color:#fff;border-color:var(--kok)}
+.sozlama-izoh{display:block;font-size:12px;color:var(--xira);font-weight:600}
+.havola-kichik{background:none;border:0;color:var(--kok);font-weight:800;font-size:15px;display:flex;align-items:center;gap:2px;font-family:inherit}
+body.qora .sekin-tugma{background:#1F2A30;border-color:#37464F;color:#84D8FF}
+body.qora .maqsad-banner{background:#173A4F;border-color:#1E6B94;color:#84D8FF}
