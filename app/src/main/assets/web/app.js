@@ -607,6 +607,7 @@
     else if (S.yoqotilgan && !S.yoqotilganKorildi && kunFarq(bugun(), S.yoqotilgan.muddat) >= 0) { S.yoqotilganKorildi = true; saqla();
       setTimeout(function () { xabar("heart-crack", t("Seriya uzildi"), S.yoqotilgan.seriya + t(" kunlik seriyangiz uzildi. 2 kun ichida 100 elmasga qaytarib olishingiz mumkin."),
         [[t("Doʻkonga oʻtish"), "kok", dokonOyna], [t("Keyinroq"), "oq", null]]); }, 300); }
+    if (window.Android && !S.eslatmaSorildi && !S.eslatma && sahifa === "xarita" && Object.keys(S.tugagan).length >= 1) return eslatmaEkran(function () { chiz(); });
     if (sahifa === "lugat") return lugatEkran();
     if (sahifa === "suhbat") return suhbatEkran();
     if (sahifa === "vazifa") return vazifaEkran();
@@ -678,6 +679,7 @@
         '<button class="tanlov' + (S.alifbo === "kirill" ? " tanlangan" : "") + '" data-a="kirill"><span class="bayroq">Аа</span>Кирилл (Ўзбекча)</button>' +
         '</div><div class="pastki"><button class="tugma" id="keyingi">' + tugmaMatn + '</button></div></div>';
     }
+    if (q === 6) return eslatmaEkran(function () { darajaQoy(S.boshDaraja); }, function () { kirishEkran(5); });
     app.innerHTML = html;
     $$(".tanlov[data-a]").forEach(function (b) {
       b.onclick = function () { S.alifbo = b.getAttribute("data-a"); saqla(); kirishEkran(3); };
@@ -695,8 +697,38 @@
       if (q < 4) return kirishEkran(q + 1);
       if (S.boshDaraja == null) return xabar("mouse-pointer-click", t("Bittasini tanlang"), t("Darajangizni tanlang, shunga qarab darslarni moslaymiz."));
       if (q === 4) return kirishEkran(5);
+      if (q === 5) return kirishEkran(6);
       darajaQoy(S.boshDaraja);
     };
+  }
+  // ===== Eslatma soʻrash ekrani (telefon koʻrinishida bildirishnoma namunasi) =====
+  var ESLATMA_MATN = [["Dars vaqti!", "Bugun 5 daqiqa ajrating, bir nechta yangi soʻz oʻrganamiz."],
+    ["Doska tayyor!", "Sindarov sizni kutyapti. Qani, bir partiya — bitta dars!"],
+    ["Seriyangizni saqlang!", "Bugungi darsni hali qilmadingiz. Atigi 5 daqiqa kifoya."]];
+  function eslatmaEkran(davomi, ortga) {
+    var v = (S.eslatmaVaqt || "19:00").split(":"), daq = (+v[0]) * 60 + (+v[1] || 0);
+    var nm = ESLATMA_MATN[Math.floor(Math.random() * ESLATMA_MATN.length)];
+    function vaqt() { return ("0" + Math.floor(daq / 60)).slice(-2) + ":" + ("0" + daq % 60).slice(-2); }
+    app.innerHTML = '<div class="ekran eslatma-ekran"><div class="es-bosh">' + (ortga ? '<button class="yop" id="es-ortga">' + ik("chevron-left") + '</button>' : '<span></span>') +
+      '<div class="es-chiziq"><i></i></div></div>' +
+      '<h1>' + t("Darsni eslatib turaylikmi?") + '</h1><p class="es-izoh">' + t("Soatni tanlang, aynan shu paytda eslatamiz.") + '</p>' +
+      '<div class="es-telefon"><div class="es-kamera"></div><div class="es-soat" id="es-s1">' + vaqt() + '</div>' +
+        '<div class="es-bildirish"><div class="es-ikon">' + qahramonSvg("sindarov", false, true) + '</div><div class="es-bm"><div class="es-bq"><b>TilBil</b><small>' + t("hozir") + '</small></div>' +
+        '<strong>' + esc(t(nm[0])) + '</strong><span>' + esc(t(nm[1])) + '</span></div></div></div>' +
+      '<div class="es-past"><div class="es-tanlov"><button class="es-pm" id="es-minus">' + ik("minus") + '</button><b id="es-s2">' + vaqt() + '</b><button class="es-pm" id="es-plus">' + ik("plus") + '</button></div>' +
+      '<button class="tugma" id="es-ha"></button><button class="havola-kichik es-keyin" id="es-keyin">' + t("Keyinroq") + '</button></div></div>';
+    function yangila() { $("#es-s1").textContent = $("#es-s2").textContent = vaqt(); $("#es-ha").textContent = vaqt() + " " + t("da eslating").toUpperCase(); }
+    yangila();
+    $("#es-minus").onclick = function () { daq = (daq - 30 + 1440) % 1440; yangila(); };
+    $("#es-plus").onclick = function () { daq = (daq + 30) % 1440; yangila(); };
+    $("#es-ha").onclick = function () {
+      S.eslatma = true; S.eslatmaVaqt = vaqt(); S.eslatmaSorildi = true; saqla();
+      try { if (window.Android && Android.eslatma) Android.eslatma(true, Math.floor(daq / 60), daq % 60); } catch (e) {}
+      davomi();
+    };
+    $("#es-keyin").onclick = function () { S.eslatmaSorildi = true; saqla(); davomi(); };
+    if (ortga) $("#es-ortga").onclick = ortga;
+    orqaga = ortga ? function () { ortga(); return true; } : function () { S.eslatmaSorildi = true; saqla(); davomi(); return true; };
   }
   var MAQSADLAR = [[10, "Yengil", "5 daqiqa"], [20, "Oddiy", "10 daqiqa"], [30, "Jiddiy", "15 daqiqa"], [50, "Kuchli", "20+ daqiqa"]];
   function maqsadTanlovlar() {
