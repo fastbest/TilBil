@@ -559,3 +559,24 @@ body.qora .menyu .nuqta{border-color:#131F24}
 .yangi-rozet small{width:100%;text-align:center;font-weight:800;color:#B88600}
 .yangi-rozet small .ik{width:14px;height:14px}
 body.qora .yangi-rozet{background:#3A2E0E;border-color:#7A5B12}
+/* ===== Takrorlash markazi, soʻz kuchi, glossariy ===== */
+.takror-markaz{display:flex;gap:10px;margin-bottom:16px}
+.tm-karta{flex:1;border:2px solid var(--kul);border-radius:16px;background:#fff;padding:12px;text-align:left;display:flex;flex-direction:column;gap:4px;box-shadow:0 3px 0 var(--kul);font-family:inherit}
+.tm-karta b{font-size:24px;color:var(--kok)}
+.tm-karta.xato b{color:var(--qizil)}
+.tm-karta small{font-size:12px;color:var(--xira);font-weight:700}
+.tm-ikon{width:36px;height:36px;border-radius:10px;background:#E3F4FF;color:var(--kok);display:flex;align-items:center;justify-content:center}
+.tm-karta.xato .tm-ikon{background:#FFE6E6;color:var(--qizil)}
+.tm-ikon .ik{width:20px;height:20px}
+.kuch{display:inline-flex;gap:2px;vertical-align:middle;margin-left:6px}
+.kuch i{width:8px;height:8px;border-radius:2px;background:var(--kul)}
+.kuch i.on{background:#FFC800}
+.soz{border-radius:6px;transition:background .15s}
+.soz:active{background:rgba(28,176,246,.18)}
+.gloss{position:absolute;z-index:50;background:#2B3A42;color:#fff;border-radius:12px;padding:8px 12px;box-shadow:0 6px 20px rgba(0,0,0,.25);display:flex;flex-direction:column;align-items:center;max-width:240px;pointer-events:none}
+.gloss b.ar{font-size:22px;line-height:1.4}
+.gloss span{font-weight:800;font-size:14px}
+.gloss small{opacity:.7;font-size:12px}
+body.qora .tm-karta{background:#1F2A30;border-color:#37464F;box-shadow:0 3px 0 #37464F}
+.gloss .qism{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;margin-top:4px}
+.gloss .qism i{font-style:normal;font-size:11px;background:rgba(255,255,255,.15);border-radius:6px;padding:1px 6px}
