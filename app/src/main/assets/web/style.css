@@ -804,7 +804,7 @@ body.qora .yakun-gap{color:#bbb}
 .yakun-qahramon{width:150px;height:150px}
 body.qora .yakun-kubok{background:#3A3420;box-shadow:0 6px 0 #2A2616}
 /* gorizontal siljishni toʻliq oʻchirish */
-html,body{overflow-x:hidden;max-width:100%;overscroll-behavior-x:none;touch-action:pan-y}
+html,body{overflow-x:clip;max-width:100%}
 .ekran,.xarita,.uya{max-width:100vw;overflow-x:clip}
 .hq-yorliq{width:min(130px,calc(50vw - 60px))}
 .tugun.sandiq-tugun,.tugun.sandiq-tugun.yopiq,.tugun.sandiq-tugun.joriy,.tugun.sandiq-tugun.tugagan,body.qora .tugun.sandiq-tugun{background:transparent!important;border:0!important;box-shadow:none!important;outline:0}
