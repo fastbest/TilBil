@@ -18,8 +18,8 @@ def takrorli(ses):
     return len(q) >= 2 and len(set(q)) == 1
 
 
-def bolaklar(mp3):
-    out = subprocess.run(["ffmpeg", "-hide_banner", "-i", mp3, "-af", "silencedetect=noise=-35dB:d=0.1", "-f", "null", "-"],
+def bolaklar(mp3, shovqin="-35dB", davom=0.1):
+    out = subprocess.run(["ffmpeg", "-hide_banner", "-i", mp3, "-af", "silencedetect=noise=%s:d=%s" % (shovqin, davom), "-f", "null", "-"],
                          capture_output=True, text=True).stderr
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp3],
                                capture_output=True, text=True).stdout.strip())
@@ -38,6 +38,19 @@ def bolaklar(mp3):
 def kes(mp3):
     b, dur = bolaklar(mp3)
     b = [x for x in b if x[1] - x[0] >= 0.12]
+    if len(b) < 2:  # takrorlar orasida qisqa pauza — sezgirroq izlaymiz
+        b, dur = bolaklar(mp3, "-28dB", 0.05)
+        b = [x for x in b if x[1] - x[0] >= 0.12]
+    if len(b) == 1 and b[0][1] - b[0][0] > 0.9:
+        # pauzasiz uch takror (bu-bu-bu): ovoz kuchining eng past nuqtasidan boʻlamiz
+        a, z = b[0]
+        pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", mp3, "-f", "s16le", "-ac", "1", "-ar", "8000", "-"], capture_output=True).stdout
+        import array
+        x = array.array("h", pcm); fr = 80  # 10 ms
+        rms = [(sum(v * v for v in x[i:i + fr]) / fr) ** 0.5 for i in range(0, len(x) - fr, fr)]
+        t2 = a + (z - a) * 2 / 3; lo, hi = int((t2 - (z - a) * 0.15) * 100), int((t2 + (z - a) * 0.15) * 100)
+        k = min(range(lo, min(hi, len(rms))), key=lambda i: rms[i])
+        b = [(a, k / 100.0), (k / 100.0, z)]
     if len(b) < 2:
         return False  # allaqachon bitta (yoki aniqlab boʻlmadi)
     s, e = b[-1]  # oxirgi takror — tabiiy, tugallangan ohang
