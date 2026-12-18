@@ -42,11 +42,14 @@ yur(Q)
 # app.js: qoʻshtirnoqdagi oʻzbekcha matnlar
 src = open(os.path.join(W, "app.js"), encoding="utf-8").read()
 for s in re.findall(r'"((?:[^"\\\n]|\\.)*)"', src):
-    if len(s) < 2 or re.search(r"[<>{}=#;]|\\u|^[a-z0-9_\-:.\/ ]+$|\.mp3|px|rgba?\(", s): continue
+    if len(s) < 2 or re.search(r"[<>=#;]|\\u|^[a-z0-9_\-:.\/]+$|\.mp3|px|rgba?\(|\{(?!n\})", s): continue
     if not re.search(r"[A-ZʻʼÀ-ÿ]|\s", s): continue
     if "' +" in s or "+ '" in s or s.startswith(".") or s.startswith("'") or s.endswith("'"): continue
     if not re.search(r"[a-zʻʼ]{2}", s): continue
     qosh(s.replace('\\"', '"'), "ui")
+# t("...") ichidagi barcha matnlar (kichik harfli bitta soʻz ham)
+for s in re.findall(r'\bt\("((?:[^"\\\n]|\\.)*)"\)', src):
+    if re.search(r"[a-zA-Zʻʼ]", s): qosh(s.replace('\\"', '"'), "ui")
 L = list(K.values())
 json.dump(L, open(os.path.join(os.path.dirname(__file__), "kalitlar.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 from collections import Counter

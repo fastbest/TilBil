@@ -12905,6 +12905,11 @@
 "ar": ""
 },
 {
+"k": "use strict",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "oʻ",
 "tur": "ui",
 "ar": ""
@@ -12940,7 +12945,72 @@
 "ar": ""
 },
 {
+"k": "{n} XP toʻplang",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "{n} ta dars tugating",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "1 ta suhbat mashqini bajaring",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "{n} marta 5 ta ketma-ket toʻgʻri javob bering",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "1 ta takrorlash darsini bajaring",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "{n} ta darsni 90% dan yuqori aniqlik bilan tugating",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "1 ta darsni xatosiz tugating",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Sandiq ochildi!",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "{n} kunlik seriya",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "{n} ta soʻz va ibora",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "{n} ta dars",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "{n} ta suhbat",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "{n} ta xatosiz dars",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "{n} ta afsonaviy boʻlim",
 "tur": "ui",
 "ar": ""
 },
@@ -12995,6 +13065,21 @@
 "ar": ""
 },
 {
+"k": "kerak emas",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "disabled",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "tugma oq",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Yopish",
 "tur": "ui",
 "ar": ""
@@ -13010,7 +13095,17 @@
 "ar": ""
 },
 {
+"k": "gacha seriyangiz muzlatilgan.",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Safar yoki band kunlarda seriyangizni muzlatib qoʻying. Bu kunlarda dars qilmasangiz ham seriya yoʻqolmaydi.",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "tugma qizil",
 "tur": "ui",
 "ar": ""
 },
@@ -13026,6 +13121,11 @@
 },
 {
 "k": "Har kuni yangi 3 ta vazifa. Bajaring va sandiqni oching!",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "vz-sandiq ochilgan",
 "tur": "ui",
 "ar": ""
 },
@@ -13050,7 +13150,17 @@
 "ar": ""
 },
 {
+"k": "hk-ikon muz",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Muzlatgich",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "hk-ikon tatil",
 "tur": "ui",
 "ar": ""
 },
@@ -13070,7 +13180,17 @@
 "ar": ""
 },
 {
+"k": "hk-ikon elmas",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Yutuqlar",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "vz-bar kichik",
 "tur": "ui",
 "ar": ""
 },
@@ -13085,6 +13205,11 @@
 "ar": ""
 },
 {
+"k": "sabaah al-xayr",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "uning (ayol)",
 "tur": "ui",
 "ar": ""
@@ -13095,7 +13220,27 @@
 "ar": ""
 },
 {
+"k": "bilan / -da",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "uchun / -ga",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "aniqlik artikli",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Gap tarjimasi:",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "varaq qollanma",
 "tur": "ui",
 "ar": ""
 },
@@ -13170,6 +13315,11 @@
 "ar": ""
 },
 {
+"k": "tugma kok",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Taraqqiyotni tiklash",
 "tur": "ui",
 "ar": ""
@@ -13196,6 +13346,11 @@
 },
 {
 "k": "Hozirgi taraqqiyot oʻrniga kod ichidagisi yoziladi:",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "ta dars.",
 "tur": "ui",
 "ar": ""
 },
@@ -13235,7 +13390,27 @@
 "ar": ""
 },
 {
+"k": "kunlik seriyangiz uzildi. 2 kun ichida 100 elmasga qaytarib olishingiz mumkin.",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Doʻkonga oʻtish",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "stat elmas",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "stat xp maqsad-tugma",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "stat yurak",
 "tur": "ui",
 "ar": ""
 },
@@ -13270,12 +13445,12 @@
 "ar": ""
 },
 {
-"k": "Tillarni oʻyin orqali, internetsiz oʻrganing!",
+"k": "ekran kirish",
 "tur": "ui",
 "ar": ""
 },
 {
-"k": "Ona tilingiz qaysi?",
+"k": "Tillarni oʻyin orqali, internetsiz oʻrganing!",
 "tur": "ui",
 "ar": ""
 },
@@ -13285,12 +13460,17 @@
 "ar": ""
 },
 {
-"k": "Türkçe",
+"k": "English",
 "tur": "ui",
 "ar": ""
 },
 {
-"k": "English",
+"k": "Ona tilingiz qaysi?",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "Türkçe",
 "tur": "ui",
 "ar": ""
 },
@@ -13415,6 +13595,11 @@
 "ar": ""
 },
 {
+"k": "ekran eslatma-ekran",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Darsni eslatib turaylikmi?",
 "tur": "ui",
 "ar": ""
@@ -13425,7 +13610,22 @@
 "ar": ""
 },
 {
+"k": "havola-kichik es-keyin",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "da eslating",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Yengil",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "5 daqiqa",
 "tur": "ui",
 "ar": ""
 },
@@ -13435,7 +13635,17 @@
 "ar": ""
 },
 {
+"k": "10 daqiqa",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Jiddiy",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "15 daqiqa",
 "tur": "ui",
 "ar": ""
 },
@@ -13575,12 +13785,27 @@
 "ar": ""
 },
 {
+"k": "afsona-tugun",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "oltin",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Afsonaviy",
 "tur": "ui",
 "ar": ""
 },
 {
 "k": "Boʻlim sinovi",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "xp-y oltin-y",
 "tur": "ui",
 "ar": ""
 },
@@ -13600,7 +13825,17 @@
 "ar": ""
 },
 {
+"k": "maxsus-tugun",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Mashq",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "sandiq-tugun",
 "tur": "ui",
 "ar": ""
 },
@@ -13621,6 +13856,11 @@
 },
 {
 "k": "Ochish",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "suhbat-tugun",
 "tur": "ui",
 "ar": ""
 },
@@ -13700,6 +13940,11 @@
 "ar": ""
 },
 {
+"k": ": sakrash",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Oldingi darslarni bilsangiz, test topshirib «",
 "tur": "ui",
 "ar": ""
@@ -13710,7 +13955,22 @@
 "ar": ""
 },
 {
+"k": "parda markaz",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "ibora va gap",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Bugun takrorlash vaqti kelgan soʻzlar",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "tm-karta xato",
 "tur": "ui",
 "ar": ""
 },
@@ -13745,7 +14005,17 @@
 "ar": ""
 },
 {
+"k": "uz",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "B1 darajasidan boshlab matnni harakatlarsiz oʻqib koʻring — arab gazeta va kitoblari shunday yoziladi. «حـ» tugmasini bosing.",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "tinglash rol",
 "tur": "ui",
 "ar": ""
 },
@@ -13765,7 +14035,17 @@
 "ar": ""
 },
 {
+"k": "tugma mashq-tugma",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Mashq qilish",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "tugma keyingi-mavzu",
 "tur": "ui",
 "ar": ""
 },
@@ -13775,7 +14055,22 @@
 "ar": ""
 },
 {
+"k": "ekran mashq-ekran",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "sahifa mashq-tana",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Eshitganingiz tarjimasini tanlang",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "karnay katta",
 "tur": "ui",
 "ar": ""
 },
@@ -13795,12 +14090,37 @@
 "ar": ""
 },
 {
+"k": "satr chap",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "m-variant ar-v",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Gapni tuzing",
 "tur": "ui",
 "ar": ""
 },
 {
+"k": "javob-qator ar",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "soz-bank ar",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Tekshirish",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "fikr-panel",
 "tur": "ui",
 "ar": ""
 },
@@ -13835,7 +14155,17 @@
 "ar": ""
 },
 {
+"k": "ekran mavzu rol-ekran",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Rol oʻynash",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "uz rol-vazifa",
 "tur": "ui",
 "ar": ""
 },
@@ -13885,12 +14215,27 @@
 "ar": ""
 },
 {
+"k": "varaq radio",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "ta yozuv · ochilgan suhbatlaringizdan",
 "tur": "ui",
 "ar": ""
 },
 {
+"k": "checked",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Tarjimani koʻrsatish",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "eng uzun seriya",
 "tur": "ui",
 "ar": ""
 },
@@ -13910,6 +14255,11 @@
 "ar": ""
 },
 {
+"k": "suhbat mashqi",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "mustahkam soʻz",
 "tur": "ui",
 "ar": ""
@@ -13921,6 +14271,11 @@
 },
 {
 "k": "dars yoʻq",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "maqsad bajarildi",
 "tur": "ui",
 "ar": ""
 },
@@ -13945,7 +14300,17 @@
 "ar": ""
 },
 {
+"k": "kunlik seriya",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "ta soʻz va ibora",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "ta dars",
 "tur": "ui",
 "ar": ""
 },
@@ -13966,6 +14331,16 @@
 },
 {
 "k": "Ulashish",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "Ilova tili",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "almash til-almash",
 "tur": "ui",
 "ar": ""
 },
@@ -14100,6 +14475,11 @@
 "ar": ""
 },
 {
+"k": "daqiqadan keyin keladi.",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Yoki takrorlash mashqini bajarib, 1 ta yurak oling.",
 "tur": "ui",
 "ar": ""
@@ -14135,6 +14515,11 @@
 "ar": ""
 },
 {
+"k": "yangi talaffuz-belgi",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Avval tinglang, soʻng «Oʻzim aytib koʻray»ni bosing. Ovozingiz asl talaffuz bilan ketma-ket eshittiriladi.",
 "tur": "ui",
 "ar": ""
@@ -14166,6 +14551,16 @@
 },
 {
 "k": "Bu shakl qaysi harfniki?",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "pufak shakl-pufak",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "ar katta-harf",
 "tur": "ui",
 "ar": ""
 },
@@ -14210,7 +14605,22 @@
 "ar": ""
 },
 {
+"k": "yoz-joy ar",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Harakatlar (zabar, zer, pesh) shart emas",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "kl kl-del",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "kl kl-bosh",
 "tur": "ui",
 "ar": ""
 },
@@ -14225,12 +14635,27 @@
 "ar": ""
 },
 {
+"k": "havola-kichik chiz-otkaz",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Hozir chiza olmayman",
 "tur": "ui",
 "ar": ""
 },
 {
+"k": "chiz-xabar togri",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "Ajoyib! Harf toʻgʻri chizildi.",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "chiz-xabar xato",
 "tur": "ui",
 "ar": ""
 },
@@ -14246,6 +14671,11 @@
 },
 {
 "k": "Oʻzim aytib koʻray",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "mik-tugma oq",
 "tur": "ui",
 "ar": ""
 },
@@ -14301,6 +14731,16 @@
 },
 {
 "k": "Juda yaxshi!",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "dars-past togri",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "dars-past xato",
 "tur": "ui",
 "ar": ""
 },
@@ -14385,6 +14825,26 @@
 "ar": ""
 },
 {
+"k": "yakun yangi-yakun",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "uchqun-y u1",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "uchqun-y u2",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "uchqun-y u3",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "0 ta xato!",
 "tur": "ui",
 "ar": ""
@@ -14435,6 +14895,21 @@
 "ar": ""
 },
 {
+"k": "dars-past yakun-past",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "tugma oq ulash-kv",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "yakun-kubok katta",
+"tur": "ui",
+"ar": ""
+},
+{
 "k": "TilBil'da arab tili darsini tugatdim!",
 "tur": "ui",
 "ar": ""
@@ -14446,6 +14921,56 @@
 },
 {
 "k": "Noto Naskh Arabic,serif",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "elmas",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "kun",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "Tiklash uchun kodni shu yerga joylang",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "hozir",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "suhbat",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "siz",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "jami",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "YANGI SOʻZ",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "TALAFFUZ",
+"tur": "ui",
+"ar": ""
+},
+{
+"k": "aniqlik",
 "tur": "ui",
 "ar": ""
 }
