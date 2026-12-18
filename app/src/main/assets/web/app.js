@@ -1902,8 +1902,8 @@
       joy.innerHTML = '<div class="savol">' + t(yakkaHarf(it.id) ? "Bu qaysi harf?" : it.id.slice(0, 2) === "h_" && it.tekshirma ? "Bu qanday oʻqiladi?" : /^[٠-٩]+$/.test(it.ar) ? "Bu qaysi raqam?" : "Bu nima degani?") + '</div><div class="savol-qator"><button class="karnay" id="k">' + ik("volume-2") + '</button>' +
         '<div class="pufak' + (/^[٠-٩]+$/.test(it.ar) ? " raqam" : "") + '"><span class="ar">' + it.ar + '</span></div></div><div class="variantlar">' +
         m.var.map(function (id) { return '<button class="variant" data-id="' + id + '">' + esc(t(ITEM[id].uz)) + '</button>'; }).join("") + '</div>';
-      $("#k").onclick = function () { oyna(it.id); }; sekinQosh(it.id);
-      oyna(it.id);
+      if (sesIpucu(it)) { var kk = $("#k"); if (kk) kk.remove(); } // ovoz javobni aytib qoʻymasin
+      else { $("#k").onclick = function () { oyna(it.id); }; sekinQosh(it.id); oyna(it.id); }
       variantUlash();
     } else if (m.tur === "uz2ar" || m.tur === "tingla") {
       var bosh = m.tur === "tingla"
@@ -2167,7 +2167,7 @@
         L.javob = b.getAttribute("data-id");
         $("#tekshir").disabled = false;
         var m = L.navbat[0];
-        if (m.tur === "uz2ar") oyna(L.javob);
+        if (m.tur === "uz2ar" && !sesIpucu(ITEM[m.id])) oyna(L.javob);
       };
     });
   }
@@ -2187,12 +2187,13 @@
         var tur = b.getAttribute("data-t");
         if (tanlangan[tur]) tanlangan[tur].classList.remove("tanlangan");
         tanlangan[tur] = b; b.classList.add("tanlangan");
-        if (tur === "ar") oyna(b.getAttribute("data-id"));
+        if (tur === "ar" && !sesIpucu(ITEM[b.getAttribute("data-id")])) oyna(b.getAttribute("data-id"));
         if (tanlangan.ar && tanlangan.uz) {
           var a = tanlangan.ar, u = tanlangan.uz;
           tanlangan = { ar: null, uz: null };
           a.classList.remove("tanlangan"); u.classList.remove("tanlangan");
           if (a.getAttribute("data-id") === u.getAttribute("data-id")) {
+            if (sesIpucu(ITEM[a.getAttribute("data-id")])) oyna(a.getAttribute("data-id"));
             a.classList.add("togri"); u.classList.add("togri");
             setTimeout(function () { a.classList.remove("togri"); u.classList.remove("togri"); a.classList.add("tugadi"); u.classList.add("tugadi"); }, 350);
             if (--qoldi === 0) {
@@ -2210,8 +2211,11 @@
     });
   }
 
+  // Ovozi javobni aytib qoʻyadigan savollar (harf nomi, boʻgʻin, raqam): ovoz javobdan keyin chalinadi
+  function sesIpucu(it) { return !!it && (yakkaHarf(it.id) || (it.id.slice(0, 2) === "h_" && !!it.tekshirma) || /^[٠-٩]+$/.test(it.ar)); }
   function tekshir(togri, it) {
     L.tekshirildi = true;
+    if (it && sesIpucu(it) && (L.navbat[0].tur === "ar2uz" || L.navbat[0].tur === "uz2ar")) oyna(it.id);
     if (it && it.id) srsQayd(it.id, togri);
     var m = L.navbat[0];
     if (m.var) $$(".variant").forEach(function (b) {
@@ -2222,7 +2226,7 @@
     var past = $("#past");
     signal(togri);
     if (togri) {
-      if (m.tur !== "tingla" && m.tur !== "ar2uz") oyna(it.id);
+      if (m.tur !== "tingla" && m.tur !== "ar2uz" && !sesIpucu(it)) oyna(it.id);
       var maqtov = ["Ajoyib!", "Barakalla!", "Zoʻr!", "Toʻgʻri!", "Juda yaxshi!"][Math.floor(Math.random() * 5)];
       past.className = "dars-past togri";
       L.kombo = (L.kombo || 0) + 1;
