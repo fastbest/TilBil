@@ -7843,7 +7843,7 @@ window.TILBIL_DATA = {
    "id": "h1",
    "nom": "Alifbo 1",
    "tavsif": "ا ب ت ث ج ح خ",
-   "rang": "#58CC02",
+   "rang": "#FFC20E",
    "ikon": "ا",
    "cefr": "Pre-A1",
    "darslar": [
@@ -7888,7 +7888,7 @@ window.TILBIL_DATA = {
    "id": "h2",
    "nom": "Alifbo 2",
    "tavsif": "د ذ ر ز س ش ص",
-   "rang": "#1CB0F6",
+   "rang": "#F5A300",
    "ikon": "د",
    "cefr": "Pre-A1",
    "darslar": [
@@ -7934,7 +7934,7 @@ window.TILBIL_DATA = {
    "id": "h3",
    "nom": "Alifbo 3",
    "tavsif": "ض ط ظ ع غ ف ق",
-   "rang": "#CE82FF",
+   "rang": "#E89200",
    "ikon": "ع",
    "cefr": "Pre-A1",
    "darslar": [
@@ -7980,7 +7980,7 @@ window.TILBIL_DATA = {
    "id": "h4",
    "nom": "Alifbo 4",
    "tavsif": "ك ل م ن ه و ي",
-   "rang": "#FF9600",
+   "rang": "#FFC20E",
    "ikon": "ك",
    "cefr": "Pre-A1",
    "darslar": [
@@ -8026,7 +8026,7 @@ window.TILBIL_DATA = {
    "id": "h5",
    "nom": "Harakatlar",
    "tavsif": "Fatha, kasra, zamma, tanvin, sukun, shadda",
-   "rang": "#FF4B4B",
+   "rang": "#F5A300",
    "ikon": "بَ",
    "cefr": "Pre-A1",
    "darslar": [
@@ -8066,7 +8066,7 @@ window.TILBIL_DATA = {
    "id": "r1",
    "nom": "Raqamlar",
    "tavsif": "٠ ١ ٢ ٣ · 0–1000",
-   "rang": "#1CB0F6",
+   "rang": "#E89200",
    "ikon": "١٢",
    "cefr": "Pre-A1",
    "darslar": [
@@ -8133,7 +8133,7 @@ window.TILBIL_DATA = {
    "id": 1,
    "nom": "Salomlashish",
    "tavsif": "Salom berish va hol-ahvol soʻrash",
-   "rang": "#20B486",
+   "rang": "#FFC20E",
    "ikon": "message-circle",
    "darslar": [
     [
@@ -8186,7 +8186,7 @@ window.TILBIL_DATA = {
    "id": 2,
    "nom": "Tanishuv",
    "tavsif": "Oʻzingizni tanishtirish",
-   "rang": "#1CA0E2",
+   "rang": "#F5A300",
    "ikon": "handshake",
    "darslar": [
     [
@@ -8263,7 +8263,7 @@ window.TILBIL_DATA = {
    "id": 3,
    "nom": "Oila",
    "tavsif": "Oila aʼzolari",
-   "rang": "#CE82FF",
+   "rang": "#E89200",
    "ikon": "tree-deciduous",
    "darslar": [
     [
@@ -8317,7 +8317,7 @@ window.TILBIL_DATA = {
    "id": 4,
    "nom": "Sonlar",
    "tavsif": "1 dan 10 gacha sanash",
-   "rang": "#FF9600",
+   "rang": "#FFC20E",
    "ikon": "hash",
    "darslar": [
     [
@@ -8367,7 +8367,7 @@ window.TILBIL_DATA = {
    "id": 5,
    "nom": "Taom va ichimlik",
    "tavsif": "Ovqat va ichimlik soʻrash",
-   "rang": "#FF4B4B",
+   "rang": "#F5A300",
    "ikon": "croissant",
    "darslar": [
     [
@@ -8423,7 +8423,7 @@ window.TILBIL_DATA = {
    "id": 6,
    "nom": "Ranglar",
    "tavsif": "Ranglarni aytish",
-   "rang": "#FF86D0",
+   "rang": "#E89200",
    "ikon": "palette",
    "darslar": [
     [
@@ -8493,7 +8493,7 @@ window.TILBIL_DATA = {
    "id": 7,
    "nom": "Vaqt",
    "tavsif": "Kunlar va soat",
-   "rang": "#7C5CFF",
+   "rang": "#FFC20E",
    "ikon": "alarm-clock",
    "darslar": [
     [
@@ -8563,7 +8563,7 @@ window.TILBIL_DATA = {
    "id": 8,
    "nom": "Uy",
    "tavsif": "Uy va xonalar",
-   "rang": "#00B8A9",
+   "rang": "#F5A300",
    "ikon": "house",
    "darslar": [
     [
@@ -8616,7 +8616,7 @@ window.TILBIL_DATA = {
    "id": 9,
    "nom": "Xarid",
    "tavsif": "Bozorda savdo qilish",
-   "rang": "#FFB020",
+   "rang": "#E89200",
    "ikon": "shopping-cart",
    "darslar": [
     [
@@ -8665,7 +8665,7 @@ window.TILBIL_DATA = {
    "id": 10,
    "nom": "Yoʻlda",
    "tavsif": "Joy va yoʻl soʻrash",
-   "rang": "#2B70E4",
+   "rang": "#FFC20E",
    "ikon": "compass",
    "darslar": [
     [
@@ -8751,7 +8751,7 @@ window.TILBIL_DATA = {
    "id": "A2",
    "nom": "Kundalik hayot",
    "tavsif": "Suhbat soʻzlari va dialoglar",
-   "rang": "#E58A00",
+   "rang": "#F5A300",
    "ikon": "utensils",
    "darslar": [
     [
@@ -8934,7 +8934,7 @@ window.TILBIL_DATA = {
    "id": "A2+",
    "nom": "Atrofimizdagi dunyo",
    "tavsif": "Suhbat soʻzlari va dialoglar",
-   "rang": "#D9480F",
+   "rang": "#E89200",
    "ikon": "sun",
    "darslar": [
     [
@@ -9143,7 +9143,7 @@ window.TILBIL_DATA = {
    "id": "B1",
    "nom": "Safar va ish",
    "tavsif": "Suhbat soʻzlari va dialoglar",
-   "rang": "#1C7ED6",
+   "rang": "#FFC20E",
    "ikon": "plane",
    "darslar": [
     [
@@ -9374,7 +9374,7 @@ window.TILBIL_DATA = {
    "id": "B1+",
    "nom": "Hayot va jamiyat",
    "tavsif": "Suhbat soʻzlari va dialoglar",
-   "rang": "#0B7285",
+   "rang": "#F5A300",
    "ikon": "users",
    "darslar": [
     [
@@ -9601,7 +9601,7 @@ window.TILBIL_DATA = {
    "id": "B2",
    "nom": "Munozara",
    "tavsif": "Suhbat soʻzlari va dialoglar",
-   "rang": "#7048E8",
+   "rang": "#E89200",
    "ikon": "message-circle",
    "darslar": [
     [
@@ -9897,7 +9897,7 @@ window.TILBIL_DATA = {
    "id": "B2+",
    "nom": "Erkin fikr",
    "tavsif": "Suhbat soʻzlari va dialoglar",
-   "rang": "#AE3EC9",
+   "rang": "#FFC20E",
    "ikon": "sparkles",
    "darslar": [
     [

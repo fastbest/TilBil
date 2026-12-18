@@ -659,7 +659,7 @@
   var sahifa = "xarita";
   var orqaga = null; // Android orqaga tugmasi uchun
 
-  var RANGLAR = { yashil: "#20B486", kok: "#1CB0F6", binafsha: "#A560E8", olov: "#FF9600" };
+  var RANGLAR = { yashil: "#FFC20E", zumrad: "#20B486", kok: "#1CB0F6", binafsha: "#A560E8", olov: "#FF9600" };
   function mavzuQoy() {
     var b = document.body;
     b.classList.toggle("qora", !!S.qora);
@@ -895,8 +895,8 @@
   // Duolingo kabi: har boʻlim oxirida mavzuga mos suhbat (hikoya) tuguni
   var BOLIM_SUHBAT = { "1": ["s1"], "2": ["s2", "s5"], "3": ["s4"], "4": ["s8"], "5": ["s15"], "6": ["s7", "s6"],
     "7": ["s10", "s11"], "8": ["s3"], "9": ["s9"], "10": ["s12", "s13", "s14"] };
-  var SUHBAT_BOLIM = [["A2", "Suhbatlar", "#E58A00"], ["A2+", "Suhbatlar", "#D9480F"], ["B1", "Safar va ish", "#1C7ED6"],
-    ["B1+", "Hayot va jamiyat", "#0B7285"], ["B2", "Munozara", "#7048E8"], ["B2+", "Erkin fikr", "#AE3EC9"]];
+  var SUHBAT_BOLIM = [["A2", "Suhbatlar", "#F5A300"], ["A2+", "Suhbatlar", "#E89200"], ["B1", "Safar va ish", "#FFC20E"],
+    ["B1+", "Hayot va jamiyat", "#F5A300"], ["B2", "Munozara", "#E89200"], ["B2+", "Erkin fikr", "#FFC20E"]];
   function mavzuIdx(id) { for (var k = 0; k < SH.mavzular.length; k++) if (SH.mavzular[k].id === id) return k; return -1; }
   function suhbatBitdi(id) { return (S.suhbatMashq || {})[id] >= 60 || !!(S.suhbatOtildi || {})[id]; }
   function yolQur() {
@@ -1090,7 +1090,7 @@
         html += '<div class="hq" style="transform:translateX(' + x + 'px)">' +
           (holat === "joriy" ? '<div class="boshlash-yorliq">' + t(q.tur === "s" ? "Tinglash" : q.tur === "k" ? "Ochish" : "Boshlash") + '</div>' : "") +
           (q.tur === "k" ? '<button class="tugun ' + holat + kls + '" data-n="' + n + '">' + ichi :
-          '<button class="tugun olti ' + holat + kls + '" data-n="' + n + '" style="--r:' + rang + ';--rq:' + qoraytir(rang) + '"><span class="yon"></span><span class="yuz">' + ichi + '</span>') +
+          '<button class="tugun olti ' + holat + kls + '" data-n="' + n + '" style="--r:' + rang + ';--rq:' + qoraytir(rang) + ';--rm:' + matnRang(rang) + '"><span class="yon"></span><span class="yuz">' + ichi + '</span>') +
           (q.tur === "s" && holat === "tugagan" ? '<span class="tugun-belgi">' + ik("check") + '</span>' : "") + '</button>' +
           '<div class="hq-yorliq ' + (chap ? "chapda" : "ongda") + '">' + yorliq + '</div>' +'</div>';
       });
@@ -1135,13 +1135,13 @@
       if (bi === oxirgiU) return; oxirgiU = bi;
       var bo = Y.bolimlar[bi], asosiy = bo.qadam.filter(function (q) { return q.tur !== "a"; }), bitdi = asosiy.filter(qadamBitdi).length, foiz = Math.round(100 * bitdi / asosiy.length);
       modulKalit = bo.kalit; $("#ql-b").style.display = QL[bo.kalit] ? "" : "none";
-      $("#modul").style.setProperty("--r", bo.rang); $("#modul").style.setProperty("--rq", qoraytir(bo.rang));
+      $("#modul").style.setProperty("--r", bo.rang); $("#modul").style.setProperty("--rq", qoraytir(bo.rang)); $("#modul").style.setProperty("--rm", matnRang(bo.rang));
       $("#m-raqam").innerHTML = bo.raqam + " " + cefrBelgi(bo.cefr);
       $("#m-nom").textContent = t(bo.nom);
       $("#m-tola").style.width = foiz + "%"; $("#m-foiz").textContent = foiz + "%";
       cefrUlash($("#modul"));
       var g = darajaGuruh(bo.cefr);
-      $$(".dr-chip").forEach(function (c) { var on = c.getAttribute("data-g") === g; c.classList.toggle("faol", on); if (on) { c.style.setProperty("--r", bo.rang); c.style.setProperty("--rq", qoraytir(bo.rang)); } });
+      $$(".dr-chip").forEach(function (c) { var on = c.getAttribute("data-g") === g; c.classList.toggle("faol", on); if (on) { c.style.setProperty("--rm", matnRang(bo.rang)); c.style.setProperty("--r", bo.rang); c.style.setProperty("--rq", qoraytir(bo.rang)); } });
     }
     $$(".dr-chip").forEach(function (c) {
       c.onclick = function () {
@@ -1159,6 +1159,11 @@
     var j = $(".tugun.joriy");
     if (j && !chiz.birinchi) { chiz.birinchi = true; setTimeout(function () { j.scrollIntoView({ block: "center" }); modulYangila(); }, 50); }
     modulYangila();
+  }
+  // ochiq rang ustida toʻq matn, toʻq rang ustida oq matn
+  function matnRang(hex) {
+    var h = String(hex || "#000").replace("#", ""), r = parseInt(h.substr(0, 2), 16), g = parseInt(h.substr(2, 2), 16), b = parseInt(h.substr(4, 2), 16);
+    return (0.299 * r + 0.587 * g + 0.114 * b) > 150 ? "#1E1E1E" : "#fff";
   }
   function qoraytir(hex) {
     var n = parseInt(hex.slice(1), 16), r = (n >> 16) * 0.8, g = ((n >> 8) & 255) * 0.8, b = (n & 255) * 0.8;

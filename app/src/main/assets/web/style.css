@@ -947,3 +947,39 @@ body.qora .kurs-kod{background:#2A373E;color:#9DB0BA}
 .kurs-qator b{font-size:16px}
 .kurs-izoh{font-size:11px;color:#1899D6;font-weight:700;line-height:1.3;margin-top:2px}
 .kurs-qator b{white-space:nowrap}.kurs-qator small{width:72px}
+/* ===== Arı teması: sariq + qora ===== */
+:root{--yashil:#FFC20E;--yashil-q:#D9A000;--ari-qora:#1E1E1E}
+.tugma{color:var(--ari-qora)}
+.tugma:disabled{color:#AFAFAF}
+.tugma.kok,.tugma.qizil,.tugma.binafsha{color:#fff}
+.togri .tugma,.xato .tugma{color:#fff}
+.logo-katta .nom{color:var(--ari-qora)}
+body.qora .logo-katta .nom{color:#FFC20E}
+.yuqori .til .harf{color:var(--ari-qora)}
+.hq .boshlash-yorliq{color:var(--ari-qora)}
+.modul{color:var(--rm,#fff)}
+.modul .m-bar{background:rgba(0,0,0,.14)}
+.modul .m-bar div{background:var(--rm,#fff)}
+.modul .ql-tugma{color:var(--rm,#fff);border-color:currentColor;background:rgba(0,0,0,.06)}
+.modul .cefr{background:rgba(0,0,0,.12);color:inherit}
+.olti .yuz{color:var(--rm,#fff)}
+.dr-chip.faol,body.qora .dr-chip.faol{color:var(--rm,#fff)}
+.dr-chip.faol i{background:linear-gradient(90deg,var(--rm,#fff) var(--f),rgba(0,0,0,.15) var(--f))}
+.ajrat span{color:var(--ari-qora);background:#FFF1C2}
+.ajrat .cefr{background:var(--ari-qora);color:#FFC20E}
+body.qora .ajrat span{background:#2E2A17;color:#FFC20E}
+body.qora .ajrat .cefr{background:#FFC20E;color:var(--ari-qora)}
+.menyu button.faol,.menyu button.faol span{color:#E89200}
+body.qora .menyu button.faol,body.qora .menyu button.faol span{color:#FFC20E}
+.kurs-karta.on{border-color:#FFC20E;background:#FFF6D6;box-shadow:0 3px 0 #E8B400}
+.kurs-karta.on .kurs-kod,.kurs-karta.on .kurs-belgi{background:#FFC20E;border-color:#FFC20E;color:var(--ari-qora)}
+body.qora .kurs-karta.on{background:#2E2A17;border-color:#FFC20E}
+.almash button.on{background:#FFC20E;color:var(--ari-qora)}
+.tugma.oq{color:#C27C00}
+body.qora .tugma.oq{color:#FFC20E}
+.havola-kichik{color:#C27C00}
+body.qora .havola-kichik{color:#FFC20E}
+body.rang-zumrad{--yashil:#20B486;--yashil-q:#178F6A}
+body.rang-zumrad .tugma,body.rang-kok .tugma,body.rang-binafsha .tugma,body.rang-olov .tugma{color:#fff}
+body.rang-zumrad .tugma.oq,body.rang-kok .tugma.oq,body.rang-binafsha .tugma.oq,body.rang-olov .tugma.oq{color:var(--yashil)}
+body.rang-zumrad .tugma:disabled,body.rang-kok .tugma:disabled,body.rang-binafsha .tugma:disabled,body.rang-olov .tugma:disabled{color:#AFAFAF}
