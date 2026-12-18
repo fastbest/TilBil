@@ -846,3 +846,17 @@ body.qora .dr-chip.faol{color:#fff;background:var(--r);border-color:var(--rq)}
 .til-chip.on{border-color:#1CB0F6;background:#DDF4FF;color:#1899D6;box-shadow:0 3px 0 #84D8FF}
 body.qora .til-chip{background:#1F2A30;border-color:#37464F;color:#ddd;box-shadow:0 3px 0 #37464F}
 body.qora .til-chip.on{background:#12313F;border-color:#1CB0F6;color:#84D8FF}
+/* ixcham daraja satri + modul paneli */
+.daraja-satr{gap:5px;padding:5px 12px 4px}
+.dr-chip{border-radius:11px;padding:3px 0 4px;gap:3px;box-shadow:0 2px 0 var(--kul)}
+.dr-chip b{font-size:13px}
+.dr-chip i{height:3px}
+.dr-chip.faol{box-shadow:0 2px 0 var(--rq,#46A302)}
+body.qora .dr-chip{box-shadow:0 2px 0 #37464F}
+.modul{top:96px;margin:6px 12px 0;padding:7px 12px;gap:10px;border-radius:14px;box-shadow:0 3px 0 var(--rq,#178F6A)}
+.modul small{font-size:10px}
+.modul b{font-size:15px;margin:0 0 5px}
+.modul .m-bar{height:6px}
+.modul .m-foiz{font-size:16px;min-width:42px}
+.modul .ql-tugma{width:34px;height:34px;border-radius:10px}
+.modul .ql-tugma .ik{width:19px;height:19px}
