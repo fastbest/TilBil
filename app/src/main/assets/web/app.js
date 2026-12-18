@@ -394,7 +394,7 @@
   // Vazifalar sahifasi
   function vazifaEkran() {
     var V = vazifalar(); S.vazifaBelgi = false; saqla();
-    var html = '<div class="ekran">' + yuqoriPanel() + '<div class="sahifa"><h2>' + t("Kunlik vazifalar") + '</h2>' +
+    var html = '<div class="ekran">' + yuqoriPanel() + '<div class="sahifa vz-sahifa"><h2>' + t("Kunlik vazifalar") + '</h2>' +
       '<p class="izoh-matn">' + t("Har kuni yangi 3 ta vazifa. Bajaring va sandiqni oching!") + '</p><div class="vazifa-royxat">';
     V.royxat.forEach(function (v, i) {
       var vm = vazifaMatn(v), h = vazifaHolat(v), tayyor = h >= v.n;
@@ -408,9 +408,9 @@
       '<div class="bonus-izoh">' + ik("gift") + ' ' + (V.bonus ? t("Bugungi katta sandiq ochildi. Ertaga yana keling!") : t("Uchala vazifani bajarsangiz — katta sandiq va seriya muzlatgichi")) + '</div>');
     // seriya va himoya
     html += '<h3 class="bolim-sarlavha">' + t("Seriya himoyasi") + '</h3><div class="himoya">' +
-      '<button class="himoya-k" id="dk-b"><span class="hk-ikon muz">' + ik("snowflake") + '</span><b>' + (S.muzlatgich || 0) + '/2</b><small>' + t("Muzlatgich") + '</small></button>' +
-      '<button class="himoya-k" id="tt-b"><span class="hk-ikon tatil">' + ik("umbrella") + '</span><b>' + (tatilFaol() ? t("Yoqiq") : t("Oʻchiq")) + '</b><small>' + t("Dam olish") + '</small></button>' +
-      '<button class="himoya-k" id="dk-b2"><span class="hk-ikon elmas">' + ik("gem") + '</span><b>' + (S.elmas || 0) + '</b><small>' + t("Doʻkon") + '</small></button></div>';
+      '<button class="himoya-k" id="dk-b"><span class="hk-ikon muz">' + ik("snowflake") + '</span><span class="hk-matn"><b>' + (S.muzlatgich || 0) + '/2</b><small>' + t("Muzlatgich") + '</small></span></button>' +
+      '<button class="himoya-k" id="tt-b"><span class="hk-ikon tatil">' + ik("umbrella") + '</span><span class="hk-matn"><b>' + (tatilFaol() ? t("Yoqiq") : t("Oʻchiq")) + '</b><small>' + t("Dam olish") + '</small></span></button>' +
+      '<button class="himoya-k" id="dk-b2"><span class="hk-ikon elmas">' + ik("gem") + '</span><span class="hk-matn"><b>' + (S.elmas || 0) + '</b><small>' + t("Doʻkon") + '</small></span></button></div>';
     // yutuqlar
     html += '<h3 class="bolim-sarlavha">' + t("Yutuqlar") + '</h3><div class="rozetlar">';
     ROZETLAR.forEach(function (r) {

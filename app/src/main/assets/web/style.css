@@ -860,3 +860,37 @@ body.qora .dr-chip{box-shadow:0 2px 0 #37464F}
 .modul .m-foiz{font-size:16px;min-width:42px}
 .modul .ql-tugma{width:34px;height:34px;border-radius:10px}
 .modul .ql-tugma .ik{width:19px;height:19px}
+/* ixcham Vazifa ekrani */
+.vz-sahifa h2{margin:2px 0 2px;font-size:21px}
+.vz-sahifa .izoh-matn{margin:0 0 10px;font-size:13px}
+.vz-sahifa .vazifa-royxat{gap:0;border:2px solid var(--kul);border-radius:16px;overflow:hidden;margin-bottom:8px;background:#fff}
+.vz-sahifa .vazifa{border:0;border-radius:0;padding:9px 10px;gap:10px;border-bottom:2px solid var(--kul)}
+.vz-sahifa .vazifa:last-child{border-bottom:0}
+.vz-sahifa .vz-ikon{width:34px;height:34px;border-radius:10px}
+.vz-sahifa .vz-ikon .ik{width:19px;height:19px}
+.vz-sahifa .vz-matn b{font-size:13.5px;margin-bottom:4px;line-height:1.25}
+.vz-sahifa .vz-bar{height:13px}
+.vz-sahifa .vz-bar span{font-size:10px}
+.vz-sahifa .vz-sandiq{width:36px;height:36px;border-radius:10px}
+.vz-sahifa .vz-sandiq .ik{width:19px;height:19px}
+.vz-sahifa .bonus-izoh{font-size:12px;padding:7px 10px;border-radius:12px;gap:6px}
+.vz-sahifa .bonus-izoh .ik{width:16px;height:16px;flex:none}
+.vz-sahifa > .tugma{margin-top:0}
+.vz-sahifa .bolim-sarlavha{margin:16px 0 8px;font-size:15px}
+.vz-sahifa .himoya{gap:8px}
+.vz-sahifa .himoya-k{flex-direction:row;padding:7px 8px;gap:7px;border-radius:13px;text-align:left;align-items:center;justify-content:flex-start}
+.vz-sahifa .himoya-k b{font-size:14px;line-height:1.1;display:block}
+.vz-sahifa .himoya-k small{font-size:10.5px;display:block}
+.vz-sahifa .hk-ikon{width:30px;height:30px;border-radius:9px;flex:none}
+.vz-sahifa .hk-ikon .ik{width:17px;height:17px}
+.vz-sahifa .himoya-k .hk-matn{min-width:0}
+.vz-sahifa .rozetlar{grid-template-columns:repeat(3,1fr);gap:8px;padding-bottom:20px}
+.vz-sahifa .rozet{padding:9px 6px 7px;border-radius:13px}
+.vz-sahifa .rozet-ikon{width:38px;height:38px}
+.vz-sahifa .rozet-ikon .ik{width:20px;height:20px}
+.vz-sahifa .rozet b{font-size:11.5px;margin-top:5px;line-height:1.2;min-height:28px;display:flex;align-items:center;justify-content:center}
+.vz-sahifa .rozet small{font-size:10px}
+.vz-sahifa .vz-bar.kichik{height:5px;margin:3px 2px}
+body.qora .vz-sahifa .vazifa-royxat{background:transparent;border-color:#37464F}
+body.qora .vz-sahifa .vazifa{border-bottom-color:#37464F}
+.vz-sahifa .himoya-k small,.vz-sahifa .himoya-k b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.vz-sahifa .himoya-k{min-width:0;padding:7px 6px;gap:6px}
