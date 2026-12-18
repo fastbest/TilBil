@@ -1647,13 +1647,85 @@
     for (var k = 0; k < i; k++) { var d = DARSLAR[k]; r = r.concat(D.units[d.u].darslar[d.d]); }
     return r.filter(function (id) { return S.organilgan[id] || true; });
   }
+  // ===== Chalgʻituvchi variantlar: oʻxshash va adashtiriladigan narsalar birinchi =====
+  // (erkak/ayol juftlari, bir guruhdagi soʻzlar: sonlar, ranglar, olmoshlar, kunlar; oʻxshash harflar)
+  var JINS_RE = /\s*\((erkak|ayol|qiz|yigit|erkaklar|ayollar)( uchun| jins| jinsi)?\)\s*/g;
+  var HARAKAT_RE = /[\u064B-\u0652\u0670\u0640]/g;
+  var HARF_GURUH = ["بتثن", "جحخ", "دذ", "رز", "سش", "صض", "طظ", "عغ", "فق", "كل", "هة", "وي"];
+  var OXIR = "(?=$|[\\s,(?!.])";
+  var SOZ_GURUH = [
+    "(men|sen|u|biz|siz|ular|sizlar|ikkalangiz)" + OXIR,
+    "\\(\\d+\\)|^(bir|ikki|uch|toʻrt|besh|olti|yetti|sakkiz|toʻqqiz|oʻn|yigirma|oʻttiz|qirq|ellik|yuz|ming|million)" + OXIR,
+    "(qizil|koʻk|yashil|sariq|oq|qora|jigarrang|pushti|kulrang|moviy|rang)" + OXIR,
+    "(shanba|yakshanba|dushanba|seshanba|chorshanba|payshanba|juma)",
+    "(bugun|ertaga|kecha|ertalab|kechqurun|kechasi|hozir|tun|kun|hafta|oy|yil|daqiqa|soat)" + OXIR,
+    "(ota|ona|aka|uka|opa|singil|oʻgʻil|qiz|bobo|buvi|xola|amaki|togʻa|oila|erim|xotin|bola|bolalar|qarindoshlar)" + OXIR,
+    "(nima|kim|qayerda|qayerdan|qachon|nechta|qanday|nega|qaysi|necha)" + OXIR,
+    "(oʻng|chap|yaqin|uzoq|ustida|ichida|oldida|yonida|orqasida|ostida|toʻgʻriga|u yerda|bu yerda|atrofida)" + OXIR,
+    "(bu|ana u|shu|bular)" + OXIR,
+    "(katta|kichik|uzun|qisqa|baland|past|issiq|sovuq|qimmat|arzon|yangi|eski|yaxshi|yomon|tez|sekin|keng|tor|ogʻir|yengil|oson|qiyin|chiroyli|kattaroq|kichikroq|uzunroq|arzonroq)" + OXIR,
+    "(xayrli tong|xayrli kech|salom|assalomu|va alaykum|xush kelibsiz|xayr|rahmat|katta rahmat|arzimaydi|iltimos|kechirasiz|marhamat)",
+    "(maktab|masjid|kasalxona|kutubxona|bozor|bank|universitet|restoran|mehmonxona|muzey|bogʻ|uy|oshxona|xona|zavod|dorixona|aeroport|vokzal|bekat|doʻkon|shahar|qishloq|kafe|novvoyxona)" + OXIR,
+    "(suv|non|choy|qahva|sut|olma|goʻsht|baliq|shoʻrva|salat|shakar|asal|meva|sabzavot|uzum|anor|apelsin|sharbat|tort)" + OXIR,
+    "(koʻylak|shim|poyabzal|palto|kiyim|sumka|soat)" + OXIR,
+    "(sigir|qoʻy|mushuk|qushlar|tuya|fil|jirafa|ot|hayvon|eshak)",
+    "(qish|bahor|yoz|kuz|qor|yomgʻir|harorat|ob-havo|havo|bulutli)" + OXIR].map(function (x) { return new RegExp("^" + x, "i"); });
+  SOZ_GURUH[1] = new RegExp("\\(\\d+\\)|^(bir|ikki|uch|toʻrt|besh|olti|yetti|sakkiz|toʻqqiz|oʻn|yigirma|oʻttiz|qirq|ellik|yuz|ming|million)" + OXIR, "i");
+  var ITEM_UNIT = null;
+  function itemUnit(id) {
+    if (!ITEM_UNIT) { ITEM_UNIT = {}; D.units.forEach(function (u, ui) { u.darslar.forEach(function (l) { l.forEach(function (x) { if (ITEM_UNIT[x] == null) ITEM_UNIT[x] = ui; }); }); }); }
+    return ITEM_UNIT[id];
+  }
+  function arSkelet(s) { return String(s || "").replace(HARAKAT_RE, "").replace(/[أإآ]/g, "ا").trim(); }
+  function chalgBall(id, x, maydon) {
+    var a = ITEM[id], b = ITEM[x], ball = 0;
+    var ua = String(a.uz || "").toLowerCase(), ub = String(b.uz || "").toLowerCase();
+    // 1) erkak/ayol jufti: maʼno bir xil, faqat jins farq qiladi (هُوَ / هِيَ, أَنْتَ / أَنْتِ, طَالِب / طَالِبَة)
+    var na = ua.replace(JINS_RE, " ").trim(), nb = ub.replace(JINS_RE, " ").trim();
+    if (na && na === nb && ua !== ub) ball += 30;
+    else {
+      // maʼnosi bir xil yoki ustma-ust tushadigan (sinonim) variantlar — ikkita toʻgʻri javob boʻlib qolmasin
+      var qa = na.replace(/\([^)]*\)/g, "").split(/[,;]/).map(function (z) { return z.trim(); }).filter(Boolean);
+      var qb = nb.replace(/\([^)]*\)/g, "").split(/[,;]/).map(function (z) { return z.trim(); }).filter(Boolean);
+      if (qa.some(function (z) { return qb.indexOf(z) >= 0; })) return -100;
+    }
+    var sa = arSkelet(a.ar), sb = arSkelet(b.ar);
+    if (sa && sa === sb) ball += 25;                                         // faqat harakat farqi
+    else if (sa.replace(/[ةه]$/, "") === sb.replace(/[ةه]$/, "") && sa.length > 1) ball += 25; // ـة bilan farq
+    // 2) bir maʼno guruhidagi soʻzlar
+    for (var g = 0; g < SOZ_GURUH.length; g++) if (SOZ_GURUH[g].test(ua) && SOZ_GURUH[g].test(ub)) { ball += 12; break; }
+    // 3) harflar: shakli oʻxshash harflar
+    if (x.slice(0, 2) === "h_") {
+      if (sa === sb) return -100; // بَ / بِ — harfning oʻzi, chalgʻituvchi emas
+      if ((sa.length === 1) !== (sb.length === 1)) ball -= 10;
+      var ha = sa.charAt(0), hb = sb.charAt(0);
+      HARF_GURUH.forEach(function (gr) { if (gr.indexOf(ha) >= 0 && gr.indexOf(hb) >= 0) ball += 20; });
+    }
+    // 4) bir xil tur (soʻz/ibora), uzunligi yaqin, umumiy harflar
+    ball += kopSozli(a) === kopSozli(b) ? 4 : -8;
+    if (itemUnit(id) != null && itemUnit(id) === itemUnit(x)) ball += 4;
+    var la = String(maydon === "ar" ? sa : ua).length, lb = String(maydon === "ar" ? sb : ub).length;
+    ball += Math.max(0, 3 - Math.abs(la - lb) / 3);
+    var umumiy = 0; for (var k = 0; k < sa.length; k++) if (sb.indexOf(sa.charAt(k)) >= 0) umumiy++;
+    ball += Math.min(3, umumiy / 2);
+    return ball;
+  }
   function chalgituvchi(id, soni, hovuz, maydon) {
-    var it = ITEM[id], kor = {}; kor[it[maydon]] = 1;
-    var r = [], harf = function (x) { return x.slice(0, 2) === "h_"; }, turi = harf(id);
-    aralash(hovuz).forEach(function (x) {
-      if (r.length >= soni || x === id || harf(x) !== turi) return;
-      var v = ITEM[x][maydon];
-      if (kor[v]) return; kor[v] = 1; r.push(x);
+    var it = ITEM[id], kor = {}; kor[it[maydon]] = 1; kor[it.uz] = 1;
+    var harf = function (x) { return x.slice(0, 2) === "h_"; }, turi = harf(id);
+    var hov = {}; hovuz.forEach(function (x) { hov[x] = 1; });
+    var nomzod = {};
+    hovuz.forEach(function (x) { nomzod[x] = 1; });
+    D.items.forEach(function (x) { if (!nomzod[x.id] && chalgBall(id, x.id, maydon) >= 12) nomzod[x.id] = 1; });
+    var royxat = Object.keys(nomzod).filter(function (x) { return x !== id && ITEM[x] && harf(x) === turi; }).map(function (x) {
+      return { x: x, b: chalgBall(id, x, maydon) + (hov[x] ? 3 : 0) + Math.random() * 4 };
+    }).filter(function (o) { return o.b > -50;
+    }).sort(function (p, q) { return q.b - p.b; });
+    var r = [];
+    royxat.forEach(function (o) {
+      if (r.length >= soni) return;
+      var v = ITEM[o.x][maydon], u = ITEM[o.x].uz;
+      if (kor[v] || kor[u]) return; kor[v] = 1; kor[u] = 1; r.push(o.x);
     });
     if (r.length < soni) {
       aralash(D.items.map(function (x) { return x.id; })).forEach(function (x) {
@@ -1720,14 +1792,16 @@
       if (m.tur === "uz2ar" || m.tur === "tingla") m.var = aralash([m.id].concat(chalgituvchi(m.id, 3, hovuz, "ar")));
       if (m.tur === "shakl") {
         var harflar = hovuz.concat(D.items.map(function (x) { return x.id; })).filter(function (x) { return yakkaHarf(x) && x !== m.id; });
-        var tv = [m.id]; aralash(harflar).forEach(function (x) { if (tv.length < 4 && tv.indexOf(x) < 0) tv.push(x); });
+        var tv = [m.id]; aralash(harflar).map(function (x) { return { x: x, b: chalgBall(m.id, x, "ar") + Math.random() * 6 }; })
+          .sort(function (p, q) { return q.b - p.b; }).forEach(function (o) { if (tv.length < 4 && tv.indexOf(o.x) < 0 && ITEM[o.x].ar !== ITEM[m.id].ar) tv.push(o.x); });
         m.var = aralash(tv);
         var sh = BOGLANMAS.indexOf(ITEM[m.id].ar) >= 0 ? [1, 3] : [1, 2, 3];
         m.shakl = sh[Math.floor(Math.random() * sh.length)];
       }
       if (m.tur === "tartib") {
         var togri = sozlar(ITEM[m.id].ar), qosh = [];
-        aralash(hovuz).forEach(function (x) {
+        // qoʻshimcha soʻzlar: gapdagi soʻzlarga oʻxshashlari (هُوَ / هِيَ, أَنْتَ / أَنْتِ) birinchi
+        aralash(hovuz).map(function (x) { return { x: x, b: chalgBall(m.id, x, "ar") + Math.random() * 6 }; }).sort(function (p, q) { return q.b - p.b; }).map(function (o) { return o.x; }).forEach(function (x) {
           sozlar(ITEM[x].ar).forEach(function (w) { if (qosh.length < 2 && togri.indexOf(w) < 0 && qosh.indexOf(w) < 0) qosh.push(w); });
         });
         m.sozlar = aralash(togri.concat(qosh));
@@ -2301,6 +2375,7 @@
   };
 
   window.__tbJoriy = function () { return L && L.navbat[0]; };
+  window.__tbChalg = function (uz, maydon) { var id = null; D.items.forEach(function (x) { if (!id && x.uz === uz) id = x.id; }); if (!id) return null; return [ITEM[id][maydon]].concat(chalgituvchi(id, 3, [], maydon).map(function (x) { return ITEM[x][maydon] + " = " + ITEM[x].uz; })); };
   setInterval(function () { if (!L && S.yurak < MAX_YURAK) { var y = S.yurak; yurakTikla(); if (y !== S.yurak && S.kirgan && !modalRoot.innerHTML) chiz(); } }, 60000);
   chiz();
 })();
