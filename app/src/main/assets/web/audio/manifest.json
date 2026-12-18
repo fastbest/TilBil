@@ -11818,5 +11818,653 @@
   "ar": "إِنْجَازٌ",
   "eshitildi": "انجز",
   "skor": 0.89
+ },
+ "h_ta_a": {
+  "h": "6d99dd592ef0",
+  "ar": "تَ",
+  "eshitildi": "تأ! تأ! تأ!",
+  "skor": 0.67
+ },
+ "h_tha_a": {
+  "h": "7cb3e9e32426",
+  "ar": "ثَ",
+  "eshitildi": "ص .. ص .. ص ..",
+  "skor": 0.0
+ },
+ "h_ja_a": {
+  "h": "edde666f4a92",
+  "ar": "جَ",
+  "eshitildi": "ج .. ج .. ج ..",
+  "skor": 1.0
+ },
+ "h_ha_a": {
+  "h": "bfc9a6813e9e",
+  "ar": "حَ",
+  "eshitildi": "ها! ها! ها!",
+  "skor": 0.0
+ },
+ "h_xa_a": {
+  "h": "e9ef82d9c351",
+  "ar": "خَ",
+  "eshitildi": "خ .. خ .. خ ..",
+  "skor": 1.0
+ },
+ "h_ta_i": {
+  "h": "3c02d3d17125",
+  "ar": "تِ",
+  "eshitildi": "تي تي تي",
+  "skor": 0.67
+ },
+ "h_tha_u": {
+  "h": "c6428ccc3d1a",
+  "ar": "ثُ",
+  "eshitildi": "س",
+  "skor": 0.0
+ },
+ "h_ja_i": {
+  "h": "5c834697217e",
+  "ar": "جِ",
+  "eshitildi": "ج.. ج.. ج..",
+  "skor": 1.0
+ },
+ "h_ha_u": {
+  "h": "e34f56ae2db4",
+  "ar": "حُ",
+  "eshitildi": "هههه",
+  "skor": 0.0
+ },
+ "h_xa_i": {
+  "h": "f4a7b3f078a5",
+  "ar": "خِ",
+  "eshitildi": "خي, خي, خي",
+  "skor": 0.67
+ },
+ "h_w_ab": {
+  "h": "9c7fd1900281",
+  "ar": "أَبٌ",
+  "eshitildi": "أبن",
+  "skor": 0.8
+ },
+ "h_w_ax": {
+  "h": "96dbec4c4d11",
+  "ar": "أَخٌ",
+  "eshitildi": "أخون",
+  "skor": 0.67
+ },
+ "h_w_taj": {
+  "h": "f4c6465f22d1",
+  "ar": "تَاجٌ",
+  "eshitildi": "تاجن",
+  "skor": 0.86
+ },
+ "h_w_bahatha": {
+  "h": "7336aea7ea9a",
+  "ar": "بَحَثَ",
+  "eshitildi": "بحثة",
+  "skor": 0.86
+ },
+ "h_w_thabata": {
+  "h": "4ad4210a3eff",
+  "ar": "ثَبَتَ",
+  "eshitildi": "ثبت",
+  "skor": 1.0
+ },
+ "h_da_a": {
+  "h": "3100f5033fe3",
+  "ar": "دَ",
+  "eshitildi": "دا دا دا",
+  "skor": 0.67
+ },
+ "h_za_a": {
+  "h": "1d705c7f47ff",
+  "ar": "ذَ",
+  "eshitildi": "ذ .. ذ .. ذ",
+  "skor": 1.0
+ },
+ "h_ra_a": {
+  "h": "74f849b44729",
+  "ar": "رَ",
+  "eshitildi": "را را",
+  "skor": 0.57
+ },
+ "h_zy_a": {
+  "h": "23af37d48b3c",
+  "ar": "زَ",
+  "eshitildi": "زا",
+  "skor": 0.4
+ },
+ "h_sa_a": {
+  "h": "139a88219728",
+  "ar": "سَ",
+  "eshitildi": "س",
+  "skor": 0.5
+ },
+ "h_sha_a": {
+  "h": "d39ddafdfc8b",
+  "ar": "شَ",
+  "eshitildi": "شا .. شا .. شا",
+  "skor": 0.67
+ },
+ "h_sod_a": {
+  "h": "d6aad9d88cec",
+  "ar": "صَ",
+  "eshitildi": "س .. س .. س ..",
+  "skor": 0.0
+ },
+ "h_da_u": {
+  "h": "a8f4d97858a7",
+  "ar": "دُ",
+  "eshitildi": "ده ده ده",
+  "skor": 0.67
+ },
+ "h_za_i": {
+  "h": "7d0e44e2f436",
+  "ar": "ذِ",
+  "eshitildi": "ز.. ز.. ز..",
+  "skor": 0.0
+ },
+ "h_ra_u": {
+  "h": "78ca62f5a8b4",
+  "ar": "رُ",
+  "eshitildi": "بره ره ره",
+  "skor": 0.6
+ },
+ "h_zy_i": {
+  "h": "f076575882ad",
+  "ar": "زِ",
+  "eshitildi": "زي زي",
+  "skor": 0.57
+ },
+ "h_sa_u": {
+  "h": "b00d2410a577",
+  "ar": "سُ",
+  "eshitildi": "س",
+  "skor": 0.5
+ },
+ "h_sha_i": {
+  "h": "3439a0eb6c23",
+  "ar": "شِ",
+  "eshitildi": "شه شه شه",
+  "skor": 0.67
+ },
+ "h_sod_u": {
+  "h": "6d6f08dcc694",
+  "ar": "صُ",
+  "eshitildi": "سو! سو! سو!",
+  "skor": 0.0
+ },
+ "h_w_darasa": {
+  "h": "cf76ae6af782",
+  "ar": "دَرَسَ",
+  "eshitildi": "درسة",
+  "skor": 0.86
+ },
+ "h_w_xaraja": {
+  "h": "776baca5e3df",
+  "ar": "خَرَجَ",
+  "eshitildi": "خرجة",
+  "skor": 0.86
+ },
+ "h_w_shariba": {
+  "h": "a5478f49019b",
+  "ar": "شَرِبَ",
+  "eshitildi": "شريبة",
+  "skor": 0.75
+ },
+ "h_w_sabara": {
+  "h": "a8b5e9a2a13c",
+  "ar": "صَبَرَ",
+  "eshitildi": "صبرا",
+  "skor": 0.86
+ },
+ "h_w_harasa": {
+  "h": "4bee174266bd",
+  "ar": "حَرَسَ",
+  "eshitildi": "حرسة",
+  "skor": 0.86
+ },
+ "h_zod_a": {
+  "h": "caeab8db58d0",
+  "ar": "ضَ",
+  "eshitildi": "ذه ذه",
+  "skor": 0.0
+ },
+ "h_to_a": {
+  "h": "41a7d4a3075f",
+  "ar": "طَ",
+  "eshitildi": "بأ بأ بأ",
+  "skor": 0.0
+ },
+ "h_zo_a": {
+  "h": "b79ec8599268",
+  "ar": "ظَ",
+  "eshitildi": "ز",
+  "skor": 0.0
+ },
+ "h_ayn_a": {
+  "h": "b7e9d1709b48",
+  "ar": "عَ",
+  "eshitildi": "اه اه اه",
+  "skor": 0.0
+ },
+ "h_gay_a": {
+  "h": "28031bfaa750",
+  "ar": "غَ",
+  "eshitildi": "ر ر ر",
+  "skor": 0.0
+ },
+ "h_fa_a": {
+  "h": "269d744d0f43",
+  "ar": "فَ",
+  "eshitildi": "ف ف ف",
+  "skor": 1.0
+ },
+ "h_qa_a": {
+  "h": "0c1c447a6148",
+  "ar": "قَ",
+  "eshitildi": "ك .. ك .. ك ..",
+  "skor": 0.0
+ },
+ "h_zod_i": {
+  "h": "69658fad4634",
+  "ar": "ضِ",
+  "eshitildi": "ب ب ب",
+  "skor": 0.0
+ },
+ "h_to_u": {
+  "h": "9226bea7f714",
+  "ar": "طُ",
+  "eshitildi": "بو بو بو",
+  "skor": 0.0
+ },
+ "h_zo_u": {
+  "h": "1e1898f01201",
+  "ar": "ظُ",
+  "eshitildi": "ز ز",
+  "skor": 0.0
+ },
+ "h_ayn_i": {
+  "h": "e1cb58222a6f",
+  "ar": "عِ",
+  "eshitildi": "ايه؟ ايه؟ ايه؟",
+  "skor": 0.0
+ },
+ "h_gay_u": {
+  "h": "a021a76af4d8",
+  "ar": "غُ",
+  "eshitildi": "ر",
+  "skor": 0.0
+ },
+ "h_fa_i": {
+  "h": "6200c73a0efd",
+  "ar": "فِ",
+  "eshitildi": "ف .. ف .. ف ..",
+  "skor": 1.0
+ },
+ "h_qa_u": {
+  "h": "7757b1f2d744",
+  "ar": "قُ",
+  "eshitildi": "كو.. كو.. كو..",
+  "skor": 0.0
+ },
+ "h_w_fataha": {
+  "h": "396ce2b1f307",
+  "ar": "فَتَحَ",
+  "eshitildi": "فتحة",
+  "skor": 0.86
+ },
+ "h_w_tabaxa": {
+  "h": "32091dd5bb7d",
+  "ar": "طَبَخَ",
+  "eshitildi": "طبحة",
+  "skor": 0.57
+ },
+ "h_w_arafa": {
+  "h": "4ae0612d666e",
+  "ar": "عَرَفَ",
+  "eshitildi": "عرفة",
+  "skor": 0.86
+ },
+ "h_w_garasa": {
+  "h": "59dfe899708c",
+  "ar": "غَرَسَ",
+  "eshitildi": "غرسة",
+  "skor": 0.86
+ },
+ "h_w_saqata": {
+  "h": "45caea55b67a",
+  "ar": "سَقَطَ",
+  "eshitildi": "سقط",
+  "skor": 1.0
+ },
+ "h_la_a": {
+  "h": "bcb154a60cda",
+  "ar": "لَ",
+  "eshitildi": "لا لا لا",
+  "skor": 0.67
+ },
+ "h_na_a": {
+  "h": "9cdf376d6086",
+  "ar": "نَ",
+  "eshitildi": "نا نا نا",
+  "skor": 0.67
+ },
+ "h_hh_a": {
+  "h": "a5498ff439c7",
+  "ar": "هَ",
+  "eshitildi": "ها ها",
+  "skor": 0.57
+ },
+ "h_va_a": {
+  "h": "bf5afc9b82be",
+  "ar": "وَ",
+  "eshitildi": "وااااااااا",
+  "skor": 0.15
+ },
+ "h_ya_a": {
+  "h": "404fa5775939",
+  "ar": "يَ",
+  "eshitildi": "yeah yeah yeah",
+  "skor": 0.0
+ },
+ "h_la_i": {
+  "h": "8dd92ae02949",
+  "ar": "لِ",
+  "eshitildi": "للللل",
+  "skor": 0.75
+ },
+ "h_na_u": {
+  "h": "1c950fafdb78",
+  "ar": "نُ",
+  "eshitildi": "لا! لا! لا!",
+  "skor": 0.0
+ },
+ "h_hh_u": {
+  "h": "00568af711d1",
+  "ar": "هُ",
+  "eshitildi": "هو هو هو",
+  "skor": 0.67
+ },
+ "h_w_kataba": {
+  "h": "683384683da1",
+  "ar": "كَتَبَ",
+  "eshitildi": "كتبة",
+  "skor": 0.86
+ },
+ "h_w_zahaba": {
+  "h": "0569c78d49a3",
+  "ar": "ذَهَبَ",
+  "eshitildi": "ذهب",
+  "skor": 1.0
+ },
+ "h_w_jalasa": {
+  "h": "332d27cca050",
+  "ar": "جَلَسَ",
+  "eshitildi": "جلسة",
+  "skor": 0.86
+ },
+ "h_w_valad": {
+  "h": "b19d5bfbc911",
+  "ar": "وَلَدٌ",
+  "eshitildi": "ولد",
+  "skor": 1.0
+ },
+ "h_w_yad": {
+  "h": "f19967e3df40",
+  "ar": "يَدٌ",
+  "eshitildi": "يد",
+  "skor": 1.0
+ },
+ "h_baa": {
+  "h": "65e02a1a1e88",
+  "ar": "بَا",
+  "eshitildi": "با با با",
+  "skor": 1.0
+ },
+ "h_bii": {
+  "h": "3c775de2c05e",
+  "ar": "بِي",
+  "eshitildi": "بي بي بي",
+  "skor": 1.0
+ },
+ "h_buu": {
+  "h": "f239844073cc",
+  "ar": "بُو",
+  "eshitildi": "بوه بوه بوه",
+  "skor": 0.8
+ },
+ "h_naa": {
+  "h": "513e59b07847",
+  "ar": "نَا",
+  "eshitildi": "نا نا نا",
+  "skor": 1.0
+ },
+ "h_nii": {
+  "h": "2bace9994f53",
+  "ar": "نِي",
+  "eshitildi": "ني",
+  "skor": 0.5
+ },
+ "h_nuu": {
+  "h": "3d1400ff27bb",
+  "ar": "نُو",
+  "eshitildi": "نو نو نو",
+  "skor": 1.0
+ },
+ "h_tan_un": {
+  "h": "8c19d4778ea8",
+  "ar": "بٌ",
+  "eshitildi": "ب.. ب.. ب..",
+  "skor": 1.0
+ },
+ "h_tan_in": {
+  "h": "69c6f0728847",
+  "ar": "بٍ",
+  "eshitildi": "ب ب ب",
+  "skor": 1.0
+ },
+ "h_tan_an": {
+  "h": "7cbb5d33ef36",
+  "ar": "بًا",
+  "eshitildi": "ب .. ب .. ب",
+  "skor": 0.67
+ },
+ "h_al_bab": {
+  "h": "2b66ad6f726d",
+  "ar": "الْبَابُ",
+  "eshitildi": "الباب",
+  "skor": 1.0
+ },
+ "h_al_qamar": {
+  "h": "b2c2cece9993",
+  "ar": "الْقَمَرُ",
+  "eshitildi": "القمر",
+  "skor": 1.0
+ },
+ "h_ash_shams": {
+  "h": "a8300c9be04f",
+  "ar": "الشَّمْسُ",
+  "eshitildi": "الشمس",
+  "skor": 1.0
+ },
+ "h_an_nur": {
+  "h": "8a1cbfcffc77",
+  "ar": "النُّورُ",
+  "eshitildi": "النور",
+  "skor": 1.0
+ },
+ "h_madrasa": {
+  "h": "32145ec74d00",
+  "ar": "مَدْرَسَةٌ",
+  "eshitildi": "مدرسة",
+  "skor": 1.0
+ },
+ "r_0": {
+  "h": "f213ae86e9fc",
+  "ar": "٠",
+  "eshitildi": "صفر",
+  "skor": 1.0
+ },
+ "r_1": {
+  "h": "a98f6cecc9c5",
+  "ar": "١",
+  "eshitildi": "واحد",
+  "skor": 1.0
+ },
+ "r_2": {
+  "h": "73357d5c316c",
+  "ar": "٢",
+  "eshitildi": "إثنان",
+  "skor": 1.0
+ },
+ "r_3": {
+  "h": "bb828be1711e",
+  "ar": "٣",
+  "eshitildi": "ثلاثة",
+  "skor": 1.0
+ },
+ "r_4": {
+  "h": "03c793e4f5a5",
+  "ar": "٤",
+  "eshitildi": "أربًا",
+  "skor": 0.67
+ },
+ "r_5": {
+  "h": "0b61baa9dc5a",
+  "ar": "٥",
+  "eshitildi": "خمسة",
+  "skor": 1.0
+ },
+ "r_6": {
+  "h": "375e0a5366fb",
+  "ar": "٦",
+  "eshitildi": "ستة",
+  "skor": 1.0
+ },
+ "r_7": {
+  "h": "62ed43b48a4b",
+  "ar": "٧",
+  "eshitildi": "سبا",
+  "skor": 0.57
+ },
+ "r_8": {
+  "h": "d2d26c71654c",
+  "ar": "٨",
+  "eshitildi": "ثمانية",
+  "skor": 1.0
+ },
+ "r_9": {
+  "h": "6ce0b3456999",
+  "ar": "٩",
+  "eshitildi": "تسع.",
+  "skor": 0.86
+ },
+ "r_10": {
+  "h": "bc9b1aa7c7f7",
+  "ar": "١٠",
+  "eshitildi": "عشرة",
+  "skor": 1.0
+ },
+ "r_sifr": {
+  "h": "95e7f0cc3c91",
+  "ar": "صِفْرٌ",
+  "eshitildi": "صفره",
+  "skor": 0.86
+ },
+ "r_11": {
+  "h": "f0c122abd10b",
+  "ar": "أَحَدَ عَشَرَ",
+  "eshitildi": "أحد عشر",
+  "skor": 1.0
+ },
+ "r_12": {
+  "h": "32264d687916",
+  "ar": "اثْنَا عَشَرَ",
+  "eshitildi": "إثنة عشر",
+  "skor": 0.86
+ },
+ "r_13": {
+  "h": "ef1f76c5b50c",
+  "ar": "ثَلَاثَةَ عَشَرَ",
+  "eshitildi": "ثلاثة عشر",
+  "skor": 1.0
+ },
+ "r_14": {
+  "h": "2d03100a4f5b",
+  "ar": "أَرْبَعَةَ عَشَرَ",
+  "eshitildi": "ارباعة عشر",
+  "skor": 0.94
+ },
+ "r_15": {
+  "h": "9c24d6b8d89d",
+  "ar": "خَمْسَةَ عَشَرَ",
+  "eshitildi": "خمسة عشر",
+  "skor": 1.0
+ },
+ "r_16": {
+  "h": "ff0fc196fe85",
+  "ar": "سِتَّةَ عَشَرَ",
+  "eshitildi": "ستة عشر",
+  "skor": 1.0
+ },
+ "r_17": {
+  "h": "5da60b7872ca",
+  "ar": "سَبْعَةَ عَشَرَ",
+  "eshitildi": "سبعة عشر",
+  "skor": 1.0
+ },
+ "r_18": {
+  "h": "0626e70a8e23",
+  "ar": "ثَمَانِيَةَ عَشَرَ",
+  "eshitildi": "ثمانية عشر",
+  "skor": 1.0
+ },
+ "r_19": {
+  "h": "3990861c110a",
+  "ar": "تِسْعَةَ عَشَرَ",
+  "eshitildi": "تسعة عشر",
+  "skor": 1.0
+ },
+ "r_50": {
+  "h": "d3af3b3b5c2f",
+  "ar": "خَمْسُونَ",
+  "eshitildi": "خمسون",
+  "skor": 1.0
+ },
+ "r_60": {
+  "h": "b4ec616ef3b7",
+  "ar": "سِتُّونَ",
+  "eshitildi": "ستون",
+  "skor": 1.0
+ },
+ "r_70": {
+  "h": "61e4c7cafb8c",
+  "ar": "سَبْعُونَ",
+  "eshitildi": "سبعون",
+  "skor": 1.0
+ },
+ "r_80": {
+  "h": "71789b8a8964",
+  "ar": "ثَمَانُونَ",
+  "eshitildi": "ثمانون",
+  "skor": 1.0
+ },
+ "r_90": {
+  "h": "acbce9ac14e2",
+  "ar": "تِسْعُونَ",
+  "eshitildi": "تسعون",
+  "skor": 1.0
+ },
+ "r_100": {
+  "h": "d8963479880b",
+  "ar": "مِائَةٌ",
+  "eshitildi": "مئة",
+  "skor": 0.86
+ },
+ "r_1000": {
+  "h": "32b19644dc4e",
+  "ar": "أَلْفٌ",
+  "eshitildi": "ألف",
+  "skor": 1.0
  }
 }
