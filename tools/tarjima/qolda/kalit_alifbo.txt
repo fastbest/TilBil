@@ -198,3 +198,10 @@ Oʻqish|Learning|Обучение
 Ovoz va eslatma|Sound and reminders|Звук и напоминания
 Mavzu|Theme|Тема
 Maʼlumotlar|Data|Данные
+{n} ta harf yodlangan|{n} letters memorised|Выучено букв: {n}
+Mashq qilamizmi?|Shall we practise?|Потренируемся?
+yodlangan|memorised|выучено
+oʻrganilmoqda|learning|учу
+hali yoʻq|not yet|пока нет
+takrorlash|review|повторить
+xatolarim|my mistakes|мои ошибки

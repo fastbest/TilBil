@@ -1024,3 +1024,45 @@ body.ari.qora .hq .boshlash-yorliq{background:#FFC20E;color:#1E1E1E;border-color
 body.qora .kalitcha{background:#37464F}
 body.qora .kalitcha.on{background:var(--yashil)}
 .pf-tozala{width:100%;text-align:center}
+/* ===== Ixcham Lugʻat + alifbo ===== */
+.lg-sahifa h2{margin:2px 0 10px;font-size:22px}
+.lg-stat>button{display:flex;flex-direction:column;align-items:center;gap:2px;border:0;border-left:1px solid var(--kul);background:none;font-family:inherit;color:inherit;padding:0;min-width:0}
+.lg-stat .r-qizil{color:#FF4B4B}.lg-stat b.qizil{color:#FF4B4B}
+.alifbo-karta{display:flex;align-items:center;gap:12px;width:100%;margin:10px 0 4px;padding:10px 12px;border:2px solid var(--kul);border-radius:16px;background:none;font-family:inherit;color:inherit;text-align:left;box-shadow:0 3px 0 var(--kul)}
+.alifbo-karta>.ik{width:20px;height:20px;color:var(--xira);flex:none}
+.halqa{flex:none}
+.ak-matn{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.ak-matn b{font-size:16px}
+.ak-matn small{font-size:12px;color:var(--xira);font-weight:700}
+.ak-harflar{display:flex;gap:3px;direction:rtl;margin-top:3px;overflow:hidden}
+.ak-harflar i{font-style:normal;font-size:17px;line-height:1.2;color:#D5D5D5}
+.ak-harflar i.ozgina{color:#F5C14A}.ak-harflar i.yod{color:#E09B00}
+.lg-sahifa .lugat-bolim{margin:16px 2px 4px;font-size:12px}
+.lg-sahifa .lugat-qator{padding:7px 2px;gap:10px}
+.lg-sahifa .lugat-qator .karnay{width:36px;height:36px;border-radius:11px}
+.lg-sahifa .lugat-qator .karnay .ik{width:18px;height:18px}
+.lg-sahifa .lugat-qator .uz{font-size:15px}
+.lg-sahifa .lugat-qator .oq{font-size:12.5px}
+.lg-sahifa .lugat-qator .ar{font-size:24px}
+.alifbo-oyna{max-height:88vh;overflow-y:auto}
+.ao-bosh{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.ao-bosh h3{margin:0;font-size:20px}
+.ao-bosh small{color:var(--xira);font-weight:700;font-size:13px}
+.ao-bosh>div{flex:1}
+.ao-yop{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--xira)}
+.alifbo-oyna>.tugma{width:100%;display:flex;align-items:center;justify-content:center;gap:8px}
+.alifbo-oyna>.tugma .ik{width:20px;height:20px}
+.ao-izoh{display:flex;gap:12px;justify-content:center;margin:10px 0 8px;font-size:11.5px;font-weight:700;color:var(--xira)}
+.ao-izoh i{display:inline-block;width:10px;height:10px;border-radius:3px;background:#EFEFEF;border:1px solid #DDD;margin-right:4px;vertical-align:-1px}
+.ao-izoh i.yod{background:#FFC20E;border-color:#E0A800}.ao-izoh i.ozgina{background:#FFE9A8;border-color:#F5C14A}
+.ao-jadval{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;direction:rtl}
+.ao-harf{direction:ltr;border:2px solid #EDEDED;border-radius:14px;background:#FAFAFA;padding:6px 2px 5px;display:flex;flex-direction:column;align-items:center;font-family:inherit;color:#C8C8C8}
+.ao-harf .ar{font-size:30px;line-height:1.3}
+.ao-harf small{font-size:10.5px;font-weight:700}
+.ao-harf.ozgina{background:#FFF6D6;border-color:#FBD970;color:#B98400}
+.ao-harf.yod{background:#FFC20E;border-color:#E0A800;color:#1E1E1E;box-shadow:0 3px 0 #E0A800}
+.ao-harf.chal{animation:ao-chal .35s ease}
+@keyframes ao-chal{40%{transform:scale(1.12)}}
+body.qora .ao-harf{background:#1F2A30;border-color:#2C3A41;color:#4E6069}
+body.qora .ao-harf.ozgina{background:#3A3215;border-color:#6B5A1E;color:#F5C14A}
+body.qora .ak-harflar i{color:#3A4A52}

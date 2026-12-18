@@ -1249,20 +1249,66 @@
   }
 
   // --- Lug'at ---
+  // ===== Alifbo: yodlanganlik foizi va harflar jadvali =====
+  function harflarRoyxat() { return D.items.filter(function (x) { return x.harfnom; }).map(function (x) { return x.id; }); }
+  function alifboFoiz() {
+    var h = harflarRoyxat(), s = 0, yod = 0;
+    h.forEach(function (id) { var g = sozKuchi(id); s += Math.min(g, 3); if (g >= 3) yod++; });
+    return { foiz: h.length ? Math.round(100 * s / (h.length * 3)) : 0, yod: yod, jami: h.length };
+  }
+  function halqa(foiz, kat) {
+    var r = 21, c = 2 * Math.PI * r;
+    return '<svg class="halqa" viewBox="0 0 52 52" width="' + kat + '" height="' + kat + '"><circle cx="26" cy="26" r="' + r + '" fill="none" stroke="var(--kul)" stroke-width="6"/>' +
+      '<circle cx="26" cy="26" r="' + r + '" fill="none" stroke="var(--yashil)" stroke-width="6" stroke-linecap="round" stroke-dasharray="' + (c * foiz / 100).toFixed(1) + ' ' + c.toFixed(1) + '" transform="rotate(-90 26 26)"/>' +
+      '<text x="26" y="30.5" text-anchor="middle" font-size="12.5" font-weight="900" fill="currentColor">' + foiz + '%</text></svg>';
+  }
+  // «Mashq qilamizmi?» — tugallanmagan alifbo darsi boʻlsa, oʻsha darsga; boʻlmasa eng zaif harflar bilan mashq
+  function harfMashq() {
+    for (var k = 0; k < DARSLAR.length; k++) {
+      if (String(D.units[DARSLAR[k].u].id).charAt(0) !== "h") break;
+      if (!S.tugagan[DARSLAR[k].kalit]) { yopModal(); return darsniBoshla(k, false); }
+    }
+    var h = harflarRoyxat(), tanlov = aralash(h).sort(function (a, b) { return sozKuchi(a) - sozKuchi(b); }).slice(0, 8);
+    var m = aralash(tanlov).map(function (id) { var r = Math.random(); return { tur: r < 0.3 ? "ar2uz" : r < 0.55 ? "tingla" : r < 0.8 ? "shakl" : "uz2ar", id: id }; });
+    yopModal(); yurakTikla();
+    L = { i: -1, takror: true, rejim: "harf", navbat: tayyorla(m, h), jami: m.length, bajarildi: 0, xato: 0, javob: null };
+    mashqChiz();
+  }
+  function alifboOyna() {
+    var f = alifboFoiz();
+    var p = el('<div class="parda"><div class="varaq alifbo-oyna"><div class="ao-bosh">' + halqa(f.foiz, 56) + '<div><h3>' + t("Alifbo") + '</h3><small>' +
+      t("{n} ta harf yodlangan").replace("{n}", f.yod + "/" + f.jami) + '</small></div><button class="ao-yop" id="ao-yop">' + ik("x") + '</button></div>' +
+      '<button class="tugma" id="ao-mashq">' + ik("dumbbell") + ' ' + t("Mashq qilamizmi?") + '</button>' +
+      '<div class="ao-izoh"><span><i class="yod"></i>' + t("yodlangan") + '</span><span><i class="ozgina"></i>' + t("oʻrganilmoqda") + '</span><span><i></i>' + t("hali yoʻq") + '</span></div>' +
+      '<div class="ao-jadval">' + harflarRoyxat().map(function (id) {
+        var g = sozKuchi(id), it = ITEM[id];
+        return '<button class="ao-harf ' + (g >= 3 ? "yod" : g >= 1 ? "ozgina" : "") + '" data-id="' + id + '"><span class="ar">' + it.ar + '</span><small>' + esc(t(it.oq || it.uz)) + '</small></button>';
+      }).join("") + '</div></div></div>');
+    modalRoot.innerHTML = ""; modalRoot.appendChild(p);
+    p.onclick = function (e) { if (e.target === p) yopModal(); };
+    $("#ao-yop", p).onclick = yopModal;
+    $("#ao-mashq", p).onclick = harfMashq;
+    $$(".ao-harf", p).forEach(function (b) { b.onclick = function () { oyna(b.getAttribute("data-id")); b.classList.remove("chal"); void b.offsetWidth; b.classList.add("chal"); }; });
+    orqaga = function () { yopModal(); return true; };
+  }
   function lugatEkran() {
     var sozN = 0, iboraN = 0;
-    Object.keys(S.organilgan).forEach(function (id) { if (ITEM[id]) { if (kopSozli(ITEM[id])) iboraN++; else sozN++; } });
-    var html = '<div class="ekran">' + yuqoriPanel() + '<div class="sahifa"><h2>' + t("Lugʻat") + '</h2>' +
-      '<div class="statlar"><div><span>' + ik("a-large-small") + '</span><div><b>' + sozN + '</b><small>' + t("soʻz") + '</small></div></div>' +
-      '<div><span>' + ik("message-circle") + '</span><div><b>' + iboraN + '</b><small>' + t("ibora va gap") + '</small></div></div></div>' +
-      '<div class="takror-markaz"><button class="tm-karta" id="tm-srs"><span class="tm-ikon">' + ik("refresh-cw") + '</span><b>' + muddatiKelgan().length + '</b><small>' + t("Bugun takrorlash vaqti kelgan soʻzlar") + '</small></button>' +
-      '<button class="tm-karta xato" id="tm-xato"><span class="tm-ikon">' + ik("circle-x") + '</span><b>' + (S.xatolar || []).length + '</b><small>' + t("Xatolarim — ustida ishlash") + '</small></button></div>', bor = false;
+    Object.keys(S.organilgan).forEach(function (id) { if (ITEM[id] && !yakkaHarf(id)) { if (kopSozli(ITEM[id])) iboraN++; else sozN++; } });
+    var af = alifboFoiz();
+    var html = '<div class="ekran">' + yuqoriPanel() + '<div class="sahifa lg-sahifa"><h2>' + t("Lugʻat") + '</h2>' +
+      '<div class="pf-stat lg-stat">' +
+      '<div><span class="r-kok">' + ik("a-large-small") + '</span><b>' + sozN + '</b><small>' + t("soʻz") + '</small></div>' +
+      '<div><span class="r-yashil">' + ik("message-circle") + '</span><b>' + iboraN + '</b><small>' + t("ibora va gap") + '</small></div>' +
+      '<button id="tm-srs"><span class="r-kok">' + ik("refresh-cw") + '</span><b>' + muddatiKelgan().length + '</b><small>' + t("takrorlash") + '</small></button>' +
+      '<button id="tm-xato"><span class="r-qizil">' + ik("circle-x") + '</span><b class="qizil">' + (S.xatolar || []).length + '</b><small>' + t("xatolarim") + '</small></button></div>' +
+      '<button class="alifbo-karta" id="alifbo-k">' + halqa(af.foiz, 52) + '<span class="ak-matn"><b>' + t("Alifbo") + '</b><small>' +
+      t("{n} ta harf yodlangan").replace("{n}", af.yod + "/" + af.jami) + '</small><span class="ak-harflar ar">' +
+      harflarRoyxat().slice(0, 14).map(function (id) { return '<i class="' + (sozKuchi(id) >= 3 ? "yod" : sozKuchi(id) >= 1 ? "ozgina" : "") + '">' + ITEM[id].ar + '</i>'; }).join("") + '</span></span>' + ik("chevron-right") + '</button>', bor = false;
     D.units.forEach(function (u) {
-      var ids = [].concat.apply([], u.darslar).filter(function (id) { return S.organilgan[id]; });
+      var ids = [].concat.apply([], u.darslar).filter(function (id, k, a) { return S.organilgan[id] && !yakkaHarf(id) && a.indexOf(id) === k; });
       if (!ids.length) return;
       bor = true;
-      var jami = [].concat.apply([], u.darslar).length;
-      html += '<div class="lugat-bolim">' + (IKON[u.ikon] ? ik(u.ikon) : '<span class="ar">' + u.ikon + '</span>') + " " + t(u.nom) + ' · ' + ids.length + "/" + jami + '</div>';
+      html += '<div class="lugat-bolim">' + (IKON[u.ikon] ? ik(u.ikon) : '<span class="ar">' + u.ikon + '</span>') + " " + t(u.nom) + ' · ' + ids.length + '</div>';
       ids.forEach(function (id) {
         var it = ITEM[id];
         html += '<div class="lugat-qator"><button class="karnay" data-id="' + id + '">' + ik("volume-2") + '</button><div class="chap"><div class="uz">' +
@@ -1276,6 +1322,7 @@
     $$(".lugat-qator .karnay").forEach(function (b) { b.onclick = function () { oyna(b.getAttribute("data-id")); }; });
     $("#tm-srs").onclick = function () { darsniBoshla(-1, true, "srs"); };
     $("#tm-xato").onclick = function () { darsniBoshla(-1, true, "xato"); };
+    $("#alifbo-k").onclick = alifboOyna;
   }
 
   // Suhbatdoshlar uchun yuzsiz (koʻz, burun, qoshsiz) avatarlar
