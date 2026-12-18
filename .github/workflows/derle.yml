@@ -14,6 +14,8 @@ on:
       - tools/ses_gemini.py
       - tools/ses_eleven.py
       - .github/workflows/ses-yarat.yml
+      - tools/tarjima/**
+      - .github/workflows/tarjima.yml
   workflow_dispatch:
 permissions:
   contents: write
