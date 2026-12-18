@@ -1611,7 +1611,7 @@
       [660, 880, 1320].forEach(function (fr, q) { nota(fr, uzun + q * 0.13, 0.32, "sine", 0.11); });
     } catch (e) {}
   }
-  // Radio ovozi: telefon/radio karnayiday tor chastota, biroz «qumlilik» va fonda yengil shitirlash (Web Audio)
+  // Radio ovozi: telefon/radio karnayiday tor chastota, juda yengil rang (Web Audio), fon shovqinisiz
   var radioManba = null;
   function radioToxtat() { if (radioManba) { try { radioManba.stop(); } catch (e) {} radioManba = null; } }
   function radioOvoz(url, tugadi) {
@@ -1633,17 +1633,10 @@
           ws.curve = egri;
           var g = actx.createGain(); g.gain.value = 0.9;
           src.connect(hp); hp.connect(pk); pk.connect(lp); lp.connect(ws); ws.connect(g); g.connect(actx.destination);
-          // fon shitirlashi
-          var n = actx.sampleRate * 2, nb = actx.createBuffer(1, n, actx.sampleRate), d = nb.getChannelData(0);
-          for (var q = 0; q < n; q++) d[q] = (Math.random() * 2 - 1) * (Math.random() < 0.002 ? 1 : 0.25);
-          var sh = actx.createBufferSource(); sh.buffer = nb; sh.loop = true;
-          var shf = actx.createBiquadFilter(); shf.type = "bandpass"; shf.frequency.value = 2500; shf.Q.value = 0.7;
-          var shg = actx.createGain(); shg.gain.value = 0.018;
-          sh.connect(shf); shf.connect(shg); shg.connect(actx.destination);
-          sh.start(t0); src.start(t0);
+          src.start(t0);
           var tamom = false;
-          src.onended = function () { if (tamom) return; tamom = true; try { sh.stop(); } catch (e) {} if (radioManba === boshqaruv) radioManba = null; tugadi(); };
-          var boshqaruv = { stop: function () { tamom = true; try { src.stop(); sh.stop(); } catch (e) {} } };
+          src.onended = function () { if (tamom) return; tamom = true; if (radioManba === boshqaruv) radioManba = null; tugadi(); };
+          var boshqaruv = { stop: function () { tamom = true; try { src.stop(); } catch (e) {} } };
           radioManba = boshqaruv;
         }, oddiy);
       };
