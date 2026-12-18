@@ -205,3 +205,8 @@ oʻrganilmoqda|learning|учу
 hali yoʻq|not yet|пока нет
 takrorlash|review|повторить
 xatolarim|my mistakes|мои ошибки
+EFIRDA|ON AIR|В ЭФИРЕ
+{n}-koʻrsatuv|Show {n}|Передача {n}
+Oldingi koʻrsatuv|Previous show|Предыдущая передача
+Keyingi koʻrsatuv|Next show|Следующая передача
+Darajangizga mos suhbatlar — koʻrsatuvma-koʻrsatuv|Dialogues for your level, show after show|Диалоги твоего уровня — передача за передачей

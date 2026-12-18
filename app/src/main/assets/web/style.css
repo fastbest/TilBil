@@ -1066,3 +1066,30 @@ body.qora .kalitcha.on{background:var(--yashil)}
 body.qora .ao-harf{background:#1F2A30;border-color:#2C3A41;color:#4E6069}
 body.qora .ao-harf.ozgina{background:#3A3215;border-color:#6B5A1E;color:#F5C14A}
 body.qora .ak-harflar i{color:#3A4A52}
+/* ===== TilBil radio (retro radio) ===== */
+.radio2{text-align:center}
+.rd-sahna{display:flex;justify-content:center;margin:-4px 0 2px}
+.rd-svg{width:210px;height:auto;overflow:visible}
+.rd-tolqin path{fill:none;stroke:var(--yashil);stroke-width:4;stroke-linecap:round;opacity:0}
+.rd-bar{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(.25)}
+.rd-strelka{transition:transform .6s ease}
+.efirda .rd-bar{animation:rd-bar .9s ease-in-out infinite alternate}
+.efirda .rd-tolqin path{animation:rd-tolqin 1.6s ease-out infinite}
+.efirda .rd-tolqin path:nth-child(2){animation-delay:.25s}.efirda .rd-tolqin path:nth-child(3){animation-delay:.5s}
+.efirda .rd-svg{animation:rd-silk .5s ease-in-out infinite alternate}
+@keyframes rd-bar{0%{transform:scaleY(.2)}50%{transform:scaleY(.9)}100%{transform:scaleY(.45)}}
+@keyframes rd-tolqin{0%{opacity:0}30%{opacity:1}100%{opacity:0}}
+@keyframes rd-silk{from{transform:translateY(0)}to{transform:translateY(-2px)}}
+.rd-efir{display:flex;flex-direction:column;align-items:center;gap:2px;margin:4px 0 6px}
+.rd-live{display:inline-flex;align-items:center;gap:4px;font-size:10.5px;font-weight:900;letter-spacing:.8px;color:#fff;background:#AFAFAF;border-radius:8px;padding:2px 8px}
+.rd-live .ik{width:12px;height:12px}
+.efirda .rd-live{background:#FF4B4B;animation:rd-mil 1.2s ease-in-out infinite}
+@keyframes rd-mil{50%{opacity:.6}}
+.rd-efir b{font-size:18px}
+.rd-efir small{color:var(--xira);font-weight:700;font-size:12px}
+.radio2 .radio-ekran{min-height:96px;margin:4px 0 6px}
+.rd-chiziq{height:6px;border-radius:3px;background:var(--kul);overflow:hidden;margin:0 4px 4px}
+.rd-chiziq i{display:block;height:100%;background:var(--yashil);transition:width .4s}
+.radio2 .radio-boshqar .asosiy{background:var(--yashil);color:#1E1E1E;box-shadow:0 4px 0 var(--yashil-q)}
+.radio2 .radio-boshqar button{color:var(--matn)}
+body.qora .rd-svg line,body.qora .rd-svg circle[fill="#3a3a3a"]{stroke:#aaa}

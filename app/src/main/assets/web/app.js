@@ -1363,7 +1363,7 @@
     toxtat();
     var html = '<div class="ekran">' + yuqoriPanel() + '<div class="sahifa"><h2>' + t("Suhbatlar") + '</h2>' +
       '<p class="izoh-matn">' + t("Tinglang, qarang va takrorlang. Har bir gapni bosib eshiting.") + '</p>' +
-      '<button class="radio-karta" id="radio-b"><span class="ikon">' + ik("radio") + '</span><span class="nom"><b>' + t("TilBil radio") + '</b><small>' + t("Ochilgan suhbatlarni ketma-ket tinglang") + '</small></span>' + ik("play") + '</button>';
+      '<button class="radio-karta" id="radio-b"><span class="ikon">' + ik("radio") + '</span><span class="nom"><b>' + t("TilBil radio") + '</b><small>' + t("Darajangizga mos suhbatlar — koʻrsatuvma-koʻrsatuv") + '</small></span>' + ik("play") + '</button>';
     var oldingi = 0;
     SH.mavzular.forEach(function (m, i) {
       var korildi = (S.suhbat || {})[m.id], mq = (S.suhbatMashq || {})[m.id];
@@ -1597,41 +1597,101 @@
   }
 
   // ================= G: TilBil radio =================
-  function radioOyna() {
-    var royxat = [];
+  // ===== TilBil radio: koʻrsatuvlar (har biri — bitta suhbat mavzusi), retro radio, efir ovozi =====
+  function radioShovqin(uzun) { // sozlash shitirlashi + qoʻngʻiroqcha (efir boshlanishi)
+    if (!S.effekt) return;
+    try {
+      actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+      var n = Math.floor(actx.sampleRate * uzun), buf = actx.createBuffer(1, n, actx.sampleRate), d = buf.getChannelData(0);
+      for (var k = 0; k < n; k++) d[k] = (Math.random() * 2 - 1) * (0.5 + 0.5 * Math.sin(k / n * Math.PI));
+      var src = actx.createBufferSource(), f = actx.createBiquadFilter(), g = actx.createGain(), t0 = actx.currentTime;
+      src.buffer = buf; f.type = "bandpass"; f.Q.value = 1.2; f.frequency.setValueAtTime(600, t0); f.frequency.exponentialRampToValueAtTime(3200, t0 + uzun * 0.7); f.frequency.exponentialRampToValueAtTime(1400, t0 + uzun);
+      g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(0.09, t0 + 0.08); g.gain.exponentialRampToValueAtTime(0.0001, t0 + uzun);
+      src.connect(f); f.connect(g); g.connect(actx.destination); src.start(t0); src.stop(t0 + uzun);
+      [660, 880, 1320].forEach(function (fr, q) { nota(fr, uzun + q * 0.13, 0.32, "sine", 0.11); });
+    } catch (e) {}
+  }
+  function radioKorsatuvlar() {
+    var G = ["0", "A1", "A2", "B1", "B2+"], chek = Math.min(G.length - 1, G.indexOf(joriyDaraja()) + 1), r = [];
     SH.mavzular.forEach(function (m) {
-      if (!(S.suhbat || {})[m.id]) return;
-      m.suhbatlar.forEach(function (s) { s.qatorlar.forEach(function (q) { royxat.push({ id: q.id, ar: q.ar, uz: q.uz, nom: m.nom }); }); });
-      royxat.push({ id: m.matn.id, ar: m.matn.ar, uz: m.matn.uz, nom: m.nom });
+      var ochilgan = !!(S.suhbat || {})[m.id];
+      if (!ochilgan && G.indexOf(drGuruh(m.cefr)) > Math.max(chek, 1)) return;
+      var q = []; m.suhbatlar.forEach(function (sb) { sb.qatorlar.forEach(function (x) { q.push({ id: x.id, ar: x.ar, uz: x.uz }); }); });
+      if (m.matn) q.push({ id: m.matn.id, ar: m.matn.ar, uz: m.matn.uz });
+      r.push({ id: m.id, nom: m.nom, cefr: m.cefr, ikon: m.ikon, q: q, ochilgan: ochilgan });
     });
-    if (!royxat.length) return xabar("radio", t("Radio boʻsh"), t("Avval bir nechta suhbatni oching — radio ochilgan suhbatlardan tuziladi."));
-    var i = S.radioI && S.radioI < royxat.length ? S.radioI : 0, oynayapti = false, tok = null;
-    var p = el('<div class="parda"><div class="varaq radio"><div class="xabar-ikon">' + ik("radio") + '</div><h3>' + t("TilBil radio") + '</h3><p class="radio-izoh">' + royxat.length + ' ' + t("ta yozuv · ochilgan suhbatlaringizdan") + '</p>' +
-      '<div class="radio-ekran"><small id="rd-nom"></small><div class="ar" id="rd-ar"></div><div class="uz" id="rd-uz"></div></div>' +
-      '<div class="radio-boshqar"><button id="rd-old">' + ik("skip-back") + '</button><button class="asosiy" id="rd-oyna">' + ik("play") + '</button><button id="rd-key">' + ik("skip-forward") + '</button></div>' +
+    return r;
+  }
+  function radioSvg() {
+    var panjara = ""; for (var y = 0; y < 5; y++) for (var x = 0; x < 6; x++) panjara += '<circle cx="' + (38 + x * 11) + '" cy="' + (92 + y * 11) + '" r="3.2"/>';
+    var bar = ""; for (var b = 0; b < 7; b++) bar += '<rect class="rd-bar" style="animation-delay:' + (b * 0.11) + 's" x="' + (130 + b * 9) + '" y="94" width="5" height="44" rx="2.5"/>';
+    return '<svg class="rd-svg" viewBox="0 0 240 180" aria-hidden="true">' +
+      '<g class="rd-tolqin"><path d="M168 30a22 22 0 0 1 0 30"/><path d="M178 22a34 34 0 0 1 0 46"/><path d="M188 14a46 46 0 0 1 0 62"/></g>' +
+      '<line x1="150" y1="58" x2="166" y2="18" stroke="#3a3a3a" stroke-width="4" stroke-linecap="round"/><circle cx="166" cy="17" r="5" fill="#3a3a3a"/>' +
+      '<rect x="20" y="56" width="200" height="110" rx="22" fill="var(--yashil)"/><rect x="20" y="56" width="200" height="110" rx="22" fill="url(#rd-yal)"/>' +
+      '<rect x="26" y="150" width="188" height="12" rx="6" fill="#000" opacity=".08"/>' +
+      '<g fill="#1E1E1E" opacity=".82">' + panjara + '</g>' +
+      '<rect x="120" y="68" width="86" height="20" rx="6" fill="#1E1E1E"/><text x="163" y="82" text-anchor="middle" font-size="10" font-weight="900" fill="#FFC20E" font-family="inherit">TilBil FM</text>' +
+      '<line class="rd-strelka" x1="128" y1="71" x2="128" y2="85" stroke="#FF4B4B" stroke-width="2"/>' +
+      '<g fill="#1E1E1E" opacity=".85">' + bar + '</g>' +
+      '<circle cx="196" cy="140" r="9" fill="#1E1E1E"/><circle cx="196" cy="140" r="3" fill="#FFC20E"/>' +
+      '<defs><linearGradient id="rd-yal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs></svg>';
+  }
+  function radioOyna() {
+    var kor = radioKorsatuvlar();
+    if (!kor.length) return xabar("radio", t("Radio boʻsh"), t("Avval bir nechta suhbatni oching — radio ochilgan suhbatlardan tuziladi."));
+    // efir tartibi: aralashtirilgan, oxirgi joy eslab qolinadi
+    var R = S.radio || {}, ids = kor.map(function (k) { return k.id; });
+    if (!R.tartib || R.tartib.length !== ids.length || R.tartib.some(function (x) { return ids.indexOf(x) < 0; })) R = { tartib: aralash(ids.slice()), k: 0, q: 0 };
+    S.radio = R;
+    var KM = {}; kor.forEach(function (k) { KM[k.id] = k; });
+    var oynayapti = false, tok = null;
+    var p = el('<div class="parda"><div class="varaq radio radio2"><div class="rd-sahna">' + radioSvg() + '</div>' +
+      '<div class="rd-efir"><span class="rd-live">' + ik("radio") + ' ' + t("EFIRDA") + '</span><b id="rd-korsatuv"></b><small id="rd-raqam"></small></div>' +
+      '<div class="radio-ekran"><div class="ar" id="rd-ar"></div><div class="uz" id="rd-uz"></div></div>' +
+      '<div class="rd-chiziq"><i id="rd-chiziq"></i></div>' +
+      '<div class="radio-boshqar"><button id="rd-old" title="' + t("Oldingi koʻrsatuv") + '">' + ik("skip-back") + '</button><button class="asosiy" id="rd-oyna">' + ik("play") + '</button><button id="rd-key" title="' + t("Keyingi koʻrsatuv") + '">' + ik("skip-forward") + '</button></div>' +
       '<label class="radio-tarjima"><input type="checkbox" id="rd-tr"' + (S.radioTarjima !== false ? " checked" : "") + '> ' + t("Tarjimani koʻrsatish") + '</label>' +
       '<button class="tugma oq" id="rd-yop">' + t("Yopish") + '</button></div></div>');
     modalRoot.innerHTML = ""; modalRoot.appendChild(p);
+    function joriy() { return KM[R.tartib[R.k]]; }
     function korsat() {
-      var r = royxat[i]; $("#rd-nom", p).textContent = (i + 1) + " / " + royxat.length + " · " + t(r.nom);
-      $("#rd-ar", p).textContent = S.harakatsiz ? harakatsiz(r.ar) : r.ar; $("#rd-uz", p).textContent = t(r.uz);
-      $("#rd-uz", p).style.display = S.radioTarjima !== false ? "" : "none";
+      var k = joriy(), q = k.q[Math.min(R.q, k.q.length - 1)];
+      $("#rd-korsatuv", p).textContent = t(k.nom);
+      $("#rd-raqam", p).textContent = t("{n}-koʻrsatuv").replace("{n}", R.k + 1) + " / " + R.tartib.length + " · " + k.cefr;
+      $("#rd-ar", p).textContent = q ? (S.harakatsiz ? harakatsiz(q.ar) : q.ar) : "";
+      $("#rd-uz", p).textContent = q ? t(q.uz) : ""; $("#rd-uz", p).style.display = S.radioTarjima !== false ? "" : "none";
+      $("#rd-chiziq", p).style.width = Math.round(100 * (R.q + (oynayapti ? 1 : 0)) / k.q.length) + "%";
       $("#rd-oyna", p).innerHTML = oynayapti ? ik("pause") : ik("play");
-      S.radioI = i;
+      p.querySelector(".radio2").classList.toggle("efirda", oynayapti);
+      p.querySelector(".rd-strelka").setAttribute("transform", "translate(" + Math.round(70 * R.k / Math.max(1, R.tartib.length - 1)) + " 0)");
     }
-    function boshla() {
-      var mening = tok = {}; oynayapti = true; korsat();
+    function qator() {
+      var mening = tok, k = joriy();
+      if (R.q >= k.q.length) return keyingiKorsatuv(true);
+      korsat();
       if (audio) { audio.pause(); audio.onended = null; }
       try {
-        audio = new Audio("audio/" + royxat[i].id + ".mp3");
-        audio.onended = audio.onerror = function () { if (tok !== mening) return; setTimeout(function () { if (tok !== mening) return; i = (i + 1) % royxat.length; boshla(); }, 900); };
+        audio = new Audio("audio/" + k.q[R.q].id + ".mp3");
+        audio.onended = audio.onerror = function () { if (tok !== mening) return; setTimeout(function () { if (tok !== mening) return; R.q++; qator(); }, 700); };
         audio.play().catch(function () {});
       } catch (e) {}
     }
+    function efirBoshla(shovqin) {
+      var mening = tok = {}; oynayapti = true; korsat();
+      if (audio) { audio.pause(); audio.onended = null; }
+      if (shovqin) { radioShovqin(0.9); setTimeout(function () { if (tok === mening) qator(); }, S.effekt ? 1500 : 200); }
+      else qator();
+    }
+    function keyingiKorsatuv(avto) {
+      R.k = (R.k + 1) % R.tartib.length; R.q = 0;
+      if (R.k === 0) R.tartib = aralash(R.tartib); // hammasi tinglandi — yangi tartib
+      saqla(); oynayapti ? efirBoshla(true) : korsat();
+    }
     function toxta() { tok = null; oynayapti = false; if (audio) { audio.pause(); audio.onended = null; } korsat(); saqla(); }
-    $("#rd-oyna", p).onclick = function () { oynayapti ? toxta() : boshla(); };
-    $("#rd-key", p).onclick = function () { i = (i + 1) % royxat.length; oynayapti ? boshla() : korsat(); };
-    $("#rd-old", p).onclick = function () { i = (i - 1 + royxat.length) % royxat.length; oynayapti ? boshla() : korsat(); };
+    $("#rd-oyna", p).onclick = function () { oynayapti ? toxta() : efirBoshla(R.q === 0); };
+    $("#rd-key", p).onclick = function () { keyingiKorsatuv(false); };
+    $("#rd-old", p).onclick = function () { R.k = (R.k - 1 + R.tartib.length) % R.tartib.length; R.q = 0; saqla(); oynayapti ? efirBoshla(true) : korsat(); };
     $("#rd-tr", p).onchange = function () { S.radioTarjima = this.checked; korsat(); };
     $("#rd-yop", p).onclick = function () { toxta(); yopModal(); };
     orqaga = function () { toxta(); yopModal(); return true; };
