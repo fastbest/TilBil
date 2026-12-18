@@ -937,7 +937,21 @@
   }
   function xaritaEkran() {
     yolKochir();
-    var Y = yolQur(), jq = joriyQadam(Y), joriy = joriyIndeks(), html = '<div class="ekran">' + yuqoriPanel() +
+    var Y = yolQur(), jq = joriyQadam(Y), joriy = joriyIndeks();
+    // daraja tanlash satri: har bir darajaning foizi
+    var DAR = [["0", "Pre-A1"], ["A1", "A1"], ["A2", "A2"], ["B1", "B1"], ["B2+", "B2"]];
+    function darajaGuruh(c) { c = String(c || ""); return c.indexOf("Pre") === 0 ? "0" : c.indexOf("A1") === 0 ? "A1" : c.indexOf("A2") === 0 ? "A2" : c.indexOf("B1") === 0 ? "B1" : "B2+"; }
+    var darHtml = '<div class="daraja-satr" id="daraja-satr">' + DAR.map(function (d) {
+      var jami = 0, bitdi = 0, birinchi = -1;
+      Y.bolimlar.forEach(function (bo, bi) {
+        if (darajaGuruh(bo.cefr) !== d[0]) return;
+        if (birinchi < 0) birinchi = bi;
+        bo.qadam.forEach(function (q) { if (q.tur === "a") return; jami++; if (qadamBitdi(q)) bitdi++; });
+      });
+      var f = jami ? Math.round(100 * bitdi / jami) : 0;
+      return '<button class="dr-chip" data-g="' + d[0] + '" data-b="' + birinchi + '"' + (birinchi < 0 ? " disabled" : "") + '><b>' + d[0] + '</b><i style="--f:' + f + '%"></i></button>';
+    }).join("") + '</div>';
+    var html = '<div class="ekran">' + yuqoriPanel() + darHtml +
       '<div class="modul" id="modul"><div class="m-matn"><small id="m-raqam"></small><b id="m-nom"></b>' +
       '<div class="m-bar"><div id="m-tola"></div></div></div><div class="m-foiz" id="m-foiz"></div><button class="ql-tugma" id="ql-b" aria-label="Qoʻllanma">' + ik("book-open-text") + '</button></div><div class="xarita">';
     Y.bolimlar.forEach(function (bo, bi) {
@@ -1029,7 +1043,19 @@
       $("#m-nom").textContent = t(bo.nom);
       $("#m-tola").style.width = foiz + "%"; $("#m-foiz").textContent = foiz + "%";
       cefrUlash($("#modul"));
+      var g = darajaGuruh(bo.cefr);
+      $$(".dr-chip").forEach(function (c) { var on = c.getAttribute("data-g") === g; c.classList.toggle("faol", on); if (on) { c.style.setProperty("--r", bo.rang); c.style.setProperty("--rq", qoraytir(bo.rang)); } });
     }
+    $$(".dr-chip").forEach(function (c) {
+      c.onclick = function () {
+        var bi = +c.getAttribute("data-b"); if (bi < 0) return;
+        var a = $('.ajrat[data-u="' + bi + '"]'); if (!a) return;
+        var ust = $("#modul").getBoundingClientRect().bottom - ($("#modul").getBoundingClientRect().top - $("#daraja-satr").getBoundingClientRect().bottom);
+        var nisbiy = a.getBoundingClientRect().top - ust - 4;
+        window.scrollTo({ top: window.scrollY + nisbiy, behavior: Math.abs(nisbiy) > 2500 ? "auto" : "smooth" });
+        setTimeout(modulYangila, 60);
+      };
+    });
     window.onscroll = function () { if (sahifa === "xarita" && $("#modul")) modulYangila(); };
     var j = $(".tugun.joriy");
     if (j && !chiz.birinchi) { chiz.birinchi = true; setTimeout(function () { j.scrollIntoView({ block: "center" }); modulYangila(); }, 50); }

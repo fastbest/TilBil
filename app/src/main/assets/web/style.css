@@ -827,3 +827,17 @@ html,body{overflow-x:clip;max-width:100%}
 .sakra-tav div{flex:1;display:flex;flex-direction:column;font-size:13px}.sakra-tav b{font-size:14px}
 .sakra-tav .tugma{width:auto;margin:0;padding:10px 14px;font-size:14px}
 body.qora .sakra-tav{background:#12303F}body.qora .bilaman{border-color:#37464F}
+/* Daraja tanlash satri (0 · A1 · A2 · B1 · B2+) */
+.daraja-satr{position:sticky;top:58px;z-index:5;display:flex;gap:6px;padding:8px 14px 6px;background:#fff}
+.dr-chip{flex:1;border:2px solid var(--kul);border-radius:14px;background:#fff;padding:5px 0 6px;font-family:inherit;color:#777;display:flex;flex-direction:column;align-items:center;gap:4px;box-shadow:0 3px 0 var(--kul);transition:transform .15s}
+.dr-chip b{font-size:15px;font-weight:900;line-height:1}
+.dr-chip i{display:block;width:70%;height:4px;border-radius:3px;background:linear-gradient(90deg,#58CC02 var(--f),rgba(0,0,0,.08) var(--f))}
+.dr-chip.faol{background:var(--r,#58CC02);border-color:var(--rq,#46A302);box-shadow:0 3px 0 var(--rq,#46A302);color:#fff;transform:translateY(-1px)}
+.dr-chip.faol i{background:linear-gradient(90deg,#fff var(--f),rgba(255,255,255,.35) var(--f))}
+.dr-chip:disabled{opacity:.4}
+.dr-chip:active{transform:translateY(2px);box-shadow:none}
+.modul{top:114px}
+body.qora .daraja-satr{background:#131F24}
+body.qora .dr-chip{background:#1F2A30;border-color:#37464F;box-shadow:0 3px 0 #37464F;color:#9DB0BA}
+body.qora .dr-chip i{background:linear-gradient(90deg,#58CC02 var(--f),rgba(255,255,255,.1) var(--f))}
+body.qora .dr-chip.faol{color:#fff;background:var(--r);border-color:var(--rq)}
