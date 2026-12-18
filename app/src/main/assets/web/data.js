@@ -305,7 +305,7 @@ window.TILBIL_DATA = {
    "oq": "ki",
    "uz": "ki",
    "tekshirma": true,
-   "ses": "كِ، كِ، كِ"
+   "ses": "كِ. كِ. كِ."
   },
   {
    "id": "h_ka_u",
@@ -437,7 +437,7 @@ window.TILBIL_DATA = {
    "ar": "حُ",
    "oq": "ḥu",
    "uz": "ḥu",
-   "ses": "حُ، حُ، حُ",
+   "ses": "حُ. حُ. حُ.",
    "tekshirma": true
   },
   {
@@ -779,7 +779,7 @@ window.TILBIL_DATA = {
    "ar": "نَ",
    "oq": "na",
    "uz": "na",
-   "ses": "نَ، نَ، نَ",
+   "ses": "نَ. نَ. نَ.",
    "tekshirma": true
   },
   {
@@ -795,7 +795,7 @@ window.TILBIL_DATA = {
    "ar": "وَ",
    "oq": "va",
    "uz": "va",
-   "ses": "وَ، وَ، وَ",
+   "ses": "وَ. وَ. وَ.",
    "tekshirma": true
   },
   {
@@ -827,7 +827,7 @@ window.TILBIL_DATA = {
    "ar": "هُ",
    "oq": "hu",
    "uz": "hu",
-   "ses": "هُ، هُ، هُ",
+   "ses": "هُ. هُ. هُ.",
    "tekshirma": true
   },
   {
@@ -884,7 +884,7 @@ window.TILBIL_DATA = {
    "oq": "buu",
    "uz": "buu (choʻziq)",
    "izoh": "Zammadan keyin و — «u» choʻziladi: buu.",
-   "ses": "بُو، بُو، بُو",
+   "ses": "بُو. بُو. بُو.",
    "tekshirma": true
   },
   {
@@ -892,7 +892,7 @@ window.TILBIL_DATA = {
    "ar": "نَا",
    "oq": "naa",
    "uz": "naa (choʻziq)",
-   "ses": "نَا، نَا، نَا",
+   "ses": "نَا. نَا. نَا.",
    "tekshirma": true
   },
   {
@@ -908,7 +908,7 @@ window.TILBIL_DATA = {
    "ar": "نُو",
    "oq": "nuu",
    "uz": "nuu (choʻziq)",
-   "ses": "نُو، نُو، نُو",
+   "ses": "نُو. نُو. نُو.",
    "tekshirma": true
   },
   {
