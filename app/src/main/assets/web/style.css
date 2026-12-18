@@ -985,3 +985,42 @@ body.rang-zumrad .tugma.oq,body.rang-kok .tugma.oq,body.rang-binafsha .tugma.oq,
 body.rang-zumrad .tugma:disabled,body.rang-kok .tugma:disabled,body.rang-binafsha .tugma:disabled,body.rang-olov .tugma:disabled{color:#AFAFAF}
 
 body.ari.qora .hq .boshlash-yorliq{background:#FFC20E;color:#1E1E1E;border-color:#FFC20E}body.ari.qora .hq .boshlash-yorliq:after{border-top-color:#FFC20E}
+/* ===== Minimal profil ===== */
+.pf-sahifa{padding-bottom:90px}
+.pf-bosh{display:flex;align-items:center;justify-content:space-between;margin:2px 0 10px}
+.pf-bosh h2{margin:0;font-size:22px}
+.pf-ikonlar{display:flex;gap:8px}
+.pf-ikonlar button{width:38px;height:38px;border-radius:12px;border:2px solid var(--kul);display:flex;align-items:center;justify-content:center;color:var(--xira)}
+.pf-ikonlar .ik{width:19px;height:19px}
+.pf-stat{display:grid;grid-template-columns:repeat(4,1fr);border:2px solid var(--kul);border-radius:16px;padding:10px 4px;margin-bottom:6px}
+.pf-stat>div{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;border-left:1px solid var(--kul);min-width:0}
+.pf-stat>div:first-child{border-left:0}
+.pf-stat span{font-size:0;width:auto;height:auto;background:none!important;display:block}
+.pf-stat span .ik{width:18px;height:18px}
+.pf-stat .r-olov{color:var(--olov)}.pf-stat .r-xp{color:#E5A800}.pf-stat .r-kok{color:#1CA0E2}.pf-stat .r-yashil{color:#20B486}
+.pf-stat b{font-size:17px;line-height:1.1}
+.pf-stat small{font-size:10px;color:var(--xira);font-weight:700;line-height:1.15;padding:0 2px}
+.pf-sarlavha{font-size:11.5px;font-weight:900;letter-spacing:.6px;text-transform:uppercase;color:var(--xira);margin:16px 4px 6px}
+.pf-guruh{border:2px solid var(--kul);border-radius:16px;overflow:hidden}
+.pf-qator{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;min-height:48px;border-top:1px solid var(--kul);font-weight:700;font-size:14.5px}
+.pf-qator:first-child{border-top:0}
+.pf-nom{min-width:0}
+.pf-nom small{display:block;font-size:11px;color:var(--xira);font-weight:600;line-height:1.25}
+.pf-havola{display:flex;align-items:center;gap:2px;font-weight:800;font-size:14px;color:var(--xira);font-family:inherit;white-space:nowrap}
+.pf-havola .ik{width:17px;height:17px}
+.pf-qator .almash button{padding:5px 10px;font-size:13px}
+.pf-qator .almash .ik{width:15px;height:15px;vertical-align:-3px}
+.pf-qator .rang-tanlov{gap:7px}
+.pf-qator .rang-tanlov button{width:24px;height:24px;border-width:2px}
+.pf-qator .rang-tanlov button.on{box-shadow:0 0 0 2px var(--fon),0 0 0 4px var(--matn);border-color:transparent}
+.pf-qator .eslatma-q{display:flex;align-items:center;gap:8px}
+.pf-qator .eslatma-q input{font-size:13px;padding:4px 6px}
+.kalitcha{width:46px;height:28px;border-radius:14px;background:var(--kul);position:relative;flex:none;transition:background .15s}
+.kalitcha i{position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:left .15s}
+.kalitcha.on{background:var(--yashil)}
+.kalitcha.on i{left:21px}
+.pf-tozala{display:block;margin:18px auto 4px;font-size:13px}
+.pf-versiya{color:#AFAFAF;font-size:11px;text-align:center}
+body.qora .kalitcha{background:#37464F}
+body.qora .kalitcha.on{background:var(--yashil)}
+.pf-tozala{width:100%;text-align:center}

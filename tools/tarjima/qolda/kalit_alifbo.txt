@@ -194,3 +194,7 @@ Birlik + عَشَرَ (oʻn): ثَلَاثَةَ عَشَرَ — oʻn uch. Faqa
 Oʻnliklar, yuz va ming|Tens, hundred and thousand|Десятки, сотня и тысяча
 Oʻnliklar -uuna bilan tugaydi: ثَلَاثُونَ (30), خَمْسُونَ (50). 20 — عِشْرُونَ. 100 — مِائَة, 1000 — أَلْف.|Tens end in -uuna: ثَلَاثُونَ (30), خَمْسُونَ (50). 20 is عِشْرُونَ, 100 is مِائَة, 1000 is أَلْف.|Десятки оканчиваются на -уна: ثَلَاثُونَ (30), خَمْسُونَ (50). 20 — عِشْرُونَ, 100 — مِائَة, 1000 — أَلْف.
 Harfning baʼzi qismlari chizilmadi. Kulrang shaklning hammasidan yuring.|Some parts of the letter weren't traced. Follow the whole grey shape.|Некоторые части буквы не обведены. Пройди по всей серой форме.
+Oʻqish|Learning|Обучение
+Ovoz va eslatma|Sound and reminders|Звук и напоминания
+Mavzu|Theme|Тема
+Maʼlumotlar|Data|Данные

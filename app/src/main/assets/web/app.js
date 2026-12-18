@@ -1624,42 +1624,46 @@
 
   // --- Profil ---
   function almash(k, qiymat) {
-    return '<div class="almash"><button data-' + k + '="1" class="' + (qiymat ? "on" : "") + '">' + t("Yoqiq") + '</button><button data-' + k + '="0" class="' + (qiymat ? "" : "on") + '">' + t("Oʻchiq") + '</button></div>';
+    return '<button class="kalitcha' + (qiymat ? " on" : "") + '" data-' + k + '="' + (qiymat ? "0" : "1") + '" role="switch" aria-checked="' + !!qiymat + '" aria-label="' + (qiymat ? t("Yoqiq") : t("Oʻchiq")) + '"><i></i></button>';
   }
   function profilEkran() {
     var sozSoni = Object.keys(S.organilgan).length;
-    var html = '<div class="ekran">' + yuqoriPanel() + '<div class="sahifa"><h2>' + t("Profil") + '</h2>' +
-      '<div class="statlar">' +
-      '<div><span class="r-olov">' + ik("flame") + '</span><div><b>' + joriySeriya() + '</b><small>' + t("kunlik seriya") + '</small></div></div>' +
-      '<div><span class="r-xp">' + ik("zap") + '</span><div><b>' + S.xp + '</b><small>' + t("jami") + " XP" + '</small></div></div>' +
-      '<div><span class="r-kok">' + ik("library") + '</span><div><b>' + S.darsSoni + '</b><small>' + t("dars oʻtildi") + '</small></div></div>' +
-      '<div><span class="r-yashil">' + ik("a-large-small") + '</span><div><b>' + sozSoni + '</b><small>' + t("soʻz va ibora") + '</small></div></div></div>' +
-      '<div class="profil-tugmalar"><button class="tugma oq" id="stat-b">' + ik("chart-column") + ' ' + t("Statistika") + '</button><button class="tugma oq" id="ulash-b">' + ik("share-2") + ' ' + t("Ulashish") + '</button></div>' +
-      '<div class="sozlama">' + t("Ilova tili") + '<div class="almash til-almash">' + [["uz", "UZ"], ["en", "EN"], ["ru", "RU"]].map(function (x) {
-        return '<button data-til="' + x[0] + '" class="' + ((S.til || "uz") === x[0] ? "on" : "") + '">' + x[1] + '</button>'; }).join("") + '</div></div>' +
-      '<div class="sozlama"><span>' + t("Darajam") + '<small class="sozlama-izoh">' + t("Yuqoriga yoki pastga oʻtish") + '</small></span><button class="havola-kichik" id="daraja-s">' + drNomi(joriyDaraja()) + ' ' + ik("chevron-right") + '</button></div>' +
-      (S.til && S.til !== "uz" ? "" : '<div class="sozlama">' + t("Alifbo") + '<div class="almash"><button data-a="lotin" class="' + (S.alifbo === "lotin" ? "on" : "") +
-      '">Lotin</button><button data-a="kirill" class="' + (S.alifbo === "kirill" ? "on" : "") + '">Кирилл</button></div></div>') +
-      '<div class="sozlama">' + t("Ovoz") + '<div class="almash"><button data-o="1" class="' + (S.ovoz ? "on" : "") + '">' + t("Yoqiq") +
-      '</button><button data-o="0" class="' + (S.ovoz ? "" : "on") + '">' + t("Oʻchiq") + '</button></div></div>' +
-      '<div class="sozlama">' + t("Effekt tovushlari") + almash("ef", S.effekt) + '</div>' +
-      '<div class="sozlama">' + t("Titrash") + almash("ti", S.titroq) + '</div>' +
-      '<div class="sozlama"><span>' + t("Yumshoq rejim") + '<small class="sozlama-izoh">' + t("Xato qilganda yurak kamaymaydi") + '</small></span>' + almash("yu", S.yumshoq) + '</div>' +
-      '<div class="sozlama">' + t("Kunlik maqsad") + '<button class="havola-kichik" id="maqsad-s">' + S.maqsad + ' XP ' + ik("chevron-right") + '</button></div>' +
-      '<div class="sozlama"><span>' + t("Kunlik eslatma") + '<small class="sozlama-izoh">' + (window.Android && Android.eslatma ? t("Har kuni belgilangan vaqtda") : t("Faqat Android ilovada ishlaydi")) + '</small></span>' +
-        '<div class="eslatma-q"><input type="time" id="es-vaqt" value="' + (S.eslatmaVaqt || "19:00") + '">' + almash("es", S.eslatma) + '</div></div>' +
-      '<div class="sozlama">' + t("Zaxira nusxa") + '<button class="havola-kichik" id="zaxira-s">' + ik("refresh-cw") + ' ' + t("Saqlash / tiklash") + '</button></div>' +
-      '<div class="sozlama">' + t("Dam olish rejimi") + '<button class="havola-kichik" id="tatil-s">' + (tatilFaol() ? t("Yoqiq") : t("Oʻchiq")) + ' ' + ik("chevron-right") + '</button></div>' +
-      '<div class="sozlama">' + t("Koʻrinish") + '<div class="almash"><button data-q="0" class="' + (S.qora ? "" : "on") + '">' + ik("sun") + ' ' + t("Yorugʻ") +
-      '</button><button data-q="1" class="' + (S.qora ? "on" : "") + '">' + ik("moon") + ' ' + t("Qorongʻi") + '</button></div></div>' +
-      '<div class="sozlama">' + t("Asosiy rang") + '<div class="rang-tanlov">' + Object.keys(RANGLAR).map(function (r) {
-        return '<button data-r="' + r + '" class="' + (S.rang === r ? "on" : "") + '" style="background:' + RANGLAR[r] + '"></button>';
-      }).join("") + '</div></div>' +
-      '<div class="sozlama">' + t("Til") + '<span><b class="til-kod">UZ</b> ' + ik("arrow-right") + ' <span class="ar">ع</span> ' + t("Arab tili") + '</span></div>' +
-      '<div class="ai-karta"><b>' + ik("sparkles") + ' ' + t("Sunʼiy intellekt — tez kunda") + '</b>' +
-      t("Keyingi versiyada telefonning oʻzida, internetsiz ishlaydigan yordamchi qoʻshiladi: xatolaringizni tushuntiradi va yangi mashqlar tuzadi.") + '</div>' +
-      '<button class="havola" id="tozala">' + t("Taraqqiyotni oʻchirish") + '</button>' +
-      '<div style="color:#AFAFAF;font-size:12px;text-align:center">TilBil 0.9.1</div>' +
+    // Minimal profil: statistika bitta qatorda, sozlamalar guruhlangan ixcham roʻyxatda, yoqish/oʻchirish — kalitcha
+    function qator(nom, ong, izoh) { return '<div class="pf-qator"><span class="pf-nom">' + nom + (izoh ? '<small>' + izoh + '</small>' : "") + '</span>' + ong + '</div>'; }
+    function guruh(sarlavha, ichi) { return '<div class="pf-sarlavha">' + sarlavha + '</div><div class="pf-guruh">' + ichi + '</div>'; }
+    function havola(id, matn) { return '<button class="pf-havola" id="' + id + '">' + matn + ik("chevron-right") + '</button>'; }
+    var html = '<div class="ekran">' + yuqoriPanel() + '<div class="sahifa pf-sahifa">' +
+      '<div class="pf-bosh"><h2>' + t("Profil") + '</h2><div class="pf-ikonlar"><button id="stat-b" title="' + t("Statistika") + '">' + ik("chart-column") + '</button>' +
+      '<button id="ulash-b" title="' + t("Ulashish") + '">' + ik("share-2") + '</button></div></div>' +
+      '<div class="pf-stat">' +
+      '<div><span class="r-olov">' + ik("flame") + '</span><b>' + joriySeriya() + '</b><small>' + t("kunlik seriya") + '</small></div>' +
+      '<div><span class="r-xp">' + ik("zap") + '</span><b>' + S.xp + '</b><small>' + t("jami") + " XP" + '</small></div>' +
+      '<div><span class="r-kok">' + ik("library") + '</span><b>' + S.darsSoni + '</b><small>' + t("dars oʻtildi") + '</small></div>' +
+      '<div><span class="r-yashil">' + ik("a-large-small") + '</span><b>' + sozSoni + '</b><small>' + t("soʻz va ibora") + '</small></div></div>' +
+      guruh(t("Oʻqish"),
+        qator(t("Darajam"), havola("daraja-s", drNomi(joriyDaraja()))) +
+        qator(t("Kunlik maqsad"), havola("maqsad-s", S.maqsad + " XP")) +
+        qator(t("Yumshoq rejim"), almash("yu", S.yumshoq), t("Xato qilganda yurak kamaymaydi")) +
+        qator(t("Dam olish rejimi"), havola("tatil-s", tatilFaol() ? t("Yoqiq") : t("Oʻchiq")))) +
+      guruh(t("Til"),
+        qator(t("Ilova tili"), '<div class="almash til-almash">' + [["uz", "UZ"], ["en", "EN"], ["ru", "RU"]].map(function (x) {
+          return '<button data-til="' + x[0] + '" class="' + ((S.til || "uz") === x[0] ? "on" : "") + '">' + x[1] + '</button>'; }).join("") + '</div>') +
+        (S.til && S.til !== "uz" ? "" : qator(t("Alifbo"), '<div class="almash"><button data-a="lotin" class="' + (S.alifbo === "lotin" ? "on" : "") +
+          '">Lotin</button><button data-a="kirill" class="' + (S.alifbo === "kirill" ? "on" : "") + '">Кирилл</button></div>'))) +
+      guruh(t("Ovoz va eslatma"),
+        qator(t("Ovoz"), almash("o", S.ovoz)) +
+        qator(t("Effekt tovushlari"), almash("ef", S.effekt)) +
+        qator(t("Titrash"), almash("ti", S.titroq)) +
+        qator(t("Kunlik eslatma"), '<div class="eslatma-q"><input type="time" id="es-vaqt" value="' + (S.eslatmaVaqt || "19:00") + '">' + almash("es", S.eslatma) + '</div>',
+          window.Android && Android.eslatma ? "" : t("Faqat Android ilovada ishlaydi"))) +
+      guruh(t("Koʻrinish"),
+        qator(t("Mavzu"), '<div class="almash"><button data-q="0" class="' + (S.qora ? "" : "on") + '">' + ik("sun") + '</button><button data-q="1" class="' + (S.qora ? "on" : "") + '">' + ik("moon") + '</button></div>') +
+        qator(t("Asosiy rang"), '<div class="rang-tanlov">' + Object.keys(RANGLAR).map(function (r) {
+          return '<button data-r="' + r + '" class="' + ((S.rang || "yashil") === r ? "on" : "") + '" style="background:' + RANGLAR[r] + '"></button>'; }).join("") + '</div>')) +
+      guruh(t("Maʼlumotlar"),
+        qator(t("Zaxira nusxa"), havola("zaxira-s", t("Saqlash / tiklash")))) +
+      '<button class="havola pf-tozala" id="tozala">' + t("Taraqqiyotni oʻchirish") + '</button>' +
+      '<div class="pf-versiya">TilBil 0.9.1</div>' +
       '</div>' + menyu() + '</div>';
     app.innerHTML = html;
     menyuUlash();
