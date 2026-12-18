@@ -1611,6 +1611,46 @@
       [660, 880, 1320].forEach(function (fr, q) { nota(fr, uzun + q * 0.13, 0.32, "sine", 0.11); });
     } catch (e) {}
   }
+  // Radio ovozi: telefon/radio karnayiday tor chastota, biroz «qumlilik» va fonda yengil shitirlash (Web Audio)
+  var radioManba = null;
+  function radioToxtat() { if (radioManba) { try { radioManba.stop(); } catch (e) {} radioManba = null; } }
+  function radioOvoz(url, tugadi) {
+    radioToxtat();
+    var oddiy = function () { audio = new Audio(url); audio.onended = audio.onerror = tugadi; audio.play().catch(function () {}); };
+    try {
+      actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+      if (actx.state === "suspended") actx.resume();
+      var x = new XMLHttpRequest(); x.open("GET", url); x.responseType = "arraybuffer";
+      x.onload = function () {
+        if (!x.response || !x.response.byteLength) return oddiy();
+        actx.decodeAudioData(x.response, function (buf) {
+          var t0 = actx.currentTime, src = actx.createBufferSource(); src.buffer = buf;
+          var hp = actx.createBiquadFilter(); hp.type = "highpass"; hp.frequency.value = 380;
+          var lp = actx.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = 3300;
+          var pk = actx.createBiquadFilter(); pk.type = "peaking"; pk.frequency.value = 1700; pk.Q.value = 0.9; pk.gain.value = 5;
+          var ws = actx.createWaveShaper(), egri = new Float32Array(256);
+          for (var k = 0; k < 256; k++) { var v = k / 128 - 1; egri[k] = Math.tanh(2.2 * v) / Math.tanh(2.2); }
+          ws.curve = egri;
+          var g = actx.createGain(); g.gain.value = 0.9;
+          src.connect(hp); hp.connect(pk); pk.connect(lp); lp.connect(ws); ws.connect(g); g.connect(actx.destination);
+          // fon shitirlashi
+          var n = actx.sampleRate * 2, nb = actx.createBuffer(1, n, actx.sampleRate), d = nb.getChannelData(0);
+          for (var q = 0; q < n; q++) d[q] = (Math.random() * 2 - 1) * (Math.random() < 0.002 ? 1 : 0.25);
+          var sh = actx.createBufferSource(); sh.buffer = nb; sh.loop = true;
+          var shf = actx.createBiquadFilter(); shf.type = "bandpass"; shf.frequency.value = 2500; shf.Q.value = 0.7;
+          var shg = actx.createGain(); shg.gain.value = 0.018;
+          sh.connect(shf); shf.connect(shg); shg.connect(actx.destination);
+          sh.start(t0); src.start(t0);
+          var tamom = false;
+          src.onended = function () { if (tamom) return; tamom = true; try { sh.stop(); } catch (e) {} if (radioManba === boshqaruv) radioManba = null; tugadi(); };
+          var boshqaruv = { stop: function () { tamom = true; try { src.stop(); sh.stop(); } catch (e) {} } };
+          radioManba = boshqaruv;
+        }, oddiy);
+      };
+      x.onerror = oddiy;
+      x.send();
+    } catch (e) { oddiy(); }
+  }
   function radioKorsatuvlar() {
     var G = ["0", "A1", "A2", "B1", "B2+"], chek = Math.min(G.length - 1, G.indexOf(joriyDaraja()) + 1), r = [];
     SH.mavzular.forEach(function (m) {
@@ -1671,15 +1711,11 @@
       if (R.q >= k.q.length) return keyingiKorsatuv(true);
       korsat();
       if (audio) { audio.pause(); audio.onended = null; }
-      try {
-        audio = new Audio("audio/" + k.q[R.q].id + ".mp3");
-        audio.onended = audio.onerror = function () { if (tok !== mening) return; setTimeout(function () { if (tok !== mening) return; R.q++; qator(); }, 700); };
-        audio.play().catch(function () {});
-      } catch (e) {}
+      radioOvoz("audio/" + k.q[R.q].id + ".mp3", function () { if (tok !== mening) return; setTimeout(function () { if (tok !== mening) return; R.q++; qator(); }, 700); });
     }
     function efirBoshla(shovqin) {
       var mening = tok = {}; oynayapti = true; korsat();
-      if (audio) { audio.pause(); audio.onended = null; }
+      if (audio) { audio.pause(); audio.onended = null; } radioToxtat();
       if (shovqin) { radioShovqin(0.9); setTimeout(function () { if (tok === mening) qator(); }, S.effekt ? 1500 : 200); }
       else qator();
     }
@@ -1688,7 +1724,7 @@
       if (R.k === 0) R.tartib = aralash(R.tartib); // hammasi tinglandi — yangi tartib
       saqla(); oynayapti ? efirBoshla(true) : korsat();
     }
-    function toxta() { tok = null; oynayapti = false; if (audio) { audio.pause(); audio.onended = null; } korsat(); saqla(); }
+    function toxta() { tok = null; oynayapti = false; radioToxtat(); if (audio) { audio.pause(); audio.onended = null; } korsat(); saqla(); }
     $("#rd-oyna", p).onclick = function () { oynayapti ? toxta() : efirBoshla(R.q === 0); };
     $("#rd-key", p).onclick = function () { keyingiKorsatuv(false); };
     $("#rd-old", p).onclick = function () { R.k = (R.k - 1 + R.tartib.length) % R.tartib.length; R.q = 0; saqla(); oynayapti ? efirBoshla(true) : korsat(); };
