@@ -1093,3 +1093,29 @@ body.qora .ak-harflar i{color:#3A4A52}
 .radio2 .radio-boshqar .asosiy{background:var(--yashil);color:#1E1E1E;box-shadow:0 4px 0 var(--yashil-q)}
 .radio2 .radio-boshqar button{color:var(--matn)}
 body.qora .rd-svg line,body.qora .rd-svg circle[fill="#3a3a3a"]{stroke:#aaa}
+/* xaritadagi radio tuguni va radio darsi */
+.radio-tugun,.olti.radio-tugun{--r:#1E1E1E!important;--rq:#000!important;--rm:#FFC20E!important}
+.rd-dars .mashq{display:flex;flex-direction:column}
+.rd-dars-bosh{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;margin:auto 0}
+.rd-dars-bosh h2{margin:6px 0 0}
+.rd-dars .rd-svg{width:230px}
+.rd-dars.efirda .rd-bar{animation:rd-bar .9s ease-in-out infinite alternate}
+.rd-dars.efirda .rd-tolqin path{animation:rd-tolqin 1.6s ease-out infinite}
+.rd-dars.efirda .rd-live{background:#FF4B4B;animation:rd-mil 1.2s ease-in-out infinite}
+.rd-dars.efirda .rd-svg{animation:rd-silk .5s ease-in-out infinite alternate}
+.rd-katta{width:84px;height:84px;border-radius:50%;background:var(--yashil);color:#1E1E1E;display:flex;align-items:center;justify-content:center;box-shadow:0 5px 0 var(--yashil-q);margin-top:8px}
+.rd-katta .ik{width:38px;height:38px}
+.rd-qator-son{color:var(--xira);font-weight:800;font-size:13px}
+.rd-natija{color:var(--xira);font-weight:800}
+.rd-ust{display:flex;flex-direction:column;align-items:center;gap:2px;width:100%;background:none;border:0;padding:0 0 6px;font-family:inherit;color:inherit;flex-shrink:0}
+.rd-ust .rd-svg{width:150px}
+.rd-ust .rd-efir{margin:0}
+.rd-ust .rd-efir b{font-size:15px}
+.rd-dars .mashq{display:flex;flex-direction:column;overflow-y:auto}
+.rd-dars-bosh{margin:8px 0 auto}
+.rd-izoh{color:var(--xira);font-weight:700;font-size:13px;max-width:280px}
+.rd-savol{font-size:18px;margin:6px 0 10px;text-align:center}
+.rd-dars .variantlar{gap:8px}
+.rd-dars .variant{padding:10px 14px}
+.rd-dars .variant .ar{font-size:22px}
+.rd-maslahat{display:flex;align-items:center;justify-content:center;gap:4px;font-size:11.5px;color:var(--xira);font-weight:700;margin:-6px 0 10px}.rd-maslahat .ik{width:13px;height:13px}.rd-savol{margin-bottom:8px}

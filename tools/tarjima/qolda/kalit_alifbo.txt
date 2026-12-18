@@ -210,3 +210,15 @@ EFIRDA|ON AIR|В ЭФИРЕ
 Oldingi koʻrsatuv|Previous show|Предыдущая передача
 Keyingi koʻrsatuv|Next show|Следующая передача
 Darajangizga mos suhbatlar — koʻrsatuvma-koʻrsatuv|Dialogues for your level, show after show|Диалоги твоего уровня — передача за передачей
+Yozuvsiz, faqat quloq bilan tinglang — keyin savollar boʻladi|No text — just listen. Questions come next|Без текста — только слушай. Потом будут вопросы
+Radio|Radio|Радио
+ta gap|sentences|фраз
+Yana tinglash mumkin|You can listen again|Можно послушать ещё раз
+Savollarga oʻtish|Go to questions|К вопросам
+Qaysi gap eshitildi?|Which sentence did you hear?|Какую фразу ты услышал?
+Bu gap nima degani?|What does this sentence mean?|Что значит эта фраза?
+Bu gapni kim aytdi?|Who said this?|Кто это сказал?
+Radio tinglandi!|Radio show done!|Радио прослушано!
+{n} ta savolga toʻgʻri javob|{n} questions answered correctly|Правильных ответов: {n}
+Yana tinglash|Listen again|Послушать ещё раз
+Qayta tinglash uchun radioga bosing|Tap the radio to listen again|Нажми на радио, чтобы послушать снова
