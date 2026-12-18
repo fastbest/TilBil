@@ -1,0 +1,22 @@
+{n} darajasiga oʻtasizmi?|Move up to level {n}?|Перейти на уровень {n}?
+Oldingi darslarni bilishingizni qisqa test bilan tekshiramiz: 12 ta savol, 3 ta xatogacha mumkin. Muvaffaqiyatli boʻlsa, shu darajadan boshlaysiz.|We'll check what you know from earlier lessons with a short test: 12 questions, up to 3 mistakes allowed. If you pass, you'll start from this level.|Проверим, что ты знаешь из предыдущих уроков, коротким тестом: 12 вопросов, можно ошибиться до 3 раз. Если сдашь — начнёшь с этого уровня.
+Faqat koʻrish|Just looking|Только посмотреть
+Siz hozir shu darajadasiz|You're at this level now|Ты сейчас на этом уровне
+Xaritadagi joriy darsdan davom eting.|Continue from your current lesson on the map.|Продолжай с текущего урока на карте.
+{n} darajasidan qayta boshlaysizmi?|Start again from level {n}?|Начать заново с уровня {n}?
+Shu darajadagi va undan keyingi darslar qaytadan ochiladi. XP, olmos, seriya va yutuqlaringiz saqlanadi.|Lessons from this level onwards will be reopened. Your XP, gems, streak and achievements are kept.|Уроки этого уровня и следующих откроются заново. XP, алмазы, серия и достижения сохранятся.
+Ha, shu yerdan boshlash|Yes, start here|Да, начать отсюда
+Darajamni oʻzgartirish|Change my level|Изменить мой уровень
+Yuqoriroq darajaga qisqa test orqali oʻtasiz. Pastroq darajani tanlasangiz, oʻsha joydan qayta boshlaysiz.|You move up a level by passing a short test. If you choose a lower level, you start again from there.|На уровень выше переходишь через короткий тест. Если выберешь уровень ниже — начнёшь заново оттуда.
+hozirgi|current|сейчас
+Harflar va oʻqish|Letters and reading|Буквы и чтение
+Birinchi soʻz va gaplar|First words and sentences|Первые слова и фразы
+Kundalik suhbatlar|Everyday conversations|Повседневные разговоры
+Erkin suhbat va matnlar|Free conversation and texts|Свободная речь и тексты
+Munozara va murakkab mavzular|Discussion and complex topics|Дискуссии и сложные темы
+Darajam|My level|Мой уровень
+Yuqoriga yoki pastga oʻtish|Move up or down|Перейти выше или ниже
+Darslar biroz qiyin boʻlyaptimi?|Are the lessons getting a bit hard?|Уроки стали трудноваты?
+Oldingi soʻzlarni takrorlab olsangiz, keyingi darslar osonlashadi.|Review the earlier words and the next lessons will get easier.|Повтори прежние слова — и следующие уроки пойдут легче.
+Takrorlash|Review|Повторить
+Darajani tanlash|Choose level|Выбрать уровень

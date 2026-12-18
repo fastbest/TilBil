@@ -894,3 +894,12 @@ body.qora .dr-chip{box-shadow:0 2px 0 #37464F}
 body.qora .vz-sahifa .vazifa-royxat{background:transparent;border-color:#37464F}
 body.qora .vz-sahifa .vazifa{border-bottom-color:#37464F}
 .vz-sahifa .himoya-k small,.vz-sahifa .himoya-k b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.vz-sahifa .himoya-k{min-width:0;padding:7px 6px;gap:6px}
+/* daraja oynasi va qiyinlik taklifi */
+.daraja-oyna .tanlov{margin-bottom:8px;padding:10px 12px}
+.daraja-oyna .izoh-matn{margin:0 0 12px}
+.qiyin-tav{border-color:#1CB0F6 !important;background:#EEF8FF !important}
+.qiyin-tav > .ik{color:#1CB0F6}
+.qiyin-tugmalar{display:flex;gap:8px;margin-top:8px}
+.qiyin-tugmalar .tugma{flex:1;padding:9px 6px;font-size:13px;margin:0}
+body.qora .qiyin-tav{background:#132F3F !important}
+.sakra-tav .qiyin-tugmalar{flex-direction:row}
