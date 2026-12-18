@@ -1,0 +1,260 @@
+1228|Hello (peace be upon you).|Здравствуйте (мир вам).
+1229|And peace be upon you.|И вам мир.
+1230|I'm Aziz. What's your name?|Я Азиз. Как тебя зовут?
+1231|My name is Sardor.|Меня зовут Сардор.
+1232|Where are you from, Sardor?|Откуда ты, Сардор?
+1233|I'm from Andijan. And you?|Я из Андижана. А ты?
+1234|I'm from Tashkent. Nice to meet you.|Я из Ташкента. Приятно познакомиться.
+1235|Me too. Goodbye.|Мне тоже. Пока.
+1237|Good morning.|Доброе утро.
+1238|Good morning (reply).|Доброе утро (ответ).
+1239|I'm Madina. Who are you?|Я Мадина. А ты кто?
+1240|I'm Zarina. I'm a new student.|Я Зарина. Я новая студентка.
+1241|Welcome. How are you?|Добро пожаловать. Как дела?
+1242|Fine, praise be to God. And you?|Хорошо, слава Богу. А у тебя?
+1243|I'm fine. Are you from Samarkand?|Хорошо. Ты из Самарканда?
+1244|No, I'm from Fergana.|Нет, я из Ферганы.
+1245|I'm Aziz. I'm a student. I'm from Tashkent. My friend Sardor is from Andijan. He's a student too.|Я Азиз. Я студент. Я из Ташкента. Мой друг Сардор из Андижана. Он тоже студент.
+1246|I'm Aziz.|Я Азиз.
+1247|I'm a student.|Я студент.
+1248|I'm from Tashkent.|Я из Ташкента.
+1249|My friend Sardor is from Andijan.|Мой друг Сардор из Андижана.
+1250|He's a student too.|Он тоже студент.
+1253|This is a book.|Это книга.
+1254|And that one?|А то?
+1255|That's a pen.|То ручка.
+1256|Is this your book?|Это твоя книга?
+1257|Yes, this is my book.|Да, это моя книга.
+1258|Is that pen yours too?|Та ручка тоже твоя?
+1259|No, it's the teacher's pen.|Нет, это ручка учителя.
+1261|This is a ruler.|Это линейка.
+1262|That's the board.|То доска.
+1263|Is this your bag?|Это твоя сумка?
+1264|Yes, this is my bag.|Да, это моя сумка.
+1265|Where is your notebook?|Где твоя тетрадь?
+1266|My notebook is in the bag.|Моя тетрадь в сумке.
+1267|This is my classroom. In the classroom there's a board, a table and chairs. This is the teacher's table. On the table there's a book and a pen.|Это мой класс. В классе есть доска, стол и стулья. Это стол учителя. На столе книга и ручка.
+1268|This is my classroom.|Это мой класс.
+1269|In the classroom there's a board, a table and chairs.|В классе есть доска, стол и стулья.
+1270|This is the teacher's table.|Это стол учителя.
+1271|On the table there's a book and a pen.|На столе книга и ручка.
+1274|Where is your house, Aziz?|Где твой дом, Азиз?
+1275|My house is near the mosque.|Мой дом рядом с мечетью.
+1276|Is your house big?|Твой дом большой?
+1277|Yes, it's big. It has four rooms.|Да, большой. В нём четыре комнаты.
+1278|Does it have a garden too?|А сад есть?
+1279|Yes, it has a small garden.|Да, есть маленький сад.
+1280|Masha'Allah!|Машаллах!
+1282|Where are you now, Madina?|Где ты сейчас, Мадина?
+1283|I'm in the kitchen.|Я на кухне.
+1284|And your mother?|А твоя мама?
+1285|My mother is in the living room.|Мама в гостиной.
+1286|Is your room spacious?|Твоя комната просторная?
+1287|No, my room is small, but beautiful.|Нет, моя комната маленькая, но красивая.
+1288|This is our house. Our house is in Andijan. In the house there's a kitchen, a bathroom and three rooms. In front of the house there's a beautiful garden.|Это наш дом. Наш дом в Андижане. В доме есть кухня, ванная и три комнаты. Перед домом красивый сад.
+1289|This is our house.|Это наш дом.
+1290|Our house is in Andijan.|Наш дом в Андижане.
+1291|In the house there's a kitchen, a bathroom and three rooms.|В доме есть кухня, ванная и три комнаты.
+1292|In front of the house there's a beautiful garden.|Перед домом красивый сад.
+1294|Who is this, Aziz?|Кто это, Азиз?
+1295|This is my father.|Это мой отец.
+1296|What does he do?|Кем он работает?
+1297|My father is an engineer.|Мой отец инженер.
+1298|Who is this boy?|Кто этот мальчик?
+1299|This is my little brother. His name is Yusuf.|Это мой младший брат. Его зовут Юсуф.
+1300|How many brothers do you have?|Сколько у тебя братьев?
+1301|I have two brothers and one sister.|У меня два брата и одна сестра.
+1303|Is this your mother, Madina?|Это твоя мама, Мадина?
+1304|Yes, this is my mother. She's a teacher.|Да, это моя мама. Она учительница.
+1305|Who is this girl?|Кто эта девушка?
+1306|This is my older sister, Sora.|Это моя старшая сестра Сора.
+1307|Where does your grandmother live?|Где живёт твоя бабушка?
+1308|My grandmother lives with us at home.|Бабушка живёт с нами дома.
+1309|My family is big. My father is an engineer, my mother is a teacher. I have two brothers and one sister. My grandfather and grandmother live with us. We love each other very much.|У меня большая семья. Отец инженер, мама учительница. У меня два брата и одна сестра. Дедушка и бабушка живут с нами. Мы очень любим друг друга.
+1310|My family is big.|У меня большая семья.
+1311|My father is an engineer, my mother is a teacher.|Отец инженер, мама учительница.
+1312|My grandfather and grandmother live with us.|Дедушка и бабушка живут с нами.
+1313|We love each other very much.|Мы очень любим друг друга.
+1316|What do you do, Sardor?|Кем ты работаешь, Сардор?
+1317|I'm a doctor. I work at the hospital.|Я врач. Работаю в больнице.
+1318|Masha'Allah. And your brother?|Машаллах. А твой брат?
+1319|My brother is a driver. And you, what do you do?|Мой брат водитель. А ты кем работаешь?
+1320|I'm an engineer at a factory.|Я инженер на заводе.
+1321|Do you like your job?|Тебе нравится твоя работа?
+1322|Yes, I like it very much.|Да, очень нравится.
+1324|Are you a student, Madina?|Ты студентка, Мадина?
+1325|No, I'm a nurse.|Нет, я медсестра.
+1326|Where do you work?|Где ты работаешь?
+1327|I work at Andijan hospital. And you?|В андижанской больнице. А ты?
+1328|I'm a teacher at a school.|Я учительница в школе.
+1329|A beautiful profession!|Прекрасная профессия!
+1330|There are many neighbours in our neighbourhood. This man is a baker; he works at the bakery. That man is a carpenter. This woman is a doctor; she works at the hospital. Every job is important.|В нашем квартале много соседей. Этот мужчина пекарь, работает в пекарне. Тот мужчина плотник. Эта женщина врач, работает в больнице. Каждая работа важна.
+1331|There are many neighbours in our neighbourhood.|В нашем квартале много соседей.
+1332|This man is a baker; he works at the bakery.|Этот мужчина пекарь, работает в пекарне.
+1333|That man is a carpenter.|Тот мужчина плотник.
+1334|This woman is a doctor; she works at the hospital.|Эта женщина врач, работает в больнице.
+1335|Every job is important.|Каждая работа важна.
+1338|Is this your new phone?|Это твой новый телефон?
+1339|Yes, I bought it yesterday.|Да, купил вчера.
+1340|Very nice! Is it expensive?|Очень красивый! Дорогой?
+1341|No, it's not expensive.|Нет, не дорогой.
+1342|Where is your computer?|Где твой компьютер?
+1343|My computer is on the table in my room.|Компьютер на столе в моей комнате.
+1345|Zarina, where is the charger?|Зарина, где зарядка?
+1346|The charger is next to the TV.|Зарядка рядом с телевизором.
+1347|Thanks. My phone's battery is dead.|Спасибо. У меня сел телефон.
+1348|Here, take it.|Вот, возьми.
+1349|Do you have headphones?|У тебя есть наушники?
+1350|Yes, in my bag.|Да, в сумке.
+1351|There are many devices in our home. In the living room there's a big TV. In the kitchen there's a fridge and a washing machine. Each of us has a phone.|У нас дома много устройств. В гостиной большой телевизор. На кухне холодильник и стиральная машина. У каждого из нас есть телефон.
+1352|There are many devices in our home.|У нас дома много устройств.
+1353|In the living room there's a big TV.|В гостиной большой телевизор.
+1354|In the kitchen there's a fridge and a washing machine.|На кухне холодильник и стиральная машина.
+1355|Each of us has a phone.|У каждого из нас есть телефон.
+1358|What colour is your new shirt?|Какого цвета твоя новая рубашка?
+1359|My shirt is blue.|Моя рубашка синяя.
+1360|And these trousers, what colour are they?|А эти брюки какого цвета?
+1361|My trousers are black.|Мои брюки чёрные.
+1362|I like green.|Я люблю зелёный цвет.
+1363|And I like white.|А я — белый.
+1365|Your dress is beautiful, Madina!|Красивое у тебя платье, Мадина!
+1366|Thank you. It's a gift from my mother.|Спасибо. Это подарок от мамы.
+1367|Is it red or pink?|Оно красное или розовое?
+1368|It's pink.|Розовое.
+1369|Your shoes are nice too.|Туфли тоже красивые.
+1370|My shoes are brown and comfortable.|Мои туфли коричневые и удобные.
+1371|Today is my uncle's wedding. My brother wore a white shirt and blue trousers. My sister wore a green dress. And I wore a grey coat, because it's cold.|Сегодня свадьба моего дяди. Брат надел белую рубашку и синие брюки. Сестра надела зелёное платье. А я надел серое пальто, потому что холодно.
+1372|Today is my uncle's wedding.|Сегодня свадьба моего дяди.
+1373|My brother wore a white shirt and blue trousers.|Брат надел белую рубашку и синие брюки.
+1374|My sister wore a green dress.|Сестра надела зелёное платье.
+1375|And I wore a grey coat, because it's cold.|А я надел серое пальто, потому что холодно.
+1378|How old are you, Aziz?|Сколько тебе лет, Азиз?
+1379|I'm twenty. And you?|Мне двадцать. А тебе?
+1380|I'm twenty-two.|Мне двадцать два.
+1381|How many students are in your class?|Сколько студентов в твоей группе?
+1382|There are fifteen students in my class.|В моей группе пятнадцать студентов.
+1383|What's your phone number?|Какой у тебя номер телефона?
+1384|My number is: nine, three, seven, five.|Мой номер: девять, три, семь, пять.
+1386|How many sisters do you have, Zarina?|Сколько у тебя сестёр, Зарина?
+1387|I have three sisters.|У меня три сестры.
+1388|How old is your little sister?|Сколько лет твоей младшей сестре?
+1389|She's seven.|Ей семь.
+1390|Does she go to school?|Она ходит в школу?
+1391|Yes, she's in the first grade.|Да, она в первом классе.
+1392|Our school has twenty classes. Each class has thirty pupils. There are forty teachers at the school. Lessons start at eight o'clock.|В нашей школе двадцать классов. В каждом классе тридцать учеников. В школе сорок учителей. Уроки начинаются в восемь часов.
+1393|Our school has twenty classes.|В нашей школе двадцать классов.
+1394|Each class has thirty pupils.|В каждом классе тридцать учеников.
+1395|There are forty teachers at the school.|В школе сорок учителей.
+1396|Lessons start at eight o'clock.|Уроки начинаются в восемь часов.
+1399|Hello. How much are these apples?|Здравствуйте. Сколько стоят эти яблоки?
+1400|Hello. Ten thousand som a kilo.|Здравствуйте. Десять тысяч сумов за кило.
+1401|That's expensive! Is there a discount?|Дорого! А скидка есть?
+1402|Eight thousand for you.|Вам по восемь тысяч.
+1403|OK, I'll take two kilos.|Хорошо, возьму два кило.
+1404|Here you are.|Пожалуйста.
+1405|Thank you very much.|Большое спасибо.
+1407|Some bread, please.|Дайте хлеба, пожалуйста.
+1408|How many loaves will you take?|Сколько лепёшек возьмёте?
+1409|Three loaves. Do you have milk?|Три лепёшки. Молоко есть?
+1410|Yes, the milk is fresh.|Да, молоко свежее.
+1411|How much is everything?|Сколько всего?
+1412|Fifteen thousand som.|Пятнадцать тысяч сумов.
+1413|On Sunday I go to the market with my father. We buy vegetables and fruit. The market is big and crowded. The sellers call out loudly.|В воскресенье я хожу с отцом на рынок. Мы покупаем овощи и фрукты. Рынок большой и многолюдный. Продавцы громко зазывают покупателей.
+1414|On Sunday I go to the market with my father.|В воскресенье я хожу с отцом на рынок.
+1415|We buy vegetables and fruit.|Мы покупаем овощи и фрукты.
+1416|The market is big and crowded.|Рынок большой и многолюдный.
+1417|The sellers call out loudly.|Продавцы громко зазывают покупателей.
+1418|What time is it now?|Который сейчас час?
+1419|It's half past ten.|Половина одиннадцатого.
+1420|When does the lesson start?|Когда начинается урок?
+1421|It starts at eleven.|В одиннадцать.
+1422|So we have half an hour.|Значит, у нас полчаса.
+1423|Yes, let's have some tea.|Да, давай попьём чаю.
+1425|When do you wake up, Madina?|Когда ты просыпаешься, Мадина?
+1426|I wake up at six in the morning.|Я просыпаюсь в шесть утра.
+1427|That's early! When do you go to sleep?|Рано! А когда ложишься спать?
+1428|I go to sleep at ten at night.|Ложусь в десять вечера.
+1429|And I go to sleep late.|А я ложусь поздно.
+1430|There are seven days in a week: Saturday, Sunday, Monday, Tuesday, Wednesday, Thursday, Friday. I study five days and rest two days.|В неделе семь дней: суббота, воскресенье, понедельник, вторник, среда, четверг, пятница. Пять дней я учусь, два дня отдыхаю.
+1431|There are seven days in a week: Saturday, Sunday, Monday, Tuesday, Wednesday, Thursday, Friday.|В неделе семь дней: суббота, воскресенье, понедельник, вторник, среда, четверг, пятница.
+1432|I study five days and rest two days.|Пять дней я учусь, два дня отдыхаю.
+1435|I wash my face, then I have breakfast.|Я умываюсь, потом завтракаю.
+1436|How do you get to the university?|Как ты добираешься до университета?
+1437|I go by bus.|На автобусе.
+1438|What do you do after classes?|Что ты делаешь после занятий?
+1439|I go home and review my lessons.|Возвращаюсь домой и повторяю уроки.
+1441|Do you help your mother at home?|Ты помогаешь маме дома?
+1442|Yes, I clean my room every day.|Да, каждый день убираю свою комнату.
+1443|Do you cook?|А готовишь?
+1444|Only on Fridays.|Только по пятницам.
+1445|What do you cook?|Что ты готовишь?
+1446|I cook plov!|Плов!
+1447|I wake up early. I have breakfast with my family, then I go to the university. In the evening I read a book and go to sleep at eleven.|Я просыпаюсь рано. Завтракаю с семьёй, потом еду в университет. Вечером читаю книгу и в одиннадцать ложусь спать.
+1448|I wake up early.|Я просыпаюсь рано.
+1449|I have breakfast with my family, then I go to the university.|Завтракаю с семьёй, потом еду в университет.
+1450|In the evening I read a book and go to sleep at eleven.|Вечером читаю книгу и в одиннадцать ложусь спать.
+1453|Excuse me, where is the library?|Извините, где библиотека?
+1454|Go straight, then turn right.|Идите прямо, потом поверните направо.
+1455|Is it far?|Далеко?
+1456|No, it's close, next to the bank.|Нет, близко, рядом с банком.
+1457|Thank you.|Спасибо вам.
+1458|You're welcome.|Не за что.
+1460|Excuse me, where is the metro station?|Подскажите, где станция метро?
+1461|Opposite the park.|Напротив парка.
+1462|Should I go left?|Мне налево?
+1463|Yes, left, then go straight.|Да, налево, потом прямо.
+1464|How many minutes on foot?|Сколько минут пешком?
+1465|Only five minutes.|Всего пять минут.
+1466|My house is close to the university. I leave the house and walk straight. At the bakery I turn left. The university is opposite a big park.|Мой дом рядом с университетом. Выхожу из дома и иду прямо. У пекарни поворачиваю налево. Университет напротив большого парка.
+1467|My house is close to the university.|Мой дом рядом с университетом.
+1468|I leave the house and walk straight.|Выхожу из дома и иду прямо.
+1469|At the bakery I turn left.|У пекарни поворачиваю налево.
+1470|The university is opposite a big park.|Университет напротив большого парка.
+1473|Have you been to Samarkand?|Ты был в Самарканде?
+1474|Yes, I went last year.|Да, ездил в прошлом году.
+1475|What's it like?|Ну и как там?
+1476|A very ancient and beautiful city.|Очень древний и красивый город.
+1477|What did you see there?|Что ты там видел?
+1478|I saw the Registan and the old bazaar.|Я видел Регистан и старый базар.
+1480|Where do you live now?|Где ты сейчас живёшь?
+1481|In Tashkent, in the city centre.|В Ташкенте, в центре города.
+1482|Is the city crowded?|Город многолюдный?
+1483|Yes, there are many cars.|Да, там много машин.
+1484|Does it have parks too?|А парки есть?
+1485|Yes, there are beautiful parks and museums.|Да, есть красивые парки и музеи.
+1486|Andijan is a city in the east of Uzbekistan. It has big markets, schools and universities. Its people are generous and its food is delicious.|Андижан — город на востоке Узбекистана. В нём есть большие рынки, школы и университеты. Люди там щедрые, а еда вкусная.
+1487|Andijan is a city in the east of Uzbekistan.|Андижан — город на востоке Узбекистана.
+1488|It has big markets, schools and universities.|В нём есть большие рынки, школы и университеты.
+1489|Its people are generous and its food is delicious.|Люди там щедрые, а еда вкусная.
+1492|Where will you spend the holidays, Sardor?|Где ты проведёшь каникулы, Сардор?
+1493|I'm going to my grandfather's village.|Поеду в деревню к дедушке.
+1494|Is the village far?|Деревня далеко?
+1495|No, two hours by car.|Нет, два часа на машине.
+1496|What will you do there?|Что ты там будешь делать?
+1497|I'll help my grandfather in the garden.|Помогать дедушке в саду.
+1499|Where were you during the holidays?|Где ты был на каникулах?
+1500|I was in Bukhara with my family.|Я был в Бухаре с семьёй.
+1501|How many days did you stay there?|Сколько дней вы там пробыли?
+1502|We stayed a whole week.|Целую неделю.
+1503|Was it hot?|Было жарко?
+1504|Yes, it was very hot.|Да, очень жарко.
+1505|In summer we have a long holiday. We travel to the mountains. There the air is clean and the water is cold. We play, go for walks and rest.|Летом у нас длинные каникулы. Мы ездим в горы. Там чистый воздух и холодная вода. Мы играем, гуляем и отдыхаем.
+1506|In summer we have a long holiday.|Летом у нас длинные каникулы.
+1507|We travel to the mountains.|Мы ездим в горы.
+1508|There the air is clean and the water is cold.|Там чистый воздух и холодная вода.
+1509|We play, go for walks and rest.|Мы играем, гуляем и отдыхаем.
+1512|Please come in, Sardor.|Проходи, Сардор.
+1513|Thank you. Your home is beautiful.|Спасибо. У тебя красивый дом.
+1514|Sit here. What will you drink? Tea or coffee?|Садись сюда. Что будешь пить? Чай или кофе?
+1515|Tea, please.|Чай, пожалуйста.
+1516|Here you are, this is fresh bread.|Угощайся, вот свежий хлеб.
+1517|Bless your hands!|Золотые руки!
+1519|Welcome, Zarina!|Добро пожаловать, Зарина!
+1520|Thank you. This is a small gift for you.|Спасибо. Это небольшой подарок тебе.
+1521|Thank you, you really didn't have to.|Спасибо, не стоило беспокоиться.
+1522|Is your mother well?|Как мама?
+1523|She's fine, she's cooking in the kitchen.|Хорошо, готовит на кухне.
+1524|It smells wonderful!|Как вкусно пахнет!
+1525|Hospitality is a beautiful custom in Uzbekistan. When a guest comes, we serve tea, bread and fruit. Then we serve plov. For us, a guest is dear.|Гостеприимство — прекрасный обычай в Узбекистане. Когда приходит гость, мы угощаем его чаем, хлебом и фруктами. Потом подаём плов. Гость для нас дорог.
+1526|Hospitality is a beautiful custom in Uzbekistan.|Гостеприимство — прекрасный обычай в Узбекистане.
+1527|When a guest comes, we serve tea, bread and fruit.|Когда приходит гость, мы угощаем его чаем, хлебом и фруктами.

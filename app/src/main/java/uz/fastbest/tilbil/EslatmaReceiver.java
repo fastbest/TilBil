@@ -11,12 +11,26 @@ import android.os.Build;
 import java.util.Random;
 
 public class EslatmaReceiver extends BroadcastReceiver {
-    private static final String[] MATNLAR = {
+    private static final String[] MATNLAR_UZ = {
         "Bugungi 5 daqiqangiz sizni kutyapti. Bitta dars — va seriya davom etadi!",
         "Arab tilida bugun bitta yangi soʻz oʻrganamizmi?",
         "Kichik qadam — katta natija. Darsni boshlaymizmi?",
         "Suhbatdoshlaringiz sizni kutyapti: bugungi suhbatni tinglang.",
         "Bugungi maqsadingizga oz qoldi. Davom etamiz!"
+    };
+    private static final String[] MATNLAR_EN = {
+        "Your 5 minutes for today are waiting. One lesson — and your streak goes on!",
+        "Shall we learn one new Arabic word today?",
+        "Small step, big result. Ready for a lesson?",
+        "Your conversation partners are waiting: listen to today's dialogue.",
+        "You're close to today's goal. Let's keep going!"
+    };
+    private static final String[] MATNLAR_RU = {
+        "Твои 5 минут на сегодня ждут. Один урок — и серия продолжается!",
+        "Выучим сегодня одно новое арабское слово?",
+        "Маленький шаг — большой результат. Начнём урок?",
+        "Собеседники ждут: послушай сегодняшний диалог.",
+        "До цели на сегодня совсем немного. Продолжаем!"
     };
 
     @Override
@@ -30,14 +44,15 @@ public class EslatmaReceiver extends BroadcastReceiver {
         if (Eslatma.bugun().equals(p.getString("oxirgiKun", ""))) return; // bugun allaqachon dars qilingan
         if (p.getBoolean("tatil", false)) return;
         int tur = intent.getIntExtra("tur", 1), seriya = p.getInt("seriya", 0);
-        String sarlavha, matn;
+        String sarlavha, matn, til = p.getString("til", "uz");
+        String[] MATNLAR = "en".equals(til) ? MATNLAR_EN : "ru".equals(til) ? MATNLAR_RU : MATNLAR_UZ;
         if (tur == 2 && seriya > 0) {
-            sarlavha = seriya + " kunlik seriyangiz xavfda";
-            matn = "Bugun hali dars qilmadingiz. Bitta qisqa dars seriyani saqlaydi.";
+            sarlavha = "en".equals(til) ? "Your " + seriya + "-day streak is at risk" : "ru".equals(til) ? "Серия " + seriya + " дн. под угрозой" : seriya + " kunlik seriyangiz xavfda";
+            matn = "en".equals(til) ? "You haven't had a lesson today. One short lesson keeps your streak." : "ru".equals(til) ? "Сегодня ещё не было урока. Один короткий урок сохранит серию." : "Bugun hali dars qilmadingiz. Bitta qisqa dars seriyani saqlaydi.";
         } else if (tur == 2) {
             return;
         } else {
-            sarlavha = seriya > 0 ? "Seriya: " + seriya + " kun" : "TilBil";
+            sarlavha = seriya > 0 ? ("en".equals(til) ? "Streak: " + seriya + " days" : "ru".equals(til) ? "Серия: " + seriya + " дн." : "Seriya: " + seriya + " kun") : "TilBil";
             matn = MATNLAR[new Random().nextInt(MATNLAR.length)];
         }
         Eslatma.kanal(c);

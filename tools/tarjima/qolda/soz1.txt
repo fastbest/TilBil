@@ -1,0 +1,290 @@
+0|Alif (a)|Алиф (а)
+2|Bā (b)|Ба (б)
+3|Tā (t)|Та (т)
+4|Thā (th)|Са (с̱, как англ. th)
+6|Jīm (j)|Джим (дж)
+8|Khā (kh)|Ха (х)
+10|Dāl (d)|Даль (д)
+11|Dhāl (dh)|Заль (з̱)
+13|Rā (r)|Ра (р)
+14|Zāy (z)|Зай (з)
+15|Sīn (s)|Син (с)
+16|Shīn (sh)|Шин (ш)
+17|Ṣād (thick s)|Сад (твёрдое с)
+19|Ḍād (thick d)|Дад (твёрдое д)
+21|Ṭā (thick t)|Та (твёрдое т)
+23|Ẓā (thick z)|За (твёрдое з)
+25|ʼAyn (ʼ)|Айн (ʼ)
+27|Ghayn (gh)|Гайн (гъ)
+29|Fā (f)|Фа (ф)
+30|Qāf (q)|Каф (к)
+32|Kāf (k)|Кяф (к)
+33|Lām (l)|Лям (л)
+34|Mīm (m)|Мим (м)
+35|Nūn (n)|Нун (н)
+36|Hā (h)|Ха (х)
+38|Wāw (w / ū)|Вав (в / ӯ)
+40|Yā (y / ī)|Йа (й / ӣ)
+42|ba (fatha — «a»)|ба (фатха — «а»)
+44|bi (kasra — «i»)|би (касра — «и»)
+46|bu (damma — «u»)|бу (дамма — «у»)
+48|ma|ма
+49|mi|ми
+50|mu|му
+51|ka|ка
+52|ki|ки
+53|ku|ку
+54|door|дверь
+56|pen|ручка
+57|girl, daughter|девочка, дочь
+59|mother|мама
+61|sun|солнце
+62|flower, rose|цветок, роза
+63|book|книга
+65|Peace be upon you (hello)|Мир вам (здравствуйте)
+67|And upon you be peace|И вам мир
+68|Hello|Привет
+69|Welcome|Добро пожаловать
+70|Good morning|Доброе утро
+71|Good evening|Добрый вечер
+72|How are you?|Как дела?
+74|I'm fine|У меня всё хорошо
+75|Praise be to God|Слава Богу
+76|Thank you|Спасибо
+77|You're welcome|Пожалуйста (не за что)
+78|Goodbye, stay safe|До свидания, будь здоров
+79|Hello, how are you?|Привет, как дела?
+80|I'm fine, thank you|Хорошо, спасибо
+81|Good morning, Ahmad|Доброе утро, Ахмад
+83|I|я
+84|you (male)|ты (муж.)
+86|you (female)|ты (жен.)
+88|yes|да
+89|no|нет
+90|What's your name?|Как тебя зовут?
+92|My name is Ahmad|Меня зовут Ахмад
+93|Where are you from?|Откуда ты?
+94|I'm from Uzbekistan|Я из Узбекистана
+95|I'm a student|Я студент
+97|Nice to meet you|Приятно познакомиться
+98|Yes, I'm a student|Да, я студент
+99|No, I'm from Uzbekistan|Нет, я из Узбекистана
+100|father|отец
+101|brother|брат
+102|sister|сестра
+103|son|сын
+104|this (masculine)|это (муж. род)
+106|this (feminine)|это (жен. род)
+108|This is my father|Это мой отец
+110|This is my mother|Это моя мама
+111|This is my brother|Это мой брат
+112|This is my sister|Это моя сестра
+113|This is my daughter|Это моя дочь
+114|one (1)|один (1)
+115|two (2)|два (2)
+117|three (3)|три (3)
+119|four (4)|четыре (4)
+120|five (5)|пять (5)
+121|six (6)|шесть (6)
+122|seven (7)|семь (7)
+123|eight (8)|восемь (8)
+124|nine (9)|девять (9)
+125|ten (10)|десять (10)
+126|how many?|сколько?
+127|I have three brothers|У меня три брата
+129|water|вода
+130|bread|хлеб
+131|tea|чай
+132|coffee|кофе
+133|milk|молоко
+134|apple(s)|яблоко, яблоки
+135|I want|я хочу
+136|please|пожалуйста
+138|I want water|Я хочу воды
+139|I'm hungry|Я голоден
+141|I'm thirsty|Я хочу пить
+142|Tea, please|Чай, пожалуйста
+143|The food is delicious|Еда вкусная
+144|I want bread and tea|Я хочу хлеба и чая
+146|colour|цвет
+147|red|красный
+148|blue|синий
+149|green|зелёный
+150|yellow|жёлтый
+151|white|белый
+152|black|чёрный
+153|What colour is it?|Какого он цвета?
+154|The door is white|Дверь белая
+155|The book is red|Книга красная
+156|The car is blue|Машина синяя
+158|The apple is green|Яблоко зелёное
+159|today|сегодня
+160|tomorrow|завтра
+162|yesterday|вчера
+163|in the morning|утром
+164|in the evening|вечером
+165|Friday|пятница
+166|Saturday|суббота
+167|Sunday|воскресенье
+168|when?|когда?
+169|What time is it?|Который час?
+170|It's three o'clock|Три часа
+171|I'm busy today|Я сегодня занят
+173|house|дом
+174|room|комната
+175|kitchen|кухня
+176|bed|кровать
+177|table|стол
+178|window|окно
+179|where?|где?
+180|in|в
+181|on|на
+182|Where is the book?|Где книга?
+183|The book is on the table|Книга на столе
+184|My mother is in the kitchen|Мама на кухне
+185|This is my house|Это мой дом
+186|market|рынок
+187|money|деньги
+188|expensive|дорогой
+189|cheap|дешёвый
+190|very|очень
+191|How much is this?|Сколько это стоит?
+192|This is very expensive|Это очень дорого
+193|Do you have milk?|У тебя есть молоко?
+195|No, I don't have any|Нет, у меня нет
+196|I want to buy bread|Я хочу купить хлеб
+197|road, way|дорога, путь
+198|school|школа
+199|mosque|мечеть
+200|hospital|больница
+201|right|право
+202|left|лево
+203|near|близко
+204|far|далеко
+205|Where is the mosque?|Где мечеть?
+206|The mosque is near|Мечеть рядом
+207|Go right|Идите направо
+209|I'm going to school|Я иду в школу
+211|city|город
+212|he|он
+213|also, too|тоже
+214|new|новый
+215|student (female)|студентка
+216|friend|друг
+217|The honour is mine|Это честь для меня
+218|what|что
+219|that (masculine)|тот (муж. род)
+220|that (feminine)|та (жен. род)
+221|bag|сумка
+222|classroom|класс
+223|blackboard|доска
+224|teacher|учитель
+225|ruler|линейка
+226|notebook|тетрадь
+227|(question particle) do…? / is…?|ли? (вопросительная частица)
+228|every, all|каждый, все
+229|what (with verbs)|что (с глаголом)
+230|work, job|работа
+231|he works|он работает
+232|doctor|врач
+233|important|важный
+234|factory|завод, фабрика
+235|bakery|пекарня
+236|driver|водитель
+237|nurse|медсестра
+238|carpenter|плотник
+239|man|мужчина
+240|woman|женщина
+241|neighbour|сосед
+242|she|она
+243|we|мы
+244|a lot|много
+245|who|кто
+246|family|семья
+247|engineer|инженер
+248|teacher (female)|учительница
+249|grandfather|дедушка
+250|grandmother|бабушка
+251|he lives|он живёт
+252|year|год
+253|twenty|двадцать
+254|thirty|тридцать
+255|forty|сорок
+256|age, life|возраст
+257|How old are you?|Сколько тебе лет?
+258|number|номер, число
+259|lesson|урок
+260|the first|первый
+261|it begins|начинается
+262|here|здесь
+263|did not (negation)|не (отрицание прошедшего)
+264|habit, custom|привычка, обычай
+265|guest|гость
+266|sit down|садись
+267|come in|входи
+268|when (…ing)|когда
+269|he comes|он приходит
+270|hospitality|гостеприимство
+271|Bless your hands (thank you for the food)|Золотые руки (спасибо за угощение)
+272|No need|Не нужно
+273|I love, I like|я люблю
+274|weather|погода
+275|cold|холодный
+276|gift|подарок
+277|shirt|рубашка
+278|dress|платье
+279|trousers|брюки
+280|shoes|обувь
+281|coat|пальто
+282|comfortable|удобный
+283|because|потому что
+284|telephone|телефон
+285|next to|рядом с
+286|charger|зарядка
+287|television|телевизор
+288|without|без
+289|computer|компьютер
+290|refrigerator|холодильник
+291|washing machine|стиральная машина
+292|headphones|наушники
+293|then, so|тогда, значит
+294|half|половина
+295|come on, let's go|давай, пошли
+296|week|неделя
+297|early|рано
+298|I sleep|я сплю
+299|I wake up|я просыпаюсь
+300|at night|ночью
+301|Thursday|четверг
+302|Monday|понедельник
+303|after|после
+304|then|затем
+305|only|только
+306|I read|я читаю
+307|university|университет
+308|breakfast|завтрак
+309|bus|автобус
+310|I cook|я готовлю
+311|I return|я возвращаюсь
+312|I wash|я мою
+313|I clean|я убираю
+314|beautiful|красивый
+315|small|маленький
+316|big|большой
+317|garden|сад
+318|in front of|перед
+319|spacious|просторный
+320|bathroom|ванная
+321|but|но
+322|Masha'Allah (expressing admiration)|Машаллах (выражение восхищения)
+323|there|там
+324|please, here you are|пожалуйста, прошу
+325|thousand|тысяча
+326|fruits|фрукты
+327|vegetables|овощи
+328|fresh|свежий
+329|kilogram|килограмм
+330|discount|скидка
+331|Thank you very much|Большое спасибо
+332|a loaf of bread|лепёшка, буханка
+333|we buy|мы покупаем

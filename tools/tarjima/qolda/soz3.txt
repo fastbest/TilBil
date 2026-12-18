@@ -1,0 +1,300 @@
+634|ticket|билет
+635|fast|быстрый
+636|return (round trip)|туда и обратно
+637|trip, flight|рейс, поездка
+638|departs|отправляется
+639|takes (time), lasts|занимает (время), длится
+640|amount, sum|сумма
+641|arrived|прибыл
+642|modern|современный
+643|café|кафе
+644|platform|перрон
+645|announcement|объявление
+646|finally|наконец
+647|ticket office|билетная касса
+648|passenger|пассажир
+649|scheduled time|назначенное время
+650|carriage|вагон
+651|we arrive|мы прибываем
+652|happy|счастливый
+653|seat|сиденье, место
+654|field|поле
+655|I travelled|я путешествовал
+656|past, last|прошлый
+657|I talked|я поговорил
+658|elderly|пожилой
+659|Have a safe trip!|Счастливого пути!
+660|passport|паспорт
+661|gate|выход (гейт)
+662|means of transport|транспортные средства
+663|safe|безопасный
+664|seat belt|ремень безопасности
+665|less|меньше
+666|hand luggage|ручная кладь
+667|weight|вес
+668|afraid|испуганный
+669|takes off|взлетает
+670|airport|аэропорт
+671|sunset|закат
+672|check, inspection|проверка
+673|instructions|инструкции
+674|flight attendant|бортпроводник
+675|password|пароль
+676|during, for|в течение
+677|price|цена
+678|we send|мы отправляем
+679|booking|бронь
+680|for two people|на двоих
+681|night|ночь
+682|included in the price|включено в цену
+683|key|ключ
+684|air conditioner|кондиционер
+685|technician|техник
+686|immediately|немедленно
+687|I need|мне нужно
+688|towel|полотенце
+689|extra|дополнительный
+690|OK|Хорошо
+691|we leave|мы уезжаем
+692|hotel|гостиница
+693|employee|сотрудник
+694|correct, right|верный, правильный
+695|through, via|через
+696|I can|я могу
+697|screen|экран
+698|commission, fee|комиссия
+699|service|услуга
+700|electricity|электричество
+701|account number|номер счёта
+702|ID card|удостоверение личности
+703|form|анкета, бланк
+704|sign|подпиши
+705|gets, will have|получает
+706|bank card|банковская карта
+707|ready|готовый
+708|payment account|расчётный счёт
+709|I transfer|я перевожу
+710|dollar|доллар
+711|exchange rate|курс валюты
+712|receipt|квитанция
+713|I hope|я надеюсь
+714|other (feminine)|другая
+715|job interview|собеседование
+716|economics|экономика
+717|English|английский язык
+718|result|результат
+719|clear, plain|ясный
+720|I graduated|я окончил
+721|faculty|факультет
+722|experience|опыт
+723|accountant|бухгалтер
+724|I develop, grow|я развиваюсь
+725|Russian|русский язык
+726|within, during|в течение
+727|nervous, excited|взволнованный
+728|hard-working|старательный
+729|CV, résumé|резюме
+730|you prepare|ты готовишься
+731|young people|молодёжь
+732|abroad|за границей
+733|opportunity|возможность
+734|part|часть
+735|countries, states|страны, государства
+736|last|последний
+737|opened|открылся
+738|towards; about|к; примерно
+739|most of|большинство
+740|wonderful|замечательный
+741|textiles|текстиль
+742|tiring|утомительный
+743|industry|промышленность
+744|we produce|мы производим
+745|shoes|обувь
+746|leather|кожа
+747|local|местный
+748|we sell|мы продаём
+749|products|продукты, товары
+750|we export|мы экспортируем
+751|production|производство
+752|fabrics|ткани
+753|famous|знаменитый
+754|purchase|покупка
+755|website|сайт
+756|allows|позволяет
+757|receiving, pickup|получение
+758|payment|оплата
+759|life|жизнь
+760|saves|экономит
+761|prices|цены
+762|delivery|доставка
+763|I trust|я доверяю
+764|you return|ты возвращаешь
+765|you exchange|ты обмениваешь
+766|comment, review|комментарий, отзыв
+767|customer|покупатель
+768|in cash|наличными
+769|link|ссылка
+770|shopping|покупки
+771|daily|ежедневный
+772|comparing|сравнение
+773|easily|легко
+774|conditions, terms|условия
+775|If you allow me|Позвольте
+776|complaint|жалоба
+777|repair|ремонт
+778|didn't arrive|не пришёл
+779|manners, politeness|вежливость
+780|warranty|гарантия
+781|condition, state|состояние
+782|we replace|мы заменим
+783|I apologise|я извиняюсь
+784|at the expense of…|за счёт…
+785|understanding|понимание
+786|we explain|мы объясняем
+787|we keep…|мы храним…
+788|documents|документы
+789|shouting|крик
+790|solves|решает
+791|speech, words|речь, слова
+792|exam|экзамен
+793|I will be|я буду
+794|others|другие
+795|we meet|мы встречаемся
+796|project|проект
+797|respect|уважение
+798|taking part|участие
+799|free (not busy)|свободный
+800|we talk|мы поговорим
+801|OK, fine|Хорошо
+802|Agreed|Договорились
+803|meeting, appointment|встреча
+804|we postpone|мы переносим
+805|I prepare a lesson|я готовлю урок
+806|morals, character|нравственность
+807|shows|показывает
+808|we apologise|мы извиняемся
+809|that's why|поэтому
+810|sometimes|иногда
+811|even; until|даже; до
+812|I noticed|я заметил
+813|politely|вежливо
+814|I try|я стараюсь
+815|I felt|я почувствовал
+816|throughout the whole…|в течение всего…
+817|boss, director|начальник, директор
+818|angry|сердитый
+819|calmed down|успокоился
+820|heart|сердце
+821|we forget|мы забываем
+822|impact, trace|влияние, след
+823|I smile|я улыбаюсь
+824|I was glad|я обрадовался
+825|praise|похвала
+826|sincere, honest|искренний
+827|encourages|поощряет
+828|criticism|критика
+829|strength|сила
+830|smart|умный
+831|celebration|праздник, торжество
+832|they present|они преподносят
+833|some of them|некоторые из них
+834|invitation|приглашение
+835|wedding|свадьба
+836|Congratulations|Поздравляю
+837|exactly|именно
+838|we give (a gift)|мы дарим
+839|bride and groom|жених и невеста
+840|appliance, device|прибор, принадлежность
+841|decoration|украшение
+842|bride|невеста
+843|traditional|традиционный
+844|customs|обычаи
+845|preparation|подготовка
+846|gather|собираются
+847|relatives|родственники
+848|cauldron|казан
+849|is held|проводится
+850|private, own|частный, собственный
+851|graduation|окончание учёбы
+852|I open|я открываю
+853|I learn|я изучаю
+854|I continue|я продолжаю
+855|master's degree|магистратура
+856|shop|магазин
+857|Good luck!|Удачи!
+858|wholeheartedly|от всей души
+859|patience|терпение
+860|clinic|клиника
+861|will (future tense)|будет (будущее время)
+862|dream|мечта
+863|we achieve|мы осуществляем
+864|plan|план
+865|clear, precise|чёткий
+866|steps|шаги
+867|alone|в одиночку
+868|education|образование
+869|among, between|среди, между
+870|villages|деревни
+871|I see; I think|я вижу; я считаю
+872|success|успех
+873|communication|общение
+874|in need of…|нуждается в…
+875|I think, I believe|я думаю, я верю
+876|organisation, order|организованность
+877|continuity|постоянство
+878|knowledge|знание
+879|relies on…|опирается на…
+880|benefits|преимущества
+881|loses|теряет
+882|direct, live|непосредственный, живой
+883|colleagues, classmates|коллеги, одноклассники
+884|willpower|сила воли
+885|I agree with…|я согласен с…
+886|course|курс
+887|design|дизайн
+888|boredom|скука
+889|timetable|расписание
+890|steady, constant|постоянный
+891|I kept to|я соблюдал
+892|energy|энергия
+893|hope|надежда
+894|perhaps|возможно
+895|wastes|тратит впустую
+896|providing, saving|обеспечение, экономия
+897|society|общество
+898|I agree|я согласен
+899|generalising|обобщение
+900|blaming|обвинение
+901|club|клуб
+902|programming|программирование
+903|blogger|блогер
+904|bad|плохой
+905|content|контент
+906|I'm worried|я беспокоюсь
+907|for|для
+908|fame|слава
+909|basis|основа
+910|support, pillar|опора, столп
+911|wonders|чудеса
+912|fortress wall|крепостная стена
+913|great|великий
+914|list|список
+915|was built|был построен
+916|scientists|учёные
+917|chose|выбрал
+918|buildings|здания
+919|carved|высеченный
+920|rocks, cliffs|скалы
+921|worth it|стоит того
+922|pyramids|пирамиды
+923|tombs|гробницы
+924|kings|цари
+925|stones|камни
+926|huge|огромный
+927|still|всё ещё
+928|theory|теория
+929|different|разный, другой
+930|really|правда, действительно
+931|voting|голосование
+932|world-class|мирового уровня
+933|simple, ordinary|простой, обычный

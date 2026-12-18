@@ -1,0 +1,283 @@
+1915|On the way I drank tea, read a book and talked with an elderly man about the city's history.|В дороге я пил чай, читал книгу и беседовал с пожилым человеком об истории города.
+1916|We arrived exactly on time.|Мы прибыли точно вовремя.
+1919|Your passport and ticket, please.|Ваш паспорт и билет, пожалуйста.
+1920|Here you are. Can I sit by the window?|Пожалуйста. Можно мне место у окна?
+1921|Yes, your seat is in row twelve, by the window. How many bags do you have?|Да, ваше место в двенадцатом ряду, у окна. Сколько у вас сумок?
+1922|One checked bag and a small piece of hand luggage.|Одна сумка в багаж и небольшая ручная кладь.
+1923|The bag weighs twenty kilos. No problem.|Сумка весит двадцать килограммов. Всё в порядке.
+1924|Which gate do we board from?|С какого выхода посадка?
+1925|Gate seven. Boarding starts in an hour.|С седьмого. Посадка начнётся через час.
+1927|This is my first trip on a plane. I'm a bit scared.|Это мой первый полёт. Мне немного страшно.
+1928|Don't be afraid, the plane is one of the safest forms of transport.|Не бойся, самолёт — один из самых безопасных видов транспорта.
+1929|Fasten your seat belt, the plane is about to take off.|Пристегни ремень, самолёт сейчас взлетит.
+1930|How long is the flight to Dubai?|Сколько длится полёт до Дубая?
+1931|About three and a half hours.|Около трёх с половиной часов.
+1932|We'll arrive before sunset.|Прилетим до заката.
+1934|Before travelling by plane, we should get to the airport at least two hours before the flight.|Перед полётом нужно приехать в аэропорт минимум за два часа.
+1935|We show our passport, check in our big bags, then go through security.|Мы показываем паспорт, сдаём большие сумки в багаж и проходим досмотр.
+1936|On the plane we listen to the flight attendants' instructions and fasten our seat belts.|В самолёте мы слушаем инструкции бортпроводников и пристёгиваем ремни.
+1939|Good evening. There's a booking under the name Aziz Karimov.|Добрый вечер. Бронь на имя Азиза Каримова.
+1940|Welcome. Yes, a double room for three nights.|Добро пожаловать. Да, двухместный номер на три ночи.
+1941|Is breakfast included in the price?|Завтрак включён в стоимость?
+1942|Yes, breakfast is in the restaurant from seven to ten.|Да, завтрак в ресторане с семи до десяти.
+1943|Is there internet in the room?|В номере есть интернет?
+1944|Of course, the password is on the card. Here's your room key.|Конечно, пароль написан на карточке. Вот ключ от номера.
+1945|Thank you. Which floor is the room on?|Спасибо. На каком этаже номер?
+1946|On the fifth floor, room 510.|На пятом, номер 510.
+1948|Hello, I'm in room 304. The air conditioner isn't working.|Алло, я в номере 304. Не работает кондиционер.
+1949|I'm very sorry. We'll send a technician right away.|Простите, пожалуйста. Сейчас пришлём техника.
+1950|I also need an extra towel, please.|И ещё, пожалуйста, дополнительное полотенце.
+1951|OK. Do you need anything else?|Хорошо. Что-нибудь ещё нужно?
+1952|When do we have to check out tomorrow?|Когда завтра нужно освободить номер?
+1953|By twelve noon.|До двенадцати часов дня.
+1954|The room is cool now, thank God!|В номере теперь прохладно, слава Богу!
+1956|We stayed in a small hotel in the centre of Samarkand.|Мы остановились в небольшой гостинице в центре Самарканда.
+1957|The staff were friendly, and the room was clean and quiet.|Персонал был приветливым, номер — чистым и тихим.
+1958|From our window we could see the blue domes of the Registan.|Из окна были видны голубые купола Регистана.
+1959|In the morning they gave us a delicious breakfast of hot bread, honey and fruit.|Утром нам подали вкусный завтрак: горячий хлеб, мёд и фрукты.
+1962|I'd like to open a new account.|Я хочу открыть новый счёт.
+1963|Welcome. Do you have an ID card?|Добро пожаловать. У вас есть удостоверение личности?
+1964|Fill in this form and sign at the bottom.|Заполните эту анкету и распишитесь внизу.
+1965|Can I get a bank card today?|Можно получить банковскую карту сегодня?
+1966|Yes, it'll be ready in twenty minutes.|Да, через двадцать минут будет готова.
+1967|Can I use the app on my phone?|Можно пользоваться приложением на телефоне?
+1968|Of course, you can also make payments through it.|Конечно, через него можно и оплачивать.
+1970|I'd like to change a hundred dollars into som.|Я хочу обменять сто долларов на сумы.
+1971|Today's rate is on the screen.|Сегодняшний курс указан на экране.
+1972|Is there a commission?|Комиссия есть?
+1973|No, there's no commission. Here's your money and the receipt.|Нет, без комиссии. Вот деньги и квитанция.
+1974|Count the money before you leave.|Пересчитайте деньги, прежде чем уйти.
+1975|I've counted it, it's all correct.|Пересчитал, всё верно.
+1977|Today banks offer many services by phone.|Сегодня банки оказывают много услуг через телефон.
+1978|You can send money and pay for electricity and water without going to the bank.|Можно переводить деньги и платить за свет и воду, не заходя в банк.
+1979|But we must keep our password secret and never give it to anyone.|Но пароль нужно держать в секрете и никому его не сообщать.
+1982|Tell me a little about yourself.|Расскажите немного о себе.
+1983|My name is Jasur. I graduated from the faculty of economics two years ago.|Меня зовут Джасур. Два года назад я окончил экономический факультет.
+1984|Do you have work experience?|У вас есть опыт работы?
+1985|Yes, I worked as an accountant at a small company.|Да, я работал бухгалтером в небольшой компании.
+1986|Why do you want to work with us?|Почему вы хотите работать у нас?
+1987|Because your company is big, and I want to learn and grow.|Потому что ваша компания крупная, а я хочу учиться и развиваться.
+1988|Do you speak other languages?|Вы говорите на других языках?
+1989|I speak Russian and English, and I'm learning Arabic now.|Говорю по-русски и по-английски, сейчас учу арабский.
+1990|Excellent. We'll contact you within a week.|Отлично. Мы свяжемся с вами в течение недели.
+1992|How did the interview go, Zarina?|Как прошло собеседование, Зарина?
+1993|It went well, but I was nervous.|Хорошо, но я волновалась.
+1994|What did they ask you?|О чём тебя спрашивали?
+1995|They asked about my studies, my experience and my goals.|Об учёбе, опыте и моих целях.
+1996|When will they tell you the result?|Когда сообщат результат?
+1997|In a week. I hope they hire me.|Через неделю. Надеюсь, меня возьмут.
+1998|God willing, they will; you're hard-working.|Иншаллах, возьмут, ты ведь старательная.
+2000|You should prepare well before a job interview.|Перед собеседованием нужно хорошо подготовиться.
+2001|Read about the company, prepare your CV and dress neatly.|Почитай о компании, подготовь резюме и оденься опрятно.
+2002|In the interview speak clearly and confidently, and don't be late.|На собеседовании говори чётко и уверенно и не опаздывай.
+2003|At the end, thank the interviewer.|В конце поблагодари собеседника.
+2006|Welcome to our factory. We make shoes here.|Добро пожаловать на наш завод. Здесь мы производим обувь.
+2007|How many pairs do you make a day?|Сколько пар вы выпускаете в день?
+2008|About a thousand pairs.|Около тысячи пар.
+2009|Where do you buy the leather?|Где вы покупаете кожу?
+2010|Mostly from the local market.|В основном на местном рынке.
+2011|Where do you sell your products?|Где вы продаёте продукцию?
+2012|We sell in Uzbekistan and export part of it abroad.|Продаём в Узбекистане, а часть экспортируем за границу.
+2013|Great work! Can we see the production line?|Замечательно! Можно посмотреть производственную линию?
+2014|Of course, come with me.|Конечно, пойдёмте со мной.
+2016|My sister works at a textile factory.|Моя сестра работает на текстильной фабрике.
+2017|Is her work tiring?|Работа утомительная?
+2018|A bit, because she stands for long hours. But she loves her job.|Немного, потому что она подолгу стоит. Но ей нравится её работа.
+2019|What do they make there?|Что там производят?
+2020|They make cotton fabrics and export them to many countries.|Производят хлопковые ткани и экспортируют во многие страны.
+2021|Uzbek cotton is famous around the world.|Узбекский хлопок известен во всём мире.
+2023|In recent years industry in Uzbekistan has developed a lot.|В последние годы промышленность Узбекистана сильно развилась.
+2024|New factories have opened for cars, textiles and food.|Открылись новые заводы: автомобильные, текстильные, пищевые.
+2025|These factories create jobs for young people and export their products abroad.|Эти заводы создают рабочие места для молодёжи и экспортируют продукцию за границу.
+2026|In this way the country's economy grows.|Так растёт экономика страны.
+2029|I bought this watch online.|Я купил эти часы в интернете.
+2030|Nice! How many days did delivery take?|Красивые! Сколько дней шла доставка?
+2031|Only three days; it came right to the door.|Всего три дня, привезли прямо до двери.
+2032|I don't trust online shopping.|А я не доверяю покупкам в интернете.
+2033|Once I ordered a shirt and the wrong size came.|Однажды я заказал рубашку, а пришёл другой размер.
+2034|You can return and exchange it. Most websites allow that.|Её можно вернуть и обменять. Большинство сайтов это позволяют.
+2035|Read the customer reviews before you buy, too.|И перед покупкой читай отзывы покупателей.
+2037|Will you pay by card or in cash on delivery?|Будешь платить картой или наличными при получении?
+2038|I prefer to pay on delivery; it's safer.|Предпочитаю платить при получении, так надёжнее.
+2039|And I pay by card, because it's easier.|А я плачу картой, так проще.
+2040|What did you order this time, Madina?|Что ты заказала на этот раз, Мадина?
+2041|I ordered children's books in Arabic.|Детские книги на арабском.
+2042|Great idea! Send me the link to the site.|Отличная идея! Скинь мне ссылку на сайт.
+2044|Online shopping has become part of our daily life.|Покупки в интернете стали частью нашей повседневной жизни.
+2045|It saves time and makes it easy to compare prices.|Они экономят время и позволяют легко сравнивать цены.
+2046|But we should buy from well-known sites and read the return conditions before paying.|Но покупать нужно на известных сайтах и перед оплатой читать условия возврата.
+2049|Excuse me, I'd like to make a complaint.|Позвольте, я хочу подать жалобу.
+2050|Go ahead, what's the problem?|Пожалуйста, в чём проблема?
+2051|I bought this washing machine a week ago, and now it doesn't work.|Я купил эту стиральную машину неделю назад, а теперь она не работает.
+2052|Sorry. Do you have the receipt with you?|Извините. Чек у вас с собой?
+2053|Yes, and the warranty is two years.|Да, а гарантия — два года.
+2054|Tomorrow we'll send a technician to your home to repair it.|Завтра пришлём к вам домой мастера для ремонта.
+2055|And if he can't fix it?|А если он не сможет починить?
+2056|In that case we'll replace it with a new one.|Тогда заменим на новую.
+2057|Excuse me, we ordered food an hour ago and it still hasn't come.|Извините, мы заказали еду час назад, а её всё ещё нет.
+2058|I apologise to you both. The kitchen is very busy today.|Прошу прощения у вас обоих. Сегодня кухня очень загружена.
+2059|And the soup that came was cold.|А суп принесли холодный.
+2060|I'll replace it right away, and the dessert is on the house.|Сейчас же заменю, а десерт за счёт ресторана.
+2061|Thank you for understanding.|Спасибо за понимание.
+2063|When we complain, we should speak calmly and politely.|Когда мы жалуемся, нужно говорить спокойно и вежливо.
+2064|We explain the problem clearly and keep the receipt and documents.|Мы чётко объясняем проблему и сохраняем чек и документы.
+2065|Shouting doesn't solve the problem, but calm words help find a quick solution.|Крик не решает проблему, а спокойный разговор помогает быстро найти решение.
+2068|Are you busy on Thursday?|Ты занят в четверг?
+2069|I'm busy in the morning, but free in the afternoon. Why?|Утром занят, а после обеда свободен. А что?
+2070|I'd like to meet to talk about the new project.|Хочу встретиться, чтобы обсудить новый проект.
+2071|Fine. Where shall we meet?|Хорошо. Где встретимся?
+2072|At the café near the university, at three.|В кафе возле университета, в три.
+2073|Can I come with you?|Можно мне с вами?
+2074|Of course, your ideas will be useful.|Конечно, твои идеи пригодятся.
+2075|Agreed then. See you on Thursday.|Тогда договорились. До четверга.
+2077|Madina, can we postpone our meeting?|Мадина, можно перенести нашу встречу?
+2078|Why? Has something happened?|Почему? Что-то случилось?
+2079|I have an exam tomorrow, I need to prepare.|Завтра у меня экзамен, нужно готовиться.
+2080|No problem. How about Saturday?|Без проблем. Как насчёт субботы?
+2081|Saturday is perfect. Let's invite Nilufar too.|Суббота подходит. Позовём и Нилуфар.
+2082|I'd love to be with you!|С радостью приду!
+2084|Respecting time is a sign of good character.|Уважать время — признак хорошего воспитания.
+2085|A person who arrives on time shows respect for others.|Человек, приходящий вовремя, проявляет уважение к другим.
+2086|If we can't come, we should call and apologise before the meeting, not after.|Если не можем прийти, нужно позвонить и извиниться до встречи, а не после.
+2089|I noticed the director was angry today.|Я заметил, что директор сегодня был сердит.
+2090|Yes, but Sardor spoke to him gently and he calmed down.|Да, но Сардор поговорил с ним мягко, и он успокоился.
+2091|A kind word opens hearts.|Доброе слово открывает сердца.
+2092|True. Sometimes we forget to say «thank you» and «please».|Верно. Иногда мы забываем говорить «спасибо» и «пожалуйста».
+2093|But these little words have a big effect.|А у этих маленьких слов большая сила.
+2094|I always try to smile, even on hard days.|Я всегда стараюсь улыбаться, даже в трудные дни.
+2096|Yesterday my teacher said to me: «You're an excellent student.»|Вчера учитель сказал мне: «Ты отличный студент».
+2097|What lovely words! How did you feel?|Какие прекрасные слова! Что ты почувствовал?
+2098|I was very happy and studied with even more energy.|Я очень обрадовался и стал учиться с ещё большим усердием.
+2099|Sincere praise inspires a person.|Искренняя похвала вдохновляет человека.
+2100|And hurtful criticism upsets them. That's why we should choose our words.|А обидная критика расстраивает. Поэтому нужно выбирать слова.
+2102|Words have amazing power.|У слова удивительная сила.
+2103|One word can make a person happy all day, and another can upset them.|Одно слово может радовать человека весь день, а другое — огорчить.
+2104|That's why a wise person chooses their words carefully and speaks to people respectfully, even when they disagree.|Поэтому умный человек выбирает слова осторожно и говорит с людьми уважительно, даже когда не согласен с ними.
+2107|Did you get the invitation to my brother's wedding?|Ты получил приглашение на свадьбу моего брата?
+2108|Yes, congratulations! When exactly is the wedding?|Да, поздравляю! Когда точно свадьба?
+2109|Next Saturday, at the «Gul» wedding hall.|В следующую субботу, в свадебном зале «Гуль».
+2110|What shall we give the bride and groom?|Что подарим жениху и невесте?
+2111|What do you think about a kitchen appliance?|Как насчёт кухонного прибора?
+2112|Good idea, they'll be living in a new flat.|Хорошая идея, они будут жить в новой квартире.
+2113|Then let's buy the gift together tomorrow.|Тогда завтра вместе купим подарок.
+2115|What a beautiful hall! The decorations are wonderful.|Какой красивый зал! Украшения чудесные.
+2116|And the bride is wearing a traditional white dress.|А невеста в традиционном белом платье.
+2117|At our weddings they always serve plov, don't they?|На наших свадьбах всегда подают плов, правда?
+2118|Of course, in the morning the guests are served wedding plov.|Конечно, утром гостей угощают свадебным пловом.
+2119|Our customs are beautiful; we must preserve them.|Наши обычаи прекрасны, их нужно беречь.
+2121|In Uzbekistan a wedding is a big event.|В Узбекистане свадьба — большое событие.
+2122|Preparations start months in advance.|Подготовка начинается за несколько месяцев.
+2123|Relatives and neighbours gather and help each other.|Родственники и соседи собираются и помогают друг другу.
+2124|In the morning wedding plov is cooked in big cauldrons, and in the evening there's a celebration in a large hall.|Утром в больших казанах готовят свадебный плов, а вечером в просторном зале проходит торжество.
+2127|What will you do after you graduate, Aziz?|Чем займёшься после окончания учёбы, Азиз?
+2128|God willing, I'll continue with a master's degree.|Иншаллах, продолжу учёбу в магистратуре.
+2129|In Uzbekistan or abroad?|В Узбекистане или за границей?
+2130|I dream of studying abroad for two years and then returning home.|Мечтаю два года поучиться за границей, а потом вернуться на родину.
+2131|And I'll open a small business with my brother.|А я с братом открою небольшой бизнес.
+2132|What kind of business?|Какой бизнес?
+2133|A shop that sells and repairs phones.|Магазин по продаже и ремонту телефонов.
+2134|Good luck! The main thing is to work hard and be patient.|Удачи! Главное — работать усердно и терпеливо.
+2136|Where do you see yourself in ten years?|Где ты видишь себя через десять лет?
+2137|I'll be a children's doctor and open my own clinic.|Я буду детским врачом и открою свою клинику.
+2138|And I want to write books for children.|А я хочу писать книги для детей.
+2139|And I'll travel to many countries and learn their languages.|А я буду путешествовать по разным странам и изучать их языки.
+2140|Our dreams are beautiful; we'll make them come true through hard work.|Наши мечты прекрасны, и мы осуществим их трудом.
+2142|Everyone has dreams, but dreaming alone isn't enough.|У каждого есть мечты, но одной мечты недостаточно.
+2143|We need to make a clear plan and divide a big goal into small steps.|Нужно составить чёткий план и разбить большую цель на маленькие шаги.
+2144|I learn ten Arabic words every day, and in a year I'll know more than three thousand words.|Я учу по десять арабских слов в день, и через год буду знать больше трёх тысяч слов.
+2147|What do you think of distance learning, Jasur?|Что ты думаешь о дистанционном обучении, Джасур?
+2148|In my opinion it has many benefits: it saves time and money.|По-моему, у него много плюсов: оно экономит время и деньги.
+2149|But the student loses direct contact with the teacher and classmates.|Но студент теряет живое общение с преподавателем и однокурсниками.
+2150|True, but recorded lessons let you review them whenever you want.|Верно, но записанные уроки можно пересматривать когда угодно.
+2151|I think this kind of learning requires strong willpower.|Мне кажется, такое обучение требует сильной воли.
+2152|I agree, so I think the best thing is to combine both types.|Согласен, поэтому лучше всего, по-моему, совмещать оба вида.
+2154|Have you learned anything online, Nilufar?|Ты чему-нибудь училась в интернете, Нилуфар?
+2155|Yes, I took a design course; it was very useful.|Да, прошла курс дизайна, было очень полезно.
+2156|Didn't you get bored studying alone?|Не скучно было учиться одной?
+2157|Sometimes, but I made a steady schedule and stuck to it.|Иногда, но я составила постоянное расписание и придерживалась его.
+2158|That's the secret of success: discipline and consistency.|Вот секрет успеха: дисциплина и последовательность.
+2160|In recent years distance learning has become widespread.|В последние годы дистанционное обучение получило широкое распространение.
+2161|Its supporters believe it opens the doors of knowledge to everyone, especially to people in remote villages.|Сторонники считают, что оно открывает двери знаний всем, особенно жителям отдалённых деревень.
+2162|Its opponents think a screen can't replace a real classroom.|Противники же считают, что экран не заменит настоящий класс.
+2163|The truth is that its success depends above all on the student.|Правда в том, что его успех зависит прежде всего от самого студента.
+2166|People say today's young people neither study nor work. What do you think?|Говорят, нынешняя молодёжь не учится и не работает. Что думаешь?
+2167|I don't agree with this generalisation. Many young people study and work at the same time.|Я не согласен с этим обобщением. Многие молодые люди одновременно учатся и работают.
+2168|But some waste long hours in front of screens.|Но некоторые впустую проводят долгие часы перед экраном.
+2169|True, and the solution isn't blaming them but creating useful opportunities for them.|Верно, и решение не в том, чтобы их обвинять, а в том, чтобы создавать для них полезные возможности.
+2170|For example?|Например?
+2171|Like sports clubs, and language and programming courses.|Спортивные клубы, курсы языков и программирования.
+2173|My younger brother wants to become a famous blogger.|Мой младший брат хочет стать известным блогером.
+2174|If he makes useful content, that's not bad.|Если он будет делать полезный контент, это неплохо.
+2175|I'm afraid he'll drop his studies for fame.|Я боюсь, что ради славы он бросит учёбу.
+2176|Talk to him calmly and explain that knowledge is the basis of any success.|Поговори с ним спокойно и объясни, что знания — основа любого успеха.
+2177|You're right, I'll encourage him to do both together.|Ты прав, я буду поддерживать его, чтобы он совмещал и то, и другое.
+2179|Young people are the backbone of society and the hope of the future.|Молодёжь — опора общества и надежда будущего.
+2180|In Uzbekistan almost half the population is under thirty; if guided well, this is a great strength.|В Узбекистане почти половина населения моложе тридцати лет; если направить их правильно, это огромная сила.
+2181|Good education, jobs and good role models create a strong and creative generation.|Хорошее образование, рабочие места и достойный пример создают сильное и творческое поколение.
+2184|Do you know the new seven wonders of the world?|Ты знаешь новые семь чудес света?
+2185|I know some of them, for example the Great Wall of China and the Taj Mahal.|Некоторые знаю, например Великую Китайскую стену и Тадж-Махал.
+2186|Among them is also the city of Petra in Jordan.|Среди них и город Петра в Иордании.
+2187|I've heard it's carved into pink rocks.|Я слышал, что он высечен в розовых скалах.
+2188|Yes, I dream of seeing it one day.|Да, мечтаю когда-нибудь его увидеть.
+2189|And I think Samarkand deserves to be on this list!|А по-моему, Самарканд достоин этого списка!
+2191|Why do you think the pyramids were built?|Как ты думаешь, зачем построили пирамиды?
+2192|In ancient Egypt they were built as tombs for the kings.|В Древнем Египте их строили как гробницы для царей.
+2193|How did they lift these huge stones?|Как же они поднимали эти огромные камни?
+2194|Scientists are still researching it; they have different theories.|Учёные до сих пор это исследуют, у них разные теории.
+2195|It's truly one of the greatest things humans have made.|Это поистине одно из величайших творений человека.
+2197|In 2007, in a worldwide vote, people chose the new seven wonders of the world, including the Great Wall of China, the city of Petra, the Colosseum in Rome and the Taj Mahal in India.|В 2007 году на всемирном голосовании люди выбрали новые семь чудес света, среди них Великая Китайская стена, город Петра, Колизей в Риме и Тадж-Махал в Индии.
+2198|For centuries these structures have borne witness to human genius and patience.|На протяжении веков эти сооружения свидетельствуют о гениальности и терпении человека.
+2201|Your test results are good, but you've put on a little weight.|Анализы у вас хорошие, но вес немного увеличился.
+2202|Yes, I sit at the computer all day.|Да, я весь день сижу за компьютером.
+2203|I advise you to walk at least thirty minutes a day.|Советую вам ходить пешком минимум тридцать минут в день.
+2204|And food?|А питание?
+2205|Cut down on sugar and white bread and eat more vegetables.|Уменьшите сахар и белый хлеб, ешьте больше овощей.
+2206|I'll try. Is seven hours of sleep enough?|Постараюсь. Семи часов сна достаточно?
+2207|Yes, seven or eight hours is right for adults.|Да, взрослым подходит семь-восемь часов.
+2209|I read that stress affects health just like bad food.|Я читала, что стресс влияет на здоровье так же, как плохая еда.
+2210|True. I reduce stress by walking in nature.|Верно. Я снимаю стресс прогулками на природе.
+2211|And I talk with my friends and feel better.|А я разговариваю с подругами, и мне становится легче.
+2212|Mental health is no less important than physical health.|Психическое здоровье не менее важно, чем физическое.
+2214|Doctors say many modern diseases are linked to lifestyle.|Врачи говорят, что многие современные болезни связаны с образом жизни.
+2215|Sitting for long periods, lack of sleep and fast food weaken the body over time.|Долгое сидение, недосып и фастфуд со временем ослабляют организм.
+2216|On the contrary, simple habits like walking, drinking water and regular sleep make a big difference.|Напротив, простые привычки — ходьба, питьё воды и регулярный сон — дают большую разницу.
+2219|Have you noticed that summers have become hotter than before?|Ты заметил, что лето стало жарче, чем раньше?
+2220|Yes, scientists say the reason is global warming.|Да, учёные говорят, что причина — глобальное потепление.
+2221|What causes it?|А что его вызывает?
+2222|Gases from factories and cars, and the cutting down of forests.|Газы от заводов и машин, а также вырубка лесов.
+2223|Can one person change anything?|Может ли один человек что-то изменить?
+2224|Of course. We save electricity, plant trees and use public transport.|Конечно. Мы экономим электричество, сажаем деревья, пользуемся общественным транспортом.
+2225|If everyone does something small, the result will be big.|Если каждый сделает что-то маленькое, результат будет большим.
+2227|I heard most of the Aral Sea has dried up.|Я слышал, что большая часть Аральского моря высохла.
+2228|Yes, it's one of the biggest ecological disasters in the world.|Да, это одна из крупнейших экологических катастроф в мире.
+2229|What's the reason?|В чём причина?
+2230|The main reason is that large amounts of water from the two rivers were taken for farming.|Главная причина — забор больших объёмов воды двух рек для земледелия.
+2231|I hope the projects to plant trees on the dried seabed succeed.|Надеюсь, проекты по посадке деревьев на высохшем дне моря будут успешными.
+2233|Global warming is the rise in the Earth's average temperature.|Глобальное потепление — это рост средней температуры Земли.
+2234|Its consequences include melting ice, rising sea levels and water shortages in some regions.|Среди его последствий — таяние льдов, подъём уровня моря и нехватка воды в некоторых регионах.
+2235|That's why the world's countries are cooperating to reduce harmful gases and rely on clean energy such as solar and wind.|Поэтому страны мира сотрудничают, чтобы сократить вредные выбросы и перейти на чистую энергию — солнечную и ветровую.
+2238|Did you feel the earthquake yesterday?|Ты почувствовал вчера землетрясение?
+2239|Yes, the windows shook a little and the children woke up.|Да, окна немного задрожали, дети проснулись.
+2240|Thank God it was mild.|Слава Богу, оно было слабым.
+2241|Do you know what to do if there's a strong earthquake?|Ты знаешь, что делать при сильном землетрясении?
+2242|We move away from windows, hide under a sturdy table and don't use the lift.|Отходим от окон, прячемся под прочный стол и не пользуемся лифтом.
+2243|When the shaking stops, we go out into an open space.|Когда толчки прекратятся, выходим на открытое место.
+2244|We must teach these rules to our children.|Эти правила нужно объяснить нашим детям.
+2246|Did you see the news about the floods?|Ты видел новости о наводнениях?
+2247|Yes, the scenes were painful. Thousands of people lost their homes.|Да, кадры были тяжёлыми. Тысячи людей лишились домов.
+2248|But volunteers helped them quickly.|Но волонтёры быстро им помогли.
+2249|That's what gives us hope: people working together in hard times.|Вот что даёт нам надежду: взаимопомощь людей в трудные времена.
+2250|Let's donate something to the victims.|Давай пожертвуем что-нибудь пострадавшим.
+2252|Natural disasters like earthquakes, floods and volcanoes can't be prevented, but their damage can be reduced.|Стихийные бедствия — землетрясения, наводнения, извержения вулканов — нельзя предотвратить, но можно уменьшить ущерб от них.
+2253|Strong buildings, early warning systems and teaching people to act correctly save thousands of lives.|Прочные здания, системы раннего оповещения и обучение людей правильным действиям спасают тысячи жизней.
+2254|Tashkent suffered a strong earthquake in 1966 and was then rebuilt.|В 1966 году Ташкент пережил сильное землетрясение, после чего был отстроен заново.
+2257|Jasur, you've been staring at your phone for three hours!|Джасур, ты уже три часа смотришь в телефон!
+2258|I was watching short videos and lost track of time.|Смотрел короткие видео и не заметил, как прошло время.
+2259|That's exactly the problem. Some apps are designed to steal our attention.|В этом и проблема. Некоторые приложения созданы, чтобы красть наше внимание.
+2260|But sometimes I learn from them.|Но иногда я из них чему-то учусь.
+2261|I don't deny it, but overdoing it harms your eyes, sleep and attention.|Не спорю, но излишество вредит глазам, сну и вниманию.
+2262|You're right. I'll set myself one hour a day.|Ты прав. Поставлю себе лимит — час в день.
+2264|My son only eats with a phone in his hand.|Мой сын ест только с телефоном в руке.
+2265|It's a common habit, but it's harmful for children.|Это распространённая привычка, но она вредна детям.
+2266|What should I do?|Что мне делать?
+2267|Set a rule for the whole house: no phones at the dining table, even for adults.|Введи правило для всего дома: за столом никаких телефонов, даже для взрослых.

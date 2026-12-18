@@ -1,0 +1,300 @@
+334|minute|минута
+335|library|библиотека
+336|at, near|у, возле
+337|stop, station|остановка, станция
+338|straight ahead|прямо
+339|take|возьми
+340|metro|метро
+341|I walk|я хожу пешком
+342|on foot|пешком
+343|people|люди
+344|car|машина
+345|old, ancient|старый, древний
+346|I visited|я побывал, посетил
+347|I saw|я видел
+348|centre, middle|центр, середина
+349|crowded|многолюдный
+350|museum|музей
+351|I live|я живу
+352|generous|щедрый
+353|was|был
+354|village|деревня
+355|summer|лето
+356|mountain|гора
+357|holiday|каникулы, отпуск
+358|long|длинный
+359|I travel|я путешествую
+360|hot|жаркий
+361|air|воздух
+362|clean|чистый
+363|orchard|фруктовый сад
+364|we play|мы играем
+365|I prefer|я предпочитаю
+366|idea|мысль, идея
+367|restaurant|ресторан
+368|good|хороший
+369|we sit|мы сидим
+370|Isn't it?|Не так ли?
+371|Yes, of course (to a negative question)|Конечно да (в ответ на отрицательный вопрос)
+372|dessert, sweets|сладкое, десерт
+373|juice|сок
+374|soup|суп
+375|sugar|сахар
+376|fish|рыба
+377|meat|мясо
+378|salad|салат
+379|waiter|официант
+380|excellent|отличный
+381|which, that (relative)|который
+382|which one (of two)|который из двух
+383|round|круглый
+384|suitable|подходящий
+385|shape|форма
+386|square|квадрат
+387|cheaper|дешевле
+388|smaller|меньше
+389|rectangle|прямоугольник
+390|triangle|треугольник
+391|circle|круг
+392|length|длина
+393|width|ширина
+394|metre|метр
+395|carpet|ковёр
+396|about|о, про
+397|children|дети
+398|a little|немного
+399|floor (storey)|этаж
+400|always|всегда
+401|flat, apartment|квартира
+402|I know|я знаю
+403|month|месяц
+404|for rent|в аренду
+405|lift, elevator|лифт
+406|apartment building|многоэтажный дом
+407|I'm looking for…|я ищу…
+408|narrow|узкий
+409|stairs|лестница
+410|thing|вещь
+411|as for…|что касается…
+412|time (once, twice)|раз
+413|tree|дерево
+414|together|вместе
+415|rest, leisure|отдых
+416|I went|я ходил
+417|football|футбол
+418|next (coming)|следующий
+419|we go out|мы выходим
+420|I did|я сделал
+421|I stayed|я остался
+422|friends|друзья
+423|aunt|тётя
+424|apricot|абрикос
+425|difficult|трудный
+426|useful|полезный
+427|Never mind, no problem|Ничего страшного
+428|goal; aim|гол; цель
+429|Well done|Молодец
+430|game|игра
+431|sport|спорт
+432|body|тело
+433|against|против
+434|chess|шахматы
+435|I play|я играю
+436|step, move|шаг, ход
+437|interesting|интересный
+438|basketball|баскетбол
+439|he swims|он плавает
+440|swimming pool|бассейн
+441|time|время
+442|more|больше
+443|human, person|человек
+444|which|какой
+445|books|книги
+446|walking|ходьба
+447|reading books|чтение книг
+448|history|история
+449|hobby|хобби
+450|calligraphy|каллиграфия
+451|bicycle|велосипед
+452|free time|свободное время
+453|I plant|я сажаю
+454|flowers|цветы
+455|cooking|приготовление еды
+456|postage stamp|почтовая марка
+457|before|перед, до
+458|more beautiful|красивее
+459|possible|можно
+460|of course|конечно
+461|other, another|другой
+462|cotton|хлопок
+463|I bought|я купил
+464|beginning|начало
+465|size|размер
+466|I'll try it on|я примерю
+467|fitting room|примерочная
+468|study, studies|учёба
+469|we returned|мы вернулись
+470|happy|радостный
+471|bigger|больше
+472|longer|длиннее
+473|desert|пустыня
+474|can, is able to|может
+475|strong|сильный
+476|animal|животное
+477|elephant|слон
+478|giraffe|жираф
+479|heavy|тяжёлый
+480|cow|корова
+481|sheep|овцы
+482|cat|кошка
+483|birds|птицы
+484|camel|верблюд
+485|patient|терпеливый
+486|carries|несёт, перевозит
+487|must, necessary|нужно, необходимо
+488|I heard|я слышал
+489|snow|снег
+490|temperature|температура
+491|clothes|одежда
+492|winter|зима
+493|spring|весна
+494|autumn|осень
+495|weather|погода
+496|sky|небо
+497|cloudy|облачный
+498|slippery|скользкий
+499|mild|умеренный
+500|seasons of the year|времена года
+501|degree|градус
+502|leaves|листья
+503|It's raining|Идёт дождь
+504|train|поезд
+505|cities|города
+506|world|мир
+507|aeroplane|самолёт
+508|opinion, view|мнение, взгляд
+509|faster|быстрее
+510|older (more ancient)|древнее
+511|river|река
+512|taller, higher|выше
+513|quiet, calm|тихий, спокойный
+514|stronger|сильнее
+515|ocean|океан
+516|In your opinion|По-твоему
+517|place|место
+518|he said|он сказал
+519|high, tall|высокий
+520|we protect…|мы бережём…
+521|look|смотри
+522|view, scenery|вид, пейзаж
+523|clearer|чище, прозрачнее
+524|more pleasant|приятнее
+525|skilful|искусный
+526|we visited|мы посетили
+527|lake|озеро
+528|clear|прозрачный
+529|around|вокруг
+530|homeland, country|родина, страна
+531|How beautiful this is!|Как это красиво!
+532|happened|случилось
+533|sick, ill|больной
+534|since|с (какого-то времени)
+535|visit|посещение, визит
+536|he broke|он сломал
+537|competition|соревнование
+538|Get well soon|Скорее поправляйся
+539|a cold|простуда
+540|rest|отдохни
+541|orange|апельсин
+542|better|лучше
+543|healing, recovery|исцеление, выздоровление
+544|we wish|мы желаем
+545|a long time|долго
+546|if|если
+547|next to you|рядом с тобой
+548|language|язык
+549|card|карточка, удостоверение
+550|Excuse me (sorry)|Извините
+551|quietly|тихо
+552|I borrow|я беру на время
+553|second|второй
+554|third|третий
+555|science, knowledge|наука, знание
+556|shelf|полка
+557|Lower your voice|Говори тише
+558|fine (penalty)|штраф
+559|we were late|мы опоздали
+560|like, as|как, подобно
+561|population|население
+562|the most famous|самый известный
+563|tourists|туристы
+564|number, amount|число, количество
+565|about, approximately|примерно
+566|capital city|столица
+567|region, province|область
+568|million|миллион
+569|located|расположен
+570|Central Asia|Центральная Азия
+571|famous for…|известен своим…
+572|country|страна
+573|melon, watermelon|дыня, арбуз
+574|grapes|виноград
+575|pomegranate|гранат
+576|generosity|щедрость
+577|well-known|известный
+578|sleep|сон
+579|health|здоровье
+580|not|не
+581|crown|корона
+582|hungry|голодный
+583|medicine|лекарство
+584|honey|мёд
+585|in order to…|чтобы…
+586|What are you complaining of?|На что вы жалуетесь?
+587|headache|головная боль
+588|mouth|рот
+589|dangerous, serious|опасный, серьёзный
+590|cough|кашель
+591|prescription|рецепт
+592|spoon|ложка
+593|we stay|мы остаёмся
+594|why|почему
+595|word|слово
+596|already (past tense)|уже (в прошедшем)
+597|news|новости
+598|languages|языки
+599|company|компания
+600|spoken dialect|разговорный диалект
+601|enough|достаточный
+602|he speaks|он говорит
+603|future|будущее
+604|rules, grammar|правила, грамматика
+605|easier|легче
+606|mistakes|ошибки
+607|I listen to…|я слушаю…
+608|official|официальный
+609|I memorise|я заучиваю
+610|I repeat|я повторяю
+611|I understand|я понимаю
+612|state, country|государство
+613|Don't be afraid|Не бойся
+614|problem|проблема
+615|You're right|Ты прав
+616|became|стал
+617|short|короткий
+618|rain|дождь
+619|app|приложение
+620|traffic jam|пробка
+621|using, use|использование
+622|transport|транспорт
+623|meeting|собрание, совещание
+624|began|началось
+625|stuck, jammed|застрявший
+626|accident|авария
+627|bridge|мост
+628|Don't worry|Не волнуйся
+629|because of…|из-за…
+630|map|карта
+631|solution|решение
+632|trip, journey|поездка, путешествие
+633|waiting room|зал ожидания

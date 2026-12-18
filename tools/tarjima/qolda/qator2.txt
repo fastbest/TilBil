@@ -1,0 +1,312 @@
+1528|Then we serve plov.|Потом подаём плов.
+1529|For us, a guest is dear.|Гость для нас дорог.
+1532|This is a good restaurant. Let's sit here.|Хороший ресторан. Давай сядем здесь.
+1533|What would you like to eat, Jasur?|Что ты хочешь поесть, Джасур?
+1534|I'd like fried chicken.|Я хочу жареную курицу.
+1535|I prefer fish. And you, Sardor?|А я предпочитаю рыбу. А ты, Сардор?
+1536|I'm very hungry, I want plov!|Я очень голоден, хочу плов!
+1537|What shall we drink?|Что будем пить?
+1538|I prefer cold juice.|Я предпочитаю холодный сок.
+1539|And I'll have green tea after the meal.|А я после еды выпью зелёного чаю.
+1541|The food here is delicious, isn't it?|Здесь вкусно готовят, правда?
+1542|Of course, the soup is very tasty.|Конечно, суп очень вкусный.
+1543|Do you like desserts, Nilufar?|Ты любишь сладкое, Нилуфар?
+1544|Yes, I love chocolate cake.|Да, обожаю шоколадный торт.
+1545|I don't eat much sugar. I prefer fruit.|Я не ем много сахара. Предпочитаю фрукты.
+1546|Then we'll order one cake and a plate of fruit.|Тогда закажем один торт и тарелку фруктов.
+1547|Great idea!|Отличная идея!
+1549|At the weekend we went to a new restaurant.|В выходной мы пошли в новый ресторан.
+1550|My father ordered kebab, my mother salad, and I ordered plov.|Папа заказал шашлык, мама — салат, а я — плов.
+1551|The food was delicious and the service was fast.|Еда была вкусной, обслуживание быстрым.
+1552|After the meal we drank tea and thanked the waiter.|После еды мы попили чаю и поблагодарили официанта.
+1555|What shape is this table?|Какой формы этот стол?
+1556|It's square.|Квадратный.
+1557|And that table is round.|А тот стол круглый.
+1558|Which one do you prefer for the kitchen?|Какой ты предпочитаешь для кухни?
+1559|The round one, because it's smaller.|Круглый, потому что он поменьше.
+1560|But the square one is cheaper.|Но квадратный дешевле.
+1561|Then let's take the round one.|Тогда возьмём круглый.
+1563|Look at this carpet!|Посмотри на этот ковёр!
+1564|How beautiful! It's rectangular.|Какой красивый! Прямоугольный.
+1565|It has triangles and little circles on it.|На нём треугольники и маленькие кружочки.
+1566|Isn't it too big for my room?|Не слишком ли он большой для моей комнаты?
+1567|It's three metres long and two metres wide.|Длина три метра, ширина два.
+1568|Then it fits perfectly.|Тогда как раз подходит.
+1569|There are many shapes in our classroom. The board is rectangular, the clock is round, the window is square. The teacher asked: which shape has three sides? We said: a triangle!|В нашем классе много фигур. Доска прямоугольная, часы круглые, окно квадратное. Учитель спросил: у какой фигуры три стороны? Мы ответили: у треугольника!
+1572|I'm looking for a flat to rent.|Я ищу квартиру в аренду.
+1573|How many rooms do you need?|Сколько комнат нужно?
+1574|Two rooms and a kitchen.|Две комнаты и кухня.
+1575|I know a flat near the university.|Я знаю одну квартиру рядом с университетом.
+1576|How much is the monthly rent?|Сколько стоит аренда в месяц?
+1577|Three million som.|Три миллиона сумов.
+1578|That's reasonable. When can we see it?|Нормально. Когда можно посмотреть?
+1579|Tomorrow afternoon, God willing.|Завтра после обеда, иншаллах.
+1581|Do you live in the student dormitory?|Ты живёшь в студенческом общежитии?
+1582|Yes, I live with two classmates.|Да, живу с двумя однокурсниками.
+1583|Is the room comfortable?|Комната удобная?
+1584|It's clean, but a bit small.|Чистая, но тесноватая.
+1585|Where do you cook?|Где вы готовите?
+1586|In the shared kitchen on the first floor.|На общей кухне на первом этаже.
+1588|My family lives in a flat on the fourth floor.|Моя семья живёт в квартире на четвёртом этаже.
+1589|The building has a lift, but I always take the stairs.|В доме есть лифт, но я всегда поднимаюсь по лестнице.
+1590|Our neighbours are good people.|Наши соседи — хорошие люди.
+1591|In front of the building there's a small playground for children.|Перед домом небольшая детская площадка.
+1594|What did you do on Sunday?|Что ты делал в воскресенье?
+1595|I went to the orchard with my father.|Ездил с отцом в сад.
+1596|What did you do there?|Что вы там делали?
+1597|We watered the trees and picked apricots.|Поливали деревья и собирали абрикосы.
+1598|I stayed at home and read a book.|А я остался дома и читал книгу.
+1599|And I played football with my friends.|А я играл в футбол с друзьями.
+1601|How was your weekend, Nilufar?|Как прошли выходные, Нилуфар?
+1602|Good. I went to my aunt's.|Хорошо. Ездила к тёте.
+1603|Did you cook anything?|Готовили что-нибудь?
+1604|Yes, we made samsa together.|Да, вместе сделали самсу.
+1605|Samsa is so delicious!|Самса — это так вкусно!
+1606|Invite us too next time!|В следующий раз позовите и нас!
+1608|Sunday is a day off.|Воскресенье — выходной день.
+1609|In the morning we have breakfast together.|Утром мы вместе завтракаем.
+1610|Then my father fixes the car and my mother tidies the house.|Потом папа чинит машину, а мама убирает дом.
+1611|In the evening we go out to the park and take a little walk.|Вечером мы выходим в парк и немного гуляем.
+1614|Let's play football!|Давай сыграем в футбол!
+1615|Good idea. Where's the ball?|Хорошая идея. Где мяч?
+1616|I have the ball. But there are only three of us.|Мяч у меня. Но нас всего трое.
+1617|Fine, I'll be the goalkeeper.|Ладно, я буду вратарём.
+1618|Sardor and I will play against each other.|Мы с Сардором сыграем друг против друга.
+1619|Goal!|Гол!
+1620|Well done, Sardor!|Молодец, Сардор!
+1622|Do you like chess?|Ты любишь шахматы?
+1623|Yes, but I don't play well.|Да, но играю плохо.
+1624|I'll teach you. This is the king, this is the queen.|Я тебя научу. Это король, это ферзь.
+1625|How does the knight move?|Как ходит конь?
+1626|Two squares, then one square to the side.|Две клетки, потом одну в сторону.
+1627|The game is hard, but interesting!|Игра трудная, но интересная!
+1629|Sport is good for the body.|Спорт полезен для тела.
+1630|My brother plays basketball, my sister swims in the pool.|Брат играет в баскетбол, сестра плавает в бассейне.
+1631|And I run in the park every morning.|А я каждое утро бегаю в парке.
+1632|Sport makes us strong and energetic.|Спорт делает нас сильными и бодрыми.
+1635|What's your hobby, Jasur?|Какое у тебя хобби, Джасур?
+1636|My hobby is reading. I read every day.|Моё хобби — чтение. Читаю каждый день.
+1637|What kind of books do you like?|Какие книги тебе нравятся?
+1638|I like history books. And you?|Книги по истории. А тебе?
+1639|I love Arabic calligraphy.|Я люблю арабскую каллиграфию.
+1640|My hobby is cycling.|Моё хобби — езда на велосипеде.
+1641|They're all lovely hobbies!|Все увлечения прекрасные!
+1643|What do you do in your free time?|Что ты делаешь в свободное время?
+1644|I plant flowers in the garden.|Сажаю цветы в саду.
+1645|And I love cooking. I make new dishes.|А я люблю готовить. Готовлю новые блюда.
+1646|Do you cook Arabic dishes too?|А арабские блюда тоже готовишь?
+1647|Yes, I made kabsa yesterday.|Да, вчера готовила кабсу.
+1648|I want to learn it from you!|Хочу у тебя научиться!
+1650|Everyone has a hobby.|У каждого человека есть хобби.
+1651|My friend loves collecting stamps; he has more than a thousand.|Мой друг любит собирать марки, у него их больше тысячи.
+1652|And I like hiking in the mountains.|А я люблю ходить в походы в горы.
+1653|A hobby refreshes the soul after work.|Хобби даёт отдых душе после работы.
+1656|Welcome, how can I help you?|Добро пожаловать, чем могу помочь?
+1657|I need a white shirt.|Мне нужна белая рубашка.
+1658|What's your size?|Какой у вас размер?
+1659|My size is large.|Большой.
+1660|Here you are, this shirt is cotton.|Вот, эта рубашка из хлопка.
+1661|It's nice, but that one is nicer.|Красивая, но та красивее.
+1662|How much is that shirt?|Сколько стоит та рубашка?
+1663|Two hundred thousand som.|Двести тысяч сумов.
+1665|Does this shirt come in another colour?|Есть эта рубашка другого цвета?
+1666|Yes, there's blue and green.|Да, есть синяя и зелёная.
+1667|The blue one is nicer than the green.|Синяя красивее зелёной.
+1668|May I try it on?|Можно примерить?
+1669|Of course, the fitting room is over there.|Конечно, примерочная вон там.
+1670|It fits. I'll take it.|Подходит. Беру.
+1672|Before school started I went to the market with my mother.|Перед началом учёбы я ходил с мамой на рынок.
+1673|I bought black shoes and a new bag.|Я купил чёрные туфли и новую сумку.
+1674|The shoes were expensive, so I chose a cheaper pair.|Туфли были дорогими, поэтому я выбрал подешевле.
+1675|We came home happy.|Мы вернулись домой довольные.
+1678|Does your grandfather have animals in the village?|У твоего дедушки в деревне есть животные?
+1679|Yes, he has two cows and ten sheep.|Да, две коровы и десять овец.
+1680|Does he have a horse too?|А лошадь есть?
+1681|No, but he has a strong donkey!|Нет, но есть сильный ослик!
+1682|Who looks after the sheep?|Кто пасёт овец?
+1683|My cousin looks after them every day.|Мой двоюродный брат пасёт их каждый день.
+1685|Which animal do you like?|Какое животное тебе нравится?
+1686|I love cats. I have a little kitten.|Я люблю кошек. У меня есть котёнок.
+1687|I like birds. They sing beautifully.|Я люблю птиц. У них красивые голоса.
+1688|Which is bigger: an elephant or a giraffe?|Кто больше: слон или жираф?
+1689|The elephant is heavier, and the giraffe is taller.|Слон тяжелее, а жираф выше.
+1691|The camel is a patient animal.|Верблюд — терпеливое животное.
+1692|It lives in the desert and can walk for several days without water.|Он живёт в пустыне и может идти несколько дней без воды.
+1693|People call it the ship of the desert; it carries people and heavy loads.|Его называют кораблём пустыни: он возит людей и тяжёлые грузы.
+1696|What's the weather like today?|Какая сегодня погода?
+1697|It's cold and the sky is cloudy.|Холодно, небо облачное.
+1698|I heard it will snow tomorrow.|Слышал, завтра будет снег.
+1699|Snow is so beautiful!|Снег — это так красиво!
+1700|But the roads will be slippery.|Но дороги будут скользкими.
+1701|Then we need to wear warm clothes.|Тогда надо одеться потеплее.
+1703|Do you like summer or winter?|Ты любишь лето или зиму?
+1704|I prefer spring. The weather is mild then.|Я предпочитаю весну. Тогда погода мягкая.
+1705|And I love autumn; it's the calmest season.|А я люблю осень, это самое спокойное время года.
+1706|In summer the temperature here reaches forty degrees.|Летом у нас бывает до сорока градусов.
+1707|That's very hot!|Это очень жарко!
+1709|There are four seasons in a year.|В году четыре времени года.
+1710|In spring flowers bloom, in summer it's hot.|Весной распускаются цветы, летом жарко.
+1711|In autumn the leaves fall from the trees, in winter it snows.|Осенью опадают листья, зимой идёт снег.
+1712|Every season has its own beauty.|У каждого времени года своя красота.
+1715|Who is taller: you or your brother?|Кто выше: ты или твой брат?
+1716|My brother is taller than me, but I'm stronger than him!|Брат выше меня, но я сильнее его!
+1717|Who is older?|Кто старше?
+1718|He's three years older than me.|Он старше меня на три года.
+1719|Which is faster: the train or the bus?|Что быстрее: поезд или автобус?
+1720|The train is faster, and the plane is faster than both.|Поезд быстрее, а самолёт быстрее их обоих.
+1722|Which city is bigger: Tashkent or Samarkand?|Какой город больше: Ташкент или Самарканд?
+1723|Tashkent is the biggest city in Uzbekistan.|Ташкент — самый большой город Узбекистана.
+1724|But Samarkand is older.|Но Самарканд древнее.
+1725|Which one do you think is more beautiful?|А какой, по-твоему, красивее?
+1726|Both are beautiful!|Оба красивые!
+1728|The Nile is one of the longest rivers in the world.|Нил — одна из самых длинных рек мира.
+1729|Everest is the highest mountain in the world.|Эверест — самая высокая гора в мире.
+1730|The Pacific is the largest ocean.|Тихий океан — самый большой океан.
+1731|And the Sahara is the largest hot desert.|А Сахара — самая большая жаркая пустыня.
+1734|Look! How beautiful this view is!|Смотрите! Какой красивый вид!
+1735|How high these mountains are!|Какие высокие горы!
+1736|How clear the river water is!|Какая прозрачная вода в реке!
+1737|Let's sit here and drink some tea.|Давайте сядем здесь и попьём чаю.
+1738|How pleasant the air is here!|Какой здесь приятный воздух!
+1739|We'll come back here next summer.|Следующим летом вернёмся сюда снова.
+1741|How beautiful your dress is, Nilufar!|Какое красивое у тебя платье, Нилуфар!
+1742|Thank you! My mother sewed it.|Спасибо! Мама сшила.
+1743|How skilful your mother is!|Какая твоя мама мастерица!
+1744|How delicious this dessert is! Who made it?|Какой вкусный десерт! Кто его сделал?
+1745|My sister made it.|Моя сестра.
+1746|Your whole family is so talented!|Вся ваша семья такая умелая!
+1748|In summer we went to Lake Charvak.|Летом мы ездили на Чарвакское озеро.
+1749|The water was clear blue and the mountains around it were high.|Вода была прозрачно-голубой, а горы вокруг — высокими.
+1750|I said to my father: «How beautiful this place is!»|Я сказал отцу: «Какое красивое место!»
+1751|He said: «Our country is beautiful; we must protect it.»|Он ответил: «Наша страна красива, мы должны её беречь».
+1754|I heard your brother is ill.|Я слышал, твой брат болен.
+1755|Yes, he's been in hospital for two days.|Да, уже два дня в больнице.
+1756|What happened to him?|Что с ним случилось?
+1757|He broke his leg during a game.|Сломал ногу во время игры.
+1758|I hope he gets better! Shall we visit him today?|Пусть поправляется! Навестим его сегодня?
+1759|Yes, visiting starts at four.|Да, посещения с четырёх.
+1760|We'll bring him some fruit.|Принесём ему фруктов.
+1762|How are you feeling today, Madina?|Как ты себя сегодня чувствуешь, Мадина?
+1763|Better than yesterday, praise be to God.|Лучше, чем вчера, слава Богу.
+1764|What did the doctor say?|Что сказал врач?
+1765|He said: «You've caught a cold; drink a lot and rest.»|Сказал: «Ты простудилась, пей больше и отдыхай».
+1766|We brought you some orange juice.|Мы принесли тебе апельсиновый сок.
+1767|Thank you both, you're true friends.|Спасибо вам обеим, вы настоящие подруги.
+1769|Visiting the sick is a good custom.|Навещать больных — хороший обычай.
+1770|When we visit a sick person, we bring joy to their heart.|Навещая больного, мы приносим радость в его сердце.
+1771|We don't stay long with them, and we wish them recovery.|Мы не сидим у него долго и желаем ему выздоровления.
+1774|I'd like to borrow a book.|Я хочу взять книгу.
+1775|Do you have a library card?|У вас есть читательский билет?
+1776|Yes, here you are.|Да, вот.
+1777|What's the title of the book?|Как называется книга?
+1778|«The History of Bukhara».|«История Бухары».
+1779|It's on the third shelf over there.|Она вон на третьей полке.
+1780|Aziz, lower your voice, we're in the library!|Азиз, тише, мы в библиотеке!
+1781|Sorry!|Извини!
+1783|How many days can I keep the book?|На сколько дней можно взять книгу?
+1784|Only two weeks.|Только на две недели.
+1785|What if we're late?|А если опоздаем?
+1786|You'll pay a small fine.|Заплатите небольшой штраф.
+1787|Does the library have books in Arabic?|В библиотеке есть книги на арабском?
+1788|Yes, on the second floor.|Да, на втором этаже.
+1790|A library is a house of knowledge.|Библиотека — дом знаний.
+1791|It has thousands of books in every field.|В ней тысячи книг по всем областям.
+1792|I go once a week.|Я хожу туда раз в неделю.
+1793|I read quietly there, then I take a book home.|Там я тихо читаю, а потом беру книгу домой.
+1796|What is the population of Uzbekistan?|Каково население Узбекистана?
+1797|About thirty-seven million.|Около тридцати семи миллионов.
+1798|What is its capital?|Какая у него столица?
+1799|Its capital is Tashkent.|Столица — Ташкент.
+1800|How many regions does it have?|Сколько в нём областей?
+1801|There are twelve regions and the Republic of Karakalpakstan.|Двенадцать областей и Республика Каракалпакстан.
+1802|You know everything!|Ты всё знаешь!
+1804|What is the most famous dish in Uzbekistan?|Какое самое известное блюдо в Узбекистане?
+1805|Plov, of course!|Конечно, плов!
+1806|And samsa and lagman too.|И ещё самса и лагман.
+1807|What are the most famous tourist cities?|Какие города самые популярные у туристов?
+1808|Samarkand, Bukhara and Khiva.|Самарканд, Бухара и Хива.
+1809|Tourists come to them from all over the world.|Туда приезжают туристы со всего мира.
+1811|Uzbekistan is located in Central Asia.|Узбекистан расположен в Центральной Азии.
+1812|It has two big rivers: the Amu Darya and the Syr Darya.|В нём две большие реки: Амударья и Сырдарья.
+1813|The country is famous for its cotton and delicious fruits such as melons, grapes and pomegranates.|Страна славится хлопком и вкусными фруктами: дынями, виноградом, гранатами.
+1814|Its people are known for their generosity.|Её народ известен своей щедростью.
+1817|I've had a headache and a fever since yesterday.|Со вчерашнего дня у меня болит голова и температура.
+1818|Open your mouth, please.|Откройте рот, пожалуйста.
+1819|Is it serious, doctor?|Это серьёзно, доктор?
+1820|No, it's the flu. Take this medicine three times a day.|Нет, это грипп. Принимайте это лекарство три раза в день.
+1821|Before or after meals?|До еды или после?
+1822|After meals. And sleep well.|После еды. И хорошо высыпайтесь.
+1823|Thank you, doctor.|Спасибо, доктор.
+1825|Some cough medicine, please.|Дайте, пожалуйста, лекарство от кашля.
+1826|Do you have a prescription from a doctor?|У вас есть рецепт от врача?
+1827|No, I don't have it with me.|Нет, с собой нет.
+1828|Then take this syrup, one spoon before bed.|Тогда возьмите этот сироп, по ложке перед сном.
+1829|Drink tea with honey too.|И пейте чай с мёдом.
+1830|Thank you both.|Спасибо вам обоим.
+1832|Health is a crown on the heads of the healthy.|Здоровье — корона на головах здоровых.
+1833|To stay healthy we should eat healthy food, drink water, go to bed early and walk every day.|Чтобы оставаться здоровыми, нужно есть полезную еду, пить воду, рано ложиться спать и каждый день ходить пешком.
+1834|If we get ill, we go to the doctor.|Если заболеем, идём к врачу.
+1837|Why are you learning Arabic, Jasur?|Почему ты учишь арабский, Джасур?
+1838|Because it's a beautiful, rich language spoken by hundreds of millions of people.|Потому что это красивый и богатый язык, на нём говорят сотни миллионов людей.
+1839|And I want to work for an Arab company in the future.|А я хочу в будущем работать в арабской компании.
+1840|Do you think the grammar is difficult?|По-твоему, грамматика трудная?
+1841|It was hard at first, but now it's easier.|Сначала было трудно, а теперь легче.
+1842|The important thing is to speak every day and not be afraid of mistakes.|Главное — говорить каждый день и не бояться ошибок.
+1843|You're right! From today I'll speak Arabic with you.|Ты прав! С сегодняшнего дня буду говорить с вами по-арабски.
+1845|How do you memorise new words, Madina?|Как ты запоминаешь новые слова, Мадина?
+1846|I write them in a small notebook and review them every evening.|Записываю в маленькую тетрадку и повторяю каждый вечер.
+1847|And I listen to the news in Arabic.|А я слушаю новости на арабском.
+1848|Do you understand everything?|Ты всё понимаешь?
+1849|No, only the general idea, but that's enough for now.|Нет, только общий смысл, но пока этого достаточно.
+1850|We'll get better with time, God willing.|Со временем станем лучше, иншаллах.
+1852|Arabic is one of the oldest living languages in the world.|Арабский — один из древнейших живых языков мира.
+1853|It is the official language in more than twenty countries and one of the six official languages of the UN.|Это официальный язык более чем двадцати стран и один из шести официальных языков ООН.
+1854|It is written from right to left and has 28 letters.|Он пишется справа налево, и в нём 28 букв.
+1855|Many Arabic words have entered other languages, for example Uzbek: kitob (book), maktab (school), vaqt (time).|Многие арабские слова вошли в другие языки, например в узбекский: китоб (книга), мактаб (школа), вақт (время).
+1858|Where are you, Jasur? The meeting has started!|Ты где, Джасур? Совещание началось!
+1859|I'm so sorry, I got stuck in traffic.|Очень извиняюсь, я застрял в пробке.
+1860|What happened?|Что случилось?
+1861|There's a small accident by the bridge; the cars aren't moving.|У моста небольшая авария, машины не двигаются.
+1862|Why don't you leave the car and take the metro?|Почему бы тебе не оставить машину и не поехать на метро?
+1863|Good idea, the station is near me.|Хорошая идея, станция рядом.
+1864|We'll wait for you, don't worry.|Мы подождём, не волнуйся.
+1866|Why were you late today, Nilufar?|Почему ты сегодня опоздала, Нилуфар?
+1867|The roads were very busy because of the rain.|Из-за дождя были сильные пробки.
+1868|I leave home early so as not to be late.|Я выхожу из дома рано, чтобы не опаздывать.
+1869|You're right. From tomorrow I'll leave half an hour earlier.|Ты права. С завтрашнего дня буду выходить на полчаса раньше.
+1870|You can also use a map app to find the fastest route.|Ещё можно пользоваться приложением с картами, чтобы найти самый быстрый путь.
+1872|Traffic jams have become a big problem in large cities.|Пробки стали большой проблемой в крупных городах.
+1873|People spend long hours on the road, are late for work and get tired.|Люди проводят долгие часы в дороге, опаздывают на работу и устают.
+1874|Useful solutions: using public transport, walking or cycling short distances, and leaving home early.|Полезные решения: пользоваться общественным транспортом, ходить пешком или ездить на велосипеде на короткие расстояния и выходить из дома пораньше.
+1877|One ticket to Samarkand, please.|Один билет до Самарканда, пожалуйста.
+1878|One way or return?|В одну сторону или туда и обратно?
+1879|Return. When does the next train leave?|Туда и обратно. Когда отправляется следующий поезд?
+1880|At nine o'clock, from platform three.|В девять часов, с третьей платформы.
+1881|How many hours does the journey take?|Сколько часов в пути?
+1882|About two hours on the express train.|На скоростном поезде около двух часов.
+1883|Great. Here's the money.|Отлично. Вот деньги.
+1885|The train is twenty minutes late!|Поезд опаздывает на двадцать минут!
+1886|I heard in the announcement that it'll arrive soon.|Я слышал в объявлении, что он скоро прибудет.
+1887|Let's sit in the waiting room, it's cold here.|Давайте посидим в зале ожидания, здесь холодно.
+1888|Where are our bags?|Где наши сумки?
+1889|Here, next to me. Don't worry.|Вот, рядом со мной. Не волнуйся.
+1890|Look! The train has finally arrived.|Смотрите! Поезд наконец пришёл.
+1892|The railway station in Tashkent is big and modern.|Железнодорожный вокзал в Ташкенте большой и современный.
+1893|It has ticket offices, a waiting room and a small café.|Там есть билетные кассы, зал ожидания и небольшое кафе.
+1894|Trains leave from there to many cities.|Оттуда отправляются поезда во многие города.
+1895|Passengers can also buy tickets online before the trip.|Билет можно купить и в интернете заранее.
+1898|Your tickets, please.|Ваши билеты, пожалуйста.
+1899|Here you are, this is my ticket and this is my friend's.|Пожалуйста, это мой билет, а это билет моего друга.
+1900|Thank you. Your seats are in carriage five.|Спасибо. Ваши места в пятом вагоне.
+1901|Is there a dining car on the train?|В поезде есть вагон-ресторан?
+1902|Yes, in carriage three.|Да, в третьем вагоне.
+1903|When will we reach Bukhara?|Когда мы прибудем в Бухару?
+1904|In about four hours. Have a safe trip!|Примерно через четыре часа. Счастливого пути!
+1906|How beautiful the views are from the train window!|Какие красивые виды из окна поезда!
+1907|Yes, the fields are green and the mountains are in the distance.|Да, поля зелёные, а горы вдали.
+1908|I prefer the train to the bus.|Я предпочитаю поезд автобусу.
+1909|Why?|Почему?
+1910|Because it's faster and more comfortable, and I can read a book on it.|Потому что он быстрее и удобнее, и в нём можно читать.
+1911|And I love sleeping on the way!|А я люблю спать в дороге!
+1913|Last month I went from Tashkent to Bukhara on the express train.|В прошлом месяце я ездил из Ташкента в Бухару на скоростном поезде.
+1914|The seats were comfortable and the carriages were clean.|Сиденья были удобными, вагоны — чистыми.

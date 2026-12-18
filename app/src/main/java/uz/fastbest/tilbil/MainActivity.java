@@ -80,7 +80,7 @@ public class MainActivity extends Activity {
                 JSONObject o = new JSONObject(json);
                 SharedPreferences.Editor e = Eslatma.prefs(MainActivity.this).edit();
                 e.putInt("seriya", o.optInt("seriya", 0)).putString("oxirgiKun", o.optString("oxirgiKun", ""))
-                 .putInt("bugunXp", o.optInt("xp", 0)).putInt("maqsad", o.optInt("maqsad", 20)).putBoolean("tatil", o.optBoolean("tatil", false)).apply();
+                 .putInt("bugunXp", o.optInt("xp", 0)).putInt("maqsad", o.optInt("maqsad", 20)).putBoolean("tatil", o.optBoolean("tatil", false)).putString("til", o.optString("til", "uz")).apply();
                 SeriyaWidget.yangila(MainActivity.this);
             } catch (Exception ignored) {}
         }

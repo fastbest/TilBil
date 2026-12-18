@@ -23,7 +23,8 @@ public class SeriyaWidget extends AppWidgetProvider {
         int seriya = p.getInt("seriya", 0), xp = bugun ? p.getInt("bugunXp", 0) : 0, maqsad = Math.max(1, p.getInt("maqsad", 20));
         RemoteViews v = new RemoteViews(c.getPackageName(), R.layout.widget_seriya);
         v.setTextViewText(R.id.w_seriya, String.valueOf(seriya));
-        v.setTextViewText(R.id.w_holat, bugun ? "Bugun bajarildi" : "Bugun hali dars yoʻq");
+        String til = p.getString("til", "uz");
+        v.setTextViewText(R.id.w_holat, "en".equals(til) ? (bugun ? "Done today" : "No lesson yet today") : "ru".equals(til) ? (bugun ? "Сегодня выполнено" : "Сегодня ещё нет урока") : (bugun ? "Bugun bajarildi" : "Bugun hali dars yoʻq"));
         v.setTextViewText(R.id.w_xp, xp + " / " + maqsad + " XP");
         v.setProgressBar(R.id.w_bar, maqsad, Math.min(xp, maqsad), false);
         v.setImageViewResource(R.id.w_olov, bugun ? R.drawable.ic_olov : R.drawable.ic_olov_xira);

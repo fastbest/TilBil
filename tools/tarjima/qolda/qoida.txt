@@ -1,0 +1,160 @@
+2421|Meet the Arabic script|Знакомство с арабским письмом
+2422|Right to left|Справа налево
+2423|Arabic words and sentences are written and read from right to left. Books also open from the right.|Арабские слова и предложения пишутся и читаются справа налево. Книги тоже открываются справа.
+2424|28 letters — all consonants|28 букв — все согласные
+2425|The alphabet has 28 letters. Short vowels (a, i, u) are not letters; they are written as marks above or below the letters. You'll learn them in the «Vowel marks» section.|В алфавите 28 букв. Краткие гласные (а, и, у) — не буквы: они пишутся знаками над или под буквой. Ты изучишь их в разделе «Огласовки».
+2426|The difference is in the dots|Разница — в точках
+2427|Many letters have the same shape and differ only in their dots: ب (1 dot below), ت (2 dots above), ث (3 dots above).|Многие буквы имеют одинаковую форму и отличаются только точками: ب (1 точка снизу), ت (2 точки сверху), ث (3 точки сверху).
+2428|ح and خ|ح и خ
+2429|ح is a strong «h» from the throat, not found in English. خ is like «ch» in Scottish «loch». The difference is the dot.|ح — сильное гортанное «х», которого нет в русском. خ — как обычное русское «х». Разница — в точке.
+2430|Non-connecting letters|Несоединяемые буквы
+2431|Six «non-connecting» letters|Шесть «несоединяемых» букв
+2432|The letters ا د ذ ر ز و don't connect to the letter after them. That's why a small gap appears after them inside a word.|Буквы ا د ذ ر ز و не соединяются со следующей буквой. Поэтому внутри слова после них появляется небольшой пробел.
+2433|س and ص|س и ص
+2434|س is a plain «s». ص is a thick «s», said with a full mouth and the back of the tongue raised. Swap them and the meaning of the word changes.|س — обычное «с». ص — твёрдое «с», произносится «полным» ртом с поднятой задней частью языка. Если их перепутать, смысл слова меняется.
+2435|ذ and ز|ذ и ز
+2436|ذ is said with the tongue between the teeth, like «th» in English «this». ز is a plain «z».|ذ произносится с языком между зубами, как «th» в английском «this». ز — обычное «з».
+2437|Thick and throat letters|Твёрдые и гортанные буквы
+2438|Thick letters|Твёрдые буквы
+2439|The letters ض ط ظ ص are pronounced «thick»: the mouth opens wider inside and the sound is fuller. The vowel after them also sounds deeper.|Буквы ض ط ظ ص произносятся твёрдо: полость рта расширяется, звук получается «полнее». Гласная после них тоже звучит глубже.
+2440|ق is not «g»!|ق — это не «г»!
+2441|ق is a deep «q» said with the back of the tongue. Don't read it as «g» or «k»: قَلَم is «qalam», not «galam».|ق — глубокое «к», произносимое задней частью языка. Не читай его как «г» или обычное «к»: قَلَم — «калям», а не «галям».
+2442|ع and غ|ع и غ
+2443|ع is a sound made by tightening the throat; English has nothing like it. غ is like a French «r» from the back of the throat.|ع — звук, произносимый со сжатием горла; в русском такого нет. غ — как картавое «р» из глубины горла.
+2444|The last letters|Последние буквы
+2445|و and ي have two jobs|У و и ي две роли
+2446|و and ي can be consonants (w, y) or long vowels (ū, ī).|و и ي бывают согласными (в/w, й) и долгими гласными (ӯ, ӣ).
+2447|The لا ligature|Лигатура لا
+2448|When ل and ا come together, they are written in a special form: لا (lā — «no»).|Когда ل и ا стоят рядом, они пишутся особым образом: لا (ля — «нет»).
+2449|ه versus ح|Разница между ه и ح
+2450|ه is a light «h», with breath. ح comes from the throat and is stronger.|ه — лёгкое «х», с выдохом. ح — гортанное и сильнее.
+2451|Vowel marks and signs|Огласовки и знаки
+2452|Fatha, kasra, damma|Фатха, касра, дамма
+2453|Fatha (ـَ) is «a», kasra (ـِ) is «i», damma (ـُ) is «u». They are read after the letter.|Фатха (ـَ) — «а», касра (ـِ) — «и», дамма (ـُ) — «у». Они читаются после буквы.
+2454|Tanwin|Танвин
+2455|The double marks at the end of a word (ـٌ ـٍ ـً) are read «-un, -in, -an». Tanwin makes a word indefinite: «a book».|Двойные знаки в конце слова (ـٌ ـٍ ـً) читаются «-ун, -ин, -ан». Танвин показывает неопределённость: «какая-то книга».
+2456|Sukun and shadda|Сукун и шадда
+2457|Sukun (ـْ) means the letter has no vowel. Shadda (ـّ) means the letter is doubled: أُمّ = «umm».|Сукун (ـْ) — у буквы нет гласной. Шадда (ـّ) — буква удваивается: أُمّ = «умм».
+2458|Long vowels|Долгие гласные
+2459|The letters ا و ي lengthen the vowel before them: كِتَاب — «kitāb».|Буквы ا و ي удлиняют предыдущую гласную: كِتَاب — «китāб».
+2460|Greeting etiquette|Этикет приветствия
+2461|Replying to a greeting|Ответ на приветствие
+2462|If someone says «As-salāmu ʼalaykum», the reply is «Wa ʼalaykumu s-salām».|На «Ас-салāму ʼалейкум» отвечают «Уа ʼалейкуму с-салāм».
+2463|The reply changes a word|В ответе меняется слово
+2464|It's customary to answer «Ṣabāḥ al-khayr» (morning of goodness) with «Ṣabāḥ an-nūr» (morning of light).|На «Сабāх аль-хайр» (утро добра) принято отвечать «Сабāх ан-нӯр» (утро света).
+2465|ال — the definite article|ال — определённый артикль
+2466|ال «al» before a word makes it definite, just like English «the»: الْخَيْر — «the good».|ال «аль» перед словом делает его определённым, как английское «the». В русском артикля нет: الْخَيْر — «добро».
+2467|To a man and to a woman|К мужчине и к женщине
+2468|The ending -ka (ـكَ) addresses a man, -ki (ـكِ) a woman: كَيْفَ حَالُكَ / حَالُكِ؟|Окончание -ка (ـكَ) — обращение к мужчине, -ки (ـكِ) — к женщине: كَيْفَ حَالُكَ / حَالُكِ؟
+2469|Pronouns and sentences without «to be»|Местоимения и предложения без связки
+2470|Personal pronouns|Личные местоимения
+2471|أَنَا — I, أَنْتَ — you (male), أَنْتِ — you (female), هُوَ — he, هِيَ — she.|أَنَا — я, أَنْتَ — ты (муж.), أَنْتِ — ты (жен.), هُوَ — он, هِيَ — она.
+2472|No «am / is / are»|Связки «есть» нет
+2473|Arabic has no present-tense «to be»: أَنَا طَالِبٌ = «I (am) a student».|Как и в русском, в настоящем времени связка не нужна: أَنَا طَالِبٌ = «Я студент».
+2474|ـي — «my»|ـي — «мой»
+2475|The ending ـي shows possession: اسْم (name) → اسْمِي (my name).|Окончание ـي обозначает принадлежность: اسْم (имя) → اسْمِي (моё имя).
+2476|Question words|Вопросительные слова
+2477|مَا — what, مِنْ أَيْنَ — where from, هَلْ — yes/no question word.|مَا — что, مِنْ أَيْنَ — откуда, هَلْ — частица «ли» (вопрос да/нет).
+2478|Gender and pointing|Род и указание
+2479|Masculine and feminine|Мужской и женский род
+2480|Every Arabic noun is either masculine or feminine. The feminine often ends in ـة (ta marbuta): طَالِبٌ → طَالِبَةٌ.|Каждое арабское существительное либо мужского, либо женского рода. Женский род часто оканчивается на ـة (та марбута): طَالِبٌ → طَالِبَةٌ.
+2481|student (male) — student (female)|студент — студентка
+2482|هَذَا and هَذِهِ|هَذَا и هَذِهِ
+2483|The word «this» also changes with gender: هَذَا for masculine, هَذِهِ for feminine.|Слово «это» тоже меняется по роду: هَذَا — для мужского, هَذِهِ — для женского.
+2484|Possessive ending|Притяжательное окончание
+2485|ـي means «my»: أَخ → أَخِي (my brother), أُخْت → أُخْتِي (my sister).|ـي — «мой»: أَخ → أَخِي (мой брат), أُخْت → أُخْتِي (моя сестра).
+2486|From 1 to 10|От 1 до 10
+2487|Memorise the numbers and listen to them. 1 and 2 come after the noun, 3–10 come before it.|Выучи числа и послушай их. 1 и 2 ставятся после существительного, 3–10 — перед ним.
+2488|The reverse gender rule|Правило обратного рода
+2489|The numbers 3–10 take the opposite gender of the noun they count: ثَلَاثَةُ إِخْوَةٍ (masculine noun — number with ة), ثَلَاثُ أَخَوَاتٍ (feminine noun — number without ة).|Числа 3–10 принимают род, противоположный роду считаемого слова: ثَلَاثَةُ إِخْوَةٍ (слово мужского рода — число с ة), ثَلَاثُ أَخَوَاتٍ (женского рода — число без ة).
+2490|كَمْ — how many?|كَمْ — сколько?
+2491|After كَمْ the noun is singular, with the -an tanwin: كَمْ أَخًا لَكَ؟|После كَمْ существительное стоит в единственном числе с танвином -ан: كَمْ أَخًا لَكَ؟
+2492|Wanting and asking|Желание и просьба
+2493|أُرِيدُ — I want|أُرِيدُ — я хочу
+2494|After أُرِيدُ the noun ends in «-an» (accusative case): مَاءٌ → أُرِيدُ مَاءً.|После أُرِيدُ существительное оканчивается на «-ан» (винительный падеж): مَاءٌ → أُرِيدُ مَاءً.
+2495|Please|Пожалуйста
+2496|مِنْ فَضْلِكَ — to a man, مِنْ فَضْلِكِ — to a woman.|مِنْ فَضْلِكَ — мужчине, مِنْ فَضْلِكِ — женщине.
+2497|Sentences with adjectives|Предложения с прилагательным
+2498|«The food is delicious» — الطَّعَامُ لَذِيذٌ. The first word has ال, the adjective has no ال, and no «is» is needed.|«Еда вкусная» — الطَّعَامُ لَذِيذٌ. Первое слово с ال, прилагательное без ال, связка не нужна.
+2499|Colours and adjectives|Цвета и прилагательные
+2500|Adjective after the noun|Прилагательное после существительного
+2501|In Arabic the adjective comes after the noun and agrees with its gender: الْبَابُ أَبْيَضُ — the door is white.|В арабском прилагательное стоит после существительного и согласуется с ним в роде: الْبَابُ أَبْيَضُ — дверь белая.
+2502|Feminine forms of colours|Женская форма цветов
+2503|Colours change in the feminine: أَزْرَقُ → زَرْقَاءُ, أَحْمَرُ → حَمْرَاءُ, أَبْيَضُ → بَيْضَاءُ.|Цвета меняются в женском роде: أَزْرَقُ → زَرْقَاءُ, أَحْمَرُ → حَمْرَاءُ, أَبْيَضُ → بَيْضَاءُ.
+2504|ـهُ — «his / its»|ـهُ — «его»
+2505|The ending ـهُ means «his / its»: لَوْن (colour) → لَوْنُهُ (its colour).|Окончание ـهُ значит «его»: لَوْن (цвет) → لَوْنُهُ (его цвет).
+2506|Time expressions|Выражения времени
+2507|Time with -an|Время с -ан
+2508|Some words express time with the «-an» tanwin: صَبَاحًا — in the morning, مَسَاءً — in the evening, غَدًا — tomorrow.|Некоторые слова с танвином «-ан» обозначают время: صَبَاحًا — утром, مَسَاءً — вечером, غَدًا — завтра.
+2509|Days of the week|Дни недели
+2510|يَوْمُ (day) comes before the day's name: يَوْمُ الْجُمُعَةِ — Friday.|Перед названием дня ставится يَوْمُ (день): يَوْمُ الْجُمُعَةِ — пятница.
+2511|Telling the time|Время по часам
+2512|The hour is said with an ordinal number: السَّاعَةُ الثَّالِثَةُ — three o'clock (literally: the third hour).|Час называют порядковым числительным: السَّاعَةُ الثَّالِثَةُ — три часа (буквально: третий час).
+2513|Place and prepositions|Место и предлоги
+2514|فِي and عَلَى|فِي и عَلَى
+2515|فِي — in, عَلَى — on. The noun after them ends in -i: فِي الْمَطْبَخِ.|فِي — в, عَلَى — на. Существительное после них оканчивается на -и: فِي الْمَطْبَخِ.
+2516|Sun letters|Солнечные буквы
+2517|If ت ث د ذ ر ز س ش ص ض ط ظ ل ن comes after ال, the ل is silent and the next letter is doubled: الطَّاوِلَة — «aṭ-ṭāwila».|Если после ال идёт ت ث د ذ ر ز س ش ص ض ط ظ ل ن, то ل не читается, а следующая буква удваивается: الطَّاوِلَة — «ат-тāвиля».
+2518|Moon letters|Лунные буквы
+2519|With the other letters the ل is pronounced: الْكِتَاب — «al-kitāb», الْمَطْبَخ — «al-maṭbakh».|С остальными буквами ل читается: الْكِتَاب — «аль-китāб», الْمَطْبَخ — «аль-матбах».
+2520|Having, not having and prices|Есть, нет и цена
+2521|عِنْدِي — I have|عِنْدِي — у меня есть
+2522|Instead of a verb «to have», عِنْدَ (at / with) is used: عِنْدِي — I have, عِنْدَكَ — you have.|Вместо глагола «иметь» используется عِنْدَ (у): عِنْدِي — у меня есть, عِنْدَكَ — у тебя есть.
+2523|لَيْسَ — is not / don't have|لَيْسَ — не / нет
+2524|For negation use لَيْسَ: لَيْسَ عِنْدِي — I don't have.|Для отрицания — لَيْسَ: لَيْسَ عِنْدِي — у меня нет.
+2525|Asking the price|Как спросить цену
+2526|بِكَمْ هَذَا؟ — How much is this? Answer: بِعَشَرَةِ آلَافٍ...|بِكَمْ هَذَا؟ — Сколько это стоит? Ответ: بِعَشَرَةِ آلَافٍ...
+2527|أُرِيدُ أَنْ + verb|أُرِيدُ أَنْ + глагол
+2528|«I want to…»: أُرِيدُ أَنْ أَشْتَرِيَ — I want to buy.|«Я хочу…»: أُرِيدُ أَنْ أَشْتَرِيَ — я хочу купить.
+2529|Directions and commands|Направление и повеление
+2530|Commands|Повелительное наклонение
+2531|اذْهَبْ — go (to a man), اذْهَبِي — go (to a woman). يَمِينًا / يَسَارًا — to the right / to the left.|اذْهَبْ — иди (мужчине), اذْهَبِي — иди (женщине). يَمِينًا / يَسَارًا — направо / налево.
+2532|إِلَى — to, towards|إِلَى — к, в (направление)
+2533|For direction use إِلَى: إِلَى الْمَدْرَسَةِ — to school.|Для направления — إِلَى: إِلَى الْمَدْرَسَةِ — в школу.
+2534|Near and far|Близко и далеко
+2535|قَرِيبٌ مِنْ — near to…, بَعِيدٌ عَنْ — far from….|قَرِيبٌ مِنْ — близко к…, بَعِيدٌ عَنْ — далеко от….
+2536|Verbs: present and past|Глагол: настоящее и прошедшее
+2537|Present tense persons|Лица в настоящем времени
+2538|The letter before the verb shows the person: أَـ I, تَـ you / she, يَـ he, نَـ we. أُحِبُّ — I love, نَشْرَبُ — we drink.|Буква перед глаголом показывает лицо: أَـ я, تَـ ты / она, يَـ он, نَـ мы. أُحِبُّ — я люблю, نَشْرَبُ — мы пьём.
+2539|«I like…» — أُحِبُّ أَنْ + verb or a noun; «I prefer» — أُفَضِّلُ.|«Я люблю…» — أُحِبُّ أَنْ + глагол или существительное; «я предпочитаю» — أُفَضِّلُ.
+2540|Past tense|Прошедшее время
+2541|In the past the person is shown by an ending: ذَهَبْتُ — I went, ذَهَبْنَا — we went, طَلَبَ — he ordered, طَلَبَتْ — she ordered.|В прошедшем времени лицо обозначается окончанием: ذَهَبْتُ — я пошёл, ذَهَبْنَا — мы пошли, طَلَبَ — он заказал, طَلَبَتْ — она заказала.
+2542|Comparison and amazement|Сравнение и восхищение
+2543|Comparative|Сравнительная степень
+2544|أَفْعَلُ مِنْ — «…-er than…»: أَطْوَلُ مِنِّي — taller than me.|أَفْعَلُ مِنْ — «…-ее, чем…»: أَطْوَلُ مِنِّي — выше меня.
+2545|Superlative|Превосходная степень
+2546|أَفْعَلُ + noun — «the most…»: أَكْبَرُ مُدُنِ — the biggest city.|أَفْعَلُ + существительное — «самый…»: أَكْبَرُ مُدُنِ — самый большой город.
+2547|Amazement: مَا أَفْعَلَ|Восхищение: مَا أَفْعَلَ
+2548|«How …!» — مَا أَجْمَلَ هَذَا الْمَنْظَرَ!|«Как …!» — مَا أَجْمَلَ هَذَا الْمَنْظَرَ!
+2549|Future with سَـ|Будущее время с سَـ
+2550|Adding سَـ before a verb makes it future: سَنَرْجِعُ — we will return.|Если добавить سَـ перед глаголом, получится будущее время: سَنَرْجِعُ — мы вернёмся.
+2551|Purpose, condition and «was»|Цель, условие и «был»
+2552|سَـ and سَوْفَ|سَـ и سَوْفَ
+2553|Both mark the future. سَوْفَ is for a slightly more distant future: وَسَوْفَ أُسَافِرُ.|Оба обозначают будущее. سَوْفَ — для более отдалённого будущего: وَسَوْفَ أُسَافِرُ.
+2554|لِكَيْ — in order to|لِكَيْ — чтобы
+2555|Purpose: لِكَيْ لَا أَتَأَخَّرَ — so as not to be late.|Цель: لِكَيْ لَا أَتَأَخَّرَ — чтобы не опоздать.
+2556|كَانَ — was|كَانَ — был
+2557|After كَانَ the adjective takes -an: كَانَ الْجَوُّ حَارًّا — the weather was hot.|После كَانَ прилагательное принимает -ан: كَانَ الْجَوُّ حَارًّا — погода была жаркой.
+2558|The dual (two people)|Двойственное число (двое)
+2559|Addressing two people: أَنْتُمَا, and in verbs ـتُمَا / ـا: تَفَضَّلَا — please (both of you).|Обращение к двоим: أَنْتُمَا, в глаголе ـتُمَا / ـا: تَفَضَّلَا — пожалуйста (вам обоим).
+2560|Passive voice and relative pronouns|Страдательный залог и относительные местоимения
+2561|Passive verbs|Страдательный залог
+2562|When the doer isn't mentioned: فُتِحَتْ مَصَانِعُ — factories were opened, يُطْبَخُ — is cooked.|Когда исполнитель не назван: فُتِحَتْ مَصَانِعُ — были открыты заводы, يُطْبَخُ — готовится.
+2563|Nisba adjective ـِيّ|Относительное прилагательное ـِيّ
+2564|Adjectives are made from places or nations: أُوزْبَكِسْتَان → أُوزْبَكِيّ, عَرَب → عَرَبِيّ.|Прилагательные образуются от мест и народов: أُوزْبَكِسْتَان → أُوزْبَكِيّ, عَرَب → عَرَبِيّ.
+2565|The relative pronoun «who / which»: الْإِنْسَانُ الَّذِي يَصِلُ فِي الْوَقْتِ — a person who arrives on time.|Относительное местоимение «который»: الْإِنْسَانُ الَّذِي يَصِلُ فِي الْوَقْتِ — человек, который приходит вовремя.
+2566|Giving opinions and connectors|Выражение мнения и союзы
+2567|Giving your opinion|Как выразить мнение
+2568|فِي رَأْيِي — in my opinion, أَعْتَقِدُ أَنَّ — I think that…, أَتَّفِقُ مَعَكَ — I agree, لَا أُوَافِقُ — I disagree.|فِي رَأْيِي — по-моему, أَعْتَقِدُ أَنَّ — я считаю, что…, أَتَّفِقُ مَعَكَ — согласен, لَا أُوَافِقُ — не согласен.
+2569|«As for…, …»: أَمَّا مُعَارِضُوهُ فَيَرَوْنَ — as for its opponents, they think…|«Что касается…, то…»: أَمَّا مُعَارِضُوهُ فَيَرَوْنَ — а противники считают…
+2570|«Not…, but rather…»: الْحَلُّ لَيْسَ فِي اللَّوْمِ، بَلْ فِي ...|«Не…, а…»: الْحَلُّ لَيْسَ فِي اللَّوْمِ، بَلْ فِي ...
+2571|After these particles the noun ends in -a: لَا شَكَّ أَنَّ الْهَاتِفَ ...|После этих частиц существительное оканчивается на -а: لَا شَكَّ أَنَّ الْهَاتِفَ ...
+2572|Masdar and complex sentences|Масдар и сложные предложения
+2573|Masdar (verbal noun)|Масдар (отглагольное существительное)
+2574|A noun made from a verb: عَلَّمَ → التَّعْلِيم (education), اسْتَخْدَمَ → الِاسْتِخْدَام (use).|Существительное от глагола: عَلَّمَ → التَّعْلِيم (обучение), اسْتَخْدَمَ → الِاسْتِخْدَام (использование).
+2575|لَنْ — future negation|لَنْ — отрицание будущего
+2576|لَنْ + verb: «will never…»: لَنْ يَخْسَرَ — will not lose.|لَنْ + глагол: «никогда не…»: لَنْ يَخْسَرَ — не проиграет.
+2577|Giving advice|Как дать совет
+2578|جَرِّبْ أَنْ — try to…, يَجِبُ أَنْ — you must….|جَرِّبْ أَنْ — попробуй…, يَجِبُ أَنْ — нужно….
+2579|Condition: مَنْ …|Условие: مَنْ …
+2580|«Whoever…, …»: مَنْ يَتَعَلَّمُ بِاسْتِمْرَارٍ لَنْ يَخْسَرَ.|«Кто…, тот…»: مَنْ يَتَعَلَّمُ بِاسْتِمْرَارٍ لَنْ يَخْسَرَ.

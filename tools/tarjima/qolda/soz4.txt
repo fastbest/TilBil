@@ -1,0 +1,244 @@
+934|every day|каждый день
+935|stress|стресс
+936|nature|природа
+937|lack, shortage|нехватка, дефицит
+938|medical tests|анализы
+939|increased|увеличился
+940|I advise you|я советую тебе
+941|reduce|уменьши
+942|affects…|влияет на…
+943|I relieve, ease|я облегчаю
+944|mental, psychological|психологический
+945|importance|важность
+946|diseases|болезни
+947|depends on…|зависит от…
+948|lifestyle|образ жизни
+949|weakens|ослабляет
+950|on the contrary|наоборот
+951|regular|регулярный
+952|I feel|я чувствую
+953|reason, cause|причина
+954|global warming|глобальное потепление
+955|gases|газы
+956|we use|мы используем
+957|sea|море
+958|disasters|бедствия
+959|farming|земледелие
+960|rise|подъём
+961|causes|вызывает
+962|cutting|вырубка
+963|forests|леса
+964|individual|отдельный человек
+965|changes|меняет
+966|dried up|высохло
+967|ecological|экологический
+968|main|основной
+969|waters|воды
+970|amount|количество
+971|succeeds|добивается успеха
+972|Earth|Земля
+973|melting|таяние
+974|ice|лёд
+975|level|уровень
+976|area, region|территория
+977|cooperates|сотрудничает
+978|earthquake|землетрясение
+979|windows|окна
+980|flood|наводнение
+981|cooperation|сотрудничество
+982|shook|затрясся
+983|light, mild|лёгкий
+984|we move away from…|мы отходим от…
+985|we hide|мы прячемся
+986|stops|прекращается
+987|open|открытый
+988|I watched|я посмотрел
+989|scenes, footage|кадры
+990|painful|болезненный
+991|they lost|они потеряли
+992|volunteer|волонтёр
+993|quickly|быстро
+994|we donate|мы жертвуем
+995|affected|пострадавший
+996|volcano|вулкан
+997|prevention|предотвращение
+998|reducing|уменьшение
+999|damage|ущерб
+1000|early warning|раннее оповещение
+1001|training|тренировка
+1002|saves|спасает
+1003|all of it, everyone|всё, все
+1004|besides, apart from|кроме
+1005|rule|правило
+1006|relationships|отношения
+1007|I watch|я смотрю
+1008|video clips|видеоролики
+1009|apps|приложения
+1010|designed|разработанный
+1011|attention|внимание
+1012|I deny|я отрицаю
+1013|excess|излишество
+1014|harms|вредит
+1015|concentration|концентрация
+1016|I set, limit|я устанавливаю
+1017|widespread|распространённый
+1018|dining table|дастархан, стол
+1019|wise|мудрый
+1020|imitates|подражает
+1021|Without doubt|Несомненно
+1022|made easier|облегчил
+1023|causes harm|наносит вред
+1024|neck|шея
+1025|message|сообщение
+1026|privacy|неприкосновенность частной жизни
+1027|choice|выбор
+1028|piece of news|новость
+1029|spreads|распространяется
+1030|group|группа
+1031|I post, share|я публикую
+1032|source|источник
+1033|not…, other than|не…, другой
+1034|I share|я делюсь
+1035|I make sure|я убеждаюсь
+1036|golden|золотой
+1037|picture, photo|фото
+1038|you delete|ты удаляешь
+1039|careful|осторожный
+1040|manners|правила приличия
+1041|gatherings|собрания
+1042|well-mannered|воспитанный
+1043|discussion|обсуждение
+1044|not to…|не (делать)…
+1045|artificial intelligence|искусственный интеллект
+1046|tasks|задачи
+1047|responsibility|ответственность
+1048|translation|перевод
+1049|learns|учится
+1050|method|способ
+1051|entered|вошёл
+1052|task|задание
+1053|I used|я использовал
+1054|I corrected|я исправил
+1055|myself|сам
+1056|style|стиль
+1057|machine|машина, аппарат
+1058|jobs|рабочие места
+1059|I think|я думаю
+1060|constantly|постоянно
+1061|won't (future negation)|не будет (отрицание будущего)
+1062|loses|проигрывает
+1063|homework|домашние задания
+1064|copies|списывает
+1065|answer|ответ
+1066|difference|разница
+1067|side|сторона
+1068|hesitation|сомнение, колебание
+1069|advantages|преимущества
+1070|disadvantages|недостатки
+1071|moved|переехал
+1072|I miss…|я скучаю по…
+1073|those who… (plural)|те, кто…
+1074|knows|знает
+1075|I visit regularly|я регулярно езжу
+1076|roots|корни
+1077|in search of…|в поисках…
+1078|specialists|специалисты
+1079|developing|развитие
+1080|the most suitable|самый подходящий
+1081|I begin|я начинаю
+1082|electronic|электронный
+1083|I give up|я бросаю
+1084|topic|тема
+1085|you get used to it|ты привыкаешь
+1086|gradually|постепенно
+1087|paper (adj.)|бумажный
+1088|smell|запах
+1089|paper|бумага
+1090|lighter|легче
+1091|audio|аудио
+1092|wasted, lost|потерянный впустую
+1093|means, tool|средство
+1094|food, nourishment|пища
+1095|mind|ум
+1096|broadens|расширяет
+1097|enriches|обогащает
+1098|in the old days|в старину
+1099|conversation partner|собеседник
+1100|time, era|время, эпоха
+1101|happiness|счастье
+1102|try|попробуй
+1103|sleeping|спящий
+1104|I provide|я обеспечиваю
+1105|gifts|подарки
+1106|it hurts me|мне больно
+1107|you set aside|ты выделяешь
+1108|you balance…|ты совмещаешь…
+1109|my husband|мой муж
+1110|baby|младенец
+1111|peace of mind|спокойствие
+1112|trap|ловушка
+1113|non-stop|непрерывный
+1114|research|исследования
+1115|points to…|указывает на…
+1116|family (adj.)|семейный
+1117|reasons|причины
+1118|balance|баланс
+1119|luxury|роскошь
+1120|necessity|необходимость
+1121|tourism|туризм
+1122|historical|исторический
+1123|silk|шёлк
+1124|monuments|памятники
+1125|increased|увеличилось
+1126|several|несколько
+1127|making easier|упрощение
+1128|visa|виза
+1129|improving|улучшение
+1130|attracts|привлекает
+1131|downsides|отрицательные стороны
+1132|rises|поднимается
+1133|responsible|ответственный
+1134|guide|гид
+1135|visitors|посетители
+1136|fortress|крепость
+1137|minaret, tower|минарет, башня
+1138|craftsman|ремесленник
+1139|connected|связал
+1140|centuries|века
+1141|heritage|наследие
+1142|generations|поколения
+1143|we protect|мы защищаем
+1144|more difficult|труднее
+1145|returns|возвращается
+1146|according to…|согласно…
+1147|close|закрой
+1148|notifications|уведомления
+1149|twice|дважды
+1150|advice|совет
+1151|I finished|я закончил
+1152|parts|части
+1153|I completed|я выполнил
+1154|I postpone|я откладываю
+1155|moment|миг, мгновение
+1156|procrastination|откладывание
+1157|becomes easier|становится легче
+1158|the most precious|самый ценный
+1159|we own|мы владеем
+1160|was lost|пропал
+1161|successful people|успешные люди
+1162|they set|они определяют
+1163|sad|грустный
+1164|I failed|я потерпел неудачу
+1165|value, worth|ценность
+1166|successful|успешный
+1167|stumbled|споткнулся
+1168|I'm tired|я устал
+1169|did it again|сделал заново
+1170|glass|стакан
+1171|I wait|я жду
+1172|beauty|красота
+1173|reader|читатель
+1174|take care of…|позаботься о…
+1175|Don't put it off|Не откладывай
+1176|remember|запомни
+1177|achievement|достижение

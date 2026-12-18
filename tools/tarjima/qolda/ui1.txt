@@ -1,0 +1,192 @@
+1183|Fatha, kasra, damma, tanwin, sukun, shadda|Фатха, касра, дамма, танвин, сукун, шадда
+1185|Greetings and asking how someone is|Приветствие и вопрос «как дела»
+1187|Introducing yourself|Рассказ о себе
+1189|Family members|Члены семьи
+1191|Counting from 1 to 10|Счёт от 1 до 10
+1193|Asking for food and drinks|Как попросить еду и напитки
+1195|Naming colours|Названия цветов
+1197|Days and time|Дни и время
+1199|Home and rooms|Дом и комнаты
+1201|Shopping at the market|Покупки на рынке
+1203|Asking for places and directions|Как спросить место и дорогу
+1205|Dialogue words and conversations|Слова из диалогов и диалоги
+1211|Letters and sounds: starting to read Arabic.|Буквы и звуки: начинаем читать по-арабски.
+1212|Simple everyday phrases: greetings, introductions, family, objects.|Простые повседневные фразы: приветствия, знакомство, семья, предметы.
+1213|Numbers, time, the market, asking the way: simple questions and answers.|Числа, время, рынок, как спросить дорогу: простые вопросы и ответы.
+1214|Everyday topics: food, housing, shopping, hobbies; talking about the past.|Повседневные темы: еда, жильё, покупки, увлечения; рассказ о прошлом.
+1215|Comparing, expressing surprise, weather, health; understanding short texts.|Сравнение, удивление, погода, здоровье; понимание коротких текстов.
+1216|Understanding the main idea on familiar topics, communicating while travelling.|Понимание главной мысли на знакомые темы, общение в поездке.
+1217|Longer texts and conversations, telling a story.|Более длинные тексты и диалоги, рассказ о событиях.
+1218|Complex texts, discussion, giving reasons for your opinion.|Сложные тексты, дискуссия, аргументация своего мнения.
+1219|Free conversation, debating social and academic topics.|Свободное общение, споры на общественные и научные темы.
+2584|Slow|Медленно
+2585|Alphabet|Алфавит
+2586|section|раздел
+2587|Level:|Уровень:
+2588|Levels follow the Common European Framework (CEFR): A1–A2 beginner, B1–B2 intermediate.|Уровни по общеевропейской шкале (CEFR): A1–A2 начальный, B1–B2 средний.
+2589|Earn {n} XP|Набери {n} XP
+2590|Lessons to finish: {n}|Пройди уроков: {n}
+2591|Complete 1 dialogue practice|Выполни 1 упражнение по диалогу
+2592|Get 5 correct answers in a row {n} times|5 правильных ответов подряд — {n} раз(а)
+2593|Complete 1 review lesson|Пройди 1 урок повторения
+2594|Lessons with over 90% accuracy: {n}|Уроков с точностью выше 90%: {n}
+2595|Finish 1 lesson without mistakes|Пройди 1 урок без ошибок
+2596|Chest opened!|Сундук открыт!
+2597|{n}-day streak|Серия: {n} дн.
+2598|Words and phrases: {n}|Слов и фраз: {n}
+2599|Lessons: {n}|Уроков: {n}
+2600|Dialogues: {n}|Диалогов: {n}
+2601|Lessons without mistakes: {n}|Уроков без ошибок: {n}
+2602|Legendary sections: {n}|Легендарных разделов: {n}
+2603|New achievement!|Новое достижение!
+2604|Streak freeze|Заморозка серии
+2605|Keeps your streak even if you skip a day. Up to 2.|Сохраняет серию, даже если пропустишь день. Не больше 2.
+2606|Refill hearts|Восстановить сердца
+2607|All hearts are restored right away.|Все сердца восстанавливаются сразу.
+2608|Restore streak|Вернуть серию
+2609|Brings back your recently lost streak.|Возвращает недавно потерянную серию.
+2610|Shop|Магазин
+2611|You have|У тебя
+2612|Gems are earned for lessons, quests and achievements. They can't be bought.|Алмазы даются за уроки, задания и достижения. Их нельзя купить.
+2613|not needed|не нужно
+2616|Close|Закрыть
+2617|Vacation mode|Режим отдыха
+2618|Vacation mode is on:|Режим отдыха включён:
+2619|your streak is frozen until then.|до этого дня серия заморожена.
+2620|Freeze your streak for trips or busy days. Your streak won't be lost even if you don't study on those days.|Заморозь серию на время поездки или занятых дней. Даже без уроков в эти дни серия не пропадёт.
+2622|Turn off|Выключить режим
+2623|Daily quests|Ежедневные задания
+2624|3 new quests every day. Complete them and open the chest!|Каждый день 3 новых задания. Выполни их и открой сундук!
+2626|Open the big chest|Открыть большой сундук
+2627|Today's big chest is open. Come back tomorrow!|Большой сундук на сегодня открыт. Приходи завтра!
+2628|Complete all three quests for a big chest and a streak freeze|Выполни все три задания — большой сундук и заморозка серии
+2629|Streak protection|Защита серии
+2631|Freeze|Заморозка
+2633|On|Вкл.
+2634|Off|Выкл.
+2635|Vacation|Отдых
+2637|Achievements|Достижения
+2639|Complete!|Готово!
+2640|All three quests done! Bonus: 1 streak freeze.|Все три задания выполнены! Бонус: 1 заморозка серии.
+2641|sabaah al-xayr|сабах аль-хайр
+2642|her (female)|её (жен.)
+2643|and / then|и / затем
+2644|with / in|с / в
+2645|for / to|для / к
+2646|definite article|определённый артикль
+2647|Sentence translation:|Перевод предложения:
+2649|Guide|Справочник
+2650|Got it|Понятно
+2651|Legendary test is locked|Легендарное испытание закрыто
+2652|First finish all lessons of the «|Сначала пройди все уроки раздела «
+2653|» section.|».
+2654|Legendary test|Легендарное испытание
+2655|15 hard questions, no introductions or hints. 2 mistakes and the test ends. No hearts are used.|15 трудных вопросов, без подсказок. 2 ошибки — и испытание заканчивается. Сердца не тратятся.
+2656|This section is already legendary!|Этот раздел уже легендарный!
+2657|Reward: 40 XP, 30 gems and a golden section.|Награда: 40 XP, 30 алмазов и золотой раздел.
+2658|Start|Начать
+2659|Later|Позже
+2660|Backup|Резервная копия
+2661|Your progress is stored offline, only on this phone. If you switch phones, save the code below (for example, send it to «Saved Messages» in Telegram).|Прогресс хранится без интернета, только на этом телефоне. При переходе на новый телефон сохрани код ниже (например, отправь его в «Избранное» в Telegram).
+2662|Share / copy the code|Поделиться / скопировать код
+2664|Restore progress|Восстановить прогресс
+2665|TilBil backup|Резервная копия TilBil
+2666|Copied|Скопировано
+2667|Code copied. Keep it somewhere safe.|Код скопирован. Сохрани его в надёжном месте.
+2668|Restore?|Восстановить?
+2669|Your current progress will be replaced with the one in the code:|Текущий прогресс заменится данными из кода:
+2670|lessons.|уроков.
+2671|Yes, restore|Да, восстановить
+2672|Cancel|Отмена
+2673|Invalid code|Неверный код
+2674|Paste the full code without changes.|Вставь код полностью и без изменений.
+2675|Streak saved!|Серия сохранена!
+2676|day(s) without a lesson, but a streak freeze saved your streak.|дн. без урока, но заморозка сохранила серию.
+2677|Streak lost|Серия прервалась
+2678|-day streak was lost. You can get it back for 100 gems within 2 days.|-дневная серия прервалась. Её можно вернуть за 100 алмазов в течение 2 дней.
+2679|Go to the shop|В магазин
+2683|Lessons|Уроки
+2684|Dialogues|Диалоги
+2685|Quests|Задания
+2686|Words|Словарь
+2687|Profile|Профиль
+2688|Continue|Продолжить
+2690|Learn languages through play, offline!|Учи языки играя, без интернета!
+2691|Uzbek|Узбекский
+2692|English|Английский
+2693|What is your native language?|Какой твой родной язык?
+2694|Turkish|Турецкий
+2695|Which language do you want to learn?|Какой язык ты хочешь выучить?
+2696|Turkish|Турецкий
+2697|English|Английский
+2698|What is your daily goal?|Какая у тебя цель на день?
+2699|How well do you know Arabic?|Насколько хорошо ты знаешь арабский?
+2700|I don't know it at all|Совсем не знаю
+2701|We'll start with the letters (Pre-A1)|Начнём с букв (Pre-A1)
+2702|I know the letters and can read|Знаю буквы, умею читать
+2703|We'll start with the first words (A1)|Начнём с первых слов (A1)
+2704|I know simple words and sentences|Знаю простые слова и фразы
+2705|A short test, then we'll continue from A1+|Короткий тест, затем продолжим с A1+
+2706|I can hold a conversation|Могу поддержать разговор
+2707|A short test, then on to dialogues (A2)|Короткий тест, затем перейдём к диалогам (A2)
+2708|Which alphabet should we use?|Какой алфавит использовать?
+2709|Coming soon!|Скоро!
+2710|This language is still being prepared. For now, Arabic is available.|Этот язык ещё готовится. Пока доступен арабский.
+2711|Choose one|Выбери вариант
+2712|Choose your level and we'll adjust the lessons.|Выбери уровень, и мы подберём уроки.
+2713|Lesson time!|Время урока!
+2714|Take 5 minutes today and learn a few new words.|Удели сегодня 5 минут и выучи пару новых слов.
+2715|The board is ready!|Доска готова!
+2716|Come on, one lesson — a few new words. Just 5 minutes!|Давай: один урок — несколько новых слов. Всего 5 минут!
+2717|Save your streak!|Сохрани серию!
+2718|You haven't done today's lesson yet. Just 5 minutes is enough.|Сегодняшний урок ещё не пройден. Хватит и 5 минут.
+2720|Shall we remind you about lessons?|Напоминать тебе об уроках?
+2721|Pick a time and we'll remind you exactly then.|Выбери время, и мы напомним ровно в этот час.
+2723|remind me|напомнить
+2724|Casual|Лёгкая
+2725|5 minutes|5 минут
+2726|Regular|Обычная
+2727|10 minutes|10 минут
+2728|Serious|Серьёзная
+2729|15 minutes|15 минут
+2730|Intense|Интенсивная
+2731|20+ minutes|20+ минут
+2732|Daily goal|Цель на день
+2733|Today's goal is done! Great.|Цель на сегодня выполнена! Отлично.
+2734|Earn|Набери ещё
+2735|XP more today.|XP сегодня.
+2736|Placement test|Тест на уровень
+2737|12 questions. After 3 mistakes the test ends and you start from the right place for you.|12 вопросов. После 3 ошибок тест закончится, и ты начнёшь с подходящего места.
+2738|Start the test|Начать тест
+2740|Coming soon|Скоро
+2741|Dialogues|Диалоги
+2742|Pronunciation practice|Тренировка произношения
+2743|Listen to the words and say them yourself|Слушай слова и произноси их сам
+2744|Listening practice|Тренировка аудирования
+2745|Ears only: listen and find|Только на слух: слушай и находи
+2746|Review|Повторение
+2747|Strengthen this section's words|Закрепи слова раздела
+2748|No words yet|Пока нет слов
+2749|First complete the lessons in this section.|Сначала пройди уроки этого раздела.
+2750|The chest is still locked|Сундук ещё закрыт
+2751|Finish the lessons before the chest — there are gems inside!|Пройди уроки до сундука — внутри алмазы!
+2752|Chest opened|Сундук открыт
+2753|You've already opened this chest.|Ты уже открыл этот сундук.
+2754|Great!|Отлично!
+2759|Legendary|Легендарный
+2760|Section test|Испытание раздела
+2762|Legendary!|Легендарно!
+2763|Locked|Закрыто
+2764|New words|Новые слова
+2766|Practice|Практика
+2768|Reward|Награда
+2769|Chest|Сундук
+2770|Opened|Открыт
+2771|Open|Открыть
+2773|Listen|Слушать
+2774|You've finished all lessons and dialogues! New sections are coming soon.|Ты прошёл все уроки и диалоги! Новые разделы скоро появятся.
+2775|This practice is still locked|Эта практика ещё закрыта
+2776|First finish the previous lessons.|Сначала пройди предыдущие уроки.
+2777|You've done this practice — you can repeat it again.|Ты уже выполнил эту практику — можно повторить.
+2778|This dialogue is still locked|Этот диалог ещё закрыт
+2779|First finish the previous lessons and dialogues.|Сначала пройди предыдущие уроки и диалоги.

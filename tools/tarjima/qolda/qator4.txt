@@ -1,0 +1,120 @@
+2268|Wise thinking. Children imitate us before they listen to our words.|Мудрая мысль. Дети подражают нам раньше, чем слушают наши слова.
+2270|Without doubt, the smartphone has made our lives much easier.|Несомненно, смартфон значительно облегчил нашу жизнь.
+2271|But overusing it has harmful effects: it tires the eyes, harms the neck, steals hours of sleep and weakens relationships between family members.|Но у чрезмерного использования есть вред: он утомляет глаза, вредит шее, крадёт часы сна и ослабляет отношения в семье.
+2272|The phone is a good servant but a bad master.|Телефон — хороший слуга, но плохой хозяин.
+2275|Did you read the message that's spreading in the groups today?|Ты читал сообщение, которое сегодня расходится по группам?
+2276|Yes, but I didn't share it, because I don't know its source.|Да, но не стал пересылать, потому что не знаю источника.
+2277|Well done. Many messages on the internet aren't true.|Молодец. Многие сообщения в интернете — неправда.
+2278|My rule is simple: I don't share anything without checking it.|Моё правило простое: ничего не пересылаю, не проверив.
+2279|And I don't write a comment I couldn't say to the person's face.|А я не пишу комментарий, который не смог бы сказать человеку в лицо.
+2280|That's a golden rule!|Золотое правило!
+2282|My friend posted my photo without asking me.|Подруга выложила моё фото, не спросив меня.
+2283|That's not polite. Everyone has a right to privacy.|Это некрасиво. У каждого есть право на личную жизнь.
+2284|Should I ask her to delete it?|Попросить её удалить?
+2285|Yes, ask politely and in a private message.|Да, попроси вежливо и в личном сообщении.
+2286|I'll do that, and I'll be more careful about what I post myself.|Так и сделаю, и сама буду осторожнее с тем, что публикую.
+2288|Social networks are a window onto the world, and like gatherings they have their own etiquette.|Соцсети — окно в мир, и у них, как и у любого собрания, есть свои правила приличия.
+2289|For example: checking news before sharing it, respecting other people's privacy, choosing polite words in a debate and not wasting time on useless things.|Например: проверять новости, прежде чем распространять их, уважать чужую личную жизнь, выбирать вежливые слова в споре и не тратить время на бесполезное.
+2292|I used artificial intelligence to translate a letter into Arabic.|Я перевёл письмо на арабский с помощью искусственного интеллекта.
+2293|Was the translation accurate?|Перевод был точным?
+2294|It was good, but I corrected some words myself.|Хорошим, но некоторые слова я исправил сам.
+2295|That's the right method: the machine helps and the human checks.|Вот правильный подход: машина помогает, человек проверяет.
+2296|Some people are afraid AI will take their jobs.|Некоторые боятся, что ИИ отнимет у них работу.
+2297|I think it will change the nature of jobs, and those who keep learning won't lose.|По-моему, он изменит характер работы, а тот, кто постоянно учится, не проиграет.
+2299|Do you let your children use AI for homework?|Ты разрешаешь детям пользоваться ИИ для домашних заданий?
+2300|I let them ask it questions to understand, not to copy the answer.|Разрешаю задавать вопросы, чтобы понять, но не списывать ответ.
+2301|How do you know the difference?|А как ты отличаешь одно от другого?
+2302|I ask them to explain the solution to me in their own words.|Прошу их объяснить решение своими словами.
+2303|A clever method!|Умный способ!
+2305|Artificial intelligence is a computer's ability to do tasks that normally require human intelligence, such as translation and understanding speech.|Искусственный интеллект — это способность компьютера выполнять задачи, которые обычно требуют человеческого разума, например переводить и понимать речь.
+2306|It has entered medicine, education and industry.|Он пришёл в медицину, образование и промышленность.
+2307|Along with its great benefits, it raises important questions about privacy, work and responsibility, which society must answer wisely.|Наряду с большой пользой он ставит важные вопросы о личной жизни, труде и ответственности, на которые обществу нужно ответить мудро.
+2310|If you could choose, would you live in the city or the village?|Если бы ты мог выбирать, жил бы в городе или в деревне?
+2311|I'd choose the village without hesitation: the air is clean and life is calm.|Без колебаний выбрал бы деревню: чистый воздух и спокойная жизнь.
+2312|But the city has more job opportunities, and better universities and hospitals.|Но в городе больше работы, а университеты и больницы лучше.
+2313|True, but today the internet lets you work from anywhere.|Верно, но сегодня интернет позволяет работать откуда угодно.
+2314|Not all jobs are like that. A doctor or an engineer has to be on site.|Не всякая работа такая. Врач и инженер должны быть на месте.
+2315|So both have advantages and disadvantages, and the choice is up to the person.|Значит, у обоих вариантов есть плюсы и минусы, а выбор за самим человеком.
+2317|My family moved from the village to Tashkent five years ago.|Моя семья переехала из деревни в Ташкент пять лет назад.
+2318|Do you miss the village?|Скучаешь по деревне?
+2319|Very much. I miss the neighbours who were like family to us.|Очень. Скучаю по соседям, которые были нам как родные.
+2320|In the city a neighbour might not even know their neighbour.|В городе сосед может даже не знать соседа.
+2321|That's why I go to the village every holiday, to keep my roots.|Поэтому каждые каникулы я езжу в деревню, чтобы не терять корни.
+2323|Every year millions of people move from villages to cities in search of work and education.|Каждый год миллионы людей переезжают из деревень в города в поисках работы и образования.
+2324|On the one hand this makes cities crowded, and on the other it leaves villages without young people.|С одной стороны, это переполняет города, с другой — деревни остаются без молодёжи.
+2325|Experts see developing villages and creating services there as the best solution.|Специалисты считают лучшим решением развитие деревень и создание там услуг.
+2328|How many books have you read this year?|Сколько книг ты прочитал в этом году?
+2329|Twelve, one book a month.|Двенадцать, по книге в месяц.
+2330|Where do you find the time?|Где ты находишь время?
+2331|I read for twenty minutes before bed and on the bus.|Читаю по двадцать минут перед сном и в автобусе.
+2332|I start a book, then get bored and give up.|А я начинаю книгу, потом мне становится скучно, и я бросаю.
+2333|Start with short books on topics you like, and you'll gradually get used to it.|Начни с коротких книг на интересные тебе темы, и постепенно привыкнешь.
+2335|Which do you prefer: paper books or e-books?|Что ты предпочитаешь: бумажные книги или электронные?
+2336|I love the smell of paper, but e-books are lighter when travelling.|Люблю запах бумаги, но в поездке электронная книга легче.
+2337|What about audiobooks?|А аудиокниги?
+2338|I listen to them while cooking. They turn wasted time into useful time.|Слушаю, когда готовлю. Они превращают потерянное время в полезное.
+2339|The important thing is to read, whatever the medium.|Главное — читать, неважно в каком формате.
+2341|Reading is food for the mind.|Чтение — пища для ума.
+2342|It broadens knowledge, enriches language and teaches us to understand others.|Оно расширяет знания, обогащает язык и учит понимать других.
+2343|A person who reads lives many lives in one.|Читающий человек проживает много жизней в одной.
+2344|As they said long ago: the best companion of all times is a book.|Как говорили в старину: лучший собеседник во все времена — книга.
+2347|I work twelve hours a day; I only see my children when they're asleep.|Я работаю по двенадцать часов в день и вижу детей, только когда они спят.
+2348|That's hard for you and for them. Does the job really need that much time?|Это тяжело и тебе, и им. Работа правда требует столько времени?
+2349|I want to give them a better life.|Я хочу дать им лучшую жизнь.
+2350|But children need your time more than your gifts.|Но детям твоё время нужнее, чем подарки.
+2351|Your words hurt, but they're true.|Твои слова задевают, но это правда.
+2352|Try giving Sunday entirely to your family, without phone or work.|Попробуй отдавать воскресенье целиком семье — без телефона и работы.
+2354|How do you balance work and home, Madina?|Как ты совмещаешь работу и дом, Мадина?
+2355|With organisation and teamwork. My husband helps with the housework.|С помощью порядка и сотрудничества. Муж помогает по дому.
+2356|And the children?|А дети?
+2357|Each child has a small task; that's how they learn responsibility.|У каждого ребёнка есть небольшая обязанность, так они учатся ответственности.
+2358|Do you find time for yourself?|Ты находишь время для себя?
+2359|Half an hour every morning for reading and quiet. It gives me energy for the whole day.|Каждое утро полчаса на чтение и тишину. Это заряжает меня на весь день.
+2361|Many people fall into the trap of non-stop work, thinking happiness is only in money.|Многие попадают в ловушку бесконечной работы, думая, что счастье только в деньгах.
+2362|But research shows that strong family relationships are one of the most important sources of happiness.|Но исследования показывают, что крепкие семейные отношения — один из важнейших источников счастья.
+2363|Balance isn't a luxury but a necessity for health and success.|Баланс — не роскошь, а необходимость для здоровья и успеха.
+2366|Why has the number of tourists in Uzbekistan increased?|Почему в Узбекистане стало больше туристов?
+2367|For several reasons: easier visas, better hotels and express trains between cities.|По нескольким причинам: упрощение визового режима, улучшение гостиниц и скоростные поезда между городами.
+2368|What attracts tourists most?|Что больше всего привлекает туристов?
+2369|The historic cities on the Silk Road, the food and the generosity of the people.|Исторические города Шёлкового пути, кухня и щедрость людей.
+2370|Does tourism have downsides too?|А у туризма есть минусы?
+2371|Prices may rise, and monuments may be damaged if they aren't well protected.|Цены могут вырасти, а памятники — пострадать, если их плохо охранять.
+2372|So we need responsible tourism.|Значит, нам нужен ответственный туризм.
+2374|In summer I work as a guide.|Летом я работаю гидом.
+2375|Wonderful! In which language?|Замечательно! На каком языке?
+2376|In Arabic and English. Many visitors come from Arab countries.|На арабском и английском. Много гостей приезжает из арабских стран.
+2377|What do you show them in Bukhara?|Что ты им показываешь в Бухаре?
+2378|The ancient fortress, the tall minaret and the craftsmen's bazaars.|Древнюю крепость, высокий минарет и базары ремесленников.
+2380|For centuries Uzbekistan was at the centre of the Great Silk Road connecting China with Europe, so its cities are full of historical monuments.|Веками Узбекистан был в центре Великого шёлкового пути, связывавшего Китай с Европой, поэтому его города полны исторических памятников.
+2381|Today tourism is an important source of income, but it's also a responsibility: we must preserve our heritage for future generations.|Сегодня туризм — важный источник дохода, но и ответственность: мы должны сохранить наследие для будущих поколений.
+2384|I always feel the day isn't long enough for all my tasks.|Мне всегда кажется, что дня не хватает на все дела.
+2385|Do you write a to-do list every morning?|Ты пишешь каждое утро список дел?
+2386|No, I start with whatever comes up.|Нет, начинаю с того, что подвернётся.
+2387|Try ordering your tasks by importance and start with the hardest.|Попробуй расставлять задачи по важности и начинать с самой трудной.
+2388|What should I do about messages that interrupt my work?|А что делать с сообщениями, которые отвлекают от работы?
+2389|Turn off notifications and reply to messages only twice a day.|Отключи уведомления и отвечай на сообщения только два раза в день.
+2390|Simple advice, but it could change my whole day.|Простой совет, но он может изменить весь мой день.
+2392|How did you finish your research before the deadline?|Как ты закончил исследование раньше срока?
+2393|I divided it into small parts and did one part every day.|Разбил его на маленькие части и каждый день делал одну.
+2394|And I leave everything to the last minute!|А я всё откладываю на последнюю минуту!
+2395|Procrastination is a habit, and it can be changed. Start with just five minutes.|Откладывание — привычка, и её можно изменить. Начни всего с пяти минут.
+2396|Five minutes?|Пять минут?
+2397|Yes, the hardest part is starting; after that it's easy to keep going.|Да, труднее всего начать, а продолжать уже легко.
+2399|Time is the most precious thing we have: lost money can come back, but time never does.|Время — самое ценное, что у нас есть: потерянные деньги можно вернуть, а время — никогда.
+2400|Successful people don't have more hours than others, but they know how to use them: they set goals, order their priorities and say «no» to things that waste their time.|У успешных людей не больше часов, чем у других, но они умеют ими пользоваться: ставят цели, расставляют приоритеты и говорят «нет» тому, что отнимает время впустую.
+2403|Why are you sad, Sardor?|Почему ты грустишь, Сардор?
+2404|I failed the exam; I feel like I've lost at everything.|Я не сдал экзамен, чувствую, будто проиграл во всём.
+2405|One exam doesn't define your worth. Every successful person has stumbled many times.|Один экзамен не определяет твою ценность. Каждый успешный человек много раз спотыкался.
+2406|But I'm so tired.|Но я очень устал.
+2407|Then rest for a day, and start again with a better plan. I'm with you.|Тогда отдохни денёк и начни заново с планом получше. Я с тобой.
+2408|Thank you. Your words gave me back hope.|Спасибо. Твои слова вернули мне надежду.
+2410|What makes you happy in life, Nilufar?|Что делает тебя счастливой, Нилуфар?
+2411|Simple things: a cup of tea with my mother, a walk after the rain and a good book.|Простые вещи: чашка чая с мамой, прогулка после дождя и хорошая книга.
+2412|And I was always waiting for something big to be happy.|А я всегда ждал чего-то большого, чтобы быть счастливым.
+2413|Happiness isn't a station we arrive at, but a way of travelling.|Счастье — не станция, до которой мы доезжаем, а способ путешествовать.
+2414|I'll learn to see the beauty in an ordinary day.|Научусь видеть красоту в обычном дне.
+2416|Dear reader, don't put your happiness off until tomorrow.|Дорогой читатель, не откладывай своё счастье на завтра.
+2417|Be grateful for what you have, take care of your health and spend time with those you love.|Будь благодарен за то, что имеешь, береги здоровье и проводи время с теми, кого любишь.
+2418|Learn something new every day and don't be afraid of mistakes — they are lessons.|Каждый день узнавай что-то новое и не бойся ошибок — это уроки.
+2419|Remember that you've come this far and are now reading in Arabic.|Вспомни, что ты дошёл до этого места и сейчас читаешь по-арабски.
+2420|Isn't that a wonderful achievement?|Разве это не прекрасное достижение?

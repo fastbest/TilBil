@@ -1,0 +1,173 @@
+2780|Open anyway|Всё равно открыть
+2781|Listen to the dialogue first|Сначала послушай диалог
+2782|Before this lesson there is the «|Перед этим уроком есть диалог «
+2783|» dialogue. Listen to it and do its practice.|». Послушай его и выполни упражнение.
+2784|Open the dialogue|Открыть диалог
+2785|You've finished this lesson. Review it to earn more XP!|Ты уже прошёл этот урок. Повтори и получи ещё XP!
+2786|New words:|Новые слова:
+2787|Read the guide|Читать справочник
+2788|: jump ahead|: перейти вперёд
+2789|If you know the earlier lessons, pass a test and start «|Если ты знаешь предыдущие уроки, сдай тест и начни «
+2790|3 mistakes and the test ends.|3 ошибки — и тест заканчивается.
+2792|phrases and sentences|фраз и предложений
+2793|Words due for review today|Слова, которые пора повторить сегодня
+2795|My mistakes — work on them|Мои ошибки — работа над ними
+2796|No words learned yet. Start the first lesson!|Слов пока нет. Начни первый урок!
+2797|Listen, look and repeat. Tap any sentence to hear it.|Слушай, смотри и повторяй. Нажми на фразу, чтобы услышать её.
+2798|TilBil radio|Радио TilBil
+2799|Listen to your opened dialogues one after another|Слушай открытые диалоги подряд
+2800|Without vowel marks|Без огласовок
+2802|From level B1, try reading texts without vowel marks — that's how Arabic newspapers and books are written. Tap the «حـ» button.|С уровня B1 попробуй читать тексты без огласовок — так пишут арабские газеты и книги. Нажми кнопку «حـ».
+2804|Role|Роль
+2805|Reading text|Текст для чтения
+2806|Listen to the dialogue, then score over 60% in the practice — the next lesson unlocks.|Послушай диалог и выполни упражнение больше чем на 60% — откроется следующий урок.
+2808|Practice|Упражняться
+2810|Next topic|Следующая тема
+2813|Choose the translation of what you heard|Выбери перевод услышанного
+2815|What does this sentence from the text mean?|Что значит это предложение из текста?
+2816|From the reading text|Из текста для чтения
+2817|Continue the dialogue: which answer fits?|Продолжи диалог: какой ответ подходит?
+2820|Build the sentence|Составь предложение
+2823|Check|Проверить
+2825|Correct!|Правильно!
+2826|Correct answer:|Правильный ответ:
+2827|Practice finished|Упражнение завершено
+2828|Again|Ещё раз
+2829|Whose role will you play?|Чью роль ты сыграешь?
+2830|You say the lines of the person you choose; the app says the rest.|Ты произносишь реплики выбранного человека, остальные говорит приложение.
+2832|Role-play|Ролевая игра
+2834|Well done! The dialogue is over.|Молодец! Диалог окончен.
+2835|Play again|Сыграть ещё раз
+2836|Back to the topic|Вернуться к теме
+2837|Listen…|Слушай…
+2838|Your turn: say this meaning in Arabic|Твоя очередь: скажи это по-арабски
+2839|Show the answer|Показать ответ
+2840|Correct pronunciation…|Правильное произношение…
+2841|The radio is empty|Радио пусто
+2842|First open a few dialogues — the radio is made from the dialogues you've opened.|Сначала открой несколько диалогов — радио составляется из открытых диалогов.
+2844|recordings · from your opened dialogues|записей · из открытых диалогов
+2846|Show translation|Показывать перевод
+2847|longest streak|самая длинная серия
+2848|active days (30 days)|активных дней (30 дней)
+2849|XP (30 days)|XP (30 дней)
+2850|most XP in one day|больше всего XP за день
+2851|dialogue practice|упражнения по диалогам
+2852|strong words|прочно выученных слов
+2853|Last 5 weeks|Последние 5 недель
+2854|no lessons|нет уроков
+2855|goal reached|цель выполнена
+2856|This week|Эта неделя
+2857|Statistics|Статистика
+2858|Share the result|Поделиться результатом
+2859|I'm learning Arabic with the TilBil app!|Я учу арабский в приложении TilBil!
+2860|day streak|дн. подряд
+2861|words and phrases|слов и фраз
+2862|lessons|уроков
+2864|lessons done|уроков пройдено
+2865|words and phrases|слов и фраз
+2866|Share|Поделиться
+2867|App language|Язык приложения
+2869|Sound|Звук
+2870|Sound effects|Звуковые эффекты
+2871|Vibration|Вибрация
+2872|Gentle mode|Мягкий режим
+2873|Hearts aren't lost for mistakes|Сердца не теряются при ошибках
+2874|Daily reminder|Ежедневное напоминание
+2875|Every day at the set time|Каждый день в выбранное время
+2876|Works only in the Android app|Работает только в приложении для Android
+2877|Save / restore|Сохранить / восстановить
+2878|Appearance|Оформление
+2879|Light|Светлая
+2880|Dark|Тёмная
+2881|Main colour|Основной цвет
+2882|Language|Язык
+2883|Artificial intelligence — coming soon|Искусственный интеллект — скоро
+2884|A future version will add an offline assistant that runs on your phone: it will explain your mistakes and create new exercises.|В следующей версии появится помощник, работающий прямо на телефоне без интернета: он объяснит ошибки и составит новые упражнения.
+2885|Reset progress|Сбросить прогресс
+2886|Are you sure?|Ты уверен?
+2887|All XP, your streak and completed lessons will be deleted.|Весь XP, серия и пройденные уроки будут удалены.
+2888|Yes, delete|Да, удалить
+2889|No mistakes|Ошибок нет
+2890|No words to review|Нет слов для повторения
+2891|Great! There are no mistakes to fix right now.|Отлично! Сейчас нет ошибок для исправления.
+2892|Complete a few lessons first.|Сначала пройди несколько уроков.
+2893|Out of hearts|Сердца закончились
+2894|A new heart arrives in|Новое сердце появится через
+2895|minutes.|мин.
+2896|Or do a review practice to get 1 heart.|Или выполни повторение и получи 1 сердце.
+2897|Review to earn a heart|Повторить и получить сердце
+2898|Leave the lesson?|Выйти из урока?
+2899|Your progress in this lesson won't be saved.|Результат этого урока не сохранится.
+2900|Stay in the lesson|Остаться
+2901|Leave|Выйти
+2902|I know it — skip|Я знаю — пропустить
+2904|Listen first, then tap «Let me try». Your voice and the original will play one after the other.|Сначала послушай, затем нажми «Попробую сам». Твой голос и оригинал прозвучат друг за другом.
+2905|Which letter is this?|Какая это буква?
+2906|What does this mean?|Что это значит?
+2907|Listen and choose the right one|Послушай и выбери правильный ответ
+2908|How do you say it in Arabic?|Как это будет по-арабски?
+2909|Translate into Arabic|Переведи на арабский
+2910|Which letter does this form belong to?|Какой букве принадлежит эта форма?
+2913|Isolated|Отдельно
+2914|At the start of a word|В начале слова
+2915|In the middle of a word|В середине слова
+2916|At the end of a word|В конце слова
+2917|This letter doesn't connect to the letter after it.|Эта буква не соединяется со следующей.
+2919|Type what you hear in Arabic|Напиши по-арабски то, что слышишь
+2920|Write it in Arabic|Напиши по-арабски
+2922|Vowel marks (fatha, kasra, damma) are not required|Огласовки (фатха, касра, дамма) не обязательны
+2925|space|пробел
+2926|Trace the letter with your finger|Обведи букву пальцем
+2928|I can't draw right now|Сейчас не могу рисовать
+2930|Great! The letter is drawn correctly.|Отлично! Буква написана верно.
+2932|Cover more of the grey letter shape.|Обведи серую форму буквы полнее.
+2933|The line went outside the letter. Follow the grey trace.|Линия вышла за букву. Веди по серому следу.
+2934|Let me try|Попробую сам
+2936|My voice|Мой голос
+2937|Record again|Записать снова
+2938|Stop|Стоп
+2939|No microphone permission|Нет доступа к микрофону
+2940|Allow microphone access to record your pronunciation.|Разреши доступ к микрофону, чтобы записать произношение.
+2942|in a row!|подряд!
+2943|Find the pairs|Найди пары
+2944|Well done!|Молодец!
+2945|Excellent!|Супер!
+2946|Very good!|Очень хорошо!
+2949|Incorrect|Неправильно
+2950|Why? See the rule|Почему? Посмотреть правило
+2951|Test over|Испытание окончено
+2952|You made 2 mistakes. Review the lessons and try again — you'll definitely make it!|Ты сделал 2 ошибки. Повтори уроки и попробуй снова — у тебя обязательно получится!
+2953|Home|На главную
+2954|Test over|Тест окончен
+2955|You made 3 mistakes. Go through the lessons in order or try again later.|Ты сделал 3 ошибки. Проходи уроки по порядку или попробуй позже.
+2956|Lesson not finished. Hearts refill over time or can be earned by reviewing.|Урок не завершён. Сердца восстанавливаются со временем или за повторение.
+2957|Looks like you already know this section!|Похоже, ты уже знаешь этот раздел!
+2958|Pass a test and move on to the next section.|Сдай тест и переходи к следующему разделу.
+2959|Jump ahead|Перейти
+2960|Legendary level!|Легендарный уровень!
+2961|Test passed!|Тест сдан!
+2962|Review finished!|Повторение завершено!
+2963|Perfect lesson!|Идеальный урок!
+2964|Lesson complete!|Урок пройден!
+2969|0 mistakes!|0 ошибок!
+2970|Added to your words:|Добавлено в словарь:
+2971|+1 heart earned|+1 сердце
+2972|Total|Всего
+2973|Amazing|Отлично
+2974|Accuracy|Точность
+2975|Gems|Алмазы
+2976|Daily goal reached!|Цель на день выполнена!
+2977|day streak! Great result.|дн. подряд! Отличный результат.
+2978|Your daily streak continues! Come back tomorrow.|Серия продолжается! Приходи завтра.
+2982|I finished an Arabic lesson in TilBil!|Я прошёл урок арабского в TilBil!
+2983|day streak!|дн. подряд!
+2985|gems|алмазов
+2986|day|дн.
+2987|Paste the code here to restore|Вставь сюда код для восстановления
+2988|now|сейчас
+2989|dialogue|диалог
+2990|you|ты
+2991|total|всего
+2992|NEW WORD|НОВОЕ СЛОВО
+2993|PRONUNCIATION|ПРОИЗНОШЕНИЕ
+2994|accuracy|точность

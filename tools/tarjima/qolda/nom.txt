@@ -1,0 +1,247 @@
+1|A long «a» sound and a seat for hamza.|Долгий звук «а» и опора для хамзы.
+5|Like «th» in English «think»: the tip of the tongue between the teeth.|Как «th» в английском «think»: кончик языка между зубами.
+7|A strong «h» from the throat, without rasping.|Сильное гортанное «х» без хрипа.
+9|Like «kh» (Scottish «loch»).|Как русское «х».
+12|Like «th» in English «this».|Как «th» в английском «this».
+18|A thick «s», said with a full mouth.|Твёрдое «с», произносится «полным» ртом.
+20|A thick «d». A letter special to Arabic.|Твёрдое «д». Буква, особая для арабского.
+22|A thick «t».|Твёрдое «т».
+24|A thick «z».|Твёрдое «з».
+26|A sound made by tightening the throat. It doesn't exist in English.|Звук, произносимый со сжатием горла. В русском его нет.
+28|Like a French «r», from the back of the throat.|Как картавое «р», из глубины горла.
+31|A deep «q» from the back of the tongue. Not «g»!|Глубокое «к» корнем языка. Не «г»!
+37|A light «h», with breath.|Лёгкое «х», с выдохом.
+39|Consonant «w» or long «ū».|Согласная «в» (w) или долгое «ӯ».
+41|Consonant «y» or long «ī».|Согласная «й» или долгое «ӣ».
+43|A slanted line above the letter — fatha, read as «a».|Косая черта над буквой — фатха, читается «а».
+45|A line below the letter — kasra, read as «i».|Черта под буквой — касра, читается «и».
+47|A small waw above the letter — damma, read as «u».|Маленький вав над буквой — дамма, читается «у».
+55|Two marks at the end — tanwin, read as «-un».|Две черты в конце — танвин, читается «-ун».
+58|A small circle above the letter — sukun: no vowel.|Маленький кружок над буквой — сукун: гласной нет.
+60|A «w»-like mark above the letter — shadda: the letter is doubled.|Знак в виде «w» над буквой — шадда: буква удваивается.
+64|A long «aa» is written with alif.|Долгое «аа» пишется с алифом.
+66|The most common greeting. The reply is «wa ʼalaykumu-s-salaam».|Самое распространённое приветствие. Ответ: «уа ʼалейкуму-с-салям».
+73|To a man: «kayfa haaluka», to a woman: «kayfa haaluki».|Мужчине: «кайфа хáлюка», женщине: «кайфа хáлюки».
+82|«yaa» is a word for addressing someone: it comes before their name.|«йа» — обращение: ставится перед именем собеседника.
+85|To a man: «anta», to a woman: «anti».|Мужчине: «анта», женщине: «анти».
+87|To a woman: «anti», to a man: «anta».|Женщине: «анти», мужчине: «анта».
+91|To a man: «masmuka», to a woman: «masmuki».|Мужчине: «масмука», женщине: «масмуки».
+96|A man says «taalib», a woman says «taaliba».|Мужчина говорит «тáлиб», женщина — «тáлиба».
+105|For a masculine thing or person say «haazaa», for a feminine one «haazihi».|О предмете или человеке мужского рода говорят «хáза», женского — «хáзихи».
+107|For a feminine thing or person say «haazihi», for a masculine one «haazaa».|О предмете или человеке женского рода говорят «хáзихи», мужского — «хáза».
+109|The ending «-ii» means «my»: ab → abii (my father).|Окончание «-ӣ» означает «мой»: аб → абӣ (мой отец).
+116|The letter «ث» is said with the tongue between the teeth, like English «th».|Буква «ث» произносится с языком между зубами, как английское «th».
+118|The letter «ث» is said with the tongue between the teeth.|Буква «ث» произносится с языком между зубами.
+128|«ʼindii» means «I have». «ixva» is the plural of «ax» (brother).|«ʼиндӣ» — «у меня есть». «ихва» — множественное число от «ах» (брат).
+137|To a man: «min fadlika», to a woman: «min fadliki».|Мужчине: «мин фадлика», женщине: «мин фадлики».
+140|A man says «jaaiʼ», a woman says «jaaiʼa».|Мужчина говорит «джáиʼ», женщина — «джáиʼа».
+145|«va» (and) is written joined to the next word.|Союз «ва» (и) пишется слитно со следующим словом.
+157|With feminine words the colour changes too: azraq → zarqaaʼ. «sayyaara» (car) is feminine.|С существительными женского рода цвет тоже меняется: азрак → зарка. «сайяра» (машина) — женского рода.
+161|The letter «غ» sounds like a French «r» from the throat.|Буква «غ» звучит как картавое «р» из горла.
+172|A man says «mashgʻuul», a woman says «mashgʻuula».|Мужчина говорит «машгӯль», женщина — «машгӯля».
+194|To a man: «ʼindaka», to a woman: «ʼindaki».|Мужчине: «ʼиндака», женщине: «ʼиндаки».
+208|This command is said to a man. To a woman: «izhabii yamiinan».|Это повеление обращено к мужчине. Женщине: «изхабӣ ямӣнан».
+210|«ilaa» means «to» (towards). A woman says «zaahiba».|«иля» значит «к» (по направлению). Женщина говорит «захиба».
+1178|Alphabet 1|Алфавит 1
+1179|Alphabet 2|Алфавит 2
+1180|Alphabet 3|Алфавит 3
+1181|Alphabet 4|Алфавит 4
+1182|Vowel marks|Огласовки
+1184|Greetings|Приветствия
+1186|Introductions|Знакомство
+1188|Family|Семья
+1190|Numbers|Числа
+1192|Food and drink|Еда и напитки
+1194|Colours|Цвета
+1196|Time|Время
+1198|Home|Дом
+1200|Shopping|Покупки
+1202|On the way|В пути
+1204|Everyday life|Повседневная жизнь
+1206|The world around us|Мир вокруг нас
+1207|Travel and work|Путешествия и работа
+1208|Life and society|Жизнь и общество
+1209|Discussion|Дискуссия
+1210|Free opinion|Свободное мнение
+1220|Aziz|Азиз
+1221|Sardor|Сардор
+1222|Jasur|Джасур
+1223|Madina|Мадина
+1224|Zarina|Зарина
+1225|Nilufar|Нилуфар
+1226|Doctor|Врач
+1227|Two friends meet|Два друга знакомятся
+1236|A new student|Новый студент
+1251|In class|В классе
+1252|What is this?|Что это?
+1260|Where is the bag?|Где сумка?
+1272|At home|Дома
+1273|Where is your house?|Где твой дом?
+1281|On the phone|По телефону
+1293|A family photo|Семейное фото
+1302|My mother and my sister|Мама и сестра
+1314|Jobs|Профессии
+1315|What do you do?|Кем ты работаешь?
+1323|A nurse and a teacher|Медсестра и учительница
+1336|Devices|Устройства
+1337|A new phone|Новый телефон
+1344|Where is the charger?|Где зарядка?
+1356|Colours and clothes|Цвета и одежда
+1357|What colour is it?|Какого цвета?
+1364|A pretty dress|Красивое платье
+1376|Numbers and age|Числа и возраст
+1377|How old are you?|Сколько тебе лет?
+1385|My little sister|Моя младшая сестра
+1397|At the market|На рынке
+1398|How much are the apples?|Сколько стоят яблоки?
+1406|Bread and milk|Хлеб и молоко
+1424|When do you wake up?|Когда ты просыпаешься?
+1433|Daily routine|Распорядок дня
+1434|What do you do in the morning?|Что ты делаешь утром?
+1440|Helping at home|Помощь по дому
+1451|Asking the way|Как спросить дорогу
+1452|Where is the library?|Где библиотека?
+1459|The metro station|Станция метро
+1471|In the city|В городе
+1472|Samarkand|Самарканд
+1479|In Tashkent|В Ташкенте
+1490|Holidays|Каникулы
+1491|Grandfather's village|Дедушкина деревня
+1498|In Bukhara|В Бухаре
+1510|Hospitality|Гостеприимство
+1511|Please, come in|Пожалуйста, входите
+1518|A small gift|Небольшой подарок
+1530|At the restaurant|В ресторане
+1531|What shall we eat?|Что будем есть?
+1540|Dessert|Десерт
+1553|Shape and size|Форма и размер
+1554|Which table?|Какой стол?
+1562|The carpet|Ковёр
+1570|Housing|Жильё
+1571|A flat for rent|Квартира в аренду
+1580|In the dormitory|В общежитии
+1592|Day off|Выходной
+1593|On Sunday|В воскресенье
+1600|At my aunt's|У тёти
+1612|Let's play|Давай поиграем
+1613|Football|Футбол
+1621|Chess|Шахматы
+1633|Hobbies|Увлечения
+1634|Books and calligraphy|Книги и каллиграфия
+1642|Flowers and cooking|Цветы и кулинария
+1654|At the clothes shop|В магазине одежды
+1655|A white shirt|Белая рубашка
+1664|Is there another colour?|Есть другой цвет?
+1676|Animals|Животные
+1677|In the village|В деревне
+1684|Which animal?|Какое животное?
+1694|Weather|Погода
+1695|Snow tomorrow|Завтра снег
+1702|Which season?|Какое время года?
+1713|Comparison|Сравнение
+1714|Who is taller?|Кто выше?
+1721|Which city?|Какой город?
+1732|Amazement|Восхищение
+1733|In the mountains|В горах
+1740|At a wedding|На свадьбе
+1752|Visiting a sick person|Навестить больного
+1753|His brother is in hospital|Его брат в больнице
+1761|Visiting her friend|Навестить подругу
+1772|At the library|В библиотеке
+1773|Borrowing a book|Взять книгу
+1782|For how many days?|На сколько дней?
+1794|Uzbekistan|Узбекистан
+1795|About our country|О нашей стране
+1803|Food and cities|Еда и города
+1815|At the doctor's|На приёме у врача
+1816|What's bothering you?|На что жалуетесь?
+1824|At the pharmacy|В аптеке
+1835|The Arabic language|Арабский язык
+1836|Why Arabic?|Почему арабский?
+1844|A vocabulary notebook|Тетрадь для слов
+1856|Traffic jam|Пробка
+1857|Late for a meeting|Опоздание на совещание
+1865|A rainy day|Дождливый день
+1875|At the station|На вокзале
+1876|Buying a ticket|Покупка билета
+1884|Waiting for the train|В ожидании поезда
+1896|On the train|В поезде
+1897|Ticket check|Проверка билетов
+1905|By the window|У окна
+1917|On the plane|В самолёте
+1918|Check-in|Регистрация
+1926|First flight|Первый полёт
+1937|At the hotel|В гостинице
+1938|The booking|Бронирование
+1947|The air conditioner isn't working|Не работает кондиционер
+1960|At the bank|В банке
+1961|Opening an account|Открытие счёта
+1969|Exchanging money|Обмен денег
+1980|Job interview|Собеседование
+1981|About yourself|О себе
+1991|After the interview|После собеседования
+2004|At the factory|На заводе
+2005|A shoe factory|Обувная фабрика
+2015|A textile factory|Текстильная фабрика
+2027|Online shopping|Покупки в интернете
+2028|A new watch|Новые часы
+2036|How will you pay?|Как будешь платить?
+2047|A complaint|Жалоба
+2048|A broken machine|Сломанная машина
+2066|A meeting|Встреча
+2067|On Thursday|В четверг
+2076|Postponing|Перенос
+2087|A kind word|Доброе слово
+2088|Gentle speech|Мягкие слова
+2095|Praise and criticism|Похвала и критика
+2105|The wedding|Свадьба
+2106|The invitation|Приглашение
+2114|At the wedding hall|В свадебном зале
+2125|Future plans|Планы на будущее
+2126|After graduating|После выпуска
+2135|Ten years from now|Через десять лет
+2145|Distance learning|Дистанционное обучение
+2146|Exchanging opinions|Обмен мнениями
+2153|An online course|Онлайн-курс
+2164|Young people|Молодёжь
+2165|Let's not generalise|Не будем обобщать
+2172|My blogger brother|Мой брат-блогер
+2182|Wonders of the world|Чудеса света
+2183|Seven wonders|Семь чудес
+2190|The pyramids|Пирамиды
+2199|A healthy lifestyle|Здоровый образ жизни
+2200|The doctor's advice|Совет врача
+2208|Stress|Стресс
+2217|Climate change|Изменение климата
+2218|A hot summer|Жаркое лето
+2226|The Aral Sea|Аральское море
+2236|Natural disasters|Стихийные бедствия
+2237|Earthquake|Землетрясение
+2245|Flood|Наводнение
+2255|The harm of phones|Вред телефонов
+2256|Three hours on screen|Три часа у экрана
+2263|A phone at the table|Телефон за столом
+2273|Social media etiquette|Этикет в соцсетях
+2274|Fake news|Ложная новость
+2281|A private photo|Личное фото
+2290|Artificial intelligence|Искусственный интеллект
+2291|Translation|Перевод
+2298|Homework|Домашнее задание
+2308|City or village?|Город или деревня?
+2309|A debate|Спор
+2316|Missing the village|Тоска по деревне
+2326|Reading books|Чтение книг
+2327|One book a month|Одна книга в месяц
+2334|Paper or electronic?|Бумажная или электронная?
+2345|Work and family|Работа и семья
+2346|Twelve hours of work|Двенадцать часов работы
+2353|Order and cooperation|Порядок и сотрудничество
+2364|Tourism|Туризм
+2365|More tourists|Туристов стало больше
+2373|Working as a guide|Работа гидом
+2382|Time management|Управление временем
+2383|Not enough hours in the day|Дня не хватает
+2391|The habit of procrastination|Привычка откладывать
+2401|Enjoy life|Радуйся жизни
+2402|Don't lose hope|Не теряй надежды
+2409|Simple happiness|Простое счастье
