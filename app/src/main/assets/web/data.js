@@ -373,13 +373,15 @@ window.TILBIL_DATA = {
    "ar": "السَّلَامُ عَلَيْكُمْ",
    "oq": "as-salaamu ʼalaykum",
    "uz": "Assalomu alaykum",
-   "izoh": "Eng koʻp ishlatiladigan salomlashish. Javobi: «va ʼalaykumu-s-salaam»."
+   "izoh": "Eng koʻp ishlatiladigan salomlashish. Javobi: «va ʼalaykumu-s-salaam».",
+   "tanish": true
   },
   {
    "id": "u1_vaalaykum",
    "ar": "وَعَلَيْكُمُ السَّلَامُ",
    "oq": "va ʼalaykumu-s-salaam",
-   "uz": "Va alaykum assalom"
+   "uz": "Va alaykum assalom",
+   "tanish": true
   },
   {
    "id": "u1_marhaban",
@@ -422,7 +424,8 @@ window.TILBIL_DATA = {
    "id": "u1_hamd",
    "ar": "الْحَمْدُ لِلَّهِ",
    "oq": "al-hamdu lillaah",
-   "uz": "Allohga hamd boʻlsin"
+   "uz": "Allohga hamd boʻlsin",
+   "tanish": true
   },
   {
    "id": "u1_shukran",
@@ -7166,15 +7169,15 @@ window.TILBIL_DATA = {
     [
      "u1_salom",
      "u1_vaalaykum",
-     "u1_marhaban",
-     "u1_ahlan"
+     "u1_hamd"
     ],
     [
+     "u1_marhaban",
+     "u1_ahlan",
      "u1_sabah",
      "u1_masa",
      "u1_kayfa",
-     "u1_bixayr",
-     "u1_hamd"
+     "u1_bixayr"
     ],
     [
      "u1_shukran",
