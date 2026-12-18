@@ -949,37 +949,42 @@ body.qora .kurs-kod{background:#2A373E;color:#9DB0BA}
 .kurs-qator b{white-space:nowrap}.kurs-qator small{width:72px}
 /* ===== Arı teması: sariq + qora ===== */
 :root{--yashil:#FFC20E;--yashil-q:#D9A000;--ari-qora:#1E1E1E}
-.tugma{color:var(--ari-qora)}
-.tugma:disabled{color:#AFAFAF}
-.tugma.kok,.tugma.qizil,.tugma.binafsha{color:#fff}
-.togri .tugma,.xato .tugma{color:#fff}
-.logo-katta .nom{color:var(--ari-qora)}
-body.qora .logo-katta .nom{color:#FFC20E}
-.yuqori .til .harf{color:var(--ari-qora)}
-.hq .boshlash-yorliq{color:var(--ari-qora)}
-.modul{color:var(--rm,#fff)}
-.modul .m-bar{background:rgba(0,0,0,.14)}
-.modul .m-bar div{background:var(--rm,#fff)}
-.modul .ql-tugma{color:var(--rm,#fff);border-color:currentColor;background:rgba(0,0,0,.06)}
-.modul .cefr{background:rgba(0,0,0,.12);color:inherit}
-.olti .yuz{color:var(--rm,#fff)}
-.dr-chip.faol,body.qora .dr-chip.faol{color:var(--rm,#fff)}
-.dr-chip.faol i{background:linear-gradient(90deg,var(--rm,#fff) var(--f),rgba(0,0,0,.15) var(--f))}
-.ajrat span{color:var(--ari-qora);background:#FFF1C2}
-.ajrat .cefr{background:var(--ari-qora);color:#FFC20E}
-body.qora .ajrat span{background:#2E2A17;color:#FFC20E}
-body.qora .ajrat .cefr{background:#FFC20E;color:var(--ari-qora)}
-.menyu button.faol,.menyu button.faol span{color:#E89200}
-body.qora .menyu button.faol,body.qora .menyu button.faol span{color:#FFC20E}
-.kurs-karta.on{border-color:#FFC20E;background:#FFF6D6;box-shadow:0 3px 0 #E8B400}
-.kurs-karta.on .kurs-kod,.kurs-karta.on .kurs-belgi{background:#FFC20E;border-color:#FFC20E;color:var(--ari-qora)}
-body.qora .kurs-karta.on{background:#2E2A17;border-color:#FFC20E}
-.almash button.on{background:#FFC20E;color:var(--ari-qora)}
-.tugma.oq{color:#C27C00}
-body.qora .tugma.oq{color:#FFC20E}
-.havola-kichik{color:#C27C00}
-body.qora .havola-kichik{color:#FFC20E}
+body.ari .tugma{color:var(--ari-qora)}
+body.ari .tugma:disabled{color:#AFAFAF}
+body.ari .tugma.kok,body.ari .tugma.qizil,body.ari .tugma.binafsha{color:#fff}
+body.ari .togri .tugma,body.ari .xato .tugma{color:#fff}
+body.ari .logo-katta .nom{color:var(--ari-qora)}
+body.ari.qora .logo-katta .nom{color:#FFC20E}
+body.ari .yuqori .til .harf{color:var(--ari-qora)}
+body.ari .hq .boshlash-yorliq{color:var(--ari-qora)}
+body.ari .modul{color:var(--rm,#fff)}
+body.ari .modul .m-bar{background:rgba(0,0,0,.14)}
+body.ari .modul .m-bar div{background:var(--rm,#fff)}
+body.ari .modul .ql-tugma{color:var(--rm,#fff);border-color:currentColor;background:rgba(0,0,0,.06)}
+body.ari .modul .cefr{background:rgba(0,0,0,.12);color:inherit}
+body.ari .olti .yuz{color:var(--rm,#fff)}
+body.ari .dr-chip.faol,body.ari.qora .dr-chip.faol{color:var(--rm,#fff)}
+body.ari .dr-chip.faol i{background:linear-gradient(90deg,var(--rm,#fff) var(--f),rgba(0,0,0,.15) var(--f))}
+body.ari .ajrat span{color:var(--ari-qora);background:#FFF1C2}
+body.ari .ajrat .cefr{background:var(--ari-qora);color:#FFC20E}
+body.ari.qora .ajrat span{background:#2E2A17;color:#FFC20E}
+body.ari.qora .ajrat .cefr{background:#FFC20E;color:var(--ari-qora)}
+body.ari .menyu button.faol,body.ari .menyu button.faol span{color:#E89200}
+body.ari.qora .menyu button.faol,body.ari.qora .menyu button.faol span{color:#FFC20E}
+body.ari .kurs-karta.on{border-color:#FFC20E;background:#FFF6D6;box-shadow:0 3px 0 #E8B400}
+body.ari .kurs-karta.on .kurs-kod,body.ari .kurs-karta.on .kurs-belgi{background:#FFC20E;border-color:#FFC20E;color:var(--ari-qora)}
+body.ari.qora .kurs-karta.on{background:#2E2A17;border-color:#FFC20E}
+body.ari .almash button.on{background:#FFC20E;color:var(--ari-qora)}
+body.ari .tugma.oq{color:#C27C00}
+body.ari.qora .tugma.oq{color:#FFC20E}
+body.ari .havola-kichik{color:#C27C00}
+body.ari.qora .havola-kichik{color:#FFC20E}
 body.rang-zumrad{--yashil:#20B486;--yashil-q:#178F6A}
 body.rang-zumrad .tugma,body.rang-kok .tugma,body.rang-binafsha .tugma,body.rang-olov .tugma{color:#fff}
 body.rang-zumrad .tugma.oq,body.rang-kok .tugma.oq,body.rang-binafsha .tugma.oq,body.rang-olov .tugma.oq{color:var(--yashil)}
 body.rang-zumrad .tugma:disabled,body.rang-kok .tugma:disabled,body.rang-binafsha .tugma:disabled,body.rang-olov .tugma:disabled{color:#AFAFAF}
+
+/* Arı mavzusi: fonda yengil asal katakchalari */
+body.ari{background-color:#FFFDF6;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2238.11%22%20height%3D%2266%22%20viewBox%3D%220%200%2038.11%2066%22%3E%3Cpath%20d%3D%22M19.1%200.0%20L38.1%2011.0%20L38.1%2033.0%20L19.1%2044.0%20L-0.0%2033.0%20L0.0%2011.0Z%20M0.0%2033.0%20L19.1%2044.0%20L19.1%2066.0%20L0.0%2077.0%20L-19.1%2066.0%20L-19.1%2044.0Z%20M38.1%2033.0%20L57.2%2044.0%20L57.2%2066.0%20L38.1%2077.0%20L19.1%2066.0%20L19.1%2044.0Z%20M19.1%20-66.0%20L38.1%20-55.0%20L38.1%20-33.0%20L19.1%20-22.0%20L-0.0%20-33.0%20L0.0%20-55.0Z%20M0.0%20-33.0%20L19.1%20-22.0%20L19.1%20-0.0%20L0.0%2011.0%20L-19.1%20-0.0%20L-19.1%20-22.0Z%20M38.1%20-33.0%20L57.2%20-22.0%20L57.2%20-0.0%20L38.1%2011.0%20L19.1%20-0.0%20L19.1%20-22.0Z%20M19.1%2066.0%20L38.1%2077.0%20L38.1%2099.0%20L19.1%20110.0%20L-0.0%2099.0%20L0.0%2077.0Z%22%20fill%3D%22none%22%20stroke%3D%22%23F6E7B5%22%20stroke-width%3D%221.6%22/%3E%3C/svg%3E");background-size:45.7px 79px}
+body.ari.qora{background-color:#131F24;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2238.11%22%20height%3D%2266%22%20viewBox%3D%220%200%2038.11%2066%22%3E%3Cpath%20d%3D%22M19.1%200.0%20L38.1%2011.0%20L38.1%2033.0%20L19.1%2044.0%20L-0.0%2033.0%20L0.0%2011.0Z%20M0.0%2033.0%20L19.1%2044.0%20L19.1%2066.0%20L0.0%2077.0%20L-19.1%2066.0%20L-19.1%2044.0Z%20M38.1%2033.0%20L57.2%2044.0%20L57.2%2066.0%20L38.1%2077.0%20L19.1%2066.0%20L19.1%2044.0Z%20M19.1%20-66.0%20L38.1%20-55.0%20L38.1%20-33.0%20L19.1%20-22.0%20L-0.0%20-33.0%20L0.0%20-55.0Z%20M0.0%20-33.0%20L19.1%20-22.0%20L19.1%20-0.0%20L0.0%2011.0%20L-19.1%20-0.0%20L-19.1%20-22.0Z%20M38.1%20-33.0%20L57.2%20-22.0%20L57.2%20-0.0%20L38.1%2011.0%20L19.1%20-0.0%20L19.1%20-22.0Z%20M19.1%2066.0%20L38.1%2077.0%20L38.1%2099.0%20L19.1%20110.0%20L-0.0%2099.0%20L0.0%2077.0Z%22%20fill%3D%22none%22%20stroke%3D%22%231E2D33%22%20stroke-width%3D%221.6%22/%3E%3C/svg%3E")}
+body.ari.qora .hq .boshlash-yorliq{background:#FFC20E;color:#1E1E1E;border-color:#FFC20E}body.ari.qora .hq .boshlash-yorliq:after{border-top-color:#FFC20E}

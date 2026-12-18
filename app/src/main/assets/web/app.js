@@ -663,7 +663,7 @@
   function mavzuQoy() {
     var b = document.body;
     b.classList.toggle("qora", !!S.qora);
-    Object.keys(RANGLAR).forEach(function (r) { b.classList.toggle("rang-" + r, S.rang === r && r !== "yashil"); });
+    Object.keys(RANGLAR).forEach(function (r) { b.classList.toggle("rang-" + r, S.rang === r && r !== "yashil"); }); b.classList.toggle("ari", ariMavzu());
     document.documentElement.classList.toggle("qora", !!S.qora);
     try { if (window.Android && Android.ranglar) Android.ranglar(S.qora ? "#131F24" : "#FFFFFF", !!S.qora); } catch (e) {}
   }
@@ -895,10 +895,12 @@
   // Duolingo kabi: har boʻlim oxirida mavzuga mos suhbat (hikoya) tuguni
   var BOLIM_SUHBAT = { "1": ["s1"], "2": ["s2", "s5"], "3": ["s4"], "4": ["s8"], "5": ["s15"], "6": ["s7", "s6"],
     "7": ["s10", "s11"], "8": ["s3"], "9": ["s9"], "10": ["s12", "s13", "s14"] };
-  var SUHBAT_BOLIM = [["A2", "Suhbatlar", "#F5A300"], ["A2+", "Suhbatlar", "#E89200"], ["B1", "Safar va ish", "#FFC20E"],
-    ["B1+", "Hayot va jamiyat", "#F5A300"], ["B2", "Munozara", "#E89200"], ["B2+", "Erkin fikr", "#FFC20E"]];
+  var SUHBAT_BOLIM = [["A2", "Suhbatlar", "#E58A00"], ["A2+", "Suhbatlar", "#D9480F"], ["B1", "Safar va ish", "#1C7ED6"],
+    ["B1+", "Hayot va jamiyat", "#0B7285"], ["B2", "Munozara", "#7048E8"], ["B2+", "Erkin fikr", "#AE3EC9"]];
   function mavzuIdx(id) { for (var k = 0; k < SH.mavzular.length; k++) if (SH.mavzular[k].id === id) return k; return -1; }
   function suhbatBitdi(id) { return (S.suhbatMashq || {})[id] >= 60 || !!(S.suhbatOtildi || {})[id]; }
+  var ASAL = ["#FFC20E", "#F5A300", "#E89200"];
+  function ariMavzu() { return !S.rang || S.rang === "yashil"; }
   function yolQur() {
     var bolimlar = [], k = 0;
     var ishlatilgan = {}; for (var b in BOLIM_SUHBAT) BOLIM_SUHBAT[b].forEach(function (id) { ishlatilgan[id] = 1; });
@@ -925,6 +927,8 @@
       if (q.length) bolimlar.push({ nom: sb[1], cefr: sb[0], rang: sb[2], raqam: t("Suhbatlar"), qadam: q, kalit: sb[0] });
     });
     var tekis = [];
+    // Arı mavzusi (standart sariq): boʻlimlar asal ranglarida; boshqa mavzuda — oʻz rang-barang ranglari
+    if (ariMavzu()) bolimlar.forEach(function (bo, bi) { bo.rang = ASAL[bi % ASAL.length]; });
     bolimlar.forEach(function (bo, bi) { bo.qadam.forEach(function (q) { q.b = bi; q.n = tekis.length; tekis.push(q); }); });
     // maxsus tugun keyingi dars tugagan boʻlsa (eski foydalanuvchilar) — oʻtilgan hisoblanadi
     var keyingiD = null;
