@@ -1627,9 +1627,9 @@
           var t0 = actx.currentTime, src = actx.createBufferSource(); src.buffer = buf;
           var hp = actx.createBiquadFilter(); hp.type = "highpass"; hp.frequency.value = 380;
           var lp = actx.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = 3300;
-          var pk = actx.createBiquadFilter(); pk.type = "peaking"; pk.frequency.value = 1700; pk.Q.value = 0.9; pk.gain.value = 5;
+          var pk = actx.createBiquadFilter(); pk.type = "peaking"; pk.frequency.value = 1700; pk.Q.value = 0.9; pk.gain.value = 3;
           var ws = actx.createWaveShaper(), egri = new Float32Array(256);
-          for (var k = 0; k < 256; k++) { var v = k / 128 - 1; egri[k] = Math.tanh(2.2 * v) / Math.tanh(2.2); }
+          for (var k = 0; k < 256; k++) { var v = k / 128 - 1; egri[k] = Math.tanh(0.9 * v) / Math.tanh(0.9); } // juda yengil (pürüz deyarli yoʻq)
           ws.curve = egri;
           var g = actx.createGain(); g.gain.value = 0.9;
           src.connect(hp); hp.connect(pk); pk.connect(lp); lp.connect(ws); ws.connect(g); g.connect(actx.destination);
