@@ -2033,26 +2033,36 @@
     function tozala() { fg.clearRect(0, 0, O, O); chizildi = false; $("#tekshir").disabled = true; qayta(); }
     $("#czt").onclick = tozala;
     window.__tbChizTest = function (yaxshi) { // testlar uchun
-      if (yaxshi) { harfniChiz(fg, "#1CB0F6", 8); } else { fg.fillStyle = "#1CB0F6"; fg.fillRect(10, 10, 60, 240); }
+      if (yaxshi && yaxshi.nuqtalar) { fg.strokeStyle = "#1CB0F6"; fg.lineWidth = 20; fg.lineCap = fg.lineJoin = "round"; fg.beginPath(); yaxshi.nuqtalar.forEach(function (q, k) { if (k) fg.lineTo(q[0], q[1]); else fg.moveTo(q[0], q[1]); }); fg.stroke(); }
+      else if (yaxshi && yaxshi.siljish != null) { fg.save(); fg.translate(yaxshi.siljish, yaxshi.siljish); if (yaxshi.kesish) { fg.beginPath(); fg.rect(0, O * yaxshi.kesish, O, O); fg.clip(); } fg.globalAlpha = 1; harfniChiz(fg, "#1CB0F6", 16); fg.restore(); }
+      else if (yaxshi === "yarim") { fg.save(); fg.beginPath(); fg.rect(0, O * 0.52, O, O); fg.clip(); harfniChiz(fg, "#1CB0F6", 20); fg.restore(); }
+      else if (yaxshi === "qalin") { harfniChiz(fg, "#1CB0F6", 44); }
+      else if (yaxshi) { harfniChiz(fg, "#1CB0F6", 14); } else { fg.fillStyle = "#1CB0F6"; fg.fillRect(10, 10, 60, 240); }
       chizildi = true; $("#tekshir").disabled = false; qayta();
     };
     function baho() {
+      // Harf shakli katakchalarga boʻlinadi: har bir qismi (masalan ص ning tepasidagi halqasi) alohida chizilgan boʻlishi kerak
       var nm = document.createElement("canvas"); nm.width = nm.height = O; var ng = nm.getContext("2d"); harfniChiz(ng, "#000");
-      var zm = document.createElement("canvas"); zm.width = zm.height = O; var zg = zm.getContext("2d"); harfniChiz(zg, "#000", 34);
+      var zm = document.createElement("canvas"); zm.width = zm.height = O; var zg = zm.getContext("2d"); harfniChiz(zg, "#000", 24);
       var n = ng.getImageData(0, 0, O, O).data, z = zg.getImageData(0, 0, O, O).data, f = fg.getImageData(0, 0, O, O).data;
+      var K = 7, kat = O / K, kh = [], kq = [];
+      for (var c = 0; c < K * K; c++) { kh.push(0); kq.push(0); }
       var harf = 0, qop = 0, chz = 0, tashqi = 0;
       for (var i = 3; i < n.length; i += 4) {
-        var fb = f[i] > 40;
-        if (n[i] > 100) { harf++; if (fb) qop++; }
+        var fb = f[i] > 40, px = ((i - 3) / 4) % O, py = Math.floor((i - 3) / 4 / O), ki = Math.min(K - 1, Math.floor(py / kat)) * K + Math.min(K - 1, Math.floor(px / kat));
+        if (n[i] > 100) { harf++; kh[ki]++; if (fb) { qop++; kq[ki]++; } }
         if (fb) { chz++; if (z[i] < 60) tashqi++; }
       }
-      return { qoplash: harf ? qop / harf : 0, tashqi: chz ? tashqi / chz : 1 };
+      var katJami = 0, katQop = 0, chegara = harf / (K * K) * 0.35;
+      for (var c2 = 0; c2 < K * K; c2++) if (kh[c2] > Math.max(25, chegara)) { katJami++; if (kq[c2] / kh[c2] >= 0.4) katQop++; }
+      return { qoplash: harf ? qop / harf : 0, qismlar: katJami ? katQop / katJami : 0, tashqi: chz ? tashqi / chz : 1 };
     }
     function otish() { var b = $("#tekshir"); b.textContent = t("Davom etish"); b.disabled = false; b.onclick = function () { L.navbat.shift(); L.bajarildi++; keyingi(); }; }
     $("#czo").onclick = function () { L.navbat = L.navbat.filter(function (x) { return x.tur !== "chiz"; }); L.bajarildi++; keyingi(); };
     $("#tekshir").onclick = function () {
       if (!chizildi) return;
-      var b = baho(), ok = b.qoplash >= 0.5 && b.tashqi <= 0.4;
+      var b = baho(), ok = b.qoplash >= 0.65 && b.qismlar >= 0.85 && b.tashqi <= 0.3;
+      window.__tbChizBaho = b;
       urinish++;
       if (ok) {
         signal(true); L.tekshirildi = true; oyna(it.id);
@@ -2061,7 +2071,7 @@
       } else {
         signal(false);
         $("#czx").className = "chiz-xabar xato";
-        $("#czx").innerHTML = ik("lightbulb") + " " + t(b.qoplash < 0.5 ? "Harfning kulrang shaklini toʻliqroq bosib chizing." : "Chiziq harf shaklidan chiqib ketdi. Kulrang izdan yuring.");
+        $("#czx").innerHTML = ik("lightbulb") + " " + t(b.tashqi > 0.3 ? "Chiziq harf shaklidan chiqib ketdi. Kulrang izdan yuring." : b.qismlar < 0.85 ? "Harfning baʼzi qismlari chizilmadi. Kulrang shaklning hammasidan yuring." : "Harfning kulrang shaklini toʻliqroq bosib chizing.");
         if (urinish >= 2) otish(); else { setTimeout(tozala, 700); }
       }
     };
@@ -2398,6 +2408,7 @@
   };
 
   window.__tbJoriy = function () { return L && L.navbat[0]; };
+  window.__tbChizOch = function (id) { L = { i: -1, takror: true, navbat: [{ tur: "chiz", id: id }], jami: 1, bajarildi: 0, xato: 0, javob: null }; mashqChiz(); };
   window.__tbChalg = function (uz, maydon) { var id = null; D.items.forEach(function (x) { if (!id && x.uz === uz) id = x.id; }); if (!id) return null; return [ITEM[id][maydon]].concat(chalgituvchi(id, 3, [], maydon).map(function (x) { return ITEM[x][maydon] + " = " + ITEM[x].uz; })); };
   setInterval(function () { if (!L && S.yurak < MAX_YURAK) { var y = S.yurak; yurakTikla(); if (y !== S.yurak && S.kirgan && !modalRoot.innerHTML) chiz(); } }, 60000);
   chiz();
