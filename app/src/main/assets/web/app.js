@@ -721,8 +721,16 @@
       if (!S.til) S.til = "uz";
       html = '<div class="ekran kirish"><div class="logo-katta">' + LOGO_SVG +
         '<div class="nom">TilBil</div><p>' + t("Tillarni oʻyin orqali, internetsiz oʻrganing!") + '</p></div>' +
-        '<div class="til-tanlov">' + [["uz", "Oʻzbekcha"], ["en", "English"], ["ru", "Русский"]].map(function (x) {
-          return '<button class="til-chip' + (S.til === x[0] ? " on" : "") + '" data-til="' + x[0] + '">' + x[1] + '</button>'; }).join("") + '</div>' +
+        // Kurs tanlash: har bir karta oʻz tilida yozilgan — «qaysi tilda oʻrganaman → nimani oʻrganaman»
+        '<div class="kurs-tanlov">' + [
+          ["uz", "UZ", "Ona tilim", "Oʻzbekcha", "Oʻrganaman", "Arab tili", "Lotin yoki kirill alifbosi keyingi qadamda tanlanadi"],
+          ["en", "EN", "I speak", "English", "I'm learning", "Arabic", ""],
+          ["ru", "RU", "Мой язык", "Русский", "Изучаю", "Арабский", ""]].map(function (x) {
+          return '<button class="kurs-karta' + (S.til === x[0] ? " on" : "") + '" data-til="' + x[0] + '"><span class="kurs-kod">' + x[1] + '</span>' +
+            '<span class="kurs-matn"><span class="kurs-qator"><small>' + x[2] + '</small><b>' + x[3] + '</b></span>' +
+            '<span class="kurs-qator"><small>' + x[4] + '</small><b class="kurs-ar">' + x[5] + ' <span class="ar">ع</span></b></span>' +
+            (x[6] ? '<span class="kurs-izoh">' + x[6] + '</span>' : "") + '</span>' +
+            '<span class="kurs-belgi">' + ik("check") + '</span></button>'; }).join("") + '</div>' +
         '<button class="tugma" id="keyingi">' + t("Boshlash") + '</button></div>';
     } else if (q === 1) {
       html = '<div class="ekran"><div class="kirish"><div class="qadamlar"><i class="on"></i><i></i><i></i><i></i></div>' +
@@ -760,7 +768,7 @@
     }
     if (q === 6) return eslatmaEkran(function () { darajaQoy(S.boshDaraja); }, function () { kirishEkran(5); });
     app.innerHTML = html;
-    $$(".til-chip").forEach(function (b) { b.onclick = function () { tilQoy(b.getAttribute("data-til")); kirishEkran(0); }; });
+    $$(".til-chip,.kurs-karta").forEach(function (b) { b.onclick = function () { tilQoy(b.getAttribute("data-til")); kirishEkran(0); }; });
     $$(".tanlov[data-a]").forEach(function (b) {
       b.onclick = function () { S.alifbo = b.getAttribute("data-a"); saqla(); kirishEkran(3); };
     });

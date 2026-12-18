@@ -924,3 +924,26 @@ body.qora .qiyin-tav{background:#132F3F !important}
 body.qora .hj-harf{background:#1B3A4B}
 body.qora .hj-shakl div{background:#1F2A30}
 .pufak.raqam .ar{font-size:44px;line-height:1.1;font-weight:700}
+/* kirish: kurs tanlash kartalari (vertikal) */
+.kurs-tanlov{display:flex;flex-direction:column;gap:8px;width:100%;max-width:420px;margin:0 auto 14px;padding:0 16px;box-sizing:border-box}
+.kurs-karta{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:2px solid var(--kul);background:#fff;border-radius:16px;padding:10px 12px;font-family:inherit;color:#4B4B4B;box-shadow:0 3px 0 var(--kul)}
+.kurs-kod{width:40px;height:40px;border-radius:11px;background:#F1F1F1;font-weight:900;font-size:14px;display:flex;align-items:center;justify-content:center;flex:none;color:#777}
+.kurs-matn{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.kurs-yol{display:flex;align-items:center;gap:6px;font-size:16px;flex-wrap:wrap}
+.kurs-yol .ik{width:16px;height:16px;color:#AFAFAF;flex:none}
+.kurs-ar{color:#20B486}.kurs-ar .ar{font-size:16px}
+.kurs-matn small{font-size:12px;color:#8a8a8a;font-weight:600;line-height:1.3}
+.kurs-matn .kurs-izoh{font-size:11px;color:#1899D6}
+.kurs-belgi{width:24px;height:24px;border-radius:50%;border:2px solid var(--kul);display:flex;align-items:center;justify-content:center;flex:none;color:transparent}
+.kurs-belgi .ik{width:14px;height:14px}
+.kurs-karta.on{border-color:#1CB0F6;background:#DDF4FF;box-shadow:0 3px 0 #84D8FF}
+.kurs-karta.on .kurs-kod{background:#1CB0F6;color:#fff}
+.kurs-karta.on .kurs-belgi{background:#1CB0F6;border-color:#1CB0F6;color:#fff}
+body.qora .kurs-karta{background:#1F2A30;border-color:#37464F;color:#ddd;box-shadow:0 3px 0 #37464F}
+body.qora .kurs-karta.on{background:#12313F;border-color:#1CB0F6}
+body.qora .kurs-kod{background:#2A373E;color:#9DB0BA}
+.kurs-qator{display:flex;align-items:baseline;gap:8px}
+.kurs-qator small{width:78px;flex:none;font-size:11.5px;color:#9a9a9a;font-weight:700}
+.kurs-qator b{font-size:16px}
+.kurs-izoh{font-size:11px;color:#1899D6;font-weight:700;line-height:1.3;margin-top:2px}
+.kurs-qator b{white-space:nowrap}.kurs-qator small{width:72px}
