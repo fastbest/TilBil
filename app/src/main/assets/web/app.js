@@ -2419,9 +2419,10 @@
   }
 
   // ---------- Logo ----------
-  var LOGO_SVG = '<svg class="belgi" viewBox="0 0 120 120"><rect x="4" y="4" width="112" height="112" rx="30" fill="#20B486"/>' +
-    '<path d="M28 38c0-7 5-12 12-12h40c7 0 12 5 12 12v30c0 7-5 12-12 12H56l-16 14v-14c-7 0-12-5-12-12z" fill="#fff"/>' +
-    '<text x="60" y="70" text-anchor="middle" font-size="44" font-weight="700" fill="#20B486" font-family="Noto Naskh Arabic,serif">ع</text></svg>';
+  var LOGO_SVG = '<svg class="belgi" viewBox="0 0 120 120"><defs><clipPath id="lg-k"><rect x="4" y="4" width="112" height="112" rx="30"/></clipPath></defs>' +
+    '<g clip-path="url(#lg-k)"><rect x="4" y="4" width="112" height="112" fill="#FFC20E"/>' +
+    '<g fill="#FFD54A" opacity=".6"><polygon points="20,8 33,15.5 33,30.5 20,38 7,30.5 7,15.5"/><polygon points="100,82 113,89.5 113,104.5 100,112 87,104.5 87,89.5"/><polygon points="14,92 27,99.5 27,114.5 14,122 1,114.5 1,99.5"/><polygon points="106,2 119,9.5 119,24.5 106,32 93,24.5 93,9.5"/></g></g>' +
+    '<image href="logo.png" x="22" y="23" width="76" height="74"/></svg>';
 
   // ---------- Android orqaga tugmasi ----------
   window.tbOrqaga = function () {
