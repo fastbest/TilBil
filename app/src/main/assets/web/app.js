@@ -191,7 +191,8 @@
   function bolimNomi(ui) {
     var u = D.units[ui];
     if (String(u.id).charAt(0) === "h") return t("Alifbo");
-    var n = 0; for (var k = 0; k <= ui; k++) if (String(D.units[k].id).charAt(0) !== "h") n++;
+    if (String(u.id).charAt(0) === "r") return t("Boshlangʻich");
+    var n = 0; for (var k = 0; k <= ui; k++) if (!/^[hr]/.test(String(D.units[k].id))) n++;
     return tart(n, "boʻlim");
   }
   function cefrBelgi(c) { return c ? '<span class="cefr" data-c="' + c + '">' + c + '</span>' : ""; }
@@ -582,6 +583,14 @@
   function qollanmaOyna(kalit) {
     var q = QL[kalit]; if (!q) return;
     var html = '<div class="parda"><div class="varaq qollanma"><div class="ql-bosh"><span class="ql-ikon">' + ik("book-open-text") + '</span><div><small>' + t("Qoʻllanma") + '</small><h3>' + esc(t(q.sarlavha)) + '</h3></div></div>';
+    if (q.harflar) {
+      html += '<div class="hj-sarlavha">' + ik("table") + ' ' + t("Harflar jadvali") + '</div><div class="hj-royxat">' + q.harflar.map(function (h) {
+        return '<div class="hj-karta"><div class="hj-ust"><div class="hj-harf ar">' + h.ar + '</div><div class="hj-matn"><b>' + esc(t(h.nom)) + '</b><small>' + esc(t(h.tovush)) + '</small></div>' +
+          '<button class="ql-karnay" data-id="' + h.id + '">' + ik("volume-2") + '</button></div><div class="hj-shakl">' +
+          h.shakl.map(function (f, k) { return '<div><span class="ar">' + f + '</span><small>' + t(SHAKL_NOM[k]) + '</small></div>'; }).join("") + '</div>' +
+          (h.misol ? '<button class="hj-misol" data-id="' + h.misol.id + '">' + ik("volume-1") + '<span class="ar">' + h.misol.ar + '</span><small>' + esc(t(h.misol.uz)) + '</small></button>' : "") + '</div>';
+      }).join("") + '</div><div class="hj-sarlavha">' + ik("lightbulb") + ' ' + t("Qoidalar") + '</div>';
+    }
     q.qoidalar.forEach(function (r, i) {
       html += '<div class="ql-qoida"><b><i>' + (i + 1) + '</i>' + esc(t(r.nom)) + '</b><p>' + esc(t(r.izoh)) + '</p>' +
         r.misollar.map(function (m) {
@@ -592,7 +601,7 @@
     html += '<button class="tugma" id="ql-yop">' + t("Tushunarli") + '</button></div></div>';
     var p = el(html); modalRoot.innerHTML = ""; modalRoot.appendChild(p);
     p.onclick = function (e) { if (e.target === p) yopModal(); };
-    $$(".ql-karnay", p).forEach(function (b) { b.onclick = function () { oyna(b.getAttribute("data-id")); }; });
+    $$(".ql-karnay,.hj-misol", p).forEach(function (b) { b.onclick = function () { oyna(b.getAttribute("data-id")); }; });
     $("#ql-yop", p).onclick = function () { yopModal(); };
     var eski = orqaga; orqaga = function () { yopModal(); orqaga = eski; return true; };
   }
@@ -1001,6 +1010,13 @@
     for (var n = 0; n < chek; n++) if (Y.tekis[n].tur === "s") S.suhbatOtildi[SH.mavzular[Y.tekis[n].m].id] = true;
   }
   function yolKochir() {
+    // alifbo kengaytirilishi va «Raqamlar» qoʻshilishidan oldingi foydalanuvchilar: alifbodan keyingi darsni oʻtgan boʻlsa — yangi darslar ham oʻtilgan
+    if (!S.alifboV2) {
+      S.alifboV2 = 1;
+      var keyin = Object.keys(S.tugagan).some(function (k) { return !/^(h|r)\d/.test(k); });
+      if (keyin) DARSLAR.forEach(function (x) { var id = String(D.units[x.u].id); if (/^(h|r)\d/.test(id)) S.tugagan[x.kalit] = true; });
+      saqla();
+    }
     // suhbat tugunlari qoʻshilishidan oldingi foydalanuvchilar: oʻtgan darslaridan oldingi suhbatlar ochiq hisoblanadi
     if (S.yolV === 1) return;
     S.yolV = 1;
@@ -1681,6 +1697,9 @@
     var a = ITEM[id], b = ITEM[x], ball = 0;
     var ua = String(a.uz || "").toLowerCase(), ub = String(b.uz || "").toLowerCase();
     // 1) erkak/ayol jufti: maʼno bir xil, faqat jins farq qiladi (هُوَ / هِيَ, أَنْتَ / أَنْتِ, طَالِب / طَالِبَة)
+    var sonA = ua.match(/\d+/), sonB = ub.match(/\d+/);
+    if (sonA && sonB && sonA[0] === sonB[0]) return -100; // ٣ va «uch (3)» — ikkalasi ham toʻgʻri boʻlib qoladi
+    if (/^\d+$/.test(ua) && /^\d+$/.test(ub)) ball += 14;
     var na = ua.replace(JINS_RE, " ").trim(), nb = ub.replace(JINS_RE, " ").trim();
     if (na && na === nb && ua !== ub) ball += 30;
     else {
@@ -1696,7 +1715,7 @@
     for (var g = 0; g < SOZ_GURUH.length; g++) if (SOZ_GURUH[g].test(ua) && SOZ_GURUH[g].test(ub)) { ball += 12; break; }
     // 3) harflar: shakli oʻxshash harflar
     if (x.slice(0, 2) === "h_") {
-      if (sa === sb) return -100; // بَ / بِ — harfning oʻzi, chalgʻituvchi emas
+      if (sa === sb && (yakkaHarf(id) || yakkaHarf(x))) return -100; // ب va بَ — harfning oʻzi, chalgʻituvchi emas
       if ((sa.length === 1) !== (sb.length === 1)) ball -= 10;
       var ha = sa.charAt(0), hb = sb.charAt(0);
       HARF_GURUH.forEach(function (gr) { if (gr.indexOf(ha) >= 0 && gr.indexOf(hb) >= 0) ball += 20; });
@@ -1880,8 +1899,8 @@
       return;
     }
     if (m.tur === "ar2uz") {
-      joy.innerHTML = '<div class="savol">' + t(it.id.slice(0, 2) === "h_" && it.ar.length < 3 ? "Bu qaysi harf?" : "Bu nima degani?") + '</div><div class="savol-qator"><button class="karnay" id="k">' + ik("volume-2") + '</button>' +
-        '<div class="pufak"><span class="ar">' + it.ar + '</span></div></div><div class="variantlar">' +
+      joy.innerHTML = '<div class="savol">' + t(yakkaHarf(it.id) ? "Bu qaysi harf?" : it.id.slice(0, 2) === "h_" && it.tekshirma ? "Bu qanday oʻqiladi?" : /^[٠-٩]+$/.test(it.ar) ? "Bu qaysi raqam?" : "Bu nima degani?") + '</div><div class="savol-qator"><button class="karnay" id="k">' + ik("volume-2") + '</button>' +
+        '<div class="pufak' + (/^[٠-٩]+$/.test(it.ar) ? " raqam" : "") + '"><span class="ar">' + it.ar + '</span></div></div><div class="variantlar">' +
         m.var.map(function (id) { return '<button class="variant" data-id="' + id + '">' + esc(t(ITEM[id].uz)) + '</button>'; }).join("") + '</div>';
       $("#k").onclick = function () { oyna(it.id); }; sekinQosh(it.id);
       oyna(it.id);
@@ -1954,7 +1973,7 @@
     return String(s || "").replace(/[\u064B-\u065F\u0670\u0640]/g, "").replace(/[أإآٱ]/g, "ا").replace(/ة/g, "ه").replace(/[ىئ]/g, "ي").replace(/ؤ/g, "و")
       .replace(/[؟،.!?,:؛«»"]/g, " ").replace(/\s+/g, " ").trim();
   }
-  function yozsaBoladi(it) { var n = arNormYoz(it.ar); return n.length >= 2 && n.length <= 14 && n.split(" ").length <= 2; }
+  function yozsaBoladi(it) { if (/[٠-٩]/.test(it.ar)) return false; var n = arNormYoz(it.ar); return n.length >= 2 && n.length <= 14 && n.split(" ").length <= 2; }
   var KLAVIATURA = [["ض", "ص", "ث", "ق", "ف", "غ", "ع", "ه", "خ", "ح", "ج"], ["ش", "س", "ي", "ب", "ل", "ا", "ت", "ن", "م", "ك", "ط"], ["ذ", "ء", "ر", "ى", "ة", "و", "ز", "ظ", "د", "أ", "إ"]];
   function yozishChiz(m, joy, it) {
     var eshit = S.ovoz;

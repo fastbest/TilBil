@@ -903,3 +903,24 @@ body.qora .vz-sahifa .vazifa{border-bottom-color:#37464F}
 .qiyin-tugmalar .tugma{flex:1;padding:9px 6px;font-size:13px;margin:0}
 body.qora .qiyin-tav{background:#132F3F !important}
 .sakra-tav .qiyin-tugmalar{flex-direction:row}
+/* qoʻllanma: harflar jadvali */
+.hj-sarlavha{display:flex;align-items:center;gap:6px;font-weight:900;font-size:13px;letter-spacing:.4px;text-transform:uppercase;color:var(--kok);margin:6px 0 8px}
+.hj-sarlavha .ik{width:16px;height:16px}
+.hj-royxat{display:flex;flex-direction:column;gap:8px;margin-bottom:12px}
+.hj-karta{border:2px solid var(--kul);border-radius:14px;padding:8px 10px}
+.hj-ust{display:flex;align-items:center;gap:10px}
+.hj-harf{width:46px;height:46px;border-radius:12px;background:#E3F4FF;color:var(--kok);font-size:30px;display:flex;align-items:center;justify-content:center;flex:none;line-height:1}
+.hj-matn{flex:1;min-width:0}
+.hj-matn b{display:block;font-size:14px}
+.hj-matn small{display:block;font-size:12px;color:var(--xira);line-height:1.35}
+.hj-shakl{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:8px;direction:rtl}
+.hj-shakl div{background:var(--fon2,#F7F7F7);border-radius:9px;padding:3px 2px;text-align:center;direction:ltr}
+.hj-shakl .ar{display:block;font-size:24px;line-height:1.5}
+.hj-shakl small{display:block;font-size:9.5px;color:var(--xira);font-weight:700;line-height:1.1}
+.hj-misol{display:flex;align-items:center;gap:8px;width:100%;margin-top:6px;border:0;border-top:1px dashed var(--kul);background:none;padding:6px 2px 0;font-family:inherit;color:var(--matn);text-align:left}
+.hj-misol .ik{width:16px;height:16px;color:var(--kok);flex:none}
+.hj-misol .ar{font-size:20px}
+.hj-misol small{color:var(--xira);font-size:12px}
+body.qora .hj-harf{background:#1B3A4B}
+body.qora .hj-shakl div{background:#1F2A30}
+.pufak.raqam .ar{font-size:44px;line-height:1.1;font-weight:700}

@@ -1,0 +1,195 @@
+ta|ta|та
+s̱a|tha|с̱а
+ja|ja|джа
+ḥa|ḥa|х̣а
+xa|kha|ха
+ti|ti|ти
+s̱u|thu|с̱у
+ji|ji|джи
+ḥu|ḥu|х̣у
+xi|khi|хи
+da|da|да
+ẕa|dha|з̱а
+ra|ra|ра
+za|za|за
+sa|sa|са
+sha|sha|ша
+ṣa|ṣa|с̣а
+du|du|ду
+ẕi|dhi|з̱и
+ru|ru|ру
+zi|zi|зи
+su|su|су
+shi|shi|ши
+ṣu|ṣu|с̣у
+ḍa|ḍa|д̣а
+ṭa|ṭa|т̣а
+ẓa|ẓa|з̣а
+ʼa|ʼa|ʼа
+gʻa|gha|гъа
+fa|fa|фа
+qa|qa|к̣а
+ḍi|ḍi|д̣и
+ṭu|ṭu|т̣у
+ẓu|ẓu|з̣у
+ʼi|ʼi|ʼи
+gʻu|ghu|гъу
+fi|fi|фи
+qu|qu|к̣у
+la|la|ла
+na|na|на
+va|wa|ва
+ya|ya|я
+li|li|ли
+nu|nu|ну
+hu|hu|һу
+izladi|searched|искал
+mustahkam turdi|stood firm|устоял
+oʻqidi (dars qildi)|studied|учился (занимался)
+chiqdi|went out|вышел
+ichdi|drank|выпил
+sabr qildi|was patient|потерпел
+qoʻriqladi|guarded|охранял
+ochdi|opened|открыл
+pishirdi|cooked|приготовил
+bildi, tanidi|knew, recognised|узнал
+ekdi (daraxt)|planted (a tree)|посадил (дерево)
+yiqildi|fell|упал
+yozdi|wrote|написал
+ketdi|went|ушёл
+oʻtirdi|sat down|сел
+oʻgʻil bola|boy|мальчик
+qoʻl|hand|рука
+baa (choʻziq)|baa (long)|баа (долгое)
+bii (choʻziq)|bii (long)|бии (долгое)
+buu (choʻziq)|buu (long)|буу (долгое)
+naa (choʻziq)|naa (long)|наа (долгое)
+nii (choʻziq)|nii (long)|нии (долгое)
+nuu (choʻziq)|nuu (long)|нуу (долгое)
+bun (tanvin)|bun (tanwin)|бун (танвин)
+bin (tanvin)|bin (tanwin)|бин (танвин)
+ban (tanvin)|ban (tanwin)|бан (танвин)
+eshik (aniq: «al-»)|the door («al-»)|дверь (с «аль-»)
+oy (osmondagi)|the moon|луна
+quyosh (aniq: «al-»)|the sun («al-»)|солнце (с «аль-»)
+nur|light|свет
+nol (0)|zero (0)|ноль (0)
+oʻn bir (11)|eleven (11)|одиннадцать (11)
+oʻn ikki (12)|twelve (12)|двенадцать (12)
+oʻn uch (13)|thirteen (13)|тринадцать (13)
+oʻn toʻrt (14)|fourteen (14)|четырнадцать (14)
+oʻn besh (15)|fifteen (15)|пятнадцать (15)
+oʻn olti (16)|sixteen (16)|шестнадцать (16)
+oʻn yetti (17)|seventeen (17)|семнадцать (17)
+oʻn sakkiz (18)|eighteen (18)|восемнадцать (18)
+oʻn toʻqqiz (19)|nineteen (19)|девятнадцать (19)
+ellik (50)|fifty (50)|пятьдесят (50)
+oltmish (60)|sixty (60)|шестьдесят (60)
+yetmish (70)|seventy (70)|семьдесят (70)
+sakson (80)|eighty (80)|восемьдесят (80)
+toʻqson (90)|ninety (90)|девяносто (90)
+yuz (100)|hundred (100)|сто (100)
+ming (1000)|thousand (1000)|тысяча (1000)
+yigirma (20)|twenty (20)|двадцать (20)
+oʻttiz (30)|thirty (30)|тридцать (30)
+qirq (40)|forty (40)|сорок (40)
+Raqamlar|Numbers|Цифры и числа
+Boshlangʻich|Beginner|Начальный
+Harflar jadvali|Letter chart|Таблица букв
+Qoidalar|Rules|Правила
+Bu qanday oʻqiladi?|How is this read?|Как это читается?
+Bu qaysi raqam?|Which number is this?|Какая это цифра?
+Soʻz oxiridagi ikki zamma (ـٌ) — tanvin, «-un» deb oʻqiladi.|The double damma at the end of a word (ـٌ) is tanwin, read «-un».|Двойная дамма в конце слова (ـٌ) — танвин, читается «-ун».
+Harakatli harfdan keyingi ا unlini choʻzadi: تَا — «taa».|An ا after a voweled letter lengthens the vowel: تَا — «taa».|ا после буквы с огласовкой удлиняет гласную: تَا — «таа».
+Uchala harf ham fatha bilan: ba-ḥa-s̱a.|All three letters have fatha: ba-ḥa-tha.|У всех трёх букв фатха: ба-х̣а-с̱а.
+Oʻrtadagi harf kasra bilan: sha-ri-ba.|The middle letter has kasra: sha-ri-ba.|У средней буквы касра: ша-ри-ба.
+Fathadan keyin ا — «a» choʻziladi: baa.|ا after fatha — the «a» is long: baa.|ا после фатхи — «а» удлиняется: баа.
+Kasradan keyin ي — «i» choʻziladi: bii.|ي after kasra — the «i» is long: bii.|ي после касры — «и» удлиняется: бии.
+Zammadan keyin و — «u» choʻziladi: buu.|و after damma — the «u» is long: buu.|و после даммы — «у» удлиняется: буу.
+Ikki zamma — «-un».|Double damma — «-un».|Двойная дамма — «-ун».
+Ikki kasra — «-in».|Double kasra — «-in».|Двойная касра — «-ин».
+Ikki fatha — «-an». Odatda ortidan ا yoziladi, lekin u oʻqilmaydi.|Double fatha — «-an». An ا is usually written after it, but it isn't pronounced.|Двойная фатха — «-ан». После неё обычно пишется ا, но она не читается.
+ال — «al-» aniqlik qoʻshimchasi. ب — oy harfi, ل oʻqiladi: al-baab.|ال «al-» is the definite article. ب is a moon letter, so ل is pronounced: al-baab.|ال «аль-» — определённый артикль. ب — лунная буква, ل читается: аль-бааб.
+ق — oy harfi: ل aniq eshitiladi.|ق is a moon letter: the ل is clearly heard.|ق — лунная буква: ل отчётливо слышна.
+ش — quyosh harfi: ل oʻqilmaydi, ش ikki marta aytiladi.|ش is a sun letter: ل is silent and ش is doubled.|ش — солнечная буква: ل не читается, ش удваивается.
+ن — quyosh harfi: «an-nuur».|ن is a sun letter: «an-nuur».|ن — солнечная буква: «ан-нуур».
+Soʻz oxiridagi ة — ta marbuta. Toʻxtaganda «h» kabi, ulanganda «t» deb oʻqiladi.|ة at the end of a word is ta marbuta. When you pause it sounds like «h»; when you continue it's read «t».|ة в конце слова — та марбута. При паузе звучит как «х», в связной речи читается «т».
+Arabcha nol — kichik nuqta: ٠|Arabic zero is a small dot: ٠|Арабский ноль — маленькая точка: ٠
+Raqamlar ham chapdan oʻngga oʻqiladi: ١٢ = 12.|Numbers are read left to right: ١٢ = 12.|Числа читаются слева направо: ١٢ = 12.
+٢ (2) va ٣ (3) ni adashtirmang: ٣ da tepasida ikki tishcha bor.|Don't mix up ٢ (2) and ٣ (3): ٣ has two little teeth on top.|Не путай ٢ (2) и ٣ (3): у ٣ сверху два зубчика.
+٤ (4) va ٦ (6) oʻxshash — ٤ ning tepasida ikki burilish bor.|٤ (4) and ٦ (6) look alike — ٤ has two curves on top.|٤ (4) и ٦ (6) похожи — у ٤ сверху два изгиба.
+٥ — beshi kichik doirachaga oʻxshaydi. Uni ٠ (nol) bilan adashtirmang.|٥ (five) looks like a little circle. Don't confuse it with ٠ (zero).|٥ (пять) похожа на кружок. Не путай её с ٠ (ноль).
+٦ — ٧ ning teskarisi emas: tepasi chapga egilgan.|٦ isn't an upside-down ٧: its top bends to the left.|٦ — не перевёрнутая ٧: её верх загнут влево.
+٧ — V harfiga oʻxshaydi.|٧ looks like the letter V.|٧ похожа на букву V.
+٨ — ٧ ning teskarisi (ochiq tomoni pastda).|٨ is ٧ upside down (open side at the bottom).|٨ — перевёрнутая ٧ (открыта снизу).
+Ikki xonali sonlar ham chapdan oʻngga: ١٠ = 10.|Two-digit numbers also go left to right: ١٠ = 10.|Двузначные числа тоже слева направо: ١٠ = 10.
+11–19: birlik + عَشَرَ (oʻn).|11–19: unit + عَشَرَ (ten).|11–19: единица + عَشَرَ (десять).
+مِائَة — yozilgan ا oʻqilmaydi: «miʼa».|مِائَة — the written ا is silent: «miʼa».|مِائَة — написанная ا не читается: «миʼа».
+Oʻnliklar -uuna bilan tugaydi: ʼishruuna (20), s̱alaas̱uuna (30).|Tens end in -uuna: ʼishruuna (20), thalaathuuna (30).|Десятки оканчиваются на -уна: ʼишруна (20), с̱аляс̱уна (30).
+Harf 4 xil koʻrinishda yoziladi|Each letter has 4 forms|У буквы 4 формы
+Arab harflari soʻzda qoʻshni harflarga ulanib yoziladi. Shuning uchun bitta harfning 4 ta shakli bor: alohida, soʻz boshida, oʻrtasida va oxirida. Pastdagi jadvalda har bir harfning shakllari bor.|In a word, Arabic letters join their neighbours, so each letter has 4 forms: isolated, at the start, in the middle and at the end of a word. The chart below shows the forms of every letter.|В слове арабские буквы соединяются с соседними, поэтому у каждой буквы 4 формы: отдельная, в начале, в середине и в конце слова. В таблице показаны формы каждой буквы.
+Bā: alohida · boshida · oʻrtasida · oxirida|Bā: isolated · start · middle · end|Ба: отдельно · в начале · в середине · в конце
+Boʻgʻin: harf + harakat|Syllable: letter + vowel mark|Слог: буква + огласовка
+Harfga harakat qoʻyilsa, boʻgʻin hosil boʻladi. Fatha (ـَ) — «a», kasra (ـِ) — «i», zamma (ـُ) — «u». Avval boʻgʻinlarni, keyin ulardan soʻzlarni oʻqiymiz.|A letter with a vowel mark makes a syllable. Fatha (ـَ) is «a», kasra (ـِ) is «i», damma (ـُ) is «u». First we read syllables, then words made of them.|Буква с огласовкой даёт слог. Фатха (ـَ) — «а», касра (ـِ) — «и», дамма (ـُ) — «у». Сначала читаем слоги, потом слова из них.
+ba-ḥa-s̱a — izladi|ba-ḥa-tha — searched|ба-х̣а-с̱а — искал
+Choʻziq «aa» uchun ishlatiladi, hamza (ء) uchun tayanch boʻladi.|Used for the long «aa» and as a seat for hamza (ء).|Обозначает долгое «аа» и служит опорой для хамзы (ء).
+Oʻzbekcha «b».|Like English «b».|Как русское «б».
+Oʻzbekcha «t».|Like English «t».|Как русское «т».
+Inglizcha «think» dagi «th»: til uchi tishlar orasida.|Like «th» in «think»: tip of the tongue between the teeth.|Как «th» в английском «think»: кончик языка между зубами.
+Oʻzbekcha «j» (joʻja dagi kabi).|Like «j» in «jam».|Как «дж» в слове «джем».
+Boʻgʻizdan, nafasni siqib chiqariladigan kuchli «h». Oʻzbek tilida yoʻq.|A strong «h» pushed out from the throat. English doesn't have it.|Сильное «х» из горла, со сжатым дыханием. В русском его нет.
+Oʻzbekcha «x».|Like «ch» in Scottish «loch».|Как русское «х».
+Ulanmaydigan harfdan keyin|After a non-connecting letter|После несоединяемой буквы
+د ذ ر ز dan keyingi harf yangi soʻz boshlanayotgandek, «boshida» shaklida yoziladi. Masalan, دَرَسَ da ر dan keyin س alohida turibdi.|After د ذ ر ز the next letter takes its «start» form, as if a new word began. In دَرَسَ, for example, س stands apart after ر.|После د ذ ر ز следующая буква пишется в начальной форме, будто начинается новое слово. Например, в دَرَسَ буква س стоит отдельно после ر.
+da-ra-sa — oʻqidi|da-ra-sa — studied|да-ра-са — учился
+xa-ra-ja — chiqdi|kha-ra-ja — went out|ха-ра-джа — вышел
+Oʻzbekcha «d».|Like English «d».|Как русское «д».
+Inglizcha «this» dagi «th»: til tishlar orasida, ovoz bilan.|Like «th» in «this»: tongue between the teeth, voiced.|Как «th» в английском «this»: язык между зубами, звонко.
+Oʻzbekcha «r».|A rolled «r».|Как русское «р».
+Oʻzbekcha «z».|Like English «z».|Как русское «з».
+Oʻzbekcha «s».|Like English «s».|Как русское «с».
+Oʻzbekcha «sh».|Like English «sh».|Как русское «ш».
+Qalin «s»: til orqasi koʻtariladi, ogʻiz «toʻla».|A thick «s»: the back of the tongue rises, the mouth feels «full».|Твёрдое «с»: задняя часть языка поднята, рот «полный».
+Qalin harfdan keyingi unli|The vowel after a thick letter|Гласная после твёрдой буквы
+ص ض ط ظ ق dan keyin fatha «o» ga yaqinroq, qalin eshitiladi: طَ — «ṭa», lekin ogʻiz toʻla. ت va ط ni, س va ص ni juft qilib tinglab, farqini sezing.|After ص ض ط ظ ق the fatha sounds deeper, closer to «o»: طَ — «ṭa» with a full mouth. Listen to ت and ط, س and ص in pairs to hear the difference.|После ص ض ط ظ ق фатха звучит глубже, ближе к «о»: طَ — «т̣а» полным ртом. Послушай пары ت и ط, س и ص, чтобы услышать разницу.
+ta (ingichka)|ta (light)|та (мягкое)
+ṭa (qalin)|ṭa (thick)|т̣а (твёрдое)
+sa (ingichka)|sa (light)|са (мягкое)
+ṣa (qalin)|ṣa (thick)|с̣а (твёрдое)
+Qalin «ẕ» (til tishlar orasida, qalin).|A thick «dh» (tongue between the teeth, heavy).|Твёрдое «з̱» (язык между зубами, твёрдо).
+Boʻgʻizni siqib chiqariladigan tovush. Oʻzbek tilida yoʻq — koʻp tinglang.|A sound made by tightening the throat. English doesn't have it — listen to it a lot.|Звук со сжатием горла. В русском его нет — слушай побольше.
+Oʻzbekcha «gʻ».|Like a French «r», from the back of the throat.|Как картавое «р» из глубины горла.
+Oʻzbekcha «f».|Like English «f».|Как русское «ф».
+Til orqasi bilan chuqur «q». «g» yoki «k» emas.|A deep «q» from the back of the tongue. Not «g» or «k».|Глубокое «к» задней частью языка. Не «г» и не «к».
+Endi istalgan soʻzni oʻqiy olasiz|Now you can read any word|Теперь ты можешь прочитать любое слово
+28 ta harfning hammasini bildingiz! Harakatli soʻzni boʻgʻinlarga boʻlib oʻqing: كَتَبَ — ka-ta-ba.|You know all 28 letters! Read a voweled word syllable by syllable: كَتَبَ — ka-ta-ba.|Ты знаешь все 28 букв! Читай слово с огласовками по слогам: كَتَبَ — ка-та-ба.
+ka-ta-ba — yozdi|ka-ta-ba — wrote|ка-та-ба — написал
+ja-la-sa — oʻtirdi|ja-la-sa — sat down|джа-ля-са — сел
+Oʻzbekcha «k».|Like English «k».|Как русское «к».
+Oʻzbekcha «l».|Like English «l».|Как русское «л».
+Oʻzbekcha «m».|Like English «m».|Как русское «м».
+Oʻzbekcha «n».|Like English «n».|Как русское «н».
+Yengil «h», nafas bilan (ح dan yumshoq).|A light «h» with breath (softer than ح).|Лёгкое «х» с выдохом (мягче, чем ح).
+Undosh «v» (w) yoki choʻziq «uu».|Consonant «w» or long «uu».|Согласная «в» (w) или долгое «уу».
+Undosh «y» yoki choʻziq «ii».|Consonant «y» or long «ii».|Согласная «й» или долгое «ии».
+Choʻziq unlilar: ا و ي|Long vowels: ا و ي|Долгие гласные: ا و ي
+Fathadan keyin ا, kasradan keyin ي, zammadan keyin و kelsa, unli ikki baravar choʻziladi: بَا — baa, بِي — bii, بُو — buu.|When ا follows fatha, ي follows kasra or و follows damma, the vowel is twice as long: بَا — baa, بِي — bii, بُو — buu.|Если после фатхи стоит ا, после касры — ي, после даммы — و, гласная тянется вдвое дольше: بَا — баа, بِي — бии, بُو — буу.
+baa|baa|баа
+bii|bii|бии
+buu|buu|буу
+ال: quyosh va oy harflari|ال: sun and moon letters|ال: солнечные и лунные буквы
+ال dan keyin oy harflari kelsa ل oʻqiladi (al-baab). Quyosh harflari (ت ث د ذ ر ز س ش ص ض ط ظ ل ن) kelsa, ل oʻqilmaydi va keyingi harf ikki marta aytiladi (ash-shams).|Before moon letters the ل of ال is pronounced (al-baab). Before sun letters (ت ث د ذ ر ز س ش ص ض ط ظ ل ن) the ل is silent and the next letter is doubled (ash-shams).|Перед лунными буквами ل в ال читается (аль-бааб). Перед солнечными (ت ث د ذ ر ز س ش ص ض ط ظ ل ن) ل не читается, а следующая буква удваивается (аш-шамс).
+al-qamar — oy|al-qamar — the moon|аль-к̣амар — луна
+ash-shams — quyosh|ash-shams — the sun|аш-шамс — солнце
+ة — ta marbuta|ة — ta marbuta|ة — та марбута
+Soʻz oxiridagi ة (ikki nuqtali ه) koʻpincha ayol jinsini bildiradi. Toʻxtab oʻqilsa «h»/«a», davom etib oʻqilsa «t» eshitiladi: مَدْرَسَةٌ — madrasatun.|ة at the end of a word (ه with two dots) usually marks the feminine. When you pause it sounds like «h»/«a»; when you keep reading you hear «t»: مَدْرَسَةٌ — madrasatun.|ة в конце слова (ه с двумя точками) обычно обозначает женский род. При паузе звучит как «х»/«а», в связной речи — «т»: مَدْرَسَةٌ — мадрасатун.
+madrasatun — maktab|madrasatun — school|мадрасатун — школа
+Arabcha raqamlar va sonlar|Arabic digits and numbers|Арабские цифры и числа
+Raqamlar chapdan oʻngga|Numbers go left to right|Числа пишутся слева направо
+Arab yozuvi oʻngdan chapga yozilsa ham, raqamlar chapdan oʻngga yoziladi: ٢٠٢٦ = 2026. Arab davlatlarida bu raqamlar (٠١٢٣) ham, biz biladigan raqamlar (0123) ham ishlatiladi.|Although Arabic is written right to left, numbers are written left to right: ٢٠٢٦ = 2026. Arab countries use both these digits (٠١٢٣) and the familiar ones (0123).|Хотя арабский пишется справа налево, числа пишутся слева направо: ٢٠٢٦ = 2026. В арабских странах используют и эти цифры (٠١٢٣), и привычные (0123).
+Adashtiriladigan raqamlar|Digits that are easy to mix up|Цифры, которые легко перепутать
+٠ (nol) — nuqta, ٥ (besh) — doiracha. ٢ (2) da bitta, ٣ (3) da ikkita tishcha. ٧ (7) va ٨ (8) bir-birining teskarisi. ٤ (4) va ٦ (6) ga diqqat qiling.|٠ (zero) is a dot and ٥ (five) a little circle. ٢ (2) has one tooth and ٣ (3) has two. ٧ (7) and ٨ (8) are each other upside down. Watch out for ٤ (4) and ٦ (6).|٠ (ноль) — точка, ٥ (пять) — кружок. У ٢ (2) один зубчик, у ٣ (3) — два. ٧ (7) и ٨ (8) — перевёрнутые друг друга. Будь внимателен с ٤ (4) и ٦ (6).
+11 dan 19 gacha|From 11 to 19|От 11 до 19
+Birlik + عَشَرَ (oʻn): ثَلَاثَةَ عَشَرَ — oʻn uch. Faqat 11 (أَحَدَ عَشَرَ) va 12 (اثْنَا عَشَرَ) biroz boshqacha.|Unit + عَشَرَ (ten): ثَلَاثَةَ عَشَرَ — thirteen. Only 11 (أَحَدَ عَشَرَ) and 12 (اثْنَا عَشَرَ) are a little different.|Единица + عَشَرَ (десять): ثَلَاثَةَ عَشَرَ — тринадцать. Только 11 (أَحَدَ عَشَرَ) и 12 (اثْنَا عَشَرَ) немного отличаются.
+Oʻnliklar, yuz va ming|Tens, hundred and thousand|Десятки, сотня и тысяча
+Oʻnliklar -uuna bilan tugaydi: ثَلَاثُونَ (30), خَمْسُونَ (50). 20 — عِشْرُونَ. 100 — مِائَة, 1000 — أَلْف.|Tens end in -uuna: ثَلَاثُونَ (30), خَمْسُونَ (50). 20 is عِشْرُونَ, 100 is مِائَة, 1000 is أَلْف.|Десятки оканчиваются на -уна: ثَلَاثُونَ (30), خَمْسُونَ (50). 20 — عِشْرُونَ, 100 — مِائَة, 1000 — أَلْف.

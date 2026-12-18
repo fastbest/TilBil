@@ -70,6 +70,159 @@ window.TILBIL_QOLLANMA = {
       "id": "h_xa"
      }
     ]
+   },
+   {
+    "nom": "Harf 4 xil koʻrinishda yoziladi",
+    "izoh": "Arab harflari soʻzda qoʻshni harflarga ulanib yoziladi. Shuning uchun bitta harfning 4 ta shakli bor: alohida, soʻz boshida, oʻrtasida va oxirida. Pastdagi jadvalda har bir harfning shakllari bor.",
+    "misollar": [
+     {
+      "ar": "ب · بـ · ـبـ · ـب",
+      "uz": "Bā: alohida · boshida · oʻrtasida · oxirida",
+      "id": "h_ba"
+     }
+    ]
+   },
+   {
+    "nom": "Boʻgʻin: harf + harakat",
+    "izoh": "Harfga harakat qoʻyilsa, boʻgʻin hosil boʻladi. Fatha (ـَ) — «a», kasra (ـِ) — «i», zamma (ـُ) — «u». Avval boʻgʻinlarni, keyin ulardan soʻzlarni oʻqiymiz.",
+    "misollar": [
+     {
+      "ar": "بَ",
+      "uz": "ba",
+      "id": "h_ba_a"
+     },
+     {
+      "ar": "تِ",
+      "uz": "ti",
+      "id": "h_ta_i"
+     },
+     {
+      "ar": "بَحَثَ",
+      "uz": "ba-ḥa-s̱a — izladi",
+      "id": "h_w_bahatha"
+     }
+    ]
+   }
+  ],
+  "harflar": [
+   {
+    "id": "h_alif",
+    "ar": "ا",
+    "nom": "Alif (a)",
+    "tovush": "Choʻziq «aa» uchun ishlatiladi, hamza (ء) uchun tayanch boʻladi.",
+    "shakl": [
+     "ا",
+     "ا",
+     "ـا",
+     "ـا"
+    ],
+    "misol": {
+     "ar": "أَبٌ",
+     "uz": "ota",
+     "id": "h_w_ab"
+    }
+   },
+   {
+    "id": "h_ba",
+    "ar": "ب",
+    "nom": "Bā (b)",
+    "tovush": "Oʻzbekcha «b».",
+    "shakl": [
+     "ب",
+     "بـ",
+     "ـبـ",
+     "ـب"
+    ],
+    "misol": {
+     "ar": "بَحَثَ",
+     "uz": "izladi",
+     "id": "h_w_bahatha"
+    }
+   },
+   {
+    "id": "h_ta",
+    "ar": "ت",
+    "nom": "Tā (t)",
+    "tovush": "Oʻzbekcha «t».",
+    "shakl": [
+     "ت",
+     "تـ",
+     "ـتـ",
+     "ـت"
+    ],
+    "misol": {
+     "ar": "تَاجٌ",
+     "uz": "toj",
+     "id": "h_w_taj"
+    }
+   },
+   {
+    "id": "h_tha",
+    "ar": "ث",
+    "nom": "Sā (s̱)",
+    "tovush": "Inglizcha «think» dagi «th»: til uchi tishlar orasida.",
+    "shakl": [
+     "ث",
+     "ثـ",
+     "ـثـ",
+     "ـث"
+    ],
+    "misol": {
+     "ar": "ثَبَتَ",
+     "uz": "mustahkam turdi",
+     "id": "h_w_thabata"
+    }
+   },
+   {
+    "id": "h_jim",
+    "ar": "ج",
+    "nom": "Jīm (j)",
+    "tovush": "Oʻzbekcha «j» (joʻja dagi kabi).",
+    "shakl": [
+     "ج",
+     "جـ",
+     "ـجـ",
+     "ـج"
+    ],
+    "misol": {
+     "ar": "جَلَسَ",
+     "uz": "oʻtirdi",
+     "id": "h_w_jalasa"
+    }
+   },
+   {
+    "id": "h_ha",
+    "ar": "ح",
+    "nom": "Ḥā (ḥ)",
+    "tovush": "Boʻgʻizdan, nafasni siqib chiqariladigan kuchli «h». Oʻzbek tilida yoʻq.",
+    "shakl": [
+     "ح",
+     "حـ",
+     "ـحـ",
+     "ـح"
+    ],
+    "misol": {
+     "ar": "حَرَسَ",
+     "uz": "qoʻriqladi",
+     "id": "h_w_harasa"
+    }
+   },
+   {
+    "id": "h_xa",
+    "ar": "خ",
+    "nom": "Xā (x)",
+    "tovush": "Oʻzbekcha «x».",
+    "shakl": [
+     "خ",
+     "خـ",
+     "ـخـ",
+     "ـخ"
+    ],
+    "misol": {
+     "ar": "خَرَجَ",
+     "uz": "chiqdi",
+     "id": "h_w_xaraja"
+    }
    }
   ]
  },
@@ -123,6 +276,143 @@ window.TILBIL_QOLLANMA = {
       "id": "h_zay"
      }
     ]
+   },
+   {
+    "nom": "Ulanmaydigan harfdan keyin",
+    "izoh": "د ذ ر ز dan keyingi harf yangi soʻz boshlanayotgandek, «boshida» shaklida yoziladi. Masalan, دَرَسَ da ر dan keyin س alohida turibdi.",
+    "misollar": [
+     {
+      "ar": "دَرَسَ",
+      "uz": "da-ra-sa — oʻqidi",
+      "id": "h_w_darasa"
+     },
+     {
+      "ar": "خَرَجَ",
+      "uz": "xa-ra-ja — chiqdi",
+      "id": "h_w_xaraja"
+     }
+    ]
+   }
+  ],
+  "harflar": [
+   {
+    "id": "h_dal",
+    "ar": "د",
+    "nom": "Dāl (d)",
+    "tovush": "Oʻzbekcha «d».",
+    "shakl": [
+     "د",
+     "د",
+     "ـد",
+     "ـد"
+    ],
+    "misol": {
+     "ar": "دَفْتَرٌ",
+     "uz": "daftar",
+     "id": "w2_9"
+    }
+   },
+   {
+    "id": "h_zal",
+    "ar": "ذ",
+    "nom": "Ẕāl (ẕ)",
+    "tovush": "Inglizcha «this» dagi «th»: til tishlar orasida, ovoz bilan.",
+    "shakl": [
+     "ذ",
+     "ذ",
+     "ـذ",
+     "ـذ"
+    ],
+    "misol": {
+     "ar": "ذَهَبَ",
+     "uz": "ketdi",
+     "id": "h_w_zahaba"
+    }
+   },
+   {
+    "id": "h_ra",
+    "ar": "ر",
+    "nom": "Rā (r)",
+    "tovush": "Oʻzbekcha «r».",
+    "shakl": [
+     "ر",
+     "ر",
+     "ـر",
+     "ـر"
+    ],
+    "misol": {
+     "ar": "رَخِيصٌ",
+     "uz": "arzon",
+     "id": "u9_raxiis"
+    }
+   },
+   {
+    "id": "h_zay",
+    "ar": "ز",
+    "nom": "Zāy (z)",
+    "tovush": "Oʻzbekcha «z».",
+    "shakl": [
+     "ز",
+     "ز",
+     "ـز",
+     "ـز"
+    ],
+    "misol": {
+     "ar": "زُرْتُ",
+     "uz": "borib koʻrdim",
+     "id": "w13_4"
+    }
+   },
+   {
+    "id": "h_sin",
+    "ar": "س",
+    "nom": "Sīn (s)",
+    "tovush": "Oʻzbekcha «s».",
+    "shakl": [
+     "س",
+     "سـ",
+     "ـسـ",
+     "ـس"
+    ],
+    "misol": {
+     "ar": "سَقَطَ",
+     "uz": "yiqildi",
+     "id": "h_w_saqata"
+    }
+   },
+   {
+    "id": "h_shin",
+    "ar": "ش",
+    "nom": "Shīn (sh)",
+    "tovush": "Oʻzbekcha «sh».",
+    "shakl": [
+     "ش",
+     "شـ",
+     "ـشـ",
+     "ـش"
+    ],
+    "misol": {
+     "ar": "شَرِبَ",
+     "uz": "ichdi",
+     "id": "h_w_shariba"
+    }
+   },
+   {
+    "id": "h_sod",
+    "ar": "ص",
+    "nom": "Ṣād (qalin s)",
+    "tovush": "Qalin «s»: til orqasi koʻtariladi, ogʻiz «toʻla».",
+    "shakl": [
+     "ص",
+     "صـ",
+     "ـصـ",
+     "ـص"
+    ],
+    "misol": {
+     "ar": "صَبَرَ",
+     "uz": "sabr qildi",
+     "id": "h_w_sabara"
+    }
    }
   ]
  },
@@ -181,6 +471,153 @@ window.TILBIL_QOLLANMA = {
       "id": "h_gayn"
      }
     ]
+   },
+   {
+    "nom": "Qalin harfdan keyingi unli",
+    "izoh": "ص ض ط ظ ق dan keyin fatha «o» ga yaqinroq, qalin eshitiladi: طَ — «ṭa», lekin ogʻiz toʻla. ت va ط ni, س va ص ni juft qilib tinglab, farqini sezing.",
+    "misollar": [
+     {
+      "ar": "تَ",
+      "uz": "ta (ingichka)",
+      "id": "h_ta_a"
+     },
+     {
+      "ar": "طَ",
+      "uz": "ṭa (qalin)",
+      "id": "h_to_a"
+     },
+     {
+      "ar": "سَ",
+      "uz": "sa (ingichka)",
+      "id": "h_sa_a"
+     },
+     {
+      "ar": "صَ",
+      "uz": "ṣa (qalin)",
+      "id": "h_sod_a"
+     }
+    ]
+   }
+  ],
+  "harflar": [
+   {
+    "id": "h_zod",
+    "ar": "ض",
+    "nom": "Ḍād (qalin d)",
+    "tovush": "Qalin «d». Arab tiliga xos harf.",
+    "shakl": [
+     "ض",
+     "ضـ",
+     "ـضـ",
+     "ـض"
+    ],
+    "misol": {
+     "ar": "ضَيْفٌ",
+     "uz": "mehmon",
+     "id": "w15_4"
+    }
+   },
+   {
+    "id": "h_to",
+    "ar": "ط",
+    "nom": "Ṭā (qalin t)",
+    "tovush": "Qalin «t».",
+    "shakl": [
+     "ط",
+     "طـ",
+     "ـطـ",
+     "ـط"
+    ],
+    "misol": {
+     "ar": "طَبَخَ",
+     "uz": "pishirdi",
+     "id": "h_w_tabaxa"
+    }
+   },
+   {
+    "id": "h_zo",
+    "ar": "ظ",
+    "nom": "Ẓā (qalin z)",
+    "tovush": "Qalin «ẕ» (til tishlar orasida, qalin).",
+    "shakl": [
+     "ظ",
+     "ظـ",
+     "ـظـ",
+     "ـظ"
+    ],
+    "misol": {
+     "ar": "أَسْتَيْقِظُ",
+     "uz": "uygʻonaman",
+     "id": "w10_7"
+    }
+   },
+   {
+    "id": "h_ayn",
+    "ar": "ع",
+    "nom": "ʼAyn (ʼ)",
+    "tovush": "Boʻgʻizni siqib chiqariladigan tovush. Oʻzbek tilida yoʻq — koʻp tinglang.",
+    "shakl": [
+     "ع",
+     "عـ",
+     "ـعـ",
+     "ـع"
+    ],
+    "misol": {
+     "ar": "عَرَفَ",
+     "uz": "bildi, tanidi",
+     "id": "h_w_arafa"
+    }
+   },
+   {
+    "id": "h_gayn",
+    "ar": "غ",
+    "nom": "Gʻayn (gʻ)",
+    "tovush": "Oʻzbekcha «gʻ».",
+    "shakl": [
+     "غ",
+     "غـ",
+     "ـغـ",
+     "ـغ"
+    ],
+    "misol": {
+     "ar": "غَدًا",
+     "uz": "ertaga",
+     "id": "u7_gadan"
+    }
+   },
+   {
+    "id": "h_fa",
+    "ar": "ف",
+    "nom": "Fā (f)",
+    "tovush": "Oʻzbekcha «f».",
+    "shakl": [
+     "ف",
+     "فـ",
+     "ـفـ",
+     "ـف"
+    ],
+    "misol": {
+     "ar": "فَتَحَ",
+     "uz": "ochdi",
+     "id": "h_w_fataha"
+    }
+   },
+   {
+    "id": "h_qof",
+    "ar": "ق",
+    "nom": "Qāf (q)",
+    "tovush": "Til orqasi bilan chuqur «q». «g» yoki «k» emas.",
+    "shakl": [
+     "ق",
+     "قـ",
+     "ـقـ",
+     "ـق"
+    ],
+    "misol": {
+     "ar": "قَهْوَةٌ",
+     "uz": "qahva",
+     "id": "u5_qahva"
+    }
    }
   ]
  },
@@ -229,6 +666,143 @@ window.TILBIL_QOLLANMA = {
       "id": "h_ha"
      }
     ]
+   },
+   {
+    "nom": "Endi istalgan soʻzni oʻqiy olasiz",
+    "izoh": "28 ta harfning hammasini bildingiz! Harakatli soʻzni boʻgʻinlarga boʻlib oʻqing: كَتَبَ — ka-ta-ba.",
+    "misollar": [
+     {
+      "ar": "كَتَبَ",
+      "uz": "ka-ta-ba — yozdi",
+      "id": "h_w_kataba"
+     },
+     {
+      "ar": "جَلَسَ",
+      "uz": "ja-la-sa — oʻtirdi",
+      "id": "h_w_jalasa"
+     }
+    ]
+   }
+  ],
+  "harflar": [
+   {
+    "id": "h_kof",
+    "ar": "ك",
+    "nom": "Kāf (k)",
+    "tovush": "Oʻzbekcha «k».",
+    "shakl": [
+     "ك",
+     "كـ",
+     "ـكـ",
+     "ـك"
+    ],
+    "misol": {
+     "ar": "كَتَبَ",
+     "uz": "yozdi",
+     "id": "h_w_kataba"
+    }
+   },
+   {
+    "id": "h_lam",
+    "ar": "ل",
+    "nom": "Lām (l)",
+    "tovush": "Oʻzbekcha «l».",
+    "shakl": [
+     "ل",
+     "لـ",
+     "ـلـ",
+     "ـل"
+    ],
+    "misol": {
+     "ar": "لَا",
+     "uz": "yoʻq",
+     "id": "u2_laa"
+    }
+   },
+   {
+    "id": "h_mim",
+    "ar": "م",
+    "nom": "Mīm (m)",
+    "tovush": "Oʻzbekcha «m».",
+    "shakl": [
+     "م",
+     "مـ",
+     "ـمـ",
+     "ـم"
+    ],
+    "misol": {
+     "ar": "مَرْحَبًا",
+     "uz": "Salom",
+     "id": "u1_marhaban"
+    }
+   },
+   {
+    "id": "h_nun",
+    "ar": "ن",
+    "nom": "Nūn (n)",
+    "tovush": "Oʻzbekcha «n».",
+    "shakl": [
+     "ن",
+     "نـ",
+     "ـنـ",
+     "ـن"
+    ],
+    "misol": {
+     "ar": "نَعَمْ",
+     "uz": "ha",
+     "id": "u2_naam"
+    }
+   },
+   {
+    "id": "h_hha",
+    "ar": "ه",
+    "nom": "Hā (h)",
+    "tovush": "Yengil «h», nafas bilan (ح dan yumshoq).",
+    "shakl": [
+     "ه",
+     "هـ",
+     "ـهـ",
+     "ـه"
+    ],
+    "misol": {
+     "ar": "هُنَا",
+     "uz": "bu yerda",
+     "id": "w15_1"
+    }
+   },
+   {
+    "id": "h_vav",
+    "ar": "و",
+    "nom": "Vāv (v / ū)",
+    "tovush": "Undosh «v» (w) yoki choʻziq «uu».",
+    "shakl": [
+     "و",
+     "و",
+     "ـو",
+     "ـو"
+    ],
+    "misol": {
+     "ar": "وَلَدٌ",
+     "uz": "oʻgʻil bola",
+     "id": "h_w_valad"
+    }
+   },
+   {
+    "id": "h_ya",
+    "ar": "ي",
+    "nom": "Yā (y / ī)",
+    "tovush": "Undosh «y» yoki choʻziq «ii».",
+    "shakl": [
+     "ي",
+     "يـ",
+     "ـيـ",
+     "ـي"
+    ],
+    "misol": {
+     "ar": "يَدٌ",
+     "uz": "qoʻl",
+     "id": "h_w_yad"
+    }
    }
   ]
  },
@@ -296,6 +870,133 @@ window.TILBIL_QOLLANMA = {
       "ar": "كِتَابٌ",
       "uz": "kitob",
       "id": "h_kitab"
+     }
+    ]
+   },
+   {
+    "nom": "Choʻziq unlilar: ا و ي",
+    "izoh": "Fathadan keyin ا, kasradan keyin ي, zammadan keyin و kelsa, unli ikki baravar choʻziladi: بَا — baa, بِي — bii, بُو — buu.",
+    "misollar": [
+     {
+      "ar": "بَا",
+      "uz": "baa",
+      "id": "h_baa"
+     },
+     {
+      "ar": "بِي",
+      "uz": "bii",
+      "id": "h_bii"
+     },
+     {
+      "ar": "بُو",
+      "uz": "buu",
+      "id": "h_buu"
+     }
+    ]
+   },
+   {
+    "nom": "ال: quyosh va oy harflari",
+    "izoh": "ال dan keyin oy harflari kelsa ل oʻqiladi (al-baab). Quyosh harflari (ت ث د ذ ر ز س ش ص ض ط ظ ل ن) kelsa, ل oʻqilmaydi va keyingi harf ikki marta aytiladi (ash-shams).",
+    "misollar": [
+     {
+      "ar": "الْقَمَرُ",
+      "uz": "al-qamar — oy",
+      "id": "h_al_qamar"
+     },
+     {
+      "ar": "الشَّمْسُ",
+      "uz": "ash-shams — quyosh",
+      "id": "h_ash_shams"
+     }
+    ]
+   },
+   {
+    "nom": "ة — ta marbuta",
+    "izoh": "Soʻz oxiridagi ة (ikki nuqtali ه) koʻpincha ayol jinsini bildiradi. Toʻxtab oʻqilsa «h»/«a», davom etib oʻqilsa «t» eshitiladi: مَدْرَسَةٌ — madrasatun.",
+    "misollar": [
+     {
+      "ar": "مَدْرَسَةٌ",
+      "uz": "madrasatun — maktab",
+      "id": "h_madrasa"
+     }
+    ]
+   }
+  ]
+ },
+ "r1": {
+  "sarlavha": "Arabcha raqamlar va sonlar",
+  "qoidalar": [
+   {
+    "nom": "Raqamlar chapdan oʻngga",
+    "izoh": "Arab yozuvi oʻngdan chapga yozilsa ham, raqamlar chapdan oʻngga yoziladi: ٢٠٢٦ = 2026. Arab davlatlarida bu raqamlar (٠١٢٣) ham, biz biladigan raqamlar (0123) ham ishlatiladi.",
+    "misollar": [
+     {
+      "ar": "١ ٢ ٣ ٤ ٥",
+      "uz": "1 2 3 4 5",
+      "id": "r_1"
+     },
+     {
+      "ar": "٦ ٧ ٨ ٩ ١٠",
+      "uz": "6 7 8 9 10",
+      "id": "r_10"
+     }
+    ]
+   },
+   {
+    "nom": "Adashtiriladigan raqamlar",
+    "izoh": "٠ (nol) — nuqta, ٥ (besh) — doiracha. ٢ (2) da bitta, ٣ (3) da ikkita tishcha. ٧ (7) va ٨ (8) bir-birining teskarisi. ٤ (4) va ٦ (6) ga diqqat qiling.",
+    "misollar": [
+     {
+      "ar": "٠ — ٥",
+      "uz": "0 — 5",
+      "id": "r_0"
+     },
+     {
+      "ar": "٢ — ٣",
+      "uz": "2 — 3",
+      "id": "r_3"
+     },
+     {
+      "ar": "٧ — ٨",
+      "uz": "7 — 8",
+      "id": "r_8"
+     }
+    ]
+   },
+   {
+    "nom": "11 dan 19 gacha",
+    "izoh": "Birlik + عَشَرَ (oʻn): ثَلَاثَةَ عَشَرَ — oʻn uch. Faqat 11 (أَحَدَ عَشَرَ) va 12 (اثْنَا عَشَرَ) biroz boshqacha.",
+    "misollar": [
+     {
+      "ar": "أَحَدَ عَشَرَ",
+      "uz": "oʻn bir (11)",
+      "id": "r_11"
+     },
+     {
+      "ar": "خَمْسَةَ عَشَرَ",
+      "uz": "oʻn besh (15)",
+      "id": "r_15"
+     }
+    ]
+   },
+   {
+    "nom": "Oʻnliklar, yuz va ming",
+    "izoh": "Oʻnliklar -uuna bilan tugaydi: ثَلَاثُونَ (30), خَمْسُونَ (50). 20 — عِشْرُونَ. 100 — مِائَة, 1000 — أَلْف.",
+    "misollar": [
+     {
+      "ar": "عِشْرُونَ",
+      "uz": "yigirma (20)",
+      "id": "w8_2"
+     },
+     {
+      "ar": "مِائَةٌ",
+      "uz": "yuz (100)",
+      "id": "r_100"
+     },
+     {
+      "ar": "أَلْفٌ",
+      "uz": "ming (1000)",
+      "id": "r_1000"
      }
     ]
    }

@@ -369,6 +369,801 @@ window.TILBIL_DATA = {
    "izoh": "Choʻziq «aa» alif bilan yoziladi."
   },
   {
+   "id": "h_ta_a",
+   "ar": "تَ",
+   "oq": "ta",
+   "uz": "ta",
+   "ses": "تَ، تَ، تَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_tha_a",
+   "ar": "ثَ",
+   "oq": "s̱a",
+   "uz": "s̱a",
+   "ses": "ثَ، ثَ، ثَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_ja_a",
+   "ar": "جَ",
+   "oq": "ja",
+   "uz": "ja",
+   "ses": "جَ، جَ، جَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_ha_a",
+   "ar": "حَ",
+   "oq": "ḥa",
+   "uz": "ḥa",
+   "ses": "حَ، حَ، حَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_xa_a",
+   "ar": "خَ",
+   "oq": "xa",
+   "uz": "xa",
+   "ses": "خَ، خَ، خَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_ta_i",
+   "ar": "تِ",
+   "oq": "ti",
+   "uz": "ti",
+   "ses": "تِ، تِ، تِ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_tha_u",
+   "ar": "ثُ",
+   "oq": "s̱u",
+   "uz": "s̱u",
+   "ses": "ثُ، ثُ، ثُ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_ja_i",
+   "ar": "جِ",
+   "oq": "ji",
+   "uz": "ji",
+   "ses": "جِ، جِ، جِ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_ha_u",
+   "ar": "حُ",
+   "oq": "ḥu",
+   "uz": "ḥu",
+   "ses": "حُ، حُ، حُ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_xa_i",
+   "ar": "خِ",
+   "oq": "xi",
+   "uz": "xi",
+   "ses": "خِ، خِ، خِ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_w_ab",
+   "ar": "أَبٌ",
+   "oq": "abun",
+   "uz": "ota",
+   "izoh": "Soʻz oxiridagi ikki zamma (ـٌ) — tanvin, «-un» deb oʻqiladi."
+  },
+  {
+   "id": "h_w_ax",
+   "ar": "أَخٌ",
+   "oq": "axun",
+   "uz": "aka, uka"
+  },
+  {
+   "id": "h_w_taj",
+   "ar": "تَاجٌ",
+   "oq": "taajun",
+   "uz": "toj",
+   "izoh": "Harakatli harfdan keyingi ا unlini choʻzadi: تَا — «taa»."
+  },
+  {
+   "id": "h_w_bahatha",
+   "ar": "بَحَثَ",
+   "oq": "bahasa",
+   "uz": "izladi",
+   "izoh": "Uchala harf ham fatha bilan: ba-ḥa-s̱a."
+  },
+  {
+   "id": "h_w_thabata",
+   "ar": "ثَبَتَ",
+   "oq": "s̱abata",
+   "uz": "mustahkam turdi"
+  },
+  {
+   "id": "h_da_a",
+   "ar": "دَ",
+   "oq": "da",
+   "uz": "da",
+   "ses": "دَ، دَ، دَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_za_a",
+   "ar": "ذَ",
+   "oq": "ẕa",
+   "uz": "ẕa",
+   "ses": "ذَ، ذَ، ذَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_ra_a",
+   "ar": "رَ",
+   "oq": "ra",
+   "uz": "ra",
+   "ses": "رَ، رَ، رَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_zy_a",
+   "ar": "زَ",
+   "oq": "za",
+   "uz": "za",
+   "ses": "زَ، زَ، زَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_sa_a",
+   "ar": "سَ",
+   "oq": "sa",
+   "uz": "sa",
+   "ses": "سَ، سَ، سَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_sha_a",
+   "ar": "شَ",
+   "oq": "sha",
+   "uz": "sha",
+   "ses": "شَ، شَ، شَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_sod_a",
+   "ar": "صَ",
+   "oq": "ṣa",
+   "uz": "ṣa",
+   "ses": "صَ، صَ، صَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_da_u",
+   "ar": "دُ",
+   "oq": "du",
+   "uz": "du",
+   "ses": "دُ، دُ، دُ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_za_i",
+   "ar": "ذِ",
+   "oq": "ẕi",
+   "uz": "ẕi",
+   "ses": "ذِ، ذِ، ذِ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_ra_u",
+   "ar": "رُ",
+   "oq": "ru",
+   "uz": "ru",
+   "ses": "رُ، رُ، رُ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_zy_i",
+   "ar": "زِ",
+   "oq": "zi",
+   "uz": "zi",
+   "ses": "زِ، زِ، زِ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_sa_u",
+   "ar": "سُ",
+   "oq": "su",
+   "uz": "su",
+   "ses": "سُ، سُ، سُ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_sha_i",
+   "ar": "شِ",
+   "oq": "shi",
+   "uz": "shi",
+   "ses": "شِ، شِ، شِ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_sod_u",
+   "ar": "صُ",
+   "oq": "ṣu",
+   "uz": "ṣu",
+   "ses": "صُ، صُ، صُ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_w_darasa",
+   "ar": "دَرَسَ",
+   "oq": "darasa",
+   "uz": "oʻqidi (dars qildi)"
+  },
+  {
+   "id": "h_w_xaraja",
+   "ar": "خَرَجَ",
+   "oq": "xaraja",
+   "uz": "chiqdi"
+  },
+  {
+   "id": "h_w_shariba",
+   "ar": "شَرِبَ",
+   "oq": "shariba",
+   "uz": "ichdi",
+   "izoh": "Oʻrtadagi harf kasra bilan: sha-ri-ba."
+  },
+  {
+   "id": "h_w_sabara",
+   "ar": "صَبَرَ",
+   "oq": "ṣabara",
+   "uz": "sabr qildi"
+  },
+  {
+   "id": "h_w_harasa",
+   "ar": "حَرَسَ",
+   "oq": "ḥarasa",
+   "uz": "qoʻriqladi"
+  },
+  {
+   "id": "h_zod_a",
+   "ar": "ضَ",
+   "oq": "ḍa",
+   "uz": "ḍa",
+   "ses": "ضَ، ضَ، ضَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_to_a",
+   "ar": "طَ",
+   "oq": "ṭa",
+   "uz": "ṭa",
+   "ses": "طَ، طَ، طَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_zo_a",
+   "ar": "ظَ",
+   "oq": "ẓa",
+   "uz": "ẓa",
+   "ses": "ظَ، ظَ، ظَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_ayn_a",
+   "ar": "عَ",
+   "oq": "ʼa",
+   "uz": "ʼa",
+   "ses": "عَ، عَ، عَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_gay_a",
+   "ar": "غَ",
+   "oq": "gʻa",
+   "uz": "gʻa",
+   "ses": "غَ، غَ، غَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_fa_a",
+   "ar": "فَ",
+   "oq": "fa",
+   "uz": "fa",
+   "ses": "فَ، فَ، فَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_qa_a",
+   "ar": "قَ",
+   "oq": "qa",
+   "uz": "qa",
+   "ses": "قَ، قَ، قَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_zod_i",
+   "ar": "ضِ",
+   "oq": "ḍi",
+   "uz": "ḍi",
+   "ses": "ضِ، ضِ، ضِ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_to_u",
+   "ar": "طُ",
+   "oq": "ṭu",
+   "uz": "ṭu",
+   "ses": "طُ، طُ، طُ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_zo_u",
+   "ar": "ظُ",
+   "oq": "ẓu",
+   "uz": "ẓu",
+   "ses": "ظُ، ظُ، ظُ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_ayn_i",
+   "ar": "عِ",
+   "oq": "ʼi",
+   "uz": "ʼi",
+   "ses": "عِ، عِ، عِ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_gay_u",
+   "ar": "غُ",
+   "oq": "gʻu",
+   "uz": "gʻu",
+   "ses": "غُ، غُ، غُ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_fa_i",
+   "ar": "فِ",
+   "oq": "fi",
+   "uz": "fi",
+   "ses": "فِ، فِ، فِ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_qa_u",
+   "ar": "قُ",
+   "oq": "qu",
+   "uz": "qu",
+   "ses": "قُ، قُ، قُ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_w_fataha",
+   "ar": "فَتَحَ",
+   "oq": "fataḥa",
+   "uz": "ochdi"
+  },
+  {
+   "id": "h_w_tabaxa",
+   "ar": "طَبَخَ",
+   "oq": "ṭabaxa",
+   "uz": "pishirdi"
+  },
+  {
+   "id": "h_w_arafa",
+   "ar": "عَرَفَ",
+   "oq": "ʼarafa",
+   "uz": "bildi, tanidi"
+  },
+  {
+   "id": "h_w_garasa",
+   "ar": "غَرَسَ",
+   "oq": "gʻarasa",
+   "uz": "ekdi (daraxt)"
+  },
+  {
+   "id": "h_w_saqata",
+   "ar": "سَقَطَ",
+   "oq": "saqaṭa",
+   "uz": "yiqildi"
+  },
+  {
+   "id": "h_la_a",
+   "ar": "لَ",
+   "oq": "la",
+   "uz": "la",
+   "ses": "لَ، لَ، لَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_na_a",
+   "ar": "نَ",
+   "oq": "na",
+   "uz": "na",
+   "ses": "نَ، نَ، نَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_hh_a",
+   "ar": "هَ",
+   "oq": "ha",
+   "uz": "ha",
+   "ses": "هَ، هَ، هَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_va_a",
+   "ar": "وَ",
+   "oq": "va",
+   "uz": "va",
+   "ses": "وَ، وَ، وَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_ya_a",
+   "ar": "يَ",
+   "oq": "ya",
+   "uz": "ya",
+   "ses": "يَ، يَ، يَ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_la_i",
+   "ar": "لِ",
+   "oq": "li",
+   "uz": "li",
+   "ses": "لِ، لِ، لِ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_na_u",
+   "ar": "نُ",
+   "oq": "nu",
+   "uz": "nu",
+   "ses": "نُ، نُ، نُ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_hh_u",
+   "ar": "هُ",
+   "oq": "hu",
+   "uz": "hu",
+   "ses": "هُ، هُ، هُ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_w_kataba",
+   "ar": "كَتَبَ",
+   "oq": "kataba",
+   "uz": "yozdi"
+  },
+  {
+   "id": "h_w_zahaba",
+   "ar": "ذَهَبَ",
+   "oq": "ẕahaba",
+   "uz": "ketdi"
+  },
+  {
+   "id": "h_w_jalasa",
+   "ar": "جَلَسَ",
+   "oq": "jalasa",
+   "uz": "oʻtirdi"
+  },
+  {
+   "id": "h_w_valad",
+   "ar": "وَلَدٌ",
+   "oq": "valadun",
+   "uz": "oʻgʻil bola"
+  },
+  {
+   "id": "h_w_yad",
+   "ar": "يَدٌ",
+   "oq": "yadun",
+   "uz": "qoʻl"
+  },
+  {
+   "id": "h_baa",
+   "ar": "بَا",
+   "oq": "baa",
+   "uz": "baa (choʻziq)",
+   "izoh": "Fathadan keyin ا — «a» choʻziladi: baa.",
+   "ses": "بَا، بَا، بَا",
+   "tekshirma": true
+  },
+  {
+   "id": "h_bii",
+   "ar": "بِي",
+   "oq": "bii",
+   "uz": "bii (choʻziq)",
+   "izoh": "Kasradan keyin ي — «i» choʻziladi: bii.",
+   "ses": "بِي، بِي، بِي",
+   "tekshirma": true
+  },
+  {
+   "id": "h_buu",
+   "ar": "بُو",
+   "oq": "buu",
+   "uz": "buu (choʻziq)",
+   "izoh": "Zammadan keyin و — «u» choʻziladi: buu.",
+   "ses": "بُو، بُو، بُو",
+   "tekshirma": true
+  },
+  {
+   "id": "h_naa",
+   "ar": "نَا",
+   "oq": "naa",
+   "uz": "naa (choʻziq)",
+   "ses": "نَا، نَا، نَا",
+   "tekshirma": true
+  },
+  {
+   "id": "h_nii",
+   "ar": "نِي",
+   "oq": "nii",
+   "uz": "nii (choʻziq)",
+   "ses": "نِي، نِي، نِي",
+   "tekshirma": true
+  },
+  {
+   "id": "h_nuu",
+   "ar": "نُو",
+   "oq": "nuu",
+   "uz": "nuu (choʻziq)",
+   "ses": "نُو، نُو، نُو",
+   "tekshirma": true
+  },
+  {
+   "id": "h_tan_un",
+   "ar": "بٌ",
+   "oq": "bun",
+   "uz": "bun (tanvin)",
+   "izoh": "Ikki zamma — «-un».",
+   "ses": "بٌ، بٌ، بٌ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_tan_in",
+   "ar": "بٍ",
+   "oq": "bin",
+   "uz": "bin (tanvin)",
+   "izoh": "Ikki kasra — «-in».",
+   "ses": "بٍ، بٍ، بٍ",
+   "tekshirma": true
+  },
+  {
+   "id": "h_tan_an",
+   "ar": "بًا",
+   "oq": "ban",
+   "uz": "ban (tanvin)",
+   "izoh": "Ikki fatha — «-an». Odatda ortidan ا yoziladi, lekin u oʻqilmaydi.",
+   "ses": "بًا، بًا، بًا",
+   "tekshirma": true
+  },
+  {
+   "id": "h_al_bab",
+   "ar": "الْبَابُ",
+   "oq": "al-baabu",
+   "uz": "eshik (aniq: «al-»)",
+   "izoh": "ال — «al-» aniqlik qoʻshimchasi. ب — oy harfi, ل oʻqiladi: al-baab."
+  },
+  {
+   "id": "h_al_qamar",
+   "ar": "الْقَمَرُ",
+   "oq": "al-qamaru",
+   "uz": "oy (osmondagi)",
+   "izoh": "ق — oy harfi: ل aniq eshitiladi."
+  },
+  {
+   "id": "h_ash_shams",
+   "ar": "الشَّمْسُ",
+   "oq": "ash-shamsu",
+   "uz": "quyosh (aniq: «al-»)",
+   "izoh": "ش — quyosh harfi: ل oʻqilmaydi, ش ikki marta aytiladi."
+  },
+  {
+   "id": "h_an_nur",
+   "ar": "النُّورُ",
+   "oq": "an-nuuru",
+   "uz": "nur",
+   "izoh": "ن — quyosh harfi: «an-nuur»."
+  },
+  {
+   "id": "h_madrasa",
+   "ar": "مَدْرَسَةٌ",
+   "oq": "madrasatun",
+   "uz": "maktab",
+   "izoh": "Soʻz oxiridagi ة — ta marbuta. Toʻxtaganda «h» kabi, ulanganda «t» deb oʻqiladi."
+  },
+  {
+   "id": "r_0",
+   "ar": "٠",
+   "oq": "sifr",
+   "uz": "0",
+   "izoh": "Arabcha nol — kichik nuqta: ٠",
+   "ses": "صِفْر"
+  },
+  {
+   "id": "r_1",
+   "ar": "١",
+   "oq": "vaahid",
+   "uz": "1",
+   "izoh": "Raqamlar ham chapdan oʻngga oʻqiladi: ١٢ = 12.",
+   "ses": "وَاحِد"
+  },
+  {
+   "id": "r_2",
+   "ar": "٢",
+   "oq": "isnaan",
+   "uz": "2",
+   "izoh": "٢ (2) va ٣ (3) ni adashtirmang: ٣ da tepasida ikki tishcha bor.",
+   "ses": "اثْنَان"
+  },
+  {
+   "id": "r_3",
+   "ar": "٣",
+   "oq": "s̱alaas̱a",
+   "uz": "3",
+   "ses": "ثَلَاثَة"
+  },
+  {
+   "id": "r_4",
+   "ar": "٤",
+   "oq": "arbaʼa",
+   "uz": "4",
+   "izoh": "٤ (4) va ٦ (6) oʻxshash — ٤ ning tepasida ikki burilish bor.",
+   "ses": "أَرْبَعَة"
+  },
+  {
+   "id": "r_5",
+   "ar": "٥",
+   "oq": "xamsa",
+   "uz": "5",
+   "izoh": "٥ — beshi kichik doirachaga oʻxshaydi. Uni ٠ (nol) bilan adashtirmang.",
+   "ses": "خَمْسَة"
+  },
+  {
+   "id": "r_6",
+   "ar": "٦",
+   "oq": "sitta",
+   "uz": "6",
+   "izoh": "٦ — ٧ ning teskarisi emas: tepasi chapga egilgan.",
+   "ses": "سِتَّة"
+  },
+  {
+   "id": "r_7",
+   "ar": "٧",
+   "oq": "sabʼa",
+   "uz": "7",
+   "izoh": "٧ — V harfiga oʻxshaydi.",
+   "ses": "سَبْعَة"
+  },
+  {
+   "id": "r_8",
+   "ar": "٨",
+   "oq": "s̱amaaniya",
+   "uz": "8",
+   "izoh": "٨ — ٧ ning teskarisi (ochiq tomoni pastda).",
+   "ses": "ثَمَانِيَة"
+  },
+  {
+   "id": "r_9",
+   "ar": "٩",
+   "oq": "tisʼa",
+   "uz": "9",
+   "ses": "تِسْعَة"
+  },
+  {
+   "id": "r_10",
+   "ar": "١٠",
+   "oq": "ʼashara",
+   "uz": "10",
+   "izoh": "Ikki xonali sonlar ham chapdan oʻngga: ١٠ = 10.",
+   "ses": "عَشَرَة"
+  },
+  {
+   "id": "r_sifr",
+   "ar": "صِفْرٌ",
+   "oq": "sifrun",
+   "uz": "nol (0)"
+  },
+  {
+   "id": "r_11",
+   "ar": "أَحَدَ عَشَرَ",
+   "oq": "ahada ʼashara",
+   "uz": "oʻn bir (11)",
+   "izoh": "11–19: birlik + عَشَرَ (oʻn)."
+  },
+  {
+   "id": "r_12",
+   "ar": "اثْنَا عَشَرَ",
+   "oq": "isnaa ʼashara",
+   "uz": "oʻn ikki (12)"
+  },
+  {
+   "id": "r_13",
+   "ar": "ثَلَاثَةَ عَشَرَ",
+   "oq": "s̱alaas̱ata ʼashara",
+   "uz": "oʻn uch (13)"
+  },
+  {
+   "id": "r_14",
+   "ar": "أَرْبَعَةَ عَشَرَ",
+   "oq": "arbaʼata ʼashara",
+   "uz": "oʻn toʻrt (14)"
+  },
+  {
+   "id": "r_15",
+   "ar": "خَمْسَةَ عَشَرَ",
+   "oq": "xamsata ʼashara",
+   "uz": "oʻn besh (15)"
+  },
+  {
+   "id": "r_16",
+   "ar": "سِتَّةَ عَشَرَ",
+   "oq": "sittata ʼashara",
+   "uz": "oʻn olti (16)"
+  },
+  {
+   "id": "r_17",
+   "ar": "سَبْعَةَ عَشَرَ",
+   "oq": "sabʼata ʼashara",
+   "uz": "oʻn yetti (17)"
+  },
+  {
+   "id": "r_18",
+   "ar": "ثَمَانِيَةَ عَشَرَ",
+   "oq": "s̱amaaniyata ʼashara",
+   "uz": "oʻn sakkiz (18)"
+  },
+  {
+   "id": "r_19",
+   "ar": "تِسْعَةَ عَشَرَ",
+   "oq": "tisʼata ʼashara",
+   "uz": "oʻn toʻqqiz (19)"
+  },
+  {
+   "id": "r_50",
+   "ar": "خَمْسُونَ",
+   "oq": "xamsuuna",
+   "uz": "ellik (50)"
+  },
+  {
+   "id": "r_60",
+   "ar": "سِتُّونَ",
+   "oq": "sittuuna",
+   "uz": "oltmish (60)"
+  },
+  {
+   "id": "r_70",
+   "ar": "سَبْعُونَ",
+   "oq": "sabʼuuna",
+   "uz": "yetmish (70)"
+  },
+  {
+   "id": "r_80",
+   "ar": "ثَمَانُونَ",
+   "oq": "s̱amaanuuna",
+   "uz": "sakson (80)"
+  },
+  {
+   "id": "r_90",
+   "ar": "تِسْعُونَ",
+   "oq": "tisʼuuna",
+   "uz": "toʻqson (90)"
+  },
+  {
+   "id": "r_100",
+   "ar": "مِائَةٌ",
+   "oq": "miʼatun",
+   "uz": "yuz (100)",
+   "izoh": "مِائَة — yozilgan ا oʻqilmaydi: «miʼa»."
+  },
+  {
+   "id": "r_1000",
+   "ar": "أَلْفٌ",
+   "oq": "alfun",
+   "uz": "ming (1000)"
+  },
+  {
    "id": "u1_salom",
    "ar": "السَّلَامُ عَلَيْكُمْ",
    "oq": "as-salaamu ʼalaykum",
@@ -1405,19 +2200,20 @@ window.TILBIL_DATA = {
    "id": "w8_2",
    "ar": "عِشْرُونَ",
    "oq": "ʼishruun",
-   "uz": "yigirma"
+   "uz": "yigirma (20)",
+   "izoh": "Oʻnliklar -uuna bilan tugaydi: ʼishruuna (20), s̱alaas̱uuna (30)."
   },
   {
    "id": "w8_3",
    "ar": "ثَلَاثُونَ",
    "oq": "salaasuun",
-   "uz": "oʻttiz"
+   "uz": "oʻttiz (30)"
   },
   {
    "id": "w8_4",
    "ar": "أَرْبَعُونَ",
    "oq": "arbaʼuun",
-   "uz": "qirq"
+   "uz": "qirq (40)"
   },
   {
    "id": "w8_5",
@@ -7061,6 +7857,30 @@ window.TILBIL_DATA = {
      "h_jim",
      "h_ha",
      "h_xa"
+    ],
+    [
+     "h_ba_a",
+     "h_ta_a",
+     "h_tha_a",
+     "h_ja_a",
+     "h_ha_a",
+     "h_xa_a"
+    ],
+    [
+     "h_ba_i",
+     "h_ba_u",
+     "h_ta_i",
+     "h_tha_u",
+     "h_ja_i",
+     "h_ha_u",
+     "h_xa_i"
+    ],
+    [
+     "h_w_ab",
+     "h_w_ax",
+     "h_w_taj",
+     "h_w_bahatha",
+     "h_w_thabata"
     ]
    ]
   },
@@ -7082,6 +7902,31 @@ window.TILBIL_DATA = {
      "h_sin",
      "h_shin",
      "h_sod"
+    ],
+    [
+     "h_da_a",
+     "h_za_a",
+     "h_ra_a",
+     "h_zy_a",
+     "h_sa_a",
+     "h_sha_a",
+     "h_sod_a"
+    ],
+    [
+     "h_da_u",
+     "h_za_i",
+     "h_ra_u",
+     "h_zy_i",
+     "h_sa_u",
+     "h_sha_i",
+     "h_sod_u"
+    ],
+    [
+     "h_w_darasa",
+     "h_w_xaraja",
+     "h_w_shariba",
+     "h_w_sabara",
+     "h_w_harasa"
     ]
    ]
   },
@@ -7103,6 +7948,31 @@ window.TILBIL_DATA = {
      "h_gayn",
      "h_fa",
      "h_qof"
+    ],
+    [
+     "h_zod_a",
+     "h_to_a",
+     "h_zo_a",
+     "h_ayn_a",
+     "h_gay_a",
+     "h_fa_a",
+     "h_qa_a"
+    ],
+    [
+     "h_zod_i",
+     "h_to_u",
+     "h_zo_u",
+     "h_ayn_i",
+     "h_gay_u",
+     "h_fa_i",
+     "h_qa_u"
+    ],
+    [
+     "h_w_fataha",
+     "h_w_tabaxa",
+     "h_w_arafa",
+     "h_w_garasa",
+     "h_w_saqata"
     ]
    ]
   },
@@ -7124,6 +7994,31 @@ window.TILBIL_DATA = {
      "h_hha",
      "h_vav",
      "h_ya"
+    ],
+    [
+     "h_ka_a",
+     "h_la_a",
+     "h_ma_a",
+     "h_na_a",
+     "h_hh_a",
+     "h_va_a",
+     "h_ya_a"
+    ],
+    [
+     "h_ka_i",
+     "h_ka_u",
+     "h_ma_i",
+     "h_ma_u",
+     "h_la_i",
+     "h_na_u",
+     "h_hh_u"
+    ],
+    [
+     "h_w_kataba",
+     "h_w_zahaba",
+     "h_w_jalasa",
+     "h_w_valad",
+     "h_w_yad"
     ]
    ]
   },
@@ -7136,17 +8031,18 @@ window.TILBIL_DATA = {
    "cefr": "Pre-A1",
    "darslar": [
     [
-     "h_ba_a",
-     "h_ba_i",
-     "h_ba_u",
-     "h_ma_a",
-     "h_ma_i",
-     "h_ma_u"
+     "h_baa",
+     "h_bii",
+     "h_buu",
+     "h_naa",
+     "h_nii",
+     "h_nuu"
     ],
     [
+     "h_tan_un",
+     "h_tan_in",
+     "h_tan_an",
      "h_ka_a",
-     "h_ka_i",
-     "h_ka_u",
      "h_bab",
      "h_qalam"
     ],
@@ -7156,6 +8052,80 @@ window.TILBIL_DATA = {
      "h_shams",
      "h_ward",
      "h_kitab"
+    ],
+    [
+     "h_al_bab",
+     "h_al_qamar",
+     "h_ash_shams",
+     "h_an_nur",
+     "h_madrasa"
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "nom": "Raqamlar",
+   "tavsif": "٠ ١ ٢ ٣ · 0–1000",
+   "rang": "#1CB0F6",
+   "ikon": "١٢",
+   "cefr": "Pre-A1",
+   "darslar": [
+    [
+     "r_0",
+     "r_1",
+     "r_2",
+     "r_3",
+     "r_4"
+    ],
+    [
+     "r_5",
+     "r_6",
+     "r_7",
+     "r_8",
+     "r_9",
+     "r_10"
+    ],
+    [
+     "r_sifr",
+     "u4_1",
+     "u4_2",
+     "u4_3",
+     "u4_4",
+     "u4_5"
+    ],
+    [
+     "u4_6",
+     "u4_7",
+     "u4_8",
+     "u4_9",
+     "u4_10"
+    ],
+    [
+     "r_11",
+     "r_12",
+     "r_13",
+     "r_14",
+     "r_15"
+    ],
+    [
+     "r_16",
+     "r_17",
+     "r_18",
+     "r_19",
+     "w8_2"
+    ],
+    [
+     "w8_3",
+     "w8_4",
+     "r_50",
+     "r_60",
+     "r_70"
+    ],
+    [
+     "r_80",
+     "r_90",
+     "r_100",
+     "r_1000"
     ]
    ]
   },
