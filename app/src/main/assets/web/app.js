@@ -1300,6 +1300,62 @@
     $$(".ao-harf", p).forEach(function (b) { b.onclick = function () { oyna(b.getAttribute("data-id")); b.classList.remove("chal"); void b.offsetWidth; b.classList.add("chal"); }; });
     orqaga = function () { yopModal(); return true; };
   }
+  // Ovozlarni tekshirish: har bir boʻgʻin/soʻzni tinglab, yomonini belgilash
+  function harakatsiz(a) { return (a || "").replace(/[\u064B-\u065F\u0670\u0640]/g, ""); }
+  function ovozTekshir() {
+    S.yomonOvoz = S.yomonOvoz || {};
+    var harflar = harflarRoyxat(), guruh = {}, sozlar = [], raqam = [];
+    var hamzaG = { "أ": "ا", "إ": "ا", "آ": "ا", "ء": "ا" };
+    Object.keys(ITEM).forEach(function (id) {
+      var it = ITEM[id];
+      if (id.indexOf("r_") === 0) { raqam.push(id); return; }
+      if (id.indexOf("h_") !== 0 || it.harfnom || harflar.indexOf(id) >= 0) return;
+      var x = harakatsiz(it.ar);
+      if (x.length === 1 || (x.length === 2 && "اوي".indexOf(x.charAt(1)) >= 0 && id.indexOf("h_w_") !== 0)) {
+        var b = hamzaG[x.charAt(0)] || x.charAt(0), hid = harflar.filter(function (h) { return ITEM[h].ar === b; })[0] || "_";
+        (guruh[hid] = guruh[hid] || []).push(id);
+      } else sozlar.push(id);
+    });
+    function tartib(id) { var a = ITEM[id].ar, x = harakatsiz(a), h = /\u064B|\u064C|\u064D/.test(a) ? 6 : 0;
+      return (x.length - 1) * 3 + h + (/\u0650/.test(a) ? 1 : /\u064F/.test(a) ? 2 : 0); }
+    Object.keys(guruh).forEach(function (h) { guruh[h].sort(function (a, b) { return tartib(a) - tartib(b); }); });
+    function katak(id) {
+      var it = ITEM[id];
+      return '<div class="ot-k' + (S.yomonOvoz[id] ? " yomon" : "") + '" data-id="' + id + '"><button class="ot-tingla"><span class="ar">' + it.ar + '</span><small>' + esc(oqT(it.oq || "")) + '</small></button>' +
+        '<button class="ot-x" title="yomon">' + ik("x") + '</button></div>';
+    }
+    var html = "";
+    harflar.concat(["_"]).forEach(function (h) {
+      if (!guruh[h]) return;
+      html += '<div class="ot-q"><div class="ot-bosh"><span class="ar">' + (ITEM[h] ? ITEM[h].ar : "?") + '</span><small>' + (ITEM[h] ? esc(oqT(ITEM[h].oq)) : "") + '</small></div><div class="ot-jadval">' + guruh[h].map(katak).join("") + '</div></div>';
+    });
+    if (sozlar.length) html += '<div class="ot-sar">' + t("Soʻzlar") + '</div><div class="ot-jadval">' + sozlar.map(katak).join("") + '</div>';
+    if (raqam.length) html += '<div class="ot-sar">' + t("Raqamlar") + '</div><div class="ot-jadval">' + raqam.map(katak).join("") + '</div>';
+    var p = el('<div class="parda"><div class="varaq alifbo-oyna ot-oyna"><div class="ao-bosh"><div><h3>' + t("Ovozlarni tekshirish") + '</h3><small>' +
+      t("Bosib tinglang. Yomon boʻlsa ✕ ni bosing.") + '</small></div><button class="ao-yop" id="ot-yop">' + ik("x") + '</button></div>' +
+      '<div class="ot-ichi">' + html + '</div><button class="tugma" id="ot-yubor"></button></div></div>');
+    modalRoot.innerHTML = ""; modalRoot.appendChild(p);
+    function hisob() { var n = Object.keys(S.yomonOvoz).length; $("#ot-yubor", p).innerHTML = ik("share-2") + " " + t("Yomonlar roʻyxatini yuborish") + " (" + n + ")"; }
+    hisob();
+    p.onclick = function (e) { if (e.target === p) yopModal(); };
+    $("#ot-yop", p).onclick = yopModal;
+    $$(".ot-k", p).forEach(function (k) {
+      var id = k.getAttribute("data-id");
+      $(".ot-tingla", k).onclick = function () { oyna(id); k.classList.remove("chal"); void k.offsetWidth; k.classList.add("chal"); };
+      $(".ot-x", k).onclick = function () {
+        if (S.yomonOvoz[id]) delete S.yomonOvoz[id]; else S.yomonOvoz[id] = 1;
+        k.classList.toggle("yomon", !!S.yomonOvoz[id]); saqla(); hisob();
+      };
+    });
+    $("#ot-yubor", p).onclick = function () {
+      var ids = Object.keys(S.yomonOvoz);
+      var m = "TilBil — yomon ovozlar (" + ids.length + "):\n" + ids.map(function (id) { return id + "  " + (ITEM[id] ? ITEM[id].ar : ""); }).join("\n");
+      if (window.Android && Android.ulash) Android.ulash(m, "TilBil");
+      else if (navigator.share) navigator.share({ text: m }).catch(function () {});
+      else prompt("", m);
+    };
+    orqaga = function () { yopModal(); return true; };
+  }
   function lugatEkran() {
     var sozN = 0, iboraN = 0;
     Object.keys(S.organilgan).forEach(function (id) { if (ITEM[id] && !yakkaHarf(id)) { if (kopSozli(ITEM[id])) iboraN++; else sozN++; } });
@@ -1894,7 +1950,8 @@
         qator(t("Asosiy rang"), '<div class="rang-tanlov">' + Object.keys(RANGLAR).map(function (r) {
           return '<button data-r="' + r + '" class="' + ((S.rang || "yashil") === r ? "on" : "") + '" style="background:' + RANGLAR[r] + '"></button>'; }).join("") + '</div>')) +
       guruh(t("Maʼlumotlar"),
-        qator(t("Zaxira nusxa"), havola("zaxira-s", t("Saqlash / tiklash")))) +
+        qator(t("Zaxira nusxa"), havola("zaxira-s", t("Saqlash / tiklash"))) +
+        qator(t("Ovozlarni tekshirish"), havola("ovoz-tek", t("Ochish")))) +
       '<button class="havola pf-tozala" id="tozala">' + t("Taraqqiyotni oʻchirish") + '</button>' +
       '<div class="pf-versiya">TilBil 0.9.1</div>' +
       '<div class="pf-versiya pf-manba">' + t("Harf ovozlari") + ': Mufti Mohammed Ghiyas Mohiuddin — Al Qaida Al Nooraniya, Qamar Apps (CC BY-SA 4.0). ' + t("Shovqin tozalangan va qisqartirilgan.") + '</div>' +
@@ -1909,7 +1966,7 @@
     $$("[data-ef]").forEach(function (b) { b.onclick = function () { S.effekt = b.getAttribute("data-ef") === "1"; saqla(); chiz(); if (S.effekt) effekt("togri"); }; });
     $$("[data-ti]").forEach(function (b) { b.onclick = function () { S.titroq = b.getAttribute("data-ti") === "1"; saqla(); chiz(); titrat(40); }; });
     $$("[data-yu]").forEach(function (b) { b.onclick = function () { S.yumshoq = b.getAttribute("data-yu") === "1"; saqla(); chiz(); }; });
-    $("#maqsad-s").onclick = maqsadOyna; $("#daraja-s").onclick = darajaOyna; $("#tatil-s").onclick = tatilOyna; $("#zaxira-s").onclick = zaxiraOyna;
+    $("#maqsad-s").onclick = maqsadOyna; $("#daraja-s").onclick = darajaOyna; $("#tatil-s").onclick = tatilOyna; $("#zaxira-s").onclick = zaxiraOyna; $("#ovoz-tek").onclick = ovozTekshir;
     $("#stat-b").onclick = statistikaOyna; $("#ulash-b").onclick = ulashish;
     function eslatmaQoy() {
       var v = ($("#es-vaqt").value || "19:00").split(":"); S.eslatmaVaqt = $("#es-vaqt").value || "19:00"; saqla();

@@ -224,3 +224,7 @@ Yana tinglash|Listen again|Послушать ещё раз
 Qayta tinglash uchun radioga bosing|Tap the radio to listen again|Нажми на радио, чтобы послушать снова
 Harf ovozlari|Letter audio|Озвучка букв
 Shovqin tozalangan va qisqartirilgan.|Noise removed and trimmed.|Шум убран, запись укорочена.
+Ovozlarni tekshirish|Check audio|Проверка озвучки
+Bosib tinglang. Yomon boʻlsa ✕ ni bosing.|Tap to listen. If it sounds wrong, tap ✕.|Нажми, чтобы послушать. Если звучит плохо, нажми ✕.
+Yomonlar roʻyxatini yuborish|Send the list of bad ones|Отправить список плохих
+Soʻzlar|Words|Слова

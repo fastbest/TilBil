@@ -1121,3 +1121,27 @@ body.qora .rd-svg line,body.qora .rd-svg circle[fill="#3a3a3a"]{stroke:#aaa}
 .rd-maslahat{display:flex;align-items:center;justify-content:center;gap:4px;font-size:11.5px;color:var(--xira);font-weight:700;margin:-6px 0 10px}.rd-maslahat .ik{width:13px;height:13px}.rd-savol{margin-bottom:8px}
 
 .pf-manba{margin-top:4px;line-height:1.4;padding:0 16px}
+
+/* Ovozlarni tekshirish */
+.ot-oyna{max-height:88vh;display:flex;flex-direction:column}
+.ot-ichi{overflow-y:auto;flex:1;margin:6px -4px 10px;padding:0 4px}
+.ot-q{display:flex;gap:8px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #EDEDED}
+.ot-bosh{width:46px;flex:none;display:flex;flex-direction:column;align-items:center;color:#777}
+.ot-bosh .ar{font-size:28px;line-height:1.2;color:#1E1E1E}
+.ot-bosh small{font-size:10px;font-weight:700}
+.ot-jadval{flex:1;display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:6px;direction:rtl}
+.ot-sar{font-weight:800;margin:14px 0 6px;color:#777}
+.ot-k{position:relative;direction:ltr}
+.ot-tingla{width:100%;border:2px solid #EDEDED;border-radius:12px;background:#FAFAFA;padding:4px 2px;display:flex;flex-direction:column;align-items:center;font-family:inherit;color:#555}
+.ot-tingla .ar{font-size:24px;line-height:1.35;color:#1E1E1E}
+.ot-tingla small{font-size:9.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.ot-x{position:absolute;top:-5px;right:-5px;width:22px;height:22px;border-radius:50%;border:none;background:#E5E5E5;color:#888;display:flex;align-items:center;justify-content:center;padding:0}
+.ot-x svg{width:13px;height:13px}
+.ot-k.yomon .ot-tingla{border-color:#FF4B4B;background:#FFECEC}
+.ot-k.yomon .ot-x{background:#FF4B4B;color:#fff}
+.ot-k.chal .ot-tingla{animation:ao-chal .35s ease}
+body.qora .ot-q{border-color:#2C3A41}
+body.qora .ot-bosh .ar,body.qora .ot-tingla .ar{color:#F1F7FB}
+body.qora .ot-tingla{background:#1F2A30;border-color:#2C3A41;color:#9BB0BA}
+body.qora .ot-k.yomon .ot-tingla{background:#3A1E22;border-color:#FF4B4B}
+body.qora .ot-x{background:#2C3A41;color:#9BB0BA}
