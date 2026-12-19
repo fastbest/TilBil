@@ -6,6 +6,8 @@ on:
       - 'tools/temizle/kirish/**'
       - 'tools/temizle/yaxshila.py'
       - '.github/workflows/ses-temizle.yml'
+permissions:
+  contents: write
 jobs:
   temizle:
     runs-on: ubuntu-latest
@@ -23,7 +25,11 @@ jobs:
           pip install resemble-enhance
       - name: Temizle
         run: python tools/temizle/yaxshila.py tools/temizle/kirish chiqish
-      - uses: actions/upload-artifact@v4
-        with:
-          name: temiz-ovozlar
-          path: chiqish
+      - name: Natijani saqlash
+        run: |
+          rm -rf tools/temizle/chiqish && mkdir -p tools/temizle/chiqish/tam tools/temizle/chiqish/denoise
+          for d in tam denoise; do for f in chiqish/$d/*.wav; do ffmpeg -v error -i "$f" -ac 1 -ar 44100 -b:a 128k "tools/temizle/chiqish/$d/$(basename "${f%.wav}").mp3"; done; done
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add tools/temizle/chiqish
+          git commit -m "Temizlangan ovozlar (Resemble Enhance)" || exit 0
+          git pull --rebase -q && git push
