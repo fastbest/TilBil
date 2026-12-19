@@ -4,7 +4,7 @@ Natija: app/src/main/assets/web/audio/v/<id>.<n>.mp3 va web/variantlar.js
 """
 import json, os, re, shutil, sys, time, urllib.error, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from bogin_kes import kes
+from bogin_kes import kes, duzla
 
 KEY = os.environ.get("ELEVENLABS_API_KEY", "")
 OVOZ = os.environ.get("ELEVEN_OVOZ", "5vgOKWGgEq9TRKRaWSH0")
@@ -61,6 +61,7 @@ def main():
             if not d: continue
             open(mp3, "wb").write(d)
             if qirq: kes(mp3)
+            duzla(mp3)
             natija[iid].append(str(n)); print("tayyor", iid, n, flush=True)
         q = os.path.join(ROOT, "tools", "temizle", "qori", iid + ".mp3")
         if os.path.exists(q):

@@ -16,7 +16,7 @@ import time
 import urllib.error
 import urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from bogin_kes import kes, takrorli
+from bogin_kes import kes, takrorli, duzla
 
 KEY = os.environ.get("ELEVENLABS_API_KEY", "")
 OVOZ = os.environ.get("ELEVEN_OVOZ", "5vgOKWGgEq9TRKRaWSH0")
@@ -120,6 +120,7 @@ def main():
         os.replace(eng[1], mp3)
         if takrorli(matn):
             kes(mp3)  # «بَ، بَ، بَ» → bitta «بَ»
+        duzla(mp3)  # ovoz balandligini tenglash
         for f in os.listdir(OUT):
             if f.startswith("_tmp"):
                 os.remove(os.path.join(OUT, f))

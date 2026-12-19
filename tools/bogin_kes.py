@@ -64,6 +64,24 @@ def kes(mp3):
     return True
 
 
+def duzla(mp3, maqsad=-17.0):
+    """Ovoz balandligini tenglash: nutq qismining oʻrtacha kuchi ≈ maqsad dBFS (choʻqqi -1 dB dan oshmaydi)."""
+    import array, math
+    pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", mp3, "-f", "s16le", "-ac", "1", "-ar", "16000", "-"], capture_output=True).stdout
+    x = array.array("h", pcm); fr = 160
+    r = [math.sqrt(sum(v * v for v in x[i:i + fr]) / fr) / 32768.0 + 1e-9 for i in range(0, len(x) - fr, fr)]
+    if not r: return False
+    mx = max(r); act = [v for v in r if 20 * math.log10(v / mx) > -25]
+    l = 20 * math.log10(math.sqrt(sum(v * v for v in act) / len(act)))
+    if abs(l - maqsad) <= 1.5: return False
+    tmp = mp3 + ".duz.mp3"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af",
+                    "volume=%.2fdB,alimiter=limit=0.89:attack=2:release=40:level=false" % (maqsad - l),
+                    "-ac", "1", "-ar", "44100", "-b:a", "96k", tmp], check=True)
+    os.replace(tmp, mp3)
+    return True
+
+
 if __name__ == "__main__":
     r = open(os.path.join(WEB, "data.js"), encoding="utf-8").read()
     D = json.loads(r[r.index("{"): r.rindex("}") + 1])
