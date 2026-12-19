@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'tools/temizle/kirish/**'
+      - 'tools/temizle/yaxshila.py'
       - '.github/workflows/ses-temizle.yml'
 jobs:
   temizle:
@@ -20,12 +21,8 @@ jobs:
           pip install --upgrade pip
           pip install torch==2.1.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/cpu
           pip install resemble-enhance
-      - name: Temizle (tam)
-        run: |
-          mkdir -p chiqish/tam chiqish/denoise
-          resemble_enhance tools/temizle/kirish chiqish/tam --device cpu --nfe 64 --solver midpoint --lambd 0.9 --tau 0.5 || resemble_enhance tools/temizle/kirish chiqish/tam --device cpu
-      - name: Temizle (faqat shovqin)
-        run: resemble_enhance tools/temizle/kirish chiqish/denoise --device cpu --denoise_only
+      - name: Temizle
+        run: python tools/temizle/yaxshila.py tools/temizle/kirish chiqish
       - uses: actions/upload-artifact@v4
         with:
           name: temiz-ovozlar
