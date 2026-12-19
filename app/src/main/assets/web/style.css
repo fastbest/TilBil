@@ -1119,3 +1119,5 @@ body.qora .rd-svg line,body.qora .rd-svg circle[fill="#3a3a3a"]{stroke:#aaa}
 .rd-dars .variant{padding:10px 14px}
 .rd-dars .variant .ar{font-size:22px}
 .rd-maslahat{display:flex;align-items:center;justify-content:center;gap:4px;font-size:11.5px;color:var(--xira);font-weight:700;margin:-6px 0 10px}.rd-maslahat .ik{width:13px;height:13px}.rd-savol{margin-bottom:8px}
+
+.pf-manba{margin-top:4px;line-height:1.4;padding:0 16px}

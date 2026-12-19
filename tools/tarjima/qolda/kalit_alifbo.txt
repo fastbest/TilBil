@@ -222,3 +222,5 @@ Radio tinglandi!|Radio show done!|Радио прослушано!
 {n} ta savolga toʻgʻri javob|{n} questions answered correctly|Правильных ответов: {n}
 Yana tinglash|Listen again|Послушать ещё раз
 Qayta tinglash uchun radioga bosing|Tap the radio to listen again|Нажми на радио, чтобы послушать снова
+Harf ovozlari|Letter audio|Озвучка букв
+Shovqin tozalangan va qisqartirilgan.|Noise removed and trimmed.|Шум убран, запись укорочена.

@@ -85,6 +85,8 @@ def main():
         matn = it.get("ses", it["ar"])
         h = hashlib.sha1((MODEL + ovoz + ISHLOV + matn).encode("utf-8")).hexdigest()[:12]
         mp3 = os.path.join(OUT, it["id"] + ".mp3")
+        if man.get(it["id"], {}).get("manba") and os.path.exists(mp3):
+            continue  # qoʻlda qoʻyilgan ovoz (masalan, qori yozuvi) — qayta yaratilmaydi
         if man.get(it["id"], {}).get("h") == h and os.path.exists(mp3):
             continue
         eng = None

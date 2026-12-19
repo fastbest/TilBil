@@ -1897,6 +1897,7 @@
         qator(t("Zaxira nusxa"), havola("zaxira-s", t("Saqlash / tiklash")))) +
       '<button class="havola pf-tozala" id="tozala">' + t("Taraqqiyotni oʻchirish") + '</button>' +
       '<div class="pf-versiya">TilBil 0.9.1</div>' +
+      '<div class="pf-versiya pf-manba">' + t("Harf ovozlari") + ': Mufti Mohammed Ghiyas Mohiuddin — Al Qaida Al Nooraniya, Qamar Apps (CC BY-SA 4.0). ' + t("Shovqin tozalangan va qisqartirilgan.") + '</div>' +
       '</div>' + menyu() + '</div>';
     app.innerHTML = html;
     menyuUlash();
