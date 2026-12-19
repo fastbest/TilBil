@@ -3428,14 +3428,14 @@
  "h_ba_i": {
   "h": "70437278c402",
   "ar": "بِ",
-  "eshitildi": "ده ده ده",
-  "skor": 0.0
+  "skor": 0.0,
+  "manba": "eleven-tanlov-4"
  },
  "h_ba_u": {
   "h": "977be5a75f4c",
   "ar": "بُ",
-  "eshitildi": "بأ بأ بأ",
-  "skor": 0.67
+  "skor": 0.67,
+  "manba": "eleven-tanlov-4"
  },
  "h_ma_a": {
   "h": "547d824f6c01",
@@ -3446,14 +3446,14 @@
  "h_ma_i": {
   "h": "fc94e26570ce",
   "ar": "مِ",
-  "eshitildi": "مي مي مي",
-  "skor": 0.67
+  "skor": 0.67,
+  "manba": "eleven-tanlov-3"
  },
  "h_ma_u": {
   "h": "d8c05e7b2d38",
   "ar": "مُ",
-  "eshitildi": "مأ مأ مأ",
-  "skor": 0.67
+  "skor": 0.67,
+  "manba": "eleven-tanlov-3"
  },
  "h_ka_a": {
   "h": "eb69cc638d9e",
@@ -3464,20 +3464,20 @@
  "h_ka_i": {
   "h": "f13ba77b2a83",
   "ar": "كِ",
-  "eshitildi": "كي كي كي",
-  "skor": 0.67
+  "skor": 0.67,
+  "manba": "eleven-tanlov-4"
  },
  "h_ka_u": {
   "h": "ef521b595a31",
   "ar": "كُ",
-  "eshitildi": "ك",
-  "skor": 0.5
+  "skor": 0.5,
+  "manba": "eleven-tanlov-3"
  },
  "h_bab": {
   "h": "4e0954937a17",
   "ar": "بَابٌ",
-  "eshitildi": "بب",
-  "skor": 0.8
+  "skor": 0.8,
+  "manba": "eleven-tanlov-3"
  },
  "h_qalam": {
   "h": "7dffa4c6aeba",
@@ -3506,8 +3506,8 @@
  "h_ward": {
   "h": "6b9c694ad949",
   "ar": "وَرْدٌ",
-  "eshitildi": "وردو",
-  "skor": 0.86
+  "skor": 0.86,
+  "manba": "eleven-tanlov-4"
  },
  "h_kitab": {
   "h": "3f1ec82da5d2",
@@ -11852,20 +11852,20 @@
  "h_ta_i": {
   "h": "3c02d3d17125",
   "ar": "تِ",
-  "eshitildi": "تي تي تي",
-  "skor": 0.67
+  "skor": 0.67,
+  "manba": "eleven-tanlov-4"
  },
  "h_tha_u": {
   "h": "c6428ccc3d1a",
   "ar": "ثُ",
-  "eshitildi": "س",
-  "skor": 0.0
+  "skor": 0.0,
+  "manba": "eleven-tanlov-3"
  },
  "h_ja_i": {
   "h": "5c834697217e",
   "ar": "جِ",
-  "eshitildi": "ج.. ج.. ج..",
-  "skor": 1.0
+  "skor": 1.0,
+  "manba": "eleven-tanlov-3"
  },
  "h_ha_u": {
   "h": "3b320e8b71d4",
@@ -11876,8 +11876,8 @@
  "h_xa_i": {
   "h": "f4a7b3f078a5",
   "ar": "خِ",
-  "eshitildi": "خي, خي, خي",
-  "skor": 0.67
+  "skor": 0.67,
+  "manba": "eleven-tanlov-4"
  },
  "h_w_ab": {
   "h": "9c7fd1900281",
@@ -11906,14 +11906,14 @@
  "h_w_thabata": {
   "h": "4ad4210a3eff",
   "ar": "ثَبَتَ",
-  "eshitildi": "ثبت",
-  "skor": 1.0
+  "skor": 1.0,
+  "manba": "eleven-tanlov-4"
  },
  "h_da_a": {
   "h": "3100f5033fe3",
   "ar": "دَ",
-  "eshitildi": "دا دا دا",
-  "skor": 0.67
+  "skor": 0.67,
+  "manba": "eleven-tanlov-2"
  },
  "h_za_a": {
   "h": "1d705c7f47ff",
@@ -11954,44 +11954,44 @@
  "h_da_u": {
   "h": "a8f4d97858a7",
   "ar": "دُ",
-  "eshitildi": "ده ده ده",
-  "skor": 0.67
+  "skor": 0.67,
+  "manba": "eleven-tanlov-4"
  },
  "h_za_i": {
   "h": "7d0e44e2f436",
   "ar": "ذِ",
-  "eshitildi": "ز.. ز.. ز..",
-  "skor": 0.0
+  "skor": 0.0,
+  "manba": "eleven-tanlov-4"
  },
  "h_ra_u": {
   "h": "78ca62f5a8b4",
   "ar": "رُ",
-  "eshitildi": "بره ره ره",
-  "skor": 0.6
+  "skor": 0.6,
+  "manba": "eleven-tanlov-3"
  },
  "h_zy_i": {
   "h": "f076575882ad",
   "ar": "زِ",
-  "eshitildi": "زي زي",
-  "skor": 0.57
+  "skor": 0.57,
+  "manba": "eleven-tanlov-3"
  },
  "h_sa_u": {
   "h": "b00d2410a577",
   "ar": "سُ",
-  "eshitildi": "س",
-  "skor": 0.5
+  "skor": 0.5,
+  "manba": "eleven-tanlov-3"
  },
  "h_sha_i": {
   "h": "3439a0eb6c23",
   "ar": "شِ",
-  "eshitildi": "شه شه شه",
-  "skor": 0.67
+  "skor": 0.67,
+  "manba": "eleven-tanlov-3"
  },
  "h_sod_u": {
   "h": "6d6f08dcc694",
   "ar": "صُ",
-  "eshitildi": "سو! سو! سو!",
-  "skor": 0.0
+  "skor": 0.0,
+  "manba": "eleven-tanlov-3"
  },
  "h_w_darasa": {
   "h": "cf76ae6af782",
@@ -12026,8 +12026,8 @@
  "h_zod_a": {
   "h": "caeab8db58d0",
   "ar": "ضَ",
-  "eshitildi": "ذه ذه",
-  "skor": 0.0
+  "skor": 0.0,
+  "manba": "eleven-tanlov-4"
  },
  "h_to_a": {
   "h": "41a7d4a3075f",
@@ -12044,8 +12044,8 @@
  "h_ayn_a": {
   "h": "b7e9d1709b48",
   "ar": "عَ",
-  "eshitildi": "اه اه اه",
-  "skor": 0.0
+  "skor": 0.0,
+  "manba": "eleven-tanlov-2"
  },
  "h_gay_a": {
   "h": "28031bfaa750",
@@ -12068,38 +12068,38 @@
  "h_zod_i": {
   "h": "69658fad4634",
   "ar": "ضِ",
-  "eshitildi": "ب ب ب",
-  "skor": 0.0
+  "skor": 0.0,
+  "manba": "eleven-tanlov-3"
  },
  "h_to_u": {
   "h": "9226bea7f714",
   "ar": "طُ",
-  "eshitildi": "بو بو بو",
-  "skor": 0.0
+  "skor": 0.0,
+  "manba": "eleven-tanlov-4"
  },
  "h_zo_u": {
   "h": "1e1898f01201",
   "ar": "ظُ",
-  "eshitildi": "ز ز",
-  "skor": 0.0
+  "skor": 0.0,
+  "manba": "eleven-tanlov-4"
  },
  "h_ayn_i": {
   "h": "e1cb58222a6f",
   "ar": "عِ",
-  "eshitildi": "ايه؟ ايه؟ ايه؟",
-  "skor": 0.0
+  "skor": 0.0,
+  "manba": "eleven-tanlov-2"
  },
  "h_gay_u": {
   "h": "a021a76af4d8",
   "ar": "غُ",
-  "eshitildi": "ر",
-  "skor": 0.0
+  "skor": 0.0,
+  "manba": "eleven-tanlov-3"
  },
  "h_fa_i": {
   "h": "6200c73a0efd",
   "ar": "فِ",
-  "eshitildi": "ف .. ف .. ف ..",
-  "skor": 1.0
+  "skor": 1.0,
+  "manba": "eleven-tanlov-3"
  },
  "h_qa_u": {
   "h": "7757b1f2d744",
@@ -12134,8 +12134,8 @@
  "h_w_saqata": {
   "h": "45caea55b67a",
   "ar": "سَقَطَ",
-  "eshitildi": "سقط",
-  "skor": 1.0
+  "skor": 1.0,
+  "manba": "eleven-tanlov-3"
  },
  "h_la_a": {
   "h": "bcb154a60cda",
@@ -12152,8 +12152,8 @@
  "h_hh_a": {
   "h": "a5498ff439c7",
   "ar": "هَ",
-  "eshitildi": "ها ها",
-  "skor": 0.57
+  "skor": 0.57,
+  "manba": "eleven-tanlov-4"
  },
  "h_va_a": {
   "h": "c7845bfa1f48",
@@ -12170,20 +12170,20 @@
  "h_la_i": {
   "h": "8dd92ae02949",
   "ar": "لِ",
-  "eshitildi": "للللل",
-  "skor": 0.75
+  "skor": 0.75,
+  "manba": "eleven-tanlov-3"
  },
  "h_na_u": {
   "h": "1c950fafdb78",
   "ar": "نُ",
-  "eshitildi": "لا! لا! لا!",
-  "skor": 0.0
+  "skor": 0.0,
+  "manba": "eleven-tanlov-3"
  },
  "h_hh_u": {
   "h": "6084ae4cc383",
   "ar": "هُ",
-  "eshitildi": "ها .. ها .. ها ..",
-  "skor": 0.67
+  "skor": 0.67,
+  "manba": "eleven-tanlov-3"
  },
  "h_w_kataba": {
   "h": "683384683da1",
@@ -12206,14 +12206,14 @@
  "h_w_valad": {
   "h": "b19d5bfbc911",
   "ar": "وَلَدٌ",
-  "eshitildi": "ولد",
-  "skor": 1.0
+  "skor": 1.0,
+  "manba": "eleven-tanlov-4"
  },
  "h_w_yad": {
   "h": "f19967e3df40",
   "ar": "يَدٌ",
-  "eshitildi": "يد",
-  "skor": 1.0
+  "skor": 1.0,
+  "manba": "eleven-tanlov-4"
  },
  "h_baa": {
   "h": "65e02a1a1e88",
@@ -12254,44 +12254,44 @@
  "h_tan_un": {
   "h": "8c19d4778ea8",
   "ar": "بٌ",
-  "eshitildi": "ب.. ب.. ب..",
-  "skor": 1.0
+  "skor": 1.0,
+  "manba": "eleven-tanlov-4"
  },
  "h_tan_in": {
   "h": "69c6f0728847",
   "ar": "بٍ",
-  "eshitildi": "ب ب ب",
-  "skor": 1.0
+  "skor": 1.0,
+  "manba": "eleven-tanlov-4"
  },
  "h_tan_an": {
   "h": "7cbb5d33ef36",
   "ar": "بًا",
-  "eshitildi": "ب .. ب .. ب",
-  "skor": 0.67
+  "skor": 0.67,
+  "manba": "eleven-tanlov-4"
  },
  "h_al_bab": {
   "h": "2b66ad6f726d",
   "ar": "الْبَابُ",
-  "eshitildi": "الباب",
-  "skor": 1.0
+  "skor": 1.0,
+  "manba": "eleven-tanlov-4"
  },
  "h_al_qamar": {
   "h": "b2c2cece9993",
   "ar": "الْقَمَرُ",
-  "eshitildi": "القمر",
-  "skor": 1.0
+  "skor": 1.0,
+  "manba": "eleven-tanlov-3"
  },
  "h_ash_shams": {
   "h": "a8300c9be04f",
   "ar": "الشَّمْسُ",
-  "eshitildi": "الشمس",
-  "skor": 1.0
+  "skor": 1.0,
+  "manba": "eleven-tanlov-4"
  },
  "h_an_nur": {
   "h": "8a1cbfcffc77",
   "ar": "النُّورُ",
-  "eshitildi": "النور",
-  "skor": 1.0
+  "skor": 1.0,
+  "manba": "eleven-tanlov-3"
  },
  "h_madrasa": {
   "h": "32145ec74d00",

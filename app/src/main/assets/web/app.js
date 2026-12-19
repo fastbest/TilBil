@@ -138,7 +138,8 @@
     if (!S.ovoz) return;
     try {
       if (audio) audio.pause();
-      var vt = S.ovozTanlov && S.ovozTanlov[id];
+      var vt = S.ovozTanlov && S.ovozTanlov[id], VR = window.TILBIL_VARIANT || {};
+      if (vt && !(VR[id] && VR[id].indexOf(vt) >= 0)) vt = null;
       audio = new Audio(vt ? "audio/v/" + id + "." + vt + ".mp3" : "audio/" + id + ".mp3");
       if (sekin) { audio.playbackRate = 0.7; audio.preservesPitch = true; }
       audio.play().catch(function () {});
@@ -1305,6 +1306,7 @@
   function harakatsiz(a) { return (a || "").replace(/[\u064B-\u065F\u0670\u0640]/g, ""); }
   function ovozTekshir() {
     S.yomonOvoz = S.yomonOvoz || {};
+    if (!S.ovozTuzat1) { ["h_ba_u", "h_ba_i", "h_tan_un", "h_tan_in", "h_tan_an", "h_ta_i", "h_tha_u", "h_ja_i", "h_xa_i", "h_da_a", "h_da_u", "h_za_i", "h_ra_u", "h_zy_i", "h_sa_u", "h_sha_i", "h_sod_u", "h_zod_i", "h_zod_a", "h_to_u", "h_zo_u", "h_ayn_a", "h_ayn_i", "h_gay_u", "h_fa_i", "h_ka_i", "h_ka_u", "h_la_i", "h_ma_i", "h_ma_u", "h_na_u", "h_hh_a", "h_hh_u", "h_bab", "h_ward", "h_w_thabata", "h_w_saqata", "h_w_valad", "h_w_yad", "h_al_bab", "h_al_qamar", "h_ash_shams", "h_an_nur"].forEach(function (id) { delete S.yomonOvoz[id]; }); S.ovozTanlov = {}; S.ovozTuzat1 = 1; saqla(); }
     var harflar = harflarRoyxat(), guruh = {}, sozlar = [], raqam = [];
     var hamzaG = { "أ": "ا", "إ": "ا", "آ": "ا", "ء": "ا" };
     Object.keys(ITEM).forEach(function (id) {
