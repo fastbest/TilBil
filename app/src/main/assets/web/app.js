@@ -1269,7 +1269,7 @@
   }
   function halqa(foiz, kat) {
     var r = 21, c = 2 * Math.PI * r;
-    return '<svg class="halqa" viewBox="0 0 52 52" width="' + kat + '" height="' + kat + '"><circle cx="26" cy="26" r="' + r + '" fill="none" stroke="var(--kul)" stroke-width="6"/>' +
+    return '<svg class="foiz-halqa" viewBox="0 0 52 52" width="' + kat + '" height="' + kat + '"><circle cx="26" cy="26" r="' + r + '" fill="none" stroke="var(--kul)" stroke-width="6"/>' +
       '<circle cx="26" cy="26" r="' + r + '" fill="none" stroke="var(--yashil)" stroke-width="6" stroke-linecap="round" stroke-dasharray="' + (c * foiz / 100).toFixed(1) + ' ' + c.toFixed(1) + '" transform="rotate(-90 26 26)"/>' +
       '<text x="26" y="30.5" text-anchor="middle" font-size="12.5" font-weight="900" fill="currentColor">' + foiz + '%</text></svg>';
   }
@@ -1303,7 +1303,7 @@
     orqaga = function () { yopModal(); return true; };
   }
   // Ovozlarni tekshirish: har bir boʻgʻin/soʻzni tinglab, yomonini belgilash
-  function harakatsiz(a) { return (a || "").replace(/[\u064B-\u065F\u0670\u0640]/g, ""); }
+  function harfYadro(a) { return (a || "").replace(/[\u064B-\u065F\u0670\u0640]/g, ""); }
   function ovozTekshir() {
     S.yomonOvoz = S.yomonOvoz || {};
     if (!S.ovozTuzat1) { ["h_ba_u", "h_ba_i", "h_tan_un", "h_tan_in", "h_tan_an", "h_ta_i", "h_tha_u", "h_ja_i", "h_xa_i", "h_da_a", "h_da_u", "h_za_i", "h_ra_u", "h_zy_i", "h_sa_u", "h_sha_i", "h_sod_u", "h_zod_i", "h_zod_a", "h_to_u", "h_zo_u", "h_ayn_a", "h_ayn_i", "h_gay_u", "h_fa_i", "h_ka_i", "h_ka_u", "h_la_i", "h_ma_i", "h_ma_u", "h_na_u", "h_hh_a", "h_hh_u", "h_bab", "h_ward", "h_w_thabata", "h_w_saqata", "h_w_valad", "h_w_yad", "h_al_bab", "h_al_qamar", "h_ash_shams", "h_an_nur"].forEach(function (id) { delete S.yomonOvoz[id]; }); S.ovozTanlov = {}; S.ovozTuzat1 = 1; saqla(); }
@@ -1313,13 +1313,13 @@
       var it = ITEM[id];
       if (id.indexOf("r_") === 0) { raqam.push(id); return; }
       if (id.indexOf("h_") !== 0 || it.harfnom || harflar.indexOf(id) >= 0) return;
-      var x = harakatsiz(it.ar);
+      var x = harfYadro(it.ar);
       if (x.length === 1 || (x.length === 2 && "اوي".indexOf(x.charAt(1)) >= 0 && id.indexOf("h_w_") !== 0)) {
         var b = hamzaG[x.charAt(0)] || x.charAt(0), hid = harflar.filter(function (h) { return ITEM[h].ar === b; })[0] || "_";
         (guruh[hid] = guruh[hid] || []).push(id);
       } else sozlar.push(id);
     });
-    function tartib(id) { var a = ITEM[id].ar, x = harakatsiz(a), h = /\u064B|\u064C|\u064D/.test(a) ? 6 : 0;
+    function tartib(id) { var a = ITEM[id].ar, x = harfYadro(a), h = /\u064B|\u064C|\u064D/.test(a) ? 6 : 0;
       return (x.length - 1) * 3 + h + (/\u0650/.test(a) ? 1 : /\u064F/.test(a) ? 2 : 0); }
     Object.keys(guruh).forEach(function (h) { guruh[h].sort(function (a, b) { return tartib(a) - tartib(b); }); });
     function katak(id) {
@@ -1384,7 +1384,7 @@
   }
   function lugatEkran() {
     var sozN = 0, iboraN = 0;
-    Object.keys(S.organilgan).forEach(function (id) { if (ITEM[id] && !yakkaHarf(id)) { if (kopSozli(ITEM[id])) iboraN++; else sozN++; } });
+    Object.keys(S.organilgan).forEach(function (id) { if (ITEM[id] && !alifboBirlik(id)) { if (kopSozli(ITEM[id])) iboraN++; else sozN++; } });
     var af = alifboFoiz();
     var html = '<div class="ekran">' + yuqoriPanel() + '<div class="sahifa lg-sahifa"><h2>' + t("Lugʻat") + '</h2>' +
       '<div class="pf-stat lg-stat">' +
@@ -1396,7 +1396,7 @@
       t("{n} ta harf yodlangan").replace("{n}", af.yod + "/" + af.jami) + '</small><span class="ak-harflar ar">' +
       harflarRoyxat().slice(0, 14).map(function (id) { return '<i class="' + (sozKuchi(id) >= 3 ? "yod" : sozKuchi(id) >= 1 ? "ozgina" : "") + '">' + ITEM[id].ar + '</i>'; }).join("") + '</span></span>' + ik("chevron-right") + '</button>', bor = false;
     D.units.forEach(function (u) {
-      var ids = [].concat.apply([], u.darslar).filter(function (id, k, a) { return S.organilgan[id] && !yakkaHarf(id) && a.indexOf(id) === k; });
+      var ids = [].concat.apply([], u.darslar).filter(function (id, k, a) { return S.organilgan[id] && !alifboBirlik(id) && a.indexOf(id) === k; });
       if (!ids.length) return;
       bor = true;
       html += '<div class="lugat-bolim">' + (IKON[u.ikon] ? ik(u.ikon) : '<span class="ar">' + u.ikon + '</span>') + " " + t(u.nom) + ' · ' + ids.length + '</div>';
@@ -2308,6 +2308,12 @@
   // ================= F: yozish, harf shakllari, chizish, talaffuz =================
   var BOGLANMAS = ["ا", "د", "ذ", "ر", "ز", "و"];
   var SHAKL_NOM = ["Alohida", "Soʻz boshida", "Soʻz oʻrtasida", "Soʻz oxirida"];
+  // harf, boʻgʻin, choʻziq unli yoki tanvin (lugʻatda soʻz sifatida koʻrsatilmaydi)
+  function alifboBirlik(id) {
+    if (!id || id.slice(0, 2) !== "h_" || !ITEM[id] || id.indexOf("h_w_") === 0) return false;
+    var x = harfYadro(ITEM[id].ar);
+    return x.length === 1 || (x.length === 2 && "اوي".indexOf(x.charAt(1)) >= 0);
+  }
   function yakkaHarf(id) { return id && id.slice(0, 2) === "h_" && ITEM[id] && ITEM[id].ar.length === 1; }
   function harfShakli(h, n) {
     var T = "\u0640", bog = BOGLANMAS.indexOf(h) < 0;
