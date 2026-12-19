@@ -228,3 +228,7 @@ Ovozlarni tekshirish|Check audio|Проверка озвучки
 Bosib tinglang. Yomon boʻlsa ✕ ni bosing.|Tap to listen. If it sounds wrong, tap ✕.|Нажми, чтобы послушать. Если звучит плохо, нажми ✕.
 Yomonlar roʻyxatini yuborish|Send the list of bad ones|Отправить список плохих
 Soʻzlar|Words|Слова
+Yangi variantlar|New versions|Новые варианты
+Har birini tinglab, eng yaxshisini tanlang.|Listen to each one and pick the best.|Послушай каждый и выбери лучший.
+Hamma ovozlar|All audio|Вся озвучка
+Natijani yuborish|Send results|Отправить результат

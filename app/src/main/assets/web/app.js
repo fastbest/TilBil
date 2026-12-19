@@ -138,7 +138,8 @@
     if (!S.ovoz) return;
     try {
       if (audio) audio.pause();
-      audio = new Audio("audio/" + id + ".mp3");
+      var vt = S.ovozTanlov && S.ovozTanlov[id];
+      audio = new Audio(vt ? "audio/v/" + id + "." + vt + ".mp3" : "audio/" + id + ".mp3");
       if (sekin) { audio.playbackRate = 0.7; audio.preservesPitch = true; }
       audio.play().catch(function () {});
     } catch (e) {}
@@ -1324,7 +1325,17 @@
       return '<div class="ot-k' + (S.yomonOvoz[id] ? " yomon" : "") + '" data-id="' + id + '"><button class="ot-tingla"><span class="ar">' + it.ar + '</span><small>' + esc(oqT(it.oq || "")) + '</small></button>' +
         '<button class="ot-x" title="yomon">' + ik("x") + '</button></div>';
     }
+    var VAR = window.TILBIL_VARIANT || {}, vids = Object.keys(VAR).filter(function (id) { return ITEM[id] && VAR[id].length; });
+    S.ovozTanlov = S.ovozTanlov || {};
     var html = "";
+    if (vids.length) {
+      html += '<div class="ot-sar">' + t("Yangi variantlar") + ' · ' + vids.length + '</div><div class="ot-izoh">' + t("Har birini tinglab, eng yaxshisini tanlang.") + '</div>';
+      vids.forEach(function (id) {
+        html += '<div class="ot-var" data-id="' + id + '"><span class="ar">' + ITEM[id].ar + '</span><div class="ot-vb">' + VAR[id].map(function (n) {
+          return '<button data-n="' + n + '" class="' + (S.ovozTanlov[id] === n ? "on" : "") + '">' + (n === "q" ? "Q" : n) + '</button>'; }).join("") + '</div></div>';
+      });
+      html += '<div class="ot-sar">' + t("Hamma ovozlar") + '</div>';
+    }
     harflar.concat(["_"]).forEach(function (h) {
       if (!guruh[h]) return;
       html += '<div class="ot-q"><div class="ot-bosh"><span class="ar">' + (ITEM[h] ? ITEM[h].ar : "?") + '</span><small>' + (ITEM[h] ? esc(oqT(ITEM[h].oq)) : "") + '</small></div><div class="ot-jadval">' + guruh[h].map(katak).join("") + '</div></div>';
@@ -1335,7 +1346,10 @@
       t("Bosib tinglang. Yomon boʻlsa ✕ ni bosing.") + '</small></div><button class="ao-yop" id="ot-yop">' + ik("x") + '</button></div>' +
       '<div class="ot-ichi">' + html + '</div><button class="tugma" id="ot-yubor"></button></div></div>');
     modalRoot.innerHTML = ""; modalRoot.appendChild(p);
-    function hisob() { var n = Object.keys(S.yomonOvoz).length; $("#ot-yubor", p).innerHTML = ik("share-2") + " " + t("Yomonlar roʻyxatini yuborish") + " (" + n + ")"; }
+    function hisob() {
+      var n = Object.keys(S.yomonOvoz).length, tn = Object.keys(S.ovozTanlov).length;
+      $("#ot-yubor", p).innerHTML = ik("share-2") + " " + t("Natijani yuborish") + " (" + (vids.length ? tn + "/" + vids.length + " · " : "") + n + " ✕)";
+    }
     hisob();
     p.onclick = function (e) { if (e.target === p) yopModal(); };
     $("#ot-yop", p).onclick = yopModal;
@@ -1347,9 +1361,19 @@
         k.classList.toggle("yomon", !!S.yomonOvoz[id]); saqla(); hisob();
       };
     });
+    $$(".ot-var", p).forEach(function (r) {
+      var id = r.getAttribute("data-id");
+      $$(".ot-vb button", r).forEach(function (b) { b.onclick = function () {
+        var n = b.getAttribute("data-n");
+        S.ovozTanlov[id] = n; saqla(); hisob();
+        $$(".ot-vb button", r).forEach(function (x) { x.classList.toggle("on", x === b); });
+        oyna(id);
+      }; });
+    });
     $("#ot-yubor", p).onclick = function () {
-      var ids = Object.keys(S.yomonOvoz);
-      var m = "TilBil — yomon ovozlar (" + ids.length + "):\n" + ids.map(function (id) { return id + "  " + (ITEM[id] ? ITEM[id].ar : ""); }).join("\n");
+      var ids = Object.keys(S.yomonOvoz), tl = Object.keys(S.ovozTanlov);
+      var m = (tl.length ? "TilBil — tanlangan variantlar (" + tl.length + "):\n" + tl.map(function (id) { return id + "=" + S.ovozTanlov[id]; }).join("\n") + "\n\n" : "") +
+        "TilBil — yomon ovozlar (" + ids.length + "):\n" + ids.map(function (id) { return id + "  " + (ITEM[id] ? ITEM[id].ar : ""); }).join("\n");
       if (window.Android && Android.ulash) Android.ulash(m, "TilBil");
       else if (navigator.share) navigator.share({ text: m }).catch(function () {});
       else prompt("", m);

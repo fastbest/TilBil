@@ -1,0 +1,38 @@
+name: Ses variantlari (ElevenLabs)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - tools/variant_ids.txt
+      - tools/ses_variant.py
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: ses-yarat
+  cancel-in-progress: false
+jobs:
+  v:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - name: Variantlar
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY2 || secrets.ELEVENLABS_API_KEY }}
+          ELEVEN_OVOZ: "5vgOKWGgEq9TRKRaWSH0"
+        run: python3 tools/ses_variant.py
+      - name: Omborga saqlash
+        run: |
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add app/src/main/assets/web/audio/v app/src/main/assets/web/variantlar.js
+          git commit -m "Ovoz variantlari" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+      - name: APK derlash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run derle.yml --ref main

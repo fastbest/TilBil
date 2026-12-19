@@ -1,0 +1,1 @@
+window.TILBIL_VARIANT = {};

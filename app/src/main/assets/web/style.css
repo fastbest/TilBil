@@ -1145,3 +1145,12 @@ body.qora .ot-bosh .ar,body.qora .ot-tingla .ar{color:#F1F7FB}
 body.qora .ot-tingla{background:#1F2A30;border-color:#2C3A41;color:#9BB0BA}
 body.qora .ot-k.yomon .ot-tingla{background:#3A1E22;border-color:#FF4B4B}
 body.qora .ot-x{background:#2C3A41;color:#9BB0BA}
+.ot-izoh{font-size:12px;color:#888;margin:-2px 0 6px}
+.ot-var{display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid #EDEDED}
+.ot-var .ar{width:64px;font-size:24px;text-align:center;flex:none}
+.ot-vb{display:flex;gap:6px;flex-wrap:wrap}
+.ot-vb button{width:42px;height:38px;border-radius:10px;border:2px solid #E5E5E5;background:#FAFAFA;font:inherit;font-weight:800;color:#555}
+.ot-vb button.on{background:#58CC02;border-color:#46A302;color:#fff}
+body.qora .ot-var{border-color:#2C3A41}
+body.qora .ot-vb button{background:#1F2A30;border-color:#2C3A41;color:#9BB0BA}
+body.qora .ot-vb button.on{background:#58CC02;border-color:#46A302;color:#fff}
