@@ -1312,14 +1312,15 @@
     Object.keys(ITEM).forEach(function (id) {
       var it = ITEM[id];
       if (id.indexOf("r_") === 0) { raqam.push(id); return; }
-      if (id.indexOf("h_") !== 0 || it.harfnom || harflar.indexOf(id) >= 0) return;
+      if (harflar.indexOf(id) >= 0) { (guruh[id] = guruh[id] || []).push(id); return; }
+      if (id.indexOf("h_") !== 0 || it.harfnom) return;
       var x = harfYadro(it.ar);
       if (x.length === 1 || (x.length === 2 && "اوي".indexOf(x.charAt(1)) >= 0 && id.indexOf("h_w_") !== 0)) {
         var b = hamzaG[x.charAt(0)] || x.charAt(0), hid = harflar.filter(function (h) { return ITEM[h].ar === b; })[0] || "_";
         (guruh[hid] = guruh[hid] || []).push(id);
       } else sozlar.push(id);
     });
-    function tartib(id) { var a = ITEM[id].ar, x = harfYadro(a), h = /\u064B|\u064C|\u064D/.test(a) ? 6 : 0;
+    function tartib(id) { if (harflar.indexOf(id) >= 0) return -1; var a = ITEM[id].ar, x = harfYadro(a), h = /\u064B|\u064C|\u064D/.test(a) ? 6 : 0;
       return (x.length - 1) * 3 + h + (/\u0650/.test(a) ? 1 : /\u064F/.test(a) ? 2 : 0); }
     Object.keys(guruh).forEach(function (h) { guruh[h].sort(function (a, b) { return tartib(a) - tartib(b); }); });
     function katak(id) {
@@ -1980,7 +1981,6 @@
         qator(t("Ovozlarni tekshirish"), havola("ovoz-tek", t("Ochish")))) +
       '<button class="havola pf-tozala" id="tozala">' + t("Taraqqiyotni oʻchirish") + '</button>' +
       '<div class="pf-versiya">TilBil 0.9.1</div>' +
-      '<div class="pf-versiya pf-manba">' + t("Harf ovozlari") + ': Mufti Mohammed Ghiyas Mohiuddin — Al Qaida Al Nooraniya, Qamar Apps (CC BY-SA 4.0). ' + t("Shovqin tozalangan va qisqartirilgan.") + '</div>' +
       '</div>' + menyu() + '</div>';
     app.innerHTML = html;
     menyuUlash();

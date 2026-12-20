@@ -3254,170 +3254,170 @@
  "h_alif": {
   "h": "751f12909418",
   "ar": "ا",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "ألف",
+  "skor": 1.0
  },
  "h_ba": {
   "h": "6a97ed190f88",
   "ar": "ب",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "بأ",
+  "skor": 0.8
  },
  "h_ta": {
   "h": "48b8b4bfba02",
   "ar": "ت",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "تأ",
+  "skor": 0.8
  },
  "h_tha": {
   "h": "4fbe0ec777e3",
   "ar": "ث",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "سأ",
+  "skor": 0.4
  },
  "h_jim": {
   "h": "cfd34f12b992",
   "ar": "ج",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "جيم",
+  "skor": 1.0
  },
  "h_ha": {
   "h": "ae63c56c3a84",
   "ar": "ح",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "حق",
+  "skor": 0.4
  },
  "h_xa": {
   "h": "0f48b7bd8b9b",
   "ar": "خ",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "خأ",
+  "skor": 0.8
  },
  "h_dal": {
   "h": "a31a75e2cd04",
   "ar": "د",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "دل",
+  "skor": 0.8
  },
  "h_zal": {
   "h": "8c6a754d1e81",
   "ar": "ذ",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "ذل",
+  "skor": 0.8
  },
  "h_ra": {
   "h": "53a17521cf38",
   "ar": "ر",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "رأ",
+  "skor": 0.8
  },
  "h_zay": {
   "h": "721e7db4b4af",
   "ar": "ز",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "زاي",
+  "skor": 1.0
  },
  "h_sin": {
   "h": "f8fd2bd09bb5",
   "ar": "س",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "سين",
+  "skor": 1.0
  },
  "h_shin": {
   "h": "4a923f6dddff",
   "ar": "ش",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "شين",
+  "skor": 1.0
  },
  "h_sod": {
   "h": "5531f8998244",
   "ar": "ص",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "صد",
+  "skor": 0.8
  },
  "h_zod": {
   "h": "60f71e9d763a",
   "ar": "ض",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "ود",
+  "skor": 0.4
  },
  "h_to": {
   "h": "82e46b2b9cc4",
   "ar": "ط",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "بأ",
+  "skor": 0.4
  },
  "h_zo": {
   "h": "06525cc65401",
   "ar": "ظ",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "وع",
+  "skor": 0.0
  },
  "h_ayn": {
   "h": "76f5837dcc9e",
   "ar": "ع",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "عين",
+  "skor": 1.0
  },
  "h_gayn": {
   "h": "14eaf99d8d95",
   "ar": "غ",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "رين",
+  "skor": 0.67
  },
  "h_fa": {
   "h": "aa22d95c2562",
   "ar": "ف",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "فأ",
+  "skor": 0.8
  },
  "h_qof": {
   "h": "2971f18e8197",
   "ar": "ق",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "باف",
+  "skor": 0.67
  },
  "h_kof": {
   "h": "7c8a56169441",
   "ar": "ك",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "كاف",
+  "skor": 1.0
  },
  "h_lam": {
   "h": "71dc67587347",
   "ar": "ل",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "لَم",
+  "skor": 0.8
  },
  "h_mim": {
   "h": "60a36aa8813a",
   "ar": "م",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "ميم",
+  "skor": 1.0
  },
  "h_nun": {
   "h": "b39eaf06f332",
   "ar": "ن",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "نون",
+  "skor": 1.0
  },
  "h_hha": {
   "h": "b78bb2ff11bb",
   "ar": "ه",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "ها",
+  "skor": 0.8
  },
  "h_vav": {
   "h": "7c3cbe8e3593",
   "ar": "و",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "ووه",
+  "skor": 0.67
  },
  "h_ya": {
   "h": "adec7cc9d3f8",
   "ar": "ي",
-  "skor": 1.0,
-  "manba": "qamar-nooraniya"
+  "eshitildi": "يأ",
+  "skor": 0.8
  },
  "h_ba_a": {
   "h": "dd602b774b1c",
