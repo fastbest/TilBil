@@ -1,0 +1,371 @@
+# TilBil — Ingliz tili A1. Format:
+# @unit id | nom_uz | nom_ru | nom_tr | tavsif_uz | tavsif_ru | tavsif_tr | ikon | cefr
+# --  (yangi dars)
+# id | english | uz | ru | tr [| izoh_uz | izoh_ru | izoh_tr]
+
+@unit e1 | Salomlashish | Приветствие | Selamlaşma | Salom berish va xayrlashish | Здороваться и прощаться | Selamlaşmak ve vedalaşmak | message-circle | A1
+e_hello | Hello! | Salom! | Привет! | Merhaba! | Eng koʻp ishlatiladigan salomlashish. | Самое частое приветствие. | En yaygın selamlaşma.
+e_hi | Hi! | Salom! (norasmiy) | Привет! (неформально) | Selam! (samimi)
+e_goodbye | Goodbye! | Xayr! | До свидания! | Hoşça kal!
+e_bye | Bye! | Xayr! (norasmiy) | Пока! | Görüşürüz! (samimi)
+e_yes | yes | ha | да | evet
+e_no | no | yoʻq | нет | hayır
+--
+e_good_morning | Good morning! | Xayrli tong! | Доброе утро! | Günaydın!
+e_good_afternoon | Good afternoon! | Xayrli kun! | Добрый день! | Tünaydın! (öğleden sonra)
+e_good_evening | Good evening! | Xayrli kech! | Добрый вечер! | İyi akşamlar!
+e_good_night | Good night! | Xayrli tun! | Спокойной ночи! | İyi geceler!
+e_see_you | See you later! | Koʻrishguncha! | Увидимся! | Sonra görüşürüz!
+--
+e_thank_you | Thank you. | Rahmat. | Спасибо. | Teşekkür ederim.
+e_thanks | Thanks! | Rahmat! (norasmiy) | Спасибо! (неформально) | Sağ ol!
+e_welcome_reply | You're welcome. | Arzimaydi. | Пожалуйста. (в ответ) | Rica ederim.
+e_please | please | iltimos | пожалуйста | lütfen
+e_sorry | Sorry! | Kechirasiz! | Извините! | Özür dilerim!
+e_excuse_me | Excuse me. | Kechirasiz. (eʼtibor tortish) | Простите. (привлечь внимание) | Affedersiniz.
+--
+e_how_are_you | How are you? | Qalaysiz? | Как дела? | Nasılsın?
+e_im_fine | I'm fine. | Yaxshiman. | У меня всё хорошо. | İyiyim.
+e_im_fine_thanks | I'm fine, thank you. | Yaxshiman, rahmat. | Хорошо, спасибо. | İyiyim, teşekkür ederim.
+e_and_you | And you? | Sizchi? | А у вас? | Ya sen?
+e_very_well | very well | juda yaxshi | очень хорошо | çok iyi
+e_ok | OK. | Mayli. | Хорошо. | Tamam.
+--
+e_nice_to_meet | Nice to meet you. | Tanishganimdan xursandman. | Приятно познакомиться. | Tanıştığıma memnun oldum.
+e_welcome | Welcome! | Xush kelibsiz! | Добро пожаловать! | Hoş geldiniz!
+e_good_day | Have a good day! | Kuningiz yaxshi oʻtsin! | Хорошего дня! | İyi günler!
+e_hello_how | Hello! How are you? | Salom! Qalaysiz? | Привет! Как дела? | Merhaba! Nasılsın?
+e_good_morning_thanks | Good morning, thank you! | Xayrli tong, rahmat! | Доброе утро, спасибо! | Günaydın, teşekkürler!
+e_sorry_ok | Sorry! — It's OK. | Kechirasiz! — Hechqisi yoʻq. | Извините! — Ничего страшного. | Özür dilerim! — Sorun değil.
+
+@unit e2 | Tanishuv | Знакомство | Tanışma | Ism, qayerdan ekanlik va kasb | Имя, откуда ты и профессия | İsim, nereli olduğun ve meslek | user-round | A1
+e_i | I | men | я | ben | «I» doim katta harf bilan yoziladi. | «I» всегда пишется с большой буквы. | «I» her zaman büyük harfle yazılır.
+e_you | you | sen / siz | ты / вы | sen / siz
+e_he | he | u (erkak) | он | o (erkek)
+e_she | she | u (ayol) | она | o (kadın)
+e_we | we | biz | мы | biz
+e_they | they | ular | они | onlar
+--
+e_i_am | I am | men … man | я (есть) | ben …-im | Inglizchada «to be» feʼli kerak: I am, you are, he/she is. | В английском нужен глагол «to be»: I am, you are, he/she is. | İngilizcede «to be» fiili gerekir: I am, you are, he/she is.
+e_you_are | you are | sen … san / siz … siz | ты (есть) | sen …-sin
+e_he_is | he is | u … (erkak) | он (есть) | o …-dir (erkek)
+e_she_is | she is | u … (ayol) | она (есть) | o …-dir (kadın)
+e_name | name | ism | имя | isim
+e_my_name_is | My name is Anna. | Mening ismim Anna. | Меня зовут Анна. | Benim adım Anna.
+--
+e_whats_your_name | What is your name? | Ismingiz nima? | Как тебя зовут? | Adın ne?
+e_my | my | mening | мой | benim
+e_your | your | sening / sizning | твой / ваш | senin / sizin
+e_i_am_tom | I am Tom. | Men Tomman. | Я Том. | Ben Tom'um.
+e_she_is_anna | She is Anna. | U Anna. | Она Анна. | O Anna.
+e_he_is_ali | He is Ali. | U Ali. | Он Али. | O Ali.
+--
+e_where_from | Where are you from? | Qayerdansiz? | Откуда ты? | Nerelisin?
+e_from_uzb | I am from Uzbekistan. | Men Oʻzbekistondanman. | Я из Узбекистана. | Ben Özbekistanlıyım.
+e_from | from | -dan (qayerdan) | из | -den (nereden)
+e_country | country | mamlakat | страна | ülke
+e_city | city | shahar | город | şehir
+e_from_tashkent | She is from Tashkent. | U Toshkentdan. | Она из Ташкента. | O Taşkentli.
+--
+e_student | student | talaba | студент | öğrenci
+e_teacher | teacher | oʻqituvchi | учитель | öğretmen
+e_doctor | doctor | shifokor | врач | doktor
+e_friend | friend | doʻst | друг | arkadaş
+e_a_student | I am a student. | Men talabaman. | Я студент. | Ben öğrenciyim. | Kasbdan oldin «a» qoʻyiladi: a student, a teacher. | Перед профессией ставится «a»: a student, a teacher. | Meslekten önce «a» konur: a student, a teacher.
+e_he_teacher | He is a teacher. | U oʻqituvchi. | Он учитель. | O bir öğretmen.
+--
+e_man | man | erkak | мужчина | adam
+e_woman | woman | ayol | женщина | kadın
+e_boy | boy | oʻgʻil bola | мальчик | erkek çocuk
+e_girl | girl | qiz bola | девочка | kız çocuk
+e_my_friend | He is my friend. | U mening doʻstim. | Он мой друг. | O benim arkadaşım.
+e_are_you_student | Are you a student? | Siz talabamisiz? | Ты студент? | Öğrenci misin?
+
+@unit e3 | Oila | Семья | Aile | Oila aʼzolari va «have» | Члены семьи и «have» | Aile üyeleri ve «have» | house | A1
+e_family | family | oila | семья | aile
+e_mother | mother | ona | мать | anne
+e_father | father | ota | отец | baba
+e_brother | brother | aka / uka | брат | erkek kardeş
+e_sister | sister | opa / singil | сестра | kız kardeş
+e_parents | parents | ota-ona | родители | anne baba
+--
+e_son | son | oʻgʻil | сын | oğul
+e_daughter | daughter | qiz | дочь | kız (evlat)
+e_child | child | bola | ребёнок | çocuk
+e_children | children | bolalar | дети | çocuklar | «child» → «children»: koʻplik shakli boshqacha. | «child» → «children»: особая форма множественного числа. | «child» → «children»: çoğulu farklıdır.
+e_baby | baby | chaqaloq | малыш | bebek
+e_this_is_mother | This is my mother. | Bu mening onam. | Это моя мама. | Bu benim annem.
+--
+e_grandmother | grandmother | buvi | бабушка | büyükanne
+e_grandfather | grandfather | bobo | дедушка | büyükbaba
+e_husband | husband | er | муж | koca
+e_wife | wife | xotin | жена | eş (kadın)
+e_his | his | uning (erkak) | его | onun (erkek)
+e_her | her | uning (ayol) | её | onun (kadın)
+--
+e_i_have | I have | menda … bor | у меня есть | benim … var
+e_she_has | she has | unda … bor (ayol) | у неё есть | onun … var (kadın)
+e_have_brother | I have a brother. | Mening akam bor. | У меня есть брат. | Bir erkek kardeşim var. | «I/you/we/they have», lekin «he/she has». | «I/you/we/they have», но «he/she has». | «I/you/we/they have», ama «he/she has».
+e_has_two_sisters | She has two sisters. | Uning ikki opasi bor. | У неё две сестры. | Onun iki kız kardeşi var.
+e_her_name | Her name is Lola. | Uning ismi Lola. | Её зовут Лола. | Onun adı Lola.
+e_his_father | His father is a doctor. | Uning otasi shifokor. | Его отец — врач. | Onun babası doktor.
+--
+e_big_family | I have a big family. | Mening katta oilam bor. | У меня большая семья. | Büyük bir ailem var.
+e_love | love | yaxshi koʻrmoq | любить | sevmek
+e_i_love_family | I love my family. | Men oilamni yaxshi koʻraman. | Я люблю свою семью. | Ailemi seviyorum.
+e_do_you_have | Do you have children? | Farzandlaringiz bormi? | У вас есть дети? | Çocuklarınız var mı?
+e_yes_two | Yes, I have two children. | Ha, ikki farzandim bor. | Да, у меня двое детей. | Evet, iki çocuğum var.
+e_our | our | bizning | наш | bizim
+
+@unit e4 | Sonlar | Числа | Sayılar | 1 dan 100 gacha, yosh va telefon | От 1 до 100, возраст и телефон | 1'den 100'e, yaş ve telefon | hash | A1
+e_one | one | bir (1) | один (1) | bir (1)
+e_two | two | ikki (2) | два (2) | iki (2)
+e_three | three | uch (3) | три (3) | üç (3)
+e_four | four | toʻrt (4) | четыре (4) | dört (4)
+e_five | five | besh (5) | пять (5) | beş (5)
+e_zero | zero | nol (0) | ноль (0) | sıfır (0)
+--
+e_six | six | olti (6) | шесть (6) | altı (6)
+e_seven | seven | yetti (7) | семь (7) | yedi (7)
+e_eight | eight | sakkiz (8) | восемь (8) | sekiz (8)
+e_nine | nine | toʻqqiz (9) | девять (9) | dokuz (9)
+e_ten | ten | oʻn (10) | десять (10) | on (10)
+e_number | number | raqam | номер / число | numara
+--
+e_eleven | eleven | oʻn bir (11) | одиннадцать (11) | on bir (11)
+e_twelve | twelve | oʻn ikki (12) | двенадцать (12) | on iki (12)
+e_thirteen | thirteen | oʻn uch (13) | тринадцать (13) | on üç (13) | 13–19: oxiri «-teen». Urgʻu oxirida: thirTEEN. | 13–19: окончание «-teen», ударение в конце: thirTEEN. | 13–19: sonu «-teen», vurgu sonda: thirTEEN.
+e_fifteen | fifteen | oʻn besh (15) | пятнадцать (15) | on beş (15)
+e_twenty | twenty | yigirma (20) | двадцать (20) | yirmi (20)
+e_thirty | thirty | oʻttiz (30) | тридцать (30) | otuz (30) | 30, 40 … 90: oxiri «-ty». Urgʻu boshida: THIRty. | 30–90: окончание «-ty», ударение в начале: THIRty. | 30–90: sonu «-ty», vurgu başta: THIRty.
+--
+e_forty | forty | qirq (40) | сорок (40) | kırk (40)
+e_fifty | fifty | ellik (50) | пятьдесят (50) | elli (50)
+e_hundred | one hundred | yuz (100) | сто (100) | yüz (100)
+e_twenty_one | twenty-one | yigirma bir (21) | двадцать один (21) | yirmi bir (21)
+e_how_many | How many? | Nechta? | Сколько? | Kaç tane?
+e_three_books | three books | uchta kitob | три книги | üç kitap | Koʻplikda soʻz oxiriga «-s» qoʻshiladi: book → books. | Во множественном числе добавляется «-s»: book → books. | Çoğulda sona «-s» eklenir: book → books.
+--
+e_how_old | How old are you? | Necha yoshdasiz? | Сколько тебе лет? | Kaç yaşındasın?
+e_i_am_twenty | I am twenty years old. | Men yigirma yoshdaman. | Мне двадцать лет. | Yirmi yaşındayım.
+e_year | year | yil | год | yıl
+e_age | age | yosh | возраст | yaş
+e_phone_number | phone number | telefon raqami | номер телефона | telefon numarası
+e_my_number | My number is 90 123 45 67. | Mening raqamim 90 123 45 67. | Мой номер 90 123 45 67. | Numaram 90 123 45 67.
+
+@unit e5 | Taom va ichimlik | Еда и напитки | Yiyecek ve içecek | Ovqat, ichimlik, istak va yoqtirish | Еда, напитки, желания и предпочтения | Yemek, içecek, istek ve sevme | utensils | A1
+e_water | water | suv | вода | su
+e_tea | tea | choy | чай | çay
+e_coffee | coffee | qahva | кофе | kahve
+e_milk | milk | sut | молоко | süt
+e_juice | juice | sharbat | сок | meyve suyu
+e_bread | bread | non | хлеб | ekmek
+--
+e_apple | apple | olma | яблоко | elma
+e_an_apple | an apple | bitta olma | (одно) яблоко | bir elma | Unli tovush bilan boshlanadigan soʻzdan oldin «a» emas, «an»: an apple, an egg. | Перед гласным звуком не «a», а «an»: an apple, an egg. | Ünlü sesle başlayan kelimeden önce «a» değil «an»: an apple, an egg.
+e_egg | egg | tuxum | яйцо | yumurta
+e_rice | rice | guruch / palov | рис | pirinç / pilav
+e_meat | meat | goʻsht | мясо | et
+e_soup | soup | shoʻrva | суп | çorba
+--
+e_i_want | I want | men … xohlayman | я хочу | ben … istiyorum
+e_want_tea | I want tea, please. | Choy xohlayman, iltimos. | Я хочу чай, пожалуйста. | Çay istiyorum, lütfen.
+e_i_like | I like | menga … yoqadi | мне нравится | ben … severim
+e_like_apples | I like apples. | Menga olma yoqadi. | Я люблю яблоки. | Elma severim.
+e_dont_like | I don't like coffee. | Men qahvani yoqtirmayman. | Я не люблю кофе. | Kahve sevmem. | Inkor: «do not» = «don't». I don't like … | Отрицание: «do not» = «don't». I don't like … | Olumsuz: «do not» = «don't». I don't like …
+e_do_you_like | Do you like tea? | Choy yoqadimi? | Ты любишь чай? | Çay sever misin?
+--
+e_breakfast | breakfast | nonushta | завтрак | kahvaltı
+e_lunch | lunch | tushlik | обед | öğle yemeği
+e_dinner | dinner | kechki ovqat | ужин | akşam yemeği
+e_hungry | hungry | och | голодный | aç
+e_thirsty | thirsty | chanqagan | хочет пить | susamış
+e_im_hungry | I am hungry. | Qornim och. | Я голоден. | Acıktım.
+--
+e_delicious | delicious | mazali | вкусный | lezzetli
+e_sugar | sugar | shakar | сахар | şeker
+e_salt | salt | tuz | соль | tuz
+e_this_delicious | This soup is delicious. | Bu shoʻrva mazali. | Этот суп вкусный. | Bu çorba lezzetli.
+e_tea_with_sugar | Tea with sugar, please. | Shakarli choy, iltimos. | Чай с сахаром, пожалуйста. | Şekerli çay, lütfen.
+e_eat_drink | We eat bread and drink tea. | Biz non yeymiz va choy ichamiz. | Мы едим хлеб и пьём чай. | Ekmek yiyip çay içiyoruz.
+
+@unit e6 | Ranglar va narsalar | Цвета и вещи | Renkler ve eşyalar | Ranglar, narsalar va sifatlar | Цвета, предметы и прилагательные | Renkler, eşyalar ve sıfatlar | palette | A1
+e_red | red | qizil | красный | kırmızı
+e_blue | blue | koʻk | синий | mavi
+e_green | green | yashil | зелёный | yeşil
+e_yellow | yellow | sariq | жёлтый | sarı
+e_white | white | oq | белый | beyaz
+e_black | black | qora | чёрный | siyah
+--
+e_book | book | kitob | книга | kitap
+e_pen | pen | ruchka | ручка | tükenmez kalem
+e_bag | bag | sumka | сумка | çanta
+e_phone | phone | telefon | телефон | telefon
+e_key | key | kalit | ключ | anahtar
+e_the_book_red | The book is red. | Kitob qizil. | Книга красная. | Kitap kırmızı. | «the» — aniq narsa (aynan shu kitob). «a/an» — istalgan bittasi. | «the» — конкретный предмет, «a/an» — любой один. | «the» belirli bir şey (o kitap); «a/an» herhangi biri.
+--
+e_big | big | katta | большой | büyük
+e_small | small | kichik | маленький | küçük
+e_new | new | yangi | новый | yeni
+e_old | old | eski / keksa | старый | eski / yaşlı
+e_good | good | yaxshi | хороший | iyi
+e_bad | bad | yomon | плохой | kötü
+--
+e_a_big_bag | a big bag | katta sumka | большая сумка | büyük bir çanta | Sifat otdan oldin keladi: a big bag (katta sumka). | Прилагательное стоит перед существительным: a big bag. | Sıfat isimden önce gelir: a big bag.
+e_my_phone_new | My phone is new. | Telefonim yangi. | Мой телефон новый. | Telefonum yeni.
+e_what_color | What color is it? | U qanday rangda? | Какого он цвета? | Ne renk?
+e_it_is_blue | It is blue. | U koʻk. | Он синий. | Mavi.
+e_this | this | bu | это / этот | bu
+e_that | that | ana u | то / тот | şu / o
+--
+e_table | table | stol | стол | masa
+e_chair | chair | stul | стул | sandalye
+e_cup | cup | piyola / chashka | чашка | fincan
+e_car | car | mashina | машина | araba
+e_this_is_my_bag | This is my bag. | Bu mening sumkam. | Это моя сумка. | Bu benim çantam.
+e_that_car_black | That car is black. | Ana u mashina qora. | Та машина чёрная. | Şu araba siyah.
+
+@unit e7 | Vaqt | Время | Zaman | Hafta kunlari, soat va kun qismlari | Дни недели, часы и части дня | Haftanın günleri, saat ve günün bölümleri | clock | A1
+e_day | day | kun | день | gün
+e_week | week | hafta | неделя | hafta
+e_month | month | oy | месяц | ay
+e_today | today | bugun | сегодня | bugün
+e_tomorrow | tomorrow | ertaga | завтра | yarın
+e_yesterday | yesterday | kecha | вчера | dün
+--
+e_monday | Monday | dushanba | понедельник | pazartesi | Hafta kunlari doim katta harf bilan yoziladi. | Дни недели всегда пишутся с большой буквы. | Haftanın günleri her zaman büyük harfle yazılır.
+e_tuesday | Tuesday | seshanba | вторник | salı
+e_wednesday | Wednesday | chorshanba | среда | çarşamba
+e_thursday | Thursday | payshanba | четверг | perşembe
+e_friday | Friday | juma | пятница | cuma
+e_saturday | Saturday | shanba | суббота | cumartesi
+e_sunday | Sunday | yakshanba | воскресенье | pazar
+--
+e_morning | morning | ertalab | утро | sabah
+e_afternoon | afternoon | tushdan keyin | день (после обеда) | öğleden sonra
+e_evening | evening | kechqurun | вечер | akşam
+e_night | night | tun | ночь | gece
+e_today_monday | Today is Monday. | Bugun dushanba. | Сегодня понедельник. | Bugün pazartesi.
+e_on_friday | on Friday | jumada | в пятницу | cuma günü | Kunlar bilan «on»: on Monday, on Friday. | С днями недели — «on»: on Monday. | Günlerle «on»: on Monday.
+--
+e_what_time | What time is it? | Soat necha? | Который час? | Saat kaç?
+e_three_oclock | It is three o'clock. | Soat uch. | Сейчас три часа. | Saat üç.
+e_half_past | half past seven | yetti yarim | половина восьмого | yedi buçuk
+e_hour | hour | soat (vaqt) | час | saat (süre)
+e_minute | minute | daqiqa | минута | dakika
+e_at_eight | at eight o'clock | soat sakkizda | в восемь часов | saat sekizde | Soat bilan «at»: at eight, at 7:30. | Со временем — «at»: at eight. | Saatle «at»: at eight.
+--
+e_every_day | every day | har kuni | каждый день | her gün
+e_i_work | I work every day. | Men har kuni ishlayman. | Я работаю каждый день. | Her gün çalışıyorum.
+e_get_up | I get up at seven. | Men soat yettida turaman. | Я встаю в семь. | Saat yedide kalkarım.
+e_see_tomorrow | See you tomorrow! | Ertaga koʻrishamiz! | Увидимся завтра! | Yarın görüşürüz!
+e_now | now | hozir | сейчас | şimdi
+e_late | late | kech / kechikkan | поздно | geç
+
+@unit e8 | Uy | Дом | Ev | Xonalar, jihozlar va joylashuv | Комнаты, мебель и расположение | Odalar, eşyalar ve yer bildirme | home | A1
+e_house | house | uy | дом | ev
+e_room | room | xona | комната | oda
+e_kitchen | kitchen | oshxona | кухня | mutfak
+e_bedroom | bedroom | yotoqxona | спальня | yatak odası
+e_bathroom | bathroom | hammom | ванная | banyo
+e_garden | garden | bogʻ | сад | bahçe
+--
+e_door | door | eshik | дверь | kapı
+e_window | window | deraza | окно | pencere
+e_bed | bed | karavot | кровать | yatak
+e_sofa | sofa | divan | диван | kanepe
+e_lamp | lamp | chiroq | лампа | lamba
+e_tv | TV | televizor | телевизор | televizyon
+--
+e_in | in | ichida | в | içinde
+e_on | on | ustida | на | üstünde
+e_under | under | ostida | под | altında
+e_next_to | next to | yonida | рядом с | yanında
+e_book_on_table | The book is on the table. | Kitob stol ustida. | Книга на столе. | Kitap masanın üstünde.
+e_cat_under_bed | The bag is under the bed. | Sumka karavot ostida. | Сумка под кроватью. | Çanta yatağın altında.
+--
+e_there_is | There is a sofa in the room. | Xonada divan bor. | В комнате есть диван. | Odada bir kanepe var. | «There is» — «… bor» (birlikda); koʻplikda «There are». | «There is» — «есть» (ед. ч.); во мн. ч. «There are». | «There is» — «… var» (tekil); çoğulda «There are».
+e_there_are | There are two windows. | Ikkita deraza bor. | Есть два окна. | İki pencere var.
+e_where_is | Where is the kitchen? | Oshxona qayerda? | Где кухня? | Mutfak nerede?
+e_here | here | bu yerda | здесь | burada
+e_there | there | u yerda | там | orada
+e_my_room_small | My room is small. | Mening xonam kichik. | Моя комната маленькая. | Odam küçük.
+--
+e_live | live | yashamoq | жить | yaşamak
+e_i_live_in | I live in Samarkand. | Men Samarqandda yashayman. | Я живу в Самарканде. | Semerkant'ta yaşıyorum.
+e_apartment | apartment | kvartira | квартира | daire
+e_floor | floor | qavat / pol | этаж / пол | kat / zemin
+e_on_third_floor | My apartment is on the third floor. | Kvartiram uchinchi qavatda. | Моя квартира на третьем этаже. | Dairem üçüncü katta.
+e_come_in | Come in, please! | Kiring, iltimos! | Входите, пожалуйста! | Buyurun, girin!
+
+@unit e9 | Xarid | Покупки | Alışveriş | Doʻkon, narx va kiyim | Магазин, цены и одежда | Dükkân, fiyat ve kıyafet | shopping-cart | A1
+e_shop | shop | doʻkon | магазин | dükkân
+e_market | market | bozor | рынок | pazar (yer)
+e_money | money | pul | деньги | para
+e_price | price | narx | цена | fiyat
+e_buy | buy | sotib olmoq | покупать | satın almak
+e_sell | sell | sotmoq | продавать | satmak
+--
+e_how_much | How much is it? | Bu qancha turadi? | Сколько это стоит? | Bu ne kadar?
+e_five_dollars | It is five dollars. | Besh dollar. | Это стоит пять долларов. | Beş dolar.
+e_cheap | cheap | arzon | дешёвый | ucuz
+e_expensive | expensive | qimmat | дорогой | pahalı
+e_too_expensive | It is too expensive. | Bu juda qimmat. | Это слишком дорого. | Bu çok pahalı.
+e_card_cash | Card or cash? | Karta bilanmi yoki naqdmi? | Картой или наличными? | Kart mı nakit mi?
+--
+e_shirt | shirt | koʻylak (erkak) | рубашка | gömlek
+e_dress | dress | koʻylak (ayol) | платье | elbise
+e_shoes | shoes | poyabzal / tufli | обувь / туфли | ayakkabı
+e_jacket | jacket | kurtka | куртка | ceket
+e_hat | hat | shlyapa / doʻppi | шапка / шляпа | şapka
+e_size | size | oʻlcham | размер | beden
+--
+e_want_to_buy | I want to buy shoes. | Men poyabzal sotib olmoqchiman. | Я хочу купить обувь. | Ayakkabı almak istiyorum.
+e_can_i_help | Can I help you? | Sizga yordam bera olamanmi? | Чем могу помочь? | Yardımcı olabilir miyim?
+e_just_looking | I'm just looking. | Shunchaki koʻryapman. | Я просто смотрю. | Sadece bakıyorum.
+e_can_i_try | Can I try it on? | Kiyib koʻrsam boʻladimi? | Можно примерить? | Deneyebilir miyim?
+e_ill_take_it | I'll take it. | Buni olaman. | Я возьму это. | Bunu alıyorum.
+e_this_shirt_blue | This shirt is blue. | Bu koʻylak koʻk. | Эта рубашка синяя. | Bu gömlek mavi.
+--
+e_open | open | ochiq | открыто | açık
+e_closed | closed | yopiq | закрыто | kapalı
+e_bag_please | A bag, please. | Paket bering, iltimos. | Пакет, пожалуйста. | Bir poşet, lütfen.
+e_here_you_are | Here you are. | Mana, oling. | Вот, пожалуйста. | Buyurun.
+e_receipt | receipt | chek | чек | fiş
+e_the_shop_open | The shop is open. | Doʻkon ochiq. | Магазин открыт. | Dükkân açık.
+
+@unit e10 | Shahar va yoʻl | Город и дорога | Şehir ve yol | Joylar, transport va yoʻl soʻrash | Места, транспорт и как спросить дорогу | Yerler, ulaşım ve yol sorma | map-pin | A1
+e_street | street | koʻcha | улица | sokak
+e_school | school | maktab | школа | okul
+e_hospital | hospital | kasalxona | больница | hastane
+e_bank | bank | bank | банк | banka
+e_hotel | hotel | mehmonxona | гостиница | otel
+e_park | park | bogʻ (park) | парк | park
+--
+e_bus | bus | avtobus | автобус | otobüs
+e_taxi | taxi | taksi | такси | taksi
+e_train | train | poyezd | поезд | tren
+e_airport | airport | aeroport | аэропорт | havalimanı
+e_station | station | bekat / vokzal | станция / вокзал | istasyon
+e_by_bus | by bus | avtobusda | на автобусе | otobüsle | Transport bilan «by»: by bus, by taxi, by train. | С транспортом — «by»: by bus, by taxi. | Ulaşım araçlarıyla «by»: by bus, by taxi.
+--
+e_left | left | chap | налево / левый | sol
+e_right | right | oʻng | направо / правый | sağ
+e_straight | straight on | toʻgʻriga | прямо | düz
+e_near | near | yaqin | близко | yakın
+e_far | far | uzoq | далеко | uzak
+e_turn_left | Turn left. | Chapga buriling. | Поверните налево. | Sola dönün.
+--
+e_where_bank | Where is the bank? | Bank qayerda? | Где банк? | Banka nerede?
+e_its_near | It is near the park. | U park yaqinida. | Он рядом с парком. | Parkın yakınında.
+e_go_straight | Go straight on. | Toʻgʻriga yuring. | Идите прямо. | Düz gidin.
+e_is_it_far | Is it far? | Uzoqmi? | Это далеко? | Uzak mı?
+e_on_the_right | It is on the right. | U oʻng tomonda. | Это справа. | Sağda.
+e_excuse_me_where | Excuse me, where is the station? | Kechirasiz, bekat qayerda? | Простите, где станция? | Affedersiniz, istasyon nerede?
+--
+e_go | go | bormoq | идти / ехать | gitmek
+e_i_go_by_bus | I go to school by bus. | Men maktabga avtobusda boraman. | Я езжу в школу на автобусе. | Okula otobüsle gidiyorum.
+e_ticket | ticket | chipta | билет | bilet
+e_one_ticket | One ticket, please. | Bitta chipta, iltimos. | Один билет, пожалуйста. | Bir bilet, lütfen.
+e_map | map | xarita | карта | harita
+e_lost | I am lost. | Men adashib qoldim. | Я заблудился. | Kayboldum.

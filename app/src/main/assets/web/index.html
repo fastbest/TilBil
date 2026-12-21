@@ -10,11 +10,16 @@
 <div id="app"></div>
 <div id="modal-root"></div>
 <script src="ikonlar.js"></script>
-<script src="data.js"></script>
-<script src="suhbat.js"></script>
-<script src="qollanma.js"></script>
-<script src="tarjima.js"></script>
-<script src="variantlar.js"></script>
+<script>
+/* Kurs: «ar» (arab tili) yoki «en» (ingliz tili). Har bir kursning oʻz maʼlumoti, ovozlari va holati bor. */
+(function () {
+  var k = "ar"; try { k = localStorage.getItem("tilbil_kurs") || "ar"; } catch (e) {}
+  if (k !== "en") k = "ar";
+  window.TILBIL_KURS = k;
+  var f = k === "en" ? ["en/data.js", "en/qollanma.js", "tarjima.js", "en/tarjima.js"] : ["data.js", "suhbat.js", "qollanma.js", "tarjima.js", "variantlar.js"];
+  document.write(f.map(function (x) { return '<script src="' + x + '"><\/script>'; }).join(""));
+})();
+</script>
 <script src="app.js"></script>
 </body>
 </html>

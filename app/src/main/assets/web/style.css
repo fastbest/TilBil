@@ -1154,3 +1154,18 @@ body.qora .ot-var{border-color:#2C3A41}
 body.qora .ot-vb button{background:#1F2A30;border-color:#2C3A41;color:#9BB0BA}
 body.qora .ot-vb button.on{background:#58CC02;border-color:#46A302;color:#fff}
 .foiz-halqa{flex:none;display:block}
+
+/* ===== Ingliz tili kursi: chapdan oʻngga, oddiy shrift ===== */
+body.kurs-en .ar{font-family:inherit;direction:ltr;unicode-bidi:normal;font-weight:700}
+body.kurs-en .javob-qator,body.kurs-en .soz-bank,body.kurs-en .sozlar,body.kurs-en .tanlov-qator{direction:ltr}
+body.kurs-en .hq-yorliq b.ar{font-size:15px}
+body.kurs-en .hq-yorliq.chapda b.ar{text-align:right}
+body.kurs-en .karta .ar,body.kurs-en .savol-qator .ar{font-size:30px;line-height:1.25}
+body.kurs-en .lugat-qator .ar{font-size:18px;text-align:right}
+.kurs-en-b{font-weight:900;font-size:13px;letter-spacing:-.3px}
+.kurs-tanlov .kurs-karta{padding:8px 12px}
+.kurs-tanlov .kurs-qator small{font-size:11px}
+.kurslar-oyna{max-height:88vh;overflow-y:auto}
+.kurslar-oyna h3{margin:0 0 2px}
+.kurslar-oyna>small{display:block;color:var(--xira);font-weight:700;margin-bottom:12px}
+.kurslar-oyna .kurs-tanlov{padding:0}

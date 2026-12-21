@@ -1,13 +1,30 @@
 (function () {
   "use strict";
 
+  var KURS = window.TILBIL_KURS === "en" ? "en" : "ar";   // oʻrganilayotgan til
+  var EN = KURS === "en";
+  var AUDIO = EN ? "en/audio/" : "audio/";
   var D = window.TILBIL_DATA;
   var ITEM = {};
   D.items.forEach(function (it) { ITEM[it.id] = it; });
 
   var MAX_YURAK = 5;
   var YURAK_DAQIQA = 30;           // har 30 daqiqada 1 yurak tiklanadi
-  var KALIT = "tilbil_v1";
+  var KALIT = EN ? "tilbil_en_v1" : "tilbil_v1";
+  // Kurslar oʻrtasida umumiy sozlamalar (til, mavzu, ovoz va h.k.)
+  var UMUMIY = ["til", "alifbo", "ovoz", "qora", "rang", "effekt", "titroq", "yumshoq", "eslatma", "eslatmaVaqt", "eslatmaSorildi", "maqsad",
+    "xp", "seriya", "oxirgiKun", "xpKun", "elmas", "muzlatgich", "muzKunlar", "yurak", "yurakVaqt", "tatil", "rozet", "avatar"]; // seriya, XP, olmos — hamma kurslar uchun bitta
+  function kursgaOt(k, til) {
+    try {
+      var bu = JSON.parse(localStorage.getItem(KALIT) || "{}"), kal = k === "en" ? "tilbil_en_v1" : "tilbil_v1";
+      var u = JSON.parse(localStorage.getItem(kal) || "null") || {};
+      UMUMIY.forEach(function (x) { if (bu[x] != null) u[x] = bu[x]; });
+      if (til) u.til = til;
+      localStorage.setItem(kal, JSON.stringify(u));
+      localStorage.setItem("tilbil_kurs", k);
+    } catch (e) {}
+    location.reload();
+  }
 
   // ---------- Holat ----------
   var S = yukla();
@@ -99,8 +116,12 @@
   }
   // Interfeys tili: uz (lotin/kirill), en, ru. Tarjimalar tarjima.js da (kalit — oʻzbekcha matn)
   var TR = window.TILBIL_TARJIMA || {};
+  var EN_MATN = { "Arab tilida qanday boʻladi?": "Ingliz tilida qanday boʻladi?", "Arab tiliga tarjima qiling": "Ingliz tiliga tarjima qiling",
+    "TilBil ilovasida arab tilini oʻrganyapman!": "TilBil ilovasida ingliz tilini oʻrganyapman!", "TilBil'da arab tili darsini tugatdim!": "TilBil'da ingliz tili darsini tugatdim!",
+    "Navbat sizda: shu maʼnoni arabcha ayting": "Navbat sizda: shu maʼnoni inglizcha ayting" };
   function t(s) {
-    if (S.til === "en" || S.til === "ru") {
+    if (EN && EN_MATN[s]) s = EN_MATN[s];
+    if (S.til === "en" || S.til === "ru" || S.til === "tr") {
       var l = TR[S.til]; if (!l || s == null) return s;
       if (l[s] != null) return l[s];
       var q = String(s), tr = q.trim();
@@ -110,11 +131,12 @@
     return S.alifbo === "kirill" ? kirill(s) : s;
   }
   // Arabcha soʻz oʻqilishi (transliteratsiya): ruslar uchun kirillcha
-  var TART = { en: { dars: "Lesson", suhbat: "Dialogue", "boʻlim": "Section", daraja: "Level" }, ru: { dars: "Урок", suhbat: "Диалог", "boʻlim": "Раздел", daraja: "Уровень" } };
-  function tart(n, s) { if (S.til === "en" || S.til === "ru") return TART[S.til][s] + " " + n; return n + "-" + t(s); }
+  var TART = { en: { dars: "Lesson", suhbat: "Dialogue", "boʻlim": "Section", daraja: "Level" }, ru: { dars: "Урок", suhbat: "Диалог", "boʻlim": "Раздел", daraja: "Уровень" },
+    tr: { dars: "Ders", suhbat: "Diyalog", "boʻlim": "Bölüm", daraja: "Seviye" } };
+  function tart(n, s) { if (S.til === "tr") return n + ". " + TART.tr[s]; if (S.til === "en" || S.til === "ru") return TART[S.til][s] + " " + n; return n + "-" + t(s); }
   function oqT(s) {
     if (S.til === "ru") return rusOq(s || "");
-    if (S.til === "en") return s || "";
+    if (S.til === "en" || S.til === "tr") return s || "";
     return t(s || "");
   }
   function rusOq(s) {
@@ -140,7 +162,7 @@
       if (audio) audio.pause();
       var vt = S.ovozTanlov && S.ovozTanlov[id], VR = window.TILBIL_VARIANT || {};
       if (vt && !(VR[id] && VR[id].indexOf(vt) >= 0)) vt = null;
-      audio = new Audio(vt ? "audio/v/" + id + "." + vt + ".mp3" : "audio/" + id + ".mp3");
+      audio = new Audio(vt ? AUDIO + "v/" + id + "." + vt + ".mp3" : AUDIO + id + ".mp3");
       if (sekin) { audio.playbackRate = 0.7; audio.preservesPitch = true; }
       audio.play().catch(function () {});
     } catch (e) {}
@@ -238,7 +260,7 @@
     var jd = joriyDaraja();
     var p = el('<div class="parda"><div class="varaq daraja-oyna"><h3>' + ik("signal") + ' ' + t("Darajamni oʻzgartirish") + '</h3><p class="izoh-matn">' +
       t("Yuqoriroq darajaga qisqa test orqali oʻtasiz. Pastroq darajani tanlasangiz, oʻsha joydan qayta boshlaysiz.") + '</p>' +
-      DARAJALAR.map(function (x) {
+      DARAJALAR.filter(function (x) { return darajaBoshi(x[0]) >= 0; }).map(function (x) {
         return '<button class="tanlov daraja-tanlov' + (x[0] === jd ? " tanlangan" : "") + '" data-dg="' + x[0] + '"><span class="bayroq">' + ik(x[2]) + '</span><span>' + x[1] +
           (x[0] === jd ? ' · ' + t("hozirgi") : "") + '<small>' + t(x[3]) + '</small></span></button>';
       }).join("") + '<button class="tugma oq" id="dg-yop">' + t("Yopish") + '</button></div></div>');
@@ -504,6 +526,7 @@
 
   // ================= Soʻzga bosib tarjima (glossariy) =================
   function arNorm(s) {
+    if (EN) return enNorm(s);
     return (s || "").replace(/[\u064B-\u0652\u0670\u0640]/g, "").replace(/[أإآٱ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه")
       .replace(/[؟،.!?«»:؛"']/g, "").trim();
   }
@@ -526,6 +549,11 @@
     var n = arNorm(w);
     function sina(x, old, ort) { return GLOSS[x] ? { it: GLOSS[x], old: old, ort: ort } : null; }
     var r = sina(n, [], null); if (r) return r;
+    if (EN) { // books → book, it's → it is
+      var en = [n.replace(/'s$/, ""), n.replace(/es$/, ""), n.replace(/s$/, ""), n.replace(/ies$/, "y")];
+      for (var e = 0; e < en.length; e++) if (en[e] !== n && (r = sina(en[e], [], null))) return r;
+      return null;
+    }
     var bosh = [[n, []]];
     ["و", "ف"].forEach(function (p) { if (n.length > 3 && n.indexOf(p) === 0) bosh.push([n.slice(1), [p]]); });
     bosh.slice().forEach(function (b) {
@@ -664,7 +692,7 @@
   var RANGLAR = { yashil: "#FFC20E", zumrad: "#20B486", kok: "#1CB0F6", binafsha: "#A560E8", olov: "#FF9600" };
   function mavzuQoy() {
     var b = document.body;
-    b.classList.toggle("qora", !!S.qora);
+    b.classList.toggle("qora", !!S.qora); b.classList.toggle("kurs-en", EN);
     Object.keys(RANGLAR).forEach(function (r) { b.classList.toggle("rang-" + r, S.rang === r && r !== "yashil"); }); b.classList.toggle("ari", ariMavzu());
     document.documentElement.classList.toggle("qora", !!S.qora);
     try { if (window.Android && Android.ranglar) Android.ranglar(S.qora ? "#131F24" : "#FFFFFF", !!S.qora); } catch (e) {}
@@ -698,6 +726,7 @@
   }
   function menyu() {
     var m = [["xarita", "house", "Darslar"], ["suhbat", "message-circle", "Suhbat"], ["vazifa", "list-checks", "Vazifa"], ["lugat", "book-open", "Lugʻat"], ["profil", "chart-column", "Profil"]];
+    if (EN) m = m.filter(function (x) { return x[0] !== "suhbat"; });
     return '<nav class="menyu">' + m.map(function (x) {
       var nuqta = x[0] === "vazifa" && (S.vazifaBelgi || (S.vazifa && S.vazifa.sana === bugun() && S.vazifa.royxat.some(function (v) { return v.tayyor && !v.ochildi; })));
       return '<button data-s="' + x[0] + '" class="' + (sahifa === x[0] ? "faol" : "") + '"><span>' + ik(x[1]) + (nuqta ? '<i class="nuqta"></i>' : "") + '</span>' + t(x[2]) + '</button>';
@@ -715,8 +744,40 @@
     S.til = til; if (til !== "uz") S.alifbo = "lotin"; saqla();
     document.documentElement.lang = til;
   }
+  // Kurslar: [kurs, ona tili, kod, «ona tilim», til nomi, «oʻrganaman», oʻrganiladigan til, belgi, izoh]
+  var KURSLAR = [
+    ["ar", "uz", "UZ", "Ona tilim", "Oʻzbekcha", "Oʻrganaman", "Arab tili", '<span class="ar">ع</span>', "Lotin yoki kirill alifbosi keyingi qadamda tanlanadi"],
+    ["ar", "en", "EN", "I speak", "English", "I'm learning", "Arabic", '<span class="ar">ع</span>', ""],
+    ["ar", "ru", "RU", "Мой язык", "Русский", "Изучаю", "Арабский", '<span class="ar">ع</span>', ""],
+    ["en", "uz", "UZ", "Ona tilim", "Oʻzbekcha", "Oʻrganaman", "Ingliz tili", '<span class="kurs-en-b">Aa</span>', ""],
+    ["en", "ru", "RU", "Мой язык", "Русский", "Изучаю", "Английский", '<span class="kurs-en-b">Aa</span>', ""],
+    ["en", "tr", "TR", "Ana dilim", "Türkçe", "Öğreniyorum", "İngilizce", '<span class="kurs-en-b">Aa</span>', ""]];
+  function kursKartalar() {
+    return '<div class="kurs-tanlov">' + KURSLAR.map(function (x) {
+      var on = KURS === x[0] && (S.til || "uz") === x[1];
+      return '<button class="kurs-karta' + (on ? " on" : "") + '" data-kurs="' + x[0] + '" data-til="' + x[1] + '"><span class="kurs-kod">' + x[2] + '</span>' +
+        '<span class="kurs-matn"><span class="kurs-qator"><small>' + x[3] + '</small><b>' + x[4] + '</b></span>' +
+        '<span class="kurs-qator"><small>' + x[5] + '</small><b class="kurs-ar">' + x[6] + ' ' + x[7] + '</b></span>' +
+        (x[8] && on ? '<span class="kurs-izoh">' + x[8] + '</span>' : "") + '</span>' +
+        '<span class="kurs-belgi">' + ik("check") + '</span></button>'; }).join("") + '</div>';
+  }
+  function kursKartaUlash(keyin) {
+    $$(".kurs-karta").forEach(function (b) { b.onclick = function () {
+      var k = b.getAttribute("data-kurs"), til = b.getAttribute("data-til");
+      if (k !== KURS) return kursgaOt(k, til);
+      tilQoy(til); keyin();
+    }; });
+  }
+  function kurslarOyna() {
+    var p = el('<div class="parda"><div class="varaq kurslar-oyna"><h3>' + t("Kursni tanlang") + '</h3><small>' + t("Har bir kursda taraqqiyot alohida saqlanadi.") + '</small>' + kursKartalar() + '</div></div>');
+    modalRoot.innerHTML = ""; modalRoot.appendChild(p);
+    p.onclick = function (e) { if (e.target === p) yopModal(); };
+    kursKartaUlash(function () { yopModal(); chiz(); });
+    orqaga = function () { yopModal(); return true; };
+  }
   function kirishEkran(q) {
-    var oldingiQ = q === 2 ? 0 : q === 4 && S.til !== "uz" ? 2 : q - 1;
+    var bosh2 = S.til === "uz" ? 3 : 0;
+    var oldingiQ = q === 3 ? 0 : q === 4 ? bosh2 : q === 5 ? (EN ? bosh2 : 4) : q - 1;
     orqaga = q > 0 ? function () { kirishEkran(oldingiQ); return true; } : null;
     var tugmaMatn = t("Davom etish"), html;
     if (q === 0) {
@@ -724,15 +785,7 @@
       html = '<div class="ekran kirish"><div class="logo-katta">' + LOGO_SVG +
         '<div class="nom">TilBil</div><p>' + t("Tillarni oʻyin orqali, internetsiz oʻrganing!") + '</p></div>' +
         // Kurs tanlash: har bir karta oʻz tilida yozilgan — «qaysi tilda oʻrganaman → nimani oʻrganaman»
-        '<div class="kurs-tanlov">' + [
-          ["uz", "UZ", "Ona tilim", "Oʻzbekcha", "Oʻrganaman", "Arab tili", "Lotin yoki kirill alifbosi keyingi qadamda tanlanadi"],
-          ["en", "EN", "I speak", "English", "I'm learning", "Arabic", ""],
-          ["ru", "RU", "Мой язык", "Русский", "Изучаю", "Арабский", ""]].map(function (x) {
-          return '<button class="kurs-karta' + (S.til === x[0] ? " on" : "") + '" data-til="' + x[0] + '"><span class="kurs-kod">' + x[1] + '</span>' +
-            '<span class="kurs-matn"><span class="kurs-qator"><small>' + x[2] + '</small><b>' + x[3] + '</b></span>' +
-            '<span class="kurs-qator"><small>' + x[4] + '</small><b class="kurs-ar">' + x[5] + ' <span class="ar">ع</span></b></span>' +
-            (x[6] ? '<span class="kurs-izoh">' + x[6] + '</span>' : "") + '</span>' +
-            '<span class="kurs-belgi">' + ik("check") + '</span></button>'; }).join("") + '</div>' +
+        kursKartalar() +
         '<button class="tugma" id="keyingi">' + t("Boshlash") + '</button></div>';
     } else if (q === 1) {
       html = '<div class="ekran"><div class="kirish"><div class="qadamlar"><i class="on"></i><i></i><i></i><i></i></div>' +
@@ -770,7 +823,7 @@
     }
     if (q === 6) return eslatmaEkran(function () { darajaQoy(S.boshDaraja); }, function () { kirishEkran(5); });
     app.innerHTML = html;
-    $$(".til-chip,.kurs-karta").forEach(function (b) { b.onclick = function () { tilQoy(b.getAttribute("data-til")); kirishEkran(0); }; });
+    kursKartaUlash(function () { kirishEkran(0); });
     $$(".tanlov[data-a]").forEach(function (b) {
       b.onclick = function () { S.alifbo = b.getAttribute("data-a"); saqla(); kirishEkran(3); };
     });
@@ -784,8 +837,9 @@
       b.onclick = function () { xabar("hourglass", t("Tez kunda!"), t("Bu til hozircha tayyorlanmoqda. Hozircha Oʻzbekcha → Arabcha mavjud.")); };
     });
     $("#keyingi").onclick = function () {
-      if (q === 0) return kirishEkran(2);
-      if (q === 2) return kirishEkran(S.til === "uz" ? 3 : 4);
+      if (EN && q !== 6) S.boshDaraja = 0; // ingliz kursi: hozircha A1 dan boshlanadi
+      if (q === 0 || q === 2) return kirishEkran(S.til === "uz" ? 3 : EN ? 5 : 4);
+      if (q === 3) return kirishEkran(EN ? 5 : 4);
       if (q < 4) return kirishEkran(q + 1);
       if (S.boshDaraja == null) return xabar("mouse-pointer-click", t("Bittasini tanlang"), t("Darajangizni tanlang, shunga qarab darslarni moslaymiz."));
       if (q === 4) return kirishEkran(5);
@@ -1052,6 +1106,7 @@
     // daraja tanlash satri: har bir darajaning foizi
     var DAR = [["0", "Pre-A1"], ["A1", "A1"], ["A2", "A2"], ["B1", "B1"], ["B2+", "B2"]];
     function darajaGuruh(c) { c = String(c || ""); return c.indexOf("Pre") === 0 ? "0" : c.indexOf("A1") === 0 ? "A1" : c.indexOf("A2") === 0 ? "A2" : c.indexOf("B1") === 0 ? "B1" : "B2+"; }
+    DAR = DAR.filter(function (d) { return Y.bolimlar.some(function (bo) { return darajaGuruh(bo.cefr) === d[0]; }); }); // kursda bor darajalar
     var darHtml = '<div class="daraja-satr" id="daraja-satr">' + DAR.map(function (d) {
       var jami = 0, bitdi = 0, birinchi = -1;
       Y.bolimlar.forEach(function (bo, bi) {
@@ -1201,7 +1256,7 @@
     var ilk = i;
     var sarlavha = t(u.nom) + (d.d === 0 ? "" : ", " + tart(d.d + 1, "dars")) + t(": sakrash");
     var p = el('<div class="parda"><div class="varaq"><h3>' + ik("rocket") + ' ' + sarlavha + '</h3><p>' +
-      t("Oldingi darslarni bilsangiz, test topshirib «") + esc(t(u.nom)) + (S.til === "en" || S.til === "ru" ? "» (" + tart(d.d + 1, "dars") + "). " : "» — " + (d.d + 1) + "-") + t("darsdan boshlang. 3 ta xato qilsangiz, test tugaydi.") +
+      t("Oldingi darslarni bilsangiz, test topshirib «") + esc(t(u.nom)) + (S.til === "en" || S.til === "ru" || S.til === "tr" ? "» (" + tart(d.d + 1, "dars") + "). " : "» — " + (d.d + 1) + "-") + t("darsdan boshlang. 3 ta xato qilsangiz, test tugaydi.") +
       '</p><button class="tugma kok" id="test">' + t("Testni boshlash") + '</button>' +
       '<button class="tugma oq" id="yoq">' + t("Bekor qilish") + '</button></div></div>');
     modalRoot.innerHTML = ""; modalRoot.appendChild(p);
@@ -1393,9 +1448,9 @@
       '<div><span class="r-yashil">' + ik("message-circle") + '</span><b>' + iboraN + '</b><small>' + t("ibora va gap") + '</small></div>' +
       '<button id="tm-srs"><span class="r-kok">' + ik("refresh-cw") + '</span><b>' + muddatiKelgan().length + '</b><small>' + t("takrorlash") + '</small></button>' +
       '<button id="tm-xato"><span class="r-qizil">' + ik("circle-x") + '</span><b class="qizil">' + (S.xatolar || []).length + '</b><small>' + t("xatolarim") + '</small></button></div>' +
-      '<button class="alifbo-karta" id="alifbo-k">' + halqa(af.foiz, 52) + '<span class="ak-matn"><b>' + t("Alifbo") + '</b><small>' +
+      (EN ? "" : '<button class="alifbo-karta" id="alifbo-k">') + (EN ? "" : halqa(af.foiz, 52) + '<span class="ak-matn"><b>' + t("Alifbo") + '</b><small>' +
       t("{n} ta harf yodlangan").replace("{n}", af.yod + "/" + af.jami) + '</small><span class="ak-harflar ar">' +
-      harflarRoyxat().slice(0, 14).map(function (id) { return '<i class="' + (sozKuchi(id) >= 3 ? "yod" : sozKuchi(id) >= 1 ? "ozgina" : "") + '">' + ITEM[id].ar + '</i>'; }).join("") + '</span></span>' + ik("chevron-right") + '</button>', bor = false;
+      harflarRoyxat().slice(0, 14).map(function (id) { return '<i class="' + (sozKuchi(id) >= 3 ? "yod" : sozKuchi(id) >= 1 ? "ozgina" : "") + '">' + ITEM[id].ar + '</i>'; }).join("") + '</span></span>' + ik("chevron-right") + '</button>'), bor = false;
     D.units.forEach(function (u) {
       var ids = [].concat.apply([], u.darslar).filter(function (id, k, a) { return S.organilgan[id] && !alifboBirlik(id) && a.indexOf(id) === k; });
       if (!ids.length) return;
@@ -1414,7 +1469,7 @@
     $$(".lugat-qator .karnay").forEach(function (b) { b.onclick = function () { oyna(b.getAttribute("data-id")); }; });
     $("#tm-srs").onclick = function () { darsniBoshla(-1, true, "srs"); };
     $("#tm-xato").onclick = function () { darsniBoshla(-1, true, "xato"); };
-    $("#alifbo-k").onclick = alifboOyna;
+    if ($("#alifbo-k")) $("#alifbo-k").onclick = alifboOyna;
   }
 
   // Suhbatdoshlar uchun yuzsiz (koʻz, burun, qoshsiz) avatarlar
@@ -1440,7 +1495,7 @@
     var q = document.querySelector('[data-q="' + id + '"]');
     if (q) { q.classList.add("oqilmoqda"); q.scrollIntoView({ block: "nearest", behavior: "smooth" }); }
     try {
-      audio = new Audio("audio/" + id + ".mp3");
+      audio = new Audio(AUDIO + id + ".mp3");
       if (S.sekinSuhbat) { audio.playbackRate = 0.75; audio.preservesPitch = true; }
       audio.onended = function () { if (q) q.classList.remove("oqilmoqda"); if (keyin) keyin(); };
       audio.onerror = audio.onended;
@@ -1793,7 +1848,7 @@
         if (tok !== mening) return;
         if (k >= qat.length) { eshitildi = true; toxta(); $("#tekshir").disabled = false; $("#rd-son").textContent = t("Yana tinglash mumkin"); return; }
         $("#rd-son").textContent = (k + 1) + " / " + qat.length;
-        radioOvoz("audio/" + qat[k].id + ".mp3", function () { k++; setTimeout(navbat, 600); });
+        radioOvoz(AUDIO + qat[k].id + ".mp3", function () { k++; setTimeout(navbat, 600); });
       })();
     }
     // 2-bosqich: savollar (eshitilgan gapni topish, maʼnosi, kim aytdi)
@@ -1821,7 +1876,7 @@
           return '<button class="variant" data-v="' + v + '">' + ich + '</button>';
         }).join("") + '</div>', '<button class="tugma" id="tekshir" disabled>' + t("Tekshirish") + '</button>');
       var tanl = null, dars = document.querySelector(".rd-dars"), oyna1 = function () {
-        dars.classList.add("efirda"); radioOvoz("audio/" + sv.x.id + ".mp3", function () { dars.classList.remove("efirda"); });
+        dars.classList.add("efirda"); radioOvoz(AUDIO + sv.x.id + ".mp3", function () { dars.classList.remove("efirda"); });
       };
       $("#rd-ust").onclick = oyna1; setTimeout(oyna1, 250);
       $$(".variant").forEach(function (b) { b.onclick = function () {
@@ -1884,7 +1939,7 @@
       if (R.q >= k.q.length) return keyingiKorsatuv(true);
       korsat();
       if (audio) { audio.pause(); audio.onended = null; }
-      radioOvoz("audio/" + k.q[R.q].id + ".mp3", function () { if (tok !== mening) return; setTimeout(function () { if (tok !== mening) return; R.q++; qator(); }, 700); });
+      radioOvoz(AUDIO + k.q[R.q].id + ".mp3", function () { if (tok !== mening) return; setTimeout(function () { if (tok !== mening) return; R.q++; qator(); }, 700); });
     }
     function efirBoshla(shovqin) {
       var mening = tok = {}; oynayapti = true; korsat();
@@ -1962,7 +2017,8 @@
         qator(t("Yumshoq rejim"), almash("yu", S.yumshoq), t("Xato qilganda yurak kamaymaydi")) +
         qator(t("Dam olish rejimi"), havola("tatil-s", tatilFaol() ? t("Yoqiq") : t("Oʻchiq")))) +
       guruh(t("Til"),
-        qator(t("Ilova tili"), '<div class="almash til-almash">' + [["uz", "UZ"], ["en", "EN"], ["ru", "RU"]].map(function (x) {
+        qator(t("Kurs"), havola("kurs-s", (EN ? t("Ingliz tili") : t("Arab tili")))) +
+        qator(t("Ilova tili"), '<div class="almash til-almash">' + (EN ? [["uz", "UZ"], ["ru", "RU"], ["tr", "TR"]] : [["uz", "UZ"], ["en", "EN"], ["ru", "RU"]]).map(function (x) {
           return '<button data-til="' + x[0] + '" class="' + ((S.til || "uz") === x[0] ? "on" : "") + '">' + x[1] + '</button>'; }).join("") + '</div>') +
         (S.til && S.til !== "uz" ? "" : qator(t("Alifbo"), '<div class="almash"><button data-a="lotin" class="' + (S.alifbo === "lotin" ? "on" : "") +
           '">Lotin</button><button data-a="kirill" class="' + (S.alifbo === "kirill" ? "on" : "") + '">Кирилл</button></div>'))) +
@@ -1992,7 +2048,7 @@
     $$("[data-ef]").forEach(function (b) { b.onclick = function () { S.effekt = b.getAttribute("data-ef") === "1"; saqla(); chiz(); if (S.effekt) effekt("togri"); }; });
     $$("[data-ti]").forEach(function (b) { b.onclick = function () { S.titroq = b.getAttribute("data-ti") === "1"; saqla(); chiz(); titrat(40); }; });
     $$("[data-yu]").forEach(function (b) { b.onclick = function () { S.yumshoq = b.getAttribute("data-yu") === "1"; saqla(); chiz(); }; });
-    $("#maqsad-s").onclick = maqsadOyna; $("#daraja-s").onclick = darajaOyna; $("#tatil-s").onclick = tatilOyna; $("#zaxira-s").onclick = zaxiraOyna; $("#ovoz-tek").onclick = ovozTekshir;
+    $("#maqsad-s").onclick = maqsadOyna; $("#daraja-s").onclick = darajaOyna; $("#tatil-s").onclick = tatilOyna; $("#zaxira-s").onclick = zaxiraOyna; $("#ovoz-tek").onclick = ovozTekshir; $("#kurs-s").onclick = kurslarOyna;
     $("#stat-b").onclick = statistikaOyna; $("#ulash-b").onclick = ulashish;
     function eslatmaQoy() {
       var v = ($("#es-vaqt").value || "19:00").split(":"); S.eslatmaVaqt = $("#es-vaqt").value || "19:00"; saqla();
@@ -2328,11 +2384,14 @@
     }).join("") + '</div>' + (BOGLANMAS.indexOf(h) >= 0 ? '<div class="izoh">' + ik("info") + ' ' + t("Bu harf oʻzidan keyingi harfga ulanmaydi.") + '</div>' : "");
   }
   // Yozma javobni yumshoq solishtirish: harakat, hamza shakllari, ة/ه, ى/ي farqi hisobga olinmaydi
+  function enNorm(s) { return String(s || "").toLowerCase().replace(/[’‘`]/g, "'").replace(/[.,!?;:"«»()]/g, " ").replace(/\s+/g, " ").trim(); }
   function arNormYoz(s) {
+    if (EN) return enNorm(s);
     return String(s || "").replace(/[\u064B-\u065F\u0670\u0640]/g, "").replace(/[أإآٱ]/g, "ا").replace(/ة/g, "ه").replace(/[ىئ]/g, "ي").replace(/ؤ/g, "و")
       .replace(/[؟،.!?,:؛«»"]/g, " ").replace(/\s+/g, " ").trim();
   }
-  function yozsaBoladi(it) { if (/[٠-٩]/.test(it.ar)) return false; var n = arNormYoz(it.ar); return n.length >= 2 && n.length <= 14 && n.split(" ").length <= 2; }
+  function yozsaBoladi(it) { if (EN) return false;
+    if (/[٠-٩]/.test(it.ar)) return false; var n = arNormYoz(it.ar); return n.length >= 2 && n.length <= 14 && n.split(" ").length <= 2; }
   var KLAVIATURA = [["ض", "ص", "ث", "ق", "ف", "غ", "ع", "ه", "خ", "ح", "ج"], ["ش", "س", "ي", "ب", "ل", "ا", "ت", "ن", "م", "ك", "ط"], ["ذ", "ء", "ر", "ى", "ة", "و", "ز", "ظ", "د", "أ", "إ"]];
   function yozishChiz(m, joy, it) {
     var eshit = S.ovoz;
