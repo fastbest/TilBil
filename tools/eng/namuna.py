@@ -1,18 +1,19 @@
 """Amerikan inglizcha ovoz nomzodlari: kutubxonadan topib, bir xil matn bilan namuna yaratadi."""
 import json, os, urllib.request, urllib.parse, time
 KEY = os.environ["ELEVENLABS_API_KEY"]
-OUT = "tools/eng/namuna"; os.makedirs(OUT, exist_ok=True)
+OUT = os.environ.get("OUT", "tools/eng/namuna"); os.makedirs(OUT, exist_ok=True)
 MATN = "Hello! My name is Anna. I am a teacher, and I live in Chicago. Nice to meet you. Apple. Water. Thirteen, thirty."
 def get(url):
     r = urllib.request.Request(url, headers={"xi-api-key": KEY})
     with urllib.request.urlopen(r, timeout=60) as f: return json.load(f)
+TEZLIK = float(os.environ.get("TEZLIK", "1"))
 def tts(vid, matn):
-    body = {"text": matn, "model_id": "eleven_v3"}
+    body = {"text": matn, "model_id": "eleven_multilingual_v2", "voice_settings": {"stability": 0.6, "similarity_boost": 0.75, "speed": TEZLIK}}
     r = urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/%s?output_format=mp3_44100_128" % vid,
         data=json.dumps(body).encode(), headers={"xi-api-key": KEY, "Content-Type": "application/json"})
     with urllib.request.urlopen(r, timeout=120) as f: return f.read()
 roy = []
-NOMZOD = {"erkak": [("Brian", "nPczCjzI2devNbVAo5eZ"), ("Chris", "iP95p4xoKVk53GoZ742B"), ("Eric", "cjVigY5qzO86Huf0OWal"), ("Liam", "TX3LPaxmHKxFdv7VOQHJ"), ("Will", "bIHbv24MWmeRgasZH58o")],
+NOMZOD = {"erkak": [("Chris", "iP95p4xoKVk53GoZ742B"), ("Eric", "cjVigY5qzO86Huf0OWal"), ("Liam", "TX3LPaxmHKxFdv7VOQHJ"), ("Will", "bIHbv24MWmeRgasZH58o")],
           "ayol": [("Sarah", "EXAVITQu4vr4xnSDxMaL"), ("Laura", "FGY2WhTYpPnrIDTdsKH5"), ("Jessica", "cgSgspJ2msm6clMCkdW9"), ("Matilda", "XrExE9yKIg1WjnnlVkGX")]}
 for jins, vs in NOMZOD.items():
     n = 0
