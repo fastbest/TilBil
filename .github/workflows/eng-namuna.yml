@@ -14,12 +14,12 @@ jobs:
       - env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY2 || secrets.ELEVENLABS_API_KEY }}
           TEZLIK: "1.0"
-          OUT: tools/eng/namuna_oqituvchi
-          NOMZOD: '{"erkak": [["George", "JBFqnCBsd6RMkjVDRZzb"], ["Tanlangan", "CFgcNEVREMP9MVQcf5kU"]], "ayol": [["Alice", "Xb7hH8MSUJpSbSDYk0k2"]]}'
+          OUT: tools/eng/namuna_v3
+          NOMZOD: '{"erkak": [["Tanlangan", "CFgcNEVREMP9MVQcf5kU"]]}'
           MODEL: eleven_v3
-          ETIKET: '[calm, clear teacher voice, speaking to beginners] '
+          ETIKET: ''
         run: python3 tools/eng/namuna.py
       - run: |
           git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
-          git add tools/eng/namuna_oqituvchi; git commit -m "Eng ovoz namunalari" || exit 0
+          git add tools/eng/namuna_v3; git commit -m "Eng ovoz namunalari" || exit 0
           git pull --rebase -q && git push
