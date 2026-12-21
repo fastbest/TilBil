@@ -8,7 +8,11 @@ def get(url):
     with urllib.request.urlopen(r, timeout=60) as f: return json.load(f)
 TEZLIK = float(os.environ.get("TEZLIK", "1"))
 def tts(vid, matn):
-    body = {"text": matn, "model_id": "eleven_multilingual_v2", "voice_settings": {"stability": 0.6, "similarity_boost": 0.75, "speed": TEZLIK}}
+    model = os.environ.get("MODEL", "eleven_multilingual_v2")
+    if model == "eleven_v3":
+        body = {"text": os.environ.get("ETIKET", "") + matn, "model_id": model, "voice_settings": {"stability": 0.5}}
+    else:
+        body = {"text": matn, "model_id": model, "voice_settings": {"stability": 0.6, "similarity_boost": 0.75, "speed": TEZLIK}}
     r = urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/%s?output_format=mp3_44100_128" % vid,
         data=json.dumps(body).encode(), headers={"xi-api-key": KEY, "Content-Type": "application/json"})
     with urllib.request.urlopen(r, timeout=120) as f: return f.read()
