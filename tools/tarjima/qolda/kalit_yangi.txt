@@ -45,3 +45,11 @@ Yangi rekord!|New record!|Новый рекорд!
 Yana oʻynash|Play again|Играть ещё
 Bu oʻyindagi natijangiz saqlanmaydi.|Your progress in this game won't be saved.|Результат этой игры не сохранится.
 Oʻyinda qolish|Keep playing|Продолжить игру
+Rekord|Record|Рекорд
+Darslardan tashqari oʻzingizni rivojlantiring — har bir mashq XP beradi.|Keep improving outside the lessons — every practice gives XP.|Развивайся и вне уроков — каждое упражнение даёт XP.
+Eshitgan soʻzingizga sapan bilan oting|Shoot the word you hear with the slingshot|Стреляй из рогатки в услышанное слово
+Unutilayotgan soʻzlarni yangilang|Refresh the words you're forgetting|Освежи слова, которые забываешь
+Xato qilgan soʻzlaringiz ustida ishlang|Work on the words you got wrong|Поработай над словами с ошибками
+Xatolarim|My mistakes|Мои ошибки
+Soʻzni eshiting va sapan bilan toʻgʻri taxtachaga otib tegizing|Listen to the word and hit the right sign with the slingshot|Послушай слово и попади из рогатки в нужную табличку
+Ekranga bosing, toshni orqaga torting va qoʻyib yuboring|Touch the screen, pull the stone back and let go|Коснись экрана, оттяни камень назад и отпусти

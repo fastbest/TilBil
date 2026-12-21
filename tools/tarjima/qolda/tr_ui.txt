@@ -451,3 +451,11 @@ Yana oʻynash|Tekrar oyna
 Bu oʻyindagi natijangiz saqlanmaydi.|Bu oyundaki sonucun kaydedilmeyecek.
 Oʻyinda qolish|Oyunda kal
 Tinglash|Dinle
+Rekord|Rekor
+Darslardan tashqari oʻzingizni rivojlantiring — har bir mashq XP beradi.|Derslerin dışında da kendini geliştir — her alıştırma XP kazandırır.
+Eshitgan soʻzingizga sapan bilan oting|Duyduğun kelimeyi sapanla vur
+Unutilayotgan soʻzlarni yangilang|Unutmaya başladığın kelimeleri tazele
+Xato qilgan soʻzlaringiz ustida ishlang|Yanlış yaptığın kelimeler üzerinde çalış
+Xatolarim|Hatalarım
+Soʻzni eshiting va sapan bilan toʻgʻri taxtachaga otib tegizing|Kelimeyi dinle ve sapanla doğru tabelayı vur
+Ekranga bosing, toshni orqaga torting va qoʻyib yuboring|Ekrana dokun, taşı geri çek ve bırak

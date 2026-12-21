@@ -1176,9 +1176,9 @@ body.kurs-en .lugat-qator .ar{font-size:18px;text-align:right}
 .sp-dars{display:flex;flex-direction:column}
 .sp-maydon{position:relative;flex:1;display:flex;align-items:center;justify-content:center;overflow:hidden;touch-action:none;min-height:0}
 .sp-maydon canvas{display:block;border-radius:16px;touch-action:none}
-.sp-tingla{position:absolute;top:10px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:6px;padding:9px 18px;border-radius:999px;border:none;background:#1CB0F6;color:#fff;font:800 15px inherit;font-family:inherit;box-shadow:0 4px 0 #1899D6}
+.sp-tingla{align-self:center;margin:6px 0 2px;display:flex;align-items:center;gap:6px;padding:9px 18px;border-radius:999px;border:none;background:#1CB0F6;color:#fff;font:800 15px inherit;font-family:inherit;box-shadow:0 4px 0 #1899D6}
 .sp-tingla svg{width:20px;height:20px}
-.sp-izoh{position:absolute;top:60px;left:0;right:0;text-align:center;font-weight:800;font-size:14px;color:#4B4B4B;pointer-events:none;padding:0 12px}
+.sp-izoh{min-height:20px;margin:4px 0 6px;text-align:center;font-weight:800;font-size:14px;color:#4B4B4B;pointer-events:none;padding:0 12px}
 body.qora .sp-izoh{color:#DCE6EC}
 .sp-yurak{display:flex;align-items:center;gap:4px;color:#FF4B4B;font-weight:800}
 .sp-yurak svg{width:22px;height:22px}
@@ -1191,3 +1191,13 @@ body.qora .sp-izoh{color:#DCE6EC}
 .sp-rek{color:#FF9600;font-weight:800;display:flex;align-items:center;gap:6px}
 .sp-rek svg{width:20px;height:20px}
 .sp-yakun .tugma{width:100%;max-width:340px}
+/* Mashq boʻlimi */
+.mq-royxat{display:flex;flex-direction:column;gap:10px;padding-bottom:90px}
+.mq-karta{display:flex;align-items:center;gap:12px;text-align:left;background:#fff;border:2px solid var(--kul);border-bottom-width:4px;border-radius:16px;padding:12px;color:inherit;font:inherit;cursor:pointer}
+.mq-karta:active{transform:translateY(2px);border-bottom-width:2px}
+.mq-ikon{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#fff;flex:none}
+.mq-ikon svg{width:26px;height:26px}
+.mq-matn{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}
+.mq-matn b{font-size:16px}.mq-matn small{color:var(--xira);font-size:13px}.mq-matn em{font-style:normal;font-weight:800;font-size:12px;color:#FF9600}
+.kurs-en .mq-karta{text-align:left}
+.menyu button{min-width:0;font-size:11px}
