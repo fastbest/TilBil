@@ -23,7 +23,7 @@ def main():
             for iid in dars:
                 it = next(x for x in D["items"] if x["id"] == iid)
                 matn = it.get("ses") or it["ar"]
-                h = hashlib.sha1(("%s|%s|%s|%s" % (matn, ovoz, MODEL, O.get("tezlik", 1))).encode()).hexdigest()[:12]
+                h = hashlib.sha1(("%s|%s|%s|%s|%s" % (matn, ovoz, MODEL, O.get("tezlik", 1), O.get("cozish", 1))).encode()).hexdigest()[:12]
                 mp3 = os.path.join(OUT, iid + ".mp3")
                 if man.get(iid, {}).get("manba") and os.path.exists(mp3): continue
                 if man.get(iid, {}).get("h") == h and os.path.exists(mp3): continue
@@ -38,7 +38,15 @@ def main():
                         if e.code in (401, 402, 403): raise SystemExit(1)
                         time.sleep(6 * (u_ + 1)); d = None
                 if not d: continue
-                open(mp3, "wb").write(d); duzla(mp3)
+                open(mp3, "wb").write(d)
+                tz = O.get("cozish", 1)  # qoʻshimcha sekinlashtirish (ovoz balandligi oʻzgarmaydi)
+                if tz != 1:
+                    import subprocess
+                    tmp = mp3 + ".tz.mp3"
+                    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", "rubberband=tempo=%s:pitch=1:formant=preserved:transients=smooth" % tz,
+                                    "-ac", "1", "-ar", "44100", "-b:a", "128k", tmp], check=True)
+                    os.replace(tmp, mp3)
+                duzla(mp3)
                 man[iid] = {"h": h, "matn": matn}; yangi += 1; print("ok", iid, flush=True)
                 json.dump(man, open(MAN, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("yangi:", yangi)
