@@ -1,0 +1,36 @@
+name: Ses yarat (English)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - app/src/main/assets/web/en/data.js
+      - tools/eng/ovozlar.json
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: ses-yarat
+  cancel-in-progress: false
+jobs:
+  en:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY2 || secrets.ELEVENLABS_API_KEY }}
+        run: python3 tools/eng/ses_en.py
+      - name: Saqlash
+        run: |
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add app/src/main/assets/web/en/audio
+          git commit -m "Ingliz kursi ovozlari" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+      - name: APK derlash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run derle.yml --ref main
