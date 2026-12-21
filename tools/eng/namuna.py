@@ -13,12 +13,11 @@ def tts(vid, matn):
         data=json.dumps(body).encode(), headers={"xi-api-key": KEY, "Content-Type": "application/json"})
     with urllib.request.urlopen(r, timeout=120) as f: return f.read()
 roy = []
-NOMZOD = {"erkak": [("Chris", "iP95p4xoKVk53GoZ742B"), ("Eric", "cjVigY5qzO86Huf0OWal"), ("Liam", "TX3LPaxmHKxFdv7VOQHJ"), ("Will", "bIHbv24MWmeRgasZH58o")],
-          "ayol": [("Sarah", "EXAVITQu4vr4xnSDxMaL"), ("Laura", "FGY2WhTYpPnrIDTdsKH5"), ("Jessica", "cgSgspJ2msm6clMCkdW9"), ("Matilda", "XrExE9yKIg1WjnnlVkGX")]}
+NOMZOD = json.loads(os.environ["NOMZOD"]) if os.environ.get("NOMZOD") else {"erkak": [("Chris", "iP95p4xoKVk53GoZ742B")]}
 for jins, vs in NOMZOD.items():
     n = 0
     for nom, vid in vs:
-        if n >= 4: break
+        if n >= 8: break
         try:
             d = tts(vid, MATN)
         except Exception as e:
