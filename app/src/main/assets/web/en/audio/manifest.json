@@ -1,1226 +1,1226 @@
 {
  "e_hello": {
-  "h": "429990d8122a",
+  "h": "f5f69772d1a5",
   "matn": "Hello!"
  },
  "e_hi": {
-  "h": "922df092dfe1",
+  "h": "b49d1f13c090",
   "matn": "Hi!"
  },
  "e_goodbye": {
-  "h": "e372b571e0aa",
+  "h": "080e5d8742c4",
   "matn": "Goodbye!"
  },
  "e_bye": {
-  "h": "0b81eea56dd4",
+  "h": "9ae6174306d3",
   "matn": "Bye!"
  },
  "e_yes": {
-  "h": "a3dec1aa7105",
+  "h": "8c8a20c4eb3a",
   "matn": "yes"
  },
  "e_no": {
-  "h": "5644a9d7653f",
+  "h": "cf859b8e734b",
   "matn": "no"
  },
  "e_good_morning": {
-  "h": "7b74a9e3ecbe",
+  "h": "647f116150b5",
   "matn": "Good morning!"
  },
  "e_good_afternoon": {
-  "h": "67ea5882138e",
+  "h": "529f12492a91",
   "matn": "Good afternoon!"
  },
  "e_good_evening": {
-  "h": "9d9af559a073",
+  "h": "c95ede3e1b82",
   "matn": "Good evening!"
  },
  "e_good_night": {
-  "h": "5bb5b5974923",
+  "h": "ccad4450cfec",
   "matn": "Good night!"
  },
  "e_see_you": {
-  "h": "ad6090e0e52a",
+  "h": "5841ad3c8814",
   "matn": "See you later!"
  },
  "e_thank_you": {
-  "h": "083333b45790",
+  "h": "89110da8be45",
   "matn": "Thank you."
  },
  "e_thanks": {
-  "h": "f7de49656400",
+  "h": "5a2701edb44a",
   "matn": "Thanks!"
  },
  "e_welcome_reply": {
-  "h": "7c3f0346185f",
+  "h": "6f1ff28a0b38",
   "matn": "You're welcome."
  },
  "e_please": {
-  "h": "02d46d234c98",
+  "h": "d1dee8e637f3",
   "matn": "please"
  },
  "e_sorry": {
-  "h": "7f90a63a034c",
+  "h": "72273f320116",
   "matn": "Sorry!"
  },
  "e_excuse_me": {
-  "h": "141ab3fc84a0",
+  "h": "7c3abfdcd5b3",
   "matn": "Excuse me."
  },
  "e_how_are_you": {
-  "h": "dbf6654d289b",
+  "h": "c27d856586e0",
   "matn": "How are you?"
  },
  "e_im_fine": {
-  "h": "0c17c3e0c9b4",
+  "h": "695944cb5b4d",
   "matn": "I'm fine."
  },
  "e_im_fine_thanks": {
-  "h": "386c5e858b33",
+  "h": "1a85ae62798e",
   "matn": "I'm fine, thank you."
  },
  "e_and_you": {
-  "h": "8e891701dd10",
+  "h": "3434af9c76f3",
   "matn": "And you?"
  },
  "e_very_well": {
-  "h": "b16ef0991093",
+  "h": "aad067e75ad8",
   "matn": "very well"
  },
  "e_ok": {
-  "h": "234932d06e48",
+  "h": "890e352f05eb",
   "matn": "OK."
  },
  "e_nice_to_meet": {
-  "h": "2ea30928e840",
+  "h": "3df7b8c4a6b6",
   "matn": "Nice to meet you."
  },
  "e_welcome": {
-  "h": "2eae03ec9a93",
+  "h": "cab3282bebe2",
   "matn": "Welcome!"
  },
  "e_good_day": {
-  "h": "869958d49c56",
+  "h": "6b460de82478",
   "matn": "Have a good day!"
  },
  "e_hello_how": {
-  "h": "4507bd42951e",
+  "h": "d0894dfa3ef4",
   "matn": "Hello! How are you?"
  },
  "e_good_morning_thanks": {
-  "h": "b1b48939a753",
+  "h": "1cdadfae831b",
   "matn": "Good morning, thank you!"
  },
  "e_sorry_ok": {
-  "h": "04723131f93d",
+  "h": "2d708183316e",
   "matn": "Sorry! — It's OK."
  },
  "e_i": {
-  "h": "55f36ea27cdc",
+  "h": "9731127229d7",
   "matn": "I"
  },
  "e_you": {
-  "h": "1b55f6dbbfa6",
+  "h": "9dde1b9048a3",
   "matn": "you"
  },
  "e_he": {
-  "h": "0cb1fdce77c2",
+  "h": "0c4c566c33f7",
   "matn": "he"
  },
  "e_she": {
-  "h": "02458f866f54",
+  "h": "0807b7efe89f",
   "matn": "she"
  },
  "e_we": {
-  "h": "ee5bae80f272",
+  "h": "924a18b705fe",
   "matn": "we"
  },
  "e_they": {
-  "h": "5677e6012014",
+  "h": "79436017c87e",
   "matn": "they"
  },
  "e_i_am": {
-  "h": "f11ee7e962a3",
+  "h": "74c5ffa0e80e",
   "matn": "I am"
  },
  "e_you_are": {
-  "h": "a068873651bb",
+  "h": "b80dfa3cc88b",
   "matn": "you are"
  },
  "e_he_is": {
-  "h": "079922fa4533",
+  "h": "1bf4f1ae6339",
   "matn": "he is"
  },
  "e_she_is": {
-  "h": "c5d91976115e",
+  "h": "dfc56284d58d",
   "matn": "she is"
  },
  "e_name": {
-  "h": "f65cc3f0d6f8",
+  "h": "6818cab1fa04",
   "matn": "name"
  },
  "e_my_name_is": {
-  "h": "46d99c39c2b4",
+  "h": "af2d44533ed3",
   "matn": "My name is Anna."
  },
  "e_whats_your_name": {
-  "h": "1f6f10b9575a",
+  "h": "ba0347c1b098",
   "matn": "What is your name?"
  },
  "e_my": {
-  "h": "c3cb784ae26b",
+  "h": "85031768b4c0",
   "matn": "my"
  },
  "e_your": {
-  "h": "27d63d315d04",
+  "h": "625dfbd05901",
   "matn": "your"
  },
  "e_i_am_tom": {
-  "h": "933d6f7280f3",
+  "h": "8025ab273b6b",
   "matn": "I am Tom."
  },
  "e_she_is_anna": {
-  "h": "042f948ea6c7",
+  "h": "6f5756b07b01",
   "matn": "She is Anna."
  },
  "e_he_is_ali": {
-  "h": "44619531e176",
+  "h": "291baef67114",
   "matn": "He is Ali."
  },
  "e_where_from": {
-  "h": "142420f3f914",
+  "h": "b7d5b87dc4b8",
   "matn": "Where are you from?"
  },
  "e_from_uzb": {
-  "h": "9b6de48ced91",
+  "h": "a525473353d4",
   "matn": "I am from Uzbekistan."
  },
  "e_from": {
-  "h": "5a06acc50cb8",
+  "h": "6f5eb567a793",
   "matn": "from"
  },
  "e_country": {
-  "h": "3276457f36cd",
+  "h": "7fa3ba0da0d2",
   "matn": "country"
  },
  "e_city": {
-  "h": "e27da06716b1",
+  "h": "26cdf20e3567",
   "matn": "city"
  },
  "e_from_tashkent": {
-  "h": "04bad029c2c1",
+  "h": "b29ab5b447da",
   "matn": "She is from Tashkent."
  },
  "e_student": {
-  "h": "cdf0b2d1ccd1",
+  "h": "fc8bd3881c6e",
   "matn": "student"
  },
  "e_teacher": {
-  "h": "e9c1770fd47a",
+  "h": "0c99657be264",
   "matn": "teacher"
  },
  "e_doctor": {
-  "h": "cdf3d91e5392",
+  "h": "d358379398d7",
   "matn": "doctor"
  },
  "e_friend": {
-  "h": "20d1f0787d09",
+  "h": "359b50e94035",
   "matn": "friend"
  },
  "e_a_student": {
-  "h": "fd51617455ac",
+  "h": "457d71d5e4af",
   "matn": "I am a student."
  },
  "e_he_teacher": {
-  "h": "3622eadd1a93",
+  "h": "e50ff0680987",
   "matn": "He is a teacher."
  },
  "e_man": {
-  "h": "5f30babdd55d",
+  "h": "66e8215f0987",
   "matn": "man"
  },
  "e_woman": {
-  "h": "3b4be2ceeccc",
+  "h": "e5a9c49e8eb3",
   "matn": "woman"
  },
  "e_boy": {
-  "h": "eee04e85919d",
+  "h": "30cdb47d7151",
   "matn": "boy"
  },
  "e_girl": {
-  "h": "364b29e6d77e",
+  "h": "bf1634aa5bf2",
   "matn": "girl"
  },
  "e_my_friend": {
-  "h": "72bf810d15be",
+  "h": "39f68ccd6d65",
   "matn": "He is my friend."
  },
  "e_are_you_student": {
-  "h": "a77a1fd6aae9",
+  "h": "760648b7e929",
   "matn": "Are you a student?"
  },
  "e_family": {
-  "h": "d4fa08322662",
+  "h": "b6f46beec95f",
   "matn": "family"
  },
  "e_mother": {
-  "h": "577e598f5dfd",
+  "h": "290040a43602",
   "matn": "mother"
  },
  "e_father": {
-  "h": "1a867363fb55",
+  "h": "52ddd05c473b",
   "matn": "father"
  },
  "e_brother": {
-  "h": "b6ef042049db",
+  "h": "5d06b6413222",
   "matn": "brother"
  },
  "e_sister": {
-  "h": "f22b71ecb0c9",
+  "h": "1594e0ff1b18",
   "matn": "sister"
  },
  "e_parents": {
-  "h": "e4aef8b6d19b",
+  "h": "69e46bdc43c3",
   "matn": "parents"
  },
  "e_son": {
-  "h": "e41c179c3824",
+  "h": "3ba1265d676c",
   "matn": "son"
  },
  "e_daughter": {
-  "h": "40ab6f388377",
+  "h": "b1bb5f2ace91",
   "matn": "daughter"
  },
  "e_child": {
-  "h": "33713dff36e8",
+  "h": "cef577e3590f",
   "matn": "child"
  },
  "e_children": {
-  "h": "392ef403e395",
+  "h": "91d4ebd8e88e",
   "matn": "children"
  },
  "e_baby": {
-  "h": "f9b9f3760157",
+  "h": "cae2b15f3a58",
   "matn": "baby"
  },
  "e_this_is_mother": {
-  "h": "2848a14c66df",
+  "h": "7c91c6c11472",
   "matn": "This is my mother."
  },
  "e_grandmother": {
-  "h": "c61ac6b86041",
+  "h": "c8298cee73e1",
   "matn": "grandmother"
  },
  "e_grandfather": {
-  "h": "58600430e9a9",
+  "h": "7919f636839b",
   "matn": "grandfather"
  },
  "e_husband": {
-  "h": "0bdbe5325b84",
+  "h": "8271297774fd",
   "matn": "husband"
  },
  "e_wife": {
-  "h": "b5aaf481242c",
+  "h": "668b049be842",
   "matn": "wife"
  },
  "e_his": {
-  "h": "4a92b9b146ca",
+  "h": "5dac533ed6d5",
   "matn": "his"
  },
  "e_her": {
-  "h": "80d975d93059",
+  "h": "56ee209a5735",
   "matn": "her"
  },
  "e_i_have": {
-  "h": "c77876035e19",
+  "h": "7a53e9cbe96e",
   "matn": "I have"
  },
  "e_she_has": {
-  "h": "924a3c17e267",
+  "h": "870545164390",
   "matn": "she has"
  },
  "e_have_brother": {
-  "h": "2e3a38a1b068",
+  "h": "d6208c0f9bb1",
   "matn": "I have a brother."
  },
  "e_has_two_sisters": {
-  "h": "84c52f8658e7",
+  "h": "d7339796077e",
   "matn": "She has two sisters."
  },
  "e_her_name": {
-  "h": "f648fa26a543",
+  "h": "48fecfd1a572",
   "matn": "Her name is Lola."
  },
  "e_his_father": {
-  "h": "ed58f275cf2c",
+  "h": "574a8c122acd",
   "matn": "His father is a doctor."
  },
  "e_big_family": {
-  "h": "1baf6cdde7de",
+  "h": "efa3002f5509",
   "matn": "I have a big family."
  },
  "e_love": {
-  "h": "d2bc6c7af558",
+  "h": "854acf53c5e2",
   "matn": "love"
  },
  "e_i_love_family": {
-  "h": "f2502aab282f",
+  "h": "c6ed42da64fd",
   "matn": "I love my family."
  },
  "e_do_you_have": {
-  "h": "e9fb48a77c05",
+  "h": "a93c2ba2802b",
   "matn": "Do you have children?"
  },
  "e_yes_two": {
-  "h": "45d5f4db44cb",
+  "h": "4a782352a531",
   "matn": "Yes, I have two children."
  },
  "e_our": {
-  "h": "e5bbe6cf2a95",
+  "h": "1b6f008b8add",
   "matn": "our"
  },
  "e_one": {
-  "h": "f35de601a196",
+  "h": "1b4b6018e550",
   "matn": "one"
  },
  "e_two": {
-  "h": "646536a79e2a",
+  "h": "57a8778feed0",
   "matn": "two"
  },
  "e_three": {
-  "h": "76df76d32827",
+  "h": "d1ad4c1ff36b",
   "matn": "three"
  },
  "e_four": {
-  "h": "c21b3d32fc88",
+  "h": "400dd1afe0ca",
   "matn": "four"
  },
  "e_five": {
-  "h": "876a3a380797",
+  "h": "6d45065932cb",
   "matn": "five"
  },
  "e_zero": {
-  "h": "a896a09cbaf1",
+  "h": "aba44f8a7b7e",
   "matn": "zero"
  },
  "e_six": {
-  "h": "7c38e73d1e27",
+  "h": "dcc4cd49d1bd",
   "matn": "six"
  },
  "e_seven": {
-  "h": "6cd9b3ad64f1",
+  "h": "b915b751b3a9",
   "matn": "seven"
  },
  "e_eight": {
-  "h": "6d90bd2981e1",
+  "h": "6c685da4407f",
   "matn": "eight"
  },
  "e_nine": {
-  "h": "6d41826cc4f2",
+  "h": "1697919768a8",
   "matn": "nine"
  },
  "e_ten": {
-  "h": "35a8678a8ebb",
+  "h": "ed9b3ece823f",
   "matn": "ten"
  },
  "e_number": {
-  "h": "912848b026c0",
+  "h": "a85cfb7e46ec",
   "matn": "number"
  },
  "e_eleven": {
-  "h": "72f9e63a343d",
+  "h": "28dedd5c3b25",
   "matn": "eleven"
  },
  "e_twelve": {
-  "h": "719e22c71712",
+  "h": "df0ba4ccd3d5",
   "matn": "twelve"
  },
  "e_thirteen": {
-  "h": "235d23762319",
+  "h": "141986760bbd",
   "matn": "thirteen"
  },
  "e_fifteen": {
-  "h": "c9609e86e3ab",
+  "h": "2b02c99f1307",
   "matn": "fifteen"
  },
  "e_twenty": {
-  "h": "8395051dad9e",
+  "h": "1e9a3cd0a16b",
   "matn": "twenty"
  },
  "e_thirty": {
-  "h": "c76cc3be1302",
+  "h": "87b0b5a3e4c8",
   "matn": "thirty"
  },
  "e_forty": {
-  "h": "b143c2f0ea70",
+  "h": "9dac10fdaa06",
   "matn": "forty"
  },
  "e_fifty": {
-  "h": "f89b68928291",
+  "h": "f1651dfbe09f",
   "matn": "fifty"
  },
  "e_hundred": {
-  "h": "459830499993",
+  "h": "af16439b8b7c",
   "matn": "one hundred"
  },
  "e_twenty_one": {
-  "h": "01985a27e169",
+  "h": "ecc1d568105c",
   "matn": "twenty-one"
  },
  "e_how_many": {
-  "h": "d6c65f3c1436",
+  "h": "6c4564a66efc",
   "matn": "How many?"
  },
  "e_three_books": {
-  "h": "a9892625429b",
+  "h": "bc8167fba4ca",
   "matn": "three books"
  },
  "e_how_old": {
-  "h": "6d3d44c09dd4",
+  "h": "06f7b9155aaa",
   "matn": "How old are you?"
  },
  "e_i_am_twenty": {
-  "h": "69733dd8fb6c",
+  "h": "adae22dac3f5",
   "matn": "I am twenty years old."
  },
  "e_year": {
-  "h": "1c9627baad70",
+  "h": "d8dd27fdaa5c",
   "matn": "year"
  },
  "e_age": {
-  "h": "b80ec516ad4f",
+  "h": "03f3c1c575cd",
   "matn": "age"
  },
  "e_phone_number": {
-  "h": "7595246ff211",
+  "h": "0e4327d06c97",
   "matn": "phone number"
  },
  "e_my_number": {
-  "h": "e0a0dedda896",
+  "h": "b39f1bf5eb2d",
   "matn": "My number is 90 123 45 67."
  },
  "e_water": {
-  "h": "2fb5944c3f00",
+  "h": "6dad74f7fa12",
   "matn": "water"
  },
  "e_tea": {
-  "h": "1b0cb368155f",
+  "h": "d66bca0b4542",
   "matn": "tea"
  },
  "e_coffee": {
-  "h": "2c17e074317a",
+  "h": "365626583d4b",
   "matn": "coffee"
  },
  "e_milk": {
-  "h": "5f864ed0f7ef",
+  "h": "2e946f304c96",
   "matn": "milk"
  },
  "e_juice": {
-  "h": "fa6de29c4624",
+  "h": "9541d5c696a8",
   "matn": "juice"
  },
  "e_bread": {
-  "h": "3479875654d7",
+  "h": "2a599edb037f",
   "matn": "bread"
  },
  "e_apple": {
-  "h": "e7e90beb9286",
+  "h": "989bfd1eea37",
   "matn": "apple"
  },
  "e_an_apple": {
-  "h": "1dcd2b10b02e",
+  "h": "2fa5665ddb9e",
   "matn": "an apple"
  },
  "e_egg": {
-  "h": "1f8d6bf9d327",
+  "h": "86a46eb1c130",
   "matn": "egg"
  },
  "e_rice": {
-  "h": "bd9cc196b130",
+  "h": "a06a890eb626",
   "matn": "rice"
  },
  "e_meat": {
-  "h": "e75317a0375d",
+  "h": "38068c2a230e",
   "matn": "meat"
  },
  "e_soup": {
-  "h": "b1327c9131b2",
+  "h": "e966bf8e771f",
   "matn": "soup"
  },
  "e_i_want": {
-  "h": "89ab623ba4c4",
+  "h": "9ac29002d045",
   "matn": "I want"
  },
  "e_want_tea": {
-  "h": "56df69a36a55",
+  "h": "2cb48379888a",
   "matn": "I want tea, please."
  },
  "e_i_like": {
-  "h": "1d2d56c5ee97",
+  "h": "da0e2788096d",
   "matn": "I like"
  },
  "e_like_apples": {
-  "h": "162d86f5b9bb",
+  "h": "f8bca9034450",
   "matn": "I like apples."
  },
  "e_dont_like": {
-  "h": "ba436b38e90a",
+  "h": "0e14ad8a3aa7",
   "matn": "I don't like coffee."
  },
  "e_do_you_like": {
-  "h": "9526979645ae",
+  "h": "805de76854d3",
   "matn": "Do you like tea?"
  },
  "e_breakfast": {
-  "h": "596885e78a83",
+  "h": "8244da85c571",
   "matn": "breakfast"
  },
  "e_lunch": {
-  "h": "472baf0a88db",
+  "h": "8145b1e88471",
   "matn": "lunch"
  },
  "e_dinner": {
-  "h": "f7909c9e7b78",
+  "h": "0529987f3977",
   "matn": "dinner"
  },
  "e_hungry": {
-  "h": "75c1dbf34003",
+  "h": "c010eab7455f",
   "matn": "hungry"
  },
  "e_thirsty": {
-  "h": "b4e76acb89e1",
+  "h": "750b43889939",
   "matn": "thirsty"
  },
  "e_im_hungry": {
-  "h": "81bf28e20ef6",
+  "h": "11bf2f2afe6f",
   "matn": "I am hungry."
  },
  "e_delicious": {
-  "h": "1efdfc599cf2",
+  "h": "f86a8b8ad8e1",
   "matn": "delicious"
  },
  "e_sugar": {
-  "h": "ce70e60386ea",
+  "h": "b73d758ee348",
   "matn": "sugar"
  },
  "e_salt": {
-  "h": "fde2bbffd226",
+  "h": "718c08696866",
   "matn": "salt"
  },
  "e_this_delicious": {
-  "h": "ad745a50ebd5",
+  "h": "b404b86ba00a",
   "matn": "This soup is delicious."
  },
  "e_tea_with_sugar": {
-  "h": "b1b34c5d23aa",
+  "h": "187bbc1c8745",
   "matn": "Tea with sugar, please."
  },
  "e_eat_drink": {
-  "h": "4144268e4b70",
+  "h": "ab3581ad9b40",
   "matn": "We eat bread and drink tea."
  },
  "e_red": {
-  "h": "28d921d4f7c6",
+  "h": "5da7fefa8c46",
   "matn": "red"
  },
  "e_blue": {
-  "h": "7da32d96b69f",
+  "h": "2be49e1b5b9b",
   "matn": "blue"
  },
  "e_green": {
-  "h": "c7d778062377",
+  "h": "89a257621765",
   "matn": "green"
  },
  "e_yellow": {
-  "h": "be22466e298c",
+  "h": "b477b69f6717",
   "matn": "yellow"
  },
  "e_white": {
-  "h": "640f43f62ce9",
+  "h": "224092fd2ef5",
   "matn": "white"
  },
  "e_black": {
-  "h": "9d7399b5ceb2",
+  "h": "7a5f1e5c48c0",
   "matn": "black"
  },
  "e_book": {
-  "h": "d61936fc4fcf",
+  "h": "47720c7cd93e",
   "matn": "book"
  },
  "e_pen": {
-  "h": "772a09f30712",
+  "h": "6f5785dc5a95",
   "matn": "pen"
  },
  "e_bag": {
-  "h": "4c5798444552",
+  "h": "ea6999813ca0",
   "matn": "bag"
  },
  "e_phone": {
-  "h": "a741783d6748",
+  "h": "6e605e4f3076",
   "matn": "phone"
  },
  "e_key": {
-  "h": "5b0a6c6fef0f",
+  "h": "2c2c291bbf2f",
   "matn": "key"
  },
  "e_the_book_red": {
-  "h": "f679c567d1fc",
+  "h": "6816695c6367",
   "matn": "The book is red."
  },
  "e_big": {
-  "h": "62fedbfc9361",
+  "h": "c5c5282e4f8a",
   "matn": "big"
  },
  "e_small": {
-  "h": "2b2d3ef67802",
+  "h": "256e99682224",
   "matn": "small"
  },
  "e_new": {
-  "h": "fae2b8e0fc0d",
+  "h": "c1d03dc9a9c7",
   "matn": "new"
  },
  "e_old": {
-  "h": "a58e9908d7e2",
+  "h": "d65e9369f6e9",
   "matn": "old"
  },
  "e_good": {
-  "h": "4f800202dbb4",
+  "h": "93cb5925c959",
   "matn": "good"
  },
  "e_bad": {
-  "h": "6254758612af",
+  "h": "9bb6f60c8d9a",
   "matn": "bad"
  },
  "e_a_big_bag": {
-  "h": "7740a49facc5",
+  "h": "bbefd6eb4287",
   "matn": "a big bag"
  },
  "e_my_phone_new": {
-  "h": "9c55bb66e1ff",
+  "h": "59e447edb84a",
   "matn": "My phone is new."
  },
  "e_what_color": {
-  "h": "7dad6baf3200",
+  "h": "3cf71b5d7672",
   "matn": "What color is it?"
  },
  "e_it_is_blue": {
-  "h": "faaffdd34dee",
+  "h": "e3bd7b3620e9",
   "matn": "It is blue."
  },
  "e_this": {
-  "h": "f33fdd65c33d",
+  "h": "0108b686af23",
   "matn": "this"
  },
  "e_that": {
-  "h": "1bd0c9a0a9a0",
+  "h": "ec2661b274a5",
   "matn": "that"
  },
  "e_table": {
-  "h": "d447b078fdc4",
+  "h": "bf60d329cffc",
   "matn": "table"
  },
  "e_chair": {
-  "h": "c74956bc0803",
+  "h": "35123e4eb586",
   "matn": "chair"
  },
  "e_cup": {
-  "h": "c9511c2048a7",
+  "h": "94fe4c29a6e8",
   "matn": "cup"
  },
  "e_car": {
-  "h": "0600acdb8a22",
+  "h": "e65484013e33",
   "matn": "car"
  },
  "e_this_is_my_bag": {
-  "h": "397d334d10c8",
+  "h": "e756c564ab40",
   "matn": "This is my bag."
  },
  "e_that_car_black": {
-  "h": "b70145d14a94",
+  "h": "d259a3ebc4a0",
   "matn": "That car is black."
  },
  "e_day": {
-  "h": "68a2ad239fc6",
+  "h": "2aead31da615",
   "matn": "day"
  },
  "e_week": {
-  "h": "08c0033a4d30",
+  "h": "c0f123380d18",
   "matn": "week"
  },
  "e_month": {
-  "h": "5c3314946ada",
+  "h": "1bddba0ba642",
   "matn": "month"
  },
  "e_today": {
-  "h": "ec468d3225ad",
+  "h": "f55c76a110b4",
   "matn": "today"
  },
  "e_tomorrow": {
-  "h": "7d1ded3cfa92",
+  "h": "8afedabd4e4e",
   "matn": "tomorrow"
  },
  "e_yesterday": {
-  "h": "c97da7ac7965",
+  "h": "5a128c52c0ca",
   "matn": "yesterday"
  },
  "e_monday": {
-  "h": "bdb6f0d39c65",
+  "h": "b1eb8ed6627d",
   "matn": "Monday"
  },
  "e_tuesday": {
-  "h": "ef5f2a86e1f1",
+  "h": "0f271476b12f",
   "matn": "Tuesday"
  },
  "e_wednesday": {
-  "h": "b1781859ad23",
+  "h": "91b5fdb69f85",
   "matn": "Wednesday"
  },
  "e_thursday": {
-  "h": "897e38b9708b",
+  "h": "2a1fbd21d8f2",
   "matn": "Thursday"
  },
  "e_friday": {
-  "h": "71e00172c0c5",
+  "h": "9c612588a252",
   "matn": "Friday"
  },
  "e_saturday": {
-  "h": "bdabc3a6ff0a",
+  "h": "5df517573eab",
   "matn": "Saturday"
  },
  "e_sunday": {
-  "h": "06dfc769e414",
+  "h": "dd25eba8455f",
   "matn": "Sunday"
  },
  "e_morning": {
-  "h": "2d1083e9e560",
+  "h": "9655efc8ed3d",
   "matn": "morning"
  },
  "e_afternoon": {
-  "h": "9a875e5d2b66",
+  "h": "742807bd9df6",
   "matn": "afternoon"
  },
  "e_evening": {
-  "h": "024ac13b4cf3",
+  "h": "df2fe8e49af5",
   "matn": "evening"
  },
  "e_night": {
-  "h": "39025002e5c2",
+  "h": "3a544e777b2d",
   "matn": "night"
  },
  "e_today_monday": {
-  "h": "4ab0675eabe7",
+  "h": "7f7199da3edb",
   "matn": "Today is Monday."
  },
  "e_on_friday": {
-  "h": "d6eb5820fb35",
+  "h": "5ec1bdf5aa6d",
   "matn": "on Friday"
  },
  "e_what_time": {
-  "h": "3ca12b039ef2",
+  "h": "d46606d2a961",
   "matn": "What time is it?"
  },
  "e_three_oclock": {
-  "h": "b90ac724f227",
+  "h": "878e519a798f",
   "matn": "It is three o'clock."
  },
  "e_half_past": {
-  "h": "8df31c4d0eeb",
+  "h": "20073b8ac5b8",
   "matn": "half past seven"
  },
  "e_hour": {
-  "h": "9c3f099ed267",
+  "h": "f6d2434a3273",
   "matn": "hour"
  },
  "e_minute": {
-  "h": "1eacbf5e2d63",
+  "h": "adef07c58e2e",
   "matn": "minute"
  },
  "e_at_eight": {
-  "h": "9d596b5d0ae5",
+  "h": "bbe66d3a01b5",
   "matn": "at eight o'clock"
  },
  "e_every_day": {
-  "h": "4f6d395afdd0",
+  "h": "2f55a2938b4f",
   "matn": "every day"
  },
  "e_i_work": {
-  "h": "f32e92eb741e",
+  "h": "91100680e4b7",
   "matn": "I work every day."
  },
  "e_get_up": {
-  "h": "77d9b535a3db",
+  "h": "0346c0b308c5",
   "matn": "I get up at seven."
  },
  "e_see_tomorrow": {
-  "h": "54601636860e",
+  "h": "4b902660bf37",
   "matn": "See you tomorrow!"
  },
  "e_now": {
-  "h": "f2d6862cc695",
+  "h": "e26472104445",
   "matn": "now"
  },
  "e_late": {
-  "h": "8db61152ae25",
+  "h": "f519bfd7ad32",
   "matn": "late"
  },
  "e_house": {
-  "h": "4c569e99ab35",
+  "h": "83e680a49707",
   "matn": "house"
  },
  "e_room": {
-  "h": "8f13f1ff8e0b",
+  "h": "0450a3e37bd9",
   "matn": "room"
  },
  "e_kitchen": {
-  "h": "630d5e0eeeba",
+  "h": "dfd001a380a6",
   "matn": "kitchen"
  },
  "e_bedroom": {
-  "h": "abc8abfb41dd",
+  "h": "e35e5d7c2a89",
   "matn": "bedroom"
  },
  "e_bathroom": {
-  "h": "06cefd576fce",
+  "h": "3d7b1348dec1",
   "matn": "bathroom"
  },
  "e_garden": {
-  "h": "b499af7c9f3b",
+  "h": "0a84fd86b90e",
   "matn": "garden"
  },
  "e_door": {
-  "h": "2e938afbc502",
+  "h": "d4e8610c6b85",
   "matn": "door"
  },
  "e_window": {
-  "h": "bcc8b0615769",
+  "h": "9f0d3c7400c6",
   "matn": "window"
  },
  "e_bed": {
-  "h": "92543b7dd5d7",
+  "h": "46ba79039bc6",
   "matn": "bed"
  },
  "e_sofa": {
-  "h": "18ee99f58547",
+  "h": "912dd16cbb8e",
   "matn": "sofa"
  },
  "e_lamp": {
-  "h": "d72e577baf95",
+  "h": "d319c4375062",
   "matn": "lamp"
  },
  "e_tv": {
-  "h": "a4ec2e8c4352",
+  "h": "eeaabee00508",
   "matn": "TV"
  },
  "e_in": {
-  "h": "e4560b14ad06",
+  "h": "80040fb2d73f",
   "matn": "in"
  },
  "e_on": {
-  "h": "0ba0d46a3a1c",
+  "h": "46757d385dba",
   "matn": "on"
  },
  "e_under": {
-  "h": "b179aa8d1990",
+  "h": "bb5efd07e773",
   "matn": "under"
  },
  "e_next_to": {
-  "h": "4c0479d3c564",
+  "h": "5c6461eea886",
   "matn": "next to"
  },
  "e_book_on_table": {
-  "h": "79186d3c0a13",
+  "h": "f709c165fce5",
   "matn": "The book is on the table."
  },
  "e_cat_under_bed": {
-  "h": "3292b54f2d11",
+  "h": "cf805dbc4cb9",
   "matn": "The bag is under the bed."
  },
  "e_there_is": {
-  "h": "5808df120a03",
+  "h": "2046bf4b02eb",
   "matn": "There is a sofa in the room."
  },
  "e_there_are": {
-  "h": "4d7916ef787d",
+  "h": "cee9509507cd",
   "matn": "There are two windows."
  },
  "e_where_is": {
-  "h": "80ea91e613a4",
+  "h": "68495be075b6",
   "matn": "Where is the kitchen?"
  },
  "e_here": {
-  "h": "550d5c9cb16c",
+  "h": "a81168330873",
   "matn": "here"
  },
  "e_there": {
-  "h": "43eef8821989",
+  "h": "830a97a96e7e",
   "matn": "there"
  },
  "e_my_room_small": {
-  "h": "e55d00666c57",
+  "h": "c1640ed7d7e2",
   "matn": "My room is small."
  },
  "e_live": {
-  "h": "c886baba77c0",
+  "h": "a669e1fada63",
   "matn": "live"
  },
  "e_i_live_in": {
-  "h": "f8eed6f8470d",
+  "h": "8354373d57df",
   "matn": "I live in Samarkand."
  },
  "e_apartment": {
-  "h": "4bf08ea7021f",
+  "h": "f9d3fd01024c",
   "matn": "apartment"
  },
  "e_floor": {
-  "h": "9e1bcd83f6e4",
+  "h": "7dca1f3f7cb1",
   "matn": "floor"
  },
  "e_on_third_floor": {
-  "h": "79cc9b4438fd",
+  "h": "1fa39818068d",
   "matn": "My apartment is on the third floor."
  },
  "e_come_in": {
-  "h": "0c2fd8b0213b",
+  "h": "380a8ef93647",
   "matn": "Come in, please!"
  },
  "e_shop": {
-  "h": "350766880f49",
+  "h": "85822b29bac8",
   "matn": "shop"
  },
  "e_market": {
-  "h": "414d6dbff41f",
+  "h": "1f629df7783f",
   "matn": "market"
  },
  "e_money": {
-  "h": "0bd9ae8ebe51",
+  "h": "0fc13aac6e35",
   "matn": "money"
  },
  "e_price": {
-  "h": "a9820dfe4c25",
+  "h": "ba840da9bd2b",
   "matn": "price"
  },
  "e_buy": {
-  "h": "e40dcf6b91b5",
+  "h": "3b8672c32d14",
   "matn": "buy"
  },
  "e_sell": {
-  "h": "9f4fe7c3f633",
+  "h": "b6c96697a44a",
   "matn": "sell"
  },
  "e_how_much": {
-  "h": "cb0206cf5726",
+  "h": "71abf0b5b961",
   "matn": "How much is it?"
  },
  "e_five_dollars": {
-  "h": "eb0182030d3f",
+  "h": "0f3df0e8890d",
   "matn": "It is five dollars."
  },
  "e_cheap": {
-  "h": "9011bdf0af65",
+  "h": "fd33ae484775",
   "matn": "cheap"
  },
  "e_expensive": {
-  "h": "0a0c8e193a90",
+  "h": "660dad82a20f",
   "matn": "expensive"
  },
  "e_too_expensive": {
-  "h": "aacd771d9cc8",
+  "h": "e5da22c57c91",
   "matn": "It is too expensive."
  },
  "e_card_cash": {
-  "h": "d436a0375600",
+  "h": "80ae977b9bee",
   "matn": "Card or cash?"
  },
  "e_shirt": {
-  "h": "e96ecf595d2e",
+  "h": "42dd65c1f6c0",
   "matn": "shirt"
  },
  "e_dress": {
-  "h": "92418beb3555",
+  "h": "672fe679c1ad",
   "matn": "dress"
  },
  "e_shoes": {
-  "h": "87c3b3032bdd",
+  "h": "fd7bacf84908",
   "matn": "shoes"
  },
  "e_jacket": {
-  "h": "85e1d09f8b9c",
+  "h": "b626939dab99",
   "matn": "jacket"
  },
  "e_hat": {
-  "h": "d8b9d1b2dd34",
+  "h": "7698218b307d",
   "matn": "hat"
  },
  "e_size": {
-  "h": "16d1d238506c",
+  "h": "01c426be5179",
   "matn": "size"
  },
  "e_want_to_buy": {
-  "h": "e9abb55eb71e",
+  "h": "dba76e971b40",
   "matn": "I want to buy shoes."
  },
  "e_can_i_help": {
-  "h": "a42a8b2d69f0",
+  "h": "6778e3042651",
   "matn": "Can I help you?"
  },
  "e_just_looking": {
-  "h": "d80668f5792a",
+  "h": "8cd47cbce4a2",
   "matn": "I'm just looking."
  },
  "e_can_i_try": {
-  "h": "3b0a2c0ff04e",
+  "h": "a655602a8591",
   "matn": "Can I try it on?"
  },
  "e_ill_take_it": {
-  "h": "77a5c53ab789",
+  "h": "b00f71a7f376",
   "matn": "I'll take it."
  },
  "e_this_shirt_blue": {
-  "h": "e586c5d8aa6c",
+  "h": "99273c6b6cfe",
   "matn": "This shirt is blue."
  },
  "e_open": {
-  "h": "8419b6daf89f",
+  "h": "fa65d2858a72",
   "matn": "open"
  },
  "e_closed": {
-  "h": "9e43429e041a",
+  "h": "841dbd042f8a",
   "matn": "closed"
  },
  "e_bag_please": {
-  "h": "3039c0bed44e",
+  "h": "3fdd06a4eb08",
   "matn": "A bag, please."
  },
  "e_here_you_are": {
-  "h": "f5684699ee2e",
+  "h": "c636d6f5e84d",
   "matn": "Here you are."
  },
  "e_receipt": {
-  "h": "c1341cb99136",
+  "h": "305466bba402",
   "matn": "receipt"
  },
  "e_the_shop_open": {
-  "h": "232351a13c69",
+  "h": "f9e20e668ffc",
   "matn": "The shop is open."
  },
  "e_street": {
-  "h": "0abcef315e54",
+  "h": "a71211bc3f2e",
   "matn": "street"
  },
  "e_school": {
-  "h": "972b366c5a1f",
+  "h": "60fcf9a244f6",
   "matn": "school"
  },
  "e_hospital": {
-  "h": "5876f9047388",
+  "h": "d39aafd810a4",
   "matn": "hospital"
  },
  "e_bank": {
-  "h": "a6108271bc20",
+  "h": "862c4f3db94a",
   "matn": "bank"
  },
  "e_hotel": {
-  "h": "0655f862fd55",
+  "h": "9e9731df1b19",
   "matn": "hotel"
  },
  "e_park": {
-  "h": "59774e957c11",
+  "h": "ff1f3881d230",
   "matn": "park"
  },
  "e_bus": {
-  "h": "0cf3f6afd8ea",
+  "h": "6690270a362c",
   "matn": "bus"
  },
  "e_taxi": {
-  "h": "35aaa977dbc1",
+  "h": "f610f85147cd",
   "matn": "taxi"
  },
  "e_train": {
-  "h": "6e4d32baec6e",
+  "h": "264a322370be",
   "matn": "train"
  },
  "e_airport": {
-  "h": "5374f91eaa9f",
+  "h": "b044067c057e",
   "matn": "airport"
  },
  "e_station": {
-  "h": "0a9895e609b0",
+  "h": "06ec7f8c267f",
   "matn": "station"
  },
  "e_by_bus": {
-  "h": "fae60d9a46c3",
+  "h": "c4b0a4305266",
   "matn": "by bus"
  },
  "e_left": {
-  "h": "3eadbb605b83",
+  "h": "47a80b42e031",
   "matn": "left"
  },
  "e_right": {
-  "h": "51018989545d",
+  "h": "0dd02608f045",
   "matn": "right"
  },
  "e_straight": {
-  "h": "4eb28e12ae80",
+  "h": "1136e84f8a93",
   "matn": "straight on"
  },
  "e_near": {
-  "h": "60a17ecc5ab4",
+  "h": "ab3a515662ec",
   "matn": "near"
  },
  "e_far": {
-  "h": "8c3688ef25cf",
+  "h": "efcf1b5f4c4c",
   "matn": "far"
  },
  "e_turn_left": {
-  "h": "a0a9cf3a9ed8",
+  "h": "9acb36f35d35",
   "matn": "Turn left."
  },
  "e_where_bank": {
-  "h": "abf619d2d388",
+  "h": "4e09779af4f4",
   "matn": "Where is the bank?"
  },
  "e_its_near": {
-  "h": "936e1a9c4f7d",
+  "h": "d694cd8aab3a",
   "matn": "It is near the park."
  },
  "e_go_straight": {
-  "h": "c6ccb6ac99b0",
+  "h": "2be2330072b7",
   "matn": "Go straight on."
  },
  "e_is_it_far": {
-  "h": "d1aec0f4d0fb",
+  "h": "6bd4f82eac98",
   "matn": "Is it far?"
  },
  "e_on_the_right": {
-  "h": "5e80050dd32b",
+  "h": "9c95d6b43bfc",
   "matn": "It is on the right."
  },
  "e_excuse_me_where": {
-  "h": "a733e4269fa7",
+  "h": "d6ef879f43a8",
   "matn": "Excuse me, where is the station?"
  },
  "e_go": {
-  "h": "eeb068141e18",
+  "h": "ff3833dec246",
   "matn": "go"
  },
  "e_i_go_by_bus": {
-  "h": "78134929cd3f",
+  "h": "8e5777740fdd",
   "matn": "I go to school by bus."
  },
  "e_ticket": {
-  "h": "71528482cee2",
+  "h": "8eea60478f03",
   "matn": "ticket"
  },
  "e_one_ticket": {
-  "h": "05c45e28d112",
+  "h": "00c305d89656",
   "matn": "One ticket, please."
  },
  "e_map": {
-  "h": "b389e7726f17",
+  "h": "98861bdd7bfc",
   "matn": "map"
  },
  "e_lost": {
-  "h": "e7e116574da6",
+  "h": "dc20afa72173",
   "matn": "I am lost."
  }
 }
