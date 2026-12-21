@@ -29,3 +29,19 @@ Ingliz tiliga tarjima qiling|Translate into English|Переведите на а
 TilBil ilovasida ingliz tilini oʻrganyapman!|I'm learning English with the TilBil app!|Я учу английский в приложении TilBil!
 TilBil'da ingliz tili darsini tugatdim!|I finished an English lesson in TilBil!|Я закончил урок английского в TilBil!
 Navbat sizda: shu maʼnoni inglizcha ayting|Your turn: say this meaning in English|Ваша очередь: скажите это по-английски
+Sapan oʻyini|Slingshot game|Игра с рогаткой
+Oʻyin|Game|Игра
+Hali soʻz kam|Not enough words yet|Пока мало слов
+Avval bir nechta dars oʻting.|Complete a few lessons first.|Сначала пройдите несколько уроков.
+Eshitgan soʻzingizga otib tegizing|Shoot the word you hear|Попадите в услышанное слово
+Toshni orqaga torting va qoʻyib yuboring|Pull the stone back and let go|Оттяните камень и отпустите
+Tegmadi — yana oting|Missed — shoot again|Мимо — стреляйте ещё
+Notoʻgʻri — yana tinglang|Wrong — listen again|Неверно — послушайте ещё
+Oʻyin tugadi!|Game over!|Игра окончена!
+Yuraklar tugadi|Out of hearts|Сердца закончились
+toʻgʻri|correct|верно
+rekord|best|рекорд
+Yangi rekord!|New record!|Новый рекорд!
+Yana oʻynash|Play again|Играть ещё
+Bu oʻyindagi natijangiz saqlanmaydi.|Your progress in this game won't be saved.|Результат этой игры не сохранится.
+Oʻyinda qolish|Keep playing|Продолжить игру

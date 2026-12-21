@@ -1102,6 +1102,174 @@
     if (bor) suhbatlarniOtkaz(joriyIndeks());
     saqla();
   }
+  // ---------- Sapan oʻyini (Angry Birds uslubida): ovoz → toʻgʻri nishonga petek tosh otish ----------
+  function sapanHovuz() {
+    var ids = Object.keys(S.organilgan || {}).filter(function (id) { return ITEM[id]; });
+    if (ids.length < 8) { // hali kam oʻrganilgan boʻlsa — birinchi darslardan
+      [].concat.apply([], D.units.slice(0, 2).map(function (u) { return [].concat.apply([], u.darslar); })).forEach(function (id) { if (ids.indexOf(id) < 0) ids.push(id); });
+    }
+    return ids.filter(function (id) { var a = ITEM[id].ar || ""; return a.length <= 16 && a.split(" ").length <= 2; });
+  }
+  function sapanOyin() {
+    var hovuz = sapanHovuz(), JAMI = 10, raund = 0, yurak = 3, togri = 0, xato = 0;
+    if (hovuz.length < 4) return xabar("target", t("Hali soʻz kam"), t("Avval bir nechta dars oʻting."), [[t("Yopish"), "oq", null]]);
+    app.innerHTML = '<div class="dars sp-dars"><div class="dars-yuqori"><button class="yop" id="yop">' + ik("x") + '</button>' +
+      '<div class="chiziq"><i id="sp-chiz" style="width:0%"></i></div><div class="stat sp-yurak" id="sp-yurak">' + ik("heart") + '<b>3</b></div></div>' +
+      '<div class="sp-maydon"><canvas id="sp-c" role="img" aria-label="' + t("Sapan oʻyini") + '"></canvas>' +
+      '<button class="sp-tingla" id="sp-t">' + ik("volume-2") + '<span>' + t("Tinglash") + '</span></button>' +
+      '<div class="sp-izoh" id="sp-izoh">' + t("Eshitgan soʻzingizga otib tegizing") + '</div></div></div>';
+    var cv = $("#sp-c"), cx = cv.getContext("2d"), W = 360, H = 560, dpr = Math.min(2, window.devicePixelRatio || 1), k = 1;
+    function olcham() {
+      var r = cv.parentNode.getBoundingClientRect(); k = Math.min(r.width / W, r.height / H) || 1;
+      cv.width = W * k * dpr; cv.height = H * k * dpr; cv.style.width = W * k + "px"; cv.style.height = H * k + "px";
+    }
+    olcham(); requestAnimationFrame(olcham); window.addEventListener("resize", olcham);
+    var qora = !!S.qora, AR = KURS === "ar";
+    var LANGAR = { x: 92, y: 420 }, tosh = null, tortish = null, nishonlar = [], maqsad = null, holat = "kirish", vaqt = 0, zarra = [], tugadi = false, rafId = 0;
+    function chiqish() { tugadi = true; cancelAnimationFrame(rafId); window.removeEventListener("resize", olcham); orqaga = null; if (audio) try { audio.pause(); } catch (e) {} chiz(); }
+    $("#yop").onclick = function () { xabar("door-open", t("Chiqib ketasizmi?"), t("Bu oʻyindagi natijangiz saqlanmaydi."), [[t("Oʻyinda qolish"), "", null], [t("Chiqish"), "oq", chiqish]]); };
+    orqaga = function () { $("#yop").onclick(); return true; };
+    function eshit() { if (!maqsad) return; if (S.ovoz) oyna(maqsad); else $("#sp-izoh").textContent = t(ITEM[maqsad].uz); }
+    $("#sp-t").onclick = eshit;
+    var ishlatilgan = {};
+    function yangiRaund() {
+      if (raund >= JAMI || yurak <= 0) return yakun();
+      raund++; $("#sp-chiz").style.width = Math.round(100 * (raund - 1) / JAMI) + "%";
+      var bosh = aralash(hovuz.filter(function (x) { return !ishlatilgan[x]; }));
+      if (!bosh.length) { ishlatilgan = {}; bosh = aralash(hovuz.slice()); }
+      maqsad = bosh[0]; ishlatilgan[maqsad] = 1;
+      var variant = aralash([maqsad].concat(chalgituvchi(maqsad, 3, hovuz, "ar")));
+      var joy = aralash([[160, 170], [215, 240], [265, 400], [315, 320]]); // hamma nishonga ochiq yoʻl bor (sinovda tekshirilgan)
+      nishonlar = variant.map(function (id, i) {
+        var j = joy[i];
+        return { id: id, x: j[0], y: j[1], ty: j[1], w: 82, h: 50, dx: 0, vy: 0, burch: 0, vb: 0, yiqildi: false, silkin: 0, kirish: 380 + i * 30 };
+      });
+      holat = "kirish"; tosh = null; $("#sp-izoh").textContent = raund === 1 ? t("Toshni orqaga torting va qoʻyib yuboring") : t("Eshitgan soʻzingizga otib tegizing");
+    }
+    function yakun() {
+      tugadi = true; cancelAnimationFrame(rafId); window.removeEventListener("resize", olcham); orqaga = null;
+      var xp = Math.min(10, togri), rek = S.sapanRekord || 0, yangiRek = togri > rek;
+      if (yangiRek) S.sapanRekord = togri;
+      if (xp > 0) { xpQosh(xp); seriyaUzayt(); }
+      saqla(); effekt(togri >= 7 ? "yakun" : "togri");
+      app.innerHTML = '<div class="yakun-ekran sp-yakun">' + ik(yurak > 0 ? "trophy" : "heart-crack") +
+        '<h2>' + (yurak > 0 ? t("Oʻyin tugadi!") : t("Yuraklar tugadi")) + '</h2>' +
+        '<div class="sp-natija"><div><b>' + togri + '/' + JAMI + '</b><small>' + t("toʻgʻri") + '</small></div><div><b>+' + xp + '</b><small>XP</small></div><div><b>' + Math.max(rek, togri) + '</b><small>' + t("rekord") + '</small></div></div>' +
+        (yangiRek && rek > 0 ? '<p class="sp-rek">' + ik("crown") + ' ' + t("Yangi rekord!") + '</p>' : "") +
+        '<button class="tugma" id="sp-yana">' + t("Yana oʻynash") + '</button><button class="tugma oq" id="sp-uy">' + t("Bosh sahifa") + '</button></div>';
+      $("#sp-yana").onclick = sapanOyin; $("#sp-uy").onclick = function () { chiz(); };
+    }
+    // ---- chizish ----
+    function rr(x, y, w, h, r) { cx.beginPath(); cx.moveTo(x + r, y); cx.arcTo(x + w, y, x + w, y + h, r); cx.arcTo(x + w, y + h, x, y + h, r); cx.arcTo(x, y + h, x, y, r); cx.arcTo(x, y, x + w, y, r); cx.closePath(); }
+    function petek(x, y, r, rang) {
+      cx.beginPath(); for (var i = 0; i < 6; i++) { var a = Math.PI / 3 * i + Math.PI / 6; cx[i ? "lineTo" : "moveTo"](x + r * Math.cos(a), y + r * Math.sin(a)); } cx.closePath();
+      cx.fillStyle = rang || "#FFC20E"; cx.fill(); cx.lineWidth = 2.5; cx.strokeStyle = "#B07A00"; cx.stroke();
+      cx.beginPath(); cx.arc(x - r * 0.3, y - r * 0.3, r * 0.22, 0, 7); cx.fillStyle = "rgba(255,255,255,.55)"; cx.fill();
+    }
+    function sahna() {
+      cx.setTransform(k * dpr, 0, 0, k * dpr, 0, 0);
+      cx.fillStyle = qora ? "#13202A" : "#DDF1FF"; cx.fillRect(0, 0, W, H);
+      cx.fillStyle = qora ? "#1E3326" : "#BFE3A0"; cx.fillRect(0, 470, W, 90); cx.fillStyle = qora ? "#2C4A36" : "#8FCB63"; cx.fillRect(0, 470, W, 6);
+      // ustunlar va nishonlar
+      nishonlar.forEach(function (n) {
+        if (!n.yiqildi) { cx.fillStyle = qora ? "#4B5A63" : "#B9A07A"; cx.fillRect(n.x - 5 + n.dx, n.y + n.h / 2, 10, 470 - n.y - n.h / 2); }
+        cx.save(); cx.translate(n.x + n.dx, n.y); cx.rotate(n.burch);
+        var sx = n.silkin > 0 ? Math.sin(n.silkin * 1.3) * n.silkin * 0.4 : 0;
+        rr(-n.w / 2 + sx, -n.h / 2, n.w, n.h, 8);
+        cx.fillStyle = n.qizil ? "#FF6B6B" : n.yashil ? "#58CC02" : (qora ? "#2B3E49" : "#FFF7E0"); cx.fill();
+        cx.lineWidth = 3; cx.strokeStyle = n.qizil ? "#C43C3C" : n.yashil ? "#46A302" : "#D9A400"; cx.stroke();
+        cx.fillStyle = (n.qizil || n.yashil) ? "#fff" : (qora ? "#F1F7FB" : "#3C3C3C"); cx.textAlign = "center"; cx.textBaseline = "middle";
+        var matn = ITEM[n.id].ar, fs = AR ? 24 : 17;
+        cx.font = (AR ? "" : "800 ") + fs + "px " + (AR ? '"Noto Naskh Arabic","Amiri",serif' : "Nunito,system-ui,sans-serif");
+        while (cx.measureText(matn).width > n.w - 10 && fs > 10) { fs--; cx.font = (AR ? "" : "800 ") + fs + "px " + (AR ? '"Noto Naskh Arabic","Amiri",serif' : "Nunito,system-ui,sans-serif"); }
+        cx.fillText(matn, sx, 2); cx.restore();
+      });
+      // sapan
+      var L = LANGAR;
+      cx.strokeStyle = "#6B3E12"; cx.lineWidth = 9; cx.lineCap = "round";
+      cx.beginPath(); cx.moveTo(L.x - 4, 470); cx.lineTo(L.x - 4, L.y + 25); cx.lineTo(L.x - 20, L.y - 8); cx.moveTo(L.x - 4, L.y + 25); cx.lineTo(L.x + 14, L.y - 8); cx.stroke();
+      var tp = tortish || (tosh && !tosh.uchdi ? tosh : null);
+      if (tp) { cx.strokeStyle = "#3D2410"; cx.lineWidth = 3; cx.beginPath(); cx.moveTo(L.x - 20, L.y - 8); cx.lineTo(tp.x, tp.y); cx.lineTo(L.x + 14, L.y - 8); cx.stroke(); }
+      else if (!tosh && holat === "otish") { cx.strokeStyle = "#3D2410"; cx.lineWidth = 3; cx.beginPath(); cx.moveTo(L.x - 20, L.y - 8); cx.lineTo(L.x + 14, L.y - 8); cx.stroke(); }
+      // yoʻl chizigʻi (tortayotganda)
+      if (tortish) {
+        var v = tezlik(tortish), px = tortish.x, py = tortish.y, vx = v.x, vy = v.y;
+        cx.fillStyle = qora ? "rgba(255,255,255,.7)" : "rgba(140,90,0,.65)";
+        for (var i = 0; i < 14; i++) { px += vx * 0.035; py += vy * 0.035; vy += G * 0.035; cx.beginPath(); cx.arc(px, py, 3.2 - i * 0.12, 0, 7); cx.fill(); }
+      }
+      if (tortish) petek(tortish.x, tortish.y, 13);
+      else if (tosh) petek(tosh.x, tosh.y, 13);
+      else if (holat === "otish") petek(L.x - 3, L.y - 8, 13);
+      zarra.forEach(function (z) { cx.globalAlpha = Math.max(0, z.h); cx.fillStyle = z.r; cx.fillRect(z.x, z.y, 5, 5); }); cx.globalAlpha = 1;
+    }
+    var G = 650, oxirgiTegdi = null;
+    function tezlik(p) { var dx = LANGAR.x - p.x, dy = LANGAR.y - p.y; return { x: dx * 10.5, y: dy * 10.5 }; }
+    // ---- fizika ----
+    var oldingi = 0;
+    function qadam(ts) {
+      if (tugadi) return;
+      var dt = Math.min(0.033, oldingi ? (ts - oldingi) / 1000 : 0.016); oldingi = ts; vaqt += dt;
+      if (holat === "kirish") { // nishonlar yonidan kirib keladi, keyin toʻxtaydi va ovoz chiqadi
+        var hammasi = true;
+        nishonlar.forEach(function (n) { if (n.kirish > 0) { n.kirish = Math.max(0, n.kirish - 900 * dt); hammasi = false; } n.dx = n.kirish; });
+        if (hammasi) { holat = "otish"; setTimeout(eshit, 150); }
+      }
+      if (tosh && tosh.uchdi) {
+        tosh.vy += G * dt; tosh.x += tosh.vx * dt; tosh.y += tosh.vy * dt;
+        var tegdi = null;
+        nishonlar.forEach(function (n) { if (!n.yiqildi && !tegdi && Math.abs(tosh.x - n.x) < n.w / 2 + 10 && Math.abs(tosh.y - n.y) < n.h / 2 + 10) tegdi = n; });
+        if (tegdi) { oxirgiTegdi = tegdi.id; urildi(tegdi); }
+        else if (tosh.y > 480 || tosh.x > W + 30 || tosh.x < -30) { tosh = null; $("#sp-izoh").textContent = t("Tegmadi — yana oting"); }
+      }
+      nishonlar.forEach(function (n) {
+        if (n.silkin > 0) n.silkin = Math.max(0, n.silkin - dt * 20);
+        if (n.yiqildi) { n.vy += G * dt; n.y += n.vy * dt; n.burch += n.vb * dt; n.dx += n.vb * 20 * dt; }
+      });
+      zarra.forEach(function (z) { z.vy += 600 * dt; z.x += z.vx * dt; z.y += z.vy * dt; z.h -= dt * 1.4; });
+      zarra = zarra.filter(function (z) { return z.h > 0; });
+      sahna(); rafId = requestAnimationFrame(qadam);
+    }
+    function portla(x, y, rang) { for (var i = 0; i < 18; i++) zarra.push({ x: x, y: y, vx: (Math.random() - 0.5) * 380, vy: -Math.random() * 380, h: 1, r: rang[i % rang.length] }); }
+    function urildi(n) {
+      var x = tosh.x, y = tosh.y; tosh = null;
+      if (n.id === maqsad) {
+        n.yashil = true; n.yiqildi = true; n.vy = -180; n.vb = 3; togri++; holat = "kutish";
+        portla(x, y, ["#FFC20E", "#58CC02", "#fff"]); effekt("togri"); titrat(30);
+        $("#sp-izoh").textContent = "✓ " + ITEM[n.id].ar + " — " + t(ITEM[n.id].uz);
+        setTimeout(function () { nishonlar.forEach(function (m) { if (!m.yiqildi) { m.yiqildi = true; m.vy = -60; m.vb = (Math.random() - 0.5) * 3; } }); }, 500);
+        setTimeout(yangiRaund, 1500);
+      } else {
+        n.qizil = true; n.silkin = 12; xato++; yurak--; effekt("xato"); titrat([40, 40, 40]);
+        portla(x, y, ["#FF6B6B", "#fff"]);
+        $("#sp-yurak").innerHTML = ik(yurak > 0 ? "heart" : "heart-crack") + "<b>" + yurak + "</b>";
+        $("#sp-izoh").textContent = t("Notoʻgʻri — yana tinglang");
+        setTimeout(function () { n.qizil = false; }, 700);
+        if (yurak <= 0) { holat = "kutish"; setTimeout(yakun, 1200); } else setTimeout(eshit, 500);
+      }
+    }
+    // ---- sensor ----
+    function nuqta(e) { var r = cv.getBoundingClientRect(), p = e.touches ? e.touches[0] : e; return { x: (p.clientX - r.left) / k, y: (p.clientY - r.top) / k }; }
+    function bosh(e) {
+      if (holat !== "otish" || tosh) return; var p = nuqta(e);
+      if (Math.hypot(p.x - LANGAR.x, p.y - LANGAR.y) > 70) return;
+      tortish = { x: LANGAR.x, y: LANGAR.y }; harakat(e); e.preventDefault();
+    }
+    function harakat(e) {
+      if (!tortish) return; var p = nuqta(e), dx = p.x - LANGAR.x, dy = p.y - LANGAR.y, d = Math.hypot(dx, dy), M = 75;
+      if (d > M) { dx *= M / d; dy *= M / d; }
+      tortish = { x: LANGAR.x + dx, y: LANGAR.y + dy }; e.preventDefault();
+    }
+    function qoyib(e) {
+      if (!tortish) return; var tp = tortish; tortish = null;
+      if (Math.hypot(tp.x - LANGAR.x, tp.y - LANGAR.y) < 12) return;
+      var v = tezlik(tp); tosh = { x: tp.x, y: tp.y, vx: v.x, vy: v.y, uchdi: true }; effekt("bosish");
+    }
+    cv.addEventListener("mousedown", bosh); window.addEventListener("mousemove", harakat); window.addEventListener("mouseup", qoyib);
+    cv.addEventListener("touchstart", bosh, { passive: false }); cv.addEventListener("touchmove", harakat, { passive: false }); cv.addEventListener("touchend", qoyib);
+    window.__tbSapan = { holat: function () { return { holat: holat, maqsad: maqsad, nishon: nishonlar.map(function (n) { return [n.id, n.x, n.y]; }), raund: raund, togri: togri, yurak: yurak, tegdi: oxirgiTegdi }; },
+      ot: function (x, y) { var r = cv.getBoundingClientRect(); return [r.left + x * k, r.top + y * k]; }, k: function () { return k; } };
+    yangiRaund(); rafId = requestAnimationFrame(qadam);
+  }
   function xaritaEkran() {
     yolKochir();
     var Y = yolQur(), jq = joriyQadam(Y), joriy = joriyIndeks();
@@ -1121,7 +1289,7 @@
     }).join("") + '</div>';
     var html = '<div class="ekran">' + yuqoriPanel() + darHtml +
       '<div class="modul" id="modul"><div class="m-matn"><small id="m-raqam"></small><b id="m-nom"></b>' +
-      '<div class="m-bar"><div id="m-tola"></div></div></div><div class="m-foiz" id="m-foiz"></div><button class="ql-tugma" id="ql-b" aria-label="Qoʻllanma">' + ik("book-open-text") + '</button></div><div class="xarita">';
+      '<div class="m-bar"><div id="m-tola"></div></div></div><div class="m-foiz" id="m-foiz"></div><button class="ql-tugma" id="ql-b" aria-label="Qoʻllanma">' + ik("book-open-text") + '</button></div><button class="oyin-fab" id="oyin-b" aria-label="' + t("Sapan oʻyini") + '">' + ik("target") + '<span>' + t("Oʻyin") + '</span></button><div class="xarita">';
     Y.bolimlar.forEach(function (bo, bi) {
       html += '<div class="ajrat" data-u="' + bi + '"><span>' + bo.raqam + " · " + esc(t(bo.nom)) + " " + cefrBelgi(bo.cefr) + '</span></div><div class="uya">';
       bo.qadam.forEach(function (q) {
@@ -1201,6 +1369,7 @@
     });
     var ajratlar = $$(".ajrat"), oxirgiU = -1, modulKalit = null;
     $("#ql-b").onclick = function () { if (modulKalit) qollanmaOyna(modulKalit); };
+    $("#oyin-b").onclick = sapanOyin;
     function modulYangila() {
       var chegara = ($("#modul").getBoundingClientRect().bottom || 120) + 30, bi = 0;
       ajratlar.forEach(function (a) { if (a.getBoundingClientRect().top < chegara) bi = +a.getAttribute("data-u"); });

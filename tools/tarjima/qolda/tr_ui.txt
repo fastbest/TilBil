@@ -434,3 +434,20 @@ Keyingi|Sonraki
 Boshlash (+10 XP)|Başla (+10 XP)
 Mashq|Alıştırma
 Radio|Radyo
+Sapan oʻyini|Sapan oyunu
+Oʻyin|Oyun
+Hali soʻz kam|Henüz kelime az
+Avval bir nechta dars oʻting.|Önce birkaç ders bitir.
+Eshitgan soʻzingizga otib tegizing|Duyduğun kelimeyi vur
+Toshni orqaga torting va qoʻyib yuboring|Taşı geri çek ve bırak
+Tegmadi — yana oting|Iskaladın — tekrar at
+Notoʻgʻri — yana tinglang|Yanlış — tekrar dinle
+Oʻyin tugadi!|Oyun bitti!
+Yuraklar tugadi|Kalpler bitti
+toʻgʻri|doğru
+rekord|rekor
+Yangi rekord!|Yeni rekor!
+Yana oʻynash|Tekrar oyna
+Bu oʻyindagi natijangiz saqlanmaydi.|Bu oyundaki sonucun kaydedilmeyecek.
+Oʻyinda qolish|Oyunda kal
+Tinglash|Dinle
