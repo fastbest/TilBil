@@ -12,6 +12,7 @@ def main():
     oz = os.path.join(ROOT, "tools", "eng", "ovozlar.json")
     if not os.path.exists(oz): print("ovozlar.json yoʻq — oʻtkazib yuborildi"); return
     O = json.load(open(oz))
+    global MODEL; MODEL = O.get("model", MODEL)
     raw = open(os.path.join(WEB, "data.js"), encoding="utf-8").read()
     D = json.loads(raw[raw.index("{"): raw.rindex("}") + 1])
     os.makedirs(OUT, exist_ok=True)
@@ -27,7 +28,8 @@ def main():
                 mp3 = os.path.join(OUT, iid + ".mp3")
                 if man.get(iid, {}).get("manba") and os.path.exists(mp3): continue
                 if man.get(iid, {}).get("h") == h and os.path.exists(mp3): continue
-                body = {"text": matn, "model_id": MODEL, "voice_settings": {"stability": 0.6, "similarity_boost": 0.75, "speed": O.get("tezlik", 1)}}
+                if MODEL == "eleven_v3": body = {"text": matn, "model_id": MODEL, "voice_settings": {"stability": 0.5}}
+                else: body = {"text": matn, "model_id": MODEL, "voice_settings": {"stability": 0.6, "similarity_boost": 0.75, "speed": O.get("tezlik", 1)}}
                 for u_ in range(4):
                     r = urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/%s?output_format=mp3_44100_128" % ovoz,
                         data=json.dumps(body).encode(), headers={"xi-api-key": KEY, "Content-Type": "application/json"})

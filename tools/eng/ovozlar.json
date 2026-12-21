@@ -1,6 +1,7 @@
 {
  "erkak": "CFgcNEVREMP9MVQcf5kU",
  "ayol": "CFgcNEVREMP9MVQcf5kU",
- "tezlik": 0.9,
- "cozish": 0.85
+ "model": "eleven_v3",
+ "tezlik": 1,
+ "cozish": 1
 }
