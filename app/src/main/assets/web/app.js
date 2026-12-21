@@ -322,6 +322,7 @@
     ["aniq", [1, 2], "{n} ta darsni 90% dan yuqori aniqlik bilan tugating", "target"],
     ["hatosiz", [1], "1 ta darsni xatosiz tugating", "badge-check"]
   ];
+  if (EN) VAZIFA_TURLARI = VAZIFA_TURLARI.filter(function (v) { return v[0] !== "suhbat"; }); // ingliz kursida hozircha suhbat yoʻq
   function vazifalar() {
     var b = bugun();
     if (!S.vazifa || S.vazifa.sana !== b) {
@@ -366,6 +367,7 @@
     ["hatosiz", [1, 10, 30], "{n} ta xatosiz dars", "badge-check"],
     ["afsona", [1, 5, 15], "{n} ta afsonaviy boʻlim", "crown"]
   ];
+  if (EN) ROZETLAR = ROZETLAR.filter(function (r) { return r[0] !== "suhbat"; });
   function rozetQiymat(tur) {
     if (tur === "seriya") return Math.max(S.seriya || 0, S.engUzunSeriya || 0);
     if (tur === "soz") return Object.keys(S.organilgan).length;

@@ -20,3 +20,12 @@ Darslar biroz qiyin boʻlyaptimi?|Are the lessons getting a bit hard?|Уроки
 Oldingi soʻzlarni takrorlab olsangiz, keyingi darslar osonlashadi.|Review the earlier words and the next lessons will get easier.|Повтори прежние слова — и следующие уроки пойдут легче.
 Takrorlash|Review|Повторить
 Darajani tanlash|Choose level|Выбрать уровень
+Kurs|Course|Курс
+Kursni tanlang|Choose a course|Выберите курс
+Har bir kursda taraqqiyot alohida saqlanadi.|Progress is saved separately for each course.|Прогресс каждого курса сохраняется отдельно.
+Ingliz tili|English|Английский
+Ingliz tilida qanday boʻladi?|How do you say it in English?|Как это по-английски?
+Ingliz tiliga tarjima qiling|Translate into English|Переведите на английский
+TilBil ilovasida ingliz tilini oʻrganyapman!|I'm learning English with the TilBil app!|Я учу английский в приложении TilBil!
+TilBil'da ingliz tili darsini tugatdim!|I finished an English lesson in TilBil!|Я закончил урок английского в TilBil!
+Navbat sizda: shu maʼnoni inglizcha ayting|Your turn: say this meaning in English|Ваша очередь: скажите это по-английски

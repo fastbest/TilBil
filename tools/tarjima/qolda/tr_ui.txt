@@ -1,0 +1,436 @@
+Fatha, kasra, zamma, tanvin, sukun, shadda|Fatha, kasra, damma, tenvin, sükûn, şedde
+Salom berish va hol-ahvol soʻrash|Selamlaşma ve hal hatır sorma
+Oʻzingizni tanishtirish|Kendini tanıtma
+Oila aʼzolari|Aile üyeleri
+1 dan 10 gacha sanash|1'den 10'a kadar sayma
+Ovqat va ichimlik soʻrash|Yiyecek ve içecek isteme
+Ranglarni aytish|Renkleri söyleme
+Kunlar va soat|Günler ve saat
+Uy va xonalar|Ev ve odalar
+Bozorda savdo qilish|Pazarda alışveriş
+Joy va yoʻl soʻrash|Yer ve yol sorma
+Suhbat soʻzlari va dialoglar|Diyalog kelimeleri ve konuşmalar
+Harflar va tovushlar: arabcha oʻqishni boshlash.|Harfler ve sesler: Arapça okumaya başlangıç.
+Oddiy kundalik iboralar: salomlashish, tanishuv, oila, narsalar.|Basit günlük ifadeler: selamlaşma, tanışma, aile, eşyalar.
+Raqamlar, vaqt, bozor, yoʻl soʻrash: oddiy savol-javoblar.|Sayılar, saat, pazar, yol sorma: basit soru ve cevaplar.
+Kundalik mavzular: ovqat, uy-joy, xarid, mashgʻulotlar; oʻtgan zamonda gapirish.|Günlük konular: yemek, ev, alışveriş, hobiler; geçmiş hakkında konuşma.
+Qiyoslash, hayratni ifodalash, ob-havo, sogʻliq; qisqa matnlarni tushunish.|Karşılaştırma, şaşkınlık bildirme, hava durumu, sağlık; kısa metinleri anlama.
+Tanish mavzularda asosiy fikrni tushunish, safarda muloqot qilish.|Tanıdık konularda ana fikri anlama, seyahatte iletişim kurma.
+Uzunroq matn va suhbatlar, voqeani hikoya qilish.|Daha uzun metinler ve konuşmalar, olay anlatma.
+Murakkab matnlar, munozara, fikrni asoslab bildirish.|Karmaşık metinler, tartışma, görüşünü gerekçelendirme.
+Erkin muloqot, ijtimoiy va ilmiy mavzularda bahs.|Serbest konuşma, sosyal ve akademik konularda tartışma.
+Daraja:|Seviye:
+Daraja Yevropa tillar standarti (CEFR) boʻyicha: A1–A2 boshlangʻich, B1–B2 oʻrta.|Seviyeler Avrupa Ortak Çerçevesine (CEFR) göredir: A1–A2 başlangıç, B1–B2 orta.
+{n} XP toʻplang|{n} XP kazan
+{n} ta dars tugating|Bitirilecek ders: {n}
+1 ta suhbat mashqini bajaring|1 diyalog alıştırması tamamla
+{n} marta 5 ta ketma-ket toʻgʻri javob bering|{n} kez art arda 5 doğru cevap ver
+1 ta takrorlash darsini bajaring|1 tekrar dersi tamamla
+{n} ta darsni 90% dan yuqori aniqlik bilan tugating|%90'ın üzerinde doğrulukla ders: {n}
+1 ta darsni xatosiz tugating|1 dersi hatasız bitir
+Sandiq ochildi!|Sandık açıldı!
+{n} kunlik seriya|{n} günlük seri
+{n} ta soʻz va ibora|Kelime ve ifade: {n}
+{n} ta dars|Ders: {n}
+{n} ta suhbat|Diyalog: {n}
+{n} ta xatosiz dars|Hatasız ders: {n}
+{n} ta afsonaviy boʻlim|Efsanevi bölüm: {n}
+Yangi yutuq!|Yeni başarı!
+Seriya muzlatgichi|Seri dondurucu
+Bir kun dars qilmasangiz ham seriya saqlanadi. Eng koʻpi 2 ta.|Bir gün atlasan da serini korur. En fazla 2 tane.
+Yuraklarni toʻldirish|Kalpleri doldur
+Barcha yuraklar darhol tiklanadi.|Tüm kalpler hemen yenilenir.
+Seriyani tiklash|Seriyi geri getir
+Yaqinda yoʻqotilgan seriyangizni qaytaradi.|Yakın zamanda kaybettiğin seriyi geri getirir.
+Elmas darslar, vazifalar va yutuqlar uchun beriladi. Pulga sotilmaydi.|Elmaslar dersler, görevler ve başarılarla kazanılır. Satın alınamaz.
+kerak emas|gerekmiyor
+disabled|kapalı
+Dam olish rejimi|Tatil modu
+Dam olish rejimi yoqilgan:|Tatil modu açık:
+gacha seriyangiz muzlatilgan.|tarihine kadar serin dondurulmuş.
+Safar yoki band kunlarda seriyangizni muzlatib qoʻying. Bu kunlarda dars qilmasangiz ham seriya yoʻqolmaydi.|Seyahat veya yoğun günler için serini dondur. O günlerde ders yapmasan da serin kaybolmaz.
+Rejimni oʻchirish|Kapat
+Kunlik vazifalar|Günlük görevler
+Har kuni yangi 3 ta vazifa. Bajaring va sandiqni oching!|Her gün 3 yeni görev. Tamamla ve sandığı aç!
+Katta sandiqni ochish|Büyük sandığı aç
+Bugungi katta sandiq ochildi. Ertaga yana keling!|Bugünün büyük sandığı açıldı. Yarın tekrar gel!
+Uchala vazifani bajarsangiz — katta sandiq va seriya muzlatgichi|Büyük sandık ve seri dondurucu için üç görevin hepsini tamamla
+Seriya himoyasi|Seri koruması
+Muzlatgich|Dondurucu
+Dam olish|Tatil
+Yutuqlar|Başarılar
+Toʻliq!|Tamamlandı!
+Uchala vazifa bajarildi! Qoʻshimcha: 1 ta seriya muzlatgichi.|Üç görevin hepsi bitti! Bonus: 1 seri dondurucu.
+uning (ayol)|onun (kadın)
+va / soʻng|ve / sonra
+bilan / -da|ile / -de
+uchun / -ga|için / -e
+aniqlik artikli|belirlilik takısı
+Gap tarjimasi:|Cümle çevirisi:
+Qoʻllanma|Rehber
+Tushunarli|Anladım
+Afsonaviy sinov yopiq|Efsanevi sınav kilitli
+Avval «|Önce «
+» boʻlimining barcha darslarini tugating.|» bölümünün tüm derslerini bitir.
+Afsonaviy sinov|Efsanevi sınav
+15 ta qiyin savol, tanishtiruv va maslahatsiz. 2 ta xato qilsangiz, sinov tugaydi. Yurak sarflanmaydi.|15 zor soru, tanıtım ve ipucu yok. 2 hata yaparsan sınav biter. Kalp harcanmaz.
+Bu boʻlim allaqachon afsonaviy!|Bu bölüm zaten efsanevi!
+Mukofot: 40 XP, 30 elmas va oltin boʻlim.|Ödül: 40 XP, 30 elmas ve altın bölüm.
+Boshlash|Başla
+Keyinroq|Sonra
+Zaxira nusxa|Yedek
+Taraqqiyotingiz internetsiz, faqat shu telefonda saqlanadi. Yangi telefonga oʻtsangiz, quyidagi kodni saqlab qoʻying (masalan, Telegramdagi «Saqlangan xabarlar»ga yuboring).|İlerlemen internetsiz, yalnızca bu telefonda saklanır. Telefon değiştirirsen aşağıdaki kodu sakla (örneğin Telegram'da «Kayıtlı Mesajlar»a gönder).
+Kodni ulashish / nusxalash|Kodu paylaş / kopyala
+Taraqqiyotni tiklash|İlerlemeyi geri yükle
+TilBil zaxira nusxa|TilBil yedeği
+Nusxalandi|Kopyalandı
+Kod nusxalandi. Uni xavfsiz joyga saqlang.|Kod kopyalandı. Güvenli bir yerde sakla.
+Tiklansinmi?|Geri yüklensin mi?
+Hozirgi taraqqiyot oʻrniga kod ichidagisi yoziladi:|Şu anki ilerlemen koddaki ile değiştirilecek:
+ta dars.|ders.
+Ha, tiklash|Evet, geri yükle
+Bekor qilish|İptal
+Kod notoʻgʻri|Geçersiz kod
+Kodni toʻliq va oʻzgartirmasdan joylang.|Kodun tamamını değiştirmeden yapıştır.
+Seriya saqlandi!|Seri kurtarıldı!
+kun dars qilmadingiz, lekin seriya muzlatgichi seriyangizni saqlab qoldi.|gün ders yapmadın ama seri dondurucu serini kurtardı.
+Seriya uzildi|Seri kayboldu
+kunlik seriyangiz uzildi. 2 kun ichida 100 elmasga qaytarib olishingiz mumkin.|günlük seri kayboldu. 2 gün içinde 100 elmasla geri alabilirsin.
+Doʻkonga oʻtish|Mağazaya git
+Darslar|Dersler
+Davom etish|Devam et
+Tillarni oʻyin orqali, internetsiz oʻrganing!|Dilleri oyunla, internetsiz öğren!
+Oʻzbekcha|Özbekçe
+English|İngilizce
+Ona tilingiz qaysi?|Ana dilin hangisi?
+Türkçe|Türkçe
+Qaysi tilni oʻrganmoqchisiz?|Hangi dili öğrenmek istiyorsun?
+Turk tili|Türkçe
+Ingliz tili|İngilizce
+Kunlik maqsadingiz qanday?|Günlük hedefin ne?
+Arab tilini qanchalik bilasiz?|Arapçayı ne kadar biliyorsun?
+Umuman bilmayman|Hiç bilmiyorum
+Harflardan boshlaymiz (Pre-A1)|Harflerden başlayacağız (Pre-A1)
+Harflarni bilaman, oʻqiy olaman|Harfleri biliyorum, okuyabiliyorum
+Birinchi soʻzlardan boshlaymiz (A1)|İlk kelimelerden başlayacağız (A1)
+Oddiy soʻz va gaplarni bilaman|Basit kelime ve cümleleri biliyorum
+Qisqa test, keyin A1+ dan davom etamiz|Kısa bir test, sonra A1+ ile devam
+Suhbatlasha olaman|Konuşabiliyorum
+Qisqa test, keyin suhbatlarga (A2) oʻtamiz|Kısa bir test, sonra diyaloglara (A2) geçeriz
+Qaysi alifboda yozilsin?|Hangi alfabeyle yazılsın?
+Tez kunda!|Çok yakında!
+Bu til hozircha tayyorlanmoqda. Hozircha Oʻzbekcha → Arabcha mavjud.|Bu dil henüz hazırlanıyor.
+Bittasini tanlang|Birini seç
+Darajangizni tanlang, shunga qarab darslarni moslaymiz.|Seviyeni seç, dersleri ona göre ayarlayalım.
+Dars vaqti!|Ders zamanı!
+Bugun 5 daqiqa ajrating, bir nechta yangi soʻz oʻrganamiz.|Bugün 5 dakikanı ayır ve birkaç yeni kelime öğren.
+Doska tayyor!|Tahta hazır!
+Qani, bitta dars — bir nechta yangi soʻz. Atigi 5 daqiqa!|Hadi, bir ders — birkaç yeni kelime. Sadece 5 dakika!
+Seriyangizni saqlang!|Serini koru!
+Bugungi darsni hali qilmadingiz. Atigi 5 daqiqa kifoya.|Bugünün dersini henüz yapmadın. Sadece 5 dakika yeter.
+Darsni eslatib turaylikmi?|Derslerini hatırlatalım mı?
+Soatni tanlang, aynan shu paytda eslatamiz.|Bir saat seç, tam o saatte hatırlatalım.
+da eslating|hatırlat
+5 daqiqa|5 dakika
+10 daqiqa|10 dakika
+15 daqiqa|15 dakika
+20+ daqiqa|20+ dakika
+Kunlik maqsad|Günlük hedef
+Bugungi maqsad bajarildi! Ajoyib.|Bugünün hedefi tamam! Harika.
+Bugun yana|Bugün
+XP toʻplang.|XP daha kazan.
+Darajani aniqlash testi|Seviye belirleme testi
+12 ta savol. 3 ta xato qilsangiz, test tugaydi va oʻzingizga mos joydan boshlaysiz.|12 soru. 3 hata yaparsan test biter ve sana uygun yerden başlarsın.
+Testni boshlash|Testi başlat
+Tez kunda|Çok yakında
+Suhbatlar|Diyaloglar
+Talaffuz mashqi|Telaffuz alıştırması
+Soʻzlarni eshiting va oʻzingiz aytib koʻring|Kelimeleri dinle ve kendin söyle
+Tinglash mashqi|Dinleme alıştırması
+Faqat quloq bilan: eshiting va toping|Sadece kulakla: dinle ve bul
+Takrorlash|Tekrar
+Boʻlim soʻzlarini mustahkamlang|Bu bölümün kelimelerini pekiştir
+Hali soʻz yoʻq|Henüz kelime yok
+Avval bu boʻlimdagi darslarni oʻting.|Önce bu bölümdeki dersleri tamamla.
+Sandiq hali yopiq|Sandık hâlâ kilitli
+Sandiqqacha boʻlgan darslarni tugating — ichida elmas bor!|Sandıktan önceki dersleri bitir — içinde elmas var!
+Sandiq ochilgan|Sandık açıldı
+Bu sandiqni allaqachon ochgansiz.|Bu sandığı zaten açtın.
+Ajoyib!|Harika!
+Pre-A1|Pre-A1
+Afsonaviy|Efsanevi
+Boʻlim sinovi|Bölüm sınavı
+Afsonaviy!|Efsanevi!
+Qulflangan|Kilitli
+Yangi soʻzlar|Yeni kelimeler
+Mukofot|Ödül
+Ochilgan|Açıldı
+Tinglash|Dinle
+Barcha darslar va suhbatlarni tugatdingiz! Yangi boʻlimlar tez kunda qoʻshiladi.|Tüm dersleri ve diyalogları bitirdin! Yeni bölümler yakında geliyor.
+Bu mashq hali yopiq|Bu alıştırma henüz kilitli
+Avval oldingi darslarni tugating.|Önce önceki dersleri bitir.
+Bu mashqni bajargansiz — yana takrorlashingiz mumkin.|Bu alıştırmayı yaptın — tekrar yapabilirsin.
+Bu suhbat hali yopiq|Bu diyalog henüz kilitli
+Avval oldingi dars va suhbatlarni tugating.|Önce önceki dersleri ve diyalogları bitir.
+Baribir ochish|Yine de aç
+Avval suhbatni tinglang|Önce diyaloğu dinle
+Bu darsdan oldin «|Bu dersten önce «
+» suhbati bor. Uni tinglab, mashqini bajaring.|» diyaloğu var. Onu dinle ve alıştırmasını yap.
+Suhbatni ochish|Diyaloğu aç
+Bu darsni tugatgansiz. Takrorlab, yana XP toʻplang!|Bu dersi bitirdin. Daha fazla XP için tekrar et!
+Yangi soʻzlar:|Yeni kelimeler:
+Qoʻllanmani oʻqish|Rehberi oku
+: sakrash|: ileri atla
+Oldingi darslarni bilsangiz, test topshirib «|Önceki dersleri biliyorsan test çöz ve «
+darsdan boshlang. 3 ta xato qilsangiz, test tugaydi.|3 hata yaparsan test biter.
+ibora va gap|ifade ve cümle
+Bugun takrorlash vaqti kelgan soʻzlar|Bugün tekrar edilecek kelimeler
+Xatolarim — ustida ishlash|Hatalarım — üzerinde çalış
+Hali soʻz oʻrganilmagan. Birinchi darsni boshlang!|Henüz kelime öğrenmedin. İlk derse başla!
+Tinglang, qarang va takrorlang. Har bir gapni bosib eshiting.|Dinle, bak ve tekrarla. Duymak için bir cümleye dokun.
+TilBil radio|TilBil radyo
+Ochilgan suhbatlarni ketma-ket tinglang|Açtığın diyalogları art arda dinle
+Harakatlarsiz|Harekesiz
+B1 darajasidan boshlab matnni harakatlarsiz oʻqib koʻring — arab gazeta va kitoblari shunday yoziladi. «حـ» tugmasini bosing.|B1 seviyesinden itibaren metinleri harekesiz okumayı dene — Arapça gazete ve kitaplar böyle yazılır. «حـ» düğmesine bas.
+Oʻqish matni|Okuma metni
+Suhbatni tinglang, soʻng mashqni 60% dan yuqori bajaring — keyingi dars ochiladi.|Diyaloğu dinle, sonra alıştırmada %60'ın üzerinde puan al — sonraki ders açılır.
+Mashq qilish|Alıştırma
+Keyingi mavzu|Sonraki konu
+Eshitganingiz tarjimasini tanlang|Duyduğunun çevirisini seç
+Matndagi bu gap nima demoqda?|Metindeki bu cümle ne demek?
+Oʻqish matnidan|Okuma metninden
+Suhbatni davom ettiring: qaysi javob mos?|Diyaloğu sürdür: hangi cevap uygun?
+Gapni tuzing|Cümleyi kur
+Tekshirish|Kontrol et
+Toʻgʻri!|Doğru!
+Toʻgʻri javob:|Doğru cevap:
+Mashq tugadi|Alıştırma bitti
+Kimning rolini oʻynaysiz?|Kimin rolünü oynayacaksın?
+Siz tanlagan odamning gaplarini oʻzingiz aytasiz, qolganlarini ilova gapiradi.|Seçtiğin kişinin repliklerini sen söylersin, gerisini uygulama söyler.
+Rol oʻynash|Rol yapma
+Barakalla! Suhbat tugadi.|Aferin! Diyalog bitti.
+Qayta oʻynash|Tekrar oyna
+Mavzuga qaytish|Konuya dön
+Tinglang…|Dinle…
+Navbat sizda: shu maʼnoni arabcha ayting|Sıra sende: bu anlamı söyle
+Javobni koʻrish|Cevabı göster
+Toʻgʻri talaffuz…|Doğru telaffuz…
+Radio boʻsh|Radyo boş
+Avval bir nechta suhbatni oching — radio ochilgan suhbatlardan tuziladi.|Önce birkaç diyalog aç — radyo açtığın diyaloglardan oluşur.
+ta yozuv · ochilgan suhbatlaringizdan|kayıt · açtığın diyaloglardan
+checked|kontrol edildi
+Tarjimani koʻrsatish|Çeviriyi göster
+eng uzun seriya|en uzun seri
+faol kun (30 kun)|aktif gün (30 gün)
+XP (30 kun)|XP (30 gün)
+bir kunda eng koʻp XP|bir günde en çok XP
+suhbat mashqi|diyalog alıştırması
+mustahkam soʻz|güçlü kelime
+Soʻnggi 5 hafta|Son 5 hafta
+dars yoʻq|ders yok
+maqsad bajarildi|hedefe ulaşıldı
+Shu hafta|Bu hafta
+Statistika|İstatistik
+Natijani ulashish|Sonucu paylaş
+TilBil ilovasida arab tilini oʻrganyapman!|TilBil uygulamasıyla dil öğreniyorum!
+kunlik seriya|günlük seri
+ta soʻz va ibora|kelime ve ifade
+ta dars|ders
+dars oʻtildi|ders bitti
+soʻz va ibora|kelime ve ifade
+Ulashish|Paylaş
+Ilova tili|Uygulama dili
+Effekt tovushlari|Efekt sesleri
+Titrash|Titreşim
+Yumshoq rejim|Yumuşak mod
+Xato qilganda yurak kamaymaydi|Hata yapınca kalp kaybedilmez
+Kunlik eslatma|Günlük hatırlatma
+Har kuni belgilangan vaqtda|Her gün belirlenen saatte
+Faqat Android ilovada ishlaydi|Yalnızca Android uygulamasında çalışır
+Saqlash / tiklash|Kaydet / geri yükle
+Koʻrinish|Görünüm
+Qorongʻi|Koyu
+Asosiy rang|Ana renk
+Sunʼiy intellekt — tez kunda|Yapay zekâ — çok yakında
+Keyingi versiyada telefonning oʻzida, internetsiz ishlaydigan yordamchi qoʻshiladi: xatolaringizni tushuntiradi va yangi mashqlar tuzadi.|Gelecek sürümde telefonda internetsiz çalışan bir yardımcı eklenecek: hatalarını açıklayacak ve yeni alıştırmalar üretecek.
+Taraqqiyotni oʻchirish|İlerlemeyi sıfırla
+Ishonchingiz komilmi?|Emin misin?
+Barcha XP, seriya va oʻtilgan darslar oʻchib ketadi.|Tüm XP, serin ve bitirdiğin dersler silinecek.
+Ha, oʻchirish|Evet, sil
+Xatolar yoʻq|Hata yok
+Takrorlash uchun soʻz yoʻq|Tekrar edilecek kelime yok
+Ajoyib! Hozircha tuzatiladigan xato yoʻq.|Harika! Şu an düzeltilecek hata yok.
+Avval bir nechta dars oʻting.|Önce birkaç ders tamamla.
+Yuraklar tugadi|Kalbin kalmadı
+Yangi yurak|Yeni kalp
+daqiqadan keyin keladi.|dakika sonra gelecek.
+Yoki takrorlash mashqini bajarib, 1 ta yurak oling.|Ya da 1 kalp kazanmak için tekrar alıştırması yap.
+Takrorlab yurak olish|Kalp için tekrar yap
+Chiqib ketasizmi?|Dersten çıkılsın mı?
+Bu darsdagi natijangiz saqlanmaydi.|Bu dersteki ilerlemen kaydedilmeyecek.
+Darsda qolish|Derste kal
+Chiqish|Çık
+Bilaman — oʻtkazib yuborish|Biliyorum — geç
+Avval tinglang, soʻng «Oʻzim aytib koʻray»ni bosing. Ovozingiz asl talaffuz bilan ketma-ket eshittiriladi.|Önce dinle, sonra «Ben söyleyeyim»e bas. Senin sesin ve orijinali art arda çalar.
+Bu qaysi harf?|Bu hangi harf?
+Bu nima degani?|Bu ne demek?
+Eshiting va toʻgʻrisini tanlang|Dinle ve doğrusunu seç
+Arab tilida qanday boʻladi?|Arapçada nasıl söylenir?
+Arab tiliga tarjima qiling|Arapçaya çevir
+Alohida|Tek başına
+Soʻz boshida|Kelime başında
+Soʻz oʻrtasida|Kelime ortasında
+Soʻz oxirida|Kelime sonunda
+Eshitganingizni arabcha yozing|Duyduğunu Arapça yaz
+Arab tilida yozing|Arapça yaz
+boʻsh joy|boşluk
+Harfni barmogʻingiz bilan chizing|Harfi parmağınla çiz
+Hozir chiza olmayman|Şu an çizemem
+Ajoyib! Harf toʻgʻri chizildi.|Harika! Harf doğru çizildi.
+Harfning kulrang shaklini toʻliqroq bosib chizing.|Gri harf şeklinin daha fazlasını kapla.
+Chiziq harf shaklidan chiqib ketdi. Kulrang izdan yuring.|Çizgi harfin dışına çıktı. Gri izi takip et.
+Oʻzim aytib koʻray|Ben söyleyeyim
+Mening ovozim|Benim sesim
+Qayta yozish|Tekrar kaydet
+Toʻxtatish|Durdur
+Mikrofon ruxsati yoʻq|Mikrofon izni yok
+Talaffuzni yozib olish uchun mikrofonga ruxsat bering.|Telaffuzunu kaydetmek için mikrofon erişimine izin ver.
+ta ketma-ket toʻgʻri!|art arda!
+Juftlarini toping|Eşleri bul
+Barakalla!|Aferin!
+Zoʻr!|Mükemmel!
+Juda yaxshi!|Çok iyi!
+Notoʻgʻri|Yanlış
+Nega? Qoidani koʻrish|Neden? Kurala bak
+Sinov tugadi|Sınav bitti
+2 ta xato qildingiz. Darslarni takrorlab, yana urinib koʻring — siz albatta uddalaysiz!|2 hata yaptın. Dersleri tekrar et ve yeniden dene — kesinlikle başaracaksın!
+Bosh sahifa|Ana sayfa
+Test tugadi|Test bitti
+3 ta xato qildingiz. Darslarni ketma-ket oʻting yoki keyinroq yana urinib koʻring.|3 hata yaptın. Dersleri sırayla geç ya da daha sonra tekrar dene.
+Dars tugatilmadi. Yuraklar vaqt oʻtishi bilan tiklanadi yoki takrorlash orqali olinadi.|Ders bitmedi. Kalpler zamanla dolar ya da tekrar yaparak kazanılır.
+Bu boʻlimni biladiganga oʻxshaysiz!|Görünüşe göre bu bölümü zaten biliyorsun!
+Test topshirib, keyingi boʻlimga oʻtib keting.|Bir test çöz ve sonraki bölüme geç.
+Sakrash|İleri atla
+Afsonaviy daraja!|Efsanevi seviye!
+Test topshirildi!|Test geçildi!
+Takrorlash tugadi!|Tekrar bitti!
+Mukammal dars!|Kusursuz ders!
+Dars tugadi!|Ders tamamlandı!
+0 ta xato!|0 hata!
+Lugʻatga qoʻshildi:|Sözlüğe eklendi:
++1 yurak oldingiz|+1 kalp kazanıldı
+Aniqlik|Doğruluk
+Kunlik maqsad bajarildi!|Günlük hedefe ulaşıldı!
+kunlik seriya! Ajoyib natija.|günlük seri! Harika sonuç.
+Kunlik seriya davom etmoqda! Ertaga ham keling.|Günlük serin devam ediyor! Yarın yine gel.
+TilBil'da arab tili darsini tugatdim!|TilBil'de bir ders bitirdim!
+kunlik seriya!|günlük seri!
+Tiklash uchun kodni shu yerga joylang|Geri yüklemek için kodu buraya yapıştır
+YANGI SOʻZ|YENİ KELİME
+TALAFFUZ|TELAFFUZ
+aniqlik|doğruluk
+Raqamlar|Sayılar
+Boshlangʻich|Başlangıç
+Harflar jadvali|Harf tablosu
+Qoidalar|Kurallar
+Bu qanday oʻqiladi?|Bu nasıl okunur?
+Bu qaysi raqam?|Bu hangi sayı?
+Ovoz va eslatma|Ses ve hatırlatma
+Maʼlumotlar|Veriler
+{n} ta harf yodlangan|{n} harf ezberlendi
+Mashq qilamizmi?|Alıştırma yapalım mı?
+yodlangan|ezberlendi
+oʻrganilmoqda|öğreniliyor
+hali yoʻq|henüz değil
+takrorlash|tekrar
+xatolarim|hatalarım
+{n}-koʻrsatuv|{n}. yayın
+Oldingi koʻrsatuv|Önceki yayın
+Keyingi koʻrsatuv|Sonraki yayın
+Darajangizga mos suhbatlar — koʻrsatuvma-koʻrsatuv|Seviyene uygun diyaloglar, yayın yayın
+Yozuvsiz, faqat quloq bilan tinglang — keyin savollar boʻladi|Yazı yok — sadece dinle. Sorular sonra gelecek
+Yana tinglash mumkin|Tekrar dinleyebilirsin
+Savollarga oʻtish|Sorulara geç
+Qaysi gap eshitildi?|Hangi cümleyi duydun?
+Bu gap nima degani?|Bu cümle ne demek?
+Bu gapni kim aytdi?|Bunu kim söyledi?
+Radio tinglandi!|Radyo yayını bitti!
+{n} ta savolga toʻgʻri javob|{n} soruya doğru cevap verildi
+Yana tinglash|Tekrar dinle
+Qayta tinglash uchun radioga bosing|Tekrar dinlemek için radyoya dokun
+Harf ovozlari|Harf sesleri
+Shovqin tozalangan va qisqartirilgan.|Gürültü temizlendi ve kısaltıldı.
+Ovozlarni tekshirish|Sesleri kontrol et
+Bosib tinglang. Yomon boʻlsa ✕ ni bosing.|Dinlemek için dokun. Kötü geliyorsa ✕'e bas.
+Yomonlar roʻyxatini yuborish|Kötülerin listesini gönder
+Soʻzlar|Kelimeler
+Yangi variantlar|Yeni sürümler
+Har birini tinglab, eng yaxshisini tanlang.|Her birini dinle ve en iyisini seç.
+Hamma ovozlar|Tüm sesler
+Natijani yuborish|Sonucu gönder
+{n} darajasiga oʻtasizmi?|{n} seviyesine geçilsin mi?
+Oldingi darslarni bilishingizni qisqa test bilan tekshiramiz: 12 ta savol, 3 ta xatogacha mumkin. Muvaffaqiyatli boʻlsa, shu darajadan boshlaysiz.|Önceki derslerden bildiklerini kısa bir testle kontrol edeceğiz: 12 soru, en fazla 3 hata. Geçersen bu seviyeden başlarsın.
+Faqat koʻrish|Sadece bakıyorum
+Siz hozir shu darajadasiz|Şu an bu seviyedesin
+Xaritadagi joriy darsdan davom eting.|Haritadaki mevcut dersinden devam et.
+{n} darajasidan qayta boshlaysizmi?|{n} seviyesinden yeniden başlansın mı?
+Shu darajadagi va undan keyingi darslar qaytadan ochiladi. XP, olmos, seriya va yutuqlaringiz saqlanadi.|Bu seviye ve sonrasındaki dersler yeniden açılacak. XP, elmas, seri ve başarıların korunur.
+Ha, shu yerdan boshlash|Evet, buradan başla
+Darajamni oʻzgartirish|Seviyemi değiştir
+Yuqoriroq darajaga qisqa test orqali oʻtasiz. Pastroq darajani tanlasangiz, oʻsha joydan qayta boshlaysiz.|Kısa bir testle üst seviyeye geçersin. Daha düşük bir seviye seçersen oradan yeniden başlarsın.
+hozirgi|şu anki
+Harflar va oʻqish|Harfler ve okuma
+Birinchi soʻz va gaplar|İlk kelimeler ve cümleler
+Kundalik suhbatlar|Günlük konuşmalar
+Erkin suhbat va matnlar|Serbest konuşma ve metinler
+Munozara va murakkab mavzular|Tartışma ve karmaşık konular
+Darajam|Seviyem
+Yuqoriga yoki pastga oʻtish|Yukarı veya aşağı geç
+Darslar biroz qiyin boʻlyaptimi?|Dersler biraz mı zorlaştı?
+Oldingi soʻzlarni takrorlab olsangiz, keyingi darslar osonlashadi.|Önceki kelimeleri tekrar et, sonraki dersler kolaylaşır.
+Darajani tanlash|Seviye seç
+Alifbo|Alfabe
+Arab tili|Arapça
+Bu harf oʻzidan keyingi harfga ulanmaydi.|Bu harf kendinden sonraki harfe bağlanmaz.
+Bu shakl qaysi harfniki?|Bu şekil hangi harfin?
+Doʻkon|Mağaza
+EFIRDA|YAYINDA
+Elmas|Elmas
+Har bir kursda taraqqiyot alohida saqlanadi.|Her kursta ilerleme ayrı saklanır.
+Harakatlar (zabar, zer, pesh) shart emas|Harekeler gerekmez
+Jami|Toplam
+Kurs|Kurs
+Kursni tanlang|Kurs seç
+Lugʻat|Sözlük
+Mavzu|Tema
+Ochish|Aç
+Ovoz|Ses
+Oʻchiq|Kapalı
+Oʻqish|Öğrenme
+Profil|Profil
+Qayta|Tekrar
+Rol|Rol
+Sandiq|Sandık
+Sizda|Sende
+Suhbat|Diyalog
+Til|Dil
+Vaqt|Zaman
+Yopish|Kapat
+Yoqiq|Açık
+elmas|elmas
+hozir|şimdi
+jami|toplam
+kun|gün
+siz|sen
+soʻz|kelime
+ta gap|cümle
+Ingliz tilida qanday boʻladi?|İngilizcede nasıl söylenir?
+Ingliz tiliga tarjima qiling|İngilizceye çevir
+TilBil ilovasida ingliz tilini oʻrganyapman!|TilBil uygulamasıyla İngilizce öğreniyorum!
+TilBil'da ingliz tili darsini tugatdim!|TilBil'de bir İngilizce dersi bitirdim!
+Navbat sizda: shu maʼnoni inglizcha ayting|Sıra sende: bu anlamı İngilizce söyle
+Vazifa|Görevler
+Keyingi|Sonraki
+Boshlash (+10 XP)|Başla (+10 XP)
+Mashq|Alıştırma
+Radio|Radyo

@@ -23,7 +23,7 @@ for f in sorted(glob.glob(os.path.join(D, "qolda", "kalit_*.txt"))):
         p = line.rstrip("\n").split("|")
         if len(p) == 3: en[p[0]], ru[p[0]] = p[1], p[2]; ekstra.add(p[0])
 for f in sorted(glob.glob(os.path.join(D, "qolda", "[0-9a-z]*.txt"))):
-    if os.path.basename(f).startswith("kalit_"): continue
+    if os.path.basename(f).startswith(("kalit_", "tr_")): continue
     for n, line in enumerate(open(f, encoding="utf-8"), 1):
         line = line.rstrip("\n")
         if not line.strip(): continue
@@ -65,8 +65,13 @@ for t, v in yoq.items():
 
 keys = {x["k"] for x in L} | ekstra
 out = {"en": {k: en[k] for k in en if k in keys}, "ru": {k: ru[k] for k in ru if k in keys}}
+# Turkcha interfeys (hozircha ingliz kursi uchun): qolda/tr_ui.txt — «uz|tr»
+out["tr"] = {}
+for line in open(os.path.join(D, "qolda", "tr_ui.txt"), encoding="utf-8"):
+    p = line.rstrip("\n").split("|", 1)
+    if len(p) == 2 and p[1]: out["tr"][p[0]] = p[1]
 p = os.path.join(D, "..", "..", "app", "src", "main", "assets", "web", "tarjima.js")
 with open(p, "w", encoding="utf-8") as fh:
     fh.write("/* TilBil: English & Russian translations (auto-built by tools/tarjima/qurish.py) */\n")
     fh.write("window.TILBIL_TARJIMA=" + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n")
-print("en", len(out["en"]), "ru", len(out["ru"]), "of", len(keys), "bad", bad)
+print("en", len(out["en"]), "ru", len(out["ru"]), "tr", len(out["tr"]), "of", len(keys), "bad", bad)
