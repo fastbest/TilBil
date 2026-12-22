@@ -459,3 +459,5 @@ Xato qilgan soʻzlaringiz ustida ishlang|Yanlış yaptığın kelimeler üzerind
 Xatolarim|Hatalarım
 Soʻzni eshiting va sapan bilan toʻgʻri taxtachaga otib tegizing|Kelimeyi dinle ve sapanla doğru tabelayı vur
 Ekranga bosing, toshni orqaga torting va qoʻyib yuboring|Ekrana dokun, taşı geri çek ve bırak
+Harflar sapani|Harf sapanı
+28 harf: harf nomini eshiting va toʻgʻrisiga oting|28 harf: harfin adını duy, doğrusunu vur

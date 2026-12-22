@@ -1114,241 +1114,45 @@
     }
     return ids.filter(function (id) { var a = ITEM[id].ar || ""; return a.length <= 16 && a.split(" ").length <= 2; });
   }
-  // opts: { ids: [...], kalit: "e1:sapan", raund: 6 } — xaritadagi tugun; boʻsh — erkin mashq
+  // Oʻyinning oʻzi sapan/index.html da (Harf Sapani ilovasi asosida). opts: { ids, kalit: "e1:sapan", raund: 6 } — xaritadagi tugun; { harf: true } — faqat 28 harf; boʻsh — erkin mashq
   function sapanOyin(opts) {
     opts = opts || {};
-    var hovuz = sapanHovuz(opts.ids), JAMI = opts.raund || 10, raund = 0, yurak = 3, togri = 0;
+    var hovuz = opts.harf ? D.items.filter(function (x) { return x.harfnom; }).map(function (x) { return x.id; }) : sapanHovuz(opts.ids);
     if (hovuz.length < 4) return xabar("target", t("Hali soʻz kam"), t("Avval bir nechta dars oʻting."), [[t("Yopish"), "oq", null]]);
-    var qaytish = sahifa;
-    app.innerHTML = '<div class="dars sp-dars"><div class="dars-yuqori"><button class="yop" id="yop">' + ik("x") + '</button>' +
-      '<div class="chiziq"><i id="sp-chiz" style="width:0%"></i></div><div class="stat sp-yurak" id="sp-yurak">' + ik("heart") + '<b>3</b></div></div>' +
-      '<button class="sp-tingla" id="sp-t">' + ik("volume-2") + '<span>' + t("Tinglash") + '</span></button>' +
-      '<div class="sp-izoh" id="sp-izoh"></div><div class="sp-maydon"><canvas id="sp-c" role="img" aria-label="' + t("Sapan oʻyini") + '"></canvas></div></div>';
-    var cv = $("#sp-c"), cx = cv.getContext("2d"), W = 360, H = 560, dpr = Math.min(2, window.devicePixelRatio || 1), k = 1, fon = document.createElement("canvas");
-    var AR = KURS === "ar", SHRIFT = AR ? '"Noto Naskh Arabic","Amiri",serif' : "Nunito,system-ui,sans-serif";
-    function olcham() {
-      var r = cv.parentNode.getBoundingClientRect(); k = Math.min(r.width / W, r.height / H) || 1;
-      cv.width = Math.round(W * k * dpr); cv.height = Math.round(H * k * dpr); cv.style.width = W * k + "px"; cv.style.height = H * k + "px"; fonChiz();
+    var qaytish = sahifa, navbat = aralash(hovuz.slice()).slice(0, 40), chalg = {}, soz = {}, barcha = Object.keys(ITEM).filter(function (x) { return ITEM[x].ar.length <= 16; });
+    if (!opts.harf) navbat.forEach(function (id) { chalg[id] = chalgituvchi(id, 3, barcha, "ar"); });
+    function qosh(id) { soz[id] = [ITEM[id].ar, t(ITEM[id].uz)]; }
+    hovuz.forEach(qosh); Object.keys(chalg).forEach(function (k) { chalg[k].forEach(qosh); });
+    app.innerHTML = '<div class="sp-oyna"></div>';
+    var fr = document.createElement("iframe"); fr.title = t("Sapan oʻyini");
+    fr.name = JSON.stringify({ soz: soz, hovuz: hovuz, navbat: navbat, chalg: chalg, harf: !!opts.harf, kurs: KURS, til: (S.til || "uz") === "uz" && S.alifbo === "kirill" ? "uz-Cyrl" : S.til || "uz",
+      raund: opts.raund || 10, mini: !opts.kalit, ovoz: !!S.ovoz, effekt: !!S.effekt, titroq: !!S.titroq, qora: document.body.classList.contains("qora"), tort: t("Ekranga bosing, toshni orqaga torting va qoʻyib yuboring") });
+    fr.src = "sapan/index.html"; $(".sp-oyna").appendChild(fr);
+    function tozala() { window.removeEventListener("message", kel); orqaga = null; if (audio) try { audio.pause(); } catch (e) {} }
+    function orqa() { fr.contentWindow.postMessage("orqaga", "*"); return true; }
+    function kel(e) {
+      if (e.source !== fr.contentWindow || !e.data || !e.data.sapan) return;
+      if (e.data.t === "ovoz") oyna(e.data.id);
+      else if (e.data.t === "tugadi") { tozala(); yakun(e.data.togri, e.data.jami); }
+      else if (e.data.t === "chiq") xabar("door-open", t("Chiqib ketasizmi?"), t("Bu oʻyindagi natijangiz saqlanmaydi."), [[t("Oʻyinda qolish"), "", function () { orqaga = orqa; }], [t("Chiqish"), "oq", function () { tozala(); sahifa = qaytish; chiz(); }]]);
     }
-    function fonChiz() { // oʻzgarmaydigan qatlam bir marta chiziladi
-      fon.width = cv.width; fon.height = cv.height; var f = fon.getContext("2d"); f.setTransform(k * dpr, 0, 0, k * dpr, 0, 0);
-      var g = f.createLinearGradient(0, 0, 0, 470); g.addColorStop(0, "#8ED2FF"); g.addColorStop(1, "#E4F5FF"); f.fillStyle = g; f.fillRect(0, 0, W, 470);
-      f.fillStyle = "rgba(255,226,120,.35)"; f.beginPath(); f.arc(300, 70, 46, 0, 7); f.fill(); f.fillStyle = "#FFE27A"; f.beginPath(); f.arc(300, 70, 28, 0, 7); f.fill();
-      f.fillStyle = "#BFE0C6"; f.beginPath(); f.moveTo(0, 470); f.bezierCurveTo(60, 380, 140, 400, 190, 440); f.bezierCurveTo(240, 390, 320, 380, 360, 430); f.lineTo(360, 470); f.fill();
-      f.fillStyle = "#A6D4A6"; f.beginPath(); f.moveTo(0, 470); f.bezierCurveTo(90, 425, 170, 450, 230, 462); f.bezierCurveTo(290, 440, 330, 450, 360, 455); f.lineTo(360, 470); f.fill();
-      var y = f.createLinearGradient(0, 470, 0, H); y.addColorStop(0, "#9BD46A"); y.addColorStop(1, "#74B84A"); f.fillStyle = y; f.fillRect(0, 470, W, H - 470);
-      f.fillStyle = "#6FB043"; f.fillRect(0, 470, W, 4);
-      f.strokeStyle = "#5E9C38"; f.lineWidth = 2; f.lineCap = "round";
-      for (var i = 0; i < 26; i++) { var x = (i * 37) % W + 8, h = 4 + (i * 7) % 6, yy = 478 + (i * 13) % 60; f.beginPath(); f.moveTo(x, yy); f.lineTo(x - 2, yy - h); f.moveTo(x + 3, yy); f.lineTo(x + 5, yy - h); f.stroke(); }
-    }
-    olcham(); requestAnimationFrame(olcham); window.addEventListener("resize", olcham);
-    var L = { x: 92, y: 420 }, G = 600, GUC = 9, MAXP = 120, DT = 0.016;
-    var tosh = null, tortish = null, boshT = null, nishonlar = [], maqsad = null, holat = "kirish", zarra = [], yazilar = [], tugadi = false, rafId = 0;
-    var tasTur = 0, tasBurch = 0, ipucu = 0, oldingi = 0, qoldiq = 0;
-    var bulut = [{ x: 40, y: 70, s: 1, v: 6 }, { x: 200, y: 120, s: .7, v: 9 }, { x: 330, y: 40, s: .55, v: 4 }];
-    function izoh(m) { $("#sp-izoh").textContent = m; }
-    function tozala() { tugadi = true; cancelAnimationFrame(rafId); window.removeEventListener("resize", olcham); window.removeEventListener("mousemove", sur); window.removeEventListener("mouseup", qoy); orqaga = null; }
-    function chiqish() { tozala(); if (audio) try { audio.pause(); } catch (e) {} sahifa = qaytish; chiz(); }
-    $("#yop").onclick = function () { xabar("door-open", t("Chiqib ketasizmi?"), t("Bu oʻyindagi natijangiz saqlanmaydi."), [[t("Oʻyinda qolish"), "", null], [t("Chiqish"), "oq", chiqish]]); };
-    orqaga = function () { $("#yop").onclick(); return true; };
-    function eshit() { if (!maqsad) return; if (S.ovoz) oyna(maqsad); else izoh(t(ITEM[maqsad].uz)); }
-    $("#sp-t").onclick = eshit;
-    // hamma nishonga boshqa nishonga tegmasdan otish mumkinligini tekshiradi
-    function yetadimi(tg, boshqa) {
-      for (var dx = -MAXP; dx <= 0; dx += 6) for (var dy = 0; dy <= MAXP; dy += 6) {
-        if (Math.hypot(dx, dy) > MAXP || Math.hypot(dx, dy) < 25) continue;
-        var x = L.x + dx, y = L.y + dy, vx = -dx * GUC, vy = -dy * GUC;
-        for (var i = 0; i < 260; i++) {
-          vy += G * .016; x += vx * .016; y += vy * .016;
-          if (Math.abs(x - tg[0]) < 30 && Math.abs(y - tg[1]) < 17) return true;
-          var tuq = false; for (var j = 0; j < boshqa.length; j++) if (Math.abs(x - boshqa[j][0]) < 54 && Math.abs(y - boshqa[j][1]) < 38) { tuq = true; break; }
-          if (tuq || (vy > 0 && y > 480) || x > W + 20) break;
-        }
-      }
-      return false;
-    }
-    function joylash() {
-      for (var urin = 0; urin < 40; urin++) {
-        var pts = [];
-        for (var n = 0; n < 200 && pts.length < 4; n++) {
-          var c = [150 + Math.random() * 162, 150 + Math.random() * 265];
-          if (pts.every(function (q) { return Math.abs(q[0] - c[0]) >= 92 || Math.abs(q[1] - c[1]) >= 64; })) pts.push(c);
-        }
-        if (pts.length === 4 && pts.every(function (tg) { return yetadimi(tg, pts.filter(function (q) { return q !== tg; })); })) return pts;
-      }
-      return [[160, 170], [215, 240], [265, 400], [315, 320]];
-    }
-    var ishlatilgan = {};
-    function yangiRaund() {
-      if (raund >= JAMI || yurak <= 0) return yakun();
-      raund++; $("#sp-chiz").style.width = Math.round(100 * (raund - 1) / JAMI) + "%";
-      var bosh = aralash(hovuz.filter(function (x) { return !ishlatilgan[x]; }));
-      if (!bosh.length) { ishlatilgan = {}; bosh = aralash(hovuz.slice()); }
-      maqsad = bosh[0]; ishlatilgan[maqsad] = 1;
-      var variant = aralash([maqsad].concat(chalgituvchi(maqsad, 3, Object.keys(ITEM).filter(function (x) { return ITEM[x].ar.length <= 16; }), "ar")));
-      var joy = joylash();
-      nishonlar = variant.map(function (id, i) { return { id: id, x: joy[i][0], y: joy[i][1], w: 82, h: 50, dx: 400 + i * 30, vy: 0, burch: 0, vb: 0, yiqildi: false, silkin: 0 }; });
-      holat = "kirish"; tosh = null; ipucu = 0;
-      izoh(raund === 1 ? t("Ekranga bosing, toshni orqaga torting va qoʻyib yuboring") : t("Eshitgan soʻzingizga otib tegizing"));
-    }
-    function yakun() {
-      tozala();
-      var xp = Math.min(JAMI, togri), rek = S.sapanRekord || 0, yangiRek = togri > rek && !opts.kalit;
-      if (yangiRek) S.sapanRekord = togri;
-      if (opts.kalit && yurak > 0) { S.maxsus = S.maxsus || {}; S.maxsus[opts.kalit] = true; }
-      var mq = xp > 0 ? xpQosh(xp) : false; if (xp > 0) seriyaUzayt();
-      saqla(); effekt(mq ? "maqsad" : togri >= JAMI * 0.7 ? "yakun" : "togri");
-      app.innerHTML = '<div class="yakun-ekran sp-yakun">' + ik(yurak > 0 ? "trophy" : "heart-crack") +
-        '<h2>' + (yurak > 0 ? t("Oʻyin tugadi!") : t("Yuraklar tugadi")) + '</h2>' +
-        '<div class="sp-natija"><div><b>' + togri + '/' + JAMI + '</b><small>' + t("toʻgʻri") + '</small></div><div><b>+' + xp + '</b><small>XP</small></div>' +
+    window.addEventListener("message", kel); orqaga = orqa;
+    function yakun(togri, jami) {
+      var RK = opts.harf ? "sapanRekordHarf" : "sapanRekord", xp = Math.min(jami, togri), rek = S[RK] || 0, yangiRek = togri > rek && !opts.kalit;
+      if (yangiRek) S[RK] = togri;
+      if (opts.kalit) { S.maxsus = S.maxsus || {}; S.maxsus[opts.kalit] = true; }
+      var mq = xp > 0 ? xpQosh(xp) : false; seriyaUzayt();
+      saqla(); effekt(mq ? "maqsad" : "yakun");
+      app.innerHTML = '<div class="yakun-ekran sp-yakun">' + ik("trophy") + '<h2>' + t("Oʻyin tugadi!") + '</h2>' +
+        '<div class="sp-natija"><div><b>' + togri + '/' + jami + '</b><small>' + t("toʻgʻri") + '</small></div><div><b>+' + xp + '</b><small>XP</small></div>' +
         (opts.kalit ? "" : '<div><b>' + Math.max(rek, togri) + '</b><small>' + t("rekord") + '</small></div>') + '</div>' +
         (yangiRek && rek > 0 ? '<p class="sp-rek">' + ik("crown") + ' ' + t("Yangi rekord!") + '</p>' : "") +
         '<button class="tugma" id="sp-yana">' + t("Yana oʻynash") + '</button><button class="tugma oq" id="sp-uy">' + t("Davom etish") + '</button></div>';
+      function uyga() { orqaga = null; sahifa = qaytish; chiz(); }
+      orqaga = function () { uyga(); return true; };
       $("#sp-yana").onclick = function () { sapanOyin(opts); };
-      $("#sp-uy").onclick = function () { sahifa = qaytish; chiz(); };
+      $("#sp-uy").onclick = uyga;
     }
-    // ---- chizish ----
-    function rr(x, y, w, h, r) { cx.beginPath(); cx.moveTo(x + r, y); cx.arcTo(x + w, y, x + w, y + h, r); cx.arcTo(x + w, y + h, x, y + h, r); cx.arcTo(x, y + h, x, y, r); cx.arcTo(x, y, x + w, y, r); cx.closePath(); }
-    function tas(x, y, r) { // uch xil tosh navbat bilan: dare toshi, qoya boʻlagi, xolli shagʻal
-      var tt = tasTur % 3, g; cx.save(); cx.translate(x, y); cx.rotate(tasBurch);
-      cx.fillStyle = "rgba(0,0,0,.15)"; cx.beginPath(); cx.ellipse(1, 2, r, r * .85, 0, 0, 7); cx.fill();
-      if (tt === 0) {
-        g = cx.createRadialGradient(-r * .35, -r * .4, 1, 0, 0, r * 1.2); g.addColorStop(0, "#C9CED3"); g.addColorStop(.6, "#8C939A"); g.addColorStop(1, "#5B6167");
-        cx.beginPath(); cx.ellipse(0, 0, r, r * .82, 0, 0, 7); cx.fillStyle = g; cx.fill(); cx.lineWidth = 2; cx.strokeStyle = "#4A4F54"; cx.stroke();
-        cx.fillStyle = "rgba(255,255,255,.55)"; cx.beginPath(); cx.ellipse(-r * .35, -r * .35, r * .3, r * .15, -.45, 0, 7); cx.fill();
-      } else if (tt === 1) {
-        var P = [[-.8, -.68], [.1, -1], [.9, -.47], [1, .32], [.47, .95], [-.42, .9], [-1, .26]];
-        g = cx.createRadialGradient(-r * .4, -r * .5, 1, 0, 0, r * 1.25); g.addColorStop(0, "#B9A894"); g.addColorStop(.6, "#857563"); g.addColorStop(1, "#564A3E");
-        cx.beginPath(); P.forEach(function (q, i) { cx[i ? "lineTo" : "moveTo"](q[0] * r, q[1] * r); }); cx.closePath(); cx.fillStyle = g; cx.fill(); cx.lineJoin = "round"; cx.lineWidth = 2; cx.strokeStyle = "#43392F"; cx.stroke();
-        cx.fillStyle = "rgba(214,199,179,.45)"; cx.beginPath(); cx.moveTo(-.8 * r, -.68 * r); cx.lineTo(.1 * r, -r); cx.lineTo(.9 * r, -.47 * r); cx.lineTo(.16 * r, -.26 * r); cx.closePath(); cx.fill();
-        cx.strokeStyle = "rgba(67,57,47,.55)"; cx.lineWidth = 1.3; cx.beginPath(); cx.moveTo(-.2 * r, -.1 * r); cx.lineTo(.05 * r, .2 * r); cx.lineTo(-.1 * r, .52 * r); cx.stroke();
-      } else {
-        g = cx.createRadialGradient(-r * .35, -r * .4, 1, 0, 0, r * 1.2); g.addColorStop(0, "#7C8188"); g.addColorStop(.6, "#4E535A"); g.addColorStop(1, "#2E3236");
-        cx.beginPath(); cx.moveTo(-.95 * r, -.15 * r); cx.bezierCurveTo(-.9 * r, -.8 * r, -.15 * r, -r, .42 * r, -.85 * r); cx.bezierCurveTo(.95 * r, -.7 * r, 1.05 * r, -.1 * r, .95 * r, .37 * r);
-        cx.bezierCurveTo(.8 * r, .9 * r, .15 * r, 1.05 * r, -.37 * r, .95 * r); cx.bezierCurveTo(-.85 * r, .8 * r, -r, .37 * r, -.95 * r, -.15 * r); cx.closePath();
-        cx.fillStyle = g; cx.fill(); cx.lineWidth = 2; cx.strokeStyle = "#1E2124"; cx.stroke();
-        cx.fillStyle = "rgba(169,175,181,.75)"; [[-.3, .15], [.26, .37], [.47, -.15], [-.1, .58], [-.52, -.2], [.63, .47]].forEach(function (q) { cx.beginPath(); cx.arc(q[0] * r, q[1] * r, r * .06, 0, 7); cx.fill(); });
-        cx.fillStyle = "rgba(255,255,255,.45)"; cx.beginPath(); cx.ellipse(-r * .3, -r * .52, r * .28, r * .13, -.35, 0, 7); cx.fill();
-      }
-      cx.restore();
-    }
-    function bulutChiz() {
-      cx.fillStyle = "rgba(255,255,255,.9)";
-      bulut.forEach(function (b) { b.x += b.v * DT; if (b.x > W + 60) b.x = -60; var x = b.x, y = b.y, s2 = b.s; cx.beginPath(); cx.arc(x, y, 16 * s2, 0, 7); cx.arc(x + 18 * s2, y - 8 * s2, 20 * s2, 0, 7); cx.arc(x + 40 * s2, y, 15 * s2, 0, 7); cx.rect(x, y, 40 * s2, 15 * s2); cx.fill(); });
-    }
-    function sahna() {
-      cx.setTransform(1, 0, 0, 1, 0, 0); cx.drawImage(fon, 0, 0); cx.setTransform(k * dpr, 0, 0, k * dpr, 0, 0); bulutChiz();
-      nishonlar.forEach(function (n) { // ustunlar — hammasi tabelalar orqasida
-        if (n.yiqildi) return; var px = n.x - 5 + n.dx, py = n.y + n.h / 2;
-        cx.fillStyle = "#A07A4E"; cx.fillRect(px, py, 10, 472 - py); cx.fillStyle = "#C29A6B"; cx.fillRect(px, py, 4, 472 - py);
-        cx.fillStyle = "rgba(0,0,0,.12)"; cx.beginPath(); cx.ellipse(px + 5, 473, 14, 3, 0, 0, 7); cx.fill();
-      });
-      nishonlar.forEach(function (n) {
-        cx.save(); cx.translate(n.x + n.dx, n.y); cx.rotate(n.burch);
-        var sx = n.silkin > 0 ? Math.sin(n.silkin * 1.3) * n.silkin * 0.4 : 0, w2 = n.w / 2, h2 = n.h / 2;
-        cx.fillStyle = "rgba(0,0,0,.13)"; rr(-w2 + sx + 2, -h2 + 4, n.w, n.h, 8); cx.fill();
-        rr(-w2 + sx, -h2, n.w, n.h, 8); cx.fillStyle = n.qizil ? "#FF6B6B" : n.yashil ? "#58CC02" : "#F4D19B"; cx.fill();
-        if (!n.qizil && !n.yashil) {
-          cx.strokeStyle = "rgba(150,100,40,.25)"; cx.lineWidth = 1.5; cx.beginPath(); cx.moveTo(-w2 + sx + 4, -h2 / 3); cx.lineTo(w2 + sx - 4, -h2 / 3); cx.moveTo(-w2 + sx + 4, h2 / 3); cx.lineTo(w2 + sx - 4, h2 / 3); cx.stroke();
-          cx.fillStyle = "#9B6B34"; [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(function (c) { cx.beginPath(); cx.arc(sx + c[0] * (w2 - 6), c[1] * (h2 - 6), 1.8, 0, 7); cx.fill(); });
-        }
-        cx.lineWidth = 3; cx.strokeStyle = n.qizil ? "#C43C3C" : n.yashil ? "#46A302" : "#B07A3A"; rr(-w2 + sx, -h2, n.w, n.h, 8); cx.stroke();
-        cx.fillStyle = (n.qizil || n.yashil) ? "#fff" : "#4A2E12"; cx.textAlign = "center"; cx.textBaseline = "middle";
-        var matn = ITEM[n.id].ar, fs = AR ? 24 : 17;
-        cx.font = (AR ? "" : "800 ") + fs + "px " + SHRIFT;
-        while (cx.measureText(matn).width > n.w - 10 && fs > 10) { fs--; cx.font = (AR ? "" : "800 ") + fs + "px " + SHRIFT; }
-        cx.fillText(matn, sx, 2); cx.restore();
-      });
-      cx.lineCap = "round";
-      [["#5A320E", 11], ["#8A5426", 6]].forEach(function (c) { cx.strokeStyle = c[0]; cx.lineWidth = c[1]; cx.beginPath(); cx.moveTo(L.x - 4, 472); cx.lineTo(L.x - 4, L.y + 25); cx.lineTo(L.x - 20, L.y - 8); cx.moveTo(L.x - 4, L.y + 25); cx.lineTo(L.x + 14, L.y - 8); cx.stroke(); });
-      cx.strokeStyle = "#7A2E1A"; cx.lineWidth = 4; cx.beginPath(); cx.moveTo(L.x - 20, L.y - 8);
-      if (tortish) cx.lineTo(tortish.x, tortish.y); else cx.lineTo(L.x - 3, L.y - 8); cx.lineTo(L.x + 14, L.y - 8); cx.stroke();
-      if (tortish) { // toshning butun yoʻli — nuqtalar bilan
-        var v = tezlik(tortish), px = tortish.x, py = tortish.y, vx = v.x, vy = v.y;
-        for (var i = 0; i < 320; i++) {
-          vy += G * .016; px += vx * .016; py += vy * .016; var tegdi = false;
-          for (var j = 0; j < nishonlar.length; j++) { var m = nishonlar[j]; if (!m.yiqildi && Math.abs(px - m.x) < m.w / 2 + 10 && Math.abs(py - m.y) < m.h / 2 + 10) { tegdi = true; break; } }
-          if (tegdi || (vy > 0 && py > 478) || px > W + 20 || px < -20) break;
-          if (i % 3 === 0 && py > -20) { cx.fillStyle = "rgba(120,70,0," + (i < 24 ? .75 : Math.max(.18, .55 - i / 400)) + ")"; cx.beginPath(); cx.arc(px, py, i < 24 ? 3.2 : 2.2, 0, 7); cx.fill(); }
-        }
-        tas(tortish.x, tortish.y, 13);
-      } else if (tosh) {
-        if (tosh.y < -10) { cx.fillStyle = "#FF9600"; cx.beginPath(); cx.moveTo(tosh.x, 6); cx.lineTo(tosh.x - 9, 22); cx.lineTo(tosh.x + 9, 22); cx.closePath(); cx.fill(); }
-        else tas(tosh.x, tosh.y, 13);
-      } else if (holat === "otish") tas(L.x - 3, L.y - 8, 13);
-      if (holat === "otish" && !tortish && !tosh && ipucu < 4) { // qoʻl ishorasi: qaysi tomonga tortish
-        var f = (ipucu % 2) / 2; cx.save(); cx.globalAlpha = 1 - f * .3; cx.fillStyle = "#1CB0F6"; cx.beginPath(); cx.arc(L.x - 55 * f, L.y - 8 + 63 * f, 13, 0, 7); cx.fill(); cx.strokeStyle = "#fff"; cx.lineWidth = 3; cx.stroke(); cx.restore();
-      }
-      zarra.forEach(function (z) { cx.globalAlpha = Math.max(0, z.h); cx.fillStyle = z.r; cx.beginPath(); cx.arc(z.x, z.y, 3.2, 0, 7); cx.fill(); });
-      yazilar.forEach(function (y) { cx.globalAlpha = Math.max(0, y.h); cx.fillStyle = y.r; cx.font = "900 22px Nunito,system-ui,sans-serif"; cx.textAlign = "center"; cx.lineWidth = 4; cx.strokeStyle = "#fff"; cx.strokeText(y.t, y.x, y.y); cx.fillText(y.t, y.x, y.y); });
-      cx.globalAlpha = 1;
-    }
-    function tezlik(p) { return { x: (L.x - p.x) * GUC, y: (L.y - p.y) * GUC }; }
-    // ---- fizika (qat'iy qadam: oldindan koʻrsatilgan yoʻl bilan aynan bir xil) ----
-    function qadam(ts) {
-      if (tugadi) return;
-      var dt = Math.min(0.033, oldingi ? (ts - oldingi) / 1000 : 0.016); oldingi = ts; DT = dt;
-      yazilar.forEach(function (y) { y.y -= 40 * dt; y.h -= dt * 1.1; }); yazilar = yazilar.filter(function (y) { return y.h > 0; });
-      if (holat === "kirish") {
-        var hammasi = true;
-        nishonlar.forEach(function (n) { if (n.dx > 0) { n.dx = Math.max(0, n.dx - 900 * dt); hammasi = false; } });
-        if (hammasi) { holat = "otish"; setTimeout(eshit, 150); }
-      }
-      if (holat === "otish" && !tortish && !tosh) ipucu += dt;
-      if (tosh) tasBurch += dt * 7;
-      qoldiq += dt;
-      while (tosh && qoldiq >= .016) {
-        qoldiq -= .016; tosh.vy += G * .016; tosh.x += tosh.vx * .016; tosh.y += tosh.vy * .016;
-        var tegdi = null;
-        nishonlar.forEach(function (n) { if (!n.yiqildi && !tegdi && Math.abs(tosh.x - n.x) < n.w / 2 + 10 && Math.abs(tosh.y - n.y) < n.h / 2 + 10) tegdi = n; });
-        if (tegdi) urildi(tegdi);
-        else if ((tosh.vy > 0 && tosh.y > 480) || tosh.x > W + 30 || tosh.x < -30) { tosh = null; tasTur++; izoh(t("Tegmadi — yana oting")); }
-      }
-      if (!tosh) qoldiq = 0;
-      nishonlar.forEach(function (n) {
-        if (n.silkin > 0) n.silkin = Math.max(0, n.silkin - dt * 20);
-        if (n.yiqildi) { n.vy += G * dt; n.y += n.vy * dt; n.burch += n.vb * dt; n.dx += n.vb * 20 * dt; }
-      });
-      zarra.forEach(function (z) { z.vy += 600 * dt; z.x += z.vx * dt; z.y += z.vy * dt; z.h -= dt * 1.4; });
-      zarra = zarra.filter(function (z) { return z.h > 0; });
-      sahna(); rafId = requestAnimationFrame(qadam);
-    }
-    function portla(x, y, rang) { for (var i = 0; i < 18; i++) zarra.push({ x: x, y: y, vx: (Math.random() - 0.5) * 380, vy: -Math.random() * 380, h: 1, r: rang[i % rang.length] }); }
-    function urildi(n) {
-      var x = tosh.x, y = tosh.y; tosh = null; tasTur++;
-      if (n.id === maqsad) {
-        n.yashil = true; n.yiqildi = true; n.vy = -180; n.vb = 3; togri++; holat = "kutish";
-        portla(x, y, ["#FFC20E", "#58CC02", "#fff", "#F4A800"]); yazilar.push({ t: "+1", x: x, y: y - 20, h: 1, r: "#58CC02" }); effekt("togri"); titrat(30);
-        izoh("✓ " + ITEM[n.id].ar + " — " + t(ITEM[n.id].uz));
-        setTimeout(function () { nishonlar.forEach(function (m) { if (!m.yiqildi) { m.yiqildi = true; m.vy = -60; m.vb = (Math.random() - 0.5) * 3; } }); }, 500);
-        setTimeout(yangiRaund, 1500);
-      } else {
-        n.qizil = true; n.silkin = 12; yurak--; effekt("xato"); titrat([40, 40, 40]);
-        portla(x, y, ["#FF6B6B", "#fff"]); yazilar.push({ t: "✕", x: x, y: y - 20, h: 1, r: "#FF4B4B" });
-        $("#sp-yurak").innerHTML = ik(yurak > 0 ? "heart" : "heart-crack") + "<b>" + yurak + "</b>";
-        izoh(t("Notoʻgʻri — yana tinglang"));
-        setTimeout(function () { n.qizil = false; }, 700);
-        if (yurak <= 0) { holat = "kutish"; setTimeout(yakun, 1200); } else setTimeout(eshit, 500);
-      }
-    }
-    // ---- sensor: ekranning istalgan joyidan tortish ----
-    function nuqta(e) { var r = cv.getBoundingClientRect(), p = e.touches ? e.touches[0] : e; return { x: (p.clientX - r.left) / k, y: (p.clientY - r.top) / k }; }
-    function bosh(e) { if (holat !== "otish" || tosh) return; boshT = nuqta(e); tortish = { x: L.x, y: L.y }; e.preventDefault(); }
-    function sur(e) {
-      if (!tortish) return; var p = nuqta(e), dx = p.x - boshT.x, dy = p.y - boshT.y, d = Math.hypot(dx, dy);
-      if (d > MAXP) { dx *= MAXP / d; dy *= MAXP / d; }
-      tortish = { x: L.x + dx, y: L.y + dy }; e.preventDefault();
-    }
-    function qoy() {
-      if (!tortish) return; var tp = tortish; tortish = null; tasBurch = 0;
-      if (Math.hypot(tp.x - L.x, tp.y - L.y) < 12) return;
-      var v = tezlik(tp); tosh = { x: tp.x, y: tp.y, vx: v.x, vy: v.y };
-    }
-    cv.addEventListener("mousedown", bosh); window.addEventListener("mousemove", sur); window.addEventListener("mouseup", qoy);
-    cv.addEventListener("touchstart", bosh, { passive: false }); cv.addEventListener("touchmove", sur, { passive: false }); cv.addEventListener("touchend", qoy);
-    window.__tbSapan = { holat: function () { return { holat: holat, maqsad: maqsad, nishon: nishonlar.map(function (n) { return [n.id, n.x, n.y]; }), raund: raund, togri: togri, yurak: yurak }; },
-      ot: function (x, y) { var r = cv.getBoundingClientRect(); return [r.left + x * k, r.top + y * k]; }, k: function () { return k; } };
-    yangiRaund(); rafId = requestAnimationFrame(qadam);
   }
   // Mashq boʻlimi: oʻyin va erkin mashqlar — darsdan tashqari oʻzini rivojlantirish
   function mashqBolim() {
@@ -1356,11 +1160,12 @@
     var srs = muddatiKelgan().length, xato = (S.xatolar || []).length;
     var K = [
       ["sapan", "target", "Sapan oʻyini", "Eshitgan soʻzingizga sapan bilan oting", (S.sapanRekord ? t("Rekord") + ": " + S.sapanRekord : ""), "#FF9600"],
+      ["harf", "target", "Harflar sapani", "28 harf: harf nomini eshiting va toʻgʻrisiga oting", (S.sapanRekordHarf ? t("Rekord") + ": " + S.sapanRekordHarf : ""), "#2FA84F"],
       ["srs", "refresh-cw", "Takrorlash", "Unutilayotgan soʻzlarni yangilang", srs ? srs + " " + t("soʻz") : "", "#1CB0F6"],
       ["xato", "circle-x", "Xatolarim", "Xato qilgan soʻzlaringiz ustida ishlang", xato ? xato + " " + t("soʻz") : "", "#FF4B4B"],
       ["tingla", "headphones", "Tinglash mashqi", "Faqat quloq bilan: eshiting va toping", "", "#CE82FF"],
       ["mik", "mic", "Talaffuz mashqi", "Soʻzlarni eshiting va oʻzingiz aytib koʻring", "", "#58CC02"]
-    ];
+    ].filter(function (x) { return x[0] !== "harf" || !EN; });
     var html = '<div class="ekran">' + yuqoriPanel() + '<div class="sahifa"><h2>' + t("Mashq") + '</h2><div class="mq-royxat">' +
       '<p class="izoh-matn">' + t("Darslardan tashqari oʻzingizni rivojlantiring — har bir mashq XP beradi.") + '</p>' +
       K.map(function (x) {
@@ -1372,6 +1177,7 @@
       b.onclick = function () {
         var m = b.getAttribute("data-m");
         if (m === "sapan") return sapanOyin();
+        if (m === "harf") return sapanOyin({ harf: true });
         if (m === "srs") return darsniBoshla(-1, true, "srs");
         if (m === "xato") return darsniBoshla(-1, true, "xato");
         if (!org.length) return xabar("info", t("Hali soʻz yoʻq"), t("Avval bir nechta dars oʻting."));

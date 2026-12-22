@@ -1173,15 +1173,6 @@ body.kurs-en .lugat-qator .ar{font-size:18px;text-align:right}
 /* ===== Sapan oʻyini ===== */
 .oyin-fab{position:fixed;right:14px;bottom:86px;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;width:58px;height:58px;border-radius:50%;border:none;background:var(--asosiy,#FFC20E);color:#3C2A00;box-shadow:0 4px 0 rgba(0,0,0,.18);font:800 10px/1 inherit;font-family:inherit}
 .oyin-fab svg{width:24px;height:24px}
-.sp-dars{display:flex;flex-direction:column}
-.sp-maydon{position:relative;flex:1;display:flex;align-items:center;justify-content:center;overflow:hidden;touch-action:none;min-height:0}
-.sp-maydon canvas{display:block;border-radius:16px;touch-action:none}
-.sp-tingla{align-self:center;margin:6px 0 2px;display:flex;align-items:center;gap:6px;padding:9px 18px;border-radius:999px;border:none;background:#1CB0F6;color:#fff;font:800 15px inherit;font-family:inherit;box-shadow:0 4px 0 #1899D6}
-.sp-tingla svg{width:20px;height:20px}
-.sp-izoh{min-height:20px;margin:4px 0 6px;text-align:center;font-weight:800;font-size:14px;color:#4B4B4B;pointer-events:none;padding:0 12px}
-body.qora .sp-izoh{color:#DCE6EC}
-.sp-yurak{display:flex;align-items:center;gap:4px;color:#FF4B4B;font-weight:800}
-.sp-yurak svg{width:22px;height:22px}
 .sp-yakun{text-align:center;padding:40px 20px;display:flex;flex-direction:column;align-items:center;gap:14px}
 .sp-yakun>svg{width:72px;height:72px;color:#FFC20E}
 .sp-natija{display:flex;gap:12px;width:100%;max-width:340px}
@@ -1201,3 +1192,4 @@ body.qora .sp-izoh{color:#DCE6EC}
 .mq-matn b{font-size:16px}.mq-matn small{color:var(--xira);font-size:13px}.mq-matn em{font-style:normal;font-weight:800;font-size:12px;color:#FF9600}
 .kurs-en .mq-karta{text-align:left}
 .menyu button{min-width:0;font-size:11px}
+.sp-oyna{position:fixed;inset:0;z-index:5;background:#E4F5FF}.sp-oyna iframe{border:0;width:100%;height:100%;display:block}body.qora .sp-oyna{background:#131F24}

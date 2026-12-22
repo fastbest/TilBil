@@ -53,3 +53,5 @@ Xato qilgan soʻzlaringiz ustida ishlang|Work on the words you got wrong|Пор�
 Xatolarim|My mistakes|Мои ошибки
 Soʻzni eshiting va sapan bilan toʻgʻri taxtachaga otib tegizing|Listen to the word and hit the right sign with the slingshot|Послушай слово и попади из рогатки в нужную табличку
 Ekranga bosing, toshni orqaga torting va qoʻyib yuboring|Touch the screen, pull the stone back and let go|Коснись экрана, оттяни камень назад и отпусти
+Harflar sapani|Letter slingshot|Рогатка с буквами
+28 harf: harf nomini eshiting va toʻgʻrisiga oting|28 letters: hear the letter name and shoot the right one|28 букв: послушай название и стреляй в нужную
