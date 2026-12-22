@@ -19,7 +19,7 @@ function chizTayyor(m){var L2=document.createElement("canvas"),B=document.create
  l.textAlign="left";l.textBaseline="alphabetic";l.font=s+"px "+SHRIFT;var e=l.measureText(g),bw=e.actualBoundingBoxLeft+e.actualBoundingBoxRight,bh=e.actualBoundingBoxAscent+e.actualBoundingBoxDescent;
  s*=Math.min(W2*.76/bw,H2*.62/bh,2.4);l.font=s+"px "+SHRIFT;e=l.measureText(g);
  var gx=(W2-(e.actualBoundingBoxRight-e.actualBoundingBoxLeft))/2,gy=(H2+e.actualBoundingBoxAscent-e.actualBoundingBoxDescent)/2;
- l.lineJoin="round";l.lineWidth=o*.035;l.strokeStyle=l.fillStyle="#DDE6EC";l.strokeText(g,gx,gy);l.fillText(g,gx,gy);
+ l.lineJoin="round";l.lineWidth=o*.035;l.strokeStyle=l.fillStyle=["#DDE6EC","#DFCFAC","#46527A"][rang];l.strokeText(g,gx,gy);l.fillText(g,gx,gy);
  // namuna nuqtalari va boʻlaklar (harfning nuqtasi ham albatta chizilishi kerak)
  var D=7,P={},px=l.getImageData(0,0,L2.width,L2.height).data,n=0;for(var y=0;y<H2;y+=D)for(var X=0;X<W2;X+=D){var k=(Math.floor(y*m.q)*L2.width+Math.floor(X*m.q))*4+3;if(px[k]>128)P[X/D+","+y/D]={x:X,y:y,ok:false,g:-1}}
  var G2=[];Object.keys(P).forEach(function(k){if(P[k].g>=0)return;var st=[k],t=[];P[k].g=G2.length;while(st.length){var a=st.pop();t.push(P[a]);var z=a.split(",");for(var i=-1;i<2;i++)for(var j=-1;j<2;j++){var u=(+z[0]+i)+","+(+z[1]+j);if(P[u]&&P[u].g<0){P[u].g=G2.length;st.push(u)}}}G2.push(t)});

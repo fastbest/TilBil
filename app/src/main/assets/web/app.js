@@ -1163,8 +1163,8 @@
     var org = Object.keys(S.organilgan || {}).filter(function (id) { return ITEM[id]; });
     var srs = muddatiKelgan().length, xato = (S.xatolar || []).length;
     var K = [
-      ["sapan", "target", "Sapan oʻyini", "Eshitgan soʻzingizga sapan bilan oting", (S.sapanRekord ? t("Rekord") + ": " + S.sapanRekord : ""), "#FF9600"],
-      ["harf", "target", "Harflar sapani", "28 harf: harf nomini eshiting va toʻgʻrisiga oting", (S.sapanRekordHarf ? t("Rekord") + ": " + S.sapanRekordHarf : ""), "#2FA84F"],
+      ["sapan", "img:sapan/ikon-soz.jpg", "Sapan oʻyini", "Eshitgan soʻzingizga sapan bilan oting", (S.sapanRekord ? t("Rekord") + ": " + S.sapanRekord : ""), "#FF9600"],
+      ["harf", "img:sapan/ikon-harf.jpg", "Harflar sapani", "28 harf: harf nomini eshiting va toʻgʻrisiga oting", (S.sapanRekordHarf ? t("Rekord") + ": " + S.sapanRekordHarf : ""), "#2FA84F"],
       ["srs", "refresh-cw", "Takrorlash", "Unutilayotgan soʻzlarni yangilang", srs ? srs + " " + t("soʻz") : "", "#1CB0F6"],
       ["xato", "circle-x", "Xatolarim", "Xato qilgan soʻzlaringiz ustida ishlang", xato ? xato + " " + t("soʻz") : "", "#FF4B4B"],
       ["tingla", "headphones", "Tinglash mashqi", "Faqat quloq bilan: eshiting va toping", "", "#CE82FF"],
@@ -1173,7 +1173,7 @@
     var html = '<div class="ekran">' + yuqoriPanel() + '<div class="sahifa"><h2>' + t("Mashq") + '</h2><div class="mq-royxat">' +
       '<p class="izoh-matn">' + t("Darslardan tashqari oʻzingizni rivojlantiring — har bir mashq XP beradi.") + '</p>' +
       K.map(function (x) {
-        return '<button class="mq-karta" data-m="' + x[0] + '"><span class="mq-ikon" style="background:' + x[5] + '">' + ik(x[1]) + '</span>' +
+        return '<button class="mq-karta" data-m="' + x[0] + '"><span class="mq-ikon" style="background:' + x[5] + '">' + (x[1].slice(0, 4) === "img:" ? '<img src="' + x[1].slice(4) + '" alt="">' : ik(x[1])) + '</span>' +
           '<span class="mq-matn"><b>' + t(x[2]) + '</b><small>' + t(x[3]) + '</small>' + (x[4] ? '<em>' + x[4] + '</em>' : "") + '</span>' + ik("chevron-right") + '</button>';
       }).join("") + '</div></div>' + menyu() + '</div>';
     app.innerHTML = html; menyuUlash();
