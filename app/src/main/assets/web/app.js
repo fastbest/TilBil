@@ -754,7 +754,9 @@
     ["ar", "ru", "RU", "Мой язык", "Русский", "Изучаю", "Арабский", '<span class="ar">ع</span>', ""],
     ["en", "uz", "UZ", "Ona tilim", "Oʻzbekcha", "Oʻrganaman", "Ingliz tili", '<span class="kurs-en-b">Aa</span>', ""],
     ["en", "ru", "RU", "Мой язык", "Русский", "Изучаю", "Английский", '<span class="kurs-en-b">Aa</span>', ""],
-    ["en", "tr", "TR", "Ana dilim", "Türkçe", "Öğreniyorum", "İngilizce", '<span class="kurs-en-b">Aa</span>', ""]];
+    ["en", "tr", "TR", "Ana dilim", "Türkçe", "Öğreniyorum", "İngilizce", '<span class="kurs-en-b">Aa</span>', ""]].filter(function (x) { return window.TILBIL_OCHIQ.indexOf(x[0]) >= 0; });
+  // Tayyorlanayotgan kurslar: xira koʻrinadi, bosilmaydi
+  var YAQINDA = [["en", "Ingliz tili", "Aa"], ["tr", "Turk tili", "Ğğ"], ["ru", "Rus tili", "Яя"], ["ko", "Koreys tili", "한"]].filter(function (x) { return window.TILBIL_OCHIQ.indexOf(x[0]) < 0; });
   function kursKartalar() {
     return '<div class="kurs-tanlov">' + KURSLAR.map(function (x) {
       var on = KURS === x[0] && (S.til || "uz") === x[1];
@@ -762,7 +764,9 @@
         '<span class="kurs-matn"><span class="kurs-qator"><small>' + x[3] + '</small><b>' + x[4] + '</b></span>' +
         '<span class="kurs-qator"><small>' + x[5] + '</small><b class="kurs-ar">' + x[6] + ' ' + x[7] + '</b></span>' +
         (x[8] && on ? '<span class="kurs-izoh">' + x[8] + '</span>' : "") + '</span>' +
-        '<span class="kurs-belgi">' + ik("check") + '</span></button>'; }).join("") + '</div>';
+        '<span class="kurs-belgi">' + ik("check") + '</span></button>'; }).join("") +
+      '<div class="kurs-yaqinda">' + YAQINDA.map(function (x) {
+        return '<div class="kurs-tez" aria-disabled="true"><span class="kurs-kod">' + x[2] + '</span><span><b>' + t(x[1]) + '</b><small>' + t("Yaqinda") + '</small></span></div>'; }).join("") + '</div></div>';
   }
   function kursKartaUlash(keyin) {
     $$(".kurs-karta").forEach(function (b) { b.onclick = function () {

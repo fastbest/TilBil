@@ -14,7 +14,9 @@
 /* Kurs: «ar» (arab tili) yoki «en» (ingliz tili). Har bir kursning oʻz maʼlumoti, ovozlari va holati bor. */
 (function () {
   var k = "ar"; try { k = localStorage.getItem("tilbil_kurs") || "ar"; } catch (e) {}
-  if (k !== "en") k = "ar";
+  // Ochiq kurslar. Ingliz tili kursi vaqtincha yopiq: qayta ochish uchun roʻyxatga "en" qoʻshing (taraqqiyot saqlanib turadi)
+  window.TILBIL_OCHIQ = ["ar"];
+  if (window.TILBIL_OCHIQ.indexOf(k) < 0) k = "ar";
   window.TILBIL_KURS = k;
   var f = k === "en" ? ["en/data.js", "en/qollanma.js", "tarjima.js", "en/tarjima.js"] : ["data.js", "suhbat.js", "qollanma.js", "tarjima.js", "variantlar.js"];
   document.write(f.map(function (x) { return '<script src="' + x + '"><\/script>'; }).join(""));

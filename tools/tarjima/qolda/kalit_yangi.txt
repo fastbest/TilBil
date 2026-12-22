@@ -55,3 +55,6 @@ Soʻzni eshiting va sapan bilan toʻgʻri taxtachaga otib tegizing|Listen to the
 Ekranga bosing, toshni orqaga torting va qoʻyib yuboring|Touch the screen, pull the stone back and let go|Коснись экрана, оттяни камень назад и отпусти
 Harflar sapani|Letter slingshot|Рогатка с буквами
 28 harf: harf nomini eshiting va toʻgʻrisiga oting|28 letters: hear the letter name and shoot the right one|28 букв: послушай название и стреляй в нужную
+Yaqinda|Coming soon|Скоро
+Rus tili|Russian|Русский
+Koreys tili|Korean|Корейский
