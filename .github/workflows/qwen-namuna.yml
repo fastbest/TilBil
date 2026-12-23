@@ -1,0 +1,20 @@
+name: Qwen namuna
+on:
+  push:
+    branches: [qwen-namuna]
+jobs:
+  namuna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -yq sox libsox-dev ffmpeg
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile
+      - run: python tools/qwen/namuna.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: qwen, path: chiqish }
