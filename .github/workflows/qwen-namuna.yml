@@ -2,6 +2,8 @@ name: Qwen namuna
 on:
   push:
     branches: [qwen-namuna]
+permissions:
+  contents: write
 jobs:
   namuna:
     runs-on: ubuntu-latest
@@ -13,8 +15,11 @@ jobs:
       - run: |
           sudo apt-get update -q && sudo apt-get install -yq sox libsox-dev ffmpeg
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          pip install -q qwen-tts soundfile
-      - run: python tools/qwen/namuna.py
-      - if: always()
-        uses: actions/upload-artifact@v4
-        with: { name: qwen, path: chiqish }
+          pip install -q qwen-tts soundfile faster-whisper
+      - run: |
+          python tools/qwen/namuna.py 2>&1 | tee chiqish.log
+          python tools/qwen/tekshir.py
+          mkdir -p tools/qwen/namuna; cp chiqish/tekshiruv.txt chiqish.log tools/qwen/namuna/
+          for f in chiqish/*.wav; do ffmpeg -loglevel error -y -i "$f" -b:a 96k "tools/qwen/namuna/$(basename "$f" .wav).mp3"; done
+          git config user.name fastbest; git config user.email fastbest@users.noreply.github.com
+          git add tools/qwen/namuna; git commit -m "Qwen namuna ovozlari"; git push
