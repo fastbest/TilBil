@@ -1,0 +1,282 @@
+@unit Kundalik hayot | Повседневная жизнь | Günlük hayat | Kun tartibi va odatlar | Распорядок дня и привычки | Günlük program ve alışkanlıklar | sun | A2
+일어나다 | ireonada | turmoq (oʻrindan) | вставать | kalkmak | Lugʻatda feʼl -다 bilan tugaydi. | В словаре глагол кончается на -다. | Sözlükte fiil -다 ile biter.
+자다 | jada | uxlamoq | спать | uyumak
+일하다 | ilhada | ishlamoq | работать | çalışmak
+공부하다 | gongbuhada | oʻqimoq (dars) | учиться | ders çalışmak
+쉬다 | swida | dam olmoq | отдыхать | dinlenmek
+씻다 | ssitda | yuvinmoq | мыться | yıkanmak
+--
+일곱 시에 일어나요. | ilgop sie ireonayo | Soat yettida turaman. | Я встаю в семь. | Saat yedide kalkıyorum.
+아침을 먹어요. | achimeul meogeoyo | Nonushta qilaman. | Я завтракаю. | Kahvaltı yapıyorum.
+회사에 가요. | hoesae gayo | Ishga (kompaniyaga) boraman. | Я иду на работу. | İşe gidiyorum.
+저녁에 집에 와요. | jeonyeoge jibe wayo | Kechqurun uyga kelaman. | Вечером я прихожу домой. | Akşam eve geliyorum.
+늦게 자요. | neutge jayo | Kech yotaman. | Я поздно ложусь. | Geç yatıyorum.
+매일 운동해요. | maeil undonghaeyo | Har kuni mashq qilaman. | Я каждый день занимаюсь спортом. | Her gün spor yapıyorum.
+--
+항상 | hangsang | har doim | всегда | her zaman
+보통 | botong | odatda | обычно | genellikle
+자주 | jaju | tez-tez | часто | sık sık
+가끔 | gakkeum | baʼzan | иногда | bazen
+하루 종일 | haru jongil | kun boʻyi | весь день | bütün gün
+전혀 | jeonhyeo | umuman, hech | совсем не | hiç
+--
+커피를 안 마셔요. | keopireul an masyeoyo | Qahva ichmayman. | Я не пью кофе. | Kahve içmiyorum. | 안 feʼldan oldin kelib inkor yasaydi. | 안 перед глаголом — отрицание. | 안 fiilden önce gelir, olumsuz yapar.
+시간이 있을 때 뭐 해요? | sigani isseul ttae mwo haeyo | Vaqtingiz boʻlganda nima qilasiz? | Что вы делаете, когда есть время? | Vaktiniz olunca ne yaparsınız?
+책을 읽어요. | chaegeul ilgeoyo | Kitob oʻqiyman. | Я читаю книгу. | Kitap okuyorum.
+음악을 들어요. | eumageul deureoyo | Musiqa tinglayman. | Я слушаю музыку. | Müzik dinliyorum.
+영화를 봐요. | yeonghwareul bwayo | Kino koʻraman. | Я смотрю фильм. | Film izliyorum.
+요리해요. | yorihaeyo | Ovqat pishiraman. | Я готовлю. | Yemek yapıyorum.
+
+@unit Telefonda | По телефону | Telefonda | Hozirgi ishlar va qoʻngʻiroq | Действия сейчас и звонок | Şu anki işler ve telefon | phone | A2
+지금 뭐 해요? | jigeum mwo haeyo | Hozir nima qilyapsiz? | Что вы сейчас делаете? | Şu an ne yapıyorsunuz?
+일하고 있어요. | ilhago isseoyo | Ishlayapman. | Я работаю (сейчас). | Çalışıyorum. | -고 있어요 — ayni damda davom etayotgan ish. | -고 있어요 — действие в данный момент. | -고 있어요 şu anda süren iştir.
+밥을 먹고 있어요. | babeul meokgo isseoyo | Ovqat yeyapman. | Я ем. | Yemek yiyorum.
+자고 있어요. | jago isseoyo | Uxlayapti. | Он спит. | Uyuyor.
+기다리고 있어요. | gidarigo isseoyo | Kutyapman. | Я жду. | Bekliyorum.
+지금 바빠요. | jigeum bappayo | Hozir bandman. | Сейчас я занят. | Şu an meşgulüm.
+--
+통화 | tonghwa | telefon suhbati | телефонный разговор | telefon görüşmesi
+전화하다 | jeonhwahada | qoʻngʻiroq qilmoq | звонить | aramak (telefonla)
+말하다 | malhada | gapirmoq | говорить | konuşmak
+기다리다 | gidarida | kutmoq | ждать | beklemek
+문자 | munja | SMS xabar | СМС | kısa mesaj
+번호 | beonho | raqam | номер | numara
+--
+여보세요? | yeoboseyo | Allo? | Алло? | Alo?
+누구세요? | nuguseyo | Kimsiz? | Кто это? | Kimsiniz?
+민수 씨 있어요? | minsu ssi isseoyo | Minsu bormi? | Минсу дома? | Minsu orada mı?
+잠깐만요. | jamkkanmanyo | Bir daqiqa. | Минутку. | Bir dakika.
+나중에 전화할게요. | najunge jeonhwahalgeyo | Keyinroq qoʻngʻiroq qilaman. | Я позвоню позже. | Sonra ararım.
+잘못 거셨어요. | jalmot geosyeosseoyo | Raqamni adashtirdingiz. | Вы ошиблись номером. | Yanlış numara.
+--
+잘 안 들려요. | jal an deullyeoyo | Yaxshi eshitilmayapti. | Плохо слышно. | Ses iyi gelmiyor.
+다시 말해 주세요. | dasi malhae juseyo | Qayta aytib bering. | Повторите, пожалуйста. | Tekrar söyleyin lütfen.
+주소가 뭐예요? | jusoga mwoyeyo | Manzilingiz qanday? | Какой у вас адрес? | Adresiniz ne?
+배터리가 없어요. | baeteoriga eopseoyo | Quvvati tugadi. | Батарея села. | Şarjım bitti.
+문자 보내 주세요. | munja bonae juseyo | Xabar yuboring. | Отправьте сообщение. | Mesaj gönderin lütfen.
+
+@unit Oʻtgan zamon | Прошедшее время | Geçmiş zaman | Kecha nima qildingiz? | Что вы делали вчера? | Dün ne yaptınız? | calendar | A2
+갔어요 | gasseoyo | bordi, ketdi | пошёл, поехал | gitti | -았어요 / -었어요 — oʻtgan zamon. | -았어요 / -었어요 — прошедшее время. | -았어요 / -었어요 geçmiş zamandır.
+왔어요 | wasseoyo | keldi | пришёл | geldi
+봤어요 | bwasseoyo | koʻrdi | увидел | gördü
+먹었어요 | meogeosseoyo | yedi | поел | yedi (yemek)
+샀어요 | sasseoyo | sotib oldi | купил | satın aldı
+했어요 | haesseoyo | qildi | сделал | yaptı
+--
+어제 뭐 했어요? | eoje mwo haesseoyo | Kecha nima qildingiz? (savol) | Что вы делали вчера? (вопрос) | Dün ne yaptınız? (soru)
+집에 있었어요. | jibe isseosseoyo | Uyda edim. | Я был дома. | Evdeydim.
+친구를 만났어요. | chingureul mannasseoyo | Doʻstim bilan uchrashdim. | Я встретился с другом. | Arkadaşımla buluştum.
+영화를 봤어요. | yeonghwareul bwasseoyo | Kino koʻrdim. | Я посмотрел фильм. | Film izledim.
+공원에서 산책했어요. | gongwoneseo sanchaekaesseoyo | Bogʻda sayr qildim. | Я гулял в парке. | Parkta gezdim.
+너무 피곤했어요. | neomu pigonhaesseoyo | Juda charchagan edim. | Я очень устал. | Çok yorgundum.
+--
+지난주 | jinanju | oʻtgan hafta | прошлая неделя | geçen hafta
+작년 | jangnyeon | oʻtgan yil | прошлый год | geçen yıl
+이틀 전 | iteul jeon | ikki kun oldin | два дня назад | iki gün önce
+아까 | akka | boya, hozirgina | недавно, только что | demin
+옛날 | yennal | qadim, eski vaqt | давние времена | eski zaman
+처음 | cheoeum | birinchi marta | впервые | ilk kez
+--
+안 갔어요. | an gasseoyo | Bormadim. | Я не пошёл. | Gitmedim.
+잊어버렸어요. | ijeobeoryeosseoyo | Unutib qoʻydim. | Я забыл. | Unuttum.
+몰랐어요. | mollasseoyo | Bilmagan edim. | Я не знал. | Bilmiyordum.
+왜 안 왔어요? | wae an wasseoyo | Nega kelmadingiz? | Почему вы не пришли? | Neden gelmediniz?
+아팠어요. | apasseoyo | Kasal edim. | Я болел. | Hastaydım.
+재미있었어요. | jaemiisseosseoyo | Qiziqarli boʻldi. | Было интересно. | Eğlenceliydi.
+
+@unit Rejalar | Планы | Planlar | Kelasi zamon va taklif | Будущее время и приглашение | Gelecek zaman ve davet | calendar-check | A2
+갈 거예요 | gal geoyeyo | boraman (reja) | я пойду | gideceğim | -(으)ㄹ 거예요 — kelasi zamon, reja. | -(으)ㄹ 거예요 — будущее, намерение. | -(으)ㄹ 거예요 gelecek zaman, plan.
+할 거예요 | hal geoyeyo | qilaman (reja) | я сделаю | yapacağım
+살 거예요 | sal geoyeyo | sotib olaman (reja) | я куплю | satın alacağım
+내일 뭐 할 거예요? | naeil mwo hal geoyeyo | Ertaga nima qilasiz? | Что вы будете делать завтра? | Yarın ne yapacaksınız?
+집에서 쉴 거예요. | jibeseo swil geoyeyo | Uyda dam olaman. | Я буду отдыхать дома. | Evde dinleneceğim.
+바다에 갈 거예요. | badae gal geoyeyo | Dengizga boraman. | Я поеду на море. | Denize gideceğim.
+--
+가고 싶어요. | gago sipeoyo | Borgim kelyapti. | Я хочу поехать. | Gitmek istiyorum. | -고 싶어요 — «...gim kelyapti». | -고 싶어요 — «хочу». | -고 싶어요 «istiyorum» demektir.
+배우고 싶어요. | baeugo sipeoyo | Oʻrgangim kelyapti. | Я хочу научиться. | Öğrenmek istiyorum.
+사고 싶어요. | sago sipeoyo | Sotib olgim kelyapti. | Я хочу купить. | Satın almak istiyorum.
+뭐 먹고 싶어요? | mwo meokgo sipeoyo | Nima yegingiz kelyapti? | Что вы хотите поесть? | Ne yemek istiyorsunuz?
+다음 주 | daeum ju | kelasi hafta | следующая неделя | gelecek hafta
+곧 | got | tez orada | скоро | yakında
+--
+같이 갈까요? | gachi galkkayo | Birga boramizmi? | Пойдём вместе? | Birlikte gidelim mi? | -(으)ㄹ까요? — taklif: «...mizmi?» | -(으)ㄹ까요? — предложение. | -(으)ㄹ까요? teklif: «...lim mi?»
+좋아요. 같이 가요. | joayo gachi gayo | Yaxshi. Birga boramiz. | Хорошо. Пойдём вместе. | Tamam. Birlikte gidelim.
+여섯 시에 만날까요? | yeoseot sie mannalkkayo | Soat oltida uchrashamizmi? | Встретимся в шесть? | Saat altıda buluşalım mı?
+미안해요. 못 가요. | mianhaeyo mot gayo | Uzr, bora olmayman. | Извините, не могу пойти. | Üzgünüm, gelemem.
+다음에 만나요. | daeume mannayo | Keyingi safar koʻrishamiz. | Увидимся в другой раз. | Başka zaman görüşürüz.
+약속 있어요. | yaksok isseoyo | Uchrashuvim bor. | У меня встреча. | Randevum var.
+--
+생일 | saengil | tugʻilgan kun | день рождения | doğum günü
+선물 | seonmul | sovgʻa | подарок | hediye
+결혼식 | gyeolhonsik | toʻy (nikoh) | свадьба | düğün
+생일 축하해요! | saengil chukahaeyo | Tugʻilgan kuningiz bilan! | С днём рождения! | Doğum gününüz kutlu olsun!
+축하해요! | chukahaeyo | Tabriklayman! | Поздравляю! | Tebrikler!
+
+@unit Ob-havo va qiyoslash | Погода и сравнение | Hava durumu ve karşılaştırma | Fasllar, 더 va 제일 | Времена года, 더 и 제일 | Mevsimler, 더 ve 제일 | cloud-sun | A2
+날씨 | nalssi | ob-havo | погода | hava durumu
+비 | bi | yomgʻir | дождь | yağmur
+눈 | nun | qor; koʻz | снег; глаз | kar; göz | Bitta soʻz, ikki maʼno: gapdan bilinadi. | Одно слово, два значения: ясно по фразе. | Tek kelime, iki anlam: cümleden anlaşılır.
+바람 | baram | shamol | ветер | rüzgâr
+더워요 | deowoyo | issiq (havo) | жарко | sıcak (hava)
+추워요 | chuwoyo | sovuq (havo) | холодно | soğuk (hava)
+--
+봄 | bom | bahor | весна | ilkbahar
+여름 | yeoreum | yoz | лето | yaz
+가을 | gaeul | kuz | осень | sonbahar
+겨울 | gyeoul | qish | зима | kış
+오늘 날씨가 어때요? | oneul nalssiga eottaeyo | Bugun ob-havo qanday? | Какая сегодня погода? | Bugün hava nasıl?
+비가 와요. | biga wayo | Yomgʻir yogʻyapti. | Идёт дождь. | Yağmur yağıyor.
+눈이 와요. | nuni wayo | Qor yogʻyapti. | Идёт снег. | Kar yağıyor.
+--
+더 | deo | koʻproq, yana | больше, ещё | daha
+제일 | jeil | eng | самый | en
+더 커요. | deo keoyo | Kattaroq. | Больше. | Daha büyük.
+더 싸요. | deo ssayo | Arzonroq. | Дешевле. | Daha ucuz.
+제일 좋아요. | jeil joayo | Eng yaxshisi. | Лучше всего. | En iyisi.
+기차가 버스보다 빨라요. | gichaga beoseuboda ppallayo | Poyezd avtobusdan tez. | Поезд быстрее автобуса. | Tren otobüsten hızlı. | 보다 — «-dan», qiyoslash qoʻshimchasi. | 보다 — «чем». | 보다 karşılaştırmada «-dan».
+--
+섬 | seom | orol | остров | ada
+바다 | bada | dengiz | море | deniz
+강 | gang | daryo | река | nehir
+어느 것이 더 좋아요? | eoneu geosi deo joayo | Qaysi biri yaxshiroq? | Что лучше? | Hangisi daha iyi?
+서울이 제일 큰 도시예요. | seouri jeil keun dosiyeyo | Seul eng katta shahar. | Сеул — самый большой город. | Seul en büyük şehirdir.
+우산이 필요해요. | usani piryohaeyo | Soyabon kerak. | Нужен зонт. | Şemsiye lazım.
+
+@unit Sogʻliq | Здоровье | Sağlık | Tana, shikoyat va dorixona | Тело, жалобы и аптека | Vücut, şikâyet ve eczane | heart-pulse | A2+
+머리 | meori | bosh; soch | голова; волосы | baş; saç
+허리 | heori | bel | поясница | bel
+손 | son | qoʻl | рука | el
+다리 | dari | oyoq | нога | bacak
+목 | mok | tomoq, boʻyin | горло, шея | boğaz, boyun
+귀 | gwi | quloq | ухо | kulak
+--
+감기 | gamgi | shamollash | простуда | soğuk algınlığı
+콧물 | konmul | tumov | насморк | burun akıntısı
+기침 | gichim | yoʻtal | кашель | öksürük
+약 | yak | dori | лекарство | ilaç
+의사 선생님 | uisa seonsaengnim | shifokor (hurmat bilan) | врач (вежливо) | doktor bey, doktor hanım
+아프다 | apeuda | ogʻrimoq | болеть | ağrımak, hasta olmak
+--
+어디가 아파요? | eodiga apayo | Qayeringiz ogʻriyapti? | Что у вас болит? | Nereniz ağrıyor?
+머리가 아파요. | meoriga apayo | Boshim ogʻriyapti. | У меня болит голова. | Başım ağrıyor.
+배가 아파요. | baega apayo | Qornim ogʻriyapti. | У меня болит живот. | Karnım ağrıyor.
+열이 있어요. | yeori isseoyo | Isitmam bor. | У меня температура. | Ateşim var.
+감기에 걸렸어요. | gamgie geollyeosseoyo | Shamollab qoldim. | Я простудился. | Üşüttüm.
+병원에 가야 해요. | byeongwone gaya haeyo | Kasalxonaga borish kerak. | Нужно идти в больницу. | Hastaneye gitmek lazım. | -아/어야 해요 — «...ish kerak». | -아/어야 해요 — «нужно, должен». | -아/어야 해요 «...mek lazım».
+--
+하루에 두 번 드세요. | harue du beon deuseyo | Kuniga ikki marta iching. | Принимайте два раза в день. | Günde iki kez alın.
+식사 후에 드세요. | siksa hue deuseyo | Ovqatdan keyin iching. | Принимайте после еды. | Yemekten sonra alın.
+물을 많이 드세요. | mureul mani deuseyo | Koʻp suv iching. | Пейте много воды. | Çok su için.
+푹 쉬세요. | puk swiseyo | Yaxshilab dam oling. | Хорошо отдохните. | İyice dinlenin.
+빨리 나으세요. | ppalli naeuseyo | Tezroq tuzalib keting. | Скорее выздоравливайте. | Geçmiş olsun.
+구급차를 불러 주세요! | gugeupchareul bulleo juseyo | Tez yordam chaqiring! | Вызовите скорую! | Ambulans çağırın!
+
+@unit Restoranda | В ресторане | Restoranda | Buyurtma, maza va hisob | Заказ, вкус и счёт | Sipariş, lezzet ve hesap | utensils | A2+
+식당 | sikdang | oshxona, restoran | ресторан, столовая | lokanta
+메뉴 | menyu | menyu | меню | menü
+숟가락 | sutgarak | qoshiq | ложка | kaşık
+젓가락 | jeotgarak | yogʻoch choʻplar | палочки | yemek çubuğu
+컵 | keop | stakan | стакан | bardak
+접시 | jeopsi | likop | тарелка | tabak
+--
+몇 분이세요? | myeot buniseyo | Necha kishisiz? | Сколько вас? | Kaç kişisiniz?
+두 명이에요. | du myeongieyo | Ikki kishimiz. | Нас двое. | İki kişiyiz.
+자리 있어요? | jari isseoyo | Boʻsh joy bormi? | Есть свободные места? | Boş yer var mı?
+뭐가 맛있어요? | mwoga masisseoyo | Nima mazali? | Что здесь вкусное? | Ne lezzetli?
+비빔밥 하나 주세요. | bibimbap hana juseyo | Bitta bibimbap bering. | Один пибимпап, пожалуйста. | Bir bibimbap lütfen.
+저도 같은 걸로 주세요. | jeodo gateun geollo juseyo | Menga ham xuddi shundan bering. | Мне то же самое. | Bana da aynısından.
+--
+매워요 | maewoyo | achchiq | острый | acılı
+달아요 | darayo | shirin | сладкий | tatlı
+짜요 | jjayo | shoʻr | солёный | tuzlu
+뜨거워요 | tteugeowoyo | issiq (narsa) | горячий | sıcak (nesne)
+안 맵게 해 주세요. | an maepge hae juseyo | Achchiq qilmang, iltimos. | Сделайте неострым, пожалуйста. | Acısız olsun lütfen.
+고기가 들어가요? | gogiga deureogayo | Ichida goʻsht bormi? | Там есть мясо? | İçinde et var mı?
+돼지고기는 안 먹어요. | dwaejigogineun an meogeoyo | Choʻchqa goʻshti yemayman. | Я не ем свинину. | Domuz eti yemiyorum.
+--
+여기요! | yeogiyo | Bu yoqqa! (ofitsiantga) | Извините! (официанту) | Bakar mısınız!
+물 좀 더 주세요. | mul jom deo juseyo | Yana suv bering. | Ещё воды, пожалуйста. | Biraz daha su lütfen.
+카드로 계산할게요. | kadeuro gyesanhalgeyo | Karta bilan toʻlayman. | Я заплачу картой. | Kartla ödeyeceğim.
+이거 안 시켰어요. | igeo an sikyeosseoyo | Buni buyurmadim. | Я это не заказывал. | Bunu sipariş etmedim.
+포장해 주세요. | pojanghae juseyo | Oʻrab bering (olib ketishga). | Заверните с собой, пожалуйста. | Paket yapın lütfen.
+정말 맛있었어요. | jeongmal masisseosseoyo | Haqiqatan mazali edi. | Было очень вкусно. | Gerçekten lezzetliydi.
+
+@unit Ish va oʻqish | Работа и учёба | İş ve okul | «Qila olaman» va «kerak» | «Могу» и «нужно» | «Yapabilirim» ve «lazım» | briefcase | A2+
+직업 | jigeop | kasb | профессия | meslek
+회사 | hoesa | kompaniya | компания | şirket
+사장님 | sajangnim | xoʻjayin, direktor | директор, босс | patron
+동료 | dongnyo | hamkasb | коллега | iş arkadaşı
+월급 | wolgeup | oylik maosh | зарплата | maaş
+휴일 | hyuil | dam olish kuni | выходной | tatil günü
+--
+무슨 일을 하세요? | museun ireul haseyo | Nima ish qilasiz? | Кем вы работаете? | Ne iş yapıyorsunuz?
+공장에서 일해요. | gongjangeseo ilhaeyo | Zavodda ishlayman. | Я работаю на заводе. | Fabrikada çalışıyorum.
+가게를 해요. | gagereul haeyo | Doʻkonim bor. | У меня магазин. | Dükkân işletiyorum.
+일을 찾고 있어요. | ireul chatgo isseoyo | Ish qidiryapman. | Я ищу работу. | İş arıyorum.
+몇 시에 끝나요? | myeot sie kkeunnayo | Soat nechada tugaydi? | Во сколько заканчивается? | Saat kaçta bitiyor?
+오늘은 쉬는 날이에요. | oneureun swineun narieyo | Bugun dam olish kunim. | Сегодня у меня выходной. | Bugün izinliyim.
+--
+할 수 있어요. | hal su isseoyo | Qila olaman. | Я могу сделать. | Yapabilirim. | -(으)ㄹ 수 있어요 — «...a olaman». | -(으)ㄹ 수 있어요 — «могу». | -(으)ㄹ 수 있어요 «...ebilirim».
+할 수 없어요. | hal su eopseoyo | Qila olmayman. | Я не могу сделать. | Yapamam.
+운전할 수 있어요? | unjeonhal su isseoyo | Mashina hayday olasizmi? | Вы умеете водить? | Araba kullanabiliyor musunuz?
+한국어를 조금 할 수 있어요. | hangugeoreul jogeum hal su isseoyo | Koreyscha bir oz gapira olaman. | Я немного говорю по-корейски. | Biraz Korece konuşabiliyorum.
+지금 가야 해요. | jigeum gaya haeyo | Hozir ketishim kerak. | Мне сейчас надо идти. | Şimdi gitmem lazım.
+담배 피우면 안 돼요. | dambae piumyeon an dwaeyo | Chekish mumkin emas. | Курить нельзя. | Sigara içmek yasak. | -(으)면 안 돼요 — «...sa boʻlmaydi». | -(으)면 안 돼요 — «нельзя». | -(으)면 안 돼요 «...mek yasak».
+--
+수업 | sueop | dars | урок | ders
+시험 | siheom | imtihon | экзамен | sınav
+숙제 | sukje | uy vazifasi | домашнее задание | ödev
+질문 | jilmun | savol | вопрос | soru
+질문 있어요. | jilmun isseoyo | Savolim bor. | У меня вопрос. | Bir sorum var.
+이게 무슨 뜻이에요? | ige museun tteusieyo | Bu nima degani? | Что это значит? | Bu ne demek?
+한국어로 뭐예요? | hangugeoro mwoyeyo | Koreyscha qanday boʻladi? | Как это по-корейски? | Korecesi ne?
+
+@unit Sayohatda | В путешествии | Seyahatte | Aeroport, mehmonxona va muammolar | Аэропорт, гостиница и проблемы | Havaalanı, otel ve sorunlar | plane | A2+
+여권 | yeogwon | pasport | паспорт | pasaport
+짐 | jim | yuk | багаж | bagaj
+비행기 표 | bihaenggi pyo | samolyot chiptasi | билет на самолёт | uçak bileti
+출발 | chulbal | joʻnash | отправление | kalkış
+도착 | dochak | yetib kelish | прибытие | varış
+왕복 | wangbok | borish-kelish | туда и обратно | gidiş dönüş
+--
+몇 시에 출발해요? | myeot sie chulbalhaeyo | Soat nechada joʻnaydi? | Во сколько отправляется? | Saat kaçta kalkıyor?
+비행기가 늦어졌어요. | bihaenggiga neujeojyeosseoyo | Samolyot kechikdi. | Самолёт задержался. | Uçak gecikti.
+짐을 잃어버렸어요. | jimeul ireobeoryeosseoyo | Yukimni yoʻqotdim. | Я потерял багаж. | Bagajımı kaybettim.
+창가 자리로 주세요. | changga jariro juseyo | Deraza yonidan bering. | Место у окна, пожалуйста. | Pencere kenarı lütfen.
+사진 찍어 주세요. | sajin jjigeo juseyo | Suratga olib qoʻying. | Сфотографируйте нас, пожалуйста. | Fotoğrafımızı çeker misiniz?
+좋은 여행 되세요! | joeun yeohaeng doeseyo | Yaxshi sayohat boʻlsin! | Хорошей поездки! | İyi yolculuklar!
+--
+예약했어요. | yeyakaesseoyo | Bron qilganman. | Я забронировал. | Rezervasyon yaptım.
+방 있어요? | bang isseoyo | Boʻsh xona bormi? | Есть свободный номер? | Boş oda var mı?
+두 사람이에요. | du saramieyo | Ikki odam. | Два человека. | İki kişi.
+사흘 있을 거예요. | saheul isseul geoyeyo | Uch kun turaman. | Я пробуду три дня. | Üç gün kalacağım.
+아침 식사 포함이에요? | achim siksa pohamieyo | Nonushta kiradimi? | Завтрак включён? | Kahvaltı dâhil mi?
+와이파이 비밀번호가 뭐예요? | waipai bimilbeonhoga mwoyeyo | Wi-Fi paroli nima? | Какой пароль от вай-фая? | Wi-Fi şifresi ne?
+--
+도와줄 수 있어요? | dowajul su isseoyo | Yordam bera olasizmi? | Вы можете помочь? | Yardım edebilir misiniz?
+여권을 잃어버렸어요. | yeogwoneul ireobeoryeosseoyo | Pasportimni yoʻqotdim. | Я потерял паспорт. | Pasaportumu kaybettim.
+에어컨이 안 돼요. | eeokeoni an dwaeyo | Konditsioner ishlamayapti. | Кондиционер не работает. | Klima çalışmıyor.
+경찰을 불러 주세요! | gyeongchareul bulleo juseyo | Politsiya chaqiring! | Вызовите полицию! | Polis çağırın!
+대사관이 어디예요? | daesagwani eodiyeyo | Elchixona qayerda? | Где посольство? | Elçilik nerede?
+
+@unit Savdo ishlari | Торговля | Ticaret | Buyurtma, narx va yetkazib berish | Заказ, цена и доставка | Sipariş, fiyat ve teslimat | handshake | A2+
+도매 | domae | ulgurji | оптом | toptan
+상품 | sangpum | tovar | товар | ürün
+품질 | pumjil | sifat (tovar) | качество | kalite
+배송 | baesong | yetkazib berish | доставка | teslimat
+주문 | jumun | buyurtma | заказ | sipariş
+창고 | changgo | ombor | склад | depo
+--
+도매 가격이 얼마예요? | domae gagyeogi eolmayeyo | Ulgurji narxi qancha? | Какая оптовая цена? | Toptan fiyatı ne kadar?
+백 개 필요해요. | baek gae piryohaeyo | Yuz dona kerak. | Мне нужно сто штук. | Yüz adet lazım.
+샘플 있어요? | saempeul isseoyo | Namunasi bormi? | Есть образец? | Numune var mı?
+재고 있어요? | jaego isseoyo | Omborda bormi? | Есть в наличии? | Stokta var mı?
+언제 받을 수 있어요? | eonje badeul su isseoyo | Qachon olsam boʻladi? | Когда я смогу получить? | Ne zaman alabilirim?
+품질이 좋아요. | pumjiri joayo | Sifati yaxshi. | Качество хорошее. | Kalitesi iyi.
+--
+우즈베키스탄으로 보낼 수 있어요? | ujeubekiseutaneuro bonael su isseoyo | Oʻzbekistonga yubora olasizmi? | Можете отправить в Узбекистан? | Özbekistan'a gönderebilir misiniz?
+배송비가 얼마예요? | baesongbiga eolmayeyo | Yetkazib berish necha pul? | Сколько стоит доставка? | Teslimat ücreti ne kadar?
+조금 깎아 주세요. | jogeum kkakka juseyo | Ozgina chegirma qiling. | Сделайте небольшую скидку. | Biraz indirim yapın.
+이거 고장 났어요. | igeo gojang nasseoyo | Bu buzuq ekan. | Это сломано. | Bu bozuk.
+교환할 수 있어요? | gyohwanhal su isseoyo | Almashtirsam boʻladimi? | Можно обменять? | Değiştirebilir miyim?
+환불해 주세요. | hwanbulhae juseyo | Pulini qaytarib bering. | Верните деньги, пожалуйста. | Paramı iade edin lütfen.

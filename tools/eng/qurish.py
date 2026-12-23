@@ -13,7 +13,7 @@ def tarj(uz, r, t):
     for d, v, l in ((ru, r, "ru"), (tr, t, "tr")):
         if d.get(uz, v) != v: print("ZIDDIYAT", l, uz, "=>", d[uz], "/", v)
         d.setdefault(uz, v)
-for n, line in enumerate((l for f in ("a1.txt", "a2.txt") for l in open(os.path.join(D, f), encoding="utf-8")), 1):
+for n, line in enumerate((l for f in ("a1.txt", "a2.txt", "b1.txt") for l in open(os.path.join(D, f), encoding="utf-8")), 1):
     line = line.rstrip("\n")
     if not line.strip() or line.startswith("#"): continue
     if line.startswith("@unit"):
@@ -31,7 +31,7 @@ for n, line in enumerate((l for f in ("a1.txt", "a2.txt") for l in open(os.path.
 ids = {x["id"] for x in items}
 QL = {}
 g = None
-for line in (l for f in ("qollanma.txt", "qollanma_a2.txt") for l in open(os.path.join(D, f), encoding="utf-8")):
+for line in (l for f in ("qollanma.txt", "qollanma_a2.txt", "qollanma_b1.txt") for l in open(os.path.join(D, f), encoding="utf-8")):
     line = line.rstrip("\n")
     if not line.strip() or line.startswith("#"): continue
     p = [x.strip() for x in line.split("|")]
@@ -45,7 +45,10 @@ for line in (l for f in ("qollanma.txt", "qollanma_a2.txt") for l in open(os.pat
         it = next(x for x in items if x["id"] == i); mis.append({"ar": it["ar"], "uz": it["uz"], "id": i})
     g["qoidalar"].append({"nom": p[0], "izoh": p[3], "misollar": mis})
 cefr = {"A1": "Oddiy kundalik iboralar: salomlashish, tanishuv, oila, narsalar.", "A1+": "Raqamlar, vaqt, bozor, yoʻl soʻrash: oddiy savol-javoblar.",
-        "A2": "Odatlar, oʻtgan zamon va rejalar haqida gapirish.", "A2+": "Qiyoslash, sogʻliq, restoran, ish va sayohat."}
+        "A2": "Odatlar, oʻtgan zamon va rejalar haqida gapirish.", "A2+": "Qiyoslash, sogʻliq, restoran, ish va sayohat.",
+        "B1": "Tajriba, fikr, shart va his-tuygʻular haqida gapirish.", "B1+": "Ish suhbati, texnika, savdo va madaniyat."}
+tarj(cefr["B1"], "Опыт, мнение, условия и чувства.", "Deneyim, fikir, şart ve duygular.")
+tarj(cefr["B1+"], "Собеседование, техника, торговля и культура.", "İş görüşmesi, teknoloji, ticaret ve kültür.")
 tarj(cefr["A2"], "Привычки, прошедшее время и планы.", "Alışkanlıklar, geçmiş zaman ve planlar.")
 tarj(cefr["A2+"], "Сравнение, здоровье, ресторан, работа и поездки.", "Karşılaştırma, sağlık, restoran, iş ve seyahat.")
 # ovozi tayyor boʻlmagan unitlarni ajratish

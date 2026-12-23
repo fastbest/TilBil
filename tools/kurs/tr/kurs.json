@@ -1455,6 +1455,1976 @@
    "id": "tr_288",
    "ar": "Kayboldum.",
    "uz": "Adashib qoldim."
+  },
+  {
+   "id": "tr_289",
+   "ar": "uyanmak",
+   "uz": "uygʻonmoq",
+   "izoh": "Turkcha feʼl -mak yoki -mek bilan tugaydi: oʻzbekcha «-moq»."
+  },
+  {
+   "id": "tr_290",
+   "ar": "kalkmak",
+   "uz": "turmoq"
+  },
+  {
+   "id": "tr_291",
+   "ar": "giyinmek",
+   "uz": "kiyinmoq"
+  },
+  {
+   "id": "tr_292",
+   "ar": "yıkanmak",
+   "uz": "yuvinmoq"
+  },
+  {
+   "id": "tr_293",
+   "ar": "çalışmak",
+   "uz": "ishlamoq"
+  },
+  {
+   "id": "tr_294",
+   "ar": "uyumak",
+   "uz": "uxlamoq"
+  },
+  {
+   "id": "tr_295",
+   "ar": "Sabah yedide kalkarım.",
+   "uz": "Ertalab yettida turaman.",
+   "izoh": "-ar/-ır/-r — odat zamoni: har kuni boʻladigan ish."
+  },
+  {
+   "id": "tr_296",
+   "ar": "Kahvaltı yaparım.",
+   "uz": "Nonushta qilaman."
+  },
+  {
+   "id": "tr_297",
+   "ar": "İşe otobüsle giderim.",
+   "uz": "Ishga avtobusda boraman."
+  },
+  {
+   "id": "tr_298",
+   "ar": "Akşam eve dönerim.",
+   "uz": "Kechqurun uyga qaytaman."
+  },
+  {
+   "id": "tr_299",
+   "ar": "Geç yatarım.",
+   "uz": "Kech yotaman."
+  },
+  {
+   "id": "tr_300",
+   "ar": "Sabahları çay içerim.",
+   "uz": "Ertalablari choy ichaman."
+  },
+  {
+   "id": "tr_301",
+   "ar": "her zaman",
+   "uz": "har doim"
+  },
+  {
+   "id": "tr_302",
+   "ar": "genellikle",
+   "uz": "odatda"
+  },
+  {
+   "id": "tr_303",
+   "ar": "bazen",
+   "uz": "baʼzan"
+  },
+  {
+   "id": "tr_304",
+   "ar": "sık sık",
+   "uz": "tez-tez"
+  },
+  {
+   "id": "tr_305",
+   "ar": "hiç",
+   "uz": "hech, umuman"
+  },
+  {
+   "id": "tr_306",
+   "ar": "nadiren",
+   "uz": "kamdan-kam"
+  },
+  {
+   "id": "tr_307",
+   "ar": "Kahve içmem.",
+   "uz": "Qahva ichmayman."
+  },
+  {
+   "id": "tr_308",
+   "ar": "Hiç geç kalmam.",
+   "uz": "Hech qachon kechikmayman."
+  },
+  {
+   "id": "tr_309",
+   "ar": "Spor yapar mısın?",
+   "uz": "Sport bilan shugʻullanasanmi?"
+  },
+  {
+   "id": "tr_310",
+   "ar": "Boş zamanında ne yaparsın?",
+   "uz": "Boʻsh vaqtingda nima qilasan?"
+  },
+  {
+   "id": "tr_311",
+   "ar": "Kitap okurum.",
+   "uz": "Kitob oʻqiyman."
+  },
+  {
+   "id": "tr_312",
+   "ar": "Müzik dinlerim.",
+   "uz": "Musiqa tinglayman."
+  },
+  {
+   "id": "tr_313",
+   "ar": "Ne yapıyorsun?",
+   "uz": "Nima qilyapsan?"
+  },
+  {
+   "id": "tr_314",
+   "ar": "Çalışıyorum.",
+   "uz": "Ishlayapman."
+  },
+  {
+   "id": "tr_315",
+   "ar": "Yemek yiyorum.",
+   "uz": "Ovqat yeyapman."
+  },
+  {
+   "id": "tr_316",
+   "ar": "Televizyon izliyorum.",
+   "uz": "Televizor koʻryapman."
+  },
+  {
+   "id": "tr_317",
+   "ar": "Çocuklar uyuyor.",
+   "uz": "Bolalar uxlayapti."
+  },
+  {
+   "id": "tr_318",
+   "ar": "Seni bekliyoruz.",
+   "uz": "Seni kutyapmiz."
+  },
+  {
+   "id": "tr_319",
+   "ar": "aramak",
+   "uz": "qidirmoq; qoʻngʻiroq qilmoq"
+  },
+  {
+   "id": "tr_320",
+   "ar": "konuşmak",
+   "uz": "gaplashmoq, gapirmoq"
+  },
+  {
+   "id": "tr_321",
+   "ar": "beklemek",
+   "uz": "kutmoq"
+  },
+  {
+   "id": "tr_322",
+   "ar": "Alo, kimsiniz?",
+   "uz": "Alo, kimsiz?"
+  },
+  {
+   "id": "tr_323",
+   "ar": "Ali Bey orada mı?",
+   "uz": "Ali aka oʻsha yerdami?"
+  },
+  {
+   "id": "tr_324",
+   "ar": "Sonra ararım.",
+   "uz": "Keyinroq qoʻngʻiroq qilaman."
+  },
+  {
+   "id": "tr_325",
+   "ar": "Yanlış numara.",
+   "uz": "Raqam notoʻgʻri."
+  },
+  {
+   "id": "tr_326",
+   "ar": "Hat meşgul.",
+   "uz": "Liniya band."
+  },
+  {
+   "id": "tr_327",
+   "ar": "Bir dakika, lütfen.",
+   "uz": "Bir daqiqa, iltimos."
+  },
+  {
+   "id": "tr_328",
+   "ar": "Şarjım bitiyor.",
+   "uz": "Quvvatim tugayapti."
+  },
+  {
+   "id": "tr_329",
+   "ar": "Mesaj atarım.",
+   "uz": "Xabar yozaman."
+  },
+  {
+   "id": "tr_330",
+   "ar": "Sesin gelmiyor.",
+   "uz": "Ovozing eshitilmayapti."
+  },
+  {
+   "id": "tr_331",
+   "ar": "Anahtarımı arıyorum.",
+   "uz": "Kalitimni qidiryapman."
+  },
+  {
+   "id": "tr_332",
+   "ar": "Türkçe öğreniyorum.",
+   "uz": "Turk tilini oʻrganyapman."
+  },
+  {
+   "id": "tr_333",
+   "ar": "Şu an meşgulüm.",
+   "uz": "Hozir bandman."
+  },
+  {
+   "id": "tr_334",
+   "ar": "Nereye gidiyorsun?",
+   "uz": "Qayerga ketyapsan?"
+  },
+  {
+   "id": "tr_335",
+   "ar": "Yağmur yağıyor.",
+   "uz": "Yomgʻir yogʻyapti."
+  },
+  {
+   "id": "tr_336",
+   "ar": "Seni anlamıyorum.",
+   "uz": "Seni tushunmayapman."
+  },
+  {
+   "id": "tr_337",
+   "ar": "geldim",
+   "uz": "keldim",
+   "izoh": "-dı/-di/-du/-dü oʻzbekcha «-di» bilan bir xil."
+  },
+  {
+   "id": "tr_338",
+   "ar": "gittim",
+   "uz": "bordim, ketdim"
+  },
+  {
+   "id": "tr_339",
+   "ar": "gördüm",
+   "uz": "koʻrdim"
+  },
+  {
+   "id": "tr_340",
+   "ar": "aldım",
+   "uz": "oldim"
+  },
+  {
+   "id": "tr_341",
+   "ar": "yaptım",
+   "uz": "qildim"
+  },
+  {
+   "id": "tr_342",
+   "ar": "söyledim",
+   "uz": "aytdim"
+  },
+  {
+   "id": "tr_343",
+   "ar": "Dün ne yaptın?",
+   "uz": "Kecha nima qilding?"
+  },
+  {
+   "id": "tr_344",
+   "ar": "Evde kaldım.",
+   "uz": "Uyda qoldim."
+  },
+  {
+   "id": "tr_345",
+   "ar": "Film izledim.",
+   "uz": "Kino koʻrdim."
+  },
+  {
+   "id": "tr_346",
+   "ar": "Arkadaşımla buluştum.",
+   "uz": "Doʻstim bilan uchrashdim."
+  },
+  {
+   "id": "tr_347",
+   "ar": "Çok yoruldum.",
+   "uz": "Juda charchadim."
+  },
+  {
+   "id": "tr_348",
+   "ar": "Erken yattım.",
+   "uz": "Erta yotdim."
+  },
+  {
+   "id": "tr_349",
+   "ar": "geçen hafta",
+   "uz": "oʻtgan hafta"
+  },
+  {
+   "id": "tr_350",
+   "ar": "geçen yıl",
+   "uz": "oʻtgan yil"
+  },
+  {
+   "id": "tr_351",
+   "ar": "iki gün önce",
+   "uz": "ikki kun oldin"
+  },
+  {
+   "id": "tr_352",
+   "ar": "Geçen hafta İstanbul'a gittik.",
+   "uz": "Oʻtgan hafta Istanbulga bordik."
+  },
+  {
+   "id": "tr_353",
+   "ar": "Beğendin mi?",
+   "uz": "Yoqdimi?"
+  },
+  {
+   "id": "tr_354",
+   "ar": "Çok beğendim.",
+   "uz": "Juda yoqdi."
+  },
+  {
+   "id": "tr_355",
+   "ar": "Gelmedi.",
+   "uz": "Kelmadi."
+  },
+  {
+   "id": "tr_356",
+   "ar": "Anlamadım.",
+   "uz": "Tushunmadim."
+  },
+  {
+   "id": "tr_357",
+   "ar": "Unuttum.",
+   "uz": "Unutdim."
+  },
+  {
+   "id": "tr_358",
+   "ar": "Neden gelmedin?",
+   "uz": "Nega kelmading?"
+  },
+  {
+   "id": "tr_359",
+   "ar": "Hastaydım.",
+   "uz": "Kasal edim.",
+   "izoh": "Sifat yoki ot + -dı: hasta-y-dım — kasal edim."
+  },
+  {
+   "id": "tr_360",
+   "ar": "Hava güzeldi.",
+   "uz": "Havo yaxshi edi."
+  },
+  {
+   "id": "tr_361",
+   "ar": "gideceğim",
+   "uz": "boraman (kelasida)",
+   "izoh": "-acak/-ecek — kelasi zamon. k + unli = ğ: gidecek → gideceğim."
+  },
+  {
+   "id": "tr_362",
+   "ar": "geleceğim",
+   "uz": "kelaman (kelasida)"
+  },
+  {
+   "id": "tr_363",
+   "ar": "Yarın ne yapacaksın?",
+   "uz": "Ertaga nima qilasan?"
+  },
+  {
+   "id": "tr_364",
+   "ar": "Yarın çalışacağım.",
+   "uz": "Ertaga ishlayman."
+  },
+  {
+   "id": "tr_365",
+   "ar": "Tatilde denize gideceğiz.",
+   "uz": "Taʼtilda dengizga boramiz."
+  },
+  {
+   "id": "tr_366",
+   "ar": "Gelmeyecek.",
+   "uz": "Kelmaydi. (kelasida)"
+  },
+  {
+   "id": "tr_367",
+   "ar": "gelecek hafta",
+   "uz": "kelasi hafta"
+  },
+  {
+   "id": "tr_368",
+   "ar": "yakında",
+   "uz": "tez orada"
+  },
+  {
+   "id": "tr_369",
+   "ar": "belki",
+   "uz": "balki, ehtimol"
+  },
+  {
+   "id": "tr_370",
+   "ar": "kesinlikle",
+   "uz": "albatta, aniq"
+  },
+  {
+   "id": "tr_371",
+   "ar": "hazırlamak",
+   "uz": "tayyorlamoq"
+  },
+  {
+   "id": "tr_372",
+   "ar": "karar vermek",
+   "uz": "qaror qilmoq"
+  },
+  {
+   "id": "tr_373",
+   "ar": "Benimle gelir misin?",
+   "uz": "Men bilan borasanmi?"
+  },
+  {
+   "id": "tr_374",
+   "ar": "Hadi gidelim!",
+   "uz": "Qani, ketdik!"
+  },
+  {
+   "id": "tr_375",
+   "ar": "Saat altıda buluşalım.",
+   "uz": "Soat oltida uchrashaylik."
+  },
+  {
+   "id": "tr_376",
+   "ar": "Çok isterim.",
+   "uz": "Juda xohlayman."
+  },
+  {
+   "id": "tr_377",
+   "ar": "Maalesef gelemem.",
+   "uz": "Afsuski, bora olmayman."
+  },
+  {
+   "id": "tr_378",
+   "ar": "Başka zaman.",
+   "uz": "Boshqa payt."
+  },
+  {
+   "id": "tr_379",
+   "ar": "doğum günü",
+   "uz": "tugʻilgan kun"
+  },
+  {
+   "id": "tr_380",
+   "ar": "düğün",
+   "uz": "toʻy"
+  },
+  {
+   "id": "tr_381",
+   "ar": "misafir",
+   "uz": "mehmon"
+  },
+  {
+   "id": "tr_382",
+   "ar": "hediye",
+   "uz": "sovgʻa"
+  },
+  {
+   "id": "tr_383",
+   "ar": "Doğum günün kutlu olsun!",
+   "uz": "Tugʻilgan kuning muborak!"
+  },
+  {
+   "id": "tr_384",
+   "ar": "Tebrik ederim!",
+   "uz": "Tabriklayman!"
+  },
+  {
+   "id": "tr_385",
+   "ar": "hava",
+   "uz": "havo, ob-havo"
+  },
+  {
+   "id": "tr_386",
+   "ar": "sıcak",
+   "uz": "issiq"
+  },
+  {
+   "id": "tr_387",
+   "ar": "soğuk",
+   "uz": "sovuq"
+  },
+  {
+   "id": "tr_388",
+   "ar": "güneş",
+   "uz": "quyosh"
+  },
+  {
+   "id": "tr_389",
+   "ar": "yağmur",
+   "uz": "yomgʻir"
+  },
+  {
+   "id": "tr_390",
+   "ar": "kar",
+   "uz": "qor"
+  },
+  {
+   "id": "tr_391",
+   "ar": "ilkbahar",
+   "uz": "bahor"
+  },
+  {
+   "id": "tr_392",
+   "ar": "yaz",
+   "uz": "yoz"
+  },
+  {
+   "id": "tr_393",
+   "ar": "sonbahar",
+   "uz": "kuz"
+  },
+  {
+   "id": "tr_394",
+   "ar": "kış",
+   "uz": "qish"
+  },
+  {
+   "id": "tr_395",
+   "ar": "Hava nasıl?",
+   "uz": "Havo qanday?"
+  },
+  {
+   "id": "tr_396",
+   "ar": "Bugün hava çok soğuk.",
+   "uz": "Bugun havo juda sovuq."
+  },
+  {
+   "id": "tr_397",
+   "ar": "daha",
+   "uz": "yana, koʻproq (qiyoslashda)"
+  },
+  {
+   "id": "tr_398",
+   "ar": "en",
+   "uz": "eng"
+  },
+  {
+   "id": "tr_399",
+   "ar": "daha büyük",
+   "uz": "kattaroq"
+  },
+  {
+   "id": "tr_400",
+   "ar": "en güzel",
+   "uz": "eng chiroyli"
+  },
+  {
+   "id": "tr_401",
+   "ar": "Tren otobüsten daha hızlı.",
+   "uz": "Poyezd avtobusdan tezroq.",
+   "izoh": "-dan/-den daha — oʻzbekcha «-dan ...-roq»."
+  },
+  {
+   "id": "tr_402",
+   "ar": "Bu daha ucuz.",
+   "uz": "Bu arzonroq."
+  },
+  {
+   "id": "tr_403",
+   "ar": "dağ",
+   "uz": "togʻ"
+  },
+  {
+   "id": "tr_404",
+   "ar": "deniz",
+   "uz": "dengiz"
+  },
+  {
+   "id": "tr_405",
+   "ar": "nehir",
+   "uz": "daryo"
+  },
+  {
+   "id": "tr_406",
+   "ar": "göl",
+   "uz": "koʻl"
+  },
+  {
+   "id": "tr_407",
+   "ar": "Türkiye'nin en büyük şehri İstanbul.",
+   "uz": "Turkiyaning eng katta shahri Istanbul."
+  },
+  {
+   "id": "tr_408",
+   "ar": "Hangisi daha iyi?",
+   "uz": "Qaysi biri yaxshiroq?"
+  },
+  {
+   "id": "tr_409",
+   "ar": "baş",
+   "uz": "bosh"
+  },
+  {
+   "id": "tr_410",
+   "ar": "göz",
+   "uz": "koʻz"
+  },
+  {
+   "id": "tr_411",
+   "ar": "diş",
+   "uz": "tish"
+  },
+  {
+   "id": "tr_412",
+   "ar": "karın",
+   "uz": "qorin"
+  },
+  {
+   "id": "tr_413",
+   "ar": "el",
+   "uz": "qoʻl"
+  },
+  {
+   "id": "tr_414",
+   "ar": "ayak",
+   "uz": "oyoq"
+  },
+  {
+   "id": "tr_415",
+   "ar": "hasta",
+   "uz": "kasal, bemor"
+  },
+  {
+   "id": "tr_416",
+   "ar": "ağrı",
+   "uz": "ogʻriq"
+  },
+  {
+   "id": "tr_417",
+   "ar": "ateş",
+   "uz": "isitma; olov"
+  },
+  {
+   "id": "tr_418",
+   "ar": "ilaç",
+   "uz": "dori"
+  },
+  {
+   "id": "tr_419",
+   "ar": "grip",
+   "uz": "gripp"
+  },
+  {
+   "id": "tr_420",
+   "ar": "öksürük",
+   "uz": "yoʻtal"
+  },
+  {
+   "id": "tr_421",
+   "ar": "Neyiniz var?",
+   "uz": "Nimangiz ogʻriyapti?"
+  },
+  {
+   "id": "tr_422",
+   "ar": "Başım ağrıyor.",
+   "uz": "Boshim ogʻriyapti."
+  },
+  {
+   "id": "tr_423",
+   "ar": "Ateşim var.",
+   "uz": "Isitmam bor."
+  },
+  {
+   "id": "tr_424",
+   "ar": "Kendimi iyi hissetmiyorum.",
+   "uz": "Oʻzimni yaxshi his qilmayapman."
+  },
+  {
+   "id": "tr_425",
+   "ar": "Doktora gitmelisin.",
+   "uz": "Shifokorga borishing kerak.",
+   "izoh": "-malı/-meli — «kerak»: gitmelisin — borishing kerak."
+  },
+  {
+   "id": "tr_426",
+   "ar": "Geçmiş olsun!",
+   "uz": "Tuzalib keting!"
+  },
+  {
+   "id": "tr_427",
+   "ar": "Bu ilacı günde iki kez alın.",
+   "uz": "Bu dorini kuniga ikki marta iching."
+  },
+  {
+   "id": "tr_428",
+   "ar": "Yemekten sonra.",
+   "uz": "Ovqatdan keyin."
+  },
+  {
+   "id": "tr_429",
+   "ar": "Çok su için.",
+   "uz": "Koʻp suv iching."
+  },
+  {
+   "id": "tr_430",
+   "ar": "Dinlenmeniz lazım.",
+   "uz": "Dam olishingiz kerak."
+  },
+  {
+   "id": "tr_431",
+   "ar": "sağlıklı",
+   "uz": "sogʻlom"
+  },
+  {
+   "id": "tr_432",
+   "ar": "Ambulans çağırın!",
+   "uz": "Tez yordam chaqiring!"
+  },
+  {
+   "id": "tr_433",
+   "ar": "lokanta",
+   "uz": "oshxona (ovqatlanish joyi)"
+  },
+  {
+   "id": "tr_434",
+   "ar": "garson",
+   "uz": "ofitsiant"
+  },
+  {
+   "id": "tr_435",
+   "ar": "sipariş",
+   "uz": "buyurtma"
+  },
+  {
+   "id": "tr_436",
+   "ar": "bardak",
+   "uz": "stakan"
+  },
+  {
+   "id": "tr_437",
+   "ar": "tabak",
+   "uz": "likop"
+  },
+  {
+   "id": "tr_438",
+   "ar": "kaşık",
+   "uz": "qoshiq"
+  },
+  {
+   "id": "tr_439",
+   "ar": "Boş masa var mı?",
+   "uz": "Boʻsh stol bormi?"
+  },
+  {
+   "id": "tr_440",
+   "ar": "Menüyü alabilir miyim?",
+   "uz": "Menyuni olsam boʻladimi?"
+  },
+  {
+   "id": "tr_441",
+   "ar": "Ne tavsiye edersiniz?",
+   "uz": "Nimani tavsiya qilasiz?"
+  },
+  {
+   "id": "tr_442",
+   "ar": "Ben mercimek çorbası alayım.",
+   "uz": "Men yasmiq shoʻrvasi olay."
+  },
+  {
+   "id": "tr_443",
+   "ar": "Bana da aynısından.",
+   "uz": "Menga ham xuddi shundan."
+  },
+  {
+   "id": "tr_444",
+   "ar": "İçecek ne alırsınız?",
+   "uz": "Ichimlikka nima olasiz?"
+  },
+  {
+   "id": "tr_445",
+   "ar": "tatlı",
+   "uz": "shirin; shirinlik"
+  },
+  {
+   "id": "tr_446",
+   "ar": "acı",
+   "uz": "achchiq"
+  },
+  {
+   "id": "tr_447",
+   "ar": "tuzlu",
+   "uz": "shoʻr"
+  },
+  {
+   "id": "tr_448",
+   "ar": "taze",
+   "uz": "yangi, barra"
+  },
+  {
+   "id": "tr_449",
+   "ar": "Etsiz bir şey var mı?",
+   "uz": "Goʻshtsiz biror narsa bormi?"
+  },
+  {
+   "id": "tr_450",
+   "ar": "Acısız olsun, lütfen.",
+   "uz": "Achchiqsiz boʻlsin, iltimos."
+  },
+  {
+   "id": "tr_451",
+   "ar": "Çorba soğumuş.",
+   "uz": "Shoʻrva sovib qolibdi.",
+   "izoh": "-mış — oʻzi koʻrmagan yoki endi payqagan ish: oʻzbekcha «-ibdi»."
+  },
+  {
+   "id": "tr_452",
+   "ar": "Bunu ben istemedim.",
+   "uz": "Men buni soʻramagan edim."
+  },
+  {
+   "id": "tr_453",
+   "ar": "Hesabı alabilir miyiz?",
+   "uz": "Hisobni olsak boʻladimi?"
+  },
+  {
+   "id": "tr_454",
+   "ar": "Hesapta bir yanlışlık var.",
+   "uz": "Hisobda xato bor."
+  },
+  {
+   "id": "tr_455",
+   "ar": "Üstü kalsın.",
+   "uz": "Qaytimi kerak emas."
+  },
+  {
+   "id": "tr_456",
+   "ar": "Her şey çok güzeldi.",
+   "uz": "Hammasi juda yaxshi edi."
+  },
+  {
+   "id": "tr_457",
+   "ar": "iş",
+   "uz": "ish"
+  },
+  {
+   "id": "tr_458",
+   "ar": "iş yeri",
+   "uz": "ish joyi"
+  },
+  {
+   "id": "tr_459",
+   "ar": "patron",
+   "uz": "xoʻjayin, boshliq"
+  },
+  {
+   "id": "tr_460",
+   "ar": "müşteri",
+   "uz": "mijoz"
+  },
+  {
+   "id": "tr_461",
+   "ar": "toplantı",
+   "uz": "yigʻilish"
+  },
+  {
+   "id": "tr_462",
+   "ar": "maaş",
+   "uz": "maosh"
+  },
+  {
+   "id": "tr_463",
+   "ar": "Ne iş yapıyorsunuz?",
+   "uz": "Nima ish qilasiz?"
+  },
+  {
+   "id": "tr_464",
+   "ar": "Kendi dükkânım var.",
+   "uz": "Oʻz doʻkonim bor."
+  },
+  {
+   "id": "tr_465",
+   "ar": "Bir fabrikada çalışıyorum.",
+   "uz": "Zavodda ishlayman."
+  },
+  {
+   "id": "tr_466",
+   "ar": "Telefon tamir ediyorum.",
+   "uz": "Telefon tuzataman."
+  },
+  {
+   "id": "tr_467",
+   "ar": "İş arıyorum.",
+   "uz": "Ish qidiryapman."
+  },
+  {
+   "id": "tr_468",
+   "ar": "Bugün izinliyim.",
+   "uz": "Bugun dam olish kunim."
+  },
+  {
+   "id": "tr_469",
+   "ar": "yapabilirim",
+   "uz": "qila olaman",
+   "izoh": "-abil/-ebil — «...a olmoq»."
+  },
+  {
+   "id": "tr_470",
+   "ar": "yapamam",
+   "uz": "qila olmayman"
+  },
+  {
+   "id": "tr_471",
+   "ar": "Türkçe konuşabiliyorum.",
+   "uz": "Turkcha gapira olaman."
+  },
+  {
+   "id": "tr_472",
+   "ar": "Araba kullanabilir misin?",
+   "uz": "Mashina hayday olasanmi?"
+  },
+  {
+   "id": "tr_473",
+   "ar": "Gitmem lazım.",
+   "uz": "Ketishim kerak."
+  },
+  {
+   "id": "tr_474",
+   "ar": "Bunu bitirmeliyim.",
+   "uz": "Buni tugatishim kerak."
+  },
+  {
+   "id": "tr_475",
+   "ar": "ders",
+   "uz": "dars"
+  },
+  {
+   "id": "tr_476",
+   "ar": "sınav",
+   "uz": "imtihon"
+  },
+  {
+   "id": "tr_477",
+   "ar": "soru",
+   "uz": "savol"
+  },
+  {
+   "id": "tr_478",
+   "ar": "cevap",
+   "uz": "javob"
+  },
+  {
+   "id": "tr_479",
+   "ar": "Bu ne demek?",
+   "uz": "Bu nima degani?"
+  },
+  {
+   "id": "tr_480",
+   "ar": "Tekrar eder misiniz?",
+   "uz": "Takrorlay olasizmi?"
+  },
+  {
+   "id": "tr_481",
+   "ar": "pasaport",
+   "uz": "pasport"
+  },
+  {
+   "id": "tr_482",
+   "ar": "bavul",
+   "uz": "chamadon"
+  },
+  {
+   "id": "tr_483",
+   "ar": "uçuş",
+   "uz": "parvoz"
+  },
+  {
+   "id": "tr_484",
+   "ar": "kalkış",
+   "uz": "joʻnash"
+  },
+  {
+   "id": "tr_485",
+   "ar": "varış",
+   "uz": "yetib kelish"
+  },
+  {
+   "id": "tr_486",
+   "ar": "gidiş dönüş",
+   "uz": "borish-kelish"
+  },
+  {
+   "id": "tr_487",
+   "ar": "Uçak saat kaçta kalkıyor?",
+   "uz": "Samolyot soat nechada uchadi?"
+  },
+  {
+   "id": "tr_488",
+   "ar": "Uçağım gecikti.",
+   "uz": "Samolyotim kechikdi."
+  },
+  {
+   "id": "tr_489",
+   "ar": "Bavulum kayboldu.",
+   "uz": "Chamadonim yoʻqoldi."
+  },
+  {
+   "id": "tr_490",
+   "ar": "Pencere kenarı olsun.",
+   "uz": "Deraza yoni boʻlsin."
+  },
+  {
+   "id": "tr_491",
+   "ar": "Kapı numarası kaç?",
+   "uz": "Chiqish darvozasi qaysi?"
+  },
+  {
+   "id": "tr_492",
+   "ar": "İyi yolculuklar!",
+   "uz": "Oq yoʻl!"
+  },
+  {
+   "id": "tr_493",
+   "ar": "Rezervasyonum var.",
+   "uz": "Menda bron bor."
+  },
+  {
+   "id": "tr_494",
+   "ar": "İki kişilik bir oda istiyorum.",
+   "uz": "Ikki kishilik xona kerak."
+  },
+  {
+   "id": "tr_495",
+   "ar": "Üç gece kalacağım.",
+   "uz": "Uch kecha qolaman."
+  },
+  {
+   "id": "tr_496",
+   "ar": "Kahvaltı dâhil mi?",
+   "uz": "Nonushta kiradimi?"
+  },
+  {
+   "id": "tr_497",
+   "ar": "İnternet şifresi ne?",
+   "uz": "Internet paroli nima?"
+  },
+  {
+   "id": "tr_498",
+   "ar": "Odayı görebilir miyim?",
+   "uz": "Xonani koʻrsam boʻladimi?"
+  },
+  {
+   "id": "tr_499",
+   "ar": "Bana yardım eder misiniz?",
+   "uz": "Menga yordam bera olasizmi?"
+  },
+  {
+   "id": "tr_500",
+   "ar": "Pasaportumu kaybettim.",
+   "uz": "Pasportimni yoʻqotdim."
+  },
+  {
+   "id": "tr_501",
+   "ar": "Klima çalışmıyor.",
+   "uz": "Konditsioner ishlamayapti."
+  },
+  {
+   "id": "tr_502",
+   "ar": "Polisi arayın!",
+   "uz": "Politsiyaga qoʻngʻiroq qiling!"
+  },
+  {
+   "id": "tr_503",
+   "ar": "Türkçem iyi değil.",
+   "uz": "Turk tilim yaxshi emas."
+  },
+  {
+   "id": "tr_504",
+   "ar": "Yavaş konuşur musunuz?",
+   "uz": "Sekinroq gapira olasizmi?"
+  },
+  {
+   "id": "tr_505",
+   "ar": "toptan",
+   "uz": "ulgurji"
+  },
+  {
+   "id": "tr_506",
+   "ar": "perakende",
+   "uz": "chakana"
+  },
+  {
+   "id": "tr_507",
+   "ar": "mal",
+   "uz": "tovar, mol"
+  },
+  {
+   "id": "tr_508",
+   "ar": "adet",
+   "uz": "dona"
+  },
+  {
+   "id": "tr_509",
+   "ar": "kargo",
+   "uz": "yuk, joʻnatma"
+  },
+  {
+   "id": "tr_510",
+   "ar": "kalite",
+   "uz": "sifat (tovar)"
+  },
+  {
+   "id": "tr_511",
+   "ar": "Toptan fiyatı ne kadar?",
+   "uz": "Ulgurji narxi qancha?"
+  },
+  {
+   "id": "tr_512",
+   "ar": "En az kaç adet?",
+   "uz": "Eng kamida necha dona?"
+  },
+  {
+   "id": "tr_513",
+   "ar": "Yüz adet istiyorum.",
+   "uz": "Yuz dona kerak."
+  },
+  {
+   "id": "tr_514",
+   "ar": "Hangi renkleri var?",
+   "uz": "Qaysi ranglari bor?"
+  },
+  {
+   "id": "tr_515",
+   "ar": "Numune gönderir misiniz?",
+   "uz": "Namuna yubora olasizmi?"
+  },
+  {
+   "id": "tr_516",
+   "ar": "Kalitesi nasıl?",
+   "uz": "Sifati qanday?"
+  },
+  {
+   "id": "tr_517",
+   "ar": "Ne zaman hazır olur?",
+   "uz": "Qachon tayyor boʻladi?"
+  },
+  {
+   "id": "tr_518",
+   "ar": "Kargo ne kadar sürer?",
+   "uz": "Yetkazib berish qancha vaqt oladi?"
+  },
+  {
+   "id": "tr_519",
+   "ar": "Özbekistan'a gönderiyor musunuz?",
+   "uz": "Oʻzbekistonga joʻnatasizmi?"
+  },
+  {
+   "id": "tr_520",
+   "ar": "Parayı nasıl göndereyim?",
+   "uz": "Pulni qanday yuboray?"
+  },
+  {
+   "id": "tr_521",
+   "ar": "Yarısı şimdi, yarısı sonra.",
+   "uz": "Yarmi hozir, yarmi keyin."
+  },
+  {
+   "id": "tr_522",
+   "ar": "Fatura keser misiniz?",
+   "uz": "Hisob-faktura yozib berasizmi?"
+  },
+  {
+   "id": "tr_523",
+   "ar": "Bu mal bozuk çıktı.",
+   "uz": "Bu tovar buzuq chiqdi."
+  },
+  {
+   "id": "tr_524",
+   "ar": "Değiştirebilir miyiz?",
+   "uz": "Almashtirsak boʻladimi?"
+  },
+  {
+   "id": "tr_525",
+   "ar": "Son fiyat ne olur?",
+   "uz": "Oxirgi narxi qancha?"
+  },
+  {
+   "id": "tr_526",
+   "ar": "Anlaştık!",
+   "uz": "Kelishdik!"
+  },
+  {
+   "id": "tr_527",
+   "ar": "Bereket versin.",
+   "uz": "Baraka toping.",
+   "izoh": "Sotuvchi pulni olganda aytadi."
+  },
+  {
+   "id": "tr_528",
+   "ar": "Hayırlı işler!",
+   "uz": "Ishlaringizga omad!"
+  },
+  {
+   "id": "tr_529",
+   "ar": "Hiç Türkiye'ye gittin mi?",
+   "uz": "Hech Turkiyaga borganmisan?"
+  },
+  {
+   "id": "tr_530",
+   "ar": "İki kere gittim.",
+   "uz": "Ikki marta borganman."
+  },
+  {
+   "id": "tr_531",
+   "ar": "Hayatımda hiç deniz görmedim.",
+   "uz": "Umrimda dengiz koʻrmaganman."
+  },
+  {
+   "id": "tr_532",
+   "ar": "Çocukken köyde yaşıyordum.",
+   "uz": "Bolaligimda qishloqda yashardim.",
+   "izoh": "-ken — «...ganda, paytida»; -yordu — «...ardi»."
+  },
+  {
+   "id": "tr_533",
+   "ar": "Eskiden her yaz dedeme giderdik.",
+   "uz": "Ilgari har yoz bobomnikiga borardik."
+  },
+  {
+   "id": "tr_534",
+   "ar": "O günü hiç unutmam.",
+   "uz": "Oʻsha kunni hech unutmayman."
+  },
+  {
+   "id": "tr_535",
+   "ar": "önce",
+   "uz": "avval"
+  },
+  {
+   "id": "tr_536",
+   "ar": "sonra",
+   "uz": "keyin"
+  },
+  {
+   "id": "tr_537",
+   "ar": "o sırada",
+   "uz": "oʻsha payt"
+  },
+  {
+   "id": "tr_538",
+   "ar": "birden",
+   "uz": "birdan"
+  },
+  {
+   "id": "tr_539",
+   "ar": "sonunda",
+   "uz": "oxirida, nihoyat"
+  },
+  {
+   "id": "tr_540",
+   "ar": "hatırlamak",
+   "uz": "eslamoq"
+  },
+  {
+   "id": "tr_541",
+   "ar": "Ben gelince onlar gitmişti.",
+   "uz": "Men kelganimda ular ketib boʻlgan edi.",
+   "izoh": "-ince — «...ganda, ...gach»."
+  },
+  {
+   "id": "tr_542",
+   "ar": "Yolda yürürken onu gördüm.",
+   "uz": "Yoʻlda ketayotib uni koʻrdim."
+  },
+  {
+   "id": "tr_543",
+   "ar": "Kapıyı açtım ve şaşırdım.",
+   "uz": "Eshikni ochdim va hayron qoldim."
+  },
+  {
+   "id": "tr_544",
+   "ar": "Meğer hepsi beni bekliyormuş.",
+   "uz": "Aslida hammasi meni kutayotgan ekan."
+  },
+  {
+   "id": "tr_545",
+   "ar": "Çok güldük.",
+   "uz": "Juda kuldik."
+  },
+  {
+   "id": "tr_546",
+   "ar": "Keşke sen de orada olsaydın.",
+   "uz": "Qani edi, sen ham oʻsha yerda boʻlsang."
+  },
+  {
+   "id": "tr_547",
+   "ar": "bence",
+   "uz": "menimcha"
+  },
+  {
+   "id": "tr_548",
+   "ar": "sence",
+   "uz": "seningcha"
+  },
+  {
+   "id": "tr_549",
+   "ar": "haklısın",
+   "uz": "haqsan"
+  },
+  {
+   "id": "tr_550",
+   "ar": "katılıyorum",
+   "uz": "qoʻshilaman"
+  },
+  {
+   "id": "tr_551",
+   "ar": "katılmıyorum",
+   "uz": "qoʻshilmayman"
+  },
+  {
+   "id": "tr_552",
+   "ar": "emin değilim",
+   "uz": "ishonchim komil emas"
+  },
+  {
+   "id": "tr_553",
+   "ar": "Bence bu iyi bir fikir.",
+   "uz": "Menimcha, bu yaxshi fikr."
+  },
+  {
+   "id": "tr_554",
+   "ar": "Sana katılıyorum ama bir sorun var.",
+   "uz": "Senga qoʻshilaman, lekin bitta muammo bor."
+  },
+  {
+   "id": "tr_555",
+   "ar": "Bana göre çok pahalı.",
+   "uz": "Menga qolsa, juda qimmat."
+  },
+  {
+   "id": "tr_556",
+   "ar": "Ne düşünüyorsun?",
+   "uz": "Nima deb oʻylaysan?"
+  },
+  {
+   "id": "tr_557",
+   "ar": "Haklı olabilirsin.",
+   "uz": "Haq boʻlishing mumkin."
+  },
+  {
+   "id": "tr_558",
+   "ar": "Bunu hiç düşünmemiştim.",
+   "uz": "Bu haqda umuman oʻylamagan ekanman."
+  },
+  {
+   "id": "tr_559",
+   "ar": "çünkü",
+   "uz": "chunki"
+  },
+  {
+   "id": "tr_560",
+   "ar": "bu yüzden",
+   "uz": "shuning uchun"
+  },
+  {
+   "id": "tr_561",
+   "ar": "ama",
+   "uz": "lekin"
+  },
+  {
+   "id": "tr_562",
+   "ar": "yine de",
+   "uz": "shunga qaramay"
+  },
+  {
+   "id": "tr_563",
+   "ar": "örneğin",
+   "uz": "masalan"
+  },
+  {
+   "id": "tr_564",
+   "ar": "üstelik",
+   "uz": "buning ustiga"
+  },
+  {
+   "id": "tr_565",
+   "ar": "Pahalı ama kaliteli.",
+   "uz": "Qimmat, lekin sifatli."
+  },
+  {
+   "id": "tr_566",
+   "ar": "Yağmur yağdığı için gelemedik.",
+   "uz": "Yomgʻir yoqqani uchun kela olmadik.",
+   "izoh": "-dığı için — «...gani uchun»."
+  },
+  {
+   "id": "tr_567",
+   "ar": "Geç kaldım, bu yüzden özür dilerim.",
+   "uz": "Kechikdim, shuning uchun uzr soʻrayman."
+  },
+  {
+   "id": "tr_568",
+   "ar": "Zor olsa da vazgeçmem.",
+   "uz": "Qiyin boʻlsa ham voz kechmayman."
+  },
+  {
+   "id": "tr_569",
+   "ar": "Bu konuda farklı düşünüyorum.",
+   "uz": "Bu borada boshqacha fikrdaman."
+  },
+  {
+   "id": "tr_570",
+   "ar": "Konuyu değiştirmeyelim.",
+   "uz": "Mavzuni oʻzgartirmaylik."
+  },
+  {
+   "id": "tr_571",
+   "ar": "eğer",
+   "uz": "agar"
+  },
+  {
+   "id": "tr_572",
+   "ar": "Vaktim olursa gelirim.",
+   "uz": "Vaqtim boʻlsa, kelaman.",
+   "izoh": "-sa/-se oʻzbekchadagi bilan bir xil."
+  },
+  {
+   "id": "tr_573",
+   "ar": "Yağmur yağarsa evde kalırız.",
+   "uz": "Yomgʻir yogʻsa, uyda qolamiz."
+  },
+  {
+   "id": "tr_574",
+   "ar": "Yardım lazım olursa ara.",
+   "uz": "Yordam kerak boʻlsa, qoʻngʻiroq qil."
+  },
+  {
+   "id": "tr_575",
+   "ar": "Param olsa bir ev alırdım.",
+   "uz": "Pulim boʻlsa, uy olardim."
+  },
+  {
+   "id": "tr_576",
+   "ar": "Yerinde olsam kabul ederdim.",
+   "uz": "Oʻrningda boʻlsam, rozi boʻlardim."
+  },
+  {
+   "id": "tr_577",
+   "ar": "tavsiye",
+   "uz": "tavsiya"
+  },
+  {
+   "id": "tr_578",
+   "ar": "denemek",
+   "uz": "sinab koʻrmoq"
+  },
+  {
+   "id": "tr_579",
+   "ar": "dikkat etmek",
+   "uz": "eʼtibor bermoq"
+  },
+  {
+   "id": "tr_580",
+   "ar": "vazgeçmek",
+   "uz": "voz kechmoq"
+  },
+  {
+   "id": "tr_581",
+   "ar": "başarmak",
+   "uz": "uddalamoq"
+  },
+  {
+   "id": "tr_582",
+   "ar": "acele etmek",
+   "uz": "shoshilmoq"
+  },
+  {
+   "id": "tr_583",
+   "ar": "Bir uzmana danışsan iyi olur.",
+   "uz": "Mutaxassis bilan maslahatlashsang yaxshi boʻladi."
+  },
+  {
+   "id": "tr_584",
+   "ar": "Acele etme, iyice düşün.",
+   "uz": "Shoshilma, yaxshilab oʻyla."
+  },
+  {
+   "id": "tr_585",
+   "ar": "Bunu yapmamalısın.",
+   "uz": "Buni qilmasliging kerak."
+  },
+  {
+   "id": "tr_586",
+   "ar": "Denemeden bilemezsin.",
+   "uz": "Sinab koʻrmasdan bila olmaysan."
+  },
+  {
+   "id": "tr_587",
+   "ar": "Kendine dikkat et.",
+   "uz": "Oʻzingni ehtiyot qil."
+  },
+  {
+   "id": "tr_588",
+   "ar": "Merak etme, her şey düzelir.",
+   "uz": "Xavotir olma, hammasi yaxshi boʻladi."
+  },
+  {
+   "id": "tr_589",
+   "ar": "mutlu",
+   "uz": "baxtli"
+  },
+  {
+   "id": "tr_590",
+   "ar": "üzgün",
+   "uz": "xafa"
+  },
+  {
+   "id": "tr_591",
+   "ar": "kızgın",
+   "uz": "jahli chiqqan"
+  },
+  {
+   "id": "tr_592",
+   "ar": "heyecanlı",
+   "uz": "hayajonli"
+  },
+  {
+   "id": "tr_593",
+   "ar": "gergin",
+   "uz": "asabiy, tarang"
+  },
+  {
+   "id": "tr_594",
+   "ar": "gururlu",
+   "uz": "magʻrur, faxrlangan"
+  },
+  {
+   "id": "tr_595",
+   "ar": "Neden üzgünsün?",
+   "uz": "Nega xafasan?"
+  },
+  {
+   "id": "tr_596",
+   "ar": "Bana kızdın mı?",
+   "uz": "Mendan jahling chiqdimi?"
+  },
+  {
+   "id": "tr_597",
+   "ar": "Seninle gurur duyuyorum.",
+   "uz": "Sen bilan faxrlanaman."
+  },
+  {
+   "id": "tr_598",
+   "ar": "Çok heyecanlıyım.",
+   "uz": "Juda hayajondaman."
+  },
+  {
+   "id": "tr_599",
+   "ar": "Seni özledim.",
+   "uz": "Seni sogʻindim."
+  },
+  {
+   "id": "tr_600",
+   "ar": "Buna çok sevindim.",
+   "uz": "Bundan juda xursand boʻldim."
+  },
+  {
+   "id": "tr_601",
+   "ar": "Kusura bakma, bilmiyordum.",
+   "uz": "Aybga buyurma, bilmagan edim."
+  },
+  {
+   "id": "tr_602",
+   "ar": "Seni kırmak istemedim.",
+   "uz": "Seni ranjitmoqchi emas edim."
+  },
+  {
+   "id": "tr_603",
+   "ar": "Önemli değil.",
+   "uz": "Hechqisi yoʻq."
+  },
+  {
+   "id": "tr_604",
+   "ar": "Her zaman yanındayım.",
+   "uz": "Doim yoningdaman."
+  },
+  {
+   "id": "tr_605",
+   "ar": "Üzülme, geçer.",
+   "uz": "Xafa boʻlma, oʻtib ketadi."
+  },
+  {
+   "id": "tr_606",
+   "ar": "Başınız sağ olsun.",
+   "uz": "Taʼziya bildiraman."
+  },
+  {
+   "id": "tr_607",
+   "ar": "haber",
+   "uz": "yangilik, xabar"
+  },
+  {
+   "id": "tr_608",
+   "ar": "gazete",
+   "uz": "gazeta"
+  },
+  {
+   "id": "tr_609",
+   "ar": "kaynak",
+   "uz": "manba"
+  },
+  {
+   "id": "tr_610",
+   "ar": "gerçek",
+   "uz": "haqiqat, haqiqiy"
+  },
+  {
+   "id": "tr_611",
+   "ar": "yalan",
+   "uz": "yolgʻon"
+  },
+  {
+   "id": "tr_612",
+   "ar": "paylaşmak",
+   "uz": "ulashmoq"
+  },
+  {
+   "id": "tr_613",
+   "ar": "Haberi duydun mu?",
+   "uz": "Xabarni eshitdingmi?"
+  },
+  {
+   "id": "tr_614",
+   "ar": "Yarın geleceğini söyledi.",
+   "uz": "Ertaga kelishini aytdi.",
+   "izoh": "-acağını / -dığını söyledi — «...ishini aytdi»."
+  },
+  {
+   "id": "tr_615",
+   "ar": "Bana beklememi söyledi.",
+   "uz": "Menga kutishimni aytdi."
+  },
+  {
+   "id": "tr_616",
+   "ar": "Nerede oturduğunu bilmiyorum.",
+   "uz": "Qayerda yashashini bilmayman."
+  },
+  {
+   "id": "tr_617",
+   "ar": "Fiyatlar artacakmış.",
+   "uz": "Narxlar oshar emish."
+  },
+  {
+   "id": "tr_618",
+   "ar": "Bunun doğru olduğunu sanmıyorum.",
+   "uz": "Buni toʻgʻri deb oʻylamayman."
+  },
+  {
+   "id": "tr_619",
+   "ar": "yayın",
+   "uz": "efir, koʻrsatuv"
+  },
+  {
+   "id": "tr_620",
+   "ar": "sosyal medya",
+   "uz": "ijtimoiy tarmoq"
+  },
+  {
+   "id": "tr_621",
+   "ar": "takip etmek",
+   "uz": "kuzatib bormoq"
+  },
+  {
+   "id": "tr_622",
+   "ar": "yorum yapmak",
+   "uz": "izoh yozmoq"
+  },
+  {
+   "id": "tr_623",
+   "ar": "İnternette her okuduğuna inanma.",
+   "uz": "Internetda oʻqigan hamma narsangga ishonma."
+  },
+  {
+   "id": "tr_624",
+   "ar": "Kaynağını kontrol ettin mi?",
+   "uz": "Manbasini tekshirdingmi?"
+  },
+  {
+   "id": "tr_625",
+   "ar": "özgeçmiş",
+   "uz": "rezyume"
+  },
+  {
+   "id": "tr_626",
+   "ar": "deneyim",
+   "uz": "tajriba"
+  },
+  {
+   "id": "tr_627",
+   "ar": "başvurmak",
+   "uz": "ariza bermoq"
+  },
+  {
+   "id": "tr_628",
+   "ar": "sorumluluk",
+   "uz": "masʼuliyat"
+  },
+  {
+   "id": "tr_629",
+   "ar": "hedef",
+   "uz": "maqsad"
+  },
+  {
+   "id": "tr_630",
+   "ar": "mezun olmak",
+   "uz": "bitirmoq (oʻqishni)"
+  },
+  {
+   "id": "tr_631",
+   "ar": "Bana biraz kendinizden bahseder misiniz?",
+   "uz": "Oʻzingiz haqingizda biroz gapirib berasizmi?"
+  },
+  {
+   "id": "tr_632",
+   "ar": "Beş yıldır ticaret yapıyorum.",
+   "uz": "Besh yildan beri savdo qilaman.",
+   "izoh": "-dır/-dir — «...dan beri»."
+  },
+  {
+   "id": "tr_633",
+   "ar": "Daha önce mağazada çalıştım.",
+   "uz": "Ilgari doʻkonda ishlaganman."
+  },
+  {
+   "id": "tr_634",
+   "ar": "Neden bu işi istiyorsunuz?",
+   "uz": "Nega bu ishni xohlaysiz?"
+  },
+  {
+   "id": "tr_635",
+   "ar": "Yeni şeyler öğrenmek istiyorum.",
+   "uz": "Yangi narsalar oʻrganmoqchiman."
+  },
+  {
+   "id": "tr_636",
+   "ar": "Ne zaman başlayabilirsiniz?",
+   "uz": "Qachon boshlay olasiz?"
+  },
+  {
+   "id": "tr_637",
+   "ar": "sözleşme",
+   "uz": "shartnoma"
+  },
+  {
+   "id": "tr_638",
+   "ar": "imza",
+   "uz": "imzo"
+  },
+  {
+   "id": "tr_639",
+   "ar": "tam zamanlı",
+   "uz": "toʻliq stavka"
+  },
+  {
+   "id": "tr_640",
+   "ar": "çalışma saatleri",
+   "uz": "ish vaqti"
+  },
+  {
+   "id": "tr_641",
+   "ar": "Maaş ne kadar olacak?",
+   "uz": "Maosh qancha boʻladi?"
+  },
+  {
+   "id": "tr_642",
+   "ar": "Size haber vereceğiz.",
+   "uz": "Sizga xabar beramiz."
+  },
+  {
+   "id": "tr_643",
+   "ar": "ekran",
+   "uz": "ekran"
+  },
+  {
+   "id": "tr_644",
+   "ar": "uygulama",
+   "uz": "ilova"
+  },
+  {
+   "id": "tr_645",
+   "ar": "şifre",
+   "uz": "parol"
+  },
+  {
+   "id": "tr_646",
+   "ar": "bağlantı",
+   "uz": "ulanish, havola"
+  },
+  {
+   "id": "tr_647",
+   "ar": "yüklemek",
+   "uz": "yuklamoq"
+  },
+  {
+   "id": "tr_648",
+   "ar": "silmek",
+   "uz": "oʻchirib tashlamoq"
+  },
+  {
+   "id": "tr_649",
+   "ar": "Telefonumun ekranı kırıldı.",
+   "uz": "Telefonimning ekrani sindi."
+  },
+  {
+   "id": "tr_650",
+   "ar": "İnternet çok yavaş.",
+   "uz": "Internet juda sekin."
+  },
+  {
+   "id": "tr_651",
+   "ar": "Şifremi unuttum.",
+   "uz": "Parolimni unutdim."
+  },
+  {
+   "id": "tr_652",
+   "ar": "Kapatıp açmayı denediniz mi?",
+   "uz": "Oʻchirib yoqib koʻrdingizmi?",
+   "izoh": "-ıp — «...ib»: kapatıp — oʻchirib."
+  },
+  {
+   "id": "tr_653",
+   "ar": "Tamiri ne kadar tutar?",
+   "uz": "Taʼmiri qancha turadi?"
+  },
+  {
+   "id": "tr_654",
+   "ar": "Yarına kadar hazır olur.",
+   "uz": "Ertagacha tayyor boʻladi."
+  },
+  {
+   "id": "tr_655",
+   "ar": "garanti",
+   "uz": "kafolat"
+  },
+  {
+   "id": "tr_656",
+   "ar": "batarya",
+   "uz": "batareya"
+  },
+  {
+   "id": "tr_657",
+   "ar": "yedeklemek",
+   "uz": "zaxira nusxa olmoq"
+  },
+  {
+   "id": "tr_658",
+   "ar": "güncellemek",
+   "uz": "yangilamoq"
+  },
+  {
+   "id": "tr_659",
+   "ar": "Fotoğraflarım silinmesin.",
+   "uz": "Suratlarim oʻchib ketmasin."
+  },
+  {
+   "id": "tr_660",
+   "ar": "Bu parça değiştirilmeli.",
+   "uz": "Bu qism almashtirilishi kerak.",
+   "izoh": "-il — majhul nisbat: değiştirilmek — almashtirilmoq."
+  },
+  {
+   "id": "tr_661",
+   "ar": "gelenek",
+   "uz": "anʼana"
+  },
+  {
+   "id": "tr_662",
+   "ar": "bayram",
+   "uz": "bayram"
+  },
+  {
+   "id": "tr_663",
+   "ar": "komşu",
+   "uz": "qoʻshni"
+  },
+  {
+   "id": "tr_664",
+   "ar": "saygı",
+   "uz": "hurmat"
+  },
+  {
+   "id": "tr_665",
+   "ar": "ikram etmek",
+   "uz": "mehmon qilmoq, tortmoq"
+  },
+  {
+   "id": "tr_666",
+   "ar": "yöresel",
+   "uz": "mahalliy, oʻsha joyga xos"
+  },
+  {
+   "id": "tr_667",
+   "ar": "İyi bayramlar!",
+   "uz": "Bayramingiz muborak!"
+  },
+  {
+   "id": "tr_668",
+   "ar": "Misafire çay ikram edilir.",
+   "uz": "Mehmonga choy tortiladi."
+  },
+  {
+   "id": "tr_669",
+   "ar": "Eve girerken ayakkabı çıkarılır.",
+   "uz": "Uyga kirishda oyoq kiyim yechiladi."
+  },
+  {
+   "id": "tr_670",
+   "ar": "Ayağınıza sağlık!",
+   "uz": "Qadamingizga hasanot!",
+   "izoh": "Mehmonga aytiladi: aynan «oyogʻingiz sogʻ boʻlsin»."
+  },
+  {
+   "id": "tr_671",
+   "ar": "Yine bekleriz.",
+   "uz": "Yana kutib qolamiz."
+  },
+  {
+   "id": "tr_679",
+   "ar": "Görüşmek üzere.",
+   "uz": "Koʻrishguncha."
+  },
+  {
+   "id": "tr_673",
+   "ar": "Damlaya damlaya göl olur.",
+   "uz": "Tomchilab koʻl boʻladi.",
+   "izoh": "Maqol: oz-ozdan koʻp boʻladi."
+  },
+  {
+   "id": "tr_680",
+   "ar": "Bugünün işini yarına bırakma.",
+   "uz": "Bugungi ishni ertaga qoldirma."
+  },
+  {
+   "id": "tr_675",
+   "ar": "Bir elin nesi var, iki elin sesi var.",
+   "uz": "Yolgʻiz otning changi chiqmas."
+  },
+  {
+   "id": "tr_676",
+   "ar": "Dost kara günde belli olur.",
+   "uz": "Doʻst ogʻir kunda bilinadi."
+  },
+  {
+   "id": "tr_677",
+   "ar": "Sakla samanı, gelir zamanı.",
+   "uz": "Saqlab qoʻygan narsang bir kun kerak boʻladi."
+  },
+  {
+   "id": "tr_678",
+   "ar": "Tatlı dil yılanı deliğinden çıkarır.",
+   "uz": "Shirin soʻz ilonni inidan chiqaradi."
   }
  ],
  "units": [
@@ -1929,6 +3899,688 @@
      "tr_288"
     ]
    ]
+  },
+  {
+   "id": "tr11",
+   "nom": "Kundalik hayot",
+   "tavsif": "Kun tartibi va odatlar",
+   "ikon": "sun",
+   "cefr": "A2",
+   "darslar": [
+    [
+     "tr_289",
+     "tr_290",
+     "tr_291",
+     "tr_292",
+     "tr_293",
+     "tr_294"
+    ],
+    [
+     "tr_295",
+     "tr_296",
+     "tr_297",
+     "tr_298",
+     "tr_299",
+     "tr_300"
+    ],
+    [
+     "tr_301",
+     "tr_302",
+     "tr_303",
+     "tr_304",
+     "tr_305",
+     "tr_306"
+    ],
+    [
+     "tr_307",
+     "tr_308",
+     "tr_309",
+     "tr_310",
+     "tr_311",
+     "tr_312"
+    ]
+   ]
+  },
+  {
+   "id": "tr12",
+   "nom": "Hozir",
+   "tavsif": "Ayni damdagi ishlar va telefon",
+   "ikon": "phone",
+   "cefr": "A2",
+   "darslar": [
+    [
+     "tr_313",
+     "tr_314",
+     "tr_315",
+     "tr_316",
+     "tr_317",
+     "tr_318"
+    ],
+    [
+     "tr_319",
+     "tr_320",
+     "tr_321",
+     "tr_322",
+     "tr_323",
+     "tr_324"
+    ],
+    [
+     "tr_325",
+     "tr_326",
+     "tr_327",
+     "tr_328",
+     "tr_329",
+     "tr_330"
+    ],
+    [
+     "tr_331",
+     "tr_332",
+     "tr_333",
+     "tr_334",
+     "tr_335",
+     "tr_336"
+    ]
+   ]
+  },
+  {
+   "id": "tr13",
+   "nom": "Oʻtgan zamon",
+   "tavsif": "Kecha nima qildingiz?",
+   "ikon": "calendar",
+   "cefr": "A2",
+   "darslar": [
+    [
+     "tr_337",
+     "tr_338",
+     "tr_339",
+     "tr_340",
+     "tr_341",
+     "tr_342"
+    ],
+    [
+     "tr_343",
+     "tr_344",
+     "tr_345",
+     "tr_346",
+     "tr_347",
+     "tr_348"
+    ],
+    [
+     "tr_349",
+     "tr_350",
+     "tr_351",
+     "tr_352",
+     "tr_353",
+     "tr_354"
+    ],
+    [
+     "tr_355",
+     "tr_356",
+     "tr_357",
+     "tr_358",
+     "tr_359",
+     "tr_360"
+    ]
+   ]
+  },
+  {
+   "id": "tr14",
+   "nom": "Rejalar",
+   "tavsif": "Kelasi zamon va taklif",
+   "ikon": "calendar-check",
+   "cefr": "A2",
+   "darslar": [
+    [
+     "tr_361",
+     "tr_362",
+     "tr_363",
+     "tr_364",
+     "tr_365",
+     "tr_366"
+    ],
+    [
+     "tr_367",
+     "tr_368",
+     "tr_369",
+     "tr_370",
+     "tr_371",
+     "tr_372"
+    ],
+    [
+     "tr_373",
+     "tr_374",
+     "tr_375",
+     "tr_376",
+     "tr_377",
+     "tr_378"
+    ],
+    [
+     "tr_379",
+     "tr_380",
+     "tr_381",
+     "tr_382",
+     "tr_383",
+     "tr_384"
+    ]
+   ]
+  },
+  {
+   "id": "tr15",
+   "nom": "Ob-havo va qiyoslash",
+   "tavsif": "Fasllar, «daha» va «en»",
+   "ikon": "cloud-sun",
+   "cefr": "A2",
+   "darslar": [
+    [
+     "tr_385",
+     "tr_386",
+     "tr_387",
+     "tr_388",
+     "tr_389",
+     "tr_390"
+    ],
+    [
+     "tr_391",
+     "tr_392",
+     "tr_393",
+     "tr_394",
+     "tr_395",
+     "tr_396"
+    ],
+    [
+     "tr_397",
+     "tr_398",
+     "tr_399",
+     "tr_400",
+     "tr_401",
+     "tr_402"
+    ],
+    [
+     "tr_403",
+     "tr_404",
+     "tr_405",
+     "tr_406",
+     "tr_407",
+     "tr_408"
+    ]
+   ]
+  },
+  {
+   "id": "tr16",
+   "nom": "Sogʻliq",
+   "tavsif": "Tana, shikoyat va dorixona",
+   "ikon": "heart-pulse",
+   "cefr": "A2+",
+   "darslar": [
+    [
+     "tr_409",
+     "tr_410",
+     "tr_411",
+     "tr_412",
+     "tr_413",
+     "tr_414"
+    ],
+    [
+     "tr_415",
+     "tr_416",
+     "tr_417",
+     "tr_418",
+     "tr_419",
+     "tr_420"
+    ],
+    [
+     "tr_421",
+     "tr_422",
+     "tr_423",
+     "tr_424",
+     "tr_425",
+     "tr_426"
+    ],
+    [
+     "tr_427",
+     "tr_428",
+     "tr_429",
+     "tr_430",
+     "tr_431",
+     "tr_432"
+    ]
+   ]
+  },
+  {
+   "id": "tr17",
+   "nom": "Restoranda",
+   "tavsif": "Buyurtma, maza va hisob",
+   "ikon": "utensils",
+   "cefr": "A2+",
+   "darslar": [
+    [
+     "tr_433",
+     "tr_434",
+     "tr_435",
+     "tr_436",
+     "tr_437",
+     "tr_438"
+    ],
+    [
+     "tr_439",
+     "tr_440",
+     "tr_441",
+     "tr_442",
+     "tr_443",
+     "tr_444"
+    ],
+    [
+     "tr_445",
+     "tr_446",
+     "tr_447",
+     "tr_448",
+     "tr_449",
+     "tr_450"
+    ],
+    [
+     "tr_451",
+     "tr_452",
+     "tr_453",
+     "tr_454",
+     "tr_455",
+     "tr_456"
+    ]
+   ]
+  },
+  {
+   "id": "tr18",
+   "nom": "Ish va oʻqish",
+   "tavsif": "«...a olaman» va «...ish kerak»",
+   "ikon": "briefcase",
+   "cefr": "A2+",
+   "darslar": [
+    [
+     "tr_457",
+     "tr_458",
+     "tr_459",
+     "tr_460",
+     "tr_461",
+     "tr_462"
+    ],
+    [
+     "tr_463",
+     "tr_464",
+     "tr_465",
+     "tr_466",
+     "tr_467",
+     "tr_468"
+    ],
+    [
+     "tr_469",
+     "tr_470",
+     "tr_471",
+     "tr_472",
+     "tr_473",
+     "tr_474"
+    ],
+    [
+     "tr_475",
+     "tr_476",
+     "tr_477",
+     "tr_478",
+     "tr_479",
+     "tr_480"
+    ]
+   ]
+  },
+  {
+   "id": "tr19",
+   "nom": "Sayohatda",
+   "tavsif": "Aeroport, mehmonxona va muammolar",
+   "ikon": "plane",
+   "cefr": "A2+",
+   "darslar": [
+    [
+     "tr_481",
+     "tr_482",
+     "tr_483",
+     "tr_484",
+     "tr_485",
+     "tr_486"
+    ],
+    [
+     "tr_487",
+     "tr_488",
+     "tr_489",
+     "tr_490",
+     "tr_491",
+     "tr_492"
+    ],
+    [
+     "tr_493",
+     "tr_494",
+     "tr_495",
+     "tr_496",
+     "tr_497",
+     "tr_498"
+    ],
+    [
+     "tr_499",
+     "tr_500",
+     "tr_501",
+     "tr_502",
+     "tr_503",
+     "tr_504"
+    ]
+   ]
+  },
+  {
+   "id": "tr20",
+   "nom": "Savdo ishlari",
+   "tavsif": "Toptan, buyurtma va yetkazib berish",
+   "ikon": "handshake",
+   "cefr": "A2+",
+   "darslar": [
+    [
+     "tr_505",
+     "tr_506",
+     "tr_507",
+     "tr_508",
+     "tr_509",
+     "tr_510"
+    ],
+    [
+     "tr_511",
+     "tr_512",
+     "tr_513",
+     "tr_514",
+     "tr_515",
+     "tr_516"
+    ],
+    [
+     "tr_517",
+     "tr_518",
+     "tr_519",
+     "tr_520",
+     "tr_521",
+     "tr_522"
+    ],
+    [
+     "tr_523",
+     "tr_524",
+     "tr_525",
+     "tr_526",
+     "tr_527",
+     "tr_528"
+    ]
+   ]
+  },
+  {
+   "id": "tr21",
+   "nom": "Tajriba va xotira",
+   "tavsif": "«Hiç ...dın mı?» va hikoya qilish",
+   "ikon": "book-open",
+   "cefr": "B1",
+   "darslar": [
+    [
+     "tr_529",
+     "tr_530",
+     "tr_531",
+     "tr_532",
+     "tr_533",
+     "tr_534"
+    ],
+    [
+     "tr_535",
+     "tr_536",
+     "tr_537",
+     "tr_538",
+     "tr_539",
+     "tr_540"
+    ],
+    [
+     "tr_541",
+     "tr_542",
+     "tr_543",
+     "tr_544",
+     "tr_545",
+     "tr_546"
+    ]
+   ]
+  },
+  {
+   "id": "tr22",
+   "nom": "Fikr bildirish",
+   "tavsif": "Menimcha, qoʻshilaman, qoʻshilmayman",
+   "ikon": "message-square",
+   "cefr": "B1",
+   "darslar": [
+    [
+     "tr_547",
+     "tr_548",
+     "tr_549",
+     "tr_550",
+     "tr_551",
+     "tr_552"
+    ],
+    [
+     "tr_553",
+     "tr_554",
+     "tr_555",
+     "tr_556",
+     "tr_557",
+     "tr_558"
+    ],
+    [
+     "tr_559",
+     "tr_560",
+     "tr_561",
+     "tr_562",
+     "tr_563",
+     "tr_564"
+    ],
+    [
+     "tr_565",
+     "tr_566",
+     "tr_567",
+     "tr_568",
+     "tr_569",
+     "tr_570"
+    ]
+   ]
+  },
+  {
+   "id": "tr23",
+   "nom": "Shart va maslahat",
+   "tavsif": "«-sa / -se» va maslahat berish",
+   "ikon": "circle-help",
+   "cefr": "B1",
+   "darslar": [
+    [
+     "tr_571",
+     "tr_572",
+     "tr_573",
+     "tr_574",
+     "tr_575",
+     "tr_576"
+    ],
+    [
+     "tr_577",
+     "tr_578",
+     "tr_579",
+     "tr_580",
+     "tr_581",
+     "tr_582"
+    ],
+    [
+     "tr_583",
+     "tr_584",
+     "tr_585",
+     "tr_586",
+     "tr_587",
+     "tr_588"
+    ]
+   ]
+  },
+  {
+   "id": "tr24",
+   "nom": "His-tuygʻular",
+   "tavsif": "Kayfiyat, uzr va qoʻllab-quvvatlash",
+   "ikon": "heart",
+   "cefr": "B1",
+   "darslar": [
+    [
+     "tr_589",
+     "tr_590",
+     "tr_591",
+     "tr_592",
+     "tr_593",
+     "tr_594"
+    ],
+    [
+     "tr_595",
+     "tr_596",
+     "tr_597",
+     "tr_598",
+     "tr_599",
+     "tr_600"
+    ],
+    [
+     "tr_601",
+     "tr_602",
+     "tr_603",
+     "tr_604",
+     "tr_605",
+     "tr_606"
+    ]
+   ]
+  },
+  {
+   "id": "tr25",
+   "nom": "Yangiliklar va ommaviy axborot",
+   "tavsif": "Oʻzganing gapini yetkazish",
+   "ikon": "newspaper",
+   "cefr": "B1",
+   "darslar": [
+    [
+     "tr_607",
+     "tr_608",
+     "tr_609",
+     "tr_610",
+     "tr_611",
+     "tr_612"
+    ],
+    [
+     "tr_613",
+     "tr_614",
+     "tr_615",
+     "tr_616",
+     "tr_617",
+     "tr_618"
+    ],
+    [
+     "tr_619",
+     "tr_620",
+     "tr_621",
+     "tr_622",
+     "tr_623",
+     "tr_624"
+    ]
+   ]
+  },
+  {
+   "id": "tr26",
+   "nom": "Ish suhbati",
+   "tavsif": "Tajriba, maqsad va hujjatlar",
+   "ikon": "briefcase",
+   "cefr": "B1",
+   "darslar": [
+    [
+     "tr_625",
+     "tr_626",
+     "tr_627",
+     "tr_628",
+     "tr_629",
+     "tr_630"
+    ],
+    [
+     "tr_631",
+     "tr_632",
+     "tr_633",
+     "tr_634",
+     "tr_635",
+     "tr_636"
+    ],
+    [
+     "tr_637",
+     "tr_638",
+     "tr_639",
+     "tr_640",
+     "tr_641",
+     "tr_642"
+    ]
+   ]
+  },
+  {
+   "id": "tr27",
+   "nom": "Texnologiya va muammo hal qilish",
+   "tavsif": "Telefon, internet va taʼmirlash",
+   "ikon": "smartphone",
+   "cefr": "B1",
+   "darslar": [
+    [
+     "tr_643",
+     "tr_644",
+     "tr_645",
+     "tr_646",
+     "tr_647",
+     "tr_648"
+    ],
+    [
+     "tr_649",
+     "tr_650",
+     "tr_651",
+     "tr_652",
+     "tr_653",
+     "tr_654"
+    ],
+    [
+     "tr_655",
+     "tr_656",
+     "tr_657",
+     "tr_658",
+     "tr_659",
+     "tr_660"
+    ]
+   ]
+  },
+  {
+   "id": "tr28",
+   "nom": "Madaniyat va odatlar",
+   "tavsif": "Mehmondoʻstlik, maqollar va iboralar",
+   "ikon": "users",
+   "cefr": "B1",
+   "darslar": [
+    [
+     "tr_661",
+     "tr_662",
+     "tr_663",
+     "tr_664",
+     "tr_665",
+     "tr_666"
+    ],
+    [
+     "tr_667",
+     "tr_668",
+     "tr_669",
+     "tr_670",
+     "tr_671",
+     "tr_679"
+    ],
+    [
+     "tr_673",
+     "tr_680",
+     "tr_675",
+     "tr_676",
+     "tr_677",
+     "tr_678"
+    ]
+   ]
   }
  ],
  "qollanma": {
@@ -2306,6 +4958,486 @@
      ]
     }
    ]
+  },
+  "tr11": {
+   "sarlavha": "Odat zamoni: -ar / -ır",
+   "qoidalar": [
+    {
+     "nom": "-ar va -ıyor",
+     "izoh": "Giderim — odatda boraman, gidiyorum — hozir ketyapman.",
+     "misollar": [
+      {
+       "ar": "İşe otobüsle giderim.",
+       "uz": "Ishga avtobusda boraman.",
+       "id": "tr_297"
+      },
+      {
+       "ar": "Geç yatarım.",
+       "uz": "Kech yotaman.",
+       "id": "tr_299"
+      }
+     ]
+    },
+    {
+     "nom": "Inkor: -mam / -mem",
+     "izoh": "İçerim — ichaman, içmem — ichmayman.",
+     "misollar": [
+      {
+       "ar": "Kahve içmem.",
+       "uz": "Qahva ichmayman.",
+       "id": "tr_307"
+      },
+      {
+       "ar": "Hiç geç kalmam.",
+       "uz": "Hech qachon kechikmayman.",
+       "id": "tr_308"
+      }
+     ]
+    }
+   ]
+  },
+  "tr12": {
+   "sarlavha": "Hozirgi zamon: -yor",
+   "qoidalar": [
+    {
+     "nom": "Shaxslar",
+     "izoh": "geliyorum, geliyorsun, geliyor, geliyoruz, geliyorsunuz, geliyorlar.",
+     "misollar": [
+      {
+       "ar": "Çalışıyorum.",
+       "uz": "Ishlayapman.",
+       "id": "tr_314"
+      },
+      {
+       "ar": "Seni bekliyoruz.",
+       "uz": "Seni kutyapmiz.",
+       "id": "tr_318"
+      }
+     ]
+    },
+    {
+     "nom": "Inkor: -mıyor",
+     "izoh": "Anlıyorum — tushunyapman, anlamıyorum — tushunmayapman.",
+     "misollar": [
+      {
+       "ar": "Seni anlamıyorum.",
+       "uz": "Seni tushunmayapman.",
+       "id": "tr_336"
+      },
+      {
+       "ar": "Sesin gelmiyor.",
+       "uz": "Ovozing eshitilmayapti.",
+       "id": "tr_330"
+      }
+     ]
+    }
+   ]
+  },
+  "tr13": {
+   "sarlavha": "Oʻtgan zamon: -dı",
+   "qoidalar": [
+    {
+     "nom": "-dı va -tı",
+     "izoh": "Jarangsiz undoshdan keyin -tı: gittim, yaptım. Qolganlarida -dı: geldim.",
+     "misollar": [
+      {
+       "ar": "geldim",
+       "uz": "keldim",
+       "id": "tr_337"
+      },
+      {
+       "ar": "gittim",
+       "uz": "bordim, ketdim",
+       "id": "tr_338"
+      },
+      {
+       "ar": "yaptım",
+       "uz": "qildim",
+       "id": "tr_341"
+      }
+     ]
+    },
+    {
+     "nom": "Savol",
+     "izoh": "mı oxirida alohida yoziladi: Beğendin mi?",
+     "misollar": [
+      {
+       "ar": "Beğendin mi?",
+       "uz": "Yoqdimi?",
+       "id": "tr_353"
+      },
+      {
+       "ar": "Neden gelmedin?",
+       "uz": "Nega kelmading?",
+       "id": "tr_358"
+      }
+     ]
+    }
+   ]
+  },
+  "tr14": {
+   "sarlavha": "Kelasi zamon: -acak",
+   "qoidalar": [
+    {
+     "nom": "-acak / -ecek",
+     "izoh": "gideceğim, gideceksin, gidecek, gideceğiz, gideceksiniz, gidecekler.",
+     "misollar": [
+      {
+       "ar": "gideceğim",
+       "uz": "boraman (kelasida)",
+       "id": "tr_361"
+      },
+      {
+       "ar": "Yarın çalışacağım.",
+       "uz": "Ertaga ishlayman.",
+       "id": "tr_364"
+      }
+     ]
+    },
+    {
+     "nom": "Taklif: -alım",
+     "izoh": "Gidelim — ketaylik, buluşalım — uchrashaylik.",
+     "misollar": [
+      {
+       "ar": "Hadi gidelim!",
+       "uz": "Qani, ketdik!",
+       "id": "tr_374"
+      },
+      {
+       "ar": "Saat altıda buluşalım.",
+       "uz": "Soat oltida uchrashaylik.",
+       "id": "tr_375"
+      }
+     ]
+    }
+   ]
+  },
+  "tr15": {
+   "sarlavha": "Qiyoslash",
+   "qoidalar": [
+    {
+     "nom": "Daha va en",
+     "izoh": "Sifat oʻzgarmaydi: büyük, daha büyük, en büyük.",
+     "misollar": [
+      {
+       "ar": "daha büyük",
+       "uz": "kattaroq",
+       "id": "tr_399"
+      },
+      {
+       "ar": "en güzel",
+       "uz": "eng chiroyli",
+       "id": "tr_400"
+      },
+      {
+       "ar": "Tren otobüsten daha hızlı.",
+       "uz": "Poyezd avtobusdan tezroq.",
+       "id": "tr_401"
+      }
+     ]
+    }
+   ]
+  },
+  "tr16": {
+   "sarlavha": "Kerak: -malı, lazım",
+   "qoidalar": [
+    {
+     "nom": "Ikki usul",
+     "izoh": "Gitmelisin yoki gitmen lazım — ikkalasi ham «borishing kerak».",
+     "misollar": [
+      {
+       "ar": "Doktora gitmelisin.",
+       "uz": "Shifokorga borishing kerak.",
+       "id": "tr_425"
+      },
+      {
+       "ar": "Dinlenmeniz lazım.",
+       "uz": "Dam olishingiz kerak.",
+       "id": "tr_430"
+      }
+     ]
+    }
+   ]
+  },
+  "tr17": {
+   "sarlavha": "Muloyim buyurtma va -mış",
+   "qoidalar": [
+    {
+     "nom": "-ayım",
+     "izoh": "Alayım — olay: buyurtma berishda eng tabiiy shakl.",
+     "misollar": [
+      {
+       "ar": "Ben mercimek çorbası alayım.",
+       "uz": "Men yasmiq shoʻrvasi olay.",
+       "id": "tr_442"
+      }
+     ]
+    },
+    {
+     "nom": "-mış",
+     "izoh": "Soğumuş — sovib qolibdi: endi bilib qoldim.",
+     "misollar": [
+      {
+       "ar": "Çorba soğumuş.",
+       "uz": "Shoʻrva sovib qolibdi.",
+       "id": "tr_451"
+      }
+     ]
+    }
+   ]
+  },
+  "tr18": {
+   "sarlavha": "Qila olish: -abil",
+   "qoidalar": [
+    {
+     "nom": "-abilir / -amaz",
+     "izoh": "Yapabilirim — qila olaman, yapamam — qila olmayman.",
+     "misollar": [
+      {
+       "ar": "yapabilirim",
+       "uz": "qila olaman",
+       "id": "tr_469"
+      },
+      {
+       "ar": "yapamam",
+       "uz": "qila olmayman",
+       "id": "tr_470"
+      },
+      {
+       "ar": "Araba kullanabilir misin?",
+       "uz": "Mashina hayday olasanmi?",
+       "id": "tr_472"
+      }
+     ]
+    }
+   ]
+  },
+  "tr19": {
+   "sarlavha": "Muloyim soʻrash",
+   "qoidalar": [
+    {
+     "nom": "-r mısınız?",
+     "izoh": "Yardım eder misiniz? — yordam bera olasizmi?",
+     "misollar": [
+      {
+       "ar": "Bana yardım eder misiniz?",
+       "uz": "Menga yordam bera olasizmi?",
+       "id": "tr_499"
+      },
+      {
+       "ar": "Yavaş konuşur musunuz?",
+       "uz": "Sekinroq gapira olasizmi?",
+       "id": "tr_504"
+      }
+     ]
+    }
+   ]
+  },
+  "tr20": {
+   "sarlavha": "Savdo tili",
+   "qoidalar": [
+    {
+     "nom": "Eng kerakli savollar",
+     "izoh": "Narx, eng kam miqdor, muddat va yetkazib berishni albatta soʻrang.",
+     "misollar": [
+      {
+       "ar": "Toptan fiyatı ne kadar?",
+       "uz": "Ulgurji narxi qancha?",
+       "id": "tr_511"
+      },
+      {
+       "ar": "En az kaç adet?",
+       "uz": "Eng kamida necha dona?",
+       "id": "tr_512"
+      },
+      {
+       "ar": "Ne zaman hazır olur?",
+       "uz": "Qachon tayyor boʻladi?",
+       "id": "tr_517"
+      }
+     ]
+    }
+   ]
+  },
+  "tr21": {
+   "sarlavha": "Hikoya qilish",
+   "qoidalar": [
+    {
+     "nom": "-ken, -ince",
+     "izoh": "Yürürken — yurayotganda, gelince — kelganda.",
+     "misollar": [
+      {
+       "ar": "Ben gelince onlar gitmişti.",
+       "uz": "Men kelganimda ular ketib boʻlgan edi.",
+       "id": "tr_541"
+      },
+      {
+       "ar": "Yolda yürürken onu gördüm.",
+       "uz": "Yoʻlda ketayotib uni koʻrdim.",
+       "id": "tr_542"
+      }
+     ]
+    },
+    {
+     "nom": "-mıştı",
+     "izoh": "Undan ham oldin boʻlgan ish: gitmişti — ketib boʻlgan edi.",
+     "misollar": [
+      {
+       "ar": "Ben gelince onlar gitmişti.",
+       "uz": "Men kelganimda ular ketib boʻlgan edi.",
+       "id": "tr_541"
+      }
+     ]
+    }
+   ]
+  },
+  "tr22": {
+   "sarlavha": "Fikr va sabab",
+   "qoidalar": [
+    {
+     "nom": "bence, bana göre",
+     "izoh": "Ikkalasi ham «menimcha». Bence kundalik nutqda koʻproq.",
+     "misollar": [
+      {
+       "ar": "Bence bu iyi bir fikir.",
+       "uz": "Menimcha, bu yaxshi fikr.",
+       "id": "tr_553"
+      },
+      {
+       "ar": "Bana göre çok pahalı.",
+       "uz": "Menga qolsa, juda qimmat.",
+       "id": "tr_555"
+      }
+     ]
+    },
+    {
+     "nom": "-dığı için",
+     "izoh": "Yağdığı için — yoqqani uchun.",
+     "misollar": [
+      {
+       "ar": "Yağmur yağdığı için gelemedik.",
+       "uz": "Yomgʻir yoqqani uchun kela olmadik.",
+       "id": "tr_566"
+      }
+     ]
+    }
+   ]
+  },
+  "tr23": {
+   "sarlavha": "Shart: -sa / -se",
+   "qoidalar": [
+    {
+     "nom": "Real va xayoliy",
+     "izoh": "Gelirsem — kelsam (boʻlishi mumkin), gelsem — kelganimda edi (xayol).",
+     "misollar": [
+      {
+       "ar": "Vaktim olursa gelirim.",
+       "uz": "Vaqtim boʻlsa, kelaman.",
+       "id": "tr_572"
+      },
+      {
+       "ar": "Param olsa bir ev alırdım.",
+       "uz": "Pulim boʻlsa, uy olardim.",
+       "id": "tr_575"
+      }
+     ]
+    }
+   ]
+  },
+  "tr24": {
+   "sarlavha": "His-tuygʻu bildirish",
+   "qoidalar": [
+    {
+     "nom": "Uzr soʻrash darajalari",
+     "izoh": "Pardon — yengil, kusura bakma — doʻstona, özür dilerim — jiddiy.",
+     "misollar": [
+      {
+       "ar": "Kusura bakma, bilmiyordum.",
+       "uz": "Aybga buyurma, bilmagan edim.",
+       "id": "tr_601"
+      }
+     ]
+    }
+   ]
+  },
+  "tr25": {
+   "sarlavha": "Oʻzganing gapi",
+   "qoidalar": [
+    {
+     "nom": "-dığını / -acağını",
+     "izoh": "Geldiğini söyledi — kelganini aytdi, geleceğini söyledi — kelishini aytdi.",
+     "misollar": [
+      {
+       "ar": "Yarın geleceğini söyledi.",
+       "uz": "Ertaga kelishini aytdi.",
+       "id": "tr_614"
+      },
+      {
+       "ar": "Nerede oturduğunu bilmiyorum.",
+       "uz": "Qayerda yashashini bilmayman.",
+       "id": "tr_616"
+      }
+     ]
+    }
+   ]
+  },
+  "tr26": {
+   "sarlavha": "Muddat: -dır",
+   "qoidalar": [
+    {
+     "nom": "...dan beri",
+     "izoh": "Beş yıldır çalışıyorum — besh yildan beri ishlayman (hali ham).",
+     "misollar": [
+      {
+       "ar": "Beş yıldır ticaret yapıyorum.",
+       "uz": "Besh yildan beri savdo qilaman.",
+       "id": "tr_632"
+      }
+     ]
+    }
+   ]
+  },
+  "tr27": {
+   "sarlavha": "Majhul nisbat",
+   "qoidalar": [
+    {
+     "nom": "-ıl / -ın",
+     "izoh": "Yapmak — qilmoq, yapılmak — qilinmoq. Qoida va eʼlonlarda koʻp uchraydi.",
+     "misollar": [
+      {
+       "ar": "Bu parça değiştirilmeli.",
+       "uz": "Bu qism almashtirilishi kerak.",
+       "id": "tr_660"
+      }
+     ]
+    }
+   ]
+  },
+  "tr28": {
+   "sarlavha": "Turkiyada odob",
+   "qoidalar": [
+    {
+     "nom": "Vaziyatga mos ibora",
+     "izoh": "Ishlayotganga «Kolay gelsin», pazandaga «Elinize sağlık», mehmonga «Ayağınıza sağlık».",
+     "misollar": [
+      {
+       "ar": "Ayağınıza sağlık!",
+       "uz": "Qadamingizga hasanot!",
+       "id": "tr_670"
+      },
+      {
+       "ar": "Kolay gelsin!",
+       "uz": "Hormang!",
+       "id": "tr_257"
+      },
+      {
+       "ar": "Elinize sağlık!",
+       "uz": "Qoʻlingiz dard koʻrmasin!",
+       "id": "tr_134"
+      }
+     ]
+    }
+   ]
   }
  },
  "tarjima": {
@@ -2628,6 +5760,452 @@
    "chipta": "билет",
    "Ikkita chipta, iltimos.": "Два билета, пожалуйста.",
    "Adashib qoldim.": "Я заблудился.",
+   "Kundalik hayot": "Повседневная жизнь",
+   "Kun tartibi va odatlar": "Распорядок дня и привычки",
+   "uygʻonmoq": "просыпаться",
+   "Turkcha feʼl -mak yoki -mek bilan tugaydi: oʻzbekcha «-moq».": "Инфинитив кончается на -mak или -mek.",
+   "turmoq": "вставать",
+   "kiyinmoq": "одеваться",
+   "yuvinmoq": "мыться",
+   "ishlamoq": "работать",
+   "uxlamoq": "спать",
+   "Ertalab yettida turaman.": "Я встаю в семь утра.",
+   "-ar/-ır/-r — odat zamoni: har kuni boʻladigan ish.": "-ar/-ır/-r — для привычных действий.",
+   "Nonushta qilaman.": "Я завтракаю.",
+   "Ishga avtobusda boraman.": "Я езжу на работу на автобусе.",
+   "Kechqurun uyga qaytaman.": "Вечером я возвращаюсь домой.",
+   "Kech yotaman.": "Я поздно ложусь.",
+   "Ertalablari choy ichaman.": "По утрам я пью чай.",
+   "har doim": "всегда",
+   "odatda": "обычно",
+   "baʼzan": "иногда",
+   "tez-tez": "часто",
+   "hech, umuman": "совсем, никогда",
+   "kamdan-kam": "редко",
+   "Qahva ichmayman.": "Я не пью кофе.",
+   "Hech qachon kechikmayman.": "Я никогда не опаздываю.",
+   "Sport bilan shugʻullanasanmi?": "Ты занимаешься спортом?",
+   "Boʻsh vaqtingda nima qilasan?": "Что ты делаешь в свободное время?",
+   "Kitob oʻqiyman.": "Я читаю книги.",
+   "Musiqa tinglayman.": "Я слушаю музыку.",
+   "Hozir": "Сейчас",
+   "Ayni damdagi ishlar va telefon": "Действия сейчас и телефон",
+   "Nima qilyapsan?": "Что ты делаешь?",
+   "Ishlayapman.": "Я работаю. (сейчас)",
+   "Ovqat yeyapman.": "Я ем.",
+   "Televizor koʻryapman.": "Я смотрю телевизор.",
+   "Bolalar uxlayapti.": "Дети спят.",
+   "Seni kutyapmiz.": "Мы тебя ждём.",
+   "qidirmoq; qoʻngʻiroq qilmoq": "искать; звонить",
+   "gaplashmoq, gapirmoq": "разговаривать, говорить",
+   "kutmoq": "ждать",
+   "Alo, kimsiz?": "Алло, кто это?",
+   "Ali aka oʻsha yerdami?": "Али-бей на месте?",
+   "Keyinroq qoʻngʻiroq qilaman.": "Я позвоню позже.",
+   "Raqam notoʻgʻri.": "Вы ошиблись номером.",
+   "Liniya band.": "Линия занята.",
+   "Bir daqiqa, iltimos.": "Минутку, пожалуйста.",
+   "Quvvatim tugayapti.": "У меня садится телефон.",
+   "Xabar yozaman.": "Я напишу сообщение.",
+   "Ovozing eshitilmayapti.": "Тебя не слышно.",
+   "Kalitimni qidiryapman.": "Я ищу свой ключ.",
+   "Turk tilini oʻrganyapman.": "Я учу турецкий.",
+   "Hozir bandman.": "Сейчас я занят.",
+   "Qayerga ketyapsan?": "Куда ты идёшь?",
+   "Yomgʻir yogʻyapti.": "Идёт дождь.",
+   "Seni tushunmayapman.": "Я тебя не понимаю.",
+   "Oʻtgan zamon": "Прошедшее время",
+   "Kecha nima qildingiz?": "Что вы делали вчера?",
+   "keldim": "я пришёл",
+   "-dı/-di/-du/-dü oʻzbekcha «-di» bilan bir xil.": "-dı/-di/-du/-dü — прошедшее время.",
+   "bordim, ketdim": "я ушёл, я поехал",
+   "koʻrdim": "я увидел",
+   "oldim": "я взял, я купил",
+   "qildim": "я сделал",
+   "aytdim": "я сказал",
+   "Kecha nima qilding?": "Что ты делал вчера?",
+   "Uyda qoldim.": "Я остался дома.",
+   "Kino koʻrdim.": "Я посмотрел фильм.",
+   "Doʻstim bilan uchrashdim.": "Я встретился с другом.",
+   "Juda charchadim.": "Я очень устал.",
+   "Erta yotdim.": "Я рано лёг.",
+   "oʻtgan hafta": "на прошлой неделе",
+   "oʻtgan yil": "в прошлом году",
+   "ikki kun oldin": "два дня назад",
+   "Oʻtgan hafta Istanbulga bordik.": "На прошлой неделе мы ездили в Стамбул.",
+   "Yoqdimi?": "Тебе понравилось?",
+   "Juda yoqdi.": "Мне очень понравилось.",
+   "Kelmadi.": "Он не пришёл.",
+   "Tushunmadim.": "Я не понял.",
+   "Unutdim.": "Я забыл.",
+   "Nega kelmading?": "Почему ты не пришёл?",
+   "Kasal edim.": "Я болел.",
+   "Sifat yoki ot + -dı: hasta-y-dım — kasal edim.": "Прилагательное + -dı: hasta-y-dım — я был болен.",
+   "Havo yaxshi edi.": "Погода была хорошая.",
+   "Rejalar": "Планы",
+   "Kelasi zamon va taklif": "Будущее время и приглашение",
+   "boraman (kelasida)": "я пойду, я поеду",
+   "-acak/-ecek — kelasi zamon. k + unli = ğ: gidecek → gideceğim.": "-acak/-ecek — будущее время. k перед гласной превращается в ğ.",
+   "kelaman (kelasida)": "я приду",
+   "Ertaga nima qilasan?": "Что ты будешь делать завтра?",
+   "Ertaga ishlayman.": "Завтра я буду работать.",
+   "Taʼtilda dengizga boramiz.": "В отпуске мы поедем на море.",
+   "Kelmaydi. (kelasida)": "Он не придёт.",
+   "kelasi hafta": "на следующей неделе",
+   "tez orada": "скоро",
+   "balki, ehtimol": "может быть",
+   "albatta, aniq": "обязательно, точно",
+   "tayyorlamoq": "готовить, подготовить",
+   "qaror qilmoq": "решать",
+   "Men bilan borasanmi?": "Пойдёшь со мной?",
+   "Qani, ketdik!": "Пойдём!",
+   "Soat oltida uchrashaylik.": "Встретимся в шесть.",
+   "Juda xohlayman.": "С удовольствием.",
+   "Afsuski, bora olmayman.": "К сожалению, не смогу.",
+   "Boshqa payt.": "В другой раз.",
+   "tugʻilgan kun": "день рождения",
+   "toʻy": "свадьба",
+   "mehmon": "гость",
+   "sovgʻa": "подарок",
+   "Tugʻilgan kuning muborak!": "С днём рождения!",
+   "Tabriklayman!": "Поздравляю!",
+   "Ob-havo va qiyoslash": "Погода и сравнение",
+   "Fasllar, «daha» va «en»": "Времена года, «daha» и «en»",
+   "havo, ob-havo": "погода, воздух",
+   "issiq": "жаркий, горячий",
+   "sovuq": "холодный",
+   "quyosh": "солнце",
+   "yomgʻir": "дождь",
+   "qor": "снег",
+   "bahor": "весна",
+   "yoz": "лето",
+   "kuz": "осень",
+   "qish": "зима",
+   "Havo qanday?": "Какая погода?",
+   "Bugun havo juda sovuq.": "Сегодня очень холодно.",
+   "yana, koʻproq (qiyoslashda)": "более",
+   "eng": "самый",
+   "kattaroq": "больше",
+   "eng chiroyli": "самый красивый",
+   "Poyezd avtobusdan tezroq.": "Поезд быстрее автобуса.",
+   "-dan/-den daha — oʻzbekcha «-dan ...-roq».": "-dan/-den daha — «чем».",
+   "Bu arzonroq.": "Это дешевле.",
+   "togʻ": "гора",
+   "dengiz": "море",
+   "daryo": "река",
+   "koʻl": "озеро",
+   "Turkiyaning eng katta shahri Istanbul.": "Самый большой город Турции — Стамбул.",
+   "Qaysi biri yaxshiroq?": "Что лучше?",
+   "Sogʻliq": "Здоровье",
+   "Tana, shikoyat va dorixona": "Тело, жалобы и аптека",
+   "bosh": "голова",
+   "koʻz": "глаз",
+   "tish": "зуб",
+   "qorin": "живот",
+   "qoʻl": "рука",
+   "oyoq": "нога, ступня",
+   "kasal, bemor": "больной",
+   "ogʻriq": "боль",
+   "isitma; olov": "температура; огонь",
+   "dori": "лекарство",
+   "gripp": "грипп",
+   "yoʻtal": "кашель",
+   "Nimangiz ogʻriyapti?": "Что у вас болит?",
+   "Boshim ogʻriyapti.": "У меня болит голова.",
+   "Isitmam bor.": "У меня температура.",
+   "Oʻzimni yaxshi his qilmayapman.": "Я плохо себя чувствую.",
+   "Shifokorga borishing kerak.": "Тебе надо к врачу.",
+   "-malı/-meli — «kerak»: gitmelisin — borishing kerak.": "-malı/-meli — «нужно»: gitmelisin.",
+   "Tuzalib keting!": "Выздоравливайте!",
+   "Bu dorini kuniga ikki marta iching.": "Принимайте это лекарство два раза в день.",
+   "Ovqatdan keyin.": "После еды.",
+   "Koʻp suv iching.": "Пейте много воды.",
+   "Dam olishingiz kerak.": "Вам нужно отдохнуть.",
+   "sogʻlom": "здоровый",
+   "Tez yordam chaqiring!": "Вызовите скорую!",
+   "Restoranda": "В ресторане",
+   "Buyurtma, maza va hisob": "Заказ, вкус и счёт",
+   "oshxona (ovqatlanish joyi)": "столовая, ресторан",
+   "ofitsiant": "официант",
+   "buyurtma": "заказ",
+   "stakan": "стакан",
+   "likop": "тарелка",
+   "qoshiq": "ложка",
+   "Boʻsh stol bormi?": "Есть свободный столик?",
+   "Menyuni olsam boʻladimi?": "Можно меню?",
+   "Nimani tavsiya qilasiz?": "Что вы посоветуете?",
+   "Men yasmiq shoʻrvasi olay.": "Я возьму чечевичный суп.",
+   "Menga ham xuddi shundan.": "Мне то же самое.",
+   "Ichimlikka nima olasiz?": "Что будете пить?",
+   "shirin; shirinlik": "сладкий; десерт",
+   "achchiq": "острый, горький",
+   "shoʻr": "солёный",
+   "yangi, barra": "свежий",
+   "Goʻshtsiz biror narsa bormi?": "Есть что-нибудь без мяса?",
+   "Achchiqsiz boʻlsin, iltimos.": "Неостро, пожалуйста.",
+   "Shoʻrva sovib qolibdi.": "Суп остыл.",
+   "-mış — oʻzi koʻrmagan yoki endi payqagan ish: oʻzbekcha «-ibdi».": "-mış — то, что заметил или узнал: «оказывается».",
+   "Men buni soʻramagan edim.": "Я этого не заказывал.",
+   "Hisobni olsak boʻladimi?": "Можно нам счёт?",
+   "Hisobda xato bor.": "В счёте ошибка.",
+   "Qaytimi kerak emas.": "Сдачи не надо.",
+   "Hammasi juda yaxshi edi.": "Всё было очень хорошо.",
+   "Ish va oʻqish": "Работа и учёба",
+   "«...a olaman» va «...ish kerak»": "«Могу» и «нужно»",
+   "ish": "работа",
+   "ish joyi": "место работы",
+   "xoʻjayin, boshliq": "начальник, хозяин",
+   "mijoz": "клиент",
+   "yigʻilish": "совещание",
+   "maosh": "зарплата",
+   "Nima ish qilasiz?": "Кем вы работаете?",
+   "Oʻz doʻkonim bor.": "У меня свой магазин.",
+   "Zavodda ishlayman.": "Я работаю на фабрике.",
+   "Telefon tuzataman.": "Я ремонтирую телефоны.",
+   "Ish qidiryapman.": "Я ищу работу.",
+   "Bugun dam olish kunim.": "У меня сегодня выходной.",
+   "qila olaman": "я могу сделать",
+   "-abil/-ebil — «...a olmoq».": "-abil/-ebil — «мочь».",
+   "qila olmayman": "я не могу сделать",
+   "Turkcha gapira olaman.": "Я могу говорить по-турецки.",
+   "Mashina hayday olasanmi?": "Ты умеешь водить?",
+   "Ketishim kerak.": "Мне надо идти.",
+   "Buni tugatishim kerak.": "Я должен это закончить.",
+   "dars": "урок",
+   "imtihon": "экзамен",
+   "savol": "вопрос",
+   "javob": "ответ",
+   "Bu nima degani?": "Что это значит?",
+   "Takrorlay olasizmi?": "Можете повторить?",
+   "Sayohatda": "В путешествии",
+   "Aeroport, mehmonxona va muammolar": "Аэропорт, гостиница и проблемы",
+   "pasport": "паспорт",
+   "chamadon": "чемодан",
+   "parvoz": "рейс",
+   "joʻnash": "отправление",
+   "yetib kelish": "прибытие",
+   "borish-kelish": "туда и обратно",
+   "Samolyot soat nechada uchadi?": "Во сколько вылетает самолёт?",
+   "Samolyotim kechikdi.": "Мой рейс задержался.",
+   "Chamadonim yoʻqoldi.": "Мой чемодан потерялся.",
+   "Deraza yoni boʻlsin.": "Место у окна, пожалуйста.",
+   "Chiqish darvozasi qaysi?": "Какой номер выхода?",
+   "Oq yoʻl!": "Счастливого пути!",
+   "Menda bron bor.": "У меня есть бронь.",
+   "Ikki kishilik xona kerak.": "Мне нужен двухместный номер.",
+   "Uch kecha qolaman.": "Я останусь на три ночи.",
+   "Nonushta kiradimi?": "Завтрак включён?",
+   "Internet paroli nima?": "Какой пароль от интернета?",
+   "Xonani koʻrsam boʻladimi?": "Можно посмотреть номер?",
+   "Menga yordam bera olasizmi?": "Вы можете мне помочь?",
+   "Pasportimni yoʻqotdim.": "Я потерял паспорт.",
+   "Konditsioner ishlamayapti.": "Кондиционер не работает.",
+   "Politsiyaga qoʻngʻiroq qiling!": "Вызовите полицию!",
+   "Turk tilim yaxshi emas.": "Я плохо говорю по-турецки.",
+   "Sekinroq gapira olasizmi?": "Можете говорить медленнее?",
+   "Savdo ishlari": "Торговля",
+   "Toptan, buyurtma va yetkazib berish": "Опт, заказ и доставка",
+   "ulgurji": "оптом",
+   "chakana": "в розницу",
+   "tovar, mol": "товар",
+   "dona": "штука",
+   "yuk, joʻnatma": "груз, посылка",
+   "sifat (tovar)": "качество",
+   "Ulgurji narxi qancha?": "Какая оптовая цена?",
+   "Eng kamida necha dona?": "Какой минимальный заказ?",
+   "Yuz dona kerak.": "Мне нужно сто штук.",
+   "Qaysi ranglari bor?": "Какие есть цвета?",
+   "Namuna yubora olasizmi?": "Можете прислать образец?",
+   "Sifati qanday?": "Какое качество?",
+   "Qachon tayyor boʻladi?": "Когда будет готово?",
+   "Yetkazib berish qancha vaqt oladi?": "Сколько идёт доставка?",
+   "Oʻzbekistonga joʻnatasizmi?": "Вы отправляете в Узбекистан?",
+   "Pulni qanday yuboray?": "Как отправить деньги?",
+   "Yarmi hozir, yarmi keyin.": "Половина сейчас, половина потом.",
+   "Hisob-faktura yozib berasizmi?": "Можете выписать счёт?",
+   "Bu tovar buzuq chiqdi.": "Этот товар оказался бракованным.",
+   "Almashtirsak boʻladimi?": "Можно обменять?",
+   "Oxirgi narxi qancha?": "Какая последняя цена?",
+   "Kelishdik!": "Договорились!",
+   "Baraka toping.": "Спасибо за покупку.",
+   "Sotuvchi pulni olganda aytadi.": "Говорит продавец, получив деньги.",
+   "Ishlaringizga omad!": "Удачной торговли!",
+   "Tajriba va xotira": "Опыт и воспоминания",
+   "«Hiç ...dın mı?» va hikoya qilish": "«Ты когда-нибудь ...?» и рассказ",
+   "Hech Turkiyaga borganmisan?": "Ты когда-нибудь был в Турции?",
+   "Ikki marta borganman.": "Я был там два раза.",
+   "Umrimda dengiz koʻrmaganman.": "Я никогда в жизни не видел моря.",
+   "Bolaligimda qishloqda yashardim.": "В детстве я жил в деревне.",
+   "-ken — «...ganda, paytida»; -yordu — «...ardi».": "-ken — «когда», -yordu — длительное прошедшее.",
+   "Ilgari har yoz bobomnikiga borardik.": "Раньше каждое лето мы ездили к дедушке.",
+   "Oʻsha kunni hech unutmayman.": "Я никогда не забуду тот день.",
+   "avval": "сначала",
+   "keyin": "потом",
+   "oʻsha payt": "в это время",
+   "birdan": "вдруг",
+   "oxirida, nihoyat": "в конце концов",
+   "eslamoq": "помнить, вспоминать",
+   "Men kelganimda ular ketib boʻlgan edi.": "Когда я пришёл, они уже ушли.",
+   "-ince — «...ganda, ...gach».": "-ince — «когда, как только».",
+   "Yoʻlda ketayotib uni koʻrdim.": "Я увидел его, когда шёл по дороге.",
+   "Eshikni ochdim va hayron qoldim.": "Я открыл дверь и удивился.",
+   "Aslida hammasi meni kutayotgan ekan.": "Оказывается, все ждали меня.",
+   "Juda kuldik.": "Мы очень смеялись.",
+   "Qani edi, sen ham oʻsha yerda boʻlsang.": "Жаль, что тебя там не было.",
+   "Fikr bildirish": "Выражение мнения",
+   "Menimcha, qoʻshilaman, qoʻshilmayman": "По-моему, согласен, не согласен",
+   "menimcha": "по-моему",
+   "seningcha": "по-твоему",
+   "haqsan": "ты прав",
+   "qoʻshilaman": "я согласен",
+   "qoʻshilmayman": "я не согласен",
+   "ishonchim komil emas": "я не уверен",
+   "Menimcha, bu yaxshi fikr.": "По-моему, это хорошая идея.",
+   "Senga qoʻshilaman, lekin bitta muammo bor.": "Я согласен с тобой, но есть одна проблема.",
+   "Menga qolsa, juda qimmat.": "Как по мне, слишком дорого.",
+   "Nima deb oʻylaysan?": "Что ты думаешь?",
+   "Haq boʻlishing mumkin.": "Возможно, ты прав.",
+   "Bu haqda umuman oʻylamagan ekanman.": "Я об этом даже не думал.",
+   "chunki": "потому что",
+   "shuning uchun": "поэтому",
+   "lekin": "но",
+   "shunga qaramay": "всё-таки",
+   "masalan": "например",
+   "buning ustiga": "к тому же",
+   "Qimmat, lekin sifatli.": "Дорого, но качественно.",
+   "Yomgʻir yoqqani uchun kela olmadik.": "Мы не смогли прийти, потому что шёл дождь.",
+   "-dığı için — «...gani uchun».": "-dığı için — «из-за того, что».",
+   "Kechikdim, shuning uchun uzr soʻrayman.": "Я опоздал, поэтому прошу прощения.",
+   "Qiyin boʻlsa ham voz kechmayman.": "Хоть и трудно, я не сдамся.",
+   "Bu borada boshqacha fikrdaman.": "Я думаю об этом иначе.",
+   "Mavzuni oʻzgartirmaylik.": "Давайте не менять тему.",
+   "Shart va maslahat": "Условие и совет",
+   "«-sa / -se» va maslahat berish": "«-sa / -se» и советы",
+   "agar": "если",
+   "Vaqtim boʻlsa, kelaman.": "Если будет время, приду.",
+   "-sa/-se oʻzbekchadagi bilan bir xil.": "-sa/-se — «если».",
+   "Yomgʻir yogʻsa, uyda qolamiz.": "Если пойдёт дождь, останемся дома.",
+   "Yordam kerak boʻlsa, qoʻngʻiroq qil.": "Если понадобится помощь, звони.",
+   "Pulim boʻlsa, uy olardim.": "Были бы деньги, я бы купил дом.",
+   "Oʻrningda boʻlsam, rozi boʻlardim.": "На твоём месте я бы согласился.",
+   "tavsiya": "совет",
+   "sinab koʻrmoq": "пробовать",
+   "eʼtibor bermoq": "обращать внимание",
+   "voz kechmoq": "отказываться",
+   "uddalamoq": "справиться, добиться",
+   "shoshilmoq": "торопиться",
+   "Mutaxassis bilan maslahatlashsang yaxshi boʻladi.": "Лучше посоветоваться со специалистом.",
+   "Shoshilma, yaxshilab oʻyla.": "Не торопись, подумай хорошенько.",
+   "Buni qilmasliging kerak.": "Тебе не стоит этого делать.",
+   "Sinab koʻrmasdan bila olmaysan.": "Не попробуешь — не узнаешь.",
+   "Oʻzingni ehtiyot qil.": "Береги себя.",
+   "Xavotir olma, hammasi yaxshi boʻladi.": "Не волнуйся, всё наладится.",
+   "His-tuygʻular": "Чувства",
+   "Kayfiyat, uzr va qoʻllab-quvvatlash": "Настроение, извинение и поддержка",
+   "baxtli": "счастливый",
+   "xafa": "грустный",
+   "jahli chiqqan": "сердитый",
+   "hayajonli": "взволнованный",
+   "asabiy, tarang": "напряжённый",
+   "magʻrur, faxrlangan": "гордый",
+   "Nega xafasan?": "Почему ты грустный?",
+   "Mendan jahling chiqdimi?": "Ты на меня рассердился?",
+   "Sen bilan faxrlanaman.": "Я горжусь тобой.",
+   "Juda hayajondaman.": "Я очень волнуюсь.",
+   "Seni sogʻindim.": "Я по тебе соскучился.",
+   "Bundan juda xursand boʻldim.": "Я очень этому рад.",
+   "Aybga buyurma, bilmagan edim.": "Извини, я не знал.",
+   "Seni ranjitmoqchi emas edim.": "Я не хотел тебя обидеть.",
+   "Hechqisi yoʻq.": "Ничего страшного.",
+   "Doim yoningdaman.": "Я всегда рядом.",
+   "Xafa boʻlma, oʻtib ketadi.": "Не грусти, это пройдёт.",
+   "Taʼziya bildiraman.": "Примите мои соболезнования.",
+   "Yangiliklar va ommaviy axborot": "Новости и СМИ",
+   "Oʻzganing gapini yetkazish": "Передача чужих слов",
+   "yangilik, xabar": "новость",
+   "gazeta": "газета",
+   "manba": "источник",
+   "haqiqat, haqiqiy": "правда, настоящий",
+   "yolgʻon": "ложь",
+   "ulashmoq": "делиться",
+   "Xabarni eshitdingmi?": "Ты слышал новость?",
+   "Ertaga kelishini aytdi.": "Он сказал, что придёт завтра.",
+   "-acağını / -dığını söyledi — «...ishini aytdi».": "-acağını / -dığını söyledi — «сказал, что».",
+   "Menga kutishimni aytdi.": "Он сказал мне подождать.",
+   "Qayerda yashashini bilmayman.": "Я не знаю, где он живёт.",
+   "Narxlar oshar emish.": "Говорят, цены вырастут.",
+   "Buni toʻgʻri deb oʻylamayman.": "Не думаю, что это правда.",
+   "efir, koʻrsatuv": "передача, трансляция",
+   "ijtimoiy tarmoq": "социальные сети",
+   "kuzatib bormoq": "подписываться, следить",
+   "izoh yozmoq": "комментировать",
+   "Internetda oʻqigan hamma narsangga ishonma.": "Не верь всему, что читаешь в интернете.",
+   "Manbasini tekshirdingmi?": "Ты проверил источник?",
+   "Ish suhbati": "Собеседование",
+   "Tajriba, maqsad va hujjatlar": "Опыт, цели и документы",
+   "rezyume": "резюме",
+   "tajriba": "опыт",
+   "ariza bermoq": "подавать заявку",
+   "masʼuliyat": "ответственность",
+   "maqsad": "цель",
+   "bitirmoq (oʻqishni)": "окончить (учёбу)",
+   "Oʻzingiz haqingizda biroz gapirib berasizmi?": "Расскажите немного о себе.",
+   "Besh yildan beri savdo qilaman.": "Я занимаюсь торговлей пять лет.",
+   "-dır/-dir — «...dan beri».": "-dır/-dir — «уже ... лет».",
+   "Ilgari doʻkonda ishlaganman.": "Раньше я работал в магазине.",
+   "Nega bu ishni xohlaysiz?": "Почему вы хотите эту работу?",
+   "Yangi narsalar oʻrganmoqchiman.": "Я хочу учиться новому.",
+   "Qachon boshlay olasiz?": "Когда вы можете начать?",
+   "shartnoma": "договор",
+   "imzo": "подпись",
+   "toʻliq stavka": "полная занятость",
+   "ish vaqti": "рабочие часы",
+   "Maosh qancha boʻladi?": "Какая будет зарплата?",
+   "Sizga xabar beramiz.": "Мы вам сообщим.",
+   "Texnologiya va muammo hal qilish": "Техника и решение проблем",
+   "Telefon, internet va taʼmirlash": "Телефон, интернет и ремонт",
+   "ekran": "экран",
+   "ilova": "приложение",
+   "parol": "пароль",
+   "ulanish, havola": "соединение, ссылка",
+   "yuklamoq": "загружать, устанавливать",
+   "oʻchirib tashlamoq": "удалять",
+   "Telefonimning ekrani sindi.": "У моего телефона разбился экран.",
+   "Internet juda sekin.": "Интернет очень медленный.",
+   "Parolimni unutdim.": "Я забыл пароль.",
+   "Oʻchirib yoqib koʻrdingizmi?": "Вы пробовали выключить и включить?",
+   "-ıp — «...ib»: kapatıp — oʻchirib.": "-ıp — «сделав»: kapatıp — выключив.",
+   "Taʼmiri qancha turadi?": "Сколько стоит ремонт?",
+   "Ertagacha tayyor boʻladi.": "К завтрашнему дню будет готово.",
+   "kafolat": "гарантия",
+   "batareya": "аккумулятор",
+   "zaxira nusxa olmoq": "делать резервную копию",
+   "yangilamoq": "обновлять",
+   "Suratlarim oʻchib ketmasin.": "Чтобы мои фотографии не удалились.",
+   "Bu qism almashtirilishi kerak.": "Эту деталь надо заменить.",
+   "-il — majhul nisbat: değiştirilmek — almashtirilmoq.": "-il — страдательный залог: değiştirilmek — быть заменённым.",
+   "Madaniyat va odatlar": "Культура и обычаи",
+   "Mehmondoʻstlik, maqollar va iboralar": "Гостеприимство, пословицы и выражения",
+   "anʼana": "традиция",
+   "bayram": "праздник",
+   "qoʻshni": "сосед",
+   "hurmat": "уважение",
+   "mehmon qilmoq, tortmoq": "угощать",
+   "mahalliy, oʻsha joyga xos": "местный, региональный",
+   "Bayramingiz muborak!": "С праздником!",
+   "Mehmonga choy tortiladi.": "Гостя угощают чаем.",
+   "Uyga kirishda oyoq kiyim yechiladi.": "Входя в дом, снимают обувь.",
+   "Qadamingizga hasanot!": "Спасибо, что пришли!",
+   "Mehmonga aytiladi: aynan «oyogʻingiz sogʻ boʻlsin».": "Говорят гостю: дословно «здоровья вашим ногам».",
+   "Yana kutib qolamiz.": "Приходите ещё.",
+   "Koʻrishguncha.": "До скорой встречи.",
+   "Tomchilab koʻl boʻladi.": "Капля по капле — озеро.",
+   "Maqol: oz-ozdan koʻp boʻladi.": "Пословица: из малого складывается большое.",
+   "Bugungi ishni ertaga qoldirma.": "Не откладывай на завтра то, что можно сделать сегодня.",
+   "Yolgʻiz otning changi chiqmas.": "Один в поле не воин.",
+   "Doʻst ogʻir kunda bilinadi.": "Друг познаётся в беде.",
+   "Saqlab qoʻygan narsang bir kun kerak boʻladi.": "Запас карман не тянет.",
+   "Shirin soʻz ilonni inidan chiqaradi.": "Ласковое слово и змею выманит.",
    "Salomlashish odobi": "Этикет приветствия",
    "Ketuvchi va qoluvchi": "Кто уходит и кто остаётся",
    "Ketayotgan odam «Hoşça kalın», qolayotgan esa «Güle güle» deydi.": "Уходящий говорит «Hoşça kalın», остающийся — «Güle güle».",
@@ -2675,7 +6253,75 @@
    "Qayerga": "Куда",
    "Oʻzbekcha «-ga»: okula — maktabga, sağa — oʻngga. Unlidan keyin y yoki n: havaalanına.": "«Куда»: okula — в школу, sağa — направо.",
    "-iyor — hozirgi zamon": "-iyor — настоящее время",
-   "Hozir boʻlayotgan ish: gidiyorum — ketyapman, gidiyorsunuz — ketyapsiz.": "Действие сейчас: gidiyorum — иду, gidiyorsunuz — идёте."
+   "Hozir boʻlayotgan ish: gidiyorum — ketyapman, gidiyorsunuz — ketyapsiz.": "Действие сейчас: gidiyorum — иду, gidiyorsunuz — идёте.",
+   "Odat zamoni: -ar / -ır": "Время привычки: -ar / -ır",
+   "-ar va -ıyor": "-ar и -ıyor",
+   "Giderim — odatda boraman, gidiyorum — hozir ketyapman.": "Giderim — езжу обычно, gidiyorum — иду сейчас.",
+   "Inkor: -mam / -mem": "Отрицание: -mam / -mem",
+   "İçerim — ichaman, içmem — ichmayman.": "İçerim — пью, içmem — не пью.",
+   "Hozirgi zamon: -yor": "Настоящее время: -yor",
+   "Shaxslar": "Лица",
+   "geliyorum, geliyorsun, geliyor, geliyoruz, geliyorsunuz, geliyorlar.": "geliyorum, geliyorsun, geliyor, geliyoruz, geliyorsunuz, geliyorlar.",
+   "Inkor: -mıyor": "Отрицание: -mıyor",
+   "Anlıyorum — tushunyapman, anlamıyorum — tushunmayapman.": "Anlıyorum — понимаю, anlamıyorum — не понимаю.",
+   "Oʻtgan zamon: -dı": "Прошедшее время: -dı",
+   "-dı va -tı": "-dı и -tı",
+   "Jarangsiz undoshdan keyin -tı: gittim, yaptım. Qolganlarida -dı: geldim.": "После глухого согласного -tı: gittim, yaptım. Иначе -dı: geldim.",
+   "Savol": "Вопрос",
+   "mı oxirida alohida yoziladi: Beğendin mi?": "mı ставится в конце отдельно: Beğendin mi?",
+   "Kelasi zamon: -acak": "Будущее время: -acak",
+   "-acak / -ecek": "-acak / -ecek",
+   "gideceğim, gideceksin, gidecek, gideceğiz, gideceksiniz, gidecekler.": "gideceğim, gideceksin, gidecek, gideceğiz, gideceksiniz, gidecekler.",
+   "Taklif: -alım": "Предложение: -alım",
+   "Gidelim — ketaylik, buluşalım — uchrashaylik.": "Gidelim — пойдём, buluşalım — встретимся.",
+   "Qiyoslash": "Сравнение",
+   "Daha va en": "Daha и en",
+   "Sifat oʻzgarmaydi: büyük, daha büyük, en büyük.": "Прилагательное не меняется: büyük, daha büyük, en büyük.",
+   "Kerak: -malı, lazım": "Нужно: -malı, lazım",
+   "Ikki usul": "Два способа",
+   "Gitmelisin yoki gitmen lazım — ikkalasi ham «borishing kerak».": "Gitmelisin или gitmen lazım — «тебе надо идти».",
+   "Muloyim buyurtma va -mış": "Вежливый заказ и -mış",
+   "-ayım": "-ayım",
+   "Alayım — olay: buyurtma berishda eng tabiiy shakl.": "Alayım — «возьму-ка»: самая естественная форма заказа.",
+   "-mış": "-mış",
+   "Soğumuş — sovib qolibdi: endi bilib qoldim.": "Soğumuş — оказывается, остыл.",
+   "Qila olish: -abil": "Умение: -abil",
+   "-abilir / -amaz": "-abilir / -amaz",
+   "Yapabilirim — qila olaman, yapamam — qila olmayman.": "Yapabilirim — могу, yapamam — не могу.",
+   "Muloyim soʻrash": "Вежливая просьба",
+   "-r mısınız?": "-r mısınız?",
+   "Yardım eder misiniz? — yordam bera olasizmi?": "Yardım eder misiniz? — не поможете?",
+   "Savdo tili": "Язык торговли",
+   "Eng kerakli savollar": "Самые нужные вопросы",
+   "Narx, eng kam miqdor, muddat va yetkazib berishni albatta soʻrang.": "Обязательно спросите цену, минимум, срок и доставку.",
+   "Hikoya qilish": "Рассказ",
+   "-ken, -ince": "-ken, -ince",
+   "Yürürken — yurayotganda, gelince — kelganda.": "Yürürken — когда шёл, gelince — когда пришёл.",
+   "-mıştı": "-mıştı",
+   "Undan ham oldin boʻlgan ish: gitmişti — ketib boʻlgan edi.": "Действие до другого в прошлом: gitmişti.",
+   "Fikr va sabab": "Мнение и причина",
+   "bence, bana göre": "bence, bana göre",
+   "Ikkalasi ham «menimcha». Bence kundalik nutqda koʻproq.": "Оба значат «по-моему». Bence чаще в разговоре.",
+   "-dığı için": "-dığı için",
+   "Yağdığı için — yoqqani uchun.": "Yağdığı için — потому что шёл.",
+   "Shart: -sa / -se": "Условие: -sa / -se",
+   "Real va xayoliy": "Реальное и воображаемое",
+   "Gelirsem — kelsam (boʻlishi mumkin), gelsem — kelganimda edi (xayol).": "Gelirsem — если приду (возможно), gelsem — если бы.",
+   "His-tuygʻu bildirish": "Выражение чувств",
+   "Uzr soʻrash darajalari": "Степени извинения",
+   "Pardon — yengil, kusura bakma — doʻstona, özür dilerim — jiddiy.": "Pardon — лёгкое, kusura bakma — дружеское, özür dilerim — серьёзное.",
+   "Oʻzganing gapi": "Чужие слова",
+   "-dığını / -acağını": "-dığını / -acağını",
+   "Geldiğini söyledi — kelganini aytdi, geleceğini söyledi — kelishini aytdi.": "Geldiğini söyledi — сказал, что пришёл, geleceğini söyledi — что придёт.",
+   "Muddat: -dır": "Длительность: -dır",
+   "...dan beri": "...лет, дней",
+   "Beş yıldır çalışıyorum — besh yildan beri ishlayman (hali ham).": "Beş yıldır çalışıyorum — работаю пять лет (и сейчас).",
+   "Majhul nisbat": "Страдательный залог",
+   "-ıl / -ın": "-ıl / -ın",
+   "Yapmak — qilmoq, yapılmak — qilinmoq. Qoida va eʼlonlarda koʻp uchraydi.": "Yapmak — делать, yapılmak — делаться. Часто в правилах и объявлениях.",
+   "Turkiyada odob": "Этикет в Турции",
+   "Vaziyatga mos ibora": "Фраза под ситуацию",
+   "Ishlayotganga «Kolay gelsin», pazandaga «Elinize sağlık», mehmonga «Ayağınıza sağlık».": "Работающему — «Kolay gelsin», повару — «Elinize sağlık», гостю — «Ayağınıza sağlık»."
   },
   "en": {
    "Salomlashish": "Greetings",
@@ -2996,6 +6642,452 @@
    "chipta": "ticket",
    "Ikkita chipta, iltimos.": "Two tickets, please.",
    "Adashib qoldim.": "I am lost.",
+   "Kundalik hayot": "Daily life",
+   "Kun tartibi va odatlar": "Daily routine and habits",
+   "uygʻonmoq": "to wake up",
+   "Turkcha feʼl -mak yoki -mek bilan tugaydi: oʻzbekcha «-moq».": "The infinitive ends in -mak or -mek.",
+   "turmoq": "to get up",
+   "kiyinmoq": "to get dressed",
+   "yuvinmoq": "to wash oneself",
+   "ishlamoq": "to work",
+   "uxlamoq": "to sleep",
+   "Ertalab yettida turaman.": "I get up at seven in the morning.",
+   "-ar/-ır/-r — odat zamoni: har kuni boʻladigan ish.": "-ar/-ır/-r is for habits.",
+   "Nonushta qilaman.": "I have breakfast.",
+   "Ishga avtobusda boraman.": "I go to work by bus.",
+   "Kechqurun uyga qaytaman.": "I come back home in the evening.",
+   "Kech yotaman.": "I go to bed late.",
+   "Ertalablari choy ichaman.": "I drink tea in the mornings.",
+   "har doim": "always",
+   "odatda": "usually",
+   "baʼzan": "sometimes",
+   "tez-tez": "often",
+   "hech, umuman": "never, not at all",
+   "kamdan-kam": "rarely",
+   "Qahva ichmayman.": "I don't drink coffee.",
+   "Hech qachon kechikmayman.": "I am never late.",
+   "Sport bilan shugʻullanasanmi?": "Do you do sports?",
+   "Boʻsh vaqtingda nima qilasan?": "What do you do in your free time?",
+   "Kitob oʻqiyman.": "I read books.",
+   "Musiqa tinglayman.": "I listen to music.",
+   "Hozir": "Right now",
+   "Ayni damdagi ishlar va telefon": "Current actions and the phone",
+   "Nima qilyapsan?": "What are you doing?",
+   "Ishlayapman.": "I am working.",
+   "Ovqat yeyapman.": "I am eating.",
+   "Televizor koʻryapman.": "I am watching TV.",
+   "Bolalar uxlayapti.": "The children are sleeping.",
+   "Seni kutyapmiz.": "We are waiting for you.",
+   "qidirmoq; qoʻngʻiroq qilmoq": "to look for; to call",
+   "gaplashmoq, gapirmoq": "to talk, to speak",
+   "kutmoq": "to wait",
+   "Alo, kimsiz?": "Hello, who is this?",
+   "Ali aka oʻsha yerdami?": "Is Mr Ali there?",
+   "Keyinroq qoʻngʻiroq qilaman.": "I'll call later.",
+   "Raqam notoʻgʻri.": "Wrong number.",
+   "Liniya band.": "The line is busy.",
+   "Bir daqiqa, iltimos.": "One minute, please.",
+   "Quvvatim tugayapti.": "My battery is running out.",
+   "Xabar yozaman.": "I'll send a message.",
+   "Ovozing eshitilmayapti.": "I can't hear you.",
+   "Kalitimni qidiryapman.": "I am looking for my key.",
+   "Turk tilini oʻrganyapman.": "I am learning Turkish.",
+   "Hozir bandman.": "I am busy at the moment.",
+   "Qayerga ketyapsan?": "Where are you going?",
+   "Yomgʻir yogʻyapti.": "It is raining.",
+   "Seni tushunmayapman.": "I don't understand you.",
+   "Oʻtgan zamon": "The past",
+   "Kecha nima qildingiz?": "What did you do yesterday?",
+   "keldim": "I came",
+   "-dı/-di/-du/-dü oʻzbekcha «-di» bilan bir xil.": "-dı/-di/-du/-dü marks the past.",
+   "bordim, ketdim": "I went",
+   "koʻrdim": "I saw",
+   "oldim": "I took, I bought",
+   "qildim": "I did, I made",
+   "aytdim": "I said",
+   "Kecha nima qilding?": "What did you do yesterday?",
+   "Uyda qoldim.": "I stayed at home.",
+   "Kino koʻrdim.": "I watched a film.",
+   "Doʻstim bilan uchrashdim.": "I met my friend.",
+   "Juda charchadim.": "I got very tired.",
+   "Erta yotdim.": "I went to bed early.",
+   "oʻtgan hafta": "last week",
+   "oʻtgan yil": "last year",
+   "ikki kun oldin": "two days ago",
+   "Oʻtgan hafta Istanbulga bordik.": "Last week we went to Istanbul.",
+   "Yoqdimi?": "Did you like it?",
+   "Juda yoqdi.": "I liked it very much.",
+   "Kelmadi.": "He didn't come.",
+   "Tushunmadim.": "I didn't understand.",
+   "Unutdim.": "I forgot.",
+   "Nega kelmading?": "Why didn't you come?",
+   "Kasal edim.": "I was ill.",
+   "Sifat yoki ot + -dı: hasta-y-dım — kasal edim.": "Adjective + -dı: hasta-y-dım, I was ill.",
+   "Havo yaxshi edi.": "The weather was nice.",
+   "Rejalar": "Plans",
+   "Kelasi zamon va taklif": "Future and invitations",
+   "boraman (kelasida)": "I will go",
+   "-acak/-ecek — kelasi zamon. k + unli = ğ: gidecek → gideceğim.": "-acak/-ecek is the future. k becomes ğ before a vowel.",
+   "kelaman (kelasida)": "I will come",
+   "Ertaga nima qilasan?": "What will you do tomorrow?",
+   "Ertaga ishlayman.": "I will work tomorrow.",
+   "Taʼtilda dengizga boramiz.": "We will go to the sea on holiday.",
+   "Kelmaydi. (kelasida)": "He won't come.",
+   "kelasi hafta": "next week",
+   "tez orada": "soon",
+   "balki, ehtimol": "maybe",
+   "albatta, aniq": "definitely",
+   "tayyorlamoq": "to prepare",
+   "qaror qilmoq": "to decide",
+   "Men bilan borasanmi?": "Will you come with me?",
+   "Qani, ketdik!": "Let's go!",
+   "Soat oltida uchrashaylik.": "Let's meet at six.",
+   "Juda xohlayman.": "I'd love to.",
+   "Afsuski, bora olmayman.": "Unfortunately I can't come.",
+   "Boshqa payt.": "Another time.",
+   "tugʻilgan kun": "birthday",
+   "toʻy": "wedding",
+   "mehmon": "guest",
+   "sovgʻa": "present",
+   "Tugʻilgan kuning muborak!": "Happy birthday!",
+   "Tabriklayman!": "Congratulations!",
+   "Ob-havo va qiyoslash": "Weather and comparison",
+   "Fasllar, «daha» va «en»": "Seasons, «daha» and «en»",
+   "havo, ob-havo": "weather, air",
+   "issiq": "hot",
+   "sovuq": "cold",
+   "quyosh": "sun",
+   "yomgʻir": "rain",
+   "qor": "snow",
+   "bahor": "spring",
+   "yoz": "summer",
+   "kuz": "autumn",
+   "qish": "winter",
+   "Havo qanday?": "What is the weather like?",
+   "Bugun havo juda sovuq.": "It is very cold today.",
+   "yana, koʻproq (qiyoslashda)": "more",
+   "eng": "most",
+   "kattaroq": "bigger",
+   "eng chiroyli": "the most beautiful",
+   "Poyezd avtobusdan tezroq.": "The train is faster than the bus.",
+   "-dan/-den daha — oʻzbekcha «-dan ...-roq».": "-dan/-den daha means «than».",
+   "Bu arzonroq.": "This is cheaper.",
+   "togʻ": "mountain",
+   "dengiz": "sea",
+   "daryo": "river",
+   "koʻl": "lake",
+   "Turkiyaning eng katta shahri Istanbul.": "The biggest city in Türkiye is Istanbul.",
+   "Qaysi biri yaxshiroq?": "Which one is better?",
+   "Sogʻliq": "Health",
+   "Tana, shikoyat va dorixona": "Body, complaints and pharmacy",
+   "bosh": "head",
+   "koʻz": "eye",
+   "tish": "tooth",
+   "qorin": "belly",
+   "qoʻl": "hand",
+   "oyoq": "foot",
+   "kasal, bemor": "ill, patient",
+   "ogʻriq": "pain",
+   "isitma; olov": "fever; fire",
+   "dori": "medicine",
+   "gripp": "flu",
+   "yoʻtal": "cough",
+   "Nimangiz ogʻriyapti?": "What is wrong?",
+   "Boshim ogʻriyapti.": "I have a headache.",
+   "Isitmam bor.": "I have a fever.",
+   "Oʻzimni yaxshi his qilmayapman.": "I don't feel well.",
+   "Shifokorga borishing kerak.": "You should see a doctor.",
+   "-malı/-meli — «kerak»: gitmelisin — borishing kerak.": "-malı/-meli means «should, must».",
+   "Tuzalib keting!": "Get well soon!",
+   "Bu dorini kuniga ikki marta iching.": "Take this medicine twice a day.",
+   "Ovqatdan keyin.": "After meals.",
+   "Koʻp suv iching.": "Drink a lot of water.",
+   "Dam olishingiz kerak.": "You need to rest.",
+   "sogʻlom": "healthy",
+   "Tez yordam chaqiring!": "Call an ambulance!",
+   "Restoranda": "At the restaurant",
+   "Buyurtma, maza va hisob": "Ordering, taste and the bill",
+   "oshxona (ovqatlanish joyi)": "restaurant",
+   "ofitsiant": "waiter",
+   "buyurtma": "order",
+   "stakan": "glass",
+   "likop": "plate",
+   "qoshiq": "spoon",
+   "Boʻsh stol bormi?": "Is there a free table?",
+   "Menyuni olsam boʻladimi?": "May I have the menu?",
+   "Nimani tavsiya qilasiz?": "What do you recommend?",
+   "Men yasmiq shoʻrvasi olay.": "I'll have lentil soup.",
+   "Menga ham xuddi shundan.": "The same for me.",
+   "Ichimlikka nima olasiz?": "What would you like to drink?",
+   "shirin; shirinlik": "sweet; dessert",
+   "achchiq": "spicy, bitter",
+   "shoʻr": "salty",
+   "yangi, barra": "fresh",
+   "Goʻshtsiz biror narsa bormi?": "Is there anything without meat?",
+   "Achchiqsiz boʻlsin, iltimos.": "Not spicy, please.",
+   "Shoʻrva sovib qolibdi.": "The soup has got cold.",
+   "-mış — oʻzi koʻrmagan yoki endi payqagan ish: oʻzbekcha «-ibdi».": "-mış is for something just noticed or heard.",
+   "Men buni soʻramagan edim.": "I didn't order this.",
+   "Hisobni olsak boʻladimi?": "Can we have the bill?",
+   "Hisobda xato bor.": "There is a mistake in the bill.",
+   "Qaytimi kerak emas.": "Keep the change.",
+   "Hammasi juda yaxshi edi.": "Everything was very good.",
+   "Ish va oʻqish": "Work and study",
+   "«...a olaman» va «...ish kerak»": "«Can» and «must»",
+   "ish": "work",
+   "ish joyi": "workplace",
+   "xoʻjayin, boshliq": "boss",
+   "mijoz": "customer",
+   "yigʻilish": "meeting",
+   "maosh": "salary",
+   "Nima ish qilasiz?": "What do you do?",
+   "Oʻz doʻkonim bor.": "I have my own shop.",
+   "Zavodda ishlayman.": "I work in a factory.",
+   "Telefon tuzataman.": "I repair phones.",
+   "Ish qidiryapman.": "I am looking for a job.",
+   "Bugun dam olish kunim.": "I am off today.",
+   "qila olaman": "I can do it",
+   "-abil/-ebil — «...a olmoq».": "-abil/-ebil means «can».",
+   "qila olmayman": "I can't do it",
+   "Turkcha gapira olaman.": "I can speak Turkish.",
+   "Mashina hayday olasanmi?": "Can you drive?",
+   "Ketishim kerak.": "I have to go.",
+   "Buni tugatishim kerak.": "I must finish this.",
+   "dars": "lesson",
+   "imtihon": "exam",
+   "savol": "question",
+   "javob": "answer",
+   "Bu nima degani?": "What does this mean?",
+   "Takrorlay olasizmi?": "Could you repeat that?",
+   "Sayohatda": "Travelling",
+   "Aeroport, mehmonxona va muammolar": "Airport, hotel and problems",
+   "pasport": "passport",
+   "chamadon": "suitcase",
+   "parvoz": "flight",
+   "joʻnash": "departure",
+   "yetib kelish": "arrival",
+   "borish-kelish": "return, round trip",
+   "Samolyot soat nechada uchadi?": "What time does the plane leave?",
+   "Samolyotim kechikdi.": "My flight was delayed.",
+   "Chamadonim yoʻqoldi.": "My suitcase is lost.",
+   "Deraza yoni boʻlsin.": "A window seat, please.",
+   "Chiqish darvozasi qaysi?": "What is the gate number?",
+   "Oq yoʻl!": "Have a good trip!",
+   "Menda bron bor.": "I have a reservation.",
+   "Ikki kishilik xona kerak.": "I'd like a double room.",
+   "Uch kecha qolaman.": "I'll stay three nights.",
+   "Nonushta kiradimi?": "Is breakfast included?",
+   "Internet paroli nima?": "What is the internet password?",
+   "Xonani koʻrsam boʻladimi?": "May I see the room?",
+   "Menga yordam bera olasizmi?": "Can you help me?",
+   "Pasportimni yoʻqotdim.": "I lost my passport.",
+   "Konditsioner ishlamayapti.": "The air conditioner doesn't work.",
+   "Politsiyaga qoʻngʻiroq qiling!": "Call the police!",
+   "Turk tilim yaxshi emas.": "My Turkish is not good.",
+   "Sekinroq gapira olasizmi?": "Could you speak slowly?",
+   "Savdo ishlari": "Doing business",
+   "Toptan, buyurtma va yetkazib berish": "Wholesale, orders and delivery",
+   "ulgurji": "wholesale",
+   "chakana": "retail",
+   "tovar, mol": "goods",
+   "dona": "piece",
+   "yuk, joʻnatma": "cargo, parcel",
+   "sifat (tovar)": "quality",
+   "Ulgurji narxi qancha?": "What is the wholesale price?",
+   "Eng kamida necha dona?": "What is the minimum quantity?",
+   "Yuz dona kerak.": "I want one hundred pieces.",
+   "Qaysi ranglari bor?": "Which colours are there?",
+   "Namuna yubora olasizmi?": "Can you send a sample?",
+   "Sifati qanday?": "How is the quality?",
+   "Qachon tayyor boʻladi?": "When will it be ready?",
+   "Yetkazib berish qancha vaqt oladi?": "How long does delivery take?",
+   "Oʻzbekistonga joʻnatasizmi?": "Do you ship to Uzbekistan?",
+   "Pulni qanday yuboray?": "How should I send the money?",
+   "Yarmi hozir, yarmi keyin.": "Half now, half later.",
+   "Hisob-faktura yozib berasizmi?": "Can you issue an invoice?",
+   "Bu tovar buzuq chiqdi.": "These goods turned out faulty.",
+   "Almashtirsak boʻladimi?": "Can we exchange it?",
+   "Oxirgi narxi qancha?": "What is your best price?",
+   "Kelishdik!": "Deal!",
+   "Baraka toping.": "Thank you for your business.",
+   "Sotuvchi pulni olganda aytadi.": "Said by the seller on receiving the money.",
+   "Ishlaringizga omad!": "Good luck with your business!",
+   "Tajriba va xotira": "Experiences and memories",
+   "«Hiç ...dın mı?» va hikoya qilish": "«Have you ever ...?» and telling a story",
+   "Hech Turkiyaga borganmisan?": "Have you ever been to Türkiye?",
+   "Ikki marta borganman.": "I have been there twice.",
+   "Umrimda dengiz koʻrmaganman.": "I have never seen the sea in my life.",
+   "Bolaligimda qishloqda yashardim.": "As a child I lived in a village.",
+   "-ken — «...ganda, paytida»; -yordu — «...ardi».": "-ken means «while, when»; -yordu is the past continuous.",
+   "Ilgari har yoz bobomnikiga borardik.": "We used to go to my grandfather's every summer.",
+   "Oʻsha kunni hech unutmayman.": "I will never forget that day.",
+   "avval": "first",
+   "keyin": "then",
+   "oʻsha payt": "at that moment",
+   "birdan": "suddenly",
+   "oxirida, nihoyat": "in the end",
+   "eslamoq": "to remember",
+   "Men kelganimda ular ketib boʻlgan edi.": "When I arrived, they had already left.",
+   "-ince — «...ganda, ...gach».": "-ince means «when, once».",
+   "Yoʻlda ketayotib uni koʻrdim.": "I saw him while walking on the road.",
+   "Eshikni ochdim va hayron qoldim.": "I opened the door and was surprised.",
+   "Aslida hammasi meni kutayotgan ekan.": "It turned out they were all waiting for me.",
+   "Juda kuldik.": "We laughed a lot.",
+   "Qani edi, sen ham oʻsha yerda boʻlsang.": "I wish you had been there.",
+   "Fikr bildirish": "Giving opinions",
+   "Menimcha, qoʻshilaman, qoʻshilmayman": "I think, I agree, I disagree",
+   "menimcha": "in my opinion",
+   "seningcha": "in your opinion",
+   "haqsan": "you are right",
+   "qoʻshilaman": "I agree",
+   "qoʻshilmayman": "I disagree",
+   "ishonchim komil emas": "I am not sure",
+   "Menimcha, bu yaxshi fikr.": "I think this is a good idea.",
+   "Senga qoʻshilaman, lekin bitta muammo bor.": "I agree with you, but there is a problem.",
+   "Menga qolsa, juda qimmat.": "To me it is too expensive.",
+   "Nima deb oʻylaysan?": "What do you think?",
+   "Haq boʻlishing mumkin.": "You may be right.",
+   "Bu haqda umuman oʻylamagan ekanman.": "I had never thought of that.",
+   "chunki": "because",
+   "shuning uchun": "that is why",
+   "lekin": "but",
+   "shunga qaramay": "still, even so",
+   "masalan": "for example",
+   "buning ustiga": "moreover",
+   "Qimmat, lekin sifatli.": "Expensive but good quality.",
+   "Yomgʻir yoqqani uchun kela olmadik.": "We couldn't come because it was raining.",
+   "-dığı için — «...gani uchun».": "-dığı için means «because».",
+   "Kechikdim, shuning uchun uzr soʻrayman.": "I was late, so I apologise.",
+   "Qiyin boʻlsa ham voz kechmayman.": "Even if it is hard, I won't give up.",
+   "Bu borada boshqacha fikrdaman.": "I see this differently.",
+   "Mavzuni oʻzgartirmaylik.": "Let's not change the subject.",
+   "Shart va maslahat": "Conditions and advice",
+   "«-sa / -se» va maslahat berish": "«-sa / -se» and giving advice",
+   "agar": "if",
+   "Vaqtim boʻlsa, kelaman.": "If I have time, I'll come.",
+   "-sa/-se oʻzbekchadagi bilan bir xil.": "-sa/-se means «if».",
+   "Yomgʻir yogʻsa, uyda qolamiz.": "If it rains, we'll stay at home.",
+   "Yordam kerak boʻlsa, qoʻngʻiroq qil.": "Call me if you need help.",
+   "Pulim boʻlsa, uy olardim.": "If I had money, I would buy a house.",
+   "Oʻrningda boʻlsam, rozi boʻlardim.": "If I were you, I would accept.",
+   "tavsiya": "advice",
+   "sinab koʻrmoq": "to try",
+   "eʼtibor bermoq": "to pay attention",
+   "voz kechmoq": "to give up",
+   "uddalamoq": "to succeed",
+   "shoshilmoq": "to hurry",
+   "Mutaxassis bilan maslahatlashsang yaxshi boʻladi.": "You had better ask an expert.",
+   "Shoshilma, yaxshilab oʻyla.": "Don't hurry, think it over.",
+   "Buni qilmasliging kerak.": "You shouldn't do this.",
+   "Sinab koʻrmasdan bila olmaysan.": "You can't know without trying.",
+   "Oʻzingni ehtiyot qil.": "Take care of yourself.",
+   "Xavotir olma, hammasi yaxshi boʻladi.": "Don't worry, everything will be fine.",
+   "His-tuygʻular": "Feelings",
+   "Kayfiyat, uzr va qoʻllab-quvvatlash": "Mood, apologies and support",
+   "baxtli": "happy",
+   "xafa": "sad",
+   "jahli chiqqan": "angry",
+   "hayajonli": "excited",
+   "asabiy, tarang": "tense",
+   "magʻrur, faxrlangan": "proud",
+   "Nega xafasan?": "Why are you sad?",
+   "Mendan jahling chiqdimi?": "Are you angry with me?",
+   "Sen bilan faxrlanaman.": "I am proud of you.",
+   "Juda hayajondaman.": "I am very excited.",
+   "Seni sogʻindim.": "I miss you.",
+   "Bundan juda xursand boʻldim.": "I am very glad about this.",
+   "Aybga buyurma, bilmagan edim.": "Sorry, I didn't know.",
+   "Seni ranjitmoqchi emas edim.": "I didn't mean to hurt you.",
+   "Hechqisi yoʻq.": "It doesn't matter.",
+   "Doim yoningdaman.": "I am always here for you.",
+   "Xafa boʻlma, oʻtib ketadi.": "Don't be sad, it will pass.",
+   "Taʼziya bildiraman.": "My condolences.",
+   "Yangiliklar va ommaviy axborot": "News and media",
+   "Oʻzganing gapini yetkazish": "Reporting what others said",
+   "yangilik, xabar": "news",
+   "gazeta": "newspaper",
+   "manba": "source",
+   "haqiqat, haqiqiy": "truth, real",
+   "yolgʻon": "lie",
+   "ulashmoq": "to share",
+   "Xabarni eshitdingmi?": "Did you hear the news?",
+   "Ertaga kelishini aytdi.": "He said he would come tomorrow.",
+   "-acağını / -dığını söyledi — «...ishini aytdi».": "-acağını / -dığını söyledi means «said that».",
+   "Menga kutishimni aytdi.": "He told me to wait.",
+   "Qayerda yashashini bilmayman.": "I don't know where he lives.",
+   "Narxlar oshar emish.": "They say prices will go up.",
+   "Buni toʻgʻri deb oʻylamayman.": "I don't think this is true.",
+   "efir, koʻrsatuv": "broadcast",
+   "ijtimoiy tarmoq": "social media",
+   "kuzatib bormoq": "to follow",
+   "izoh yozmoq": "to comment",
+   "Internetda oʻqigan hamma narsangga ishonma.": "Don't believe everything you read online.",
+   "Manbasini tekshirdingmi?": "Did you check the source?",
+   "Ish suhbati": "Job interview",
+   "Tajriba, maqsad va hujjatlar": "Experience, goals and documents",
+   "rezyume": "CV",
+   "tajriba": "experience",
+   "ariza bermoq": "to apply",
+   "masʼuliyat": "responsibility",
+   "maqsad": "goal",
+   "bitirmoq (oʻqishni)": "to graduate",
+   "Oʻzingiz haqingizda biroz gapirib berasizmi?": "Could you tell me about yourself?",
+   "Besh yildan beri savdo qilaman.": "I have been in trade for five years.",
+   "-dır/-dir — «...dan beri».": "-dır/-dir means «for (a time)».",
+   "Ilgari doʻkonda ishlaganman.": "I worked in a shop before.",
+   "Nega bu ishni xohlaysiz?": "Why do you want this job?",
+   "Yangi narsalar oʻrganmoqchiman.": "I want to learn new things.",
+   "Qachon boshlay olasiz?": "When can you start?",
+   "shartnoma": "contract",
+   "imzo": "signature",
+   "toʻliq stavka": "full-time",
+   "ish vaqti": "working hours",
+   "Maosh qancha boʻladi?": "What will the salary be?",
+   "Sizga xabar beramiz.": "We will let you know.",
+   "Texnologiya va muammo hal qilish": "Technology and problem solving",
+   "Telefon, internet va taʼmirlash": "Phone, internet and repairs",
+   "ekran": "screen",
+   "ilova": "app",
+   "parol": "password",
+   "ulanish, havola": "connection, link",
+   "yuklamoq": "to upload, to install",
+   "oʻchirib tashlamoq": "to delete",
+   "Telefonimning ekrani sindi.": "My phone screen broke.",
+   "Internet juda sekin.": "The internet is very slow.",
+   "Parolimni unutdim.": "I forgot my password.",
+   "Oʻchirib yoqib koʻrdingizmi?": "Have you tried turning it off and on?",
+   "-ıp — «...ib»: kapatıp — oʻchirib.": "-ıp joins two actions: kapatıp açmak.",
+   "Taʼmiri qancha turadi?": "How much is the repair?",
+   "Ertagacha tayyor boʻladi.": "It will be ready by tomorrow.",
+   "kafolat": "warranty",
+   "batareya": "battery",
+   "zaxira nusxa olmoq": "to back up",
+   "yangilamoq": "to update",
+   "Suratlarim oʻchib ketmasin.": "I don't want to lose my photos.",
+   "Bu qism almashtirilishi kerak.": "This part must be replaced.",
+   "-il — majhul nisbat: değiştirilmek — almashtirilmoq.": "-il makes the passive: değiştirilmek, to be replaced.",
+   "Madaniyat va odatlar": "Culture and customs",
+   "Mehmondoʻstlik, maqollar va iboralar": "Hospitality, proverbs and sayings",
+   "anʼana": "tradition",
+   "bayram": "holiday, feast",
+   "qoʻshni": "neighbour",
+   "hurmat": "respect",
+   "mehmon qilmoq, tortmoq": "to offer (food)",
+   "mahalliy, oʻsha joyga xos": "local, regional",
+   "Bayramingiz muborak!": "Happy holiday!",
+   "Mehmonga choy tortiladi.": "Guests are offered tea.",
+   "Uyga kirishda oyoq kiyim yechiladi.": "Shoes are taken off when entering a home.",
+   "Qadamingizga hasanot!": "Thank you for coming!",
+   "Mehmonga aytiladi: aynan «oyogʻingiz sogʻ boʻlsin».": "Said to a guest: literally «health to your feet».",
+   "Yana kutib qolamiz.": "Come again.",
+   "Koʻrishguncha.": "Until we meet again.",
+   "Tomchilab koʻl boʻladi.": "Drop by drop, a lake forms.",
+   "Maqol: oz-ozdan koʻp boʻladi.": "A proverb: small things add up.",
+   "Bugungi ishni ertaga qoldirma.": "Don't put off until tomorrow what you can do today.",
+   "Yolgʻiz otning changi chiqmas.": "Two hands are better than one.",
+   "Doʻst ogʻir kunda bilinadi.": "A friend in need is a friend indeed.",
+   "Saqlab qoʻygan narsang bir kun kerak boʻladi.": "Save it, its time will come.",
+   "Shirin soʻz ilonni inidan chiqaradi.": "Kind words can move anyone.",
    "Salomlashish odobi": "Greeting etiquette",
    "Ketuvchi va qoluvchi": "Leaving and staying",
    "Ketayotgan odam «Hoşça kalın», qolayotgan esa «Güle güle» deydi.": "The person leaving says «Hoşça kalın», the one staying says «Güle güle».",
@@ -3043,7 +7135,75 @@
    "Qayerga": "Where to",
    "Oʻzbekcha «-ga»: okula — maktabga, sağa — oʻngga. Unlidan keyin y yoki n: havaalanına.": "«To»: okula, to school; sağa, to the right.",
    "-iyor — hozirgi zamon": "-iyor: present",
-   "Hozir boʻlayotgan ish: gidiyorum — ketyapman, gidiyorsunuz — ketyapsiz.": "Happening now: gidiyorum, I am going."
+   "Hozir boʻlayotgan ish: gidiyorum — ketyapman, gidiyorsunuz — ketyapsiz.": "Happening now: gidiyorum, I am going.",
+   "Odat zamoni: -ar / -ır": "The habit tense: -ar / -ır",
+   "-ar va -ıyor": "-ar and -ıyor",
+   "Giderim — odatda boraman, gidiyorum — hozir ketyapman.": "Giderim: I usually go. Gidiyorum: I am going now.",
+   "Inkor: -mam / -mem": "Negative: -mam / -mem",
+   "İçerim — ichaman, içmem — ichmayman.": "İçerim: I drink. İçmem: I don't drink.",
+   "Hozirgi zamon: -yor": "The present: -yor",
+   "Shaxslar": "Persons",
+   "geliyorum, geliyorsun, geliyor, geliyoruz, geliyorsunuz, geliyorlar.": "geliyorum, geliyorsun, geliyor, geliyoruz, geliyorsunuz, geliyorlar.",
+   "Inkor: -mıyor": "Negative: -mıyor",
+   "Anlıyorum — tushunyapman, anlamıyorum — tushunmayapman.": "Anlıyorum: I understand. Anlamıyorum: I don't.",
+   "Oʻtgan zamon: -dı": "The past: -dı",
+   "-dı va -tı": "-dı and -tı",
+   "Jarangsiz undoshdan keyin -tı: gittim, yaptım. Qolganlarida -dı: geldim.": "After a voiceless consonant -tı: gittim, yaptım. Otherwise -dı: geldim.",
+   "Savol": "Question",
+   "mı oxirida alohida yoziladi: Beğendin mi?": "mı comes last, written separately: Beğendin mi?",
+   "Kelasi zamon: -acak": "The future: -acak",
+   "-acak / -ecek": "-acak / -ecek",
+   "gideceğim, gideceksin, gidecek, gideceğiz, gideceksiniz, gidecekler.": "gideceğim, gideceksin, gidecek, gideceğiz, gideceksiniz, gidecekler.",
+   "Taklif: -alım": "Suggesting: -alım",
+   "Gidelim — ketaylik, buluşalım — uchrashaylik.": "Gidelim: let's go. Buluşalım: let's meet.",
+   "Qiyoslash": "Comparison",
+   "Daha va en": "Daha and en",
+   "Sifat oʻzgarmaydi: büyük, daha büyük, en büyük.": "The adjective does not change: büyük, daha büyük, en büyük.",
+   "Kerak: -malı, lazım": "Must: -malı, lazım",
+   "Ikki usul": "Two ways",
+   "Gitmelisin yoki gitmen lazım — ikkalasi ham «borishing kerak».": "Gitmelisin or gitmen lazım: you must go.",
+   "Muloyim buyurtma va -mış": "Polite orders and -mış",
+   "-ayım": "-ayım",
+   "Alayım — olay: buyurtma berishda eng tabiiy shakl.": "Alayım is the natural way to order.",
+   "-mış": "-mış",
+   "Soğumuş — sovib qolibdi: endi bilib qoldim.": "Soğumuş: it has got cold, I see.",
+   "Qila olish: -abil": "Ability: -abil",
+   "-abilir / -amaz": "-abilir / -amaz",
+   "Yapabilirim — qila olaman, yapamam — qila olmayman.": "Yapabilirim: I can. Yapamam: I can't.",
+   "Muloyim soʻrash": "Polite requests",
+   "-r mısınız?": "-r mısınız?",
+   "Yardım eder misiniz? — yordam bera olasizmi?": "Yardım eder misiniz? Could you help?",
+   "Savdo tili": "Trade language",
+   "Eng kerakli savollar": "Key questions",
+   "Narx, eng kam miqdor, muddat va yetkazib berishni albatta soʻrang.": "Always ask about price, minimum quantity, time and delivery.",
+   "Hikoya qilish": "Telling a story",
+   "-ken, -ince": "-ken, -ince",
+   "Yürürken — yurayotganda, gelince — kelganda.": "Yürürken: while walking. Gelince: when I arrived.",
+   "-mıştı": "-mıştı",
+   "Undan ham oldin boʻlgan ish: gitmişti — ketib boʻlgan edi.": "An action before another past one: gitmişti.",
+   "Fikr va sabab": "Opinion and reason",
+   "bence, bana göre": "bence, bana göre",
+   "Ikkalasi ham «menimcha». Bence kundalik nutqda koʻproq.": "Both mean «in my opinion». Bence is more common.",
+   "-dığı için": "-dığı için",
+   "Yağdığı için — yoqqani uchun.": "Yağdığı için: because it rained.",
+   "Shart: -sa / -se": "Conditions: -sa / -se",
+   "Real va xayoliy": "Real and unreal",
+   "Gelirsem — kelsam (boʻlishi mumkin), gelsem — kelganimda edi (xayol).": "Gelirsem: if I come (possible). Gelsem: if I came (imagined).",
+   "His-tuygʻu bildirish": "Expressing feelings",
+   "Uzr soʻrash darajalari": "Levels of apology",
+   "Pardon — yengil, kusura bakma — doʻstona, özür dilerim — jiddiy.": "Pardon is light, kusura bakma friendly, özür dilerim serious.",
+   "Oʻzganing gapi": "Reported speech",
+   "-dığını / -acağını": "-dığını / -acağını",
+   "Geldiğini söyledi — kelganini aytdi, geleceğini söyledi — kelishini aytdi.": "Geldiğini söyledi: said he came. Geleceğini söyledi: said he would come.",
+   "Muddat: -dır": "Duration: -dır",
+   "...dan beri": "For ...",
+   "Beş yıldır çalışıyorum — besh yildan beri ishlayman (hali ham).": "Beş yıldır çalışıyorum: I have worked for five years (and still do).",
+   "Majhul nisbat": "The passive",
+   "-ıl / -ın": "-ıl / -ın",
+   "Yapmak — qilmoq, yapılmak — qilinmoq. Qoida va eʼlonlarda koʻp uchraydi.": "Yapmak: to do. Yapılmak: to be done. Common in rules and notices.",
+   "Turkiyada odob": "Manners in Türkiye",
+   "Vaziyatga mos ibora": "A phrase for every occasion",
+   "Ishlayotganga «Kolay gelsin», pazandaga «Elinize sağlık», mehmonga «Ayağınıza sağlık».": "To someone working «Kolay gelsin», to the cook «Elinize sağlık», to a guest «Ayağınıza sağlık»."
   }
  }
 }

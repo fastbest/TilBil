@@ -1066,14 +1066,14 @@
   {
    "id": "ko_175",
    "ar": "잘 먹겠습니다.",
-   "oq": "jal meokgesseumnida",
+   "oq": "jal meokgetseumnida",
    "uz": "Yoqimli ishtaha! (ovqatdan oldin)",
    "izoh": "Ovqat berganga rahmat maʼnosida aytiladi."
   },
   {
    "id": "ko_176",
    "ar": "잘 먹었습니다.",
-   "oq": "jal meogeosseumnida",
+   "oq": "jal meogeotseumnida",
    "uz": "Rahmat, toʻydim. (ovqatdan keyin)"
   },
   {
@@ -1718,6 +1718,2314 @@
    "ar": "천천히 말해 주세요.",
    "oq": "cheoncheonhi malhae juseyo",
    "uz": "Sekinroq gapiring."
+  },
+  {
+   "id": "ko_284",
+   "ar": "일어나다",
+   "oq": "ireonada",
+   "uz": "turmoq (oʻrindan)",
+   "izoh": "Lugʻatda feʼl -다 bilan tugaydi."
+  },
+  {
+   "id": "ko_285",
+   "ar": "자다",
+   "oq": "jada",
+   "uz": "uxlamoq"
+  },
+  {
+   "id": "ko_286",
+   "ar": "일하다",
+   "oq": "ilhada",
+   "uz": "ishlamoq"
+  },
+  {
+   "id": "ko_287",
+   "ar": "공부하다",
+   "oq": "gongbuhada",
+   "uz": "oʻqimoq (dars)"
+  },
+  {
+   "id": "ko_288",
+   "ar": "쉬다",
+   "oq": "swida",
+   "uz": "dam olmoq"
+  },
+  {
+   "id": "ko_289",
+   "ar": "씻다",
+   "oq": "ssitda",
+   "uz": "yuvinmoq"
+  },
+  {
+   "id": "ko_290",
+   "ar": "일곱 시에 일어나요.",
+   "oq": "ilgop sie ireonayo",
+   "uz": "Soat yettida turaman."
+  },
+  {
+   "id": "ko_291",
+   "ar": "아침을 먹어요.",
+   "oq": "achimeul meogeoyo",
+   "uz": "Nonushta qilaman."
+  },
+  {
+   "id": "ko_292",
+   "ar": "회사에 가요.",
+   "oq": "hoesae gayo",
+   "uz": "Ishga (kompaniyaga) boraman."
+  },
+  {
+   "id": "ko_293",
+   "ar": "저녁에 집에 와요.",
+   "oq": "jeonyeoge jibe wayo",
+   "uz": "Kechqurun uyga kelaman."
+  },
+  {
+   "id": "ko_294",
+   "ar": "늦게 자요.",
+   "oq": "neutge jayo",
+   "uz": "Kech yotaman."
+  },
+  {
+   "id": "ko_295",
+   "ar": "매일 운동해요.",
+   "oq": "maeil undonghaeyo",
+   "uz": "Har kuni mashq qilaman."
+  },
+  {
+   "id": "ko_296",
+   "ar": "항상",
+   "oq": "hangsang",
+   "uz": "har doim"
+  },
+  {
+   "id": "ko_297",
+   "ar": "보통",
+   "oq": "botong",
+   "uz": "odatda"
+  },
+  {
+   "id": "ko_298",
+   "ar": "자주",
+   "oq": "jaju",
+   "uz": "tez-tez"
+  },
+  {
+   "id": "ko_299",
+   "ar": "가끔",
+   "oq": "gakkeum",
+   "uz": "baʼzan"
+  },
+  {
+   "id": "ko_654",
+   "ar": "하루 종일",
+   "oq": "haru jongil",
+   "uz": "kun boʻyi"
+  },
+  {
+   "id": "ko_300",
+   "ar": "전혀",
+   "oq": "jeonhyeo",
+   "uz": "umuman, hech"
+  },
+  {
+   "id": "ko_301",
+   "ar": "커피를 안 마셔요.",
+   "oq": "keopireul an masyeoyo",
+   "uz": "Qahva ichmayman.",
+   "izoh": "안 feʼldan oldin kelib inkor yasaydi."
+  },
+  {
+   "id": "ko_302",
+   "ar": "시간이 있을 때 뭐 해요?",
+   "oq": "sigani isseul ttae mwo haeyo",
+   "uz": "Vaqtingiz boʻlganda nima qilasiz?"
+  },
+  {
+   "id": "ko_303",
+   "ar": "책을 읽어요.",
+   "oq": "chaegeul ilgeoyo",
+   "uz": "Kitob oʻqiyman."
+  },
+  {
+   "id": "ko_304",
+   "ar": "음악을 들어요.",
+   "oq": "eumageul deureoyo",
+   "uz": "Musiqa tinglayman."
+  },
+  {
+   "id": "ko_305",
+   "ar": "영화를 봐요.",
+   "oq": "yeonghwareul bwayo",
+   "uz": "Kino koʻraman."
+  },
+  {
+   "id": "ko_306",
+   "ar": "요리해요.",
+   "oq": "yorihaeyo",
+   "uz": "Ovqat pishiraman."
+  },
+  {
+   "id": "ko_307",
+   "ar": "지금 뭐 해요?",
+   "oq": "jigeum mwo haeyo",
+   "uz": "Hozir nima qilyapsiz?"
+  },
+  {
+   "id": "ko_308",
+   "ar": "일하고 있어요.",
+   "oq": "ilhago isseoyo",
+   "uz": "Ishlayapman.",
+   "izoh": "-고 있어요 — ayni damda davom etayotgan ish."
+  },
+  {
+   "id": "ko_309",
+   "ar": "밥을 먹고 있어요.",
+   "oq": "babeul meokgo isseoyo",
+   "uz": "Ovqat yeyapman."
+  },
+  {
+   "id": "ko_310",
+   "ar": "자고 있어요.",
+   "oq": "jago isseoyo",
+   "uz": "Uxlayapti."
+  },
+  {
+   "id": "ko_311",
+   "ar": "기다리고 있어요.",
+   "oq": "gidarigo isseoyo",
+   "uz": "Kutyapman."
+  },
+  {
+   "id": "ko_312",
+   "ar": "지금 바빠요.",
+   "oq": "jigeum bappayo",
+   "uz": "Hozir bandman."
+  },
+  {
+   "id": "ko_655",
+   "ar": "통화",
+   "oq": "tonghwa",
+   "uz": "telefon suhbati"
+  },
+  {
+   "id": "ko_313",
+   "ar": "전화하다",
+   "oq": "jeonhwahada",
+   "uz": "qoʻngʻiroq qilmoq"
+  },
+  {
+   "id": "ko_314",
+   "ar": "말하다",
+   "oq": "malhada",
+   "uz": "gapirmoq"
+  },
+  {
+   "id": "ko_315",
+   "ar": "기다리다",
+   "oq": "gidarida",
+   "uz": "kutmoq"
+  },
+  {
+   "id": "ko_316",
+   "ar": "문자",
+   "oq": "munja",
+   "uz": "SMS xabar"
+  },
+  {
+   "id": "ko_317",
+   "ar": "번호",
+   "oq": "beonho",
+   "uz": "raqam"
+  },
+  {
+   "id": "ko_318",
+   "ar": "여보세요?",
+   "oq": "yeoboseyo",
+   "uz": "Allo?"
+  },
+  {
+   "id": "ko_319",
+   "ar": "누구세요?",
+   "oq": "nuguseyo",
+   "uz": "Kimsiz?"
+  },
+  {
+   "id": "ko_320",
+   "ar": "민수 씨 있어요?",
+   "oq": "minsu ssi isseoyo",
+   "uz": "Minsu bormi?"
+  },
+  {
+   "id": "ko_321",
+   "ar": "잠깐만요.",
+   "oq": "jamkkanmanyo",
+   "uz": "Bir daqiqa."
+  },
+  {
+   "id": "ko_322",
+   "ar": "나중에 전화할게요.",
+   "oq": "najunge jeonhwahalgeyo",
+   "uz": "Keyinroq qoʻngʻiroq qilaman."
+  },
+  {
+   "id": "ko_323",
+   "ar": "잘못 거셨어요.",
+   "oq": "jalmot geosyeosseoyo",
+   "uz": "Raqamni adashtirdingiz."
+  },
+  {
+   "id": "ko_324",
+   "ar": "잘 안 들려요.",
+   "oq": "jal an deullyeoyo",
+   "uz": "Yaxshi eshitilmayapti."
+  },
+  {
+   "id": "ko_325",
+   "ar": "다시 말해 주세요.",
+   "oq": "dasi malhae juseyo",
+   "uz": "Qayta aytib bering."
+  },
+  {
+   "id": "ko_656",
+   "ar": "주소가 뭐예요?",
+   "oq": "jusoga mwoyeyo",
+   "uz": "Manzilingiz qanday?"
+  },
+  {
+   "id": "ko_326",
+   "ar": "배터리가 없어요.",
+   "oq": "baeteoriga eopseoyo",
+   "uz": "Quvvati tugadi."
+  },
+  {
+   "id": "ko_327",
+   "ar": "문자 보내 주세요.",
+   "oq": "munja bonae juseyo",
+   "uz": "Xabar yuboring."
+  },
+  {
+   "id": "ko_328",
+   "ar": "갔어요",
+   "oq": "gasseoyo",
+   "uz": "bordi, ketdi",
+   "izoh": "-았어요 / -었어요 — oʻtgan zamon."
+  },
+  {
+   "id": "ko_329",
+   "ar": "왔어요",
+   "oq": "wasseoyo",
+   "uz": "keldi"
+  },
+  {
+   "id": "ko_330",
+   "ar": "봤어요",
+   "oq": "bwasseoyo",
+   "uz": "koʻrdi"
+  },
+  {
+   "id": "ko_331",
+   "ar": "먹었어요",
+   "oq": "meogeosseoyo",
+   "uz": "yedi"
+  },
+  {
+   "id": "ko_332",
+   "ar": "샀어요",
+   "oq": "sasseoyo",
+   "uz": "sotib oldi"
+  },
+  {
+   "id": "ko_333",
+   "ar": "했어요",
+   "oq": "haesseoyo",
+   "uz": "qildi"
+  },
+  {
+   "id": "ko_334",
+   "ar": "어제 뭐 했어요?",
+   "oq": "eoje mwo haesseoyo",
+   "uz": "Kecha nima qildingiz? (savol)"
+  },
+  {
+   "id": "ko_335",
+   "ar": "집에 있었어요.",
+   "oq": "jibe isseosseoyo",
+   "uz": "Uyda edim."
+  },
+  {
+   "id": "ko_336",
+   "ar": "친구를 만났어요.",
+   "oq": "chingureul mannasseoyo",
+   "uz": "Doʻstim bilan uchrashdim."
+  },
+  {
+   "id": "ko_337",
+   "ar": "영화를 봤어요.",
+   "oq": "yeonghwareul bwasseoyo",
+   "uz": "Kino koʻrdim."
+  },
+  {
+   "id": "ko_338",
+   "ar": "공원에서 산책했어요.",
+   "oq": "gongwoneseo sanchaekaesseoyo",
+   "uz": "Bogʻda sayr qildim."
+  },
+  {
+   "id": "ko_339",
+   "ar": "너무 피곤했어요.",
+   "oq": "neomu pigonhaesseoyo",
+   "uz": "Juda charchagan edim."
+  },
+  {
+   "id": "ko_340",
+   "ar": "지난주",
+   "oq": "jinanju",
+   "uz": "oʻtgan hafta"
+  },
+  {
+   "id": "ko_341",
+   "ar": "작년",
+   "oq": "jangnyeon",
+   "uz": "oʻtgan yil"
+  },
+  {
+   "id": "ko_342",
+   "ar": "이틀 전",
+   "oq": "iteul jeon",
+   "uz": "ikki kun oldin"
+  },
+  {
+   "id": "ko_343",
+   "ar": "아까",
+   "oq": "akka",
+   "uz": "boya, hozirgina"
+  },
+  {
+   "id": "ko_344",
+   "ar": "옛날",
+   "oq": "yennal",
+   "uz": "qadim, eski vaqt"
+  },
+  {
+   "id": "ko_345",
+   "ar": "처음",
+   "oq": "cheoeum",
+   "uz": "birinchi marta"
+  },
+  {
+   "id": "ko_346",
+   "ar": "안 갔어요.",
+   "oq": "an gasseoyo",
+   "uz": "Bormadim."
+  },
+  {
+   "id": "ko_347",
+   "ar": "잊어버렸어요.",
+   "oq": "ijeobeoryeosseoyo",
+   "uz": "Unutib qoʻydim."
+  },
+  {
+   "id": "ko_348",
+   "ar": "몰랐어요.",
+   "oq": "mollasseoyo",
+   "uz": "Bilmagan edim."
+  },
+  {
+   "id": "ko_349",
+   "ar": "왜 안 왔어요?",
+   "oq": "wae an wasseoyo",
+   "uz": "Nega kelmadingiz?"
+  },
+  {
+   "id": "ko_350",
+   "ar": "아팠어요.",
+   "oq": "apasseoyo",
+   "uz": "Kasal edim."
+  },
+  {
+   "id": "ko_351",
+   "ar": "재미있었어요.",
+   "oq": "jaemiisseosseoyo",
+   "uz": "Qiziqarli boʻldi."
+  },
+  {
+   "id": "ko_352",
+   "ar": "갈 거예요",
+   "oq": "gal geoyeyo",
+   "uz": "boraman (reja)",
+   "izoh": "-(으)ㄹ 거예요 — kelasi zamon, reja."
+  },
+  {
+   "id": "ko_353",
+   "ar": "할 거예요",
+   "oq": "hal geoyeyo",
+   "uz": "qilaman (reja)"
+  },
+  {
+   "id": "ko_354",
+   "ar": "살 거예요",
+   "oq": "sal geoyeyo",
+   "uz": "sotib olaman (reja)"
+  },
+  {
+   "id": "ko_355",
+   "ar": "내일 뭐 할 거예요?",
+   "oq": "naeil mwo hal geoyeyo",
+   "uz": "Ertaga nima qilasiz?"
+  },
+  {
+   "id": "ko_356",
+   "ar": "집에서 쉴 거예요.",
+   "oq": "jibeseo swil geoyeyo",
+   "uz": "Uyda dam olaman."
+  },
+  {
+   "id": "ko_357",
+   "ar": "바다에 갈 거예요.",
+   "oq": "badae gal geoyeyo",
+   "uz": "Dengizga boraman."
+  },
+  {
+   "id": "ko_358",
+   "ar": "가고 싶어요.",
+   "oq": "gago sipeoyo",
+   "uz": "Borgim kelyapti.",
+   "izoh": "-고 싶어요 — «...gim kelyapti»."
+  },
+  {
+   "id": "ko_359",
+   "ar": "배우고 싶어요.",
+   "oq": "baeugo sipeoyo",
+   "uz": "Oʻrgangim kelyapti."
+  },
+  {
+   "id": "ko_360",
+   "ar": "사고 싶어요.",
+   "oq": "sago sipeoyo",
+   "uz": "Sotib olgim kelyapti."
+  },
+  {
+   "id": "ko_361",
+   "ar": "뭐 먹고 싶어요?",
+   "oq": "mwo meokgo sipeoyo",
+   "uz": "Nima yegingiz kelyapti?"
+  },
+  {
+   "id": "ko_362",
+   "ar": "다음 주",
+   "oq": "daeum ju",
+   "uz": "kelasi hafta"
+  },
+  {
+   "id": "ko_363",
+   "ar": "곧",
+   "oq": "got",
+   "uz": "tez orada"
+  },
+  {
+   "id": "ko_364",
+   "ar": "같이 갈까요?",
+   "oq": "gachi galkkayo",
+   "uz": "Birga boramizmi?",
+   "izoh": "-(으)ㄹ까요? — taklif: «...mizmi?»"
+  },
+  {
+   "id": "ko_365",
+   "ar": "좋아요. 같이 가요.",
+   "oq": "joayo gachi gayo",
+   "uz": "Yaxshi. Birga boramiz."
+  },
+  {
+   "id": "ko_366",
+   "ar": "여섯 시에 만날까요?",
+   "oq": "yeoseot sie mannalkkayo",
+   "uz": "Soat oltida uchrashamizmi?"
+  },
+  {
+   "id": "ko_367",
+   "ar": "미안해요. 못 가요.",
+   "oq": "mianhaeyo mot gayo",
+   "uz": "Uzr, bora olmayman."
+  },
+  {
+   "id": "ko_368",
+   "ar": "다음에 만나요.",
+   "oq": "daeume mannayo",
+   "uz": "Keyingi safar koʻrishamiz."
+  },
+  {
+   "id": "ko_369",
+   "ar": "약속 있어요.",
+   "oq": "yaksok isseoyo",
+   "uz": "Uchrashuvim bor."
+  },
+  {
+   "id": "ko_370",
+   "ar": "생일",
+   "oq": "saengil",
+   "uz": "tugʻilgan kun"
+  },
+  {
+   "id": "ko_371",
+   "ar": "선물",
+   "oq": "seonmul",
+   "uz": "sovgʻa"
+  },
+  {
+   "id": "ko_372",
+   "ar": "결혼식",
+   "oq": "gyeolhonsik",
+   "uz": "toʻy (nikoh)"
+  },
+  {
+   "id": "ko_373",
+   "ar": "생일 축하해요!",
+   "oq": "saengil chukahaeyo",
+   "uz": "Tugʻilgan kuningiz bilan!"
+  },
+  {
+   "id": "ko_374",
+   "ar": "축하해요!",
+   "oq": "chukahaeyo",
+   "uz": "Tabriklayman!"
+  },
+  {
+   "id": "ko_375",
+   "ar": "날씨",
+   "oq": "nalssi",
+   "uz": "ob-havo"
+  },
+  {
+   "id": "ko_376",
+   "ar": "비",
+   "oq": "bi",
+   "uz": "yomgʻir"
+  },
+  {
+   "id": "ko_377",
+   "ar": "눈",
+   "oq": "nun",
+   "uz": "qor; koʻz",
+   "izoh": "Bitta soʻz, ikki maʼno: gapdan bilinadi."
+  },
+  {
+   "id": "ko_378",
+   "ar": "바람",
+   "oq": "baram",
+   "uz": "shamol"
+  },
+  {
+   "id": "ko_379",
+   "ar": "더워요",
+   "oq": "deowoyo",
+   "uz": "issiq (havo)"
+  },
+  {
+   "id": "ko_380",
+   "ar": "추워요",
+   "oq": "chuwoyo",
+   "uz": "sovuq (havo)"
+  },
+  {
+   "id": "ko_381",
+   "ar": "봄",
+   "oq": "bom",
+   "uz": "bahor"
+  },
+  {
+   "id": "ko_382",
+   "ar": "여름",
+   "oq": "yeoreum",
+   "uz": "yoz"
+  },
+  {
+   "id": "ko_383",
+   "ar": "가을",
+   "oq": "gaeul",
+   "uz": "kuz"
+  },
+  {
+   "id": "ko_384",
+   "ar": "겨울",
+   "oq": "gyeoul",
+   "uz": "qish"
+  },
+  {
+   "id": "ko_385",
+   "ar": "오늘 날씨가 어때요?",
+   "oq": "oneul nalssiga eottaeyo",
+   "uz": "Bugun ob-havo qanday?"
+  },
+  {
+   "id": "ko_386",
+   "ar": "비가 와요.",
+   "oq": "biga wayo",
+   "uz": "Yomgʻir yogʻyapti."
+  },
+  {
+   "id": "ko_387",
+   "ar": "눈이 와요.",
+   "oq": "nuni wayo",
+   "uz": "Qor yogʻyapti."
+  },
+  {
+   "id": "ko_388",
+   "ar": "더",
+   "oq": "deo",
+   "uz": "koʻproq, yana"
+  },
+  {
+   "id": "ko_389",
+   "ar": "제일",
+   "oq": "jeil",
+   "uz": "eng"
+  },
+  {
+   "id": "ko_390",
+   "ar": "더 커요.",
+   "oq": "deo keoyo",
+   "uz": "Kattaroq."
+  },
+  {
+   "id": "ko_391",
+   "ar": "더 싸요.",
+   "oq": "deo ssayo",
+   "uz": "Arzonroq."
+  },
+  {
+   "id": "ko_392",
+   "ar": "제일 좋아요.",
+   "oq": "jeil joayo",
+   "uz": "Eng yaxshisi."
+  },
+  {
+   "id": "ko_393",
+   "ar": "기차가 버스보다 빨라요.",
+   "oq": "gichaga beoseuboda ppallayo",
+   "uz": "Poyezd avtobusdan tez.",
+   "izoh": "보다 — «-dan», qiyoslash qoʻshimchasi."
+  },
+  {
+   "id": "ko_657",
+   "ar": "섬",
+   "oq": "seom",
+   "uz": "orol"
+  },
+  {
+   "id": "ko_394",
+   "ar": "바다",
+   "oq": "bada",
+   "uz": "dengiz"
+  },
+  {
+   "id": "ko_395",
+   "ar": "강",
+   "oq": "gang",
+   "uz": "daryo"
+  },
+  {
+   "id": "ko_396",
+   "ar": "어느 것이 더 좋아요?",
+   "oq": "eoneu geosi deo joayo",
+   "uz": "Qaysi biri yaxshiroq?"
+  },
+  {
+   "id": "ko_397",
+   "ar": "서울이 제일 큰 도시예요.",
+   "oq": "seouri jeil keun dosiyeyo",
+   "uz": "Seul eng katta shahar."
+  },
+  {
+   "id": "ko_398",
+   "ar": "우산이 필요해요.",
+   "oq": "usani piryohaeyo",
+   "uz": "Soyabon kerak."
+  },
+  {
+   "id": "ko_399",
+   "ar": "머리",
+   "oq": "meori",
+   "uz": "bosh; soch"
+  },
+  {
+   "id": "ko_658",
+   "ar": "허리",
+   "oq": "heori",
+   "uz": "bel"
+  },
+  {
+   "id": "ko_400",
+   "ar": "손",
+   "oq": "son",
+   "uz": "qoʻl"
+  },
+  {
+   "id": "ko_401",
+   "ar": "다리",
+   "oq": "dari",
+   "uz": "oyoq"
+  },
+  {
+   "id": "ko_402",
+   "ar": "목",
+   "oq": "mok",
+   "uz": "tomoq, boʻyin"
+  },
+  {
+   "id": "ko_659",
+   "ar": "귀",
+   "oq": "gwi",
+   "uz": "quloq"
+  },
+  {
+   "id": "ko_403",
+   "ar": "감기",
+   "oq": "gamgi",
+   "uz": "shamollash"
+  },
+  {
+   "id": "ko_660",
+   "ar": "콧물",
+   "oq": "konmul",
+   "uz": "tumov"
+  },
+  {
+   "id": "ko_404",
+   "ar": "기침",
+   "oq": "gichim",
+   "uz": "yoʻtal"
+  },
+  {
+   "id": "ko_405",
+   "ar": "약",
+   "oq": "yak",
+   "uz": "dori"
+  },
+  {
+   "id": "ko_406",
+   "ar": "의사 선생님",
+   "oq": "uisa seonsaengnim",
+   "uz": "shifokor (hurmat bilan)"
+  },
+  {
+   "id": "ko_407",
+   "ar": "아프다",
+   "oq": "apeuda",
+   "uz": "ogʻrimoq"
+  },
+  {
+   "id": "ko_408",
+   "ar": "어디가 아파요?",
+   "oq": "eodiga apayo",
+   "uz": "Qayeringiz ogʻriyapti?"
+  },
+  {
+   "id": "ko_409",
+   "ar": "머리가 아파요.",
+   "oq": "meoriga apayo",
+   "uz": "Boshim ogʻriyapti."
+  },
+  {
+   "id": "ko_410",
+   "ar": "배가 아파요.",
+   "oq": "baega apayo",
+   "uz": "Qornim ogʻriyapti."
+  },
+  {
+   "id": "ko_411",
+   "ar": "열이 있어요.",
+   "oq": "yeori isseoyo",
+   "uz": "Isitmam bor."
+  },
+  {
+   "id": "ko_412",
+   "ar": "감기에 걸렸어요.",
+   "oq": "gamgie geollyeosseoyo",
+   "uz": "Shamollab qoldim."
+  },
+  {
+   "id": "ko_413",
+   "ar": "병원에 가야 해요.",
+   "oq": "byeongwone gaya haeyo",
+   "uz": "Kasalxonaga borish kerak.",
+   "izoh": "-아/어야 해요 — «...ish kerak»."
+  },
+  {
+   "id": "ko_414",
+   "ar": "하루에 두 번 드세요.",
+   "oq": "harue du beon deuseyo",
+   "uz": "Kuniga ikki marta iching."
+  },
+  {
+   "id": "ko_415",
+   "ar": "식사 후에 드세요.",
+   "oq": "siksa hue deuseyo",
+   "uz": "Ovqatdan keyin iching."
+  },
+  {
+   "id": "ko_416",
+   "ar": "물을 많이 드세요.",
+   "oq": "mureul mani deuseyo",
+   "uz": "Koʻp suv iching."
+  },
+  {
+   "id": "ko_417",
+   "ar": "푹 쉬세요.",
+   "oq": "puk swiseyo",
+   "uz": "Yaxshilab dam oling."
+  },
+  {
+   "id": "ko_418",
+   "ar": "빨리 나으세요.",
+   "oq": "ppalli naeuseyo",
+   "uz": "Tezroq tuzalib keting."
+  },
+  {
+   "id": "ko_419",
+   "ar": "구급차를 불러 주세요!",
+   "oq": "gugeupchareul bulleo juseyo",
+   "uz": "Tez yordam chaqiring!"
+  },
+  {
+   "id": "ko_420",
+   "ar": "식당",
+   "oq": "sikdang",
+   "uz": "oshxona, restoran"
+  },
+  {
+   "id": "ko_421",
+   "ar": "메뉴",
+   "oq": "menyu",
+   "uz": "menyu"
+  },
+  {
+   "id": "ko_422",
+   "ar": "숟가락",
+   "oq": "sutgarak",
+   "uz": "qoshiq"
+  },
+  {
+   "id": "ko_423",
+   "ar": "젓가락",
+   "oq": "jeotgarak",
+   "uz": "yogʻoch choʻplar"
+  },
+  {
+   "id": "ko_424",
+   "ar": "컵",
+   "oq": "keop",
+   "uz": "stakan"
+  },
+  {
+   "id": "ko_425",
+   "ar": "접시",
+   "oq": "jeopsi",
+   "uz": "likop"
+  },
+  {
+   "id": "ko_426",
+   "ar": "몇 분이세요?",
+   "oq": "myeot buniseyo",
+   "uz": "Necha kishisiz?"
+  },
+  {
+   "id": "ko_427",
+   "ar": "두 명이에요.",
+   "oq": "du myeongieyo",
+   "uz": "Ikki kishimiz."
+  },
+  {
+   "id": "ko_661",
+   "ar": "자리 있어요?",
+   "oq": "jari isseoyo",
+   "uz": "Boʻsh joy bormi?"
+  },
+  {
+   "id": "ko_428",
+   "ar": "뭐가 맛있어요?",
+   "oq": "mwoga masisseoyo",
+   "uz": "Nima mazali?"
+  },
+  {
+   "id": "ko_429",
+   "ar": "비빔밥 하나 주세요.",
+   "oq": "bibimbap hana juseyo",
+   "uz": "Bitta bibimbap bering."
+  },
+  {
+   "id": "ko_430",
+   "ar": "저도 같은 걸로 주세요.",
+   "oq": "jeodo gateun geollo juseyo",
+   "uz": "Menga ham xuddi shundan bering."
+  },
+  {
+   "id": "ko_431",
+   "ar": "매워요",
+   "oq": "maewoyo",
+   "uz": "achchiq"
+  },
+  {
+   "id": "ko_432",
+   "ar": "달아요",
+   "oq": "darayo",
+   "uz": "shirin"
+  },
+  {
+   "id": "ko_433",
+   "ar": "짜요",
+   "oq": "jjayo",
+   "uz": "shoʻr"
+  },
+  {
+   "id": "ko_434",
+   "ar": "뜨거워요",
+   "oq": "tteugeowoyo",
+   "uz": "issiq (narsa)"
+  },
+  {
+   "id": "ko_435",
+   "ar": "안 맵게 해 주세요.",
+   "oq": "an maepge hae juseyo",
+   "uz": "Achchiq qilmang, iltimos."
+  },
+  {
+   "id": "ko_436",
+   "ar": "고기가 들어가요?",
+   "oq": "gogiga deureogayo",
+   "uz": "Ichida goʻsht bormi?"
+  },
+  {
+   "id": "ko_437",
+   "ar": "돼지고기는 안 먹어요.",
+   "oq": "dwaejigogineun an meogeoyo",
+   "uz": "Choʻchqa goʻshti yemayman."
+  },
+  {
+   "id": "ko_438",
+   "ar": "여기요!",
+   "oq": "yeogiyo",
+   "uz": "Bu yoqqa! (ofitsiantga)"
+  },
+  {
+   "id": "ko_439",
+   "ar": "물 좀 더 주세요.",
+   "oq": "mul jom deo juseyo",
+   "uz": "Yana suv bering."
+  },
+  {
+   "id": "ko_662",
+   "ar": "카드로 계산할게요.",
+   "oq": "kadeuro gyesanhalgeyo",
+   "uz": "Karta bilan toʻlayman."
+  },
+  {
+   "id": "ko_440",
+   "ar": "이거 안 시켰어요.",
+   "oq": "igeo an sikyeosseoyo",
+   "uz": "Buni buyurmadim."
+  },
+  {
+   "id": "ko_441",
+   "ar": "포장해 주세요.",
+   "oq": "pojanghae juseyo",
+   "uz": "Oʻrab bering (olib ketishga)."
+  },
+  {
+   "id": "ko_442",
+   "ar": "정말 맛있었어요.",
+   "oq": "jeongmal masisseosseoyo",
+   "uz": "Haqiqatan mazali edi."
+  },
+  {
+   "id": "ko_663",
+   "ar": "직업",
+   "oq": "jigeop",
+   "uz": "kasb"
+  },
+  {
+   "id": "ko_443",
+   "ar": "회사",
+   "oq": "hoesa",
+   "uz": "kompaniya"
+  },
+  {
+   "id": "ko_444",
+   "ar": "사장님",
+   "oq": "sajangnim",
+   "uz": "xoʻjayin, direktor"
+  },
+  {
+   "id": "ko_445",
+   "ar": "동료",
+   "oq": "dongnyo",
+   "uz": "hamkasb"
+  },
+  {
+   "id": "ko_446",
+   "ar": "월급",
+   "oq": "wolgeup",
+   "uz": "oylik maosh"
+  },
+  {
+   "id": "ko_447",
+   "ar": "휴일",
+   "oq": "hyuil",
+   "uz": "dam olish kuni"
+  },
+  {
+   "id": "ko_448",
+   "ar": "무슨 일을 하세요?",
+   "oq": "museun ireul haseyo",
+   "uz": "Nima ish qilasiz?"
+  },
+  {
+   "id": "ko_449",
+   "ar": "공장에서 일해요.",
+   "oq": "gongjangeseo ilhaeyo",
+   "uz": "Zavodda ishlayman."
+  },
+  {
+   "id": "ko_450",
+   "ar": "가게를 해요.",
+   "oq": "gagereul haeyo",
+   "uz": "Doʻkonim bor."
+  },
+  {
+   "id": "ko_451",
+   "ar": "일을 찾고 있어요.",
+   "oq": "ireul chatgo isseoyo",
+   "uz": "Ish qidiryapman."
+  },
+  {
+   "id": "ko_452",
+   "ar": "몇 시에 끝나요?",
+   "oq": "myeot sie kkeunnayo",
+   "uz": "Soat nechada tugaydi?"
+  },
+  {
+   "id": "ko_453",
+   "ar": "오늘은 쉬는 날이에요.",
+   "oq": "oneureun swineun narieyo",
+   "uz": "Bugun dam olish kunim."
+  },
+  {
+   "id": "ko_454",
+   "ar": "할 수 있어요.",
+   "oq": "hal su isseoyo",
+   "uz": "Qila olaman.",
+   "izoh": "-(으)ㄹ 수 있어요 — «...a olaman»."
+  },
+  {
+   "id": "ko_455",
+   "ar": "할 수 없어요.",
+   "oq": "hal su eopseoyo",
+   "uz": "Qila olmayman."
+  },
+  {
+   "id": "ko_456",
+   "ar": "운전할 수 있어요?",
+   "oq": "unjeonhal su isseoyo",
+   "uz": "Mashina hayday olasizmi?"
+  },
+  {
+   "id": "ko_457",
+   "ar": "한국어를 조금 할 수 있어요.",
+   "oq": "hangugeoreul jogeum hal su isseoyo",
+   "uz": "Koreyscha bir oz gapira olaman."
+  },
+  {
+   "id": "ko_458",
+   "ar": "지금 가야 해요.",
+   "oq": "jigeum gaya haeyo",
+   "uz": "Hozir ketishim kerak."
+  },
+  {
+   "id": "ko_459",
+   "ar": "담배 피우면 안 돼요.",
+   "oq": "dambae piumyeon an dwaeyo",
+   "uz": "Chekish mumkin emas.",
+   "izoh": "-(으)면 안 돼요 — «...sa boʻlmaydi»."
+  },
+  {
+   "id": "ko_460",
+   "ar": "수업",
+   "oq": "sueop",
+   "uz": "dars"
+  },
+  {
+   "id": "ko_461",
+   "ar": "시험",
+   "oq": "siheom",
+   "uz": "imtihon"
+  },
+  {
+   "id": "ko_462",
+   "ar": "숙제",
+   "oq": "sukje",
+   "uz": "uy vazifasi"
+  },
+  {
+   "id": "ko_463",
+   "ar": "질문",
+   "oq": "jilmun",
+   "uz": "savol"
+  },
+  {
+   "id": "ko_464",
+   "ar": "질문 있어요.",
+   "oq": "jilmun isseoyo",
+   "uz": "Savolim bor."
+  },
+  {
+   "id": "ko_465",
+   "ar": "이게 무슨 뜻이에요?",
+   "oq": "ige museun tteusieyo",
+   "uz": "Bu nima degani?"
+  },
+  {
+   "id": "ko_466",
+   "ar": "한국어로 뭐예요?",
+   "oq": "hangugeoro mwoyeyo",
+   "uz": "Koreyscha qanday boʻladi?"
+  },
+  {
+   "id": "ko_467",
+   "ar": "여권",
+   "oq": "yeogwon",
+   "uz": "pasport"
+  },
+  {
+   "id": "ko_468",
+   "ar": "짐",
+   "oq": "jim",
+   "uz": "yuk"
+  },
+  {
+   "id": "ko_469",
+   "ar": "비행기 표",
+   "oq": "bihaenggi pyo",
+   "uz": "samolyot chiptasi"
+  },
+  {
+   "id": "ko_470",
+   "ar": "출발",
+   "oq": "chulbal",
+   "uz": "joʻnash"
+  },
+  {
+   "id": "ko_471",
+   "ar": "도착",
+   "oq": "dochak",
+   "uz": "yetib kelish"
+  },
+  {
+   "id": "ko_472",
+   "ar": "왕복",
+   "oq": "wangbok",
+   "uz": "borish-kelish"
+  },
+  {
+   "id": "ko_473",
+   "ar": "몇 시에 출발해요?",
+   "oq": "myeot sie chulbalhaeyo",
+   "uz": "Soat nechada joʻnaydi?"
+  },
+  {
+   "id": "ko_474",
+   "ar": "비행기가 늦어졌어요.",
+   "oq": "bihaenggiga neujeojyeosseoyo",
+   "uz": "Samolyot kechikdi."
+  },
+  {
+   "id": "ko_475",
+   "ar": "짐을 잃어버렸어요.",
+   "oq": "jimeul ireobeoryeosseoyo",
+   "uz": "Yukimni yoʻqotdim."
+  },
+  {
+   "id": "ko_476",
+   "ar": "창가 자리로 주세요.",
+   "oq": "changga jariro juseyo",
+   "uz": "Deraza yonidan bering."
+  },
+  {
+   "id": "ko_477",
+   "ar": "사진 찍어 주세요.",
+   "oq": "sajin jjigeo juseyo",
+   "uz": "Suratga olib qoʻying."
+  },
+  {
+   "id": "ko_478",
+   "ar": "좋은 여행 되세요!",
+   "oq": "joeun yeohaeng doeseyo",
+   "uz": "Yaxshi sayohat boʻlsin!"
+  },
+  {
+   "id": "ko_479",
+   "ar": "예약했어요.",
+   "oq": "yeyakaesseoyo",
+   "uz": "Bron qilganman."
+  },
+  {
+   "id": "ko_480",
+   "ar": "방 있어요?",
+   "oq": "bang isseoyo",
+   "uz": "Boʻsh xona bormi?"
+  },
+  {
+   "id": "ko_481",
+   "ar": "두 사람이에요.",
+   "oq": "du saramieyo",
+   "uz": "Ikki odam."
+  },
+  {
+   "id": "ko_482",
+   "ar": "사흘 있을 거예요.",
+   "oq": "saheul isseul geoyeyo",
+   "uz": "Uch kun turaman."
+  },
+  {
+   "id": "ko_483",
+   "ar": "아침 식사 포함이에요?",
+   "oq": "achim siksa pohamieyo",
+   "uz": "Nonushta kiradimi?"
+  },
+  {
+   "id": "ko_484",
+   "ar": "와이파이 비밀번호가 뭐예요?",
+   "oq": "waipai bimilbeonhoga mwoyeyo",
+   "uz": "Wi-Fi paroli nima?"
+  },
+  {
+   "id": "ko_485",
+   "ar": "도와줄 수 있어요?",
+   "oq": "dowajul su isseoyo",
+   "uz": "Yordam bera olasizmi?"
+  },
+  {
+   "id": "ko_486",
+   "ar": "여권을 잃어버렸어요.",
+   "oq": "yeogwoneul ireobeoryeosseoyo",
+   "uz": "Pasportimni yoʻqotdim."
+  },
+  {
+   "id": "ko_487",
+   "ar": "에어컨이 안 돼요.",
+   "oq": "eeokeoni an dwaeyo",
+   "uz": "Konditsioner ishlamayapti."
+  },
+  {
+   "id": "ko_488",
+   "ar": "경찰을 불러 주세요!",
+   "oq": "gyeongchareul bulleo juseyo",
+   "uz": "Politsiya chaqiring!"
+  },
+  {
+   "id": "ko_489",
+   "ar": "대사관이 어디예요?",
+   "oq": "daesagwani eodiyeyo",
+   "uz": "Elchixona qayerda?"
+  },
+  {
+   "id": "ko_490",
+   "ar": "도매",
+   "oq": "domae",
+   "uz": "ulgurji"
+  },
+  {
+   "id": "ko_491",
+   "ar": "상품",
+   "oq": "sangpum",
+   "uz": "tovar"
+  },
+  {
+   "id": "ko_492",
+   "ar": "품질",
+   "oq": "pumjil",
+   "uz": "sifat (tovar)"
+  },
+  {
+   "id": "ko_493",
+   "ar": "배송",
+   "oq": "baesong",
+   "uz": "yetkazib berish"
+  },
+  {
+   "id": "ko_494",
+   "ar": "주문",
+   "oq": "jumun",
+   "uz": "buyurtma"
+  },
+  {
+   "id": "ko_664",
+   "ar": "창고",
+   "oq": "changgo",
+   "uz": "ombor"
+  },
+  {
+   "id": "ko_495",
+   "ar": "도매 가격이 얼마예요?",
+   "oq": "domae gagyeogi eolmayeyo",
+   "uz": "Ulgurji narxi qancha?"
+  },
+  {
+   "id": "ko_496",
+   "ar": "백 개 필요해요.",
+   "oq": "baek gae piryohaeyo",
+   "uz": "Yuz dona kerak."
+  },
+  {
+   "id": "ko_497",
+   "ar": "샘플 있어요?",
+   "oq": "saempeul isseoyo",
+   "uz": "Namunasi bormi?"
+  },
+  {
+   "id": "ko_498",
+   "ar": "재고 있어요?",
+   "oq": "jaego isseoyo",
+   "uz": "Omborda bormi?"
+  },
+  {
+   "id": "ko_499",
+   "ar": "언제 받을 수 있어요?",
+   "oq": "eonje badeul su isseoyo",
+   "uz": "Qachon olsam boʻladi?"
+  },
+  {
+   "id": "ko_500",
+   "ar": "품질이 좋아요.",
+   "oq": "pumjiri joayo",
+   "uz": "Sifati yaxshi."
+  },
+  {
+   "id": "ko_501",
+   "ar": "우즈베키스탄으로 보낼 수 있어요?",
+   "oq": "ujeubekiseutaneuro bonael su isseoyo",
+   "uz": "Oʻzbekistonga yubora olasizmi?"
+  },
+  {
+   "id": "ko_502",
+   "ar": "배송비가 얼마예요?",
+   "oq": "baesongbiga eolmayeyo",
+   "uz": "Yetkazib berish necha pul?"
+  },
+  {
+   "id": "ko_503",
+   "ar": "조금 깎아 주세요.",
+   "oq": "jogeum kkakka juseyo",
+   "uz": "Ozgina chegirma qiling."
+  },
+  {
+   "id": "ko_504",
+   "ar": "이거 고장 났어요.",
+   "oq": "igeo gojang nasseoyo",
+   "uz": "Bu buzuq ekan."
+  },
+  {
+   "id": "ko_505",
+   "ar": "교환할 수 있어요?",
+   "oq": "gyohwanhal su isseoyo",
+   "uz": "Almashtirsam boʻladimi?"
+  },
+  {
+   "id": "ko_506",
+   "ar": "환불해 주세요.",
+   "oq": "hwanbulhae juseyo",
+   "uz": "Pulini qaytarib bering."
+  },
+  {
+   "id": "ko_507",
+   "ar": "한국에 가 본 적이 있어요?",
+   "oq": "hanguge ga bon jeogi isseoyo",
+   "uz": "Koreyaga borganmisiz?",
+   "izoh": "-아/어 본 적이 있다 — «...ib koʻrgan»."
+  },
+  {
+   "id": "ko_508",
+   "ar": "한 번 가 봤어요.",
+   "oq": "han beon ga bwasseoyo",
+   "uz": "Bir marta borganman."
+  },
+  {
+   "id": "ko_509",
+   "ar": "한 번도 안 가 봤어요.",
+   "oq": "han beondo an ga bwasseoyo",
+   "uz": "Biror marta ham bormaganman."
+  },
+  {
+   "id": "ko_510",
+   "ar": "어렸을 때 시골에 살았어요.",
+   "oq": "eoryeosseul ttae sigore sarasseoyo",
+   "uz": "Bolaligimda qishloqda yashaganman."
+  },
+  {
+   "id": "ko_511",
+   "ar": "그날을 잊을 수 없어요.",
+   "oq": "geunareul ijeul su eopseoyo",
+   "uz": "Oʻsha kunni unutolmayman."
+  },
+  {
+   "id": "ko_512",
+   "ar": "기억나요?",
+   "oq": "gieongnayo",
+   "uz": "Esingizdami?"
+  },
+  {
+   "id": "ko_513",
+   "ar": "먼저",
+   "oq": "meonjeo",
+   "uz": "avval"
+  },
+  {
+   "id": "ko_514",
+   "ar": "그다음에",
+   "oq": "geudaeume",
+   "uz": "undan keyin"
+  },
+  {
+   "id": "ko_515",
+   "ar": "갑자기",
+   "oq": "gapjagi",
+   "uz": "birdan"
+  },
+  {
+   "id": "ko_516",
+   "ar": "드디어",
+   "oq": "deudieo",
+   "uz": "nihoyat"
+  },
+  {
+   "id": "ko_517",
+   "ar": "그때",
+   "oq": "geuttae",
+   "uz": "oʻsha payt"
+  },
+  {
+   "id": "ko_518",
+   "ar": "추억",
+   "oq": "chueok",
+   "uz": "xotira"
+  },
+  {
+   "id": "ko_519",
+   "ar": "집에 갔는데 아무도 없었어요.",
+   "oq": "jibe ganneunde amudo eopseosseoyo",
+   "uz": "Uyga borsam, hech kim yoʻq ekan.",
+   "izoh": "-는데 — voqeaga kirish: «...sam»."
+  },
+  {
+   "id": "ko_520",
+   "ar": "밥을 먹고 나갔어요.",
+   "oq": "babeul meokgo nagasseoyo",
+   "uz": "Ovqatlanib, chiqib ketdim."
+  },
+  {
+   "id": "ko_521",
+   "ar": "길을 걷다가 친구를 만났어요.",
+   "oq": "gireul geotdaga chingureul mannasseoyo",
+   "uz": "Yoʻlda ketayotib doʻstimni uchratdim."
+  },
+  {
+   "id": "ko_522",
+   "ar": "깜짝 놀랐어요.",
+   "oq": "kkamjjak nollasseoyo",
+   "uz": "Juda hayron qoldim."
+  },
+  {
+   "id": "ko_523",
+   "ar": "정말 많이 웃었어요.",
+   "oq": "jeongmal mani useosseoyo",
+   "uz": "Rosa kuldik."
+  },
+  {
+   "id": "ko_524",
+   "ar": "좋은 경험이었어요.",
+   "oq": "joeun gyeongheomieosseoyo",
+   "uz": "Yaxshi tajriba boʻldi."
+  },
+  {
+   "id": "ko_525",
+   "ar": "제 생각에는",
+   "oq": "je saenggageneun",
+   "uz": "menimcha"
+  },
+  {
+   "id": "ko_526",
+   "ar": "생각하다",
+   "oq": "saenggakada",
+   "uz": "oʻylamoq"
+  },
+  {
+   "id": "ko_527",
+   "ar": "맞아요.",
+   "oq": "majayo",
+   "uz": "Toʻgʻri."
+  },
+  {
+   "id": "ko_528",
+   "ar": "동의해요.",
+   "oq": "donguihaeyo",
+   "uz": "Qoʻshilaman."
+  },
+  {
+   "id": "ko_529",
+   "ar": "잘 모르겠어요.",
+   "oq": "jal moreugesseoyo",
+   "uz": "Yaxshi bilmadim."
+  },
+  {
+   "id": "ko_530",
+   "ar": "그럴 수도 있어요.",
+   "oq": "geureol sudo isseoyo",
+   "uz": "Shunday boʻlishi ham mumkin."
+  },
+  {
+   "id": "ko_531",
+   "ar": "어떻게 생각하세요?",
+   "oq": "eotteoke saenggakaseyo",
+   "uz": "Nima deb oʻylaysiz?"
+  },
+  {
+   "id": "ko_532",
+   "ar": "좋은 생각인 것 같아요.",
+   "oq": "joeun saenggagin geot gatayo",
+   "uz": "Yaxshi fikrga oʻxshaydi.",
+   "izoh": "-(으)ㄴ 것 같아요 — fikrni yumshoq aytish."
+  },
+  {
+   "id": "ko_533",
+   "ar": "저는 다르게 생각해요.",
+   "oq": "jeoneun dareuge saenggakaeyo",
+   "uz": "Men boshqacha oʻylayman."
+  },
+  {
+   "id": "ko_534",
+   "ar": "너무 비싼 것 같아요.",
+   "oq": "neomu bissan geot gatayo",
+   "uz": "Juda qimmatga oʻxshaydi."
+  },
+  {
+   "id": "ko_535",
+   "ar": "비가 올 것 같아요.",
+   "oq": "biga ol geot gatayo",
+   "uz": "Yomgʻir yogʻadiganga oʻxshaydi."
+  },
+  {
+   "id": "ko_536",
+   "ar": "그건 좀 어려워요.",
+   "oq": "geugeon jom eoryeowoyo",
+   "uz": "Bu biroz qiyin."
+  },
+  {
+   "id": "ko_537",
+   "ar": "왜냐하면",
+   "oq": "waenyahamyeon",
+   "uz": "chunki"
+  },
+  {
+   "id": "ko_538",
+   "ar": "그래서",
+   "oq": "geuraeseo",
+   "uz": "shuning uchun"
+  },
+  {
+   "id": "ko_539",
+   "ar": "하지만",
+   "oq": "hajiman",
+   "uz": "lekin"
+  },
+  {
+   "id": "ko_540",
+   "ar": "그리고",
+   "oq": "geurigo",
+   "uz": "va, hamda"
+  },
+  {
+   "id": "ko_541",
+   "ar": "예를 들면",
+   "oq": "yereul deulmyeon",
+   "uz": "masalan"
+  },
+  {
+   "id": "ko_542",
+   "ar": "그래도",
+   "oq": "geuraedo",
+   "uz": "shunga qaramay"
+  },
+  {
+   "id": "ko_543",
+   "ar": "비가 와서 못 갔어요.",
+   "oq": "biga waseo mot gasseoyo",
+   "uz": "Yomgʻir yoqqani uchun bora olmadim.",
+   "izoh": "-아/어서 — sabab: «...gani uchun»."
+  },
+  {
+   "id": "ko_544",
+   "ar": "비싸지만 좋아요.",
+   "oq": "bissajiman joayo",
+   "uz": "Qimmat, lekin yaxshi."
+  },
+  {
+   "id": "ko_545",
+   "ar": "바쁘니까 나중에 해요.",
+   "oq": "bappeunikka najunge haeyo",
+   "uz": "Bandmiz, keyin qilaylik."
+  },
+  {
+   "id": "ko_546",
+   "ar": "늦어서 죄송합니다.",
+   "oq": "neujeoseo joesonghamnida",
+   "uz": "Kechikkanim uchun uzr."
+  },
+  {
+   "id": "ko_547",
+   "ar": "어려워도 해 볼게요.",
+   "oq": "eoryeowodo hae bolgeyo",
+   "uz": "Qiyin boʻlsa ham urinib koʻraman."
+  },
+  {
+   "id": "ko_548",
+   "ar": "시간이 있으면 오세요.",
+   "oq": "sigani isseumyeon oseyo",
+   "uz": "Vaqtingiz boʻlsa, keling.",
+   "izoh": "-(으)면 — «-sa»."
+  },
+  {
+   "id": "ko_549",
+   "ar": "비가 오면 집에 있을 거예요.",
+   "oq": "biga omyeon jibe isseul geoyeyo",
+   "uz": "Yomgʻir yogʻsa, uyda boʻlaman."
+  },
+  {
+   "id": "ko_550",
+   "ar": "도움이 필요하면 전화하세요.",
+   "oq": "doumi piryohamyeon jeonhwahaseyo",
+   "uz": "Yordam kerak boʻlsa, qoʻngʻiroq qiling."
+  },
+  {
+   "id": "ko_551",
+   "ar": "돈이 많으면 집을 사고 싶어요.",
+   "oq": "doni maneumyeon jibeul sago sipeoyo",
+   "uz": "Pulim koʻp boʻlsa, uy olgim keladi."
+  },
+  {
+   "id": "ko_552",
+   "ar": "버튼을 누르면 열려요.",
+   "oq": "beoteuneul nureumyeon yeollyeoyo",
+   "uz": "Tugmani bossangiz, ochiladi."
+  },
+  {
+   "id": "ko_553",
+   "ar": "조심하세요.",
+   "oq": "josimhaseyo",
+   "uz": "Ehtiyot boʻling."
+  },
+  {
+   "id": "ko_554",
+   "ar": "걱정하지 마세요.",
+   "oq": "geokjeonghaji maseyo",
+   "uz": "Xavotir olmang.",
+   "izoh": "-지 마세요 — «...mang»."
+  },
+  {
+   "id": "ko_555",
+   "ar": "서두르지 마세요.",
+   "oq": "seodureuji maseyo",
+   "uz": "Shoshilmang."
+  },
+  {
+   "id": "ko_556",
+   "ar": "포기하지 마세요.",
+   "oq": "pogihaji maseyo",
+   "uz": "Taslim boʻlmang."
+  },
+  {
+   "id": "ko_557",
+   "ar": "한번 해 보세요.",
+   "oq": "hanbeon hae boseyo",
+   "uz": "Bir sinab koʻring."
+  },
+  {
+   "id": "ko_558",
+   "ar": "힘내세요!",
+   "oq": "himnaeseyo",
+   "uz": "Boʻsh kelmang!"
+  },
+  {
+   "id": "ko_559",
+   "ar": "쉬는 게 좋겠어요.",
+   "oq": "swineun ge jokesseoyo",
+   "uz": "Dam olgan yaxshi."
+  },
+  {
+   "id": "ko_560",
+   "ar": "의사에게 물어보세요.",
+   "oq": "uisaege mureoboseyo",
+   "uz": "Shifokordan soʻrang."
+  },
+  {
+   "id": "ko_561",
+   "ar": "잘 될 거예요.",
+   "oq": "jal doel geoyeyo",
+   "uz": "Hammasi yaxshi boʻladi."
+  },
+  {
+   "id": "ko_562",
+   "ar": "천천히 생각해 보세요.",
+   "oq": "cheoncheonhi saenggakae boseyo",
+   "uz": "Shoshilmay oʻylab koʻring."
+  },
+  {
+   "id": "ko_563",
+   "ar": "연습하면 쉬워져요.",
+   "oq": "yeonseupamyeon swiwojyeoyo",
+   "uz": "Mashq qilsangiz, osonlashadi."
+  },
+  {
+   "id": "ko_564",
+   "ar": "행복해요",
+   "oq": "haengbokaeyo",
+   "uz": "baxtliman"
+  },
+  {
+   "id": "ko_565",
+   "ar": "슬퍼요",
+   "oq": "seulpeoyo",
+   "uz": "xafaman"
+  },
+  {
+   "id": "ko_566",
+   "ar": "화났어요",
+   "oq": "hwanasseoyo",
+   "uz": "jahlim chiqdi"
+  },
+  {
+   "id": "ko_567",
+   "ar": "무서워요",
+   "oq": "museowoyo",
+   "uz": "qoʻrqyapman"
+  },
+  {
+   "id": "ko_568",
+   "ar": "심심해요",
+   "oq": "simsimhaeyo",
+   "uz": "zerikdim"
+  },
+  {
+   "id": "ko_569",
+   "ar": "기뻐요",
+   "oq": "gippeoyo",
+   "uz": "xursandman"
+  },
+  {
+   "id": "ko_570",
+   "ar": "왜 슬퍼요?",
+   "oq": "wae seulpeoyo",
+   "uz": "Nega xafasiz?"
+  },
+  {
+   "id": "ko_571",
+   "ar": "기분이 좋아요.",
+   "oq": "gibuni joayo",
+   "uz": "Kayfiyatim yaxshi."
+  },
+  {
+   "id": "ko_572",
+   "ar": "시험 때문에 긴장돼요.",
+   "oq": "siheom ttaemune ginjangdwaeyo",
+   "uz": "Imtihon tufayli hayajondaman.",
+   "izoh": "때문에 — «tufayli»."
+  },
+  {
+   "id": "ko_573",
+   "ar": "보고 싶었어요.",
+   "oq": "bogo sipeosseoyo",
+   "uz": "Sogʻindim."
+  },
+  {
+   "id": "ko_574",
+   "ar": "정말 자랑스러워요.",
+   "oq": "jeongmal jarangseureowoyo",
+   "uz": "Juda faxrlanaman."
+  },
+  {
+   "id": "ko_575",
+   "ar": "마음에 들어요.",
+   "oq": "maeume deureoyo",
+   "uz": "Koʻnglimga yoqdi."
+  },
+  {
+   "id": "ko_576",
+   "ar": "제 잘못이에요.",
+   "oq": "je jalmosieyo",
+   "uz": "Bu mening aybim."
+  },
+  {
+   "id": "ko_577",
+   "ar": "용서해 주세요.",
+   "oq": "yongseohae juseyo",
+   "uz": "Kechiring meni."
+  },
+  {
+   "id": "ko_578",
+   "ar": "이해해요.",
+   "oq": "ihaehaeyo",
+   "uz": "Tushunaman."
+  },
+  {
+   "id": "ko_579",
+   "ar": "울지 마세요.",
+   "oq": "ulji maseyo",
+   "uz": "Yigʻlamang."
+  },
+  {
+   "id": "ko_580",
+   "ar": "제가 도와줄게요.",
+   "oq": "jega dowajulgeyo",
+   "uz": "Men yordam beraman."
+  },
+  {
+   "id": "ko_581",
+   "ar": "고마워서 어떡해요.",
+   "oq": "gomawoseo eotteokaeyo",
+   "uz": "Qanday rahmat aytsam ekan."
+  },
+  {
+   "id": "ko_582",
+   "ar": "뉴스",
+   "oq": "nyuseu",
+   "uz": "yangiliklar"
+  },
+  {
+   "id": "ko_583",
+   "ar": "신문",
+   "oq": "sinmun",
+   "uz": "gazeta"
+  },
+  {
+   "id": "ko_584",
+   "ar": "사실",
+   "oq": "sasil",
+   "uz": "fakt, haqiqat"
+  },
+  {
+   "id": "ko_585",
+   "ar": "거짓말",
+   "oq": "geojinmal",
+   "uz": "yolgʻon"
+  },
+  {
+   "id": "ko_586",
+   "ar": "인터넷",
+   "oq": "inteonet",
+   "uz": "internet"
+  },
+  {
+   "id": "ko_587",
+   "ar": "사건",
+   "oq": "sageon",
+   "uz": "voqea"
+  },
+  {
+   "id": "ko_588",
+   "ar": "그 소식 들었어요?",
+   "oq": "geu sosik deureosseoyo",
+   "uz": "Bu xabarni eshitdingizmi?"
+  },
+  {
+   "id": "ko_589",
+   "ar": "내일 온다고 했어요.",
+   "oq": "naeil ondago haesseoyo",
+   "uz": "Ertaga kelaman, dedi.",
+   "izoh": "-다고 했어요 — «...deb aytdi»."
+  },
+  {
+   "id": "ko_590",
+   "ar": "기다리라고 했어요.",
+   "oq": "gidarirago haesseoyo",
+   "uz": "Kutib tur, dedi."
+  },
+  {
+   "id": "ko_591",
+   "ar": "어디 사는지 몰라요.",
+   "oq": "eodi saneunji mollayo",
+   "uz": "Qayerda yashashini bilmayman."
+  },
+  {
+   "id": "ko_592",
+   "ar": "가격이 오른대요.",
+   "oq": "gagyeogi oreundaeyo",
+   "uz": "Narx oshar emish."
+  },
+  {
+   "id": "ko_593",
+   "ar": "믿을 수 없어요.",
+   "oq": "mideul su eopseoyo",
+   "uz": "Ishonolmayman."
+  },
+  {
+   "id": "ko_594",
+   "ar": "댓글",
+   "oq": "daetgeul",
+   "uz": "izoh"
+  },
+  {
+   "id": "ko_595",
+   "ar": "영상",
+   "oq": "yeongsang",
+   "uz": "video"
+  },
+  {
+   "id": "ko_596",
+   "ar": "올리다",
+   "oq": "ollida",
+   "uz": "joylamoq (internetga)"
+  },
+  {
+   "id": "ko_597",
+   "ar": "검색하다",
+   "oq": "geomsaekada",
+   "uz": "qidirmoq (internetda)"
+  },
+  {
+   "id": "ko_598",
+   "ar": "확인하다",
+   "oq": "hwaginhada",
+   "uz": "tekshirmoq"
+  },
+  {
+   "id": "ko_599",
+   "ar": "다 믿지 마세요.",
+   "oq": "da mitji maseyo",
+   "uz": "Hammasiga ishonmang."
+  },
+  {
+   "id": "ko_600",
+   "ar": "면접",
+   "oq": "myeonjeop",
+   "uz": "ish suhbati"
+  },
+  {
+   "id": "ko_601",
+   "ar": "이력서",
+   "oq": "iryeokseo",
+   "uz": "rezyume"
+  },
+  {
+   "id": "ko_602",
+   "ar": "경험",
+   "oq": "gyeongheom",
+   "uz": "tajriba"
+  },
+  {
+   "id": "ko_603",
+   "ar": "목표",
+   "oq": "mokpyo",
+   "uz": "maqsad"
+  },
+  {
+   "id": "ko_604",
+   "ar": "계약서",
+   "oq": "gyeyakseo",
+   "uz": "shartnoma"
+  },
+  {
+   "id": "ko_605",
+   "ar": "서명",
+   "oq": "seomyeong",
+   "uz": "imzo"
+  },
+  {
+   "id": "ko_606",
+   "ar": "자기소개를 해 주세요.",
+   "oq": "jagisogaereul hae juseyo",
+   "uz": "Oʻzingizni tanishtiring."
+  },
+  {
+   "id": "ko_607",
+   "ar": "장사를 오 년 했어요.",
+   "oq": "jangsareul o nyeon haesseoyo",
+   "uz": "Besh yil savdo qildim."
+  },
+  {
+   "id": "ko_608",
+   "ar": "일한 경험이 있어요.",
+   "oq": "ilhan gyeongheomi isseoyo",
+   "uz": "Ishlagan tajribam bor."
+  },
+  {
+   "id": "ko_609",
+   "ar": "왜 여기서 일하고 싶어요?",
+   "oq": "wae yeogiseo ilhago sipeoyo",
+   "uz": "Nega bu yerda ishlamoqchisiz?"
+  },
+  {
+   "id": "ko_610",
+   "ar": "빨리 배워요.",
+   "oq": "ppalli baewoyo",
+   "uz": "Tez oʻrganaman."
+  },
+  {
+   "id": "ko_611",
+   "ar": "열심히 하겠습니다.",
+   "oq": "yeolsimhi hagetseumnida",
+   "uz": "Astoydil ishlayman.",
+   "izoh": "-겠습니다 — rasmiy vaʼda."
+  },
+  {
+   "id": "ko_612",
+   "ar": "언제부터 일할 수 있어요?",
+   "oq": "eonjebuteo ilhal su isseoyo",
+   "uz": "Qachondan ishlay olasiz?"
+  },
+  {
+   "id": "ko_613",
+   "ar": "월급이 얼마예요?",
+   "oq": "wolgeubi eolmayeyo",
+   "uz": "Oylik qancha?"
+  },
+  {
+   "id": "ko_614",
+   "ar": "하루에 몇 시간 일해요?",
+   "oq": "harue myeot sigan ilhaeyo",
+   "uz": "Kuniga necha soat ishlanadi?"
+  },
+  {
+   "id": "ko_615",
+   "ar": "기숙사가 있어요?",
+   "oq": "gisuksaga isseoyo",
+   "uz": "Yotoqxona bormi?"
+  },
+  {
+   "id": "ko_616",
+   "ar": "연락드리겠습니다.",
+   "oq": "yeollakdeurigetseumnida",
+   "uz": "Siz bilan bogʻlanamiz."
+  },
+  {
+   "id": "ko_617",
+   "ar": "수고하셨습니다.",
+   "oq": "sugohasyeotseumnida",
+   "uz": "Charchamang, rahmat."
+  },
+  {
+   "id": "ko_618",
+   "ar": "화면",
+   "oq": "hwamyeon",
+   "uz": "ekran"
+  },
+  {
+   "id": "ko_619",
+   "ar": "앱",
+   "oq": "aep",
+   "uz": "ilova"
+  },
+  {
+   "id": "ko_620",
+   "ar": "비밀번호",
+   "oq": "bimilbeonho",
+   "uz": "parol"
+  },
+  {
+   "id": "ko_621",
+   "ar": "배터리",
+   "oq": "baeteori",
+   "uz": "batareya"
+  },
+  {
+   "id": "ko_622",
+   "ar": "다운로드하다",
+   "oq": "daunrodeuhada",
+   "uz": "yuklab olmoq"
+  },
+  {
+   "id": "ko_623",
+   "ar": "지우다",
+   "oq": "jiuda",
+   "uz": "oʻchirib tashlamoq"
+  },
+  {
+   "id": "ko_624",
+   "ar": "화면이 깨졌어요.",
+   "oq": "hwamyeoni kkaejyeosseoyo",
+   "uz": "Ekran sindi."
+  },
+  {
+   "id": "ko_625",
+   "ar": "휴대폰이 안 켜져요.",
+   "oq": "hyudaeponi an kyeojyeoyo",
+   "uz": "Telefon yonmayapti."
+  },
+  {
+   "id": "ko_626",
+   "ar": "인터넷이 너무 느려요.",
+   "oq": "inteonesi neomu neuryeoyo",
+   "uz": "Internet juda sekin."
+  },
+  {
+   "id": "ko_627",
+   "ar": "비밀번호를 잊어버렸어요.",
+   "oq": "bimilbeonhoreul ijeobeoryeosseoyo",
+   "uz": "Parolni unutdim."
+  },
+  {
+   "id": "ko_628",
+   "ar": "껐다가 켜 보세요.",
+   "oq": "kkeotdaga kyeo boseyo",
+   "uz": "Oʻchirib yoqib koʻring."
+  },
+  {
+   "id": "ko_629",
+   "ar": "수리비가 얼마예요?",
+   "oq": "suribiga eolmayeyo",
+   "uz": "Taʼmiri qancha turadi?"
+  },
+  {
+   "id": "ko_630",
+   "ar": "고치다",
+   "oq": "gochida",
+   "uz": "tuzatmoq"
+  },
+  {
+   "id": "ko_631",
+   "ar": "바꾸다",
+   "oq": "bakkuda",
+   "uz": "almashtirmoq"
+  },
+  {
+   "id": "ko_632",
+   "ar": "저장하다",
+   "oq": "jeojanghada",
+   "uz": "saqlamoq"
+  },
+  {
+   "id": "ko_633",
+   "ar": "내일까지 돼요?",
+   "oq": "naeilkkaji dwaeyo",
+   "uz": "Ertagacha tayyor boʻladimi?"
+  },
+  {
+   "id": "ko_634",
+   "ar": "이 부품을 바꿔야 해요.",
+   "oq": "i bupumeul bakkwoya haeyo",
+   "uz": "Bu qismni almashtirish kerak."
+  },
+  {
+   "id": "ko_635",
+   "ar": "보증이 있어요?",
+   "oq": "bojeungi isseoyo",
+   "uz": "Kafolati bormi?"
+  },
+  {
+   "id": "ko_636",
+   "ar": "문화",
+   "oq": "munhwa",
+   "uz": "madaniyat"
+  },
+  {
+   "id": "ko_637",
+   "ar": "명절",
+   "oq": "myeongjeol",
+   "uz": "milliy bayram"
+  },
+  {
+   "id": "ko_638",
+   "ar": "어른",
+   "oq": "eoreun",
+   "uz": "katta yoshli odam"
+  },
+  {
+   "id": "ko_639",
+   "ar": "예의",
+   "oq": "yeui",
+   "uz": "odob"
+  },
+  {
+   "id": "ko_640",
+   "ar": "이웃",
+   "oq": "iut",
+   "uz": "qoʻshni"
+  },
+  {
+   "id": "ko_641",
+   "ar": "전통",
+   "oq": "jeontong",
+   "uz": "anʼana"
+  },
+  {
+   "id": "ko_642",
+   "ar": "설날",
+   "oq": "seollal",
+   "uz": "Koreya yangi yili (Sollal)"
+  },
+  {
+   "id": "ko_643",
+   "ar": "추석",
+   "oq": "chuseok",
+   "uz": "hosil bayrami (Chusok)"
+  },
+  {
+   "id": "ko_644",
+   "ar": "새해 복 많이 받으세요!",
+   "oq": "saehae bok mani badeuseyo",
+   "uz": "Yangi yilingiz qutlugʻ boʻlsin!"
+  },
+  {
+   "id": "ko_645",
+   "ar": "신발을 벗어 주세요.",
+   "oq": "sinbareul beoseo juseyo",
+   "uz": "Oyoq kiyimingizni yeching."
+  },
+  {
+   "id": "ko_646",
+   "ar": "두 손으로 받으세요.",
+   "oq": "du soneuro badeuseyo",
+   "uz": "Ikki qoʻllab oling.",
+   "izoh": "Kattalardan narsa ikki qoʻllab olinadi."
+  },
+  {
+   "id": "ko_647",
+   "ar": "많이 드세요.",
+   "oq": "mani deuseyo",
+   "uz": "Koʻproq oling (dasturxonda)."
+  },
+  {
+   "id": "ko_648",
+   "ar": "또 오세요.",
+   "oq": "tto oseyo",
+   "uz": "Yana keling."
+  },
+  {
+   "id": "ko_649",
+   "ar": "시작이 반이다.",
+   "oq": "sijagi banida",
+   "uz": "Boshlash — ishning yarmi."
+  },
+  {
+   "id": "ko_650",
+   "ar": "티끌 모아 태산.",
+   "oq": "tikkeul moa taesan",
+   "uz": "Tomchilab koʻl boʻladi."
+  },
+  {
+   "id": "ko_651",
+   "ar": "고생 끝에 낙이 온다.",
+   "oq": "gosaeng kkeute nagi onda",
+   "uz": "Mehnatning tagi rohat."
+  },
+  {
+   "id": "ko_652",
+   "ar": "백문이 불여일견.",
+   "oq": "baengmuni buryeoilgyeon",
+   "uz": "Yuz marta eshitgandan bir marta koʻrgan yaxshi."
+  },
+  {
+   "id": "ko_653",
+   "ar": "천 리 길도 한 걸음부터.",
+   "oq": "cheon ri gildo han georeumbuteo",
+   "uz": "Ming chaqirimlik yoʻl bir qadamdan boshlanadi."
   }
  ],
  "units": [
@@ -2194,6 +4502,677 @@
      "ko_283"
     ]
    ]
+  },
+  {
+   "id": "ko12",
+   "nom": "Kundalik hayot",
+   "tavsif": "Kun tartibi va odatlar",
+   "ikon": "sun",
+   "cefr": "A2",
+   "darslar": [
+    [
+     "ko_284",
+     "ko_285",
+     "ko_286",
+     "ko_287",
+     "ko_288",
+     "ko_289"
+    ],
+    [
+     "ko_290",
+     "ko_291",
+     "ko_292",
+     "ko_293",
+     "ko_294",
+     "ko_295"
+    ],
+    [
+     "ko_296",
+     "ko_297",
+     "ko_298",
+     "ko_299",
+     "ko_654",
+     "ko_300"
+    ],
+    [
+     "ko_301",
+     "ko_302",
+     "ko_303",
+     "ko_304",
+     "ko_305",
+     "ko_306"
+    ]
+   ]
+  },
+  {
+   "id": "ko13",
+   "nom": "Telefonda",
+   "tavsif": "Hozirgi ishlar va qoʻngʻiroq",
+   "ikon": "phone",
+   "cefr": "A2",
+   "darslar": [
+    [
+     "ko_307",
+     "ko_308",
+     "ko_309",
+     "ko_310",
+     "ko_311",
+     "ko_312"
+    ],
+    [
+     "ko_655",
+     "ko_313",
+     "ko_314",
+     "ko_315",
+     "ko_316",
+     "ko_317"
+    ],
+    [
+     "ko_318",
+     "ko_319",
+     "ko_320",
+     "ko_321",
+     "ko_322",
+     "ko_323"
+    ],
+    [
+     "ko_324",
+     "ko_325",
+     "ko_656",
+     "ko_326",
+     "ko_327"
+    ]
+   ]
+  },
+  {
+   "id": "ko14",
+   "nom": "Oʻtgan zamon",
+   "tavsif": "Kecha nima qildingiz?",
+   "ikon": "calendar",
+   "cefr": "A2",
+   "darslar": [
+    [
+     "ko_328",
+     "ko_329",
+     "ko_330",
+     "ko_331",
+     "ko_332",
+     "ko_333"
+    ],
+    [
+     "ko_334",
+     "ko_335",
+     "ko_336",
+     "ko_337",
+     "ko_338",
+     "ko_339"
+    ],
+    [
+     "ko_340",
+     "ko_341",
+     "ko_342",
+     "ko_343",
+     "ko_344",
+     "ko_345"
+    ],
+    [
+     "ko_346",
+     "ko_347",
+     "ko_348",
+     "ko_349",
+     "ko_350",
+     "ko_351"
+    ]
+   ]
+  },
+  {
+   "id": "ko15",
+   "nom": "Rejalar",
+   "tavsif": "Kelasi zamon va taklif",
+   "ikon": "calendar-check",
+   "cefr": "A2",
+   "darslar": [
+    [
+     "ko_352",
+     "ko_353",
+     "ko_354",
+     "ko_355",
+     "ko_356",
+     "ko_357"
+    ],
+    [
+     "ko_358",
+     "ko_359",
+     "ko_360",
+     "ko_361",
+     "ko_362",
+     "ko_363"
+    ],
+    [
+     "ko_364",
+     "ko_365",
+     "ko_366",
+     "ko_367",
+     "ko_368",
+     "ko_369"
+    ],
+    [
+     "ko_370",
+     "ko_371",
+     "ko_372",
+     "ko_373",
+     "ko_374"
+    ]
+   ]
+  },
+  {
+   "id": "ko16",
+   "nom": "Ob-havo va qiyoslash",
+   "tavsif": "Fasllar, 더 va 제일",
+   "ikon": "cloud-sun",
+   "cefr": "A2",
+   "darslar": [
+    [
+     "ko_375",
+     "ko_376",
+     "ko_377",
+     "ko_378",
+     "ko_379",
+     "ko_380"
+    ],
+    [
+     "ko_381",
+     "ko_382",
+     "ko_383",
+     "ko_384",
+     "ko_385",
+     "ko_386",
+     "ko_387"
+    ],
+    [
+     "ko_388",
+     "ko_389",
+     "ko_390",
+     "ko_391",
+     "ko_392",
+     "ko_393"
+    ],
+    [
+     "ko_657",
+     "ko_394",
+     "ko_395",
+     "ko_396",
+     "ko_397",
+     "ko_398"
+    ]
+   ]
+  },
+  {
+   "id": "ko17",
+   "nom": "Sogʻliq",
+   "tavsif": "Tana, shikoyat va dorixona",
+   "ikon": "heart-pulse",
+   "cefr": "A2+",
+   "darslar": [
+    [
+     "ko_399",
+     "ko_658",
+     "ko_400",
+     "ko_401",
+     "ko_402",
+     "ko_659"
+    ],
+    [
+     "ko_403",
+     "ko_660",
+     "ko_404",
+     "ko_405",
+     "ko_406",
+     "ko_407"
+    ],
+    [
+     "ko_408",
+     "ko_409",
+     "ko_410",
+     "ko_411",
+     "ko_412",
+     "ko_413"
+    ],
+    [
+     "ko_414",
+     "ko_415",
+     "ko_416",
+     "ko_417",
+     "ko_418",
+     "ko_419"
+    ]
+   ]
+  },
+  {
+   "id": "ko18",
+   "nom": "Restoranda",
+   "tavsif": "Buyurtma, maza va hisob",
+   "ikon": "utensils",
+   "cefr": "A2+",
+   "darslar": [
+    [
+     "ko_420",
+     "ko_421",
+     "ko_422",
+     "ko_423",
+     "ko_424",
+     "ko_425"
+    ],
+    [
+     "ko_426",
+     "ko_427",
+     "ko_661",
+     "ko_428",
+     "ko_429",
+     "ko_430"
+    ],
+    [
+     "ko_431",
+     "ko_432",
+     "ko_433",
+     "ko_434",
+     "ko_435",
+     "ko_436",
+     "ko_437"
+    ],
+    [
+     "ko_438",
+     "ko_439",
+     "ko_662",
+     "ko_440",
+     "ko_441",
+     "ko_442"
+    ]
+   ]
+  },
+  {
+   "id": "ko19",
+   "nom": "Ish va oʻqish",
+   "tavsif": "«Qila olaman» va «kerak»",
+   "ikon": "briefcase",
+   "cefr": "A2+",
+   "darslar": [
+    [
+     "ko_663",
+     "ko_443",
+     "ko_444",
+     "ko_445",
+     "ko_446",
+     "ko_447"
+    ],
+    [
+     "ko_448",
+     "ko_449",
+     "ko_450",
+     "ko_451",
+     "ko_452",
+     "ko_453"
+    ],
+    [
+     "ko_454",
+     "ko_455",
+     "ko_456",
+     "ko_457",
+     "ko_458",
+     "ko_459"
+    ],
+    [
+     "ko_460",
+     "ko_461",
+     "ko_462",
+     "ko_463",
+     "ko_464",
+     "ko_465",
+     "ko_466"
+    ]
+   ]
+  },
+  {
+   "id": "ko20",
+   "nom": "Sayohatda",
+   "tavsif": "Aeroport, mehmonxona va muammolar",
+   "ikon": "plane",
+   "cefr": "A2+",
+   "darslar": [
+    [
+     "ko_467",
+     "ko_468",
+     "ko_469",
+     "ko_470",
+     "ko_471",
+     "ko_472"
+    ],
+    [
+     "ko_473",
+     "ko_474",
+     "ko_475",
+     "ko_476",
+     "ko_477",
+     "ko_478"
+    ],
+    [
+     "ko_479",
+     "ko_480",
+     "ko_481",
+     "ko_482",
+     "ko_483",
+     "ko_484"
+    ],
+    [
+     "ko_485",
+     "ko_486",
+     "ko_487",
+     "ko_488",
+     "ko_489"
+    ]
+   ]
+  },
+  {
+   "id": "ko21",
+   "nom": "Savdo ishlari",
+   "tavsif": "Buyurtma, narx va yetkazib berish",
+   "ikon": "handshake",
+   "cefr": "A2+",
+   "darslar": [
+    [
+     "ko_490",
+     "ko_491",
+     "ko_492",
+     "ko_493",
+     "ko_494",
+     "ko_664"
+    ],
+    [
+     "ko_495",
+     "ko_496",
+     "ko_497",
+     "ko_498",
+     "ko_499",
+     "ko_500"
+    ],
+    [
+     "ko_501",
+     "ko_502",
+     "ko_503",
+     "ko_504",
+     "ko_505",
+     "ko_506"
+    ]
+   ]
+  },
+  {
+   "id": "ko22",
+   "nom": "Tajriba va xotira",
+   "tavsif": "«...ganmisiz?» va hikoya qilish",
+   "ikon": "book-open",
+   "cefr": "B1",
+   "darslar": [
+    [
+     "ko_507",
+     "ko_508",
+     "ko_509",
+     "ko_510",
+     "ko_511",
+     "ko_512"
+    ],
+    [
+     "ko_513",
+     "ko_514",
+     "ko_515",
+     "ko_516",
+     "ko_517",
+     "ko_518"
+    ],
+    [
+     "ko_519",
+     "ko_520",
+     "ko_521",
+     "ko_522",
+     "ko_523",
+     "ko_524"
+    ]
+   ]
+  },
+  {
+   "id": "ko23",
+   "nom": "Fikr bildirish",
+   "tavsif": "Menimcha, qoʻshilaman, chunki",
+   "ikon": "message-square",
+   "cefr": "B1",
+   "darslar": [
+    [
+     "ko_525",
+     "ko_526",
+     "ko_527",
+     "ko_528",
+     "ko_529",
+     "ko_530"
+    ],
+    [
+     "ko_531",
+     "ko_532",
+     "ko_533",
+     "ko_534",
+     "ko_535",
+     "ko_536"
+    ],
+    [
+     "ko_537",
+     "ko_538",
+     "ko_539",
+     "ko_540",
+     "ko_541",
+     "ko_542"
+    ],
+    [
+     "ko_543",
+     "ko_544",
+     "ko_545",
+     "ko_546",
+     "ko_547"
+    ]
+   ]
+  },
+  {
+   "id": "ko24",
+   "nom": "Shart va maslahat",
+   "tavsif": "«-(으)면» va maslahat berish",
+   "ikon": "circle-help",
+   "cefr": "B1",
+   "darslar": [
+    [
+     "ko_548",
+     "ko_549",
+     "ko_550",
+     "ko_551",
+     "ko_552"
+    ],
+    [
+     "ko_553",
+     "ko_554",
+     "ko_555",
+     "ko_556",
+     "ko_557",
+     "ko_558"
+    ],
+    [
+     "ko_559",
+     "ko_560",
+     "ko_561",
+     "ko_562",
+     "ko_563"
+    ]
+   ]
+  },
+  {
+   "id": "ko25",
+   "nom": "His-tuygʻular",
+   "tavsif": "Kayfiyat, uzr va qoʻllab-quvvatlash",
+   "ikon": "heart",
+   "cefr": "B1",
+   "darslar": [
+    [
+     "ko_564",
+     "ko_565",
+     "ko_566",
+     "ko_567",
+     "ko_568",
+     "ko_569"
+    ],
+    [
+     "ko_570",
+     "ko_571",
+     "ko_572",
+     "ko_573",
+     "ko_574",
+     "ko_575"
+    ],
+    [
+     "ko_576",
+     "ko_577",
+     "ko_578",
+     "ko_579",
+     "ko_580",
+     "ko_581"
+    ]
+   ]
+  },
+  {
+   "id": "ko26",
+   "nom": "Yangiliklar",
+   "tavsif": "Oʻzganing gapini yetkazish",
+   "ikon": "newspaper",
+   "cefr": "B1",
+   "darslar": [
+    [
+     "ko_582",
+     "ko_583",
+     "ko_584",
+     "ko_585",
+     "ko_586",
+     "ko_587"
+    ],
+    [
+     "ko_588",
+     "ko_589",
+     "ko_590",
+     "ko_591",
+     "ko_592",
+     "ko_593"
+    ],
+    [
+     "ko_594",
+     "ko_595",
+     "ko_596",
+     "ko_597",
+     "ko_598",
+     "ko_599"
+    ]
+   ]
+  },
+  {
+   "id": "ko27",
+   "nom": "Ish suhbati",
+   "tavsif": "Tajriba, maqsad va shartnoma",
+   "ikon": "briefcase",
+   "cefr": "B1",
+   "darslar": [
+    [
+     "ko_600",
+     "ko_601",
+     "ko_602",
+     "ko_603",
+     "ko_604",
+     "ko_605"
+    ],
+    [
+     "ko_606",
+     "ko_607",
+     "ko_608",
+     "ko_609",
+     "ko_610",
+     "ko_611"
+    ],
+    [
+     "ko_612",
+     "ko_613",
+     "ko_614",
+     "ko_615",
+     "ko_616",
+     "ko_617"
+    ]
+   ]
+  },
+  {
+   "id": "ko28",
+   "nom": "Texnika va muammolar",
+   "tavsif": "Telefon, internet va taʼmirlash",
+   "ikon": "smartphone",
+   "cefr": "B1",
+   "darslar": [
+    [
+     "ko_618",
+     "ko_619",
+     "ko_620",
+     "ko_621",
+     "ko_622",
+     "ko_623"
+    ],
+    [
+     "ko_624",
+     "ko_625",
+     "ko_626",
+     "ko_627",
+     "ko_628",
+     "ko_629"
+    ],
+    [
+     "ko_630",
+     "ko_631",
+     "ko_632",
+     "ko_633",
+     "ko_634",
+     "ko_635"
+    ]
+   ]
+  },
+  {
+   "id": "ko29",
+   "nom": "Madaniyat va odatlar",
+   "tavsif": "Bayramlar, odob va maqollar",
+   "ikon": "users",
+   "cefr": "B1",
+   "darslar": [
+    [
+     "ko_636",
+     "ko_637",
+     "ko_638",
+     "ko_639",
+     "ko_640",
+     "ko_641"
+    ],
+    [
+     "ko_642",
+     "ko_643",
+     "ko_644",
+     "ko_645",
+     "ko_646",
+     "ko_647"
+    ],
+    [
+     "ko_648",
+     "ko_649",
+     "ko_650",
+     "ko_651",
+     "ko_652",
+     "ko_653"
+    ]
+   ]
   }
  ],
  "qollanma": {
@@ -2628,6 +5607,454 @@
      ]
     }
    ]
+  },
+  "ko12": {
+   "sarlavha": "Feʼl va inkor",
+   "qoidalar": [
+    {
+     "nom": "-다 → -아요 / -어요",
+     "izoh": "Oʻzakda ㅏ, ㅗ boʻlsa 아요, boshqasida 어요, 하다 → 해요.",
+     "misollar": [
+      {
+       "ar": "일어나다",
+       "uz": "turmoq (oʻrindan)",
+       "id": "ko_284"
+      },
+      {
+       "ar": "아침을 먹어요.",
+       "uz": "Nonushta qilaman.",
+       "id": "ko_291"
+      },
+      {
+       "ar": "매일 운동해요.",
+       "uz": "Har kuni mashq qilaman.",
+       "id": "ko_295"
+      }
+     ]
+    },
+    {
+     "nom": "안 — inkor",
+     "izoh": "안 feʼldan oldin turadi: 안 마셔요 — ichmayman.",
+     "misollar": [
+      {
+       "ar": "커피를 안 마셔요.",
+       "uz": "Qahva ichmayman.",
+       "id": "ko_301"
+      }
+     ]
+    }
+   ]
+  },
+  "ko13": {
+   "sarlavha": "Davom etayotgan ish",
+   "qoidalar": [
+    {
+     "nom": "-고 있어요",
+     "izoh": "Oʻzakka qoʻshiladi: 먹다 → 먹고 있어요.",
+     "misollar": [
+      {
+       "ar": "일하고 있어요.",
+       "uz": "Ishlayapman.",
+       "id": "ko_308"
+      },
+      {
+       "ar": "밥을 먹고 있어요.",
+       "uz": "Ovqat yeyapman.",
+       "id": "ko_309"
+      }
+     ]
+    }
+   ]
+  },
+  "ko14": {
+   "sarlavha": "Oʻtgan zamon: -았/었어요",
+   "qoidalar": [
+    {
+     "nom": "Yasalishi",
+     "izoh": "가요 → 갔어요, 먹어요 → 먹었어요, 해요 → 했어요.",
+     "misollar": [
+      {
+       "ar": "갔어요",
+       "uz": "bordi, ketdi",
+       "id": "ko_328"
+      },
+      {
+       "ar": "먹었어요",
+       "uz": "yedi",
+       "id": "ko_331"
+      },
+      {
+       "ar": "했어요",
+       "uz": "qildi",
+       "id": "ko_333"
+      }
+     ]
+    }
+   ]
+  },
+  "ko15": {
+   "sarlavha": "Reja va istak",
+   "qoidalar": [
+    {
+     "nom": "-(으)ㄹ 거예요",
+     "izoh": "Kelasi zamon: 가다 → 갈 거예요, 먹다 → 먹을 거예요.",
+     "misollar": [
+      {
+       "ar": "갈 거예요",
+       "uz": "boraman (reja)",
+       "id": "ko_352"
+      },
+      {
+       "ar": "바다에 갈 거예요.",
+       "uz": "Dengizga boraman.",
+       "id": "ko_357"
+      }
+     ]
+    },
+    {
+     "nom": "-고 싶어요",
+     "izoh": "Istak: 가고 싶어요 — borgim kelyapti.",
+     "misollar": [
+      {
+       "ar": "가고 싶어요.",
+       "uz": "Borgim kelyapti.",
+       "id": "ko_358"
+      },
+      {
+       "ar": "배우고 싶어요.",
+       "uz": "Oʻrgangim kelyapti.",
+       "id": "ko_359"
+      }
+     ]
+    }
+   ]
+  },
+  "ko16": {
+   "sarlavha": "Qiyoslash",
+   "qoidalar": [
+    {
+     "nom": "보다, 더, 제일",
+     "izoh": "A가 B보다 더 ... — A B dan ...roq. 제일 — eng.",
+     "misollar": [
+      {
+       "ar": "기차가 버스보다 빨라요.",
+       "uz": "Poyezd avtobusdan tez.",
+       "id": "ko_393"
+      },
+      {
+       "ar": "제일 좋아요.",
+       "uz": "Eng yaxshisi.",
+       "id": "ko_392"
+      }
+     ]
+    }
+   ]
+  },
+  "ko17": {
+   "sarlavha": "Kerak: -아/어야 해요",
+   "qoidalar": [
+    {
+     "nom": "Yasalishi 2",
+     "izoh": "가다 → 가야 해요, 먹다 → 먹어야 해요.",
+     "misollar": [
+      {
+       "ar": "병원에 가야 해요.",
+       "uz": "Kasalxonaga borish kerak.",
+       "id": "ko_413"
+      },
+      {
+       "ar": "지금 가야 해요.",
+       "uz": "Hozir ketishim kerak.",
+       "id": "ko_458"
+      }
+     ]
+    }
+   ]
+  },
+  "ko18": {
+   "sarlavha": "Muloyim soʻrash",
+   "qoidalar": [
+    {
+     "nom": "-아/어 주세요 va 좀",
+     "izoh": "-아/어 주세요 — «...ib bering», 좀 soʻrovni yana yumshatadi.",
+     "misollar": [
+      {
+       "ar": "계산해 주세요.",
+       "uz": "Hisoblab bering.",
+       "id": "ko_177"
+      },
+      {
+       "ar": "메뉴 좀 주세요.",
+       "uz": "Menyuni bering, iltimos.",
+       "id": "ko_163"
+      }
+     ]
+    }
+   ]
+  },
+  "ko19": {
+   "sarlavha": "Qila olish va taqiq",
+   "qoidalar": [
+    {
+     "nom": "-(으)ㄹ 수 있어요 / 없어요",
+     "izoh": "할 수 있어요 — qila olaman, 할 수 없어요 — qila olmayman.",
+     "misollar": [
+      {
+       "ar": "할 수 있어요.",
+       "uz": "Qila olaman.",
+       "id": "ko_454"
+      },
+      {
+       "ar": "할 수 없어요.",
+       "uz": "Qila olmayman.",
+       "id": "ko_455"
+      }
+     ]
+    },
+    {
+     "nom": "-(으)면 안 돼요",
+     "izoh": "Taqiq: «...sa boʻlmaydi».",
+     "misollar": [
+      {
+       "ar": "담배 피우면 안 돼요.",
+       "uz": "Chekish mumkin emas.",
+       "id": "ko_459"
+      }
+     ]
+    }
+   ]
+  },
+  "ko20": {
+   "sarlavha": "Kunlarni sanash",
+   "qoidalar": [
+    {
+     "nom": "하루, 이틀, 사흘",
+     "izoh": "Bir kun, ikki kun, uch kun uchun alohida soʻzlar bor.",
+     "misollar": [
+      {
+       "ar": "사흘 있을 거예요.",
+       "uz": "Uch kun turaman.",
+       "id": "ko_482"
+      },
+      {
+       "ar": "이틀 전",
+       "uz": "ikki kun oldin",
+       "id": "ko_342"
+      }
+     ]
+    }
+   ]
+  },
+  "ko21": {
+   "sarlavha": "Sanoq soʻzlari",
+   "qoidalar": [
+    {
+     "nom": "개, 명, 장, 번",
+     "izoh": "개 — narsa, 명 — odam, 장 — varaq va chipta, 번 — marta.",
+     "misollar": [
+      {
+       "ar": "백 개 필요해요.",
+       "uz": "Yuz dona kerak.",
+       "id": "ko_496"
+      },
+      {
+       "ar": "두 명이에요.",
+       "uz": "Ikki kishimiz.",
+       "id": "ko_427"
+      }
+     ]
+    }
+   ]
+  },
+  "ko22": {
+   "sarlavha": "Tajriba haqida",
+   "qoidalar": [
+    {
+     "nom": "-아/어 보다",
+     "izoh": "«...ib koʻrmoq»: 가 봤어요 — borib koʻrganman.",
+     "misollar": [
+      {
+       "ar": "한 번 가 봤어요.",
+       "uz": "Bir marta borganman.",
+       "id": "ko_508"
+      },
+      {
+       "ar": "한국에 가 본 적이 있어요?",
+       "uz": "Koreyaga borganmisiz?",
+       "id": "ko_507"
+      }
+     ]
+    },
+    {
+     "nom": "-다가",
+     "izoh": "Bir ish davomida boshqasi yuz beradi: 걷다가.",
+     "misollar": [
+      {
+       "ar": "길을 걷다가 친구를 만났어요.",
+       "uz": "Yoʻlda ketayotib doʻstimni uchratdim.",
+       "id": "ko_521"
+      }
+     ]
+    }
+   ]
+  },
+  "ko23": {
+   "sarlavha": "Sabab bildirish",
+   "qoidalar": [
+    {
+     "nom": "-아/어서 va -(으)니까",
+     "izoh": "-아/어서 — oddiy sabab. Buyruq va taklif oldidan esa -(으)니까.",
+     "misollar": [
+      {
+       "ar": "비가 와서 못 갔어요.",
+       "uz": "Yomgʻir yoqqani uchun bora olmadim.",
+       "id": "ko_543"
+      },
+      {
+       "ar": "바쁘니까 나중에 해요.",
+       "uz": "Bandmiz, keyin qilaylik.",
+       "id": "ko_545"
+      }
+     ]
+    }
+   ]
+  },
+  "ko24": {
+   "sarlavha": "Shart va taqiq",
+   "qoidalar": [
+    {
+     "nom": "-(으)면",
+     "izoh": "Unlidan keyin 면, undoshdan keyin 으면: 오면, 있으면.",
+     "misollar": [
+      {
+       "ar": "시간이 있으면 오세요.",
+       "uz": "Vaqtingiz boʻlsa, keling.",
+       "id": "ko_548"
+      },
+      {
+       "ar": "비가 오면 집에 있을 거예요.",
+       "uz": "Yomgʻir yogʻsa, uyda boʻlaman.",
+       "id": "ko_549"
+      }
+     ]
+    },
+    {
+     "nom": "-지 마세요",
+     "izoh": "«Qilmang» deb muloyim aytish.",
+     "misollar": [
+      {
+       "ar": "걱정하지 마세요.",
+       "uz": "Xavotir olmang.",
+       "id": "ko_554"
+      },
+      {
+       "ar": "서두르지 마세요.",
+       "uz": "Shoshilmang.",
+       "id": "ko_555"
+      }
+     ]
+    }
+   ]
+  },
+  "ko25": {
+   "sarlavha": "Sababchi: 때문에",
+   "qoidalar": [
+    {
+     "nom": "Ot + 때문에",
+     "izoh": "시험 때문에 — imtihon tufayli.",
+     "misollar": [
+      {
+       "ar": "시험 때문에 긴장돼요.",
+       "uz": "Imtihon tufayli hayajondaman.",
+       "id": "ko_572"
+      }
+     ]
+    }
+   ]
+  },
+  "ko26": {
+   "sarlavha": "Oʻzganing gapi",
+   "qoidalar": [
+    {
+     "nom": "-다고 / -라고 했어요",
+     "izoh": "Xabar uchun -다고, buyruq uchun -(으)라고. Qisqasi: -대요.",
+     "misollar": [
+      {
+       "ar": "내일 온다고 했어요.",
+       "uz": "Ertaga kelaman, dedi.",
+       "id": "ko_589"
+      },
+      {
+       "ar": "기다리라고 했어요.",
+       "uz": "Kutib tur, dedi.",
+       "id": "ko_590"
+      },
+      {
+       "ar": "가격이 오른대요.",
+       "uz": "Narx oshar emish.",
+       "id": "ko_592"
+      }
+     ]
+    }
+   ]
+  },
+  "ko27": {
+   "sarlavha": "Rasmiy nutq",
+   "qoidalar": [
+    {
+     "nom": "-습니다 / -ㅂ니다",
+     "izoh": "Suhbat, yigʻilish va eʼlonda shu shakl ishlatiladi.",
+     "misollar": [
+      {
+       "ar": "열심히 하겠습니다.",
+       "uz": "Astoydil ishlayman.",
+       "id": "ko_611"
+      },
+      {
+       "ar": "연락드리겠습니다.",
+       "uz": "Siz bilan bogʻlanamiz.",
+       "id": "ko_616"
+      }
+     ]
+    }
+   ]
+  },
+  "ko28": {
+   "sarlavha": "Sinab koʻrish",
+   "qoidalar": [
+    {
+     "nom": "-아/어 보세요",
+     "izoh": "«...ib koʻring»: 껐다가 켜 보세요.",
+     "misollar": [
+      {
+       "ar": "껐다가 켜 보세요.",
+       "uz": "Oʻchirib yoqib koʻring.",
+       "id": "ko_628"
+      }
+     ]
+    }
+   ]
+  },
+  "ko29": {
+   "sarlavha": "Koreys odobi",
+   "qoidalar": [
+    {
+     "nom": "Hurmat shakllari",
+     "izoh": "Kattalarga 드세요 (yeng), 주세요 (bering), narsa ikki qoʻllab uzatiladi.",
+     "misollar": [
+      {
+       "ar": "많이 드세요.",
+       "uz": "Koʻproq oling (dasturxonda).",
+       "id": "ko_647"
+      },
+      {
+       "ar": "두 손으로 받으세요.",
+       "uz": "Ikki qoʻllab oling.",
+       "id": "ko_646"
+      }
+     ]
+    }
+   ]
   }
  },
  "tarjima": {
@@ -2952,6 +6379,444 @@
    "Yordam bering!": "Помогите!",
    "Koreys tilini yaxshi bilmayman.": "Я плохо говорю по-корейски.",
    "Sekinroq gapiring.": "Говорите медленнее, пожалуйста.",
+   "Kundalik hayot": "Повседневная жизнь",
+   "Kun tartibi va odatlar": "Распорядок дня и привычки",
+   "turmoq (oʻrindan)": "вставать",
+   "Lugʻatda feʼl -다 bilan tugaydi.": "В словаре глагол кончается на -다.",
+   "uxlamoq": "спать",
+   "ishlamoq": "работать",
+   "oʻqimoq (dars)": "учиться",
+   "dam olmoq": "отдыхать",
+   "yuvinmoq": "мыться",
+   "Soat yettida turaman.": "Я встаю в семь.",
+   "Nonushta qilaman.": "Я завтракаю.",
+   "Ishga (kompaniyaga) boraman.": "Я иду на работу.",
+   "Kechqurun uyga kelaman.": "Вечером я прихожу домой.",
+   "Kech yotaman.": "Я поздно ложусь.",
+   "Har kuni mashq qilaman.": "Я каждый день занимаюсь спортом.",
+   "har doim": "всегда",
+   "odatda": "обычно",
+   "tez-tez": "часто",
+   "baʼzan": "иногда",
+   "kun boʻyi": "весь день",
+   "umuman, hech": "совсем не",
+   "Qahva ichmayman.": "Я не пью кофе.",
+   "안 feʼldan oldin kelib inkor yasaydi.": "안 перед глаголом — отрицание.",
+   "Vaqtingiz boʻlganda nima qilasiz?": "Что вы делаете, когда есть время?",
+   "Kitob oʻqiyman.": "Я читаю книгу.",
+   "Musiqa tinglayman.": "Я слушаю музыку.",
+   "Kino koʻraman.": "Я смотрю фильм.",
+   "Ovqat pishiraman.": "Я готовлю.",
+   "Telefonda": "По телефону",
+   "Hozirgi ishlar va qoʻngʻiroq": "Действия сейчас и звонок",
+   "Hozir nima qilyapsiz?": "Что вы сейчас делаете?",
+   "Ishlayapman.": "Я работаю (сейчас).",
+   "-고 있어요 — ayni damda davom etayotgan ish.": "-고 있어요 — действие в данный момент.",
+   "Uxlayapti.": "Он спит.",
+   "Kutyapman.": "Я жду.",
+   "Hozir bandman.": "Сейчас я занят.",
+   "telefon suhbati": "телефонный разговор",
+   "qoʻngʻiroq qilmoq": "звонить",
+   "gapirmoq": "говорить",
+   "kutmoq": "ждать",
+   "SMS xabar": "СМС",
+   "raqam": "номер",
+   "Allo?": "Алло?",
+   "Kimsiz?": "Кто это?",
+   "Minsu bormi?": "Минсу дома?",
+   "Bir daqiqa.": "Минутку.",
+   "Keyinroq qoʻngʻiroq qilaman.": "Я позвоню позже.",
+   "Raqamni adashtirdingiz.": "Вы ошиблись номером.",
+   "Yaxshi eshitilmayapti.": "Плохо слышно.",
+   "Qayta aytib bering.": "Повторите, пожалуйста.",
+   "Manzilingiz qanday?": "Какой у вас адрес?",
+   "Quvvati tugadi.": "Батарея села.",
+   "Xabar yuboring.": "Отправьте сообщение.",
+   "Oʻtgan zamon": "Прошедшее время",
+   "Kecha nima qildingiz?": "Что вы делали вчера?",
+   "bordi, ketdi": "пошёл, поехал",
+   "-았어요 / -었어요 — oʻtgan zamon.": "-았어요 / -었어요 — прошедшее время.",
+   "keldi": "пришёл",
+   "koʻrdi": "увидел",
+   "yedi": "поел",
+   "sotib oldi": "купил",
+   "qildi": "сделал",
+   "Kecha nima qildingiz? (savol)": "Что вы делали вчера? (вопрос)",
+   "Uyda edim.": "Я был дома.",
+   "Doʻstim bilan uchrashdim.": "Я встретился с другом.",
+   "Kino koʻrdim.": "Я посмотрел фильм.",
+   "Bogʻda sayr qildim.": "Я гулял в парке.",
+   "Juda charchagan edim.": "Я очень устал.",
+   "oʻtgan hafta": "прошлая неделя",
+   "oʻtgan yil": "прошлый год",
+   "ikki kun oldin": "два дня назад",
+   "boya, hozirgina": "недавно, только что",
+   "qadim, eski vaqt": "давние времена",
+   "birinchi marta": "впервые",
+   "Bormadim.": "Я не пошёл.",
+   "Unutib qoʻydim.": "Я забыл.",
+   "Bilmagan edim.": "Я не знал.",
+   "Nega kelmadingiz?": "Почему вы не пришли?",
+   "Kasal edim.": "Я болел.",
+   "Qiziqarli boʻldi.": "Было интересно.",
+   "Rejalar": "Планы",
+   "Kelasi zamon va taklif": "Будущее время и приглашение",
+   "boraman (reja)": "я пойду",
+   "-(으)ㄹ 거예요 — kelasi zamon, reja.": "-(으)ㄹ 거예요 — будущее, намерение.",
+   "qilaman (reja)": "я сделаю",
+   "sotib olaman (reja)": "я куплю",
+   "Ertaga nima qilasiz?": "Что вы будете делать завтра?",
+   "Uyda dam olaman.": "Я буду отдыхать дома.",
+   "Dengizga boraman.": "Я поеду на море.",
+   "Borgim kelyapti.": "Я хочу поехать.",
+   "-고 싶어요 — «...gim kelyapti».": "-고 싶어요 — «хочу».",
+   "Oʻrgangim kelyapti.": "Я хочу научиться.",
+   "Sotib olgim kelyapti.": "Я хочу купить.",
+   "Nima yegingiz kelyapti?": "Что вы хотите поесть?",
+   "kelasi hafta": "следующая неделя",
+   "tez orada": "скоро",
+   "Birga boramizmi?": "Пойдём вместе?",
+   "-(으)ㄹ까요? — taklif: «...mizmi?»": "-(으)ㄹ까요? — предложение.",
+   "Yaxshi. Birga boramiz.": "Хорошо. Пойдём вместе.",
+   "Soat oltida uchrashamizmi?": "Встретимся в шесть?",
+   "Uzr, bora olmayman.": "Извините, не могу пойти.",
+   "Keyingi safar koʻrishamiz.": "Увидимся в другой раз.",
+   "Uchrashuvim bor.": "У меня встреча.",
+   "tugʻilgan kun": "день рождения",
+   "sovgʻa": "подарок",
+   "toʻy (nikoh)": "свадьба",
+   "Tugʻilgan kuningiz bilan!": "С днём рождения!",
+   "Tabriklayman!": "Поздравляю!",
+   "Ob-havo va qiyoslash": "Погода и сравнение",
+   "Fasllar, 더 va 제일": "Времена года, 더 и 제일",
+   "ob-havo": "погода",
+   "yomgʻir": "дождь",
+   "qor; koʻz": "снег; глаз",
+   "Bitta soʻz, ikki maʼno: gapdan bilinadi.": "Одно слово, два значения: ясно по фразе.",
+   "shamol": "ветер",
+   "issiq (havo)": "жарко",
+   "sovuq (havo)": "холодно",
+   "bahor": "весна",
+   "yoz": "лето",
+   "kuz": "осень",
+   "qish": "зима",
+   "Bugun ob-havo qanday?": "Какая сегодня погода?",
+   "Yomgʻir yogʻyapti.": "Идёт дождь.",
+   "Qor yogʻyapti.": "Идёт снег.",
+   "koʻproq, yana": "больше, ещё",
+   "eng": "самый",
+   "Kattaroq.": "Больше.",
+   "Arzonroq.": "Дешевле.",
+   "Eng yaxshisi.": "Лучше всего.",
+   "Poyezd avtobusdan tez.": "Поезд быстрее автобуса.",
+   "보다 — «-dan», qiyoslash qoʻshimchasi.": "보다 — «чем».",
+   "orol": "остров",
+   "dengiz": "море",
+   "daryo": "река",
+   "Qaysi biri yaxshiroq?": "Что лучше?",
+   "Seul eng katta shahar.": "Сеул — самый большой город.",
+   "Soyabon kerak.": "Нужен зонт.",
+   "Sogʻliq": "Здоровье",
+   "Tana, shikoyat va dorixona": "Тело, жалобы и аптека",
+   "bosh; soch": "голова; волосы",
+   "bel": "поясница",
+   "qoʻl": "рука",
+   "oyoq": "нога",
+   "tomoq, boʻyin": "горло, шея",
+   "quloq": "ухо",
+   "shamollash": "простуда",
+   "tumov": "насморк",
+   "yoʻtal": "кашель",
+   "dori": "лекарство",
+   "shifokor (hurmat bilan)": "врач (вежливо)",
+   "ogʻrimoq": "болеть",
+   "Qayeringiz ogʻriyapti?": "Что у вас болит?",
+   "Boshim ogʻriyapti.": "У меня болит голова.",
+   "Qornim ogʻriyapti.": "У меня болит живот.",
+   "Isitmam bor.": "У меня температура.",
+   "Shamollab qoldim.": "Я простудился.",
+   "Kasalxonaga borish kerak.": "Нужно идти в больницу.",
+   "-아/어야 해요 — «...ish kerak».": "-아/어야 해요 — «нужно, должен».",
+   "Kuniga ikki marta iching.": "Принимайте два раза в день.",
+   "Ovqatdan keyin iching.": "Принимайте после еды.",
+   "Koʻp suv iching.": "Пейте много воды.",
+   "Yaxshilab dam oling.": "Хорошо отдохните.",
+   "Tezroq tuzalib keting.": "Скорее выздоравливайте.",
+   "Tez yordam chaqiring!": "Вызовите скорую!",
+   "Restoranda": "В ресторане",
+   "Buyurtma, maza va hisob": "Заказ, вкус и счёт",
+   "oshxona, restoran": "ресторан, столовая",
+   "menyu": "меню",
+   "qoshiq": "ложка",
+   "yogʻoch choʻplar": "палочки",
+   "stakan": "стакан",
+   "likop": "тарелка",
+   "Necha kishisiz?": "Сколько вас?",
+   "Ikki kishimiz.": "Нас двое.",
+   "Boʻsh joy bormi?": "Есть свободные места?",
+   "Nima mazali?": "Что здесь вкусное?",
+   "Bitta bibimbap bering.": "Один пибимпап, пожалуйста.",
+   "Menga ham xuddi shundan bering.": "Мне то же самое.",
+   "achchiq": "острый",
+   "shirin": "сладкий",
+   "shoʻr": "солёный",
+   "issiq (narsa)": "горячий",
+   "Achchiq qilmang, iltimos.": "Сделайте неострым, пожалуйста.",
+   "Ichida goʻsht bormi?": "Там есть мясо?",
+   "Choʻchqa goʻshti yemayman.": "Я не ем свинину.",
+   "Bu yoqqa! (ofitsiantga)": "Извините! (официанту)",
+   "Yana suv bering.": "Ещё воды, пожалуйста.",
+   "Karta bilan toʻlayman.": "Я заплачу картой.",
+   "Buni buyurmadim.": "Я это не заказывал.",
+   "Oʻrab bering (olib ketishga).": "Заверните с собой, пожалуйста.",
+   "Haqiqatan mazali edi.": "Было очень вкусно.",
+   "Ish va oʻqish": "Работа и учёба",
+   "«Qila olaman» va «kerak»": "«Могу» и «нужно»",
+   "kasb": "профессия",
+   "kompaniya": "компания",
+   "xoʻjayin, direktor": "директор, босс",
+   "hamkasb": "коллега",
+   "oylik maosh": "зарплата",
+   "dam olish kuni": "выходной",
+   "Nima ish qilasiz?": "Кем вы работаете?",
+   "Zavodda ishlayman.": "Я работаю на заводе.",
+   "Doʻkonim bor.": "У меня магазин.",
+   "Ish qidiryapman.": "Я ищу работу.",
+   "Soat nechada tugaydi?": "Во сколько заканчивается?",
+   "Bugun dam olish kunim.": "Сегодня у меня выходной.",
+   "Qila olaman.": "Я могу сделать.",
+   "-(으)ㄹ 수 있어요 — «...a olaman».": "-(으)ㄹ 수 있어요 — «могу».",
+   "Qila olmayman.": "Я не могу сделать.",
+   "Mashina hayday olasizmi?": "Вы умеете водить?",
+   "Koreyscha bir oz gapira olaman.": "Я немного говорю по-корейски.",
+   "Hozir ketishim kerak.": "Мне сейчас надо идти.",
+   "Chekish mumkin emas.": "Курить нельзя.",
+   "-(으)면 안 돼요 — «...sa boʻlmaydi».": "-(으)면 안 돼요 — «нельзя».",
+   "dars": "урок",
+   "imtihon": "экзамен",
+   "uy vazifasi": "домашнее задание",
+   "savol": "вопрос",
+   "Savolim bor.": "У меня вопрос.",
+   "Bu nima degani?": "Что это значит?",
+   "Koreyscha qanday boʻladi?": "Как это по-корейски?",
+   "Sayohatda": "В путешествии",
+   "Aeroport, mehmonxona va muammolar": "Аэропорт, гостиница и проблемы",
+   "pasport": "паспорт",
+   "yuk": "багаж",
+   "samolyot chiptasi": "билет на самолёт",
+   "joʻnash": "отправление",
+   "yetib kelish": "прибытие",
+   "borish-kelish": "туда и обратно",
+   "Soat nechada joʻnaydi?": "Во сколько отправляется?",
+   "Samolyot kechikdi.": "Самолёт задержался.",
+   "Yukimni yoʻqotdim.": "Я потерял багаж.",
+   "Deraza yonidan bering.": "Место у окна, пожалуйста.",
+   "Suratga olib qoʻying.": "Сфотографируйте нас, пожалуйста.",
+   "Yaxshi sayohat boʻlsin!": "Хорошей поездки!",
+   "Bron qilganman.": "Я забронировал.",
+   "Boʻsh xona bormi?": "Есть свободный номер?",
+   "Ikki odam.": "Два человека.",
+   "Uch kun turaman.": "Я пробуду три дня.",
+   "Nonushta kiradimi?": "Завтрак включён?",
+   "Wi-Fi paroli nima?": "Какой пароль от вай-фая?",
+   "Yordam bera olasizmi?": "Вы можете помочь?",
+   "Pasportimni yoʻqotdim.": "Я потерял паспорт.",
+   "Konditsioner ishlamayapti.": "Кондиционер не работает.",
+   "Politsiya chaqiring!": "Вызовите полицию!",
+   "Elchixona qayerda?": "Где посольство?",
+   "Savdo ishlari": "Торговля",
+   "Buyurtma, narx va yetkazib berish": "Заказ, цена и доставка",
+   "ulgurji": "оптом",
+   "tovar": "товар",
+   "sifat (tovar)": "качество",
+   "yetkazib berish": "доставка",
+   "buyurtma": "заказ",
+   "ombor": "склад",
+   "Ulgurji narxi qancha?": "Какая оптовая цена?",
+   "Yuz dona kerak.": "Мне нужно сто штук.",
+   "Namunasi bormi?": "Есть образец?",
+   "Omborda bormi?": "Есть в наличии?",
+   "Qachon olsam boʻladi?": "Когда я смогу получить?",
+   "Sifati yaxshi.": "Качество хорошее.",
+   "Oʻzbekistonga yubora olasizmi?": "Можете отправить в Узбекистан?",
+   "Yetkazib berish necha pul?": "Сколько стоит доставка?",
+   "Ozgina chegirma qiling.": "Сделайте небольшую скидку.",
+   "Bu buzuq ekan.": "Это сломано.",
+   "Almashtirsam boʻladimi?": "Можно обменять?",
+   "Pulini qaytarib bering.": "Верните деньги, пожалуйста.",
+   "Tajriba va xotira": "Опыт и воспоминания",
+   "«...ganmisiz?» va hikoya qilish": "«Вы когда-нибудь ...?» и рассказ",
+   "Koreyaga borganmisiz?": "Вы бывали в Корее?",
+   "-아/어 본 적이 있다 — «...ib koʻrgan».": "-아/어 본 적이 있다 — «доводилось».",
+   "Bir marta borganman.": "Я был один раз.",
+   "Biror marta ham bormaganman.": "Я ни разу не был.",
+   "Bolaligimda qishloqda yashaganman.": "В детстве я жил в деревне.",
+   "Oʻsha kunni unutolmayman.": "Я не могу забыть тот день.",
+   "Esingizdami?": "Помните?",
+   "avval": "сначала",
+   "undan keyin": "после этого",
+   "birdan": "вдруг",
+   "nihoyat": "наконец",
+   "oʻsha payt": "тогда",
+   "xotira": "воспоминание",
+   "Uyga borsam, hech kim yoʻq ekan.": "Я пришёл домой, а там никого не было.",
+   "-는데 — voqeaga kirish: «...sam».": "-는데 — вводит обстановку рассказа.",
+   "Ovqatlanib, chiqib ketdim.": "Я поел и вышел.",
+   "Yoʻlda ketayotib doʻstimni uchratdim.": "Я шёл по улице и встретил друга.",
+   "Juda hayron qoldim.": "Я очень удивился.",
+   "Rosa kuldik.": "Мы очень много смеялись.",
+   "Yaxshi tajriba boʻldi.": "Это был хороший опыт.",
+   "Fikr bildirish": "Выражение мнения",
+   "Menimcha, qoʻshilaman, chunki": "По-моему, согласен, потому что",
+   "menimcha": "по-моему",
+   "oʻylamoq": "думать",
+   "Toʻgʻri.": "Верно.",
+   "Qoʻshilaman.": "Согласен.",
+   "Yaxshi bilmadim.": "Не уверен.",
+   "Shunday boʻlishi ham mumkin.": "Может быть и так.",
+   "Nima deb oʻylaysiz?": "Что вы думаете?",
+   "Yaxshi fikrga oʻxshaydi.": "Кажется, это хорошая идея.",
+   "-(으)ㄴ 것 같아요 — fikrni yumshoq aytish.": "-(으)ㄴ 것 같아요 — «кажется».",
+   "Men boshqacha oʻylayman.": "Я думаю иначе.",
+   "Juda qimmatga oʻxshaydi.": "Кажется, слишком дорого.",
+   "Yomgʻir yogʻadiganga oʻxshaydi.": "Кажется, будет дождь.",
+   "Bu biroz qiyin.": "Это немного сложно.",
+   "chunki": "потому что",
+   "shuning uchun": "поэтому",
+   "lekin": "но",
+   "va, hamda": "и, а также",
+   "masalan": "например",
+   "shunga qaramay": "всё-таки",
+   "Yomgʻir yoqqani uchun bora olmadim.": "Я не смог пойти из-за дождя.",
+   "-아/어서 — sabab: «...gani uchun».": "-아/어서 — причина.",
+   "Qimmat, lekin yaxshi.": "Дорого, но хорошо.",
+   "Bandmiz, keyin qilaylik.": "Мы заняты, давайте позже.",
+   "Kechikkanim uchun uzr.": "Простите за опоздание.",
+   "Qiyin boʻlsa ham urinib koʻraman.": "Хоть и трудно, я попробую.",
+   "Shart va maslahat": "Условие и совет",
+   "«-(으)면» va maslahat berish": "«-(으)면» и советы",
+   "Vaqtingiz boʻlsa, keling.": "Если будет время, приходите.",
+   "-(으)면 — «-sa».": "-(으)면 — «если».",
+   "Yomgʻir yogʻsa, uyda boʻlaman.": "Если пойдёт дождь, буду дома.",
+   "Yordam kerak boʻlsa, qoʻngʻiroq qiling.": "Если нужна помощь, звоните.",
+   "Pulim koʻp boʻlsa, uy olgim keladi.": "Будь у меня много денег, я купил бы дом.",
+   "Tugmani bossangiz, ochiladi.": "Если нажать кнопку, откроется.",
+   "Ehtiyot boʻling.": "Осторожно.",
+   "Xavotir olmang.": "Не волнуйтесь.",
+   "-지 마세요 — «...mang».": "-지 마세요 — «не делайте».",
+   "Shoshilmang.": "Не торопитесь.",
+   "Taslim boʻlmang.": "Не сдавайтесь.",
+   "Bir sinab koʻring.": "Попробуйте.",
+   "Boʻsh kelmang!": "Держитесь!",
+   "Dam olgan yaxshi.": "Лучше отдохнуть.",
+   "Shifokordan soʻrang.": "Спросите у врача.",
+   "Hammasi yaxshi boʻladi.": "Всё будет хорошо.",
+   "Shoshilmay oʻylab koʻring.": "Подумайте не спеша.",
+   "Mashq qilsangiz, osonlashadi.": "Если практиковаться, станет легче.",
+   "His-tuygʻular": "Чувства",
+   "Kayfiyat, uzr va qoʻllab-quvvatlash": "Настроение, извинение и поддержка",
+   "baxtliman": "я счастлив",
+   "xafaman": "мне грустно",
+   "jahlim chiqdi": "я злюсь",
+   "qoʻrqyapman": "мне страшно",
+   "zerikdim": "мне скучно",
+   "xursandman": "я рад",
+   "Nega xafasiz?": "Почему вы грустите?",
+   "Kayfiyatim yaxshi.": "У меня хорошее настроение.",
+   "Imtihon tufayli hayajondaman.": "Я волнуюсь из-за экзамена.",
+   "때문에 — «tufayli».": "때문에 — «из-за».",
+   "Sogʻindim.": "Я скучал.",
+   "Juda faxrlanaman.": "Я очень горжусь.",
+   "Koʻnglimga yoqdi.": "Мне по душе.",
+   "Bu mening aybim.": "Это моя вина.",
+   "Kechiring meni.": "Простите меня.",
+   "Tushunaman.": "Я понимаю.",
+   "Yigʻlamang.": "Не плачьте.",
+   "Men yordam beraman.": "Я помогу.",
+   "Qanday rahmat aytsam ekan.": "Не знаю, как вас благодарить.",
+   "Yangiliklar": "Новости",
+   "Oʻzganing gapini yetkazish": "Передача чужих слов",
+   "yangiliklar": "новости",
+   "gazeta": "газета",
+   "fakt, haqiqat": "факт, правда",
+   "yolgʻon": "ложь",
+   "internet": "интернет",
+   "voqea": "происшествие",
+   "Bu xabarni eshitdingizmi?": "Вы слышали эту новость?",
+   "Ertaga kelaman, dedi.": "Он сказал, что придёт завтра.",
+   "-다고 했어요 — «...deb aytdi».": "-다고 했어요 — «сказал, что».",
+   "Kutib tur, dedi.": "Он сказал ждать.",
+   "Qayerda yashashini bilmayman.": "Я не знаю, где он живёт.",
+   "Narx oshar emish.": "Говорят, цены вырастут.",
+   "Ishonolmayman.": "Не могу поверить.",
+   "izoh": "комментарий",
+   "video": "видео",
+   "joylamoq (internetga)": "выкладывать",
+   "qidirmoq (internetda)": "искать (в сети)",
+   "tekshirmoq": "проверять",
+   "Hammasiga ishonmang.": "Не верьте всему.",
+   "Ish suhbati": "Собеседование",
+   "Tajriba, maqsad va shartnoma": "Опыт, цели и договор",
+   "ish suhbati": "собеседование",
+   "rezyume": "резюме",
+   "tajriba": "опыт",
+   "maqsad": "цель",
+   "shartnoma": "договор",
+   "imzo": "подпись",
+   "Oʻzingizni tanishtiring.": "Расскажите о себе.",
+   "Besh yil savdo qildim.": "Я пять лет занимался торговлей.",
+   "Ishlagan tajribam bor.": "У меня есть опыт работы.",
+   "Nega bu yerda ishlamoqchisiz?": "Почему вы хотите работать здесь?",
+   "Tez oʻrganaman.": "Я быстро учусь.",
+   "Astoydil ishlayman.": "Я буду стараться.",
+   "-겠습니다 — rasmiy vaʼda.": "-겠습니다 — официальное обещание.",
+   "Qachondan ishlay olasiz?": "С какого дня вы можете работать?",
+   "Oylik qancha?": "Какая зарплата?",
+   "Kuniga necha soat ishlanadi?": "Сколько часов в день работают?",
+   "Yotoqxona bormi?": "Есть общежитие?",
+   "Siz bilan bogʻlanamiz.": "Мы с вами свяжемся.",
+   "Charchamang, rahmat.": "Спасибо за труд.",
+   "Texnika va muammolar": "Техника и проблемы",
+   "Telefon, internet va taʼmirlash": "Телефон, интернет и ремонт",
+   "ekran": "экран",
+   "ilova": "приложение",
+   "parol": "пароль",
+   "batareya": "батарея",
+   "yuklab olmoq": "скачать",
+   "oʻchirib tashlamoq": "удалить",
+   "Ekran sindi.": "Экран разбился.",
+   "Telefon yonmayapti.": "Телефон не включается.",
+   "Internet juda sekin.": "Интернет очень медленный.",
+   "Parolni unutdim.": "Я забыл пароль.",
+   "Oʻchirib yoqib koʻring.": "Попробуйте выключить и включить.",
+   "Taʼmiri qancha turadi?": "Сколько стоит ремонт?",
+   "tuzatmoq": "чинить",
+   "almashtirmoq": "менять",
+   "saqlamoq": "сохранять",
+   "Ertagacha tayyor boʻladimi?": "Будет готово к завтрашнему дню?",
+   "Bu qismni almashtirish kerak.": "Эту деталь надо заменить.",
+   "Kafolati bormi?": "Есть гарантия?",
+   "Madaniyat va odatlar": "Культура и обычаи",
+   "Bayramlar, odob va maqollar": "Праздники, этикет и пословицы",
+   "madaniyat": "культура",
+   "milliy bayram": "национальный праздник",
+   "katta yoshli odam": "взрослый, старший",
+   "odob": "вежливость, этикет",
+   "qoʻshni": "сосед",
+   "anʼana": "традиция",
+   "Koreya yangi yili (Sollal)": "корейский Новый год (Соллаль)",
+   "hosil bayrami (Chusok)": "праздник урожая (Чусок)",
+   "Yangi yilingiz qutlugʻ boʻlsin!": "С Новым годом!",
+   "Oyoq kiyimingizni yeching.": "Снимите обувь, пожалуйста.",
+   "Ikki qoʻllab oling.": "Берите двумя руками.",
+   "Kattalardan narsa ikki qoʻllab olinadi.": "У старших берут двумя руками.",
+   "Koʻproq oling (dasturxonda).": "Кушайте на здоровье.",
+   "Yana keling.": "Приходите ещё.",
+   "Boshlash — ishning yarmi.": "Начало — половина дела.",
+   "Tomchilab koʻl boʻladi.": "Копейка рубль бережёт.",
+   "Mehnatning tagi rohat.": "После трудов приходит радость.",
+   "Yuz marta eshitgandan bir marta koʻrgan yaxshi.": "Лучше один раз увидеть, чем сто раз услышать.",
+   "Ming chaqirimlik yoʻl bir qadamdan boshlanadi.": "Дорога в тысячу ли начинается с одного шага.",
    "Hangil qanday tuzilgan": "Как устроен хангыль",
    "Harflar katakka yigʻiladi": "Буквы собираются в квадрат",
    "Har bir katak — bitta boʻgʻin: ㄴ + ㅏ = 나.": "Каждый квадрат — один слог: ㄴ + ㅏ = 나.",
@@ -3006,7 +6871,71 @@
    "어디예요?": "어디예요?",
    "Joy + 이/가 어디예요? — «... qayerda?»": "Место + 이/가 어디예요? — «Где ...?»",
    "-에 가요 — ...ga boraman": "-에 가요 — иду в ...",
-   "Yoʻnalish uchun ham 에: 학교에 가요.": "Для направления тоже 에: 학교에 가요."
+   "Yoʻnalish uchun ham 에: 학교에 가요.": "Для направления тоже 에: 학교에 가요.",
+   "Feʼl va inkor": "Глагол и отрицание",
+   "-다 → -아요 / -어요": "-다 → -아요 / -어요",
+   "Oʻzakda ㅏ, ㅗ boʻlsa 아요, boshqasida 어요, 하다 → 해요.": "Если в основе ㅏ, ㅗ — 아요, иначе 어요, 하다 → 해요.",
+   "안 — inkor": "안 — отрицание",
+   "안 feʼldan oldin turadi: 안 마셔요 — ichmayman.": "안 ставится перед глаголом: 안 마셔요 — не пью.",
+   "Davom etayotgan ish": "Длительное действие",
+   "-고 있어요": "-고 있어요",
+   "Oʻzakka qoʻshiladi: 먹다 → 먹고 있어요.": "Присоединяется к основе: 먹다 → 먹고 있어요.",
+   "Oʻtgan zamon: -았/었어요": "Прошедшее время: -았/었어요",
+   "Yasalishi": "Образование",
+   "가요 → 갔어요, 먹어요 → 먹었어요, 해요 → 했어요.": "가요 → 갔어요, 먹어요 → 먹었어요, 해요 → 했어요.",
+   "Reja va istak": "План и желание",
+   "-(으)ㄹ 거예요": "-(으)ㄹ 거예요",
+   "Kelasi zamon: 가다 → 갈 거예요, 먹다 → 먹을 거예요.": "Будущее: 가다 → 갈 거예요, 먹다 → 먹을 거예요.",
+   "-고 싶어요": "-고 싶어요",
+   "Istak: 가고 싶어요 — borgim kelyapti.": "Желание: 가고 싶어요 — хочу поехать.",
+   "Qiyoslash": "Сравнение",
+   "보다, 더, 제일": "보다, 더, 제일",
+   "A가 B보다 더 ... — A B dan ...roq. 제일 — eng.": "A가 B보다 더 ... — A более ..., чем B. 제일 — самый.",
+   "Kerak: -아/어야 해요": "Нужно: -아/어야 해요",
+   "Yasalishi 2": "Образование 2",
+   "가다 → 가야 해요, 먹다 → 먹어야 해요.": "가다 → 가야 해요, 먹다 → 먹어야 해요.",
+   "Muloyim soʻrash": "Вежливая просьба",
+   "-아/어 주세요 va 좀": "-아/어 주세요 и 좀",
+   "-아/어 주세요 — «...ib bering», 좀 soʻrovni yana yumshatadi.": "-아/어 주세요 — «сделайте, пожалуйста», 좀 смягчает просьбу.",
+   "Qila olish va taqiq": "Возможность и запрет",
+   "-(으)ㄹ 수 있어요 / 없어요": "-(으)ㄹ 수 있어요 / 없어요",
+   "할 수 있어요 — qila olaman, 할 수 없어요 — qila olmayman.": "할 수 있어요 — могу, 할 수 없어요 — не могу.",
+   "-(으)면 안 돼요": "-(으)면 안 돼요",
+   "Taqiq: «...sa boʻlmaydi».": "Запрет: «нельзя».",
+   "Kunlarni sanash": "Счёт дней",
+   "하루, 이틀, 사흘": "하루, 이틀, 사흘",
+   "Bir kun, ikki kun, uch kun uchun alohida soʻzlar bor.": "Для «один, два, три дня» есть особые слова.",
+   "Sanoq soʻzlari": "Счётные слова",
+   "개, 명, 장, 번": "개, 명, 장, 번",
+   "개 — narsa, 명 — odam, 장 — varaq va chipta, 번 — marta.": "개 — предметы, 명 — люди, 장 — листы и билеты, 번 — разы.",
+   "Tajriba haqida": "Об опыте",
+   "-아/어 보다": "-아/어 보다",
+   "«...ib koʻrmoq»: 가 봤어요 — borib koʻrganman.": "«Пробовать сделать»: 가 봤어요 — бывал.",
+   "-다가": "-다가",
+   "Bir ish davomida boshqasi yuz beradi: 걷다가.": "Во время одного действия случается другое: 걷다가.",
+   "Sabab bildirish": "Причина",
+   "-아/어서 va -(으)니까": "-아/어서 и -(으)니까",
+   "-아/어서 — oddiy sabab. Buyruq va taklif oldidan esa -(으)니까.": "-아/어서 — обычная причина. Перед просьбой и предложением — -(으)니까.",
+   "Shart va taqiq": "Условие и запрет",
+   "-(으)면": "-(으)면",
+   "Unlidan keyin 면, undoshdan keyin 으면: 오면, 있으면.": "После гласной 면, после согласной 으면: 오면, 있으면.",
+   "-지 마세요": "-지 마세요",
+   "«Qilmang» deb muloyim aytish.": "Вежливое «не делайте».",
+   "Sababchi: 때문에": "Из-за: 때문에",
+   "Ot + 때문에": "Существительное + 때문에",
+   "시험 때문에 — imtihon tufayli.": "시험 때문에 — из-за экзамена.",
+   "Oʻzganing gapi": "Чужие слова",
+   "-다고 / -라고 했어요": "-다고 / -라고 했어요",
+   "Xabar uchun -다고, buyruq uchun -(으)라고. Qisqasi: -대요.": "Для сообщения -다고, для приказа -(으)라고. Кратко: -대요.",
+   "Rasmiy nutq": "Официальная речь",
+   "-습니다 / -ㅂ니다": "-습니다 / -ㅂ니다",
+   "Suhbat, yigʻilish va eʼlonda shu shakl ishlatiladi.": "Эта форма — для собеседований, собраний и объявлений.",
+   "Sinab koʻrish": "Попытка",
+   "-아/어 보세요": "-아/어 보세요",
+   "«...ib koʻring»: 껐다가 켜 보세요.": "«Попробуйте»: 껐다가 켜 보세요.",
+   "Koreys odobi": "Корейский этикет",
+   "Hurmat shakllari": "Вежливые формы",
+   "Kattalarga 드세요 (yeng), 주세요 (bering), narsa ikki qoʻllab uzatiladi.": "Старшим говорят 드세요 и 주세요, вещи подают двумя руками."
   },
   "tr": {
    "Hangil 1": "Hangıl 1",
@@ -3329,6 +7258,444 @@
    "Yordam bering!": "Yardım edin!",
    "Koreys tilini yaxshi bilmayman.": "Korecem iyi değil.",
    "Sekinroq gapiring.": "Yavaş konuşun lütfen.",
+   "Kundalik hayot": "Günlük hayat",
+   "Kun tartibi va odatlar": "Günlük program ve alışkanlıklar",
+   "turmoq (oʻrindan)": "kalkmak",
+   "Lugʻatda feʼl -다 bilan tugaydi.": "Sözlükte fiil -다 ile biter.",
+   "uxlamoq": "uyumak",
+   "ishlamoq": "çalışmak",
+   "oʻqimoq (dars)": "ders çalışmak",
+   "dam olmoq": "dinlenmek",
+   "yuvinmoq": "yıkanmak",
+   "Soat yettida turaman.": "Saat yedide kalkıyorum.",
+   "Nonushta qilaman.": "Kahvaltı yapıyorum.",
+   "Ishga (kompaniyaga) boraman.": "İşe gidiyorum.",
+   "Kechqurun uyga kelaman.": "Akşam eve geliyorum.",
+   "Kech yotaman.": "Geç yatıyorum.",
+   "Har kuni mashq qilaman.": "Her gün spor yapıyorum.",
+   "har doim": "her zaman",
+   "odatda": "genellikle",
+   "tez-tez": "sık sık",
+   "baʼzan": "bazen",
+   "kun boʻyi": "bütün gün",
+   "umuman, hech": "hiç",
+   "Qahva ichmayman.": "Kahve içmiyorum.",
+   "안 feʼldan oldin kelib inkor yasaydi.": "안 fiilden önce gelir, olumsuz yapar.",
+   "Vaqtingiz boʻlganda nima qilasiz?": "Vaktiniz olunca ne yaparsınız?",
+   "Kitob oʻqiyman.": "Kitap okuyorum.",
+   "Musiqa tinglayman.": "Müzik dinliyorum.",
+   "Kino koʻraman.": "Film izliyorum.",
+   "Ovqat pishiraman.": "Yemek yapıyorum.",
+   "Telefonda": "Telefonda",
+   "Hozirgi ishlar va qoʻngʻiroq": "Şu anki işler ve telefon",
+   "Hozir nima qilyapsiz?": "Şu an ne yapıyorsunuz?",
+   "Ishlayapman.": "Çalışıyorum.",
+   "-고 있어요 — ayni damda davom etayotgan ish.": "-고 있어요 şu anda süren iştir.",
+   "Uxlayapti.": "Uyuyor.",
+   "Kutyapman.": "Bekliyorum.",
+   "Hozir bandman.": "Şu an meşgulüm.",
+   "telefon suhbati": "telefon görüşmesi",
+   "qoʻngʻiroq qilmoq": "aramak (telefonla)",
+   "gapirmoq": "konuşmak",
+   "kutmoq": "beklemek",
+   "SMS xabar": "kısa mesaj",
+   "raqam": "numara",
+   "Allo?": "Alo?",
+   "Kimsiz?": "Kimsiniz?",
+   "Minsu bormi?": "Minsu orada mı?",
+   "Bir daqiqa.": "Bir dakika.",
+   "Keyinroq qoʻngʻiroq qilaman.": "Sonra ararım.",
+   "Raqamni adashtirdingiz.": "Yanlış numara.",
+   "Yaxshi eshitilmayapti.": "Ses iyi gelmiyor.",
+   "Qayta aytib bering.": "Tekrar söyleyin lütfen.",
+   "Manzilingiz qanday?": "Adresiniz ne?",
+   "Quvvati tugadi.": "Şarjım bitti.",
+   "Xabar yuboring.": "Mesaj gönderin lütfen.",
+   "Oʻtgan zamon": "Geçmiş zaman",
+   "Kecha nima qildingiz?": "Dün ne yaptınız?",
+   "bordi, ketdi": "gitti",
+   "-았어요 / -었어요 — oʻtgan zamon.": "-았어요 / -었어요 geçmiş zamandır.",
+   "keldi": "geldi",
+   "koʻrdi": "gördü",
+   "yedi": "yedi (yemek)",
+   "sotib oldi": "satın aldı",
+   "qildi": "yaptı",
+   "Kecha nima qildingiz? (savol)": "Dün ne yaptınız? (soru)",
+   "Uyda edim.": "Evdeydim.",
+   "Doʻstim bilan uchrashdim.": "Arkadaşımla buluştum.",
+   "Kino koʻrdim.": "Film izledim.",
+   "Bogʻda sayr qildim.": "Parkta gezdim.",
+   "Juda charchagan edim.": "Çok yorgundum.",
+   "oʻtgan hafta": "geçen hafta",
+   "oʻtgan yil": "geçen yıl",
+   "ikki kun oldin": "iki gün önce",
+   "boya, hozirgina": "demin",
+   "qadim, eski vaqt": "eski zaman",
+   "birinchi marta": "ilk kez",
+   "Bormadim.": "Gitmedim.",
+   "Unutib qoʻydim.": "Unuttum.",
+   "Bilmagan edim.": "Bilmiyordum.",
+   "Nega kelmadingiz?": "Neden gelmediniz?",
+   "Kasal edim.": "Hastaydım.",
+   "Qiziqarli boʻldi.": "Eğlenceliydi.",
+   "Rejalar": "Planlar",
+   "Kelasi zamon va taklif": "Gelecek zaman ve davet",
+   "boraman (reja)": "gideceğim",
+   "-(으)ㄹ 거예요 — kelasi zamon, reja.": "-(으)ㄹ 거예요 gelecek zaman, plan.",
+   "qilaman (reja)": "yapacağım",
+   "sotib olaman (reja)": "satın alacağım",
+   "Ertaga nima qilasiz?": "Yarın ne yapacaksınız?",
+   "Uyda dam olaman.": "Evde dinleneceğim.",
+   "Dengizga boraman.": "Denize gideceğim.",
+   "Borgim kelyapti.": "Gitmek istiyorum.",
+   "-고 싶어요 — «...gim kelyapti».": "-고 싶어요 «istiyorum» demektir.",
+   "Oʻrgangim kelyapti.": "Öğrenmek istiyorum.",
+   "Sotib olgim kelyapti.": "Satın almak istiyorum.",
+   "Nima yegingiz kelyapti?": "Ne yemek istiyorsunuz?",
+   "kelasi hafta": "gelecek hafta",
+   "tez orada": "yakında",
+   "Birga boramizmi?": "Birlikte gidelim mi?",
+   "-(으)ㄹ까요? — taklif: «...mizmi?»": "-(으)ㄹ까요? teklif: «...lim mi?»",
+   "Yaxshi. Birga boramiz.": "Tamam. Birlikte gidelim.",
+   "Soat oltida uchrashamizmi?": "Saat altıda buluşalım mı?",
+   "Uzr, bora olmayman.": "Üzgünüm, gelemem.",
+   "Keyingi safar koʻrishamiz.": "Başka zaman görüşürüz.",
+   "Uchrashuvim bor.": "Randevum var.",
+   "tugʻilgan kun": "doğum günü",
+   "sovgʻa": "hediye",
+   "toʻy (nikoh)": "düğün",
+   "Tugʻilgan kuningiz bilan!": "Doğum gününüz kutlu olsun!",
+   "Tabriklayman!": "Tebrikler!",
+   "Ob-havo va qiyoslash": "Hava durumu ve karşılaştırma",
+   "Fasllar, 더 va 제일": "Mevsimler, 더 ve 제일",
+   "ob-havo": "hava durumu",
+   "yomgʻir": "yağmur",
+   "qor; koʻz": "kar; göz",
+   "Bitta soʻz, ikki maʼno: gapdan bilinadi.": "Tek kelime, iki anlam: cümleden anlaşılır.",
+   "shamol": "rüzgâr",
+   "issiq (havo)": "sıcak (hava)",
+   "sovuq (havo)": "soğuk (hava)",
+   "bahor": "ilkbahar",
+   "yoz": "yaz",
+   "kuz": "sonbahar",
+   "qish": "kış",
+   "Bugun ob-havo qanday?": "Bugün hava nasıl?",
+   "Yomgʻir yogʻyapti.": "Yağmur yağıyor.",
+   "Qor yogʻyapti.": "Kar yağıyor.",
+   "koʻproq, yana": "daha",
+   "eng": "en",
+   "Kattaroq.": "Daha büyük.",
+   "Arzonroq.": "Daha ucuz.",
+   "Eng yaxshisi.": "En iyisi.",
+   "Poyezd avtobusdan tez.": "Tren otobüsten hızlı.",
+   "보다 — «-dan», qiyoslash qoʻshimchasi.": "보다 karşılaştırmada «-dan».",
+   "orol": "ada",
+   "dengiz": "deniz",
+   "daryo": "nehir",
+   "Qaysi biri yaxshiroq?": "Hangisi daha iyi?",
+   "Seul eng katta shahar.": "Seul en büyük şehirdir.",
+   "Soyabon kerak.": "Şemsiye lazım.",
+   "Sogʻliq": "Sağlık",
+   "Tana, shikoyat va dorixona": "Vücut, şikâyet ve eczane",
+   "bosh; soch": "baş; saç",
+   "bel": "bel",
+   "qoʻl": "el",
+   "oyoq": "bacak",
+   "tomoq, boʻyin": "boğaz, boyun",
+   "quloq": "kulak",
+   "shamollash": "soğuk algınlığı",
+   "tumov": "burun akıntısı",
+   "yoʻtal": "öksürük",
+   "dori": "ilaç",
+   "shifokor (hurmat bilan)": "doktor bey, doktor hanım",
+   "ogʻrimoq": "ağrımak, hasta olmak",
+   "Qayeringiz ogʻriyapti?": "Nereniz ağrıyor?",
+   "Boshim ogʻriyapti.": "Başım ağrıyor.",
+   "Qornim ogʻriyapti.": "Karnım ağrıyor.",
+   "Isitmam bor.": "Ateşim var.",
+   "Shamollab qoldim.": "Üşüttüm.",
+   "Kasalxonaga borish kerak.": "Hastaneye gitmek lazım.",
+   "-아/어야 해요 — «...ish kerak».": "-아/어야 해요 «...mek lazım».",
+   "Kuniga ikki marta iching.": "Günde iki kez alın.",
+   "Ovqatdan keyin iching.": "Yemekten sonra alın.",
+   "Koʻp suv iching.": "Çok su için.",
+   "Yaxshilab dam oling.": "İyice dinlenin.",
+   "Tezroq tuzalib keting.": "Geçmiş olsun.",
+   "Tez yordam chaqiring!": "Ambulans çağırın!",
+   "Restoranda": "Restoranda",
+   "Buyurtma, maza va hisob": "Sipariş, lezzet ve hesap",
+   "oshxona, restoran": "lokanta",
+   "menyu": "menü",
+   "qoshiq": "kaşık",
+   "yogʻoch choʻplar": "yemek çubuğu",
+   "stakan": "bardak",
+   "likop": "tabak",
+   "Necha kishisiz?": "Kaç kişisiniz?",
+   "Ikki kishimiz.": "İki kişiyiz.",
+   "Boʻsh joy bormi?": "Boş yer var mı?",
+   "Nima mazali?": "Ne lezzetli?",
+   "Bitta bibimbap bering.": "Bir bibimbap lütfen.",
+   "Menga ham xuddi shundan bering.": "Bana da aynısından.",
+   "achchiq": "acılı",
+   "shirin": "tatlı",
+   "shoʻr": "tuzlu",
+   "issiq (narsa)": "sıcak (nesne)",
+   "Achchiq qilmang, iltimos.": "Acısız olsun lütfen.",
+   "Ichida goʻsht bormi?": "İçinde et var mı?",
+   "Choʻchqa goʻshti yemayman.": "Domuz eti yemiyorum.",
+   "Bu yoqqa! (ofitsiantga)": "Bakar mısınız!",
+   "Yana suv bering.": "Biraz daha su lütfen.",
+   "Karta bilan toʻlayman.": "Kartla ödeyeceğim.",
+   "Buni buyurmadim.": "Bunu sipariş etmedim.",
+   "Oʻrab bering (olib ketishga).": "Paket yapın lütfen.",
+   "Haqiqatan mazali edi.": "Gerçekten lezzetliydi.",
+   "Ish va oʻqish": "İş ve okul",
+   "«Qila olaman» va «kerak»": "«Yapabilirim» ve «lazım»",
+   "kasb": "meslek",
+   "kompaniya": "şirket",
+   "xoʻjayin, direktor": "patron",
+   "hamkasb": "iş arkadaşı",
+   "oylik maosh": "maaş",
+   "dam olish kuni": "tatil günü",
+   "Nima ish qilasiz?": "Ne iş yapıyorsunuz?",
+   "Zavodda ishlayman.": "Fabrikada çalışıyorum.",
+   "Doʻkonim bor.": "Dükkân işletiyorum.",
+   "Ish qidiryapman.": "İş arıyorum.",
+   "Soat nechada tugaydi?": "Saat kaçta bitiyor?",
+   "Bugun dam olish kunim.": "Bugün izinliyim.",
+   "Qila olaman.": "Yapabilirim.",
+   "-(으)ㄹ 수 있어요 — «...a olaman».": "-(으)ㄹ 수 있어요 «...ebilirim».",
+   "Qila olmayman.": "Yapamam.",
+   "Mashina hayday olasizmi?": "Araba kullanabiliyor musunuz?",
+   "Koreyscha bir oz gapira olaman.": "Biraz Korece konuşabiliyorum.",
+   "Hozir ketishim kerak.": "Şimdi gitmem lazım.",
+   "Chekish mumkin emas.": "Sigara içmek yasak.",
+   "-(으)면 안 돼요 — «...sa boʻlmaydi».": "-(으)면 안 돼요 «...mek yasak».",
+   "dars": "ders",
+   "imtihon": "sınav",
+   "uy vazifasi": "ödev",
+   "savol": "soru",
+   "Savolim bor.": "Bir sorum var.",
+   "Bu nima degani?": "Bu ne demek?",
+   "Koreyscha qanday boʻladi?": "Korecesi ne?",
+   "Sayohatda": "Seyahatte",
+   "Aeroport, mehmonxona va muammolar": "Havaalanı, otel ve sorunlar",
+   "pasport": "pasaport",
+   "yuk": "bagaj",
+   "samolyot chiptasi": "uçak bileti",
+   "joʻnash": "kalkış",
+   "yetib kelish": "varış",
+   "borish-kelish": "gidiş dönüş",
+   "Soat nechada joʻnaydi?": "Saat kaçta kalkıyor?",
+   "Samolyot kechikdi.": "Uçak gecikti.",
+   "Yukimni yoʻqotdim.": "Bagajımı kaybettim.",
+   "Deraza yonidan bering.": "Pencere kenarı lütfen.",
+   "Suratga olib qoʻying.": "Fotoğrafımızı çeker misiniz?",
+   "Yaxshi sayohat boʻlsin!": "İyi yolculuklar!",
+   "Bron qilganman.": "Rezervasyon yaptım.",
+   "Boʻsh xona bormi?": "Boş oda var mı?",
+   "Ikki odam.": "İki kişi.",
+   "Uch kun turaman.": "Üç gün kalacağım.",
+   "Nonushta kiradimi?": "Kahvaltı dâhil mi?",
+   "Wi-Fi paroli nima?": "Wi-Fi şifresi ne?",
+   "Yordam bera olasizmi?": "Yardım edebilir misiniz?",
+   "Pasportimni yoʻqotdim.": "Pasaportumu kaybettim.",
+   "Konditsioner ishlamayapti.": "Klima çalışmıyor.",
+   "Politsiya chaqiring!": "Polis çağırın!",
+   "Elchixona qayerda?": "Elçilik nerede?",
+   "Savdo ishlari": "Ticaret",
+   "Buyurtma, narx va yetkazib berish": "Sipariş, fiyat ve teslimat",
+   "ulgurji": "toptan",
+   "tovar": "ürün",
+   "sifat (tovar)": "kalite",
+   "yetkazib berish": "teslimat",
+   "buyurtma": "sipariş",
+   "ombor": "depo",
+   "Ulgurji narxi qancha?": "Toptan fiyatı ne kadar?",
+   "Yuz dona kerak.": "Yüz adet lazım.",
+   "Namunasi bormi?": "Numune var mı?",
+   "Omborda bormi?": "Stokta var mı?",
+   "Qachon olsam boʻladi?": "Ne zaman alabilirim?",
+   "Sifati yaxshi.": "Kalitesi iyi.",
+   "Oʻzbekistonga yubora olasizmi?": "Özbekistan'a gönderebilir misiniz?",
+   "Yetkazib berish necha pul?": "Teslimat ücreti ne kadar?",
+   "Ozgina chegirma qiling.": "Biraz indirim yapın.",
+   "Bu buzuq ekan.": "Bu bozuk.",
+   "Almashtirsam boʻladimi?": "Değiştirebilir miyim?",
+   "Pulini qaytarib bering.": "Paramı iade edin lütfen.",
+   "Tajriba va xotira": "Deneyim ve anılar",
+   "«...ganmisiz?» va hikoya qilish": "«Hiç ...diniz mi?» ve anlatma",
+   "Koreyaga borganmisiz?": "Kore'ye hiç gittiniz mi?",
+   "-아/어 본 적이 있다 — «...ib koʻrgan».": "-아/어 본 적이 있다 «...mişliği var».",
+   "Bir marta borganman.": "Bir kere gittim.",
+   "Biror marta ham bormaganman.": "Bir kere bile gitmedim.",
+   "Bolaligimda qishloqda yashaganman.": "Küçükken köyde yaşadım.",
+   "Oʻsha kunni unutolmayman.": "O günü unutamam.",
+   "Esingizdami?": "Hatırlıyor musunuz?",
+   "avval": "önce",
+   "undan keyin": "ondan sonra",
+   "birdan": "birden",
+   "nihoyat": "nihayet",
+   "oʻsha payt": "o zaman",
+   "xotira": "anı",
+   "Uyga borsam, hech kim yoʻq ekan.": "Eve gittim ama kimse yoktu.",
+   "-는데 — voqeaga kirish: «...sam».": "-는데 anlatımda zemin hazırlar.",
+   "Ovqatlanib, chiqib ketdim.": "Yemek yiyip çıktım.",
+   "Yoʻlda ketayotib doʻstimni uchratdim.": "Yolda yürürken arkadaşımla karşılaştım.",
+   "Juda hayron qoldim.": "Çok şaşırdım.",
+   "Rosa kuldik.": "Gerçekten çok güldük.",
+   "Yaxshi tajriba boʻldi.": "İyi bir deneyimdi.",
+   "Fikr bildirish": "Fikir bildirme",
+   "Menimcha, qoʻshilaman, chunki": "Bence, katılıyorum, çünkü",
+   "menimcha": "bence",
+   "oʻylamoq": "düşünmek",
+   "Toʻgʻri.": "Doğru.",
+   "Qoʻshilaman.": "Katılıyorum.",
+   "Yaxshi bilmadim.": "Pek bilemiyorum.",
+   "Shunday boʻlishi ham mumkin.": "Öyle de olabilir.",
+   "Nima deb oʻylaysiz?": "Ne düşünüyorsunuz?",
+   "Yaxshi fikrga oʻxshaydi.": "Bence iyi bir fikir.",
+   "-(으)ㄴ 것 같아요 — fikrni yumshoq aytish.": "-(으)ㄴ 것 같아요 «galiba, bence».",
+   "Men boshqacha oʻylayman.": "Ben farklı düşünüyorum.",
+   "Juda qimmatga oʻxshaydi.": "Galiba çok pahalı.",
+   "Yomgʻir yogʻadiganga oʻxshaydi.": "Yağmur yağacak gibi.",
+   "Bu biroz qiyin.": "Bu biraz zor.",
+   "chunki": "çünkü",
+   "shuning uchun": "bu yüzden",
+   "lekin": "ama",
+   "va, hamda": "ve, ayrıca",
+   "masalan": "örneğin",
+   "shunga qaramay": "yine de",
+   "Yomgʻir yoqqani uchun bora olmadim.": "Yağmur yağdığı için gidemedim.",
+   "-아/어서 — sabab: «...gani uchun».": "-아/어서 sebep bildirir.",
+   "Qimmat, lekin yaxshi.": "Pahalı ama iyi.",
+   "Bandmiz, keyin qilaylik.": "Meşgulüz, sonra yapalım.",
+   "Kechikkanim uchun uzr.": "Geç kaldığım için özür dilerim.",
+   "Qiyin boʻlsa ham urinib koʻraman.": "Zor olsa da deneyeceğim.",
+   "Shart va maslahat": "Şart ve tavsiye",
+   "«-(으)면» va maslahat berish": "«-(으)면» ve tavsiye verme",
+   "Vaqtingiz boʻlsa, keling.": "Vaktiniz olursa gelin.",
+   "-(으)면 — «-sa».": "-(으)면 «-se».",
+   "Yomgʻir yogʻsa, uyda boʻlaman.": "Yağmur yağarsa evde olacağım.",
+   "Yordam kerak boʻlsa, qoʻngʻiroq qiling.": "Yardım lazım olursa arayın.",
+   "Pulim koʻp boʻlsa, uy olgim keladi.": "Çok param olsa ev almak isterim.",
+   "Tugmani bossangiz, ochiladi.": "Düğmeye basınca açılır.",
+   "Ehtiyot boʻling.": "Dikkatli olun.",
+   "Xavotir olmang.": "Merak etmeyin.",
+   "-지 마세요 — «...mang».": "-지 마세요 «...meyin».",
+   "Shoshilmang.": "Acele etmeyin.",
+   "Taslim boʻlmang.": "Vazgeçmeyin.",
+   "Bir sinab koʻring.": "Bir deneyin.",
+   "Boʻsh kelmang!": "Gayret, kolay gelsin!",
+   "Dam olgan yaxshi.": "Dinlenmek iyi olur.",
+   "Shifokordan soʻrang.": "Doktora sorun.",
+   "Hammasi yaxshi boʻladi.": "Her şey iyi olacak.",
+   "Shoshilmay oʻylab koʻring.": "Acele etmeden düşünün.",
+   "Mashq qilsangiz, osonlashadi.": "Alıştırma yapınca kolaylaşır.",
+   "His-tuygʻular": "Duygular",
+   "Kayfiyat, uzr va qoʻllab-quvvatlash": "Ruh hâli, özür ve destek",
+   "baxtliman": "mutluyum",
+   "xafaman": "üzgünüm",
+   "jahlim chiqdi": "kızdım",
+   "qoʻrqyapman": "korkuyorum",
+   "zerikdim": "sıkıldım",
+   "xursandman": "sevindim",
+   "Nega xafasiz?": "Neden üzgünsünüz?",
+   "Kayfiyatim yaxshi.": "Keyfim yerinde.",
+   "Imtihon tufayli hayajondaman.": "Sınav yüzünden gerginim.",
+   "때문에 — «tufayli».": "때문에 «yüzünden».",
+   "Sogʻindim.": "Özledim.",
+   "Juda faxrlanaman.": "Gerçekten gurur duyuyorum.",
+   "Koʻnglimga yoqdi.": "Hoşuma gitti.",
+   "Bu mening aybim.": "Benim hatam.",
+   "Kechiring meni.": "Beni affedin.",
+   "Tushunaman.": "Anlıyorum.",
+   "Yigʻlamang.": "Ağlamayın.",
+   "Men yordam beraman.": "Ben yardım ederim.",
+   "Qanday rahmat aytsam ekan.": "Nasıl teşekkür etsem bilmem.",
+   "Yangiliklar": "Haberler",
+   "Oʻzganing gapini yetkazish": "Başkasının sözünü aktarma",
+   "yangiliklar": "haberler",
+   "gazeta": "gazete",
+   "fakt, haqiqat": "gerçek",
+   "yolgʻon": "yalan",
+   "internet": "internet",
+   "voqea": "olay",
+   "Bu xabarni eshitdingizmi?": "Bu haberi duydunuz mu?",
+   "Ertaga kelaman, dedi.": "Yarın geleceğini söyledi.",
+   "-다고 했어요 — «...deb aytdi».": "-다고 했어요 «...diğini söyledi».",
+   "Kutib tur, dedi.": "Beklememi söyledi.",
+   "Qayerda yashashini bilmayman.": "Nerede yaşadığını bilmiyorum.",
+   "Narx oshar emish.": "Fiyatlar artacakmış.",
+   "Ishonolmayman.": "İnanamıyorum.",
+   "izoh": "yorum",
+   "video": "video",
+   "joylamoq (internetga)": "yüklemek, paylaşmak",
+   "qidirmoq (internetda)": "aramak (internette)",
+   "tekshirmoq": "kontrol etmek",
+   "Hammasiga ishonmang.": "Hepsine inanmayın.",
+   "Ish suhbati": "İş görüşmesi",
+   "Tajriba, maqsad va shartnoma": "Deneyim, hedef ve sözleşme",
+   "ish suhbati": "iş görüşmesi",
+   "rezyume": "özgeçmiş",
+   "tajriba": "deneyim",
+   "maqsad": "hedef",
+   "shartnoma": "sözleşme",
+   "imzo": "imza",
+   "Oʻzingizni tanishtiring.": "Kendinizi tanıtın.",
+   "Besh yil savdo qildim.": "Beş yıl ticaret yaptım.",
+   "Ishlagan tajribam bor.": "İş deneyimim var.",
+   "Nega bu yerda ishlamoqchisiz?": "Neden burada çalışmak istiyorsunuz?",
+   "Tez oʻrganaman.": "Çabuk öğrenirim.",
+   "Astoydil ishlayman.": "Çok çalışacağım.",
+   "-겠습니다 — rasmiy vaʼda.": "-겠습니다 resmî söz verme.",
+   "Qachondan ishlay olasiz?": "Ne zamandan itibaren çalışabilirsiniz?",
+   "Oylik qancha?": "Maaş ne kadar?",
+   "Kuniga necha soat ishlanadi?": "Günde kaç saat çalışılıyor?",
+   "Yotoqxona bormi?": "Yurt var mı?",
+   "Siz bilan bogʻlanamiz.": "Sizinle iletişime geçeceğiz.",
+   "Charchamang, rahmat.": "Emeğinize sağlık.",
+   "Texnika va muammolar": "Teknoloji ve sorunlar",
+   "Telefon, internet va taʼmirlash": "Telefon, internet ve tamir",
+   "ekran": "ekran",
+   "ilova": "uygulama",
+   "parol": "şifre",
+   "batareya": "batarya",
+   "yuklab olmoq": "indirmek",
+   "oʻchirib tashlamoq": "silmek",
+   "Ekran sindi.": "Ekran kırıldı.",
+   "Telefon yonmayapti.": "Telefon açılmıyor.",
+   "Internet juda sekin.": "İnternet çok yavaş.",
+   "Parolni unutdim.": "Şifreyi unuttum.",
+   "Oʻchirib yoqib koʻring.": "Kapatıp açmayı deneyin.",
+   "Taʼmiri qancha turadi?": "Tamiri ne kadar tutar?",
+   "tuzatmoq": "tamir etmek",
+   "almashtirmoq": "değiştirmek",
+   "saqlamoq": "kaydetmek",
+   "Ertagacha tayyor boʻladimi?": "Yarına kadar olur mu?",
+   "Bu qismni almashtirish kerak.": "Bu parçayı değiştirmek lazım.",
+   "Kafolati bormi?": "Garantisi var mı?",
+   "Madaniyat va odatlar": "Kültür ve gelenekler",
+   "Bayramlar, odob va maqollar": "Bayramlar, görgü ve atasözleri",
+   "madaniyat": "kültür",
+   "milliy bayram": "geleneksel bayram",
+   "katta yoshli odam": "büyük, yetişkin",
+   "odob": "görgü",
+   "qoʻshni": "komşu",
+   "anʼana": "gelenek",
+   "Koreya yangi yili (Sollal)": "Kore yeni yılı (Seollal)",
+   "hosil bayrami (Chusok)": "hasat bayramı (Chuseok)",
+   "Yangi yilingiz qutlugʻ boʻlsin!": "Yeni yılınız kutlu olsun!",
+   "Oyoq kiyimingizni yeching.": "Ayakkabılarınızı çıkarın lütfen.",
+   "Ikki qoʻllab oling.": "İki elinizle alın.",
+   "Kattalardan narsa ikki qoʻllab olinadi.": "Büyüklerden bir şey iki elle alınır.",
+   "Koʻproq oling (dasturxonda).": "Bol bol yiyin.",
+   "Yana keling.": "Yine bekleriz.",
+   "Boshlash — ishning yarmi.": "Başlamak bitirmenin yarısıdır.",
+   "Tomchilab koʻl boʻladi.": "Damlaya damlaya göl olur.",
+   "Mehnatning tagi rohat.": "Sabrın sonu selamettir.",
+   "Yuz marta eshitgandan bir marta koʻrgan yaxshi.": "Bir kere görmek yüz kere duymaktan iyidir.",
+   "Ming chaqirimlik yoʻl bir qadamdan boshlanadi.": "Bin millik yol tek adımla başlar.",
    "Hangil qanday tuzilgan": "Hangıl nasıl kurulur",
    "Harflar katakka yigʻiladi": "Harfler bir karede toplanır",
    "Har bir katak — bitta boʻgʻin: ㄴ + ㅏ = 나.": "Her kare bir hecedir: ㄴ + ㅏ = 나.",
@@ -3383,7 +7750,71 @@
    "어디예요?": "어디예요?",
    "Joy + 이/가 어디예요? — «... qayerda?»": "Yer + 이/가 어디예요? «... nerede?»",
    "-에 가요 — ...ga boraman": "-에 가요: ...e gidiyorum",
-   "Yoʻnalish uchun ham 에: 학교에 가요.": "Yön için de 에: 학교에 가요."
+   "Yoʻnalish uchun ham 에: 학교에 가요.": "Yön için de 에: 학교에 가요.",
+   "Feʼl va inkor": "Fiil ve olumsuzluk",
+   "-다 → -아요 / -어요": "-다 → -아요 / -어요",
+   "Oʻzakda ㅏ, ㅗ boʻlsa 아요, boshqasida 어요, 하다 → 해요.": "Kökte ㅏ, ㅗ varsa 아요, yoksa 어요, 하다 → 해요.",
+   "안 — inkor": "안: olumsuzluk",
+   "안 feʼldan oldin turadi: 안 마셔요 — ichmayman.": "안 fiilden önce gelir: 안 마셔요 içmiyorum.",
+   "Davom etayotgan ish": "Süren iş",
+   "-고 있어요": "-고 있어요",
+   "Oʻzakka qoʻshiladi: 먹다 → 먹고 있어요.": "Köke eklenir: 먹다 → 먹고 있어요.",
+   "Oʻtgan zamon: -았/었어요": "Geçmiş zaman: -았/었어요",
+   "Yasalishi": "Yapılışı",
+   "가요 → 갔어요, 먹어요 → 먹었어요, 해요 → 했어요.": "가요 → 갔어요, 먹어요 → 먹었어요, 해요 → 했어요.",
+   "Reja va istak": "Plan ve istek",
+   "-(으)ㄹ 거예요": "-(으)ㄹ 거예요",
+   "Kelasi zamon: 가다 → 갈 거예요, 먹다 → 먹을 거예요.": "Gelecek zaman: 가다 → 갈 거예요, 먹다 → 먹을 거예요.",
+   "-고 싶어요": "-고 싶어요",
+   "Istak: 가고 싶어요 — borgim kelyapti.": "İstek: 가고 싶어요 gitmek istiyorum.",
+   "Qiyoslash": "Karşılaştırma",
+   "보다, 더, 제일": "보다, 더, 제일",
+   "A가 B보다 더 ... — A B dan ...roq. 제일 — eng.": "A가 B보다 더 ...: A, B'den daha ... 제일 en.",
+   "Kerak: -아/어야 해요": "Gerek: -아/어야 해요",
+   "Yasalishi 2": "Yapılışı 2",
+   "가다 → 가야 해요, 먹다 → 먹어야 해요.": "가다 → 가야 해요, 먹다 → 먹어야 해요.",
+   "Muloyim soʻrash": "Kibar rica",
+   "-아/어 주세요 va 좀": "-아/어 주세요 ve 좀",
+   "-아/어 주세요 — «...ib bering», 좀 soʻrovni yana yumshatadi.": "-아/어 주세요 «...iverin», 좀 ricayı yumuşatır.",
+   "Qila olish va taqiq": "Yapabilme ve yasak",
+   "-(으)ㄹ 수 있어요 / 없어요": "-(으)ㄹ 수 있어요 / 없어요",
+   "할 수 있어요 — qila olaman, 할 수 없어요 — qila olmayman.": "할 수 있어요 yapabilirim, 할 수 없어요 yapamam.",
+   "-(으)면 안 돼요": "-(으)면 안 돼요",
+   "Taqiq: «...sa boʻlmaydi».": "Yasak: «...se olmaz».",
+   "Kunlarni sanash": "Gün sayma",
+   "하루, 이틀, 사흘": "하루, 이틀, 사흘",
+   "Bir kun, ikki kun, uch kun uchun alohida soʻzlar bor.": "Bir, iki, üç gün için özel kelimeler vardır.",
+   "Sanoq soʻzlari": "Sayma sözleri",
+   "개, 명, 장, 번": "개, 명, 장, 번",
+   "개 — narsa, 명 — odam, 장 — varaq va chipta, 번 — marta.": "개 nesne, 명 insan, 장 kâğıt ve bilet, 번 kere.",
+   "Tajriba haqida": "Deneyim üzerine",
+   "-아/어 보다": "-아/어 보다",
+   "«...ib koʻrmoq»: 가 봤어요 — borib koʻrganman.": "«...ip görmek»: 가 봤어요 gitmişliğim var.",
+   "-다가": "-다가",
+   "Bir ish davomida boshqasi yuz beradi: 걷다가.": "Bir iş sürerken başkası olur: 걷다가.",
+   "Sabab bildirish": "Sebep bildirme",
+   "-아/어서 va -(으)니까": "-아/어서 ve -(으)니까",
+   "-아/어서 — oddiy sabab. Buyruq va taklif oldidan esa -(으)니까.": "-아/어서 sıradan sebep. Emir ve tekliften önce -(으)니까.",
+   "Shart va taqiq": "Şart ve yasaklama",
+   "-(으)면": "-(으)면",
+   "Unlidan keyin 면, undoshdan keyin 으면: 오면, 있으면.": "Ünlüden sonra 면, ünsüzden sonra 으면: 오면, 있으면.",
+   "-지 마세요": "-지 마세요",
+   "«Qilmang» deb muloyim aytish.": "Kibarca «yapmayın».",
+   "Sababchi: 때문에": "Yüzünden: 때문에",
+   "Ot + 때문에": "İsim + 때문에",
+   "시험 때문에 — imtihon tufayli.": "시험 때문에 sınav yüzünden.",
+   "Oʻzganing gapi": "Dolaylı anlatım",
+   "-다고 / -라고 했어요": "-다고 / -라고 했어요",
+   "Xabar uchun -다고, buyruq uchun -(으)라고. Qisqasi: -대요.": "Haber için -다고, emir için -(으)라고. Kısası: -대요.",
+   "Rasmiy nutq": "Resmî konuşma",
+   "-습니다 / -ㅂ니다": "-습니다 / -ㅂ니다",
+   "Suhbat, yigʻilish va eʼlonda shu shakl ishlatiladi.": "Görüşme, toplantı ve duyuruda bu biçim kullanılır.",
+   "Sinab koʻrish": "Deneme",
+   "-아/어 보세요": "-아/어 보세요",
+   "«...ib koʻring»: 껐다가 켜 보세요.": "«...meyi deneyin»: 껐다가 켜 보세요.",
+   "Koreys odobi": "Kore görgüsü",
+   "Hurmat shakllari": "Saygı biçimleri",
+   "Kattalarga 드세요 (yeng), 주세요 (bering), narsa ikki qoʻllab uzatiladi.": "Büyüklere 드세요 ve 주세요 denir, eşya iki elle verilir."
   }
  }
 }

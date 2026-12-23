@@ -27,3 +27,44 @@ Muloyim soʻrash | Kibarca sormak | Asking politely | Можно + feʼl: Мож
 @g 10 | Harakat feʼllari | Hareket fiilleri | Verbs of motion
 Идти va ехать | Идти ve ехать | Идти and ехать | Я иду — piyoda ketyapman. Я еду — transportda ketyapman. | Я иду yürüyerek gidiyorum. Я еду araçla gidiyorum. | Я иду: I am going on foot. Я еду: I am going by transport. | Я иду в школу.;Я еду на автобусе.
 Где va куда | Где ve куда | Где and куда | Где? — qayerda: в школе. Куда? — qayerga: в школу. | Где? nerede: в школе. Куда? nereye: в школу. | Где? where at: в школе. Куда? where to: в школу. | Я живу в Ташкенте.;Куда вы едете?
+@g 11 | Hozirgi zamon | Şimdiki zaman | The present tense
+Ikki guruh feʼl | İki fiil grubu | Two verb groups | читать: читаю, читаешь, читает. говорить: говорю, говоришь, говорит. | читать: читаю, читаешь, читает. говорить: говорю, говоришь, говорит. | читать: читаю, читаешь, читает. говорить: говорю, говоришь, говорит. | Я читаю книги.;Он работает в магазине.
+-ся feʼllari | -ся fiilleri | -ся verbs | Ish oʻziga qaytadi: одеваться — kiyinmoq. Unlidan keyin -сь: занимаюсь. | İş yapana döner: одеваться giyinmek. Ünlüden sonra -сь: занимаюсь. | The action returns to the doer: одеваться. After a vowel -сь: занимаюсь. | одеваться;Я занимаюсь спортом.
+Ikki inkor | Çift olumsuzluk | Double negation | никогда, никто, ничего bilan albatta не ham keladi. | никогда, никто, ничего ile mutlaka не de gelir. | никогда, никто, ничего always need не as well. | Я никогда не опаздываю.
+@g 12 | Telefonda gaplashish | Telefonda konuşma | Phone talk
+Iltimos: -те | Rica: -те | Requests: -те | Buyruq feʼliga -те qoʻshilsa hurmat boʻladi: подожди → подождите. | Emre -те eklenince kibar olur: подожди → подождите. | Adding -те makes a request polite: подожди → подождите. | Подождите минуту.;Напишите мне.
+@g 13 | Oʻtgan zamon | Geçmiş zaman | The past
+-л, -ла, -ли | -л, -ла, -ли | -л, -ла, -ли | Shaxsga emas, jins va songa qaraydi: он читал, она читала, они читали. | Kişiye değil, cinsiyete ve sayıya bakar: он читал, она читала, они читали. | It shows gender and number, not person: он читал, она читала, они читали. | он пришёл;она пришла;они ушли
+@g 14 | Kelasi zamon | Gelecek zaman | The future
+Ikki xil kelasi | İki tür gelecek | Two futures | буду + feʼl — davomiy ish: буду работать. Tugal feʼlning oʻzi — natija: сделаю. | буду + fiil süren iş: буду работать. Tamamlanmış fiil tek başına sonuç bildirir: сделаю. | буду + verb for a process: буду работать. A perfective verb alone for a result: сделаю. | я буду работать;я сделаю
+@g 15 | Qiyoslash | Karşılaştırma | Comparison
+-ее va чем | -ее ve чем | -ее and чем | быстрее автобуса yoki быстрее, чем автобус — ikkalasi toʻgʻri. | быстрее автобуса ya da быстрее, чем автобус, ikisi de doğru. | быстрее автобуса and быстрее, чем автобус are both correct. | Поезд быстрее автобуса.
+Самый | Самый | Самый | Eng: самый большой город, самая большая река. | En: самый большой город, самая большая река. | The most: самый большой город, самая большая река. | самый большой;Это самый красивый город.
+@g 16 | Shikoyat qilish | Şikâyet | Complaints
+У меня болит ... | У меня болит ... | У меня болит ... | Bitta aʼzo — болит, koʻplik — болят: болят зубы. | Tek organ болит, çoğul болят: болят зубы. | One part: болит; several: болят, as in болят зубы. | У меня болит голова.;Что у вас болит?
+@g 17 | Buyurtma berish | Sipariş verme | Ordering
+Я буду ... | Я буду ... | Я буду ... | Restoranda «menga ... bering» oʻrnida: Я буду суп. | Restoranda «ben ... alayım» yerine: Я буду суп. | In a restaurant, «I'll have»: Я буду суп. | Я буду суп.
+@g 18 | Kerak va mumkin | Gerek ve mümkün | Must and may
+мне надо, я должен | мне надо, я должен | мне надо, я должен | Мне надо — zarurat. Я должен (ayol: должна) — burch. | Мне надо gereklilik. Я должен (kadın: должна) yükümlülük. | Мне надо is need, я должен (woman: должна) is duty. | Мне надо идти.;Я должен закончить работу.
+можно va нельзя | можно ve нельзя | можно and нельзя | можно — mumkin, нельзя — mumkin emas. | можно olur, нельзя olmaz. | можно: allowed, нельзя: not allowed. | Можно?;Здесь нельзя курить.
+@g 19 | Kerakli narsa | İhtiyaç | Needing things
+нужен, нужна, нужно, нужны | нужен, нужна, нужно, нужны | нужен, нужна, нужно, нужны | Kerakli narsaning jinsiga moslashadi: нужен врач, нужна помощь, нужны деньги. | Gereken şeyin cinsiyetine uyar: нужен врач, нужна помощь, нужны деньги. | It agrees with the thing needed: нужен врач, нужна помощь, нужны деньги. | Мне нужен врач.;Мне нужны туфли.
+@g 20 | Son va ot | Sayı ve isim | Numbers with nouns
+2–4 va 5+ | 2–4 ve 5+ | 2–4 and 5+ | две штуки, пять штук; два дня, пять дней. | две штуки, пять штук; два дня, пять дней. | две штуки, пять штук; два дня, пять дней. | Мне нужно сто штук.;два дня назад
+@g 21 | Feʼl turlari | Fiil görünüşü | Verb aspect
+Davomiy va tugal | Süren ve tamamlanmış | Imperfective and perfective | читать — oʻqimoq (jarayon), прочитать — oʻqib tugatmoq (natija). | читать okumak (süreç), прочитать okuyup bitirmek (sonuç). | читать: to be reading; прочитать: to finish reading. | Я читал, когда он позвонил.;Я прочитал всю книгу.
+Takroriy ish | Tekrarlanan iş | Repeated actions | Har doim, har yili boʻlsa — davomiy feʼl: ездили. | Her zaman, her yıl olursa süren fiil: ездили. | For habits use the imperfective: ездили. | Каждое лето мы ездили к бабушке.
+@g 22 | Fikr va sabab | Fikir ve sebep | Opinion and reason
+что bogʻlovchisi | что bağlacı | The word что | «...ligini, ...ishini» oʻrnida что ishlatiladi va oldidan vergul qoʻyiladi. | «...diğini» yerine что kullanılır, önüne virgül konur. | что introduces a clause and needs a comma before it. | я думаю, что;Он сказал, что придёт завтра.
+@g 23 | Shart: если | Şart: если | Conditions: если
+Real va xayoliy | Gerçek ve hayalî | Real and unreal | Real: если будет время. Xayoliy: если бы было время. | Gerçek: если будет время. Hayalî: если бы было время. | Real: если будет время. Unreal: если бы было время. | Если будет время, я приду.;Если бы у меня были деньги, я бы купил дом.
+@g 24 | Holat bildirish | Durum bildirme | Saying how you feel
+Мне + -о | Мне + -о | Мне + -о | мне холодно, мне скучно, мне плохо: egasi «menga» shaklida. | мне холодно, мне скучно, мне плохо: özne «bana» biçiminde. | мне холодно, мне скучно, мне плохо: the person is in the dative. | Мне скучно.;Мне плохо.
+@g 25 | Oʻzganing gapi | Dolaylı anlatım | Reported speech
+Zamon oʻzgarmaydi | Zaman değişmez | No tense shift | «Я приду» → он сказал, что придёт. | «Я приду» → он сказал, что придёт. | «Я приду» becomes он сказал, что придёт. | Он сказал, что придёт завтра.
+@g 26 | Kasb kelishigi | Meslek hâli | Jobs in the instrumental
+работать + -ом / -ем | работать + -ом / -ем | работать + -ом / -ем | «...boʻlib ishlamoq»: работать продавцом, врачом. | «... olarak çalışmak»: работать продавцом, врачом. | «To work as»: работать продавцом, врачом. | Раньше я работал продавцом.;Кем вы работаете?
+@g 27 | Maslahat va buyruq | Tavsiye ve emir | Advice and commands
+Попробуйте + feʼl | Попробуйте + fiil | Попробуйте + verb | «...ib koʻring»: Попробуйте перезагрузить. | «...meyi deneyin»: Попробуйте перезагрузить. | «Try to»: Попробуйте перезагрузить. | Попробуйте перезагрузить.
+@g 28 | Umumiy gaplar | Genel cümleler | General statements
+Egasiz «ular» | Öznesiz «onlar» | «They» without a subject | «...iladi» maʼnosi: снимают обувь — oyoq kiyim yechiladi, говорят — deyishadi. | «...ılır» anlamı: снимают обувь ayakkabı çıkarılır, говорят denir. | Like the passive: снимают обувь, говорят. | Входя в дом, снимают обувь.;Говорят, цены вырастут.

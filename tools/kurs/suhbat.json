@@ -1,0 +1,3410 @@
+{
+ "odamlar": {
+  "a": {
+   "jins": "e",
+   "nom": {
+    "uz": "Aziz",
+    "tr": "Aziz",
+    "ru": "Азиз",
+    "en": "Aziz",
+    "ko": "아지즈"
+   }
+  },
+  "s": {
+   "jins": "e",
+   "nom": {
+    "uz": "Sardor",
+    "tr": "Sardor",
+    "ru": "Сардор",
+    "en": "Sardor",
+    "ko": "사르도르"
+   }
+  },
+  "m": {
+   "jins": "a",
+   "nom": {
+    "uz": "Madina",
+    "tr": "Madina",
+    "ru": "Мадина",
+    "en": "Madina",
+    "ko": "마디나"
+   }
+  },
+  "z": {
+   "jins": "a",
+   "nom": {
+    "uz": "Zarina",
+    "tr": "Zarina",
+    "ru": "Зарина",
+    "en": "Zarina",
+    "ko": "자리나"
+   }
+  }
+ },
+ "mavzular": [
+  {
+   "id": "u1",
+   "cefr": "A1",
+   "ikon": "handshake",
+   "nom": {
+    "uz": "Tanishuv",
+    "tr": "Tanışma",
+    "ru": "Знакомство",
+    "en": "Meeting someone",
+    "ko": "첫 만남"
+   },
+   "boshqa": null,
+   "qatorlar": [
+    {
+     "uz": "Salom! Men Azizman. Ismingiz nima?",
+     "tr": "Merhaba! Ben Aziz. Adınız ne?",
+     "ru": "Здравствуйте! Я Азиз. Как вас зовут?",
+     "en": "Hello! I'm Aziz. What's your name?",
+     "ko": "안녕하세요! 저는 아지즈예요. 이름이 뭐예요?",
+     "oq": "annyeonghaseyo! jeoneun ajijeuyeyo. ireumi mwoyeyo?",
+     "id": "u1_1",
+     "k": "a"
+    },
+    {
+     "uz": "Mening ismim Madina. Xursandman.",
+     "tr": "Benim adım Madina. Memnun oldum.",
+     "ru": "Меня зовут Мадина. Очень приятно.",
+     "en": "My name is Madina. Nice to meet you.",
+     "ko": "저는 마디나예요. 반가워요.",
+     "oq": "jeoneun madinayeyo. bangawoyo.",
+     "id": "u1_2",
+     "k": "m"
+    },
+    {
+     "uz": "Men ham. Qayerliksiz?",
+     "tr": "Ben de. Nerelisiniz?",
+     "ru": "Мне тоже. Откуда вы?",
+     "en": "Nice to meet you too. Where are you from?",
+     "ko": "저도 반가워요. 어디에서 왔어요?",
+     "oq": "jeodo bangawoyo. eodieseo wasseoyo?",
+     "id": "u1_3",
+     "k": "a"
+    },
+    {
+     "uz": "Men Oʻzbekistondanman. Siz-chi?",
+     "tr": "Ben Özbekistanlıyım. Ya siz?",
+     "ru": "Я из Узбекистана. А вы?",
+     "en": "I'm from Uzbekistan. And you?",
+     "ko": "우즈베키스탄에서 왔어요. 아지즈 씨는요?",
+     "oq": "ujeubekiseutaneseo wasseoyo. ajijeu ssineunyo?",
+     "id": "u1_4",
+     "k": "m"
+    },
+    {
+     "uz": "Men ham. Talabamisiz?",
+     "tr": "Ben de. Öğrenci misiniz?",
+     "ru": "Я тоже. Вы студентка?",
+     "en": "Me too. Are you a student?",
+     "ko": "저도요. 학생이에요?",
+     "oq": "jeodoyo. haksaengieyo?",
+     "id": "u1_5",
+     "k": "a"
+    },
+    {
+     "uz": "Yoʻq, men oʻqituvchiman.",
+     "tr": "Hayır, ben öğretmenim.",
+     "ru": "Нет, я учительница.",
+     "en": "No, I'm a teacher.",
+     "ko": "아니요, 저는 선생님이에요.",
+     "oq": "aniyo, jeoneun seonsaengnimieyo.",
+     "id": "u1_6",
+     "k": "m"
+    },
+    {
+     "uz": "Juda yaxshi! Koʻrishguncha.",
+     "tr": "Çok güzel! Görüşürüz.",
+     "ru": "Отлично! До встречи.",
+     "en": "Great! See you.",
+     "ko": "좋네요! 또 봐요.",
+     "oq": "joneyo! tto bwayo.",
+     "id": "u1_7",
+     "k": "a"
+    },
+    {
+     "uz": "Xayr, Aziz!",
+     "tr": "Hoşça kalın, Aziz!",
+     "ru": "До свидания, Азиз!",
+     "en": "Goodbye, Aziz!",
+     "ko": "안녕히 가세요, 아지즈 씨!",
+     "oq": "annyeonghi gaseyo, ajijeu ssi!",
+     "id": "u1_8",
+     "k": "m"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Mening ismim Madina.",
+     "tr": "Benim adım Madina.",
+     "ru": "Меня зовут Мадина.",
+     "en": "My name is Madina.",
+     "ko": "제 이름은 마디나예요.",
+     "oq": "je ireumeun madinayeyo.",
+     "id": "u1_m1"
+    },
+    {
+     "uz": "Men yigirma besh yoshdaman.",
+     "tr": "Yirmi beş yaşındayım.",
+     "ru": "Мне двадцать пять лет.",
+     "en": "I am twenty-five years old.",
+     "ko": "저는 스물다섯 살이에요.",
+     "oq": "jeoneun seumuldaseot sarieyo.",
+     "id": "u1_m2"
+    },
+    {
+     "uz": "Men Andijonda yashayman.",
+     "tr": "Andican'da yaşıyorum.",
+     "ru": "Я живу в Андижане.",
+     "en": "I live in Andijan.",
+     "ko": "안디잔에 살아요.",
+     "oq": "andijane sarayo.",
+     "id": "u1_m3"
+    },
+    {
+     "uz": "Men maktabda ishlayman.",
+     "tr": "Okulda çalışıyorum.",
+     "ru": "Я работаю в школе.",
+     "en": "I work at a school.",
+     "ko": "학교에서 일해요.",
+     "oq": "hakgyoeseo ilhaeyo.",
+     "id": "u1_m4"
+    },
+    {
+     "uz": "Ishimni yaxshi koʻraman.",
+     "tr": "İşimi seviyorum.",
+     "ru": "Я люблю свою работу.",
+     "en": "I love my job.",
+     "ko": "제 일을 좋아해요.",
+     "oq": "je ireul joahaeyo.",
+     "id": "u1_m5"
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "cefr": "A1",
+   "ikon": "house",
+   "nom": {
+    "uz": "Oila",
+    "tr": "Aile",
+    "ru": "Семья",
+    "en": "Family",
+    "ko": "가족"
+   },
+   "boshqa": null,
+   "qatorlar": [
+    {
+     "uz": "Bu kim, Zarina?",
+     "tr": "Bu kim, Zarina?",
+     "ru": "Кто это, Зарина?",
+     "en": "Who is this, Zarina?",
+     "ko": "이 사람은 누구예요, 자리나 씨?",
+     "oq": "i sarameun nuguyeyo, jarina ssi?",
+     "id": "u2_1",
+     "k": "s"
+    },
+    {
+     "uz": "Bu mening akam. Uning ismi Jasur.",
+     "tr": "Bu benim ağabeyim. Adı Jasur.",
+     "ru": "Это мой старший брат. Его зовут Жасур.",
+     "en": "This is my older brother. His name is Jasur.",
+     "ko": "우리 오빠예요. 이름은 자수르예요.",
+     "oq": "uri oppayeyo. ireumeun jasureuyeyo.",
+     "id": "u2_2",
+     "k": "z"
+    },
+    {
+     "uz": "Bu ayol-chi?",
+     "tr": "Peki bu kadın?",
+     "ru": "А эта женщина?",
+     "en": "And this woman?",
+     "ko": "이분은요?",
+     "oq": "ibuneunyo?",
+     "id": "u2_3",
+     "k": "s"
+    },
+    {
+     "uz": "Bu mening onam.",
+     "tr": "Bu benim annem.",
+     "ru": "Это моя мама.",
+     "en": "This is my mother.",
+     "ko": "우리 어머니예요.",
+     "oq": "uri eomeoniyeyo.",
+     "id": "u2_4",
+     "k": "z"
+    },
+    {
+     "uz": "Oilangiz katta ekan!",
+     "tr": "Aileniz büyükmüş!",
+     "ru": "У вас большая семья!",
+     "en": "You have a big family!",
+     "ko": "가족이 많네요!",
+     "oq": "gajogi manneyo!",
+     "id": "u2_5",
+     "k": "s"
+    },
+    {
+     "uz": "Ha, biz olti kishimiz. Sizning opangiz bormi?",
+     "tr": "Evet, altı kişiyiz. Sizin ablanız var mı?",
+     "ru": "Да, нас шестеро. А у вас есть старшая сестра?",
+     "en": "Yes, there are six of us. Do you have an older sister?",
+     "ko": "네, 여섯 명이에요. 누나가 있어요?",
+     "oq": "ne, yeoseot myeongieyo. nunaga isseoyo?",
+     "id": "u2_6",
+     "k": "z"
+    },
+    {
+     "uz": "Yoʻq, lekin bitta ukam bor.",
+     "tr": "Hayır ama bir erkek kardeşim var.",
+     "ru": "Нет, но у меня есть младший брат.",
+     "en": "No, but I have a younger brother.",
+     "ko": "아니요, 남동생이 하나 있어요.",
+     "oq": "aniyo, namdongsaengi hana isseoyo.",
+     "id": "u2_7",
+     "k": "s"
+    },
+    {
+     "uz": "U necha yoshda?",
+     "tr": "Kaç yaşında?",
+     "ru": "Сколько ему лет?",
+     "en": "How old is he?",
+     "ko": "몇 살이에요?",
+     "oq": "myeot sarieyo?",
+     "id": "u2_8",
+     "k": "z"
+    },
+    {
+     "uz": "Oʻn ikki yoshda.",
+     "tr": "On iki yaşında.",
+     "ru": "Ему двенадцать лет.",
+     "en": "He is twelve.",
+     "ko": "열두 살이에요.",
+     "oq": "yeoldu sarieyo.",
+     "id": "u2_9",
+     "k": "s"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Bizning oilamiz katta.",
+     "tr": "Bizim ailemiz büyük.",
+     "ru": "Наша семья большая.",
+     "en": "Our family is big.",
+     "ko": "우리 가족은 많아요.",
+     "oq": "uri gajogeun manayo.",
+     "id": "u2_m1"
+    },
+    {
+     "uz": "Otam shifokor, onam uy bekasi.",
+     "tr": "Babam doktor, annem ev hanımı.",
+     "ru": "Мой отец врач, мама домохозяйка.",
+     "en": "My father is a doctor, and my mother is a housewife.",
+     "ko": "아버지는 의사이고 어머니는 주부예요.",
+     "oq": "abeojineun uisaigo eomeonineun jubuyeyo.",
+     "id": "u2_m2"
+    },
+    {
+     "uz": "Mening ikkita akam va bitta singlim bor.",
+     "tr": "İki ağabeyim ve bir kız kardeşim var.",
+     "ru": "У меня два старших брата и младшая сестра.",
+     "en": "I have two older brothers and a younger sister.",
+     "ko": "오빠가 두 명, 여동생이 한 명 있어요.",
+     "oq": "oppaga du myeong, yeodongsaengi han myeong isseoyo.",
+     "id": "u2_m3"
+    },
+    {
+     "uz": "Kechqurun hammamiz birga choy ichamiz.",
+     "tr": "Akşam hep birlikte çay içeriz.",
+     "ru": "Вечером мы все вместе пьём чай.",
+     "en": "In the evening we all drink tea together.",
+     "ko": "저녁에 모두 같이 차를 마셔요.",
+     "oq": "jeonyeoge modu gachi chareul masyeoyo.",
+     "id": "u2_m4"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "cefr": "A1",
+   "ikon": "coffee",
+   "nom": {
+    "uz": "Qahvaxonada",
+    "tr": "Kafede",
+    "ru": "В кафе",
+    "en": "At the café",
+    "ko": "카페에서"
+   },
+   "boshqa": {
+    "jins": "a",
+    "nom": {
+     "uz": "Ofitsiant",
+     "tr": "Garson",
+     "ru": "Официантка",
+     "en": "Waitress",
+     "ko": "종업원"
+    }
+   },
+   "qatorlar": [
+    {
+     "uz": "Xush kelibsiz! Nima olasiz?",
+     "tr": "Hoş geldiniz! Ne alırsınız?",
+     "ru": "Добро пожаловать! Что будете заказывать?",
+     "en": "Welcome! What would you like?",
+     "ko": "어서 오세요! 뭐 드릴까요?",
+     "oq": "eoseo oseyo! mwo deurilkkayo?",
+     "id": "u3_1",
+     "k": "x"
+    },
+    {
+     "uz": "Bitta qahva, iltimos.",
+     "tr": "Bir kahve, lütfen.",
+     "ru": "Один кофе, пожалуйста.",
+     "en": "One coffee, please.",
+     "ko": "커피 한 잔 주세요.",
+     "oq": "keopi han jan juseyo.",
+     "id": "u3_2",
+     "k": "a"
+    },
+    {
+     "uz": "Sutlimi?",
+     "tr": "Sütlü mü?",
+     "ru": "С молоком?",
+     "en": "With milk?",
+     "ko": "우유를 넣을까요?",
+     "oq": "uyureul neoeulkkayo?",
+     "id": "u3_3",
+     "k": "x"
+    },
+    {
+     "uz": "Yoʻq, sutsiz. Qand bormi?",
+     "tr": "Hayır, sütsüz. Şeker var mı?",
+     "ru": "Нет, без молока. Сахар есть?",
+     "en": "No, without milk. Do you have sugar?",
+     "ko": "아니요, 우유 없이 주세요. 설탕 있어요?",
+     "oq": "aniyo, uyu eopsi juseyo. seoltang isseoyo?",
+     "id": "u3_4",
+     "k": "a"
+    },
+    {
+     "uz": "Bor. Yana biror narsa xohlaysizmi?",
+     "tr": "Var. Başka bir şey ister misiniz?",
+     "ru": "Есть. Хотите что-нибудь ещё?",
+     "en": "Yes. Would you like anything else?",
+     "ko": "네, 있어요. 다른 것도 드릴까요?",
+     "oq": "ne, isseoyo. dareun geotdo deurilkkayo?",
+     "id": "u3_5",
+     "k": "x"
+    },
+    {
+     "uz": "Bitta tort ham bering. Hammasi qancha?",
+     "tr": "Bir de pasta verin. Hepsi ne kadar?",
+     "ru": "Ещё торт, пожалуйста. Сколько всего?",
+     "en": "A piece of cake too. How much is it all?",
+     "ko": "케이크도 하나 주세요. 모두 얼마예요?",
+     "oq": "keikeudo hana juseyo. modu eolmayeyo?",
+     "id": "u3_6",
+     "k": "a"
+    },
+    {
+     "uz": "Besh dollar.",
+     "tr": "Beş dolar.",
+     "ru": "Пять долларов.",
+     "en": "Five dollars.",
+     "ko": "오 달러예요.",
+     "oq": "o dalleoyeyo.",
+     "id": "u3_7",
+     "k": "x"
+    },
+    {
+     "uz": "Marhamat. Rahmat!",
+     "tr": "Buyurun. Teşekkürler!",
+     "ru": "Вот, пожалуйста. Спасибо!",
+     "en": "Here you are. Thank you!",
+     "ko": "여기 있어요. 감사합니다!",
+     "oq": "yeogi isseoyo. gamsahamnida!",
+     "id": "u3_8",
+     "k": "a"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Bu kichkina qahvaxona.",
+     "tr": "Burası küçük bir kafe.",
+     "ru": "Это маленькое кафе.",
+     "en": "This is a small café.",
+     "ko": "여기는 작은 카페예요.",
+     "oq": "yeogineun jageun kapeyeyo.",
+     "id": "u3_m1"
+    },
+    {
+     "uz": "Qahva mazali va arzon.",
+     "tr": "Kahve lezzetli ve ucuz.",
+     "ru": "Кофе вкусный и недорогой.",
+     "en": "The coffee is tasty and cheap.",
+     "ko": "커피가 맛있고 싸요.",
+     "oq": "keopiga masitgo ssayo.",
+     "id": "u3_m2"
+    },
+    {
+     "uz": "Men har kuni bu yerga kelaman.",
+     "tr": "Her gün buraya gelirim.",
+     "ru": "Я прихожу сюда каждый день.",
+     "en": "I come here every day.",
+     "ko": "저는 매일 여기에 와요.",
+     "oq": "jeoneun maeil yeogie wayo.",
+     "id": "u3_m3"
+    },
+    {
+     "uz": "Kitob oʻqiyman va choy ichaman.",
+     "tr": "Kitap okurum ve çay içerim.",
+     "ru": "Я читаю книгу и пью чай.",
+     "en": "I read a book and drink tea.",
+     "ko": "책을 읽고 차를 마셔요.",
+     "oq": "chaegeul ikgo chareul masyeoyo.",
+     "id": "u3_m4"
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "cefr": "A1",
+   "ikon": "clock",
+   "nom": {
+    "uz": "Soat necha?",
+    "tr": "Saat kaç?",
+    "ru": "Который час?",
+    "en": "What time is it?",
+    "ko": "몇 시예요?"
+   },
+   "boshqa": null,
+   "qatorlar": [
+    {
+     "uz": "Kechirasiz, soat necha boʻldi?",
+     "tr": "Affedersiniz, saat kaç?",
+     "ru": "Извините, который час?",
+     "en": "Excuse me, what time is it?",
+     "ko": "실례합니다, 지금 몇 시예요?",
+     "oq": "sillyehamnida, jigeum myeot siyeyo?",
+     "id": "u4_1",
+     "k": "z"
+    },
+    {
+     "uz": "Soat uch.",
+     "tr": "Saat üç.",
+     "ru": "Три часа.",
+     "en": "It's three o'clock.",
+     "ko": "세 시예요.",
+     "oq": "se siyeyo.",
+     "id": "u4_2",
+     "k": "s"
+    },
+    {
+     "uz": "Rahmat. Dars soat nechada boshlanadi?",
+     "tr": "Teşekkürler. Ders saat kaçta başlıyor?",
+     "ru": "Спасибо. Во сколько начинается урок?",
+     "en": "Thank you. What time does the lesson start?",
+     "ko": "감사합니다. 수업은 몇 시에 시작해요?",
+     "oq": "gamsahamnida. sueobeun myeot sie sijakaeyo?",
+     "id": "u4_3",
+     "k": "z"
+    },
+    {
+     "uz": "Soat toʻrtda.",
+     "tr": "Saat dörtte.",
+     "ru": "В четыре часа.",
+     "en": "At four o'clock.",
+     "ko": "네 시에 시작해요.",
+     "oq": "ne sie sijakaeyo.",
+     "id": "u4_4",
+     "k": "s"
+    },
+    {
+     "uz": "Bugun qaysi kun?",
+     "tr": "Bugün günlerden ne?",
+     "ru": "Какой сегодня день?",
+     "en": "What day is it today?",
+     "ko": "오늘 무슨 요일이에요?",
+     "oq": "oneul museun yoirieyo?",
+     "id": "u4_5",
+     "k": "z"
+    },
+    {
+     "uz": "Bugun chorshanba.",
+     "tr": "Bugün çarşamba.",
+     "ru": "Сегодня среда.",
+     "en": "Today is Wednesday.",
+     "ko": "오늘은 수요일이에요.",
+     "oq": "oneureun suyoirieyo.",
+     "id": "u4_6",
+     "k": "s"
+    },
+    {
+     "uz": "Demak, ertaga dars yoʻq!",
+     "tr": "Demek yarın ders yok!",
+     "ru": "Значит, завтра уроков нет!",
+     "en": "So there is no lesson tomorrow!",
+     "ko": "그럼 내일은 수업이 없네요!",
+     "oq": "geureom naeireun sueobi eomneyo!",
+     "id": "u4_7",
+     "k": "z"
+    },
+    {
+     "uz": "Ha, ertaga dam olamiz.",
+     "tr": "Evet, yarın dinleniyoruz.",
+     "ru": "Да, завтра мы отдыхаем.",
+     "en": "Yes, we rest tomorrow.",
+     "ko": "네, 내일은 쉬어요.",
+     "oq": "ne, naeireun swieoyo.",
+     "id": "u4_8",
+     "k": "s"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Dushanba va juma kunlari til darsi bor.",
+     "tr": "Pazartesi ve cuma günleri dil dersi var.",
+     "ru": "В понедельник и пятницу у меня урок языка.",
+     "en": "I have a language lesson on Monday and Friday.",
+     "ko": "월요일과 금요일에 언어 수업이 있어요.",
+     "oq": "woryoilgwa geumyoire eoneo sueobi isseoyo.",
+     "id": "u4_m1"
+    },
+    {
+     "uz": "Dars soat toʻrtda boshlanadi.",
+     "tr": "Ders saat dörtte başlıyor.",
+     "ru": "Урок начинается в четыре часа.",
+     "en": "The lesson starts at four.",
+     "ko": "수업은 네 시에 시작해요.",
+     "oq": "sueobeun ne sie sijakaeyo.",
+     "id": "u4_m2"
+    },
+    {
+     "uz": "Shanba kuni doʻstlarim bilan uchrashaman.",
+     "tr": "Cumartesi günü arkadaşlarımla buluşuyorum.",
+     "ru": "В субботу я встречаюсь с друзьями.",
+     "en": "On Saturday I meet my friends.",
+     "ko": "토요일에는 친구들을 만나요.",
+     "oq": "toyoireneun chingudeureul mannayo.",
+     "id": "u4_m3"
+    },
+    {
+     "uz": "Yakshanba kuni uyda dam olaman.",
+     "tr": "Pazar günü evde dinleniyorum.",
+     "ru": "В воскресенье я отдыхаю дома.",
+     "en": "On Sunday I rest at home.",
+     "ko": "일요일에는 집에서 쉬어요.",
+     "oq": "iryoireneun jibeseo swieoyo.",
+     "id": "u4_m4"
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "cefr": "A1",
+   "ikon": "shopping-cart",
+   "nom": {
+    "uz": "Kiyim doʻkonida",
+    "tr": "Giyim mağazasında",
+    "ru": "В магазине одежды",
+    "en": "At a clothes shop",
+    "ko": "옷 가게에서"
+   },
+   "boshqa": {
+    "jins": "a",
+    "nom": {
+     "uz": "Sotuvchi",
+     "tr": "Satıcı",
+     "ru": "Продавщица",
+     "en": "Shop assistant",
+     "ko": "점원"
+    }
+   },
+   "qatorlar": [
+    {
+     "uz": "Yordam beraymi?",
+     "tr": "Yardımcı olabilir miyim?",
+     "ru": "Вам помочь?",
+     "en": "Can I help you?",
+     "ko": "도와드릴까요?",
+     "oq": "dowadeurilkkayo?",
+     "id": "u5_1",
+     "k": "x"
+    },
+    {
+     "uz": "Ha, oq koʻylak qidiryapman.",
+     "tr": "Evet, beyaz bir gömlek arıyorum.",
+     "ru": "Да, я ищу белую рубашку.",
+     "en": "Yes, I'm looking for a white shirt.",
+     "ko": "네, 흰 셔츠를 찾고 있어요.",
+     "oq": "ne, huin syeocheureul chatgo isseoyo.",
+     "id": "u5_2",
+     "k": "s"
+    },
+    {
+     "uz": "Qaysi oʻlcham?",
+     "tr": "Kaç beden?",
+     "ru": "Какой размер?",
+     "en": "What size?",
+     "ko": "사이즈가 어떻게 되세요?",
+     "oq": "saijeuga eotteoke doeseyo?",
+     "id": "u5_3",
+     "k": "x"
+    },
+    {
+     "uz": "Katta. Kiyib koʻrsam boʻladimi?",
+     "tr": "Büyük beden. Deneyebilir miyim?",
+     "ru": "Большой. Можно примерить?",
+     "en": "Large. Can I try it on?",
+     "ko": "큰 사이즈요. 입어 봐도 돼요?",
+     "oq": "keun saijeuyo. ibeo bwado dwaeyo?",
+     "id": "u5_4",
+     "k": "s"
+    },
+    {
+     "uz": "Albatta. Kabina oʻng tomonda.",
+     "tr": "Tabii. Kabin sağ tarafta.",
+     "ru": "Конечно. Примерочная справа.",
+     "en": "Of course. The fitting room is on the right.",
+     "ko": "그럼요. 탈의실은 오른쪽이에요.",
+     "oq": "geureomyo. taruisireun oreunjjogieyo.",
+     "id": "u5_5",
+     "k": "x"
+    },
+    {
+     "uz": "Yaxshi keldi. Narxi qancha?",
+     "tr": "Tam oldu. Fiyatı ne kadar?",
+     "ru": "Подошла. Сколько стоит?",
+     "en": "It fits well. How much is it?",
+     "ko": "잘 맞아요. 얼마예요?",
+     "oq": "jal majayo. eolmayeyo?",
+     "id": "u5_6",
+     "k": "s"
+    },
+    {
+     "uz": "Yigirma dollar.",
+     "tr": "Yirmi dolar.",
+     "ru": "Двадцать долларов.",
+     "en": "Twenty dollars.",
+     "ko": "이십 달러예요.",
+     "oq": "isip dalleoyeyo.",
+     "id": "u5_7",
+     "k": "x"
+    },
+    {
+     "uz": "Yaxshi, olaman.",
+     "tr": "Tamam, alıyorum.",
+     "ru": "Хорошо, беру.",
+     "en": "OK, I'll take it.",
+     "ko": "좋아요. 이걸로 주세요.",
+     "oq": "joayo. igeollo juseyo.",
+     "id": "u5_8",
+     "k": "s"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Bu doʻkonda koʻp kiyim bor.",
+     "tr": "Bu mağazada çok giysi var.",
+     "ru": "В этом магазине много одежды.",
+     "en": "There are many clothes in this shop.",
+     "ko": "이 가게에는 옷이 많아요.",
+     "oq": "i gageeneun osi manayo.",
+     "id": "u5_m1"
+    },
+    {
+     "uz": "Koʻylaklar chiroyli, lekin biroz qimmat.",
+     "tr": "Gömlekler güzel ama biraz pahalı.",
+     "ru": "Рубашки красивые, но немного дорогие.",
+     "en": "The shirts are nice but a little expensive.",
+     "ko": "셔츠가 예쁘지만 조금 비싸요.",
+     "oq": "syeocheuga yeppeujiman jogeum bissayo.",
+     "id": "u5_m2"
+    },
+    {
+     "uz": "Bugun chegirma bor.",
+     "tr": "Bugün indirim var.",
+     "ru": "Сегодня скидка.",
+     "en": "There is a discount today.",
+     "ko": "오늘은 할인을 해요.",
+     "oq": "oneureun harineul haeyo.",
+     "id": "u5_m3"
+    },
+    {
+     "uz": "Men ikkita koʻylak va bitta poyabzal oldim.",
+     "tr": "İki gömlek ve bir çift ayakkabı aldım.",
+     "ru": "Я купил две рубашки и пару обуви.",
+     "en": "I bought two shirts and a pair of shoes.",
+     "ko": "셔츠 두 벌과 신발 한 켤레를 샀어요.",
+     "oq": "syeocheu du beolgwa sinbal han kyeollereul sasseoyo.",
+     "id": "u5_m4"
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "cefr": "A1",
+   "ikon": "map-pin",
+   "nom": {
+    "uz": "Yoʻl soʻrash",
+    "tr": "Yol sorma",
+    "ru": "Как пройти?",
+    "en": "Asking for directions",
+    "ko": "길 묻기"
+   },
+   "boshqa": {
+    "jins": "e",
+    "nom": {
+     "uz": "Yoʻlovchi",
+     "tr": "Yoldan geçen",
+     "ru": "Прохожий",
+     "en": "Passer-by",
+     "ko": "행인"
+    }
+   },
+   "qatorlar": [
+    {
+     "uz": "Kechirasiz, metro qayerda?",
+     "tr": "Affedersiniz, metro nerede?",
+     "ru": "Извините, где метро?",
+     "en": "Excuse me, where is the subway?",
+     "ko": "실례합니다, 지하철역이 어디예요?",
+     "oq": "sillyehamnida, jihacheoryeogi eodiyeyo?",
+     "id": "u6_1",
+     "k": "m"
+    },
+    {
+     "uz": "Toʻgʻriga yuring, keyin chapga buriling.",
+     "tr": "Düz gidin, sonra sola dönün.",
+     "ru": "Идите прямо, потом поверните налево.",
+     "en": "Go straight, then turn left.",
+     "ko": "똑바로 가다가 왼쪽으로 도세요.",
+     "oq": "ttokbaro gadaga oenjjogeuro doseyo.",
+     "id": "u6_2",
+     "k": "x"
+    },
+    {
+     "uz": "Uzoqmi?",
+     "tr": "Uzak mı?",
+     "ru": "Это далеко?",
+     "en": "Is it far?",
+     "ko": "멀어요?",
+     "oq": "meoreoyo?",
+     "id": "u6_3",
+     "k": "m"
+    },
+    {
+     "uz": "Yoʻq, piyoda besh daqiqa.",
+     "tr": "Hayır, yürüyerek beş dakika.",
+     "ru": "Нет, пять минут пешком.",
+     "en": "No, it's five minutes on foot.",
+     "ko": "아니요, 걸어서 오 분이에요.",
+     "oq": "aniyo, georeoseo o bunieyo.",
+     "id": "u6_4",
+     "k": "x"
+    },
+    {
+     "uz": "Yaqin orada dorixona ham bormi?",
+     "tr": "Yakınlarda eczane de var mı?",
+     "ru": "А аптека поблизости есть?",
+     "en": "Is there a pharmacy nearby too?",
+     "ko": "근처에 약국도 있어요?",
+     "oq": "geuncheoe yakgukdo isseoyo?",
+     "id": "u6_5",
+     "k": "m"
+    },
+    {
+     "uz": "Ha, bankning yonida.",
+     "tr": "Evet, bankanın yanında.",
+     "ru": "Да, рядом с банком.",
+     "en": "Yes, next to the bank.",
+     "ko": "네, 은행 옆에 있어요.",
+     "oq": "ne, eunhaeng yeope isseoyo.",
+     "id": "u6_6",
+     "k": "x"
+    },
+    {
+     "uz": "Katta rahmat!",
+     "tr": "Çok teşekkür ederim!",
+     "ru": "Большое спасибо!",
+     "en": "Thank you very much!",
+     "ko": "정말 감사합니다!",
+     "oq": "jeongmal gamsahamnida!",
+     "id": "u6_7",
+     "k": "m"
+    },
+    {
+     "uz": "Arzimaydi.",
+     "tr": "Rica ederim.",
+     "ru": "Не за что.",
+     "en": "You're welcome.",
+     "ko": "별말씀을요.",
+     "oq": "byeolmalsseumeuryo.",
+     "id": "u6_8",
+     "k": "x"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Mening uyim shahar markazida.",
+     "tr": "Evim şehir merkezinde.",
+     "ru": "Мой дом в центре города.",
+     "en": "My house is in the city centre.",
+     "ko": "우리 집은 시내에 있어요.",
+     "oq": "uri jibeun sinaee isseoyo.",
+     "id": "u6_m1"
+    },
+    {
+     "uz": "Uyning yonida katta bogʻ bor.",
+     "tr": "Evin yanında büyük bir park var.",
+     "ru": "Рядом с домом есть большой парк.",
+     "en": "There is a big park next to it.",
+     "ko": "집 옆에 큰 공원이 있어요.",
+     "oq": "jip yeope keun gongwoni isseoyo.",
+     "id": "u6_m2"
+    },
+    {
+     "uz": "Bogʻning qarshisida bank va dorixona bor.",
+     "tr": "Parkın karşısında banka ve eczane var.",
+     "ru": "Напротив парка банк и аптека.",
+     "en": "Opposite the park there is a bank and a pharmacy.",
+     "ko": "공원 건너편에 은행과 약국이 있어요.",
+     "oq": "gongwon geonneopyeone eunhaenggwa yakgugi isseoyo.",
+     "id": "u6_m3"
+    },
+    {
+     "uz": "Metro bekati juda yaqin.",
+     "tr": "Metro istasyonu çok yakın.",
+     "ru": "Станция метро очень близко.",
+     "en": "The subway station is very close.",
+     "ko": "지하철역이 아주 가까워요.",
+     "oq": "jihacheoryeogi aju gakkawoyo.",
+     "id": "u6_m4"
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "cefr": "A1",
+   "ikon": "sun",
+   "nom": {
+    "uz": "Mening kunim",
+    "tr": "Benim günüm",
+    "ru": "Мой день",
+    "en": "My day",
+    "ko": "나의 하루"
+   },
+   "boshqa": null,
+   "qatorlar": [
+    {
+     "uz": "Zarina, soat nechada turasiz?",
+     "tr": "Zarina, saat kaçta kalkıyorsun?",
+     "ru": "Зарина, во сколько ты встаёшь?",
+     "en": "Zarina, what time do you get up?",
+     "ko": "자리나 씨, 몇 시에 일어나요?",
+     "oq": "jarina ssi, myeot sie ireonayo?",
+     "id": "u7_1",
+     "k": "a"
+    },
+    {
+     "uz": "Soat oltida turaman. Siz-chi?",
+     "tr": "Saat altıda kalkıyorum. Ya sen?",
+     "ru": "Я встаю в шесть. А ты?",
+     "en": "I get up at six. And you?",
+     "ko": "여섯 시에 일어나요. 아지즈 씨는요?",
+     "oq": "yeoseot sie ireonayo. ajijeu ssineunyo?",
+     "id": "u7_2",
+     "k": "z"
+    },
+    {
+     "uz": "Men sakkizda. Ertalab nima qilasiz?",
+     "tr": "Ben sekizde. Sabah ne yapıyorsun?",
+     "ru": "Я в восемь. Что ты делаешь утром?",
+     "en": "At eight. What do you do in the morning?",
+     "ko": "저는 여덟 시요. 아침에 뭐 해요?",
+     "oq": "jeoneun yeodeol siyo. achime mwo haeyo?",
+     "id": "u7_3",
+     "k": "a"
+    },
+    {
+     "uz": "Yuguraman, keyin nonushta qilaman.",
+     "tr": "Koşuyorum, sonra kahvaltı yapıyorum.",
+     "ru": "Бегаю, потом завтракаю.",
+     "en": "I go running, then I have breakfast.",
+     "ko": "달리기를 하고 아침을 먹어요.",
+     "oq": "dalligireul hago achimeul meogeoyo.",
+     "id": "u7_4",
+     "k": "z"
+    },
+    {
+     "uz": "Har kuni yugurasizmi?",
+     "tr": "Her gün koşuyor musun?",
+     "ru": "Ты бегаешь каждый день?",
+     "en": "Do you run every day?",
+     "ko": "매일 달려요?",
+     "oq": "maeil dallyeoyo?",
+     "id": "u7_5",
+     "k": "a"
+    },
+    {
+     "uz": "Yoʻq, haftada uch marta.",
+     "tr": "Hayır, haftada üç kere.",
+     "ru": "Нет, три раза в неделю.",
+     "en": "No, three times a week.",
+     "ko": "아니요, 일주일에 세 번요.",
+     "oq": "aniyo, iljuire se beonyo.",
+     "id": "u7_6",
+     "k": "z"
+    },
+    {
+     "uz": "Kechqurun-chi?",
+     "tr": "Peki akşam?",
+     "ru": "А вечером?",
+     "en": "And in the evening?",
+     "ko": "저녁에는요?",
+     "oq": "jeonyeogeneunyo?",
+     "id": "u7_7",
+     "k": "a"
+    },
+    {
+     "uz": "Kitob oʻqiyman va erta uxlayman.",
+     "tr": "Kitap okuyorum ve erken yatıyorum.",
+     "ru": "Читаю книгу и рано ложусь.",
+     "en": "I read a book and go to bed early.",
+     "ko": "책을 읽고 일찍 자요.",
+     "oq": "chaegeul ikgo iljjik jayo.",
+     "id": "u7_8",
+     "k": "z"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Men har kuni soat yettida turaman.",
+     "tr": "Her gün saat yedide kalkarım.",
+     "ru": "Каждый день я встаю в семь часов.",
+     "en": "I get up at seven every day.",
+     "ko": "저는 매일 일곱 시에 일어나요.",
+     "oq": "jeoneun maeil ilgop sie ireonayo.",
+     "id": "u7_m1"
+    },
+    {
+     "uz": "Nonushta qilaman va ishga boraman.",
+     "tr": "Kahvaltı yapıp işe giderim.",
+     "ru": "Я завтракаю и иду на работу.",
+     "en": "I have breakfast and go to work.",
+     "ko": "아침을 먹고 회사에 가요.",
+     "oq": "achimeul meokgo hoesae gayo.",
+     "id": "u7_m2"
+    },
+    {
+     "uz": "Soat oltida uyga qaytaman.",
+     "tr": "Saat altıda eve dönerim.",
+     "ru": "В шесть часов я возвращаюсь домой.",
+     "en": "I come back home at six.",
+     "ko": "여섯 시에 집에 돌아와요.",
+     "oq": "yeoseot sie jibe dorawayo.",
+     "id": "u7_m3"
+    },
+    {
+     "uz": "Kechqurun oilam bilan ovqatlanaman.",
+     "tr": "Akşam ailemle yemek yerim.",
+     "ru": "Вечером я ужинаю с семьёй.",
+     "en": "In the evening I have dinner with my family.",
+     "ko": "저녁에는 가족과 밥을 먹어요.",
+     "oq": "jeonyeogeneun gajokgwa babeul meogeoyo.",
+     "id": "u7_m4"
+    }
+   ]
+  },
+  {
+   "id": "u8",
+   "cefr": "A1",
+   "ikon": "phone",
+   "nom": {
+    "uz": "Telefon qoʻngʻirogʻi",
+    "tr": "Telefon görüşmesi",
+    "ru": "Телефонный звонок",
+    "en": "A phone call",
+    "ko": "전화 통화"
+   },
+   "boshqa": null,
+   "qatorlar": [
+    {
+     "uz": "Allo, Madina bormi?",
+     "tr": "Alo, Madina orada mı?",
+     "ru": "Алло, можно Мадину?",
+     "en": "Hello, is Madina there?",
+     "ko": "여보세요, 마디나 씨 있어요?",
+     "oq": "yeoboseyo, madina ssi isseoyo?",
+     "id": "u8_1",
+     "k": "s"
+    },
+    {
+     "uz": "Yoʻq, u hozir uyda emas. Kim bu?",
+     "tr": "Hayır, şu an evde değil. Kimsiniz?",
+     "ru": "Нет, её сейчас нет дома. А кто это?",
+     "en": "No, she isn't at home now. Who is this?",
+     "ko": "아니요, 지금 집에 없어요. 누구세요?",
+     "oq": "aniyo, jigeum jibe eopseoyo. nuguseyo?",
+     "id": "u8_2",
+     "k": "z"
+    },
+    {
+     "uz": "Men Sardorman, uning hamkasbiman.",
+     "tr": "Ben Sardor, iş arkadaşıyım.",
+     "ru": "Это Сардор, её коллега.",
+     "en": "This is Sardor, her colleague.",
+     "ko": "저는 사르도르예요. 회사 동료예요.",
+     "oq": "jeoneun sareudoreuyeyo. hoesa dongnyoyeyo.",
+     "id": "u8_3",
+     "k": "s"
+    },
+    {
+     "uz": "U soat beshda keladi.",
+     "tr": "Saat beşte gelecek.",
+     "ru": "Она придёт в пять.",
+     "en": "She'll be back at five.",
+     "ko": "다섯 시에 올 거예요.",
+     "oq": "daseot sie ol geoyeyo.",
+     "id": "u8_4",
+     "k": "z"
+    },
+    {
+     "uz": "Yaxshi, keyinroq qoʻngʻiroq qilaman.",
+     "tr": "Tamam, sonra ararım.",
+     "ru": "Хорошо, я позвоню позже.",
+     "en": "OK, I'll call later.",
+     "ko": "알겠어요. 나중에 전화할게요.",
+     "oq": "algesseoyo. najunge jeonhwahalgeyo.",
+     "id": "u8_5",
+     "k": "s"
+    },
+    {
+     "uz": "Biror gap aytib qoʻyaymi?",
+     "tr": "Bir mesajınız var mı?",
+     "ru": "Что-нибудь передать?",
+     "en": "Can I take a message?",
+     "ko": "전할 말씀 있으세요?",
+     "oq": "jeonhal malsseum isseuseyo?",
+     "id": "u8_6",
+     "k": "z"
+    },
+    {
+     "uz": "Ha, ertaga yigʻilish yoʻq, deb ayting.",
+     "tr": "Evet, yarın toplantı yok, deyin.",
+     "ru": "Да, скажите, что завтра совещания не будет.",
+     "en": "Yes, tell her there's no meeting tomorrow.",
+     "ko": "네, 내일 회의가 없다고 전해 주세요.",
+     "oq": "ne, naeil hoeuiga eopdago jeonhae juseyo.",
+     "id": "u8_7",
+     "k": "s"
+    },
+    {
+     "uz": "Yaxshi, aytaman. Xayr!",
+     "tr": "Peki, söylerim. Hoşça kalın!",
+     "ru": "Хорошо, передам. До свидания!",
+     "en": "All right, I'll tell her. Goodbye!",
+     "ko": "네, 전할게요. 안녕히 계세요!",
+     "oq": "ne, jeonhalgeyo. annyeonghi gyeseyo!",
+     "id": "u8_8",
+     "k": "z"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Madina, salom!",
+     "tr": "Merhaba Madina!",
+     "ru": "Привет, Мадина!",
+     "en": "Hi Madina!",
+     "ko": "마디나 씨, 안녕하세요!",
+     "oq": "madina ssi, annyeonghaseyo!",
+     "id": "u8_m1"
+    },
+    {
+     "uz": "Sizga hamkasbingiz qoʻngʻiroq qildi.",
+     "tr": "Seni iş arkadaşın aradı.",
+     "ru": "Тебе звонил коллега.",
+     "en": "Your colleague called you.",
+     "ko": "회사 동료한테서 전화가 왔어요.",
+     "oq": "hoesa dongnyohanteseo jeonhwaga wasseoyo.",
+     "id": "u8_m2"
+    },
+    {
+     "uz": "Ertaga yigʻilish yoʻq.",
+     "tr": "Yarın toplantı yok.",
+     "ru": "Завтра совещания нет.",
+     "en": "There is no meeting tomorrow.",
+     "ko": "내일은 회의가 없어요.",
+     "oq": "naeireun hoeuiga eopseoyo.",
+     "id": "u8_m3"
+    },
+    {
+     "uz": "U keyinroq yana qoʻngʻiroq qiladi.",
+     "tr": "Sonra tekrar arayacak.",
+     "ru": "Он позвонит ещё раз позже.",
+     "en": "He will call again later.",
+     "ko": "나중에 다시 전화할 거예요.",
+     "oq": "najunge dasi jeonhwahal geoyeyo.",
+     "id": "u8_m4"
+    }
+   ]
+  },
+  {
+   "id": "u9",
+   "cefr": "A2",
+   "ikon": "calendar",
+   "nom": {
+    "uz": "Dam olish kunlari",
+    "tr": "Hafta sonu",
+    "ru": "Выходные",
+    "en": "The weekend",
+    "ko": "주말"
+   },
+   "boshqa": null,
+   "qatorlar": [
+    {
+     "uz": "Aziz, dam olish kunlari nima qildingiz?",
+     "tr": "Aziz, hafta sonu ne yaptın?",
+     "ru": "Азиз, что ты делал на выходных?",
+     "en": "Aziz, what did you do at the weekend?",
+     "ko": "아지즈 씨, 주말에 뭐 했어요?",
+     "oq": "ajijeu ssi, jumare mwo haesseoyo?",
+     "id": "u9_1",
+     "k": "m"
+    },
+    {
+     "uz": "Doʻstlarim bilan toqqa bordim.",
+     "tr": "Arkadaşlarımla dağa gittim.",
+     "ru": "Я ездил с друзьями в горы.",
+     "en": "I went to the mountains with my friends.",
+     "ko": "친구들하고 산에 갔어요.",
+     "oq": "chingudeulhago sane gasseoyo.",
+     "id": "u9_2",
+     "k": "a"
+    },
+    {
+     "uz": "Zoʻr! Havo qanday edi?",
+     "tr": "Harika! Hava nasıldı?",
+     "ru": "Здорово! Какая была погода?",
+     "en": "Great! What was the weather like?",
+     "ko": "좋았겠네요! 날씨는 어땠어요?",
+     "oq": "joatgenneyo! nalssineun eottaesseoyo?",
+     "id": "u9_3",
+     "k": "m"
+    },
+    {
+     "uz": "Sovuq, lekin quyoshli edi. Siz-chi?",
+     "tr": "Soğuktu ama güneşliydi. Ya sen?",
+     "ru": "Было холодно, но солнечно. А ты?",
+     "en": "It was cold but sunny. What about you?",
+     "ko": "추웠지만 맑았어요. 마디나 씨는요?",
+     "oq": "chuwotjiman malgasseoyo. madina ssineunyo?",
+     "id": "u9_4",
+     "k": "a"
+    },
+    {
+     "uz": "Men uyda qoldim, biroz kasal edim.",
+     "tr": "Ben evde kaldım, biraz hastaydım.",
+     "ru": "Я осталась дома, немного болела.",
+     "en": "I stayed at home. I was a little ill.",
+     "ko": "저는 좀 아파서 집에 있었어요.",
+     "oq": "jeoneun jom apaseo jibe isseosseoyo.",
+     "id": "u9_5",
+     "k": "m"
+    },
+    {
+     "uz": "Attang! Hozir yaxshimisiz?",
+     "tr": "Tüh! Şimdi iyi misin?",
+     "ru": "Как жаль! Сейчас тебе лучше?",
+     "en": "Oh no! Are you better now?",
+     "ko": "저런! 지금은 괜찮아요?",
+     "oq": "jeoreon! jigeumeun gwaenchanayo?",
+     "id": "u9_6",
+     "k": "a"
+    },
+    {
+     "uz": "Ha, ancha yaxshiman. Keyingi safar men ham boraman.",
+     "tr": "Evet, çok daha iyiyim. Bir dahaki sefere ben de gelirim.",
+     "ru": "Да, намного лучше. В следующий раз я тоже поеду.",
+     "en": "Yes, much better. Next time I'll come too.",
+     "ko": "네, 많이 좋아졌어요. 다음에는 저도 갈게요.",
+     "oq": "ne, mani joajyeosseoyo. daeumeneun jeodo galgeyo.",
+     "id": "u9_7",
+     "k": "m"
+    },
+    {
+     "uz": "Albatta, birga boramiz!",
+     "tr": "Tabii, birlikte gideriz!",
+     "ru": "Конечно, поедем вместе!",
+     "en": "Of course, we'll go together!",
+     "ko": "그럼요, 같이 가요!",
+     "oq": "geureomyo, gachi gayo!",
+     "id": "u9_8",
+     "k": "a"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Oʻtgan shanba kuni biz toqqa bordik.",
+     "tr": "Geçen cumartesi dağa gittik.",
+     "ru": "В прошлую субботу мы поехали в горы.",
+     "en": "Last Saturday we went to the mountains.",
+     "ko": "지난 토요일에 우리는 산에 갔어요.",
+     "oq": "jinan toyoire urineun sane gasseoyo.",
+     "id": "u9_m1"
+    },
+    {
+     "uz": "Erta tongda avtobusga chiqdik.",
+     "tr": "Sabah erkenden otobüse bindik.",
+     "ru": "Рано утром мы сели на автобус.",
+     "en": "We took a bus early in the morning.",
+     "ko": "아침 일찍 버스를 탔어요.",
+     "oq": "achim iljjik beoseureul tasseoyo.",
+     "id": "u9_m2"
+    },
+    {
+     "uz": "Togʻda qor bor edi.",
+     "tr": "Dağda kar vardı.",
+     "ru": "В горах был снег.",
+     "en": "There was snow in the mountains.",
+     "ko": "산에는 눈이 있었어요.",
+     "oq": "saneneun nuni isseosseoyo.",
+     "id": "u9_m3"
+    },
+    {
+     "uz": "Issiq choy ichdik va koʻp suratga tushdik.",
+     "tr": "Sıcak çay içtik ve çok fotoğraf çektik.",
+     "ru": "Мы пили горячий чай и много фотографировали.",
+     "en": "We drank hot tea and took a lot of photos.",
+     "ko": "따뜻한 차를 마시고 사진을 많이 찍었어요.",
+     "oq": "ttatteutan chareul masigo sajineul mani jjigeosseoyo.",
+     "id": "u9_m4"
+    },
+    {
+     "uz": "Juda charchadik, lekin xursand edik.",
+     "tr": "Çok yorulduk ama mutluyduk.",
+     "ru": "Мы очень устали, но были счастливы.",
+     "en": "We were very tired but happy.",
+     "ko": "아주 피곤했지만 행복했어요.",
+     "oq": "aju pigonhaetjiman haengbokaesseoyo.",
+     "id": "u9_m5"
+    }
+   ]
+  },
+  {
+   "id": "u10",
+   "cefr": "A2",
+   "ikon": "heart-pulse",
+   "nom": {
+    "uz": "Shifokor qabulida",
+    "tr": "Doktorda",
+    "ru": "У врача",
+    "en": "At the doctor's",
+    "ko": "병원에서"
+   },
+   "boshqa": {
+    "jins": "e",
+    "nom": {
+     "uz": "Shifokor",
+     "tr": "Doktor",
+     "ru": "Врач",
+     "en": "Doctor",
+     "ko": "의사"
+    }
+   },
+   "qatorlar": [
+    {
+     "uz": "Xush kelibsiz. Nimangiz ogʻriyapti?",
+     "tr": "Hoş geldiniz. Şikâyetiniz ne?",
+     "ru": "Здравствуйте. Что вас беспокоит?",
+     "en": "Hello. What seems to be the problem?",
+     "ko": "어서 오세요. 어디가 아프세요?",
+     "oq": "eoseo oseyo. eodiga apeuseyo?",
+     "id": "u10_1",
+     "k": "x"
+    },
+    {
+     "uz": "Tomogʻim ogʻriyapti va yoʻtalyapman.",
+     "tr": "Boğazım ağrıyor ve öksürüyorum.",
+     "ru": "У меня болит горло и кашель.",
+     "en": "I have a sore throat and a cough.",
+     "ko": "목이 아프고 기침이 나요.",
+     "oq": "mogi apeugo gichimi nayo.",
+     "id": "u10_2",
+     "k": "z"
+    },
+    {
+     "uz": "Qachondan beri?",
+     "tr": "Ne zamandan beri?",
+     "ru": "С какого времени?",
+     "en": "Since when?",
+     "ko": "언제부터 그랬어요?",
+     "oq": "eonjebuteo geuraesseoyo?",
+     "id": "u10_3",
+     "k": "x"
+    },
+    {
+     "uz": "Uch kundan beri.",
+     "tr": "Üç gündür.",
+     "ru": "Уже три дня.",
+     "en": "For three days.",
+     "ko": "사흘 됐어요.",
+     "oq": "saheul dwaesseoyo.",
+     "id": "u10_4",
+     "k": "z"
+    },
+    {
+     "uz": "Isitmangiz bormi?",
+     "tr": "Ateşiniz var mı?",
+     "ru": "Температура есть?",
+     "en": "Do you have a fever?",
+     "ko": "열이 있어요?",
+     "oq": "yeori isseoyo?",
+     "id": "u10_5",
+     "k": "x"
+    },
+    {
+     "uz": "Kecha bor edi, bugun yoʻq.",
+     "tr": "Dün vardı, bugün yok.",
+     "ru": "Вчера была, сегодня нет.",
+     "en": "I had one yesterday, but not today.",
+     "ko": "어제는 있었는데 오늘은 없어요.",
+     "oq": "eojeneun isseonneunde oneureun eopseoyo.",
+     "id": "u10_6",
+     "k": "z"
+    },
+    {
+     "uz": "Bu shamollash. Dam oling va koʻp suv iching.",
+     "tr": "Soğuk algınlığı. Dinlenin ve bol su için.",
+     "ru": "Это простуда. Отдыхайте и пейте много воды.",
+     "en": "It's a cold. Rest and drink plenty of water.",
+     "ko": "감기예요. 푹 쉬고 물을 많이 드세요.",
+     "oq": "gamgiyeyo. puk swigo mureul mani deuseyo.",
+     "id": "u10_7",
+     "k": "x"
+    },
+    {
+     "uz": "Rahmat, doktor.",
+     "tr": "Teşekkür ederim, doktor bey.",
+     "ru": "Спасибо, доктор.",
+     "en": "Thank you, doctor.",
+     "ko": "감사합니다, 선생님.",
+     "oq": "gamsahamnida, seonsaengnim.",
+     "id": "u10_8",
+     "k": "z"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Sogʻliq juda muhim.",
+     "tr": "Sağlık çok önemlidir.",
+     "ru": "Здоровье очень важно.",
+     "en": "Health is very important.",
+     "ko": "건강은 아주 중요해요.",
+     "oq": "geongangeun aju jungyohaeyo.",
+     "id": "u10_m1"
+    },
+    {
+     "uz": "Har kuni kamida yarim soat yurish kerak.",
+     "tr": "Her gün en az yarım saat yürümek lazım.",
+     "ru": "Каждый день нужно ходить хотя бы полчаса.",
+     "en": "You should walk for at least half an hour every day.",
+     "ko": "매일 적어도 삼십 분은 걸어야 해요.",
+     "oq": "maeil jeogeodo samsip buneun georeoya haeyo.",
+     "id": "u10_m2"
+    },
+    {
+     "uz": "Koʻproq meva va sabzavot yeng.",
+     "tr": "Daha çok meyve ve sebze yiyin.",
+     "ru": "Ешьте больше фруктов и овощей.",
+     "en": "Eat more fruit and vegetables.",
+     "ko": "과일과 채소를 더 많이 드세요.",
+     "oq": "gwailgwa chaesoreul deo mani deuseyo.",
+     "id": "u10_m3"
+    },
+    {
+     "uz": "Erta yoting va yaxshi uxlang.",
+     "tr": "Erken yatın ve iyi uyuyun.",
+     "ru": "Ложитесь рано и хорошо спите.",
+     "en": "Go to bed early and sleep well.",
+     "ko": "일찍 자고 푹 주무세요.",
+     "oq": "iljjik jago puk jumuseyo.",
+     "id": "u10_m4"
+    }
+   ]
+  },
+  {
+   "id": "u11",
+   "cefr": "A2",
+   "ikon": "utensils",
+   "nom": {
+    "uz": "Restoranda",
+    "tr": "Restoranda",
+    "ru": "В ресторане",
+    "en": "At the restaurant",
+    "ko": "식당에서"
+   },
+   "boshqa": {
+    "jins": "e",
+    "nom": {
+     "uz": "Ofitsiant",
+     "tr": "Garson",
+     "ru": "Официант",
+     "en": "Waiter",
+     "ko": "종업원"
+    }
+   },
+   "qatorlar": [
+    {
+     "uz": "Xush kelibsiz. Necha kishisiz?",
+     "tr": "Hoş geldiniz. Kaç kişisiniz?",
+     "ru": "Добро пожаловать. Сколько вас?",
+     "en": "Welcome. How many people?",
+     "ko": "어서 오세요. 몇 분이세요?",
+     "oq": "eoseo oseyo. myeot buniseyo?",
+     "id": "u11_1",
+     "k": "x"
+    },
+    {
+     "uz": "Ikki kishimiz. Deraza yonida joy bormi?",
+     "tr": "İki kişiyiz. Pencere kenarında yer var mı?",
+     "ru": "Нас двое. Есть место у окна?",
+     "en": "Two. Is there a table by the window?",
+     "ko": "두 명이에요. 창가 자리 있어요?",
+     "oq": "du myeongieyo. changga jari isseoyo?",
+     "id": "u11_2",
+     "k": "a"
+    },
+    {
+     "uz": "Ha, marhamat. Mana menyu.",
+     "tr": "Evet, buyurun. Menü burada.",
+     "ru": "Да, пожалуйста. Вот меню.",
+     "en": "Yes, this way. Here is the menu.",
+     "ko": "네, 이쪽으로 오세요. 메뉴 여기 있어요.",
+     "oq": "ne, ijjogeuro oseyo. menyu yeogi isseoyo.",
+     "id": "u11_3",
+     "k": "x"
+    },
+    {
+     "uz": "Bu taomda goʻsht bormi?",
+     "tr": "Bu yemekte et var mı?",
+     "ru": "В этом блюде есть мясо?",
+     "en": "Is there meat in this dish?",
+     "ko": "이 음식에 고기가 들어가요?",
+     "oq": "i eumsige gogiga deureogayo?",
+     "id": "u11_4",
+     "k": "m"
+    },
+    {
+     "uz": "Yoʻq, faqat sabzavot. Juda mazali.",
+     "tr": "Hayır, sadece sebze. Çok lezzetli.",
+     "ru": "Нет, только овощи. Очень вкусно.",
+     "en": "No, only vegetables. It's delicious.",
+     "ko": "아니요, 채소만 들어가요. 아주 맛있어요.",
+     "oq": "aniyo, chaesoman deureogayo. aju masisseoyo.",
+     "id": "u11_5",
+     "k": "x"
+    },
+    {
+     "uz": "Unda men shuni olaman. Achchiq boʻlmasin.",
+     "tr": "O zaman ben onu alayım. Acısız olsun.",
+     "ru": "Тогда я возьму это. Только не острое.",
+     "en": "Then I'll have that. Not spicy, please.",
+     "ko": "그럼 그걸로 주세요. 맵지 않게 해 주세요.",
+     "oq": "geureom geugeollo juseyo. maepji anke hae juseyo.",
+     "id": "u11_6",
+     "k": "m"
+    },
+    {
+     "uz": "Menga baliq va salat bering.",
+     "tr": "Bana balık ve salata lütfen.",
+     "ru": "Мне рыбу и салат, пожалуйста.",
+     "en": "Fish and salad for me, please.",
+     "ko": "저는 생선하고 샐러드 주세요.",
+     "oq": "jeoneun saengseonhago saelleodeu juseyo.",
+     "id": "u11_7",
+     "k": "a"
+    },
+    {
+     "uz": "Albatta. Oʻn besh daqiqada tayyor boʻladi.",
+     "tr": "Tabii. On beş dakikada hazır olur.",
+     "ru": "Конечно. Будет готово через пятнадцать минут.",
+     "en": "Certainly. It will be ready in fifteen minutes.",
+     "ko": "네, 십오 분 후에 준비됩니다.",
+     "oq": "ne, sibo bun hue junbidoemnida.",
+     "id": "u11_8",
+     "k": "x"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Kecha yangi restoranga bordik.",
+     "tr": "Dün yeni bir restorana gittik.",
+     "ru": "Вчера мы ходили в новый ресторан.",
+     "en": "Yesterday we went to a new restaurant.",
+     "ko": "어제 새 식당에 갔어요.",
+     "oq": "eoje sae sikdange gasseoyo.",
+     "id": "u11_m1"
+    },
+    {
+     "uz": "Odam koʻp edi va biroz kutdik.",
+     "tr": "Çok kalabalıktı, biraz bekledik.",
+     "ru": "Было много людей, и мы немного подождали.",
+     "en": "There were a lot of people, so we waited a little.",
+     "ko": "사람이 많아서 조금 기다렸어요.",
+     "oq": "sarami manaseo jogeum gidaryeosseoyo.",
+     "id": "u11_m2"
+    },
+    {
+     "uz": "Ovqat mazali, lekin porsiya kichkina edi.",
+     "tr": "Yemek lezzetliydi ama porsiyon küçüktü.",
+     "ru": "Еда была вкусная, но порция маленькая.",
+     "en": "The food was tasty, but the portion was small.",
+     "ko": "음식은 맛있었지만 양이 적었어요.",
+     "oq": "eumsigeun masisseotjiman yangi jeogeosseoyo.",
+     "id": "u11_m3"
+    },
+    {
+     "uz": "Shirinlik esa eng zoʻri edi.",
+     "tr": "Tatlı ise en güzeliydi.",
+     "ru": "А десерт был лучше всего.",
+     "en": "The dessert was the best part.",
+     "ko": "디저트가 제일 맛있었어요.",
+     "oq": "dijeoteuga jeil masisseosseoyo.",
+     "id": "u11_m4"
+    }
+   ]
+  },
+  {
+   "id": "u12",
+   "cefr": "A2",
+   "ikon": "plane",
+   "nom": {
+    "uz": "Aeroportda",
+    "tr": "Havaalanında",
+    "ru": "В аэропорту",
+    "en": "At the airport",
+    "ko": "공항에서"
+   },
+   "boshqa": {
+    "jins": "a",
+    "nom": {
+     "uz": "Xodim",
+     "tr": "Görevli",
+     "ru": "Сотрудница",
+     "en": "Airport staff",
+     "ko": "직원"
+    }
+   },
+   "qatorlar": [
+    {
+     "uz": "Pasportingiz, iltimos.",
+     "tr": "Pasaportunuz, lütfen.",
+     "ru": "Ваш паспорт, пожалуйста.",
+     "en": "Your passport, please.",
+     "ko": "여권 보여 주세요.",
+     "oq": "yeogwon boyeo juseyo.",
+     "id": "u12_1",
+     "k": "x"
+    },
+    {
+     "uz": "Marhamat.",
+     "tr": "Buyurun.",
+     "ru": "Вот, пожалуйста.",
+     "en": "Here it is.",
+     "ko": "여기 있어요.",
+     "oq": "yeogi isseoyo.",
+     "id": "u12_2",
+     "k": "s"
+    },
+    {
+     "uz": "Nechta chamadoningiz bor?",
+     "tr": "Kaç bavulunuz var?",
+     "ru": "Сколько у вас чемоданов?",
+     "en": "How many suitcases do you have?",
+     "ko": "가방이 몇 개예요?",
+     "oq": "gabangi myeot gaeyeyo?",
+     "id": "u12_3",
+     "k": "x"
+    },
+    {
+     "uz": "Bitta. Bu sumkani oʻzim bilan olsam boʻladimi?",
+     "tr": "Bir tane. Bu çantayı yanıma alabilir miyim?",
+     "ru": "Один. Можно взять эту сумку с собой?",
+     "en": "One. Can I take this bag with me?",
+     "ko": "하나예요. 이 가방은 가지고 타도 돼요?",
+     "oq": "hanayeyo. i gabangeun gajigo tado dwaeyo?",
+     "id": "u12_4",
+     "k": "s"
+    },
+    {
+     "uz": "Ha, boʻladi. Deraza yonimi yoki yoʻlak yonimi?",
+     "tr": "Evet, olur. Pencere mi, koridor mu?",
+     "ru": "Да, можно. У окна или у прохода?",
+     "en": "Yes, you can. Window or aisle?",
+     "ko": "네, 돼요. 창가 자리요, 통로 자리요?",
+     "oq": "ne, dwaeyo. changga jariyo, tongno jariyo?",
+     "id": "u12_5",
+     "k": "x"
+    },
+    {
+     "uz": "Deraza yoni, iltimos. Samolyot vaqtida uchadimi?",
+     "tr": "Pencere, lütfen. Uçak zamanında kalkıyor mu?",
+     "ru": "У окна, пожалуйста. Самолёт вылетает вовремя?",
+     "en": "Window, please. Is the flight on time?",
+     "ko": "창가로 주세요. 비행기가 제시간에 출발해요?",
+     "oq": "changgaro juseyo. bihaenggiga jesigane chulbalhaeyo?",
+     "id": "u12_6",
+     "k": "s"
+    },
+    {
+     "uz": "Yoʻq, yarim soat kechikyapti.",
+     "tr": "Hayır, yarım saat gecikmeli.",
+     "ru": "Нет, он задерживается на полчаса.",
+     "en": "No, it's half an hour late.",
+     "ko": "아니요, 삼십 분 늦어요.",
+     "oq": "aniyo, samsip bun neujeoyo.",
+     "id": "u12_7",
+     "k": "x"
+    },
+    {
+     "uz": "Tushunarli. Rahmat.",
+     "tr": "Anladım. Teşekkürler.",
+     "ru": "Понятно. Спасибо.",
+     "en": "I see. Thank you.",
+     "ko": "알겠습니다. 감사합니다.",
+     "oq": "algetseumnida. gamsahamnida.",
+     "id": "u12_8",
+     "k": "s"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Kelasi oy Istanbulga boraman.",
+     "tr": "Gelecek ay İstanbul'a gideceğim.",
+     "ru": "В следующем месяце я поеду в Стамбул.",
+     "en": "Next month I will go to Istanbul.",
+     "ko": "다음 달에 이스탄불에 갈 거예요.",
+     "oq": "daeum dare iseutanbure gal geoyeyo.",
+     "id": "u12_m1"
+    },
+    {
+     "uz": "Chiptani internetdan sotib oldim.",
+     "tr": "Bileti internetten aldım.",
+     "ru": "Я купил билет в интернете.",
+     "en": "I bought the ticket online.",
+     "ko": "표는 인터넷으로 샀어요.",
+     "oq": "pyoneun inteoneseuro sasseoyo.",
+     "id": "u12_m2"
+    },
+    {
+     "uz": "Uch kun mehmonxonada qolaman.",
+     "tr": "Üç gün otelde kalacağım.",
+     "ru": "Три дня я проживу в гостинице.",
+     "en": "I will stay at a hotel for three days.",
+     "ko": "호텔에서 사흘 있을 거예요.",
+     "oq": "hotereseo saheul isseul geoyeyo.",
+     "id": "u12_m3"
+    },
+    {
+     "uz": "Dengizni va eski koʻchalarni koʻrmoqchiman.",
+     "tr": "Denizi ve eski sokakları görmek istiyorum.",
+     "ru": "Я хочу увидеть море и старые улицы.",
+     "en": "I want to see the sea and the old streets.",
+     "ko": "바다와 오래된 골목을 보고 싶어요.",
+     "oq": "badawa oraedoen golmogeul bogo sipeoyo.",
+     "id": "u12_m4"
+    }
+   ]
+  },
+  {
+   "id": "u13",
+   "cefr": "A2",
+   "ikon": "bed",
+   "nom": {
+    "uz": "Mehmonxonada",
+    "tr": "Otelde",
+    "ru": "В гостинице",
+    "en": "At the hotel",
+    "ko": "호텔에서"
+   },
+   "boshqa": {
+    "jins": "e",
+    "nom": {
+     "uz": "Administrator",
+     "tr": "Resepsiyonist",
+     "ru": "Администратор",
+     "en": "Receptionist",
+     "ko": "직원"
+    }
+   },
+   "qatorlar": [
+    {
+     "uz": "Xush kelibsiz! Broningiz bormi?",
+     "tr": "Hoş geldiniz! Rezervasyonunuz var mı?",
+     "ru": "Добро пожаловать! У вас есть бронь?",
+     "en": "Welcome! Do you have a reservation?",
+     "ko": "어서 오세요! 예약하셨어요?",
+     "oq": "eoseo oseyo! yeyakasyeosseoyo?",
+     "id": "u13_1",
+     "k": "x"
+    },
+    {
+     "uz": "Ha, Zarina nomiga. Ikki kechaga.",
+     "tr": "Evet, Zarina adına. İki gecelik.",
+     "ru": "Да, на имя Зарина. На две ночи.",
+     "en": "Yes, under the name Zarina. For two nights.",
+     "ko": "네, 자리나로 예약했어요. 이틀이에요.",
+     "oq": "ne, jarinaro yeyakaesseoyo. iteurieyo.",
+     "id": "u13_2",
+     "k": "z"
+    },
+    {
+     "uz": "Mana kalitingiz, uchinchi qavat.",
+     "tr": "Anahtarınız burada, üçüncü kat.",
+     "ru": "Вот ваш ключ, третий этаж.",
+     "en": "Here is your key. Third floor.",
+     "ko": "열쇠 여기 있어요. 삼 층이에요.",
+     "oq": "yeolsoe yeogi isseoyo. sam cheungieyo.",
+     "id": "u13_3",
+     "k": "x"
+    },
+    {
+     "uz": "Lift bormi? Chamadonim ogʻir.",
+     "tr": "Asansör var mı? Bavulum ağır.",
+     "ru": "Есть лифт? У меня тяжёлый чемодан.",
+     "en": "Is there a lift? My suitcase is heavy.",
+     "ko": "엘리베이터 있어요? 가방이 무거워요.",
+     "oq": "ellibeiteo isseoyo? gabangi mugeowoyo.",
+     "id": "u13_4",
+     "k": "z"
+    },
+    {
+     "uz": "Ha, chap tomonda. Nonushta yettidan oʻngacha.",
+     "tr": "Evet, solda. Kahvaltı yediden ona kadar.",
+     "ru": "Да, слева. Завтрак с семи до десяти.",
+     "en": "Yes, on the left. Breakfast is from seven to ten.",
+     "ko": "네, 왼쪽에 있어요. 아침 식사는 일곱 시부터 열 시까지예요.",
+     "oq": "ne, oenjjoge isseoyo. achim siksaneun ilgop sibuteo yeol sikkajiyeyo.",
+     "id": "u13_5",
+     "k": "x"
+    },
+    {
+     "uz": "Internet paroli nima?",
+     "tr": "İnternet şifresi ne?",
+     "ru": "Какой пароль от интернета?",
+     "en": "What is the internet password?",
+     "ko": "인터넷 비밀번호가 뭐예요?",
+     "oq": "inteonet bimilbeonhoga mwoyeyo?",
+     "id": "u13_6",
+     "k": "z"
+    },
+    {
+     "uz": "Kalit yonidagi qogʻozda yozilgan.",
+     "tr": "Anahtarın yanındaki kâğıtta yazıyor.",
+     "ru": "Он написан на листке рядом с ключом.",
+     "en": "It's on the paper next to your key.",
+     "ko": "열쇠 옆 종이에 써 있어요.",
+     "oq": "yeolsoe yeop jongie sseo isseoyo.",
+     "id": "u13_7",
+     "k": "x"
+    },
+    {
+     "uz": "Rahmat, hayrli tun!",
+     "tr": "Teşekkürler, iyi geceler!",
+     "ru": "Спасибо, спокойной ночи!",
+     "en": "Thank you, good night!",
+     "ko": "감사합니다. 안녕히 주무세요!",
+     "oq": "gamsahamnida. annyeonghi jumuseyo!",
+     "id": "u13_8",
+     "k": "z"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Mehmonxona dengiz yaqinida joylashgan.",
+     "tr": "Otel denize yakın.",
+     "ru": "Гостиница находится недалеко от моря.",
+     "en": "The hotel is near the sea.",
+     "ko": "호텔은 바다 근처에 있어요.",
+     "oq": "hotereun bada geuncheoe isseoyo.",
+     "id": "u13_m1"
+    },
+    {
+     "uz": "Xona toza va yorugʻ.",
+     "tr": "Oda temiz ve aydınlık.",
+     "ru": "Номер чистый и светлый.",
+     "en": "The room is clean and bright.",
+     "ko": "방은 깨끗하고 밝아요.",
+     "oq": "bangeun kkaekkeutago balgayo.",
+     "id": "u13_m2"
+    },
+    {
+     "uz": "Xodimlar juda mehribon.",
+     "tr": "Çalışanlar çok nazik.",
+     "ru": "Персонал очень приветливый.",
+     "en": "The staff are very kind.",
+     "ko": "직원들이 아주 친절해요.",
+     "oq": "jigwondeuri aju chinjeolhaeyo.",
+     "id": "u13_m3"
+    },
+    {
+     "uz": "Faqat kechasi koʻcha biroz shovqinli.",
+     "tr": "Yalnız gece sokak biraz gürültülü.",
+     "ru": "Только ночью на улице немного шумно.",
+     "en": "Only the street is a little noisy at night.",
+     "ko": "다만 밤에는 거리가 조금 시끄러워요.",
+     "oq": "daman bameneun georiga jogeum sikkeureowoyo.",
+     "id": "u13_m4"
+    }
+   ]
+  },
+  {
+   "id": "u14",
+   "cefr": "A2",
+   "ikon": "gift",
+   "nom": {
+    "uz": "Tugʻilgan kun",
+    "tr": "Doğum günü",
+    "ru": "День рождения",
+    "en": "A birthday",
+    "ko": "생일"
+   },
+   "boshqa": null,
+   "qatorlar": [
+    {
+     "uz": "Ertaga Madinaning tugʻilgan kuni.",
+     "tr": "Yarın Madina'nın doğum günü.",
+     "ru": "Завтра день рождения Мадины.",
+     "en": "Tomorrow is Madina's birthday.",
+     "ko": "내일이 마디나 씨 생일이에요.",
+     "oq": "naeiri madina ssi saengirieyo.",
+     "id": "u14_1",
+     "k": "a"
+    },
+    {
+     "uz": "Rostdanmi? Nima sovgʻa qilamiz?",
+     "tr": "Gerçekten mi? Ne hediye alacağız?",
+     "ru": "Правда? Что мы ей подарим?",
+     "en": "Really? What shall we give her?",
+     "ko": "정말요? 뭘 선물할까요?",
+     "oq": "jeongmaryo? mwol seonmulhalkkayo?",
+     "id": "u14_2",
+     "k": "z"
+    },
+    {
+     "uz": "U kitoblarni yaxshi koʻradi.",
+     "tr": "O kitapları sever.",
+     "ru": "Она любит книги.",
+     "en": "She likes books.",
+     "ko": "책을 좋아해요.",
+     "oq": "chaegeul joahaeyo.",
+     "id": "u14_3",
+     "k": "a"
+    },
+    {
+     "uz": "Yaxshi fikr. Tortni men pishiraman.",
+     "tr": "İyi fikir. Pastayı ben yaparım.",
+     "ru": "Хорошая идея. Торт я испеку сама.",
+     "en": "Good idea. I'll bake the cake.",
+     "ko": "좋은 생각이에요. 케이크는 제가 만들게요.",
+     "oq": "joeun saenggagieyo. keikeuneun jega mandeulgeyo.",
+     "id": "u14_4",
+     "k": "z"
+    },
+    {
+     "uz": "Men gul va shar olaman.",
+     "tr": "Ben çiçek ve balon alırım.",
+     "ru": "Я куплю цветы и шары.",
+     "en": "I'll buy flowers and balloons.",
+     "ko": "저는 꽃하고 풍선을 살게요.",
+     "oq": "jeoneun kkothago pungseoneul salgeyo.",
+     "id": "u14_5",
+     "k": "a"
+    },
+    {
+     "uz": "Soat nechada yigʻilamiz?",
+     "tr": "Saat kaçta toplanıyoruz?",
+     "ru": "Во сколько собираемся?",
+     "en": "What time shall we meet?",
+     "ko": "몇 시에 모일까요?",
+     "oq": "myeot sie moilkkayo?",
+     "id": "u14_6",
+     "k": "z"
+    },
+    {
+     "uz": "Oltida. Unga aytmang, bu syurpriz!",
+     "tr": "Altıda. Ona söyleme, bu bir sürpriz!",
+     "ru": "В шесть. Не говори ей, это сюрприз!",
+     "en": "At six. Don't tell her, it's a surprise!",
+     "ko": "여섯 시에요. 말하지 마세요, 깜짝 파티예요!",
+     "oq": "yeoseot sieyo. malhaji maseyo, kkamjjak patiyeyo!",
+     "id": "u14_7",
+     "k": "a"
+    },
+    {
+     "uz": "Xoʻp, hech kimga aytmayman.",
+     "tr": "Tamam, kimseye söylemem.",
+     "ru": "Хорошо, никому не скажу.",
+     "en": "OK, I won't tell anyone.",
+     "ko": "네, 아무한테도 말 안 할게요.",
+     "oq": "ne, amuhantedo mal an halgeyo.",
+     "id": "u14_8",
+     "k": "z"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Aziz Madina, tugʻilgan kuningiz bilan!",
+     "tr": "Sevgili Madina, doğum günün kutlu olsun!",
+     "ru": "Дорогая Мадина, с днём рождения!",
+     "en": "Dear Madina, happy birthday!",
+     "ko": "마디나 씨, 생일 축하해요!",
+     "oq": "madina ssi, saengil chukahaeyo!",
+     "id": "u14_m1"
+    },
+    {
+     "uz": "Sizga sogʻliq va baxt tilaymiz.",
+     "tr": "Sana sağlık ve mutluluk dileriz.",
+     "ru": "Желаем тебе здоровья и счастья.",
+     "en": "We wish you health and happiness.",
+     "ko": "건강하고 행복하세요.",
+     "oq": "geonganghago haengbokaseyo.",
+     "id": "u14_m2"
+    },
+    {
+     "uz": "Siz juda yaxshi doʻstsiz.",
+     "tr": "Sen çok iyi bir arkadaşsın.",
+     "ru": "Ты очень хороший друг.",
+     "en": "You are a very good friend.",
+     "ko": "마디나 씨는 정말 좋은 친구예요.",
+     "oq": "madina ssineun jeongmal joeun chinguyeyo.",
+     "id": "u14_m3"
+    },
+    {
+     "uz": "Doim shunday kulib yuring!",
+     "tr": "Hep böyle gülümse!",
+     "ru": "Всегда так улыбайся!",
+     "en": "Always keep smiling!",
+     "ko": "항상 그렇게 웃으세요!",
+     "oq": "hangsang geureoke useuseyo!",
+     "id": "u14_m4"
+    }
+   ]
+  },
+  {
+   "id": "u15",
+   "cefr": "A2",
+   "ikon": "briefcase",
+   "nom": {
+    "uz": "Yangi ish",
+    "tr": "Yeni iş",
+    "ru": "Новая работа",
+    "en": "A new job",
+    "ko": "새 직장"
+   },
+   "boshqa": null,
+   "qatorlar": [
+    {
+     "uz": "Sardor, yangi ishingiz qanday?",
+     "tr": "Sardor, yeni işin nasıl?",
+     "ru": "Сардор, как твоя новая работа?",
+     "en": "Sardor, how is your new job?",
+     "ko": "사르도르 씨, 새 직장은 어때요?",
+     "oq": "sareudoreu ssi, sae jikjangeun eottaeyo?",
+     "id": "u15_1",
+     "k": "m"
+    },
+    {
+     "uz": "Yaxshi, lekin yoʻl uzoq.",
+     "tr": "İyi ama yol uzun.",
+     "ru": "Хорошо, но далеко ездить.",
+     "en": "It's good, but it's far away.",
+     "ko": "좋은데 좀 멀어요.",
+     "oq": "joeunde jom meoreoyo.",
+     "id": "u15_2",
+     "k": "s"
+    },
+    {
+     "uz": "Qancha vaqt ketadi?",
+     "tr": "Ne kadar sürüyor?",
+     "ru": "Сколько времени занимает дорога?",
+     "en": "How long does it take?",
+     "ko": "얼마나 걸려요?",
+     "oq": "eolmana geollyeoyo?",
+     "id": "u15_3",
+     "k": "m"
+    },
+    {
+     "uz": "Avtobusda bir soat. Metro tezroq, lekin olomon.",
+     "tr": "Otobüsle bir saat. Metro daha hızlı ama kalabalık.",
+     "ru": "На автобусе час. На метро быстрее, но там много людей.",
+     "en": "An hour by bus. The subway is faster but crowded.",
+     "ko": "버스로 한 시간요. 지하철이 더 빠르지만 사람이 많아요.",
+     "oq": "beoseuro han siganyo. jihacheori deo ppareujiman sarami manayo.",
+     "id": "u15_4",
+     "k": "s"
+    },
+    {
+     "uz": "Hamkasblaringiz qanday?",
+     "tr": "İş arkadaşların nasıl?",
+     "ru": "А какие у тебя коллеги?",
+     "en": "What are your colleagues like?",
+     "ko": "동료들은 어때요?",
+     "oq": "dongnyodeureun eottaeyo?",
+     "id": "u15_5",
+     "k": "m"
+    },
+    {
+     "uz": "Juda ochiqkoʻngil. Menga koʻp yordam berishadi.",
+     "tr": "Çok cana yakınlar. Bana çok yardım ediyorlar.",
+     "ru": "Очень дружелюбные. Они мне много помогают.",
+     "en": "Very friendly. They help me a lot.",
+     "ko": "아주 친절해요. 많이 도와줘요.",
+     "oq": "aju chinjeolhaeyo. mani dowajwoyo.",
+     "id": "u15_6",
+     "k": "s"
+    },
+    {
+     "uz": "Bu eng muhimi!",
+     "tr": "En önemlisi bu!",
+     "ru": "Это самое главное!",
+     "en": "That's the most important thing!",
+     "ko": "그게 제일 중요하죠!",
+     "oq": "geuge jeil jungyohajyo!",
+     "id": "u15_7",
+     "k": "m"
+    },
+    {
+     "uz": "Toʻgʻri. Ishni ham tez oʻrganyapman.",
+     "tr": "Doğru. İşi de çabuk öğreniyorum.",
+     "ru": "Верно. И работе я быстро учусь.",
+     "en": "True. I'm learning the job quickly too.",
+     "ko": "맞아요. 일도 빨리 배우고 있어요.",
+     "oq": "majayo. ildo ppalli baeugo isseoyo.",
+     "id": "u15_8",
+     "k": "s"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Men bir oy oldin yangi ish boshladim.",
+     "tr": "Bir ay önce yeni bir işe başladım.",
+     "ru": "Месяц назад я начал новую работу.",
+     "en": "I started a new job a month ago.",
+     "ko": "한 달 전에 새 일을 시작했어요.",
+     "oq": "han dal jeone sae ireul sijakaesseoyo.",
+     "id": "u15_m1"
+    },
+    {
+     "uz": "Ish toʻqqizda boshlanadi va oltida tugaydi.",
+     "tr": "İş dokuzda başlıyor, altıda bitiyor.",
+     "ru": "Работа начинается в девять и заканчивается в шесть.",
+     "en": "Work starts at nine and ends at six.",
+     "ko": "일은 아홉 시에 시작해서 여섯 시에 끝나요.",
+     "oq": "ireun ahop sie sijakaeseo yeoseot sie kkeunnayo.",
+     "id": "u15_m2"
+    },
+    {
+     "uz": "Avvaliga qiyin edi, hozir osonroq.",
+     "tr": "Başta zordu, şimdi daha kolay.",
+     "ru": "Сначала было трудно, теперь легче.",
+     "en": "It was hard at first, but it is easier now.",
+     "ko": "처음에는 어려웠지만 지금은 더 쉬워요.",
+     "oq": "cheoeumeneun eoryeowotjiman jigeumeun deo swiwoyo.",
+     "id": "u15_m3"
+    },
+    {
+     "uz": "Har kuni yangi narsa oʻrganaman.",
+     "tr": "Her gün yeni bir şey öğreniyorum.",
+     "ru": "Каждый день я узнаю что-то новое.",
+     "en": "I learn something new every day.",
+     "ko": "매일 새로운 것을 배워요.",
+     "oq": "maeil saeroun geoseul baewoyo.",
+     "id": "u15_m4"
+    }
+   ]
+  },
+  {
+   "id": "u16",
+   "cefr": "A2",
+   "ikon": "cloud-sun",
+   "nom": {
+    "uz": "Ob-havo va reja",
+    "tr": "Hava ve plan",
+    "ru": "Погода и планы",
+    "en": "Weather and plans",
+    "ko": "날씨와 계획"
+   },
+   "boshqa": null,
+   "qatorlar": [
+    {
+     "uz": "Ertaga nima qilasiz, Aziz?",
+     "tr": "Yarın ne yapacaksın, Aziz?",
+     "ru": "Что ты будешь делать завтра, Азиз?",
+     "en": "What are you doing tomorrow, Aziz?",
+     "ko": "아지즈 씨, 내일 뭐 할 거예요?",
+     "oq": "ajijeu ssi, naeil mwo hal geoyeyo?",
+     "id": "u16_1",
+     "k": "z"
+    },
+    {
+     "uz": "Bogʻda futbol oʻynamoqchiman.",
+     "tr": "Parkta futbol oynamak istiyorum.",
+     "ru": "Хочу поиграть в футбол в парке.",
+     "en": "I want to play football in the park.",
+     "ko": "공원에서 축구를 하고 싶어요.",
+     "oq": "gongwoneseo chukgureul hago sipeoyo.",
+     "id": "u16_2",
+     "k": "a"
+    },
+    {
+     "uz": "Ertaga yomgʻir yogʻadi-ku!",
+     "tr": "Ama yarın yağmur yağacak!",
+     "ru": "Но завтра будет дождь!",
+     "en": "But it's going to rain tomorrow!",
+     "ko": "내일 비가 올 거예요!",
+     "oq": "naeil biga ol geoyeyo!",
+     "id": "u16_3",
+     "k": "z"
+    },
+    {
+     "uz": "Rostdanmi? Unda kinoga boramizmi?",
+     "tr": "Gerçekten mi? O zaman sinemaya gidelim mi?",
+     "ru": "Правда? Тогда пойдём в кино?",
+     "en": "Really? Then shall we go to the cinema?",
+     "ko": "정말요? 그럼 영화 보러 갈까요?",
+     "oq": "jeongmaryo? geureom yeonghwa boreo galkkayo?",
+     "id": "u16_4",
+     "k": "a"
+    },
+    {
+     "uz": "Boʻladi! Qaysi film?",
+     "tr": "Olur! Hangi film?",
+     "ru": "Давай! На какой фильм?",
+     "en": "Sure! Which film?",
+     "ko": "좋아요! 무슨 영화요?",
+     "oq": "joayo! museun yeonghwayo?",
+     "id": "u16_5",
+     "k": "z"
+    },
+    {
+     "uz": "Yangi komediya chiqdi. Juda kulgili, deyishyapti.",
+     "tr": "Yeni bir komedi çıktı. Çok komikmiş.",
+     "ru": "Вышла новая комедия. Говорят, очень смешная.",
+     "en": "There's a new comedy. They say it's very funny.",
+     "ko": "새 코미디 영화가 나왔어요. 아주 재미있대요.",
+     "oq": "sae komidi yeonghwaga nawasseoyo. aju jaemiitdaeyo.",
+     "id": "u16_6",
+     "k": "a"
+    },
+    {
+     "uz": "Zoʻr. Soat uchda kinoteatr oldida.",
+     "tr": "Harika. Saat üçte sinemanın önünde.",
+     "ru": "Отлично. В три часа у кинотеатра.",
+     "en": "Great. At three, in front of the cinema.",
+     "ko": "좋아요. 세 시에 극장 앞에서 만나요.",
+     "oq": "joayo. se sie geukjang apeseo mannayo.",
+     "id": "u16_7",
+     "k": "z"
+    },
+    {
+     "uz": "Kelishdik! Soyabonni unutmang.",
+     "tr": "Anlaştık! Şemsiyeni unutma.",
+     "ru": "Договорились! Не забудь зонт.",
+     "en": "Deal! Don't forget your umbrella.",
+     "ko": "네! 우산 잊지 마세요.",
+     "oq": "ne! usan itji maseyo.",
+     "id": "u16_8",
+     "k": "a"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Bizning shaharda toʻrt fasl bor.",
+     "tr": "Bizim şehrimizde dört mevsim yaşanır.",
+     "ru": "В нашем городе четыре времени года.",
+     "en": "There are four seasons in our city.",
+     "ko": "우리 도시에는 사계절이 있어요.",
+     "oq": "uri dosieneun sagyejeori isseoyo.",
+     "id": "u16_m1"
+    },
+    {
+     "uz": "Yoz juda issiq, qish esa sovuq.",
+     "tr": "Yaz çok sıcak, kış ise soğuk.",
+     "ru": "Лето очень жаркое, а зима холодная.",
+     "en": "Summer is very hot, and winter is cold.",
+     "ko": "여름은 아주 덥고 겨울은 추워요.",
+     "oq": "yeoreumeun aju deopgo gyeoureun chuwoyo.",
+     "id": "u16_m2"
+    },
+    {
+     "uz": "Men eng koʻp bahorni yaxshi koʻraman.",
+     "tr": "En çok ilkbaharı severim.",
+     "ru": "Больше всего я люблю весну.",
+     "en": "I like spring the most.",
+     "ko": "저는 봄을 제일 좋아해요.",
+     "oq": "jeoneun bomeul jeil joahaeyo.",
+     "id": "u16_m3"
+    },
+    {
+     "uz": "Bahorda daraxtlar gullaydi.",
+     "tr": "İlkbaharda ağaçlar çiçek açar.",
+     "ru": "Весной цветут деревья.",
+     "en": "In spring the trees blossom.",
+     "ko": "봄에는 나무에 꽃이 피어요.",
+     "oq": "bomeneun namue kkochi pieoyo.",
+     "id": "u16_m4"
+    }
+   ]
+  },
+  {
+   "id": "u17",
+   "cefr": "B1",
+   "ikon": "briefcase",
+   "nom": {
+    "uz": "Ish suhbati",
+    "tr": "İş görüşmesi",
+    "ru": "Собеседование",
+    "en": "A job interview",
+    "ko": "면접"
+   },
+   "boshqa": {
+    "jins": "a",
+    "nom": {
+     "uz": "Menejer",
+     "tr": "Müdür",
+     "ru": "Менеджер",
+     "en": "Manager",
+     "ko": "매니저"
+    }
+   },
+   "qatorlar": [
+    {
+     "uz": "Oʻzingiz haqingizda biroz gapirib bering.",
+     "tr": "Biraz kendinizden bahseder misiniz?",
+     "ru": "Расскажите немного о себе.",
+     "en": "Could you tell me a little about yourself?",
+     "ko": "자기소개를 해 주세요.",
+     "oq": "jagisogaereul hae juseyo.",
+     "id": "u17_1",
+     "k": "x"
+    },
+    {
+     "uz": "Men besh yildan beri savdo sohasida ishlayman.",
+     "tr": "Beş yıldır satış alanında çalışıyorum.",
+     "ru": "Я пять лет работаю в сфере продаж.",
+     "en": "I have worked in sales for five years.",
+     "ko": "저는 오 년 동안 판매 일을 했습니다.",
+     "oq": "jeoneun o nyeon dongan panmae ireul haetseumnida.",
+     "id": "u17_2",
+     "k": "s"
+    },
+    {
+     "uz": "Nega ishingizni oʻzgartirmoqchisiz?",
+     "tr": "Neden iş değiştirmek istiyorsunuz?",
+     "ru": "Почему вы хотите сменить работу?",
+     "en": "Why do you want to change your job?",
+     "ko": "왜 직장을 옮기려고 하세요?",
+     "oq": "wae jikjangeul omgiryeogo haseyo?",
+     "id": "u17_3",
+     "k": "x"
+    },
+    {
+     "uz": "Yangi tajriba orttirmoqchiman va kompaniyangiz menga yoqadi.",
+     "tr": "Yeni deneyim kazanmak istiyorum ve şirketinizi beğeniyorum.",
+     "ru": "Хочу получить новый опыт, и мне нравится ваша компания.",
+     "en": "I want to gain new experience, and I like your company.",
+     "ko": "새로운 경험을 쌓고 싶고, 이 회사가 마음에 듭니다.",
+     "oq": "saeroun gyeongheomeul ssako sipgo, i hoesaga maeume deumnida.",
+     "id": "u17_4",
+     "k": "s"
+    },
+    {
+     "uz": "Qaysi tillarda gaplashasiz?",
+     "tr": "Hangi dilleri konuşuyorsunuz?",
+     "ru": "На каких языках вы говорите?",
+     "en": "Which languages do you speak?",
+     "ko": "어떤 언어를 할 수 있으세요?",
+     "oq": "eotteon eoneoreul hal su isseuseyo?",
+     "id": "u17_5",
+     "k": "x"
+    },
+    {
+     "uz": "Oʻzbekcha, ruscha va biroz inglizcha.",
+     "tr": "Özbekçe, Rusça ve biraz İngilizce.",
+     "ru": "На узбекском, русском и немного на английском.",
+     "en": "Uzbek, Russian and a little English.",
+     "ko": "우즈베크어, 러시아어, 그리고 영어를 조금 합니다.",
+     "oq": "ujeubekeueo, reosiaeo, geurigo yeongeoreul jogeum hamnida.",
+     "id": "u17_6",
+     "k": "s"
+    },
+    {
+     "uz": "Agar ishga olsak, qachon boshlay olasiz?",
+     "tr": "Sizi işe alırsak ne zaman başlayabilirsiniz?",
+     "ru": "Если мы вас возьмём, когда вы сможете начать?",
+     "en": "If we hire you, when can you start?",
+     "ko": "합격하면 언제부터 일할 수 있으세요?",
+     "oq": "hapgyeokamyeon eonjebuteo ilhal su isseuseyo?",
+     "id": "u17_7",
+     "k": "x"
+    },
+    {
+     "uz": "Kelasi oyning boshidan.",
+     "tr": "Gelecek ayın başından itibaren.",
+     "ru": "С начала следующего месяца.",
+     "en": "From the beginning of next month.",
+     "ko": "다음 달 초부터 가능합니다.",
+     "oq": "daeum dal chobuteo ganeunghamnida.",
+     "id": "u17_8",
+     "k": "s"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Ish suhbatiga yaxshi tayyorlanish kerak.",
+     "tr": "İş görüşmesine iyi hazırlanmak gerekir.",
+     "ru": "К собеседованию нужно хорошо подготовиться.",
+     "en": "You should prepare well for a job interview.",
+     "ko": "면접은 잘 준비해야 해요.",
+     "oq": "myeonjeobeun jal junbihaeya haeyo.",
+     "id": "u17_m1"
+    },
+    {
+     "uz": "Avval kompaniya haqida maʼlumot toʻplang.",
+     "tr": "Önce şirket hakkında bilgi toplayın.",
+     "ru": "Сначала соберите информацию о компании.",
+     "en": "First, find out about the company.",
+     "ko": "먼저 회사에 대해 알아보세요.",
+     "oq": "meonjeo hoesae daehae araboseyo.",
+     "id": "u17_m2"
+    },
+    {
+     "uz": "Savollarga qisqa va aniq javob bering.",
+     "tr": "Sorulara kısa ve net cevap verin.",
+     "ru": "Отвечайте на вопросы кратко и ясно.",
+     "en": "Answer the questions briefly and clearly.",
+     "ko": "질문에 짧고 분명하게 대답하세요.",
+     "oq": "jilmune jjalgo bunmyeonghage daedapaseyo.",
+     "id": "u17_m3"
+    },
+    {
+     "uz": "Bilmasangiz, rostini ayting.",
+     "tr": "Bilmiyorsanız dürüstçe söyleyin.",
+     "ru": "Если не знаете, честно скажите об этом.",
+     "en": "If you don't know something, say so honestly.",
+     "ko": "모르면 솔직하게 말하세요.",
+     "oq": "moreumyeon soljikage malhaseyo.",
+     "id": "u17_m4"
+    },
+    {
+     "uz": "Oxirida savol berishni ham unutmang.",
+     "tr": "Sonunda soru sormayı da unutmayın.",
+     "ru": "В конце не забудьте задать свои вопросы.",
+     "en": "And don't forget to ask questions at the end.",
+     "ko": "마지막에 질문하는 것도 잊지 마세요.",
+     "oq": "majimage jilmunhaneun geotdo itji maseyo.",
+     "id": "u17_m5"
+    }
+   ]
+  },
+  {
+   "id": "u18",
+   "cefr": "B1",
+   "ikon": "smartphone",
+   "nom": {
+    "uz": "Telefon taʼmirda",
+    "tr": "Telefon tamirde",
+    "ru": "Телефон в ремонте",
+    "en": "Getting a phone repaired",
+    "ko": "휴대폰 수리"
+   },
+   "boshqa": {
+    "jins": "e",
+    "nom": {
+     "uz": "Usta",
+     "tr": "Tamirci",
+     "ru": "Мастер",
+     "en": "Repairman",
+     "ko": "수리 기사"
+    }
+   },
+   "qatorlar": [
+    {
+     "uz": "Telefonim yonmayapti. Koʻrib bera olasizmi?",
+     "tr": "Telefonum açılmıyor. Bakabilir misiniz?",
+     "ru": "Мой телефон не включается. Можете посмотреть?",
+     "en": "My phone won't turn on. Could you have a look?",
+     "ko": "휴대폰이 안 켜져요. 좀 봐 주시겠어요?",
+     "oq": "hyudaeponi an kyeojyeoyo. jom bwa jusigesseoyo?",
+     "id": "u18_1",
+     "k": "z"
+    },
+    {
+     "uz": "Albatta. Suvga tushmaganmi?",
+     "tr": "Tabii. Suya düştü mü?",
+     "ru": "Конечно. Он не падал в воду?",
+     "en": "Of course. Did it fall into water?",
+     "ko": "그럼요. 물에 빠뜨리셨어요?",
+     "oq": "geureomyo. mure ppatteurisyeosseoyo?",
+     "id": "u18_2",
+     "k": "x"
+    },
+    {
+     "uz": "Yoʻq, lekin kecha yerga tushib ketdi.",
+     "tr": "Hayır ama dün yere düştü.",
+     "ru": "Нет, но вчера он упал на пол.",
+     "en": "No, but it fell on the floor yesterday.",
+     "ko": "아니요, 어제 바닥에 떨어뜨렸어요.",
+     "oq": "aniyo, eoje badage tteoreotteuryeosseoyo.",
+     "id": "u18_3",
+     "k": "z"
+    },
+    {
+     "uz": "Ekran sogʻlom, demak, muammo batareyada boʻlishi mumkin.",
+     "tr": "Ekran sağlam, demek ki sorun bataryada olabilir.",
+     "ru": "Экран целый, значит, дело может быть в аккумуляторе.",
+     "en": "The screen is fine, so it may be the battery.",
+     "ko": "화면은 괜찮으니까 배터리 문제일 수도 있어요.",
+     "oq": "hwamyeoneun gwaenchaneunikka baeteori munjeil sudo isseoyo.",
+     "id": "u18_4",
+     "k": "x"
+    },
+    {
+     "uz": "Suratlarim oʻchib ketmaydimi?",
+     "tr": "Fotoğraflarım silinmez, değil mi?",
+     "ru": "Мои фотографии не удалятся?",
+     "en": "I won't lose my photos, will I?",
+     "ko": "사진이 지워지지는 않겠죠?",
+     "oq": "sajini jiwojijineun anketjyo?",
+     "id": "u18_5",
+     "k": "z"
+    },
+    {
+     "uz": "Xavotir olmang, maʼlumotlaringiz saqlanadi.",
+     "tr": "Merak etmeyin, verileriniz korunur.",
+     "ru": "Не волнуйтесь, данные сохранятся.",
+     "en": "Don't worry, your data will be safe.",
+     "ko": "걱정하지 마세요. 데이터는 그대로 있어요.",
+     "oq": "geokjeonghaji maseyo. deiteoneun geudaero isseoyo.",
+     "id": "u18_6",
+     "k": "x"
+    },
+    {
+     "uz": "Qancha turadi va qachon tayyor boʻladi?",
+     "tr": "Ne kadar tutar ve ne zaman hazır olur?",
+     "ru": "Сколько это стоит и когда будет готово?",
+     "en": "How much will it cost, and when will it be ready?",
+     "ko": "얼마이고 언제 다 돼요?",
+     "oq": "eolmaigo eonje da dwaeyo?",
+     "id": "u18_7",
+     "k": "z"
+    },
+    {
+     "uz": "Oʻttiz dollar. Ertaga tushdan keyin olib ketsangiz boʻladi.",
+     "tr": "Otuz dolar. Yarın öğleden sonra alabilirsiniz.",
+     "ru": "Тридцать долларов. Можете забрать завтра после обеда.",
+     "en": "Thirty dollars. You can pick it up tomorrow afternoon.",
+     "ko": "삼십 달러예요. 내일 오후에 찾아가세요.",
+     "oq": "samsip dalleoyeyo. naeil ohue chajagaseyo.",
+     "id": "u18_8",
+     "k": "x"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Telefoningiz uzoq xizmat qilishini xohlaysizmi?",
+     "tr": "Telefonunuzun uzun ömürlü olmasını ister misiniz?",
+     "ru": "Хотите, чтобы телефон служил долго?",
+     "en": "Do you want your phone to last a long time?",
+     "ko": "휴대폰을 오래 쓰고 싶으세요?",
+     "oq": "hyudaeponeul orae sseugo sipeuseyo?",
+     "id": "u18_m1"
+    },
+    {
+     "uz": "Uni juda issiq joyda qoldirmang.",
+     "tr": "Onu çok sıcak yerde bırakmayın.",
+     "ru": "Не оставляйте его в очень жарком месте.",
+     "en": "Don't leave it in a very hot place.",
+     "ko": "너무 더운 곳에 두지 마세요.",
+     "oq": "neomu deoun gose duji maseyo.",
+     "id": "u18_m2"
+    },
+    {
+     "uz": "Ilovalarni vaqtida yangilab turing.",
+     "tr": "Uygulamaları zamanında güncelleyin.",
+     "ru": "Вовремя обновляйте приложения.",
+     "en": "Update your apps on time.",
+     "ko": "앱을 제때 업데이트하세요.",
+     "oq": "aebeul jettae eopdeiteuhaseyo.",
+     "id": "u18_m3"
+    },
+    {
+     "uz": "Muhim suratlardan zaxira nusxa oling.",
+     "tr": "Önemli fotoğrafları yedekleyin.",
+     "ru": "Делайте резервные копии важных фотографий.",
+     "en": "Back up your important photos.",
+     "ko": "중요한 사진은 백업하세요.",
+     "oq": "jungyohan sajineun baegeopaseyo.",
+     "id": "u18_m4"
+    },
+    {
+     "uz": "Parolingizni hech kimga aytmang.",
+     "tr": "Şifrenizi kimseye söylemeyin.",
+     "ru": "Никому не говорите свой пароль.",
+     "en": "Don't tell anyone your password.",
+     "ko": "비밀번호는 아무에게도 알려 주지 마세요.",
+     "oq": "bimilbeonhoneun amuegedo allyeo juji maseyo.",
+     "id": "u18_m5"
+    }
+   ]
+  },
+  {
+   "id": "u19",
+   "cefr": "B1",
+   "ikon": "handshake",
+   "nom": {
+    "uz": "Ulgurji savdo",
+    "tr": "Toptan satış",
+    "ru": "Оптовая сделка",
+    "en": "A wholesale deal",
+    "ko": "도매 거래"
+   },
+   "boshqa": {
+    "jins": "a",
+    "nom": {
+     "uz": "Yetkazib beruvchi",
+     "tr": "Tedarikçi",
+     "ru": "Поставщица",
+     "en": "Supplier",
+     "ko": "공급업체 직원"
+    }
+   },
+   "qatorlar": [
+    {
+     "uz": "Bolalar poyabzalining ulgurji narxi qancha?",
+     "tr": "Çocuk ayakkabılarının toptan fiyatı ne kadar?",
+     "ru": "Какая оптовая цена на детскую обувь?",
+     "en": "What is the wholesale price of the children's shoes?",
+     "ko": "아동 신발 도매 가격이 얼마예요?",
+     "oq": "adong sinbal domae gagyeogi eolmayeyo?",
+     "id": "u19_1",
+     "k": "a"
+    },
+    {
+     "uz": "Bir jufti sakkiz dollar, eng kami ellik juft.",
+     "tr": "Çifti sekiz dolar, en az elli çift.",
+     "ru": "Восемь долларов за пару, минимум пятьдесят пар.",
+     "en": "Eight dollars a pair, minimum fifty pairs.",
+     "ko": "한 켤레에 팔 달러이고, 최소 오십 켤레예요.",
+     "oq": "han kyeollee pal dalleoigo, choeso osip kyeolleyeyo.",
+     "id": "u19_2",
+     "k": "x"
+    },
+    {
+     "uz": "Ikki yuz juft olsak, chegirma qilasizmi?",
+     "tr": "İki yüz çift alırsak indirim yapar mısınız?",
+     "ru": "Если возьмём двести пар, сделаете скидку?",
+     "en": "If we take two hundred pairs, will you give us a discount?",
+     "ko": "이백 켤레를 사면 할인해 주시겠어요?",
+     "oq": "ibaek kyeollereul samyeon harinhae jusigesseoyo?",
+     "id": "u19_3",
+     "k": "a"
+    },
+    {
+     "uz": "Unda yetti dollardan beramiz.",
+     "tr": "O zaman yedi dolardan veririz.",
+     "ru": "Тогда отдадим по семь долларов.",
+     "en": "Then we can do seven dollars each.",
+     "ko": "그러면 칠 달러에 드릴게요.",
+     "oq": "geureomyeon chil dalleoe deurilgeyo.",
+     "id": "u19_4",
+     "k": "x"
+    },
+    {
+     "uz": "Sifatiga ishonch hosil qilish uchun namuna olsam boʻladimi?",
+     "tr": "Kaliteden emin olmak için numune alabilir miyim?",
+     "ru": "Можно взять образец, чтобы проверить качество?",
+     "en": "Could I have a sample to check the quality?",
+     "ko": "품질을 확인하고 싶은데 샘플을 받을 수 있어요?",
+     "oq": "pumjireul hwaginhago sipeunde saempeureul badeul su isseoyo?",
+     "id": "u19_5",
+     "k": "a"
+    },
+    {
+     "uz": "Albatta, ertaga joʻnatamiz.",
+     "tr": "Elbette, yarın göndeririz.",
+     "ru": "Конечно, отправим завтра.",
+     "en": "Of course, we'll send one tomorrow.",
+     "ko": "물론이죠. 내일 보내 드릴게요.",
+     "oq": "mullonijyo. naeil bonae deurilgeyo.",
+     "id": "u19_6",
+     "k": "x"
+    },
+    {
+     "uz": "Toʻlov qanday boʻladi?",
+     "tr": "Ödeme nasıl olacak?",
+     "ru": "Как будет проходить оплата?",
+     "en": "How do we pay?",
+     "ko": "결제는 어떻게 하나요?",
+     "oq": "gyeoljeneun eotteoke hanayo?",
+     "id": "u19_7",
+     "k": "a"
+    },
+    {
+     "uz": "Yarmi oldindan, qolgani yetkazib berilganda.",
+     "tr": "Yarısı peşin, kalanı teslimatta.",
+     "ru": "Половина заранее, остальное при доставке.",
+     "en": "Half in advance, the rest on delivery.",
+     "ko": "반은 먼저, 나머지는 배송할 때 내시면 돼요.",
+     "oq": "baneun meonjeo, nameojineun baesonghal ttae naesimyeon dwaeyo.",
+     "id": "u19_8",
+     "k": "x"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Hurmatli mijoz, buyurtmangiz qabul qilindi.",
+     "tr": "Sayın müşterimiz, siparişiniz alındı.",
+     "ru": "Уважаемый клиент, ваш заказ принят.",
+     "en": "Dear customer, your order has been received.",
+     "ko": "고객님, 주문이 접수되었습니다.",
+     "oq": "gogaengnim, jumuni jeopsudoeeotseumnida.",
+     "id": "u19_m1"
+    },
+    {
+     "uz": "Tovar uch ish kunida tayyor boʻladi.",
+     "tr": "Ürünler üç iş gününde hazır olacak.",
+     "ru": "Товар будет готов через три рабочих дня.",
+     "en": "The goods will be ready in three working days.",
+     "ko": "상품은 영업일 기준 삼 일 후에 준비됩니다.",
+     "oq": "sangpumeun yeongeobil gijun sam il hue junbidoemnida.",
+     "id": "u19_m2"
+    },
+    {
+     "uz": "Joʻnatilgandan keyin sizga kuzatuv raqamini yuboramiz.",
+     "tr": "Gönderimden sonra size takip numarasını ileteceğiz.",
+     "ru": "После отправки мы пришлём вам номер для отслеживания.",
+     "en": "After shipping, we will send you a tracking number.",
+     "ko": "발송 후에 운송장 번호를 보내 드리겠습니다.",
+     "oq": "balsong hue unsongjang beonhoreul bonae deurigetseumnida.",
+     "id": "u19_m3"
+    },
+    {
+     "uz": "Savollaringiz boʻlsa, bizga yozing.",
+     "tr": "Sorularınız olursa bize yazın.",
+     "ru": "Если у вас есть вопросы, напишите нам.",
+     "en": "If you have any questions, please write to us.",
+     "ko": "질문이 있으시면 연락 주세요.",
+     "oq": "jilmuni isseusimyeon yeollak juseyo.",
+     "id": "u19_m4"
+    }
+   ]
+  },
+  {
+   "id": "u20",
+   "cefr": "B1",
+   "ikon": "book-open",
+   "nom": {
+    "uz": "Til oʻrganish",
+    "tr": "Dil öğrenmek",
+    "ru": "Изучение языка",
+    "en": "Learning a language",
+    "ko": "언어 배우기"
+   },
+   "boshqa": null,
+   "qatorlar": [
+    {
+     "uz": "Zarina, tilni qanday qilib bunchalik tez oʻrgandingiz?",
+     "tr": "Zarina, dili nasıl bu kadar çabuk öğrendin?",
+     "ru": "Зарина, как ты так быстро выучила язык?",
+     "en": "Zarina, how did you learn the language so quickly?",
+     "ko": "자리나 씨, 어떻게 말을 그렇게 빨리 배웠어요?",
+     "oq": "jarina ssi, eotteoke mareul geureoke ppalli baewosseoyo?",
+     "id": "u20_1",
+     "k": "m"
+    },
+    {
+     "uz": "Har kuni yigirma daqiqa mashq qildim.",
+     "tr": "Her gün yirmi dakika çalıştım.",
+     "ru": "Я занималась каждый день по двадцать минут.",
+     "en": "I practised for twenty minutes every day.",
+     "ko": "매일 이십 분씩 연습했어요.",
+     "oq": "maeil isip bunssik yeonseupaesseoyo.",
+     "id": "u20_2",
+     "k": "z"
+    },
+    {
+     "uz": "Faqat yigirma daqiqami?",
+     "tr": "Sadece yirmi dakika mı?",
+     "ru": "Всего двадцать минут?",
+     "en": "Only twenty minutes?",
+     "ko": "이십 분만요?",
+     "oq": "isip bunmanyo?",
+     "id": "u20_3",
+     "k": "m"
+    },
+    {
+     "uz": "Ha, muhimi — uzilish qilmaslik.",
+     "tr": "Evet, önemli olan ara vermemek.",
+     "ru": "Да, главное — не делать перерывов.",
+     "en": "Yes, the important thing is not to skip days.",
+     "ko": "네, 중요한 건 쉬지 않는 거예요.",
+     "oq": "ne, jungyohan geon swiji anneun geoyeyo.",
+     "id": "u20_4",
+     "k": "z"
+    },
+    {
+     "uz": "Men xato qilishdan uyalaman.",
+     "tr": "Ben hata yapmaktan utanıyorum.",
+     "ru": "А я стесняюсь делать ошибки.",
+     "en": "I'm embarrassed about making mistakes.",
+     "ko": "저는 틀릴까 봐 부끄러워요.",
+     "oq": "jeoneun teullilkka bwa bukkeureowoyo.",
+     "id": "u20_5",
+     "k": "m"
+    },
+    {
+     "uz": "Xato qilmasdan oʻrganib boʻlmaydi. Men ham koʻp adashganman.",
+     "tr": "Hata yapmadan öğrenilmez. Ben de çok hata yaptım.",
+     "ru": "Без ошибок не научишься. Я тоже много ошибалась.",
+     "en": "You can't learn without mistakes. I made a lot too.",
+     "ko": "틀리지 않고는 배울 수 없어요. 저도 많이 틀렸어요.",
+     "oq": "teulliji ankoneun baeul su eopseoyo. jeodo mani teullyeosseoyo.",
+     "id": "u20_6",
+     "k": "z"
+    },
+    {
+     "uz": "Haqsiz. Bugundan boshlayman!",
+     "tr": "Haklısın. Bugün başlıyorum!",
+     "ru": "Ты права. Начну сегодня же!",
+     "en": "You're right. I'll start today!",
+     "ko": "맞아요. 오늘부터 시작할게요!",
+     "oq": "majayo. oneulbuteo sijakalgeyo!",
+     "id": "u20_7",
+     "k": "m"
+    },
+    {
+     "uz": "Istasangiz, birga gaplashib mashq qilamiz.",
+     "tr": "İstersen birlikte konuşarak çalışalım.",
+     "ru": "Если хочешь, будем вместе практиковаться в разговоре.",
+     "en": "If you like, we can practise speaking together.",
+     "ko": "원하면 같이 말하기 연습을 해요.",
+     "oq": "wonhamyeon gachi malhagi yeonseubeul haeyo.",
+     "id": "u20_8",
+     "k": "z"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Yangi til oʻrganish — yangi eshik ochishdir.",
+     "tr": "Yeni bir dil öğrenmek yeni bir kapı açmaktır.",
+     "ru": "Учить новый язык — значит открывать новую дверь.",
+     "en": "Learning a new language is like opening a new door.",
+     "ko": "새 언어를 배우는 것은 새 문을 여는 것과 같아요.",
+     "oq": "sae eoneoreul baeuneun geoseun sae muneul yeoneun geotgwa gatayo.",
+     "id": "u20_m1"
+    },
+    {
+     "uz": "Avval eng kerakli soʻzlarni yodlang.",
+     "tr": "Önce en gerekli kelimeleri ezberleyin.",
+     "ru": "Сначала выучите самые нужные слова.",
+     "en": "First, learn the most useful words.",
+     "ko": "먼저 꼭 필요한 단어를 외우세요.",
+     "oq": "meonjeo kkok piryohan daneoreul oeuseyo.",
+     "id": "u20_m2"
+    },
+    {
+     "uz": "Keyin ularni gaplarda ishlating.",
+     "tr": "Sonra onları cümlelerde kullanın.",
+     "ru": "Затем используйте их в предложениях.",
+     "en": "Then use them in sentences.",
+     "ko": "그다음에 문장에서 써 보세요.",
+     "oq": "geudaeume munjangeseo sseo boseyo.",
+     "id": "u20_m3"
+    },
+    {
+     "uz": "Koʻp tinglang, chunki quloq ham oʻrganadi.",
+     "tr": "Çok dinleyin, çünkü kulak da öğrenir.",
+     "ru": "Много слушайте, ведь слух тоже учится.",
+     "en": "Listen a lot, because your ears learn too.",
+     "ko": "귀도 배우니까 많이 들으세요.",
+     "oq": "gwido baeunikka mani deureuseyo.",
+     "id": "u20_m4"
+    },
+    {
+     "uz": "Eng muhimi — sabr va mashq.",
+     "tr": "En önemlisi sabır ve pratik.",
+     "ru": "Самое главное — терпение и практика.",
+     "en": "Most of all, you need patience and practice.",
+     "ko": "가장 중요한 것은 인내와 연습이에요.",
+     "oq": "gajang jungyohan geoseun innaewa yeonseubieyo.",
+     "id": "u20_m5"
+    }
+   ]
+  },
+  {
+   "id": "u21",
+   "cefr": "B1",
+   "ikon": "message-square",
+   "nom": {
+    "uz": "Shaharmi yoki qishloqmi?",
+    "tr": "Şehir mi, köy mü?",
+    "ru": "Город или деревня?",
+    "en": "City or village?",
+    "ko": "도시와 시골"
+   },
+   "boshqa": null,
+   "qatorlar": [
+    {
+     "uz": "Sizningcha, qayerda yashash yaxshiroq: shahardami yoki qishloqda?",
+     "tr": "Sence nerede yaşamak daha iyi: şehirde mi, köyde mi?",
+     "ru": "Как ты думаешь, где лучше жить: в городе или в деревне?",
+     "en": "Where do you think it's better to live, in the city or in a village?",
+     "ko": "도시와 시골 중 어디에서 사는 게 더 좋다고 생각해요?",
+     "oq": "dosiwa sigol jung eodieseo saneun ge deo jotago saenggakaeyo?",
+     "id": "u21_1",
+     "k": "a"
+    },
+    {
+     "uz": "Menimcha, shaharda, chunki ish koʻproq.",
+     "tr": "Bence şehirde, çünkü daha çok iş var.",
+     "ru": "По-моему, в городе, потому что там больше работы.",
+     "en": "In the city, I think, because there are more jobs.",
+     "ko": "도시요. 일자리가 더 많으니까요.",
+     "oq": "dosiyo. iljariga deo maneunikkayo.",
+     "id": "u21_2",
+     "k": "m"
+    },
+    {
+     "uz": "Toʻgʻri, lekin shaharda havo iflos va shovqin koʻp.",
+     "tr": "Doğru ama şehirde hava kirli ve gürültü çok.",
+     "ru": "Верно, но в городе грязный воздух и много шума.",
+     "en": "True, but the air is dirty and it's noisy.",
+     "ko": "맞아요. 하지만 도시는 공기가 나쁘고 시끄러워요.",
+     "oq": "majayo. hajiman dosineun gonggiga nappeugo sikkeureowoyo.",
+     "id": "u21_3",
+     "k": "a"
+    },
+    {
+     "uz": "Bunga qoʻshilaman. Ammo kasalxona va maktablar yaqin.",
+     "tr": "Buna katılıyorum. Ama hastane ve okullar yakın.",
+     "ru": "С этим я согласна. Но больницы и школы рядом.",
+     "en": "I agree. But hospitals and schools are close.",
+     "ko": "그건 그래요. 그래도 병원과 학교가 가까워요.",
+     "oq": "geugeon geuraeyo. geuraedo byeongwongwa hakgyoga gakkawoyo.",
+     "id": "u21_4",
+     "k": "m"
+    },
+    {
+     "uz": "Qishloqda esa odamlar bir-birini taniydi.",
+     "tr": "Köyde ise insanlar birbirini tanır.",
+     "ru": "Зато в деревне люди знают друг друга.",
+     "en": "In a village, though, people know each other.",
+     "ko": "시골에서는 사람들이 서로 잘 알아요.",
+     "oq": "sigoreseoneun saramdeuri seoro jal arayo.",
+     "id": "u21_5",
+     "k": "a"
+    },
+    {
+     "uz": "Ha, bu katta afzallik.",
+     "tr": "Evet, bu büyük bir avantaj.",
+     "ru": "Да, это большое преимущество.",
+     "en": "Yes, that's a big advantage.",
+     "ko": "네, 그건 큰 장점이에요.",
+     "oq": "ne, geugeon keun jangjeomieyo.",
+     "id": "u21_6",
+     "k": "m"
+    },
+    {
+     "uz": "Balki shahar yaqinidagi qishloq eng yaxshisidir.",
+     "tr": "Belki de en iyisi şehre yakın bir köydür.",
+     "ru": "Может быть, лучше всего деревня недалеко от города.",
+     "en": "Maybe a village near the city is best.",
+     "ko": "어쩌면 도시 근처의 시골이 제일 좋을지도 몰라요.",
+     "oq": "eojjeomyeon dosi geuncheoui sigori jeil joeuljido mollayo.",
+     "id": "u21_7",
+     "k": "a"
+    },
+    {
+     "uz": "Mana shu fikr menga yoqdi!",
+     "tr": "İşte bu fikri beğendim!",
+     "ru": "Вот эта мысль мне нравится!",
+     "en": "Now that's an idea I like!",
+     "ko": "그 생각은 정말 마음에 들어요!",
+     "oq": "geu saenggageun jeongmal maeume deureoyo!",
+     "id": "u21_8",
+     "k": "m"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Koʻp odamlar ish topish uchun shaharga koʻchadi.",
+     "tr": "Birçok insan iş bulmak için şehre taşınıyor.",
+     "ru": "Многие люди переезжают в город, чтобы найти работу.",
+     "en": "Many people move to the city to find work.",
+     "ko": "많은 사람들이 일자리를 찾아 도시로 이사해요.",
+     "oq": "maneun saramdeuri iljarireul chaja dosiro isahaeyo.",
+     "id": "u21_m1"
+    },
+    {
+     "uz": "Shaharda imkoniyat koʻp, lekin hayot qimmat.",
+     "tr": "Şehirde imkân çok ama hayat pahalı.",
+     "ru": "В городе много возможностей, но жизнь дорогая.",
+     "en": "There are many opportunities in the city, but life is expensive.",
+     "ko": "도시에는 기회가 많지만 생활비가 비싸요.",
+     "oq": "dosieneun gihoega manchiman saenghwalbiga bissayo.",
+     "id": "u21_m2"
+    },
+    {
+     "uz": "Qishloqda havo toza va hayot tinchroq.",
+     "tr": "Köyde hava temiz ve hayat daha sakin.",
+     "ru": "В деревне чистый воздух и жизнь спокойнее.",
+     "en": "In a village the air is clean and life is calmer.",
+     "ko": "시골은 공기가 깨끗하고 생활이 더 조용해요.",
+     "oq": "sigoreun gonggiga kkaekkeutago saenghwari deo joyonghaeyo.",
+     "id": "u21_m3"
+    },
+    {
+     "uz": "Har birining yaxshi va yomon tomoni bor.",
+     "tr": "Her birinin iyi ve kötü yanı var.",
+     "ru": "У каждого места есть плюсы и минусы.",
+     "en": "Each has its good and bad sides.",
+     "ko": "둘 다 장점과 단점이 있어요.",
+     "oq": "dul da jangjeomgwa danjeomi isseoyo.",
+     "id": "u21_m4"
+    }
+   ]
+  },
+  {
+   "id": "u22",
+   "cefr": "B1",
+   "ikon": "camera",
+   "nom": {
+    "uz": "Yoʻqolgan sumka",
+    "tr": "Kaybolan çanta",
+    "ru": "Потерянная сумка",
+    "en": "The lost bag",
+    "ko": "잃어버린 가방"
+   },
+   "boshqa": null,
+   "qatorlar": [
+    {
+     "uz": "Sardor, nega bunchalik xafasiz?",
+     "tr": "Sardor, neden bu kadar üzgünsün?",
+     "ru": "Сардор, почему ты такой грустный?",
+     "en": "Sardor, why are you so upset?",
+     "ko": "사르도르 씨, 왜 그렇게 우울해요?",
+     "oq": "sareudoreu ssi, wae geureoke uulhaeyo?",
+     "id": "u22_1",
+     "k": "z"
+    },
+    {
+     "uz": "Kecha poyezdda sumkamni qoldirib ketibman.",
+     "tr": "Dün trende çantamı unutmuşum.",
+     "ru": "Вчера я забыл сумку в поезде.",
+     "en": "I left my bag on the train yesterday.",
+     "ko": "어제 기차에 가방을 두고 내렸어요.",
+     "oq": "eoje gichae gabangeul dugo naeryeosseoyo.",
+     "id": "u22_2",
+     "k": "s"
+    },
+    {
+     "uz": "Voy! Ichida nima bor edi?",
+     "tr": "Eyvah! İçinde ne vardı?",
+     "ru": "Ой! А что в ней было?",
+     "en": "Oh no! What was in it?",
+     "ko": "어머! 안에 뭐가 있었어요?",
+     "oq": "eomeo! ane mwoga isseosseoyo?",
+     "id": "u22_3",
+     "k": "z"
+    },
+    {
+     "uz": "Hujjatlarim va noutbukim.",
+     "tr": "Belgelerim ve dizüstü bilgisayarım.",
+     "ru": "Мои документы и ноутбук.",
+     "en": "My documents and my laptop.",
+     "ko": "서류하고 노트북요.",
+     "oq": "seoryuhago noteubugyo.",
+     "id": "u22_4",
+     "k": "s"
+    },
+    {
+     "uz": "Vokzalga qoʻngʻiroq qilib koʻrdingizmi?",
+     "tr": "Garı aradın mı?",
+     "ru": "Ты звонил на вокзал?",
+     "en": "Have you tried calling the station?",
+     "ko": "역에 전화해 봤어요?",
+     "oq": "yeoge jeonhwahae bwasseoyo?",
+     "id": "u22_5",
+     "k": "z"
+    },
+    {
+     "uz": "Ha, topilsa, xabar berishar ekan.",
+     "tr": "Evet, bulunursa haber vereceklermiş.",
+     "ru": "Да, сказали, что сообщат, если найдут.",
+     "en": "Yes, they said they'd let me know if it's found.",
+     "ko": "네, 찾으면 연락해 준다고 했어요.",
+     "oq": "ne, chajeumyeon yeollakae jundago haesseoyo.",
+     "id": "u22_6",
+     "k": "s"
+    },
+    {
+     "uz": "Xavotir olmang. Mening sumkam ham bir marta topilgan.",
+     "tr": "Merak etme. Benim çantam da bir kere bulunmuştu.",
+     "ru": "Не волнуйся. Мою сумку однажды тоже нашли.",
+     "en": "Don't worry. My bag was found once too.",
+     "ko": "걱정하지 마세요. 제 가방도 한 번 찾은 적이 있어요.",
+     "oq": "geokjeonghaji maseyo. je gabangdo han beon chajeun jeogi isseoyo.",
+     "id": "u22_7",
+     "k": "z"
+    },
+    {
+     "uz": "Oʻ, telefonim jiringlayapti. Bu vokzaldan!",
+     "tr": "Ah, telefonum çalıyor. Gardan arıyorlar!",
+     "ru": "О, мой телефон звонит. Это с вокзала!",
+     "en": "Oh, my phone's ringing. It's the station!",
+     "ko": "어, 전화가 와요. 역이에요!",
+     "oq": "eo, jeonhwaga wayo. yeogieyo!",
+     "id": "u22_8",
+     "k": "s"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Bir kuni men avtobusda hamyonimni yoʻqotdim.",
+     "tr": "Bir gün otobüste cüzdanımı kaybettim.",
+     "ru": "Однажды я потерял в автобусе кошелёк.",
+     "en": "One day I lost my wallet on the bus.",
+     "ko": "어느 날 버스에서 지갑을 잃어버렸어요.",
+     "oq": "eoneu nal beoseueseo jigabeul ireobeoryeosseoyo.",
+     "id": "u22_m1"
+    },
+    {
+     "uz": "Uni topolmayman deb oʻylagan edim.",
+     "tr": "Onu bulamayacağımı sanmıştım.",
+     "ru": "Я думал, что уже не найду его.",
+     "en": "I thought I would never find it.",
+     "ko": "못 찾을 거라고 생각했어요.",
+     "oq": "mot chajeul georago saenggakaesseoyo.",
+     "id": "u22_m2"
+    },
+    {
+     "uz": "Ammo kechqurun notanish odam qoʻngʻiroq qildi.",
+     "tr": "Ama akşam tanımadığım biri aradı.",
+     "ru": "Но вечером мне позвонил незнакомый человек.",
+     "en": "But in the evening a stranger called me.",
+     "ko": "그런데 저녁에 모르는 사람이 전화했어요.",
+     "oq": "geureonde jeonyeoge moreuneun sarami jeonhwahaesseoyo.",
+     "id": "u22_m3"
+    },
+    {
+     "uz": "U hamyonni topib, ichidan raqamimni koʻribdi.",
+     "tr": "Cüzdanı bulmuş ve içinde numaramı görmüş.",
+     "ru": "Он нашёл кошелёк и увидел внутри мой номер.",
+     "en": "He had found the wallet and seen my number inside.",
+     "ko": "지갑을 찾아서 안에 있는 제 번호를 봤대요.",
+     "oq": "jigabeul chajaseo ane inneun je beonhoreul bwatdaeyo.",
+     "id": "u22_m4"
+    },
+    {
+     "uz": "Dunyoda yaxshi odamlar koʻp ekan.",
+     "tr": "Dünyada iyi insanlar çokmuş.",
+     "ru": "Оказывается, в мире много хороших людей.",
+     "en": "There really are many good people in the world.",
+     "ko": "세상에는 좋은 사람이 많아요.",
+     "oq": "sesangeneun joeun sarami manayo.",
+     "id": "u22_m5"
+    }
+   ]
+  },
+  {
+   "id": "u23",
+   "cefr": "B1",
+   "ikon": "leaf",
+   "nom": {
+    "uz": "Tabiatni asrash",
+    "tr": "Doğayı korumak",
+    "ru": "Берегите природу",
+    "en": "Protecting nature",
+    "ko": "환경 보호"
+   },
+   "boshqa": null,
+   "qatorlar": [
+    {
+     "uz": "Nega bozorga oʻz sumkangiz bilan borasiz?",
+     "tr": "Neden pazara kendi çantanla gidiyorsun?",
+     "ru": "Почему ты ходишь на рынок со своей сумкой?",
+     "en": "Why do you take your own bag to the market?",
+     "ko": "왜 시장에 자기 가방을 가져가요?",
+     "oq": "wae sijange jagi gabangeul gajyeogayo?",
+     "id": "u23_1",
+     "k": "a"
+    },
+    {
+     "uz": "Plastik paketni kamroq ishlatish uchun.",
+     "tr": "Daha az plastik poşet kullanmak için.",
+     "ru": "Чтобы меньше пользоваться пластиковыми пакетами.",
+     "en": "To use fewer plastic bags.",
+     "ko": "비닐봉지를 덜 쓰려고요.",
+     "oq": "binilbongjireul deol sseuryeogoyo.",
+     "id": "u23_2",
+     "k": "z"
+    },
+    {
+     "uz": "Bitta odam nimani oʻzgartira oladi?",
+     "tr": "Bir kişi neyi değiştirebilir ki?",
+     "ru": "Что может изменить один человек?",
+     "en": "What can one person change?",
+     "ko": "한 사람이 뭘 바꿀 수 있을까요?",
+     "oq": "han sarami mwol bakkul su isseulkkayo?",
+     "id": "u23_3",
+     "k": "a"
+    },
+    {
+     "uz": "Agar hamma shunday desa, hech narsa oʻzgarmaydi.",
+     "tr": "Herkes böyle derse hiçbir şey değişmez.",
+     "ru": "Если все так скажут, ничего не изменится.",
+     "en": "If everyone says that, nothing will change.",
+     "ko": "모두 그렇게 말하면 아무것도 안 바뀌어요.",
+     "oq": "modu geureoke malhamyeon amugeotdo an bakkwieoyo.",
+     "id": "u23_4",
+     "k": "z"
+    },
+    {
+     "uz": "Haqsiz. Yana nima qilish mumkin?",
+     "tr": "Haklısın. Başka ne yapılabilir?",
+     "ru": "Ты права. А что ещё можно сделать?",
+     "en": "You're right. What else can we do?",
+     "ko": "맞아요. 또 뭘 할 수 있어요?",
+     "oq": "majayo. tto mwol hal su isseoyo?",
+     "id": "u23_5",
+     "k": "a"
+    },
+    {
+     "uz": "Suv va chiroqni tejash, daraxt ekish.",
+     "tr": "Su ve elektriği tasarruflu kullanmak, ağaç dikmek.",
+     "ru": "Экономить воду и свет, сажать деревья.",
+     "en": "Save water and electricity, and plant trees.",
+     "ko": "물과 전기를 아끼고 나무를 심는 거예요.",
+     "oq": "mulgwa jeongireul akkigo namureul simneun geoyeyo.",
+     "id": "u23_6",
+     "k": "z"
+    },
+    {
+     "uz": "Bahorda bogʻda birga daraxt ekamizmi?",
+     "tr": "İlkbaharda parkta birlikte ağaç dikelim mi?",
+     "ru": "Давай весной вместе посадим деревья в парке?",
+     "en": "Shall we plant trees in the park together in spring?",
+     "ko": "봄에 공원에서 같이 나무를 심을까요?",
+     "oq": "bome gongwoneseo gachi namureul simeulkkayo?",
+     "id": "u23_7",
+     "k": "a"
+    },
+    {
+     "uz": "Jonim bilan! Doʻstlarni ham chaqiramiz.",
+     "tr": "Seve seve! Arkadaşları da çağırırız.",
+     "ru": "С удовольствием! И друзей позовём.",
+     "en": "I'd love to! Let's invite our friends too.",
+     "ko": "좋아요! 친구들도 부르죠.",
+     "oq": "joayo! chingudeuldo bureujyo.",
+     "id": "u23_8",
+     "k": "z"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Yer — bizning umumiy uyimiz.",
+     "tr": "Dünya bizim ortak evimizdir.",
+     "ru": "Земля — наш общий дом.",
+     "en": "The Earth is our shared home.",
+     "ko": "지구는 우리 모두의 집이에요.",
+     "oq": "jiguneun uri moduui jibieyo.",
+     "id": "u23_m1"
+    },
+    {
+     "uz": "Har yili tonnalab plastik dengizga tushadi.",
+     "tr": "Her yıl tonlarca plastik denize karışıyor.",
+     "ru": "Каждый год тонны пластика попадают в море.",
+     "en": "Every year tons of plastic end up in the sea.",
+     "ko": "해마다 많은 플라스틱이 바다로 들어가요.",
+     "oq": "haemada maneun peullaseutigi badaro deureogayo.",
+     "id": "u23_m2"
+    },
+    {
+     "uz": "Lekin kichik odatlar ham foyda beradi.",
+     "tr": "Ama küçük alışkanlıklar da işe yarar.",
+     "ru": "Но даже маленькие привычки помогают.",
+     "en": "But even small habits help.",
+     "ko": "하지만 작은 습관도 도움이 돼요.",
+     "oq": "hajiman jageun seupgwando doumi dwaeyo.",
+     "id": "u23_m3"
+    },
+    {
+     "uz": "Chiroqni oʻchiring, suvni behuda oqizmang.",
+     "tr": "Işığı kapatın, suyu boşa akıtmayın.",
+     "ru": "Выключайте свет, не лейте воду зря.",
+     "en": "Turn off the lights and don't waste water.",
+     "ko": "불을 끄고 물을 아껴 쓰세요.",
+     "oq": "bureul kkeugo mureul akkyeo sseuseyo.",
+     "id": "u23_m4"
+    },
+    {
+     "uz": "Bugun ekilgan daraxt ertaga soya beradi.",
+     "tr": "Bugün dikilen ağaç yarın gölge verir.",
+     "ru": "Дерево, посаженное сегодня, завтра даст тень.",
+     "en": "A tree planted today gives shade tomorrow.",
+     "ko": "오늘 심은 나무가 내일 그늘이 됩니다.",
+     "oq": "oneul simeun namuga naeil geuneuri doemnida.",
+     "id": "u23_m5"
+    }
+   ]
+  },
+  {
+   "id": "u24",
+   "cefr": "B1",
+   "ikon": "users",
+   "nom": {
+    "uz": "Mehmonda",
+    "tr": "Misafirlikte",
+    "ru": "В гостях",
+    "en": "Visiting friends",
+    "ko": "초대"
+   },
+   "boshqa": null,
+   "qatorlar": [
+    {
+     "uz": "Kiring, kiring! Kutib turgan edik.",
+     "tr": "Buyurun, buyurun! Sizi bekliyorduk.",
+     "ru": "Заходите, заходите! Мы вас ждали.",
+     "en": "Come in, come in! We were expecting you.",
+     "ko": "어서 들어오세요! 기다리고 있었어요.",
+     "oq": "eoseo deureooseyo! gidarigo isseosseoyo.",
+     "id": "u24_1",
+     "k": "m"
+    },
+    {
+     "uz": "Taklif uchun rahmat. Mana, sizga kichik sovgʻa.",
+     "tr": "Davetiniz için teşekkürler. Size küçük bir hediye.",
+     "ru": "Спасибо за приглашение. Вот вам небольшой подарок.",
+     "en": "Thank you for inviting us. Here's a small gift.",
+     "ko": "초대해 주셔서 감사합니다. 작은 선물이에요.",
+     "oq": "chodaehae jusyeoseo gamsahamnida. jageun seonmurieyo.",
+     "id": "u24_2",
+     "k": "s"
+    },
+    {
+     "uz": "Ovora boʻlibsiz! Oʻtiring, choy tayyor.",
+     "tr": "Zahmet etmişsiniz! Oturun, çay hazır.",
+     "ru": "Не стоило беспокоиться! Садитесь, чай готов.",
+     "en": "You shouldn't have! Sit down, the tea is ready.",
+     "ko": "이러지 않으셔도 되는데요! 앉으세요. 차가 준비됐어요.",
+     "oq": "ireoji aneusyeodo doeneundeyo! anjeuseyo. chaga junbidwaesseoyo.",
+     "id": "u24_3",
+     "k": "m"
+    },
+    {
+     "uz": "Dasturxon juda chiroyli! Hammasini oʻzingiz pishirdingizmi?",
+     "tr": "Sofra çok güzel! Hepsini kendiniz mi yaptınız?",
+     "ru": "Какой красивый стол! Вы всё сами приготовили?",
+     "en": "What a beautiful table! Did you cook everything yourself?",
+     "ko": "상이 정말 멋지네요! 다 직접 만드셨어요?",
+     "oq": "sangi jeongmal meotjineyo! da jikjeop mandeusyeosseoyo?",
+     "id": "u24_4",
+     "k": "s"
+    },
+    {
+     "uz": "Palovni erim pishirdi, somsani esa men.",
+     "tr": "Pilavı eşim yaptı, böreği ben.",
+     "ru": "Плов приготовил муж, а самсу я.",
+     "en": "My husband made the plov, and I made the samsa.",
+     "ko": "플로프는 남편이 만들고 만두는 제가 만들었어요.",
+     "oq": "peullopeuneun nampyeoni mandeulgo manduneun jega mandeureosseoyo.",
+     "id": "u24_5",
+     "k": "m"
+    },
+    {
+     "uz": "Juda mazali! Retseptini yozib berasizmi?",
+     "tr": "Çok lezzetli! Tarifini yazar mısınız?",
+     "ru": "Очень вкусно! Напишете рецепт?",
+     "en": "It's delicious! Could you write down the recipe?",
+     "ko": "정말 맛있어요! 요리법을 적어 주시겠어요?",
+     "oq": "jeongmal masisseoyo! yoribeobeul jeogeo jusigesseoyo?",
+     "id": "u24_6",
+     "k": "s"
+    },
+    {
+     "uz": "Albatta. Yana oling, tortinmang.",
+     "tr": "Tabii. Biraz daha alın, çekinmeyin.",
+     "ru": "Конечно. Берите ещё, не стесняйтесь.",
+     "en": "Of course. Have some more, don't be shy.",
+     "ko": "그럼요. 사양하지 말고 더 드세요.",
+     "oq": "geureomyo. sayanghaji malgo deo deuseyo.",
+     "id": "u24_7",
+     "k": "m"
+    },
+    {
+     "uz": "Rahmat, toʻydim. Keyingi safar biznikiga keling!",
+     "tr": "Teşekkürler, doydum. Bir dahaki sefere siz bize gelin!",
+     "ru": "Спасибо, я наелся. В следующий раз приходите к нам!",
+     "en": "Thank you, I'm full. Next time come to our place!",
+     "ko": "감사합니다. 배불러요. 다음에는 저희 집에 오세요!",
+     "oq": "gamsahamnida. baebulleoyo. daeumeneun jeohui jibe oseyo!",
+     "id": "u24_8",
+     "k": "s"
+    }
+   ],
+   "matn": [
+    {
+     "uz": "Oʻzbekistonda mehmon juda hurmat qilinadi.",
+     "tr": "Özbekistan'da misafire çok saygı gösterilir.",
+     "ru": "В Узбекистане к гостям относятся с большим уважением.",
+     "en": "In Uzbekistan, guests are treated with great respect.",
+     "ko": "우즈베키스탄에서는 손님을 아주 소중하게 생각해요.",
+     "oq": "ujeubekiseutaneseoneun sonnimeul aju sojunghage saenggakaeyo.",
+     "id": "u24_m1"
+    },
+    {
+     "uz": "Mehmonga avval non va choy tortiladi.",
+     "tr": "Misafire önce ekmek ve çay ikram edilir.",
+     "ru": "Гостю сначала подают хлеб и чай.",
+     "en": "First, the guest is offered bread and tea.",
+     "ko": "손님에게 먼저 빵과 차를 드려요.",
+     "oq": "sonnimege meonjeo ppanggwa chareul deuryeoyo.",
+     "id": "u24_m2"
+    },
+    {
+     "uz": "Keyin palov yoki boshqa issiq taom keladi.",
+     "tr": "Sonra pilav ya da başka bir sıcak yemek gelir.",
+     "ru": "Потом приносят плов или другое горячее блюдо.",
+     "en": "Then comes plov or another hot dish.",
+     "ko": "그다음에 플로프나 다른 따뜻한 음식이 나와요.",
+     "oq": "geudaeume peullopeuna dareun ttatteutan eumsigi nawayo.",
+     "id": "u24_m3"
+    },
+    {
+     "uz": "Mehmon quruq qoʻl bilan kelmaydi.",
+     "tr": "Misafir eli boş gelmez.",
+     "ru": "Гость не приходит с пустыми руками.",
+     "en": "A guest does not come empty-handed.",
+     "ko": "손님은 빈손으로 오지 않아요.",
+     "oq": "sonnimeun binsoneuro oji anayo.",
+     "id": "u24_m4"
+    },
+    {
+     "uz": "Suhbat koʻpincha yarim tungacha davom etadi.",
+     "tr": "Sohbet çoğu zaman gece yarısına kadar sürer.",
+     "ru": "Беседа часто длится до полуночи.",
+     "en": "The conversation often lasts until midnight.",
+     "ko": "이야기는 자주 자정까지 이어져요.",
+     "oq": "iyagineun jaju jajeongkkaji ieojyeoyo.",
+     "id": "u24_m5"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+@g e21 | Present Perfect | Present Perfect | Present Perfect
+Yasalishi: have / has | Образование: have / has | Yapılışı: have / has | I have finished, she has finished. Vaqt aniq aytilsa — Past Simple: I finished yesterday. | I have finished, she has finished. Если время названо — Past Simple: I finished yesterday. | I have finished, she has finished. Zaman belliyse Past Simple: I finished yesterday. | b1_have_finished,b1_has_just_left
+For va since | For и since | For ve since | For — muddat: for five years. Since — boshlanish nuqtasi: since 2020. | For — длительность: for five years. Since — начало: since 2020. | For süre: for five years. Since başlangıç: since 2020. | b1_known_for,b1_worked_since
+@g e22 | Hikoya zamonlari | Времена рассказа | Anlatım zamanları
+Past Continuous | Past Continuous | Past Continuous | Fon — was walking, voqea — started: I was walking home when it started to rain. | Фон — was walking, событие — started. | Arka plan was walking, olay started. | b1_was_walking,b1_while_cooking
+Used to | Used to | Used to | Ilgarigi odat. Inkorda d tushadi: didn't use to. | Прежняя привычка. В отрицании без d: didn't use to. | Eski alışkanlık. Olumsuzda d düşer: didn't use to. | b1_used_to_live,b1_didnt_use_to
+Past Perfect | Past Perfect | Past Perfect | Oʻtgan ishdan ham oldingi ish: had left. | Действие раньше другого прошлого: had left. | Geçmişteki bir işten de önce olan iş: had left. | b1_had_left
+@g e23 | Fikrni bogʻlash | Связки | Fikirleri bağlama
+Although va however | Although и however | Although ve however | Although ikki gapni bogʻlaydi, however yangi gapni boshlaydi va vergul oladi. | Although соединяет две части, however начинает новую фразу и требует запятой. | Although iki cümleyi bağlar, however yeni cümle başlatır ve virgül alır. | b1_although,b1_however
+Because va because of | Because и because of | Because ve because of | Because + gap, because of + ot: because of the weather. | Because + предложение, because of + существительное: because of the weather. | Because + cümle, because of + isim: because of the weather. | b1_because_of
+@g e24 | If gaplari | Предложения с if | If cümleleri
+Real shart | Реальное условие | Gerçek şart | If + hozirgi zamon, will + feʼl. | If + настоящее время, will + глагол. | If + geniş zaman, will + fiil. | b1_if_rains,b1_if_dont_hurry
+Xayoliy shart | Нереальное условие | Hayalî şart | If + oʻtgan zamon, would + feʼl: If I were you, I would wait. | If + прошедшее, would + глагол: If I were you, I would wait. | If + geçmiş zaman, would + fiil: If I were you, I would wait. | b1_if_were_you,b1_if_had_money
+I wish | I wish | I wish | «Qani edi»: feʼl oʻtgan zamonda turadi. | «Жаль, что не ...»: глагол в прошедшем времени. | «Keşke»: fiil geçmiş zamanda olur. | b1_wish_knew,b1_wish_time
+@g e25 | -ed va -ing | -ed и -ing | -ed ve -ing
+Bored va boring | Bored и boring | Bored ve boring | I'm bored — zerikdim. I'm boring — men zerikarli odamman! | I'm bored — мне скучно. I'm boring — я скучный человек! | I'm bored: sıkıldım. I'm boring: sıkıcı biriyim! | b1_bored,b1_boring
+@g e26 | Oʻzganing gapi va majhul nisbat | Косвенная речь и пассив | Dolaylı anlatım ve edilgen
+Say va tell | Say и tell | Say ve tell | Said — kimga aytilmaydi: he said. Told — kimgaligi bilan: he told me. | Said — без адресата: he said. Told — с адресатом: he told me. | Said kime olduğu söylenmeden: he said. Told kişiyle: he told me. | b1_he_said,b1_she_told_me
+Bilvosita savol | Косвенный вопрос | Dolaylı soru | Soʻz tartibi oddiy gapdagidek: where the station is. | Порядок слов прямой: where the station is. | Söz dizimi düz cümledeki gibi: where the station is. | b1_do_you_know_where,b1_asked_where
+Majhul nisbat | Пассив | Edilgen çatı | was built, is made of, was stolen: ish muhim, qilgan odam emas. | was built, is made of, was stolen: важно действие, а не кто его сделал. | was built, is made of, was stolen: işi yapan değil, iş önemli. | b1_was_built,b1_is_made_of
+@g e27 | Rasmiy xat | Деловое письмо | Resmî yazı
+Tayyor iboralar | Готовые фразы | Hazır kalıplar | Xatni «I look forward to your reply» bilan tugatish muloyim. | Письмо вежливо закончить фразой «I look forward to your reply». | Mektubu «I look forward to your reply» ile bitirmek kibardır. | b1_attached,b1_look_forward_reply
+@g e28 | Phrasal verbs | Phrasal verbs | Phrasal verbs
+Ajraladigan feʼllar | Разделяемые глаголы | Ayrılabilen fiiller | Turn on the phone yoki turn the phone on. Olmosh boʻlsa faqat oʻrtada: turn it on. | Turn on the phone или turn the phone on. С местоимением только так: turn it on. | Turn on the phone ya da turn the phone on. Zamirle yalnız ortada: turn it on. | b1_turn_on,b1_turn_off
+@g e29 | Muzokara | Переговоры | Pazarlık
+Yumshoq soʻrash | Мягкая просьба | Yumuşak rica | Could you ...? va If we ..., can you ...? muzokarada juda foydali. | Could you ...? и If we ..., can you ...? очень помогают в переговорах. | Could you ...? ve If we ..., can you ...? pazarlıkta çok işe yarar. | b1_send_sample,b1_if_order_more
+@g e30 | Who, which, where | Who, which, where | Who, which, where
+Aniqlovchi gaplar | Определительные придаточные | Sıfat cümlecikleri | who — odam, which yoki that — narsa, where — joy haqida. | who — о людях, which или that — о вещах, where — о месте. | who insan, which ya da that nesne, where yer için. | b1_man_who,b1_place_where

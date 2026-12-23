@@ -1,0 +1,182 @@
+@unit Tajriba va xotira | Deneyim ve anılar | Experiences and memories | Tugallangan va davomiy feʼllar bilan hikoya | Tamamlanmış ve süren fiillerle anlatım | Telling a story with both aspects | book-open | B1
+Вы когда-нибудь были в Москве? | Hech Moskvada boʻlganmisiz? | Hiç Moskova'da bulundunuz mu? | Have you ever been to Moscow?
+Я был там два раза. | U yerda ikki marta boʻlganman. (erkak) | Orada iki kere bulundum. (erkek) | I have been there twice. (man)
+Я никогда не видел моря. | Hech qachon dengiz koʻrmaganman. (erkak) | Hiç deniz görmedim. (erkek) | I have never seen the sea. (man)
+В детстве я жил в деревне. | Bolaligimda qishloqda yashaganman. (erkak) | Çocukken köyde yaşardım. (erkek) | I lived in a village as a child. (man)
+Каждое лето мы ездили к бабушке. | Har yoz buvimnikiga borardik. | Her yaz nineme giderdik. | Every summer we went to my grandmother's.
+Я никогда не забуду этот день. | Bu kunni hech qachon unutmayman. | Bu günü asla unutmayacağım. | I will never forget this day.
+--
+сначала | avval | önce | first
+потом | keyin | sonra | then
+вдруг | birdan | birden | suddenly
+наконец | nihoyat | sonunda | finally
+пока | hozircha, ...guncha | şimdilik, ...iken | while, for now
+воспоминание | xotira | anı | memory
+--
+Я читал, когда он позвонил. | U qoʻngʻiroq qilganda kitob oʻqiyotgan edim. (erkak) | O aradığında kitap okuyordum. (erkek) | I was reading when he called. (man) | читал — davomiy, позвонил — bir martalik tugallangan ish. | читал süren, позвонил tamamlanmış iştir. | читал is ongoing, позвонил is completed.
+Я прочитал всю книгу. | Kitobni toʻliq oʻqib chiqdim. (erkak) | Kitabın tamamını okudum. (erkek) | I read the whole book. (man)
+Когда я пришёл, все уже ушли. | Men kelganimda hamma ketib boʻlgan edi. (erkak) | Geldiğimde herkes gitmişti. (erkek) | When I came, everyone had left. (man)
+Оказалось, что он прав. | Maʼlum boʻldiki, u haq ekan. | Haklı olduğu ortaya çıktı. | It turned out he was right.
+Мы долго смеялись. | Biz uzoq kuldik. | Uzun süre güldük. | We laughed for a long time.
+Жаль, что тебя не было. | Afsuski, sen yoʻq eding. | Keşke sen de olsaydın. | A pity you weren't there.
+
+@unit Fikr bildirish | Fikir bildirme | Giving opinions | Menimcha, qoʻshilaman, qoʻshilmayman | Bence, katılıyorum, katılmıyorum | I think, I agree, I disagree | message-square | B1
+по-моему | menimcha | bence | in my opinion
+я думаю, что | oʻylaymanki | ... diye düşünüyorum | I think that
+я согласен | qoʻshilaman (erkak) | katılıyorum (erkek) | I agree (man)
+я не согласен | qoʻshilmayman (erkak) | katılmıyorum (erkek) | I disagree (man)
+вы правы | haqsiz | haklısınız | you are right
+я не уверен | ishonchim komil emas (erkak) | emin değilim (erkek) | I am not sure (man)
+--
+По-моему, это хорошая идея. | Menimcha, bu yaxshi fikr. | Bence bu iyi bir fikir. | I think it is a good idea.
+Что вы думаете об этом? | Bu haqda nima deb oʻylaysiz? | Bu konuda ne düşünüyorsunuz? | What do you think about it?
+С одной стороны, это удобно. | Bir tomondan, bu qulay. | Bir yandan bu rahat. | On the one hand, it is convenient.
+С другой стороны, это дорого. | Boshqa tomondan, bu qimmat. | Öte yandan bu pahalı. | On the other hand, it is expensive.
+Это зависит от цены. | Bu narxga bogʻliq. | Bu fiyata bağlı. | It depends on the price.
+Мне всё равно. | Menga farqi yoʻq. | Benim için fark etmez. | I don't mind.
+--
+потому что | chunki | çünkü | because
+поэтому | shuning uchun | bu yüzden | therefore
+но | lekin | ama | but
+хотя | garchi, ...sa ham | rağmen | although
+например | masalan | örneğin | for example
+кроме того | bundan tashqari | ayrıca | besides
+--
+Мы не пришли, потому что шёл дождь. | Yomgʻir yoqqani uchun kelmadik. | Yağmur yağdığı için gelmedik. | We didn't come because it was raining.
+Я опоздал, поэтому прошу прощения. | Kechikdim, shuning uchun uzr soʻrayman. (erkak) | Geç kaldım, bu yüzden özür dilerim. (erkek) | I was late, so I apologise. (man)
+Хотя это трудно, я попробую. | Qiyin boʻlsa ham, urinib koʻraman. | Zor olsa da deneyeceğim. | Although it is hard, I will try.
+Вы меня убедили. | Meni ishontirdingiz. | Beni ikna ettiniz. | You have convinced me.
+Давайте посмотрим иначе. | Keling, boshqacha qaraylik. | Başka türlü bakalım. | Let's look at it differently.
+Я хочу добавить. | Qoʻshimcha qilmoqchiman. | Bir şey eklemek istiyorum. | I want to add something.
+
+@unit Shart va maslahat | Şart ve tavsiye | Conditions and advice | Если va бы bilan gaplar | Если ve бы ile cümleler | Sentences with если and бы | circle-help | B1
+если | agar | eğer | if
+бы | shart-istak yuklamasi (...ardi) | istek ve şart eki (...rdi) | would
+совет | maslahat | tavsiye | advice
+пробовать | sinab koʻrmoq | denemek | to try
+стоит | arziydi; turadi (narx) | değer; tutar | it is worth; it costs
+лучше бы | ...gani yaxshi edi | ...sa iyi olurdu | it would be better
+--
+Если будет время, я приду. | Vaqtim boʻlsa, kelaman. | Vaktim olursa gelirim. | If I have time, I'll come.
+Если пойдёт дождь, останемся дома. | Yomgʻir yogʻsa, uyda qolamiz. | Yağmur yağarsa evde kalırız. | If it rains, we'll stay at home.
+Если нужна помощь, звоните. | Yordam kerak boʻlsa, qoʻngʻiroq qiling. | Yardım lazım olursa arayın. | If you need help, call.
+Если бы у меня были деньги, я бы купил дом. | Pulim boʻlganda, uy sotib olardim. (erkak) | Param olsa bir ev alırdım. (erkek) | If I had money, I would buy a house. (man) | бы + oʻtgan zamon — xayoliy shart. | бы + geçmiş zaman, gerçek olmayan şarttır. | бы + past tense is an unreal condition.
+На вашем месте я бы согласился. | Oʻrningizda boʻlsam, rozi boʻlardim. (erkak) | Yerinizde olsam kabul ederdim. (erkek) | In your place I would agree. (man)
+Я бы хотел чай. | Choy ichmoqchi edim. (erkak) | Çay rica edecektim. (erkek) | I would like tea. (man)
+--
+Посоветуйте, пожалуйста. | Maslahat bering, iltimos. | Tavsiye verin, lütfen. | Please give me some advice.
+Вам стоит отдохнуть. | Dam olganingiz maʼqul. | Dinlenseniz iyi olur. | You should rest.
+Не торопитесь, подумайте. | Shoshilmang, oʻylab koʻring. | Acele etmeyin, düşünün. | Don't hurry, think it over.
+Не волнуйтесь, всё будет хорошо. | Xavotir olmang, hammasi yaxshi boʻladi. | Merak etmeyin, her şey iyi olacak. | Don't worry, everything will be fine.
+Лучше спросить у врача. | Shifokordan soʻragan yaxshi. | Doktora sormak daha iyi. | It is better to ask a doctor.
+Берегите себя. | Oʻzingizni ehtiyot qiling. | Kendinize dikkat edin. | Take care of yourself.
+
+@unit His-tuygʻular | Duygular | Feelings | Kayfiyat, uzr va qoʻllab-quvvatlash | Ruh hâli, özür ve destek | Mood, apologies and support | heart | B1
+счастливый | baxtli | mutlu | happy
+грустный | xafa, gʻamgin | üzgün | sad
+сердитый | jahli chiqqan | kızgın | angry
+спокойный | xotirjam | sakin | calm
+усталый | charchagan | yorgun | tired
+настроение | kayfiyat | ruh hâli | mood
+--
+Почему вы грустите? | Nega xafasiz? | Neden üzgünsünüz? | Why are you sad?
+Я очень рад. | Juda xursandman. (erkak) | Çok sevindim. (erkek) | I am very glad. (man)
+Я волнуюсь перед экзаменом. | Imtihon oldidan hayajonlanyapman. | Sınavdan önce heyecanlıyım. | I am nervous before the exam.
+Я по вам соскучился. | Sizni sogʻindim. (erkak) | Sizi özledim. (erkek) | I have missed you. (man)
+Я вами горжусь. | Siz bilan faxrlanaman. | Sizinle gurur duyuyorum. | I am proud of you.
+Мне скучно. | Zerikyapman. | Canım sıkılıyor. | I am bored. | Holat «menga» bilan aytiladi: мне скучно, мне холодно. | Durumlar «bana» ile söylenir: мне скучно, мне холодно. | States use «to me»: мне скучно, мне холодно.
+--
+Простите, я не хотел вас обидеть. | Kechiring, sizni ranjitmoqchi emas edim. (erkak) | Affedin, sizi kırmak istemedim. (erkek) | Sorry, I didn't mean to hurt you. (man)
+Это моя вина. | Bu mening aybim. | Bu benim hatam. | It is my fault.
+Не обижайтесь. | Xafa boʻlmang. | Alınmayın. | Don't be offended.
+Я всегда рядом. | Men doim yoningizdaman. | Her zaman yanınızdayım. | I am always here for you.
+Не расстраивайтесь. | Koʻnglingizni choʻktirmang. | Üzülmeyin. | Don't be upset.
+Примите мои соболезнования. | Taʼziyamni qabul qiling. | Başınız sağ olsun. | Please accept my condolences.
+
+@unit Yangiliklar | Haberler | News and media | Oʻzganing gapini yetkazish | Başkasının sözünü aktarma | Reporting what others said | newspaper | B1
+новость | yangilik | haber | news item
+газета | gazeta | gazete | newspaper
+источник | manba | kaynak | source
+правда | haqiqat, rost | gerçek, doğru | truth
+ложь | yolgʻon | yalan | lie
+событие | voqea | olay | event
+--
+Вы слышали новость? | Xabarni eshitdingizmi? | Haberi duydunuz mu? | Have you heard the news?
+Он сказал, что придёт завтра. | U ertaga kelishini aytdi. | Yarın geleceğini söyledi. | He said he would come tomorrow.
+Она попросила меня подождать. | U menga kutishimni aytdi. (ayol) | O bana beklememi söyledi. (kadın) | She asked me to wait.
+Я не знаю, где он живёт. | Uning qayerda yashashini bilmayman. | Nerede yaşadığını bilmiyorum. | I don't know where he lives.
+Говорят, цены вырастут. | Narxlar oshar emish. | Fiyatlar artacakmış. | They say prices will rise.
+Он спросил, приду ли я. | U kelish-kelmasligimni soʻradi. | Gelip gelmeyeceğimi sordu. | He asked whether I would come. | ли — «-mi» maʼnosida, bilvosita savolda. | ли dolaylı soruda «...ip ...mediği» demektir. | ли means «whether» in indirect questions.
+--
+социальные сети | ijtimoiy tarmoqlar | sosyal medya | social media
+подписаться | obuna boʻlmoq | abone olmak, takip etmek | to subscribe
+комментарий | izoh | yorum | comment
+проверить | tekshirmoq | kontrol etmek | to check
+Не верьте всему, что пишут. | Yozilgan hamma narsaga ishonmang. | Yazılan her şeye inanmayın. | Don't believe everything they write.
+Вы проверили источник? | Manbasini tekshirdingizmi? | Kaynağını kontrol ettiniz mi? | Did you check the source?
+
+@unit Ish suhbati | İş görüşmesi | Job interview | Tajriba, maqsad va shartnoma | Deneyim, hedef ve sözleşme | Experience, goals and contracts | briefcase | B1
+собеседование | ish suhbati | iş görüşmesi | job interview
+резюме | rezyume | özgeçmiş | CV
+опыт | tajriba | deneyim | experience
+цель | maqsad | hedef | goal
+обязанности | vazifalar | görevler | duties
+договор | shartnoma | sözleşme | contract
+--
+Расскажите немного о себе. | Oʻzingiz haqingizda biroz gapirib bering. | Biraz kendinizden bahsedin. | Tell me a little about yourself.
+Я занимаюсь торговлей пять лет. | Besh yildan beri savdo qilaman. | Beş yıldır ticaret yapıyorum. | I have been in trade for five years.
+Раньше я работал продавцом. | Ilgari sotuvchi boʻlib ishlaganman. (erkak) | Daha önce satıcı olarak çalıştım. (erkek) | I used to work as a shop assistant. (man)
+Почему вы хотите работать у нас? | Nega bizda ishlamoqchisiz? | Neden bizimle çalışmak istiyorsunuz? | Why do you want to work with us?
+Я быстро учусь. | Men tez oʻrganaman. | Çabuk öğrenirim. | I learn fast.
+Когда вы можете начать? | Qachon boshlay olasiz? | Ne zaman başlayabilirsiniz? | When can you start?
+--
+график работы | ish jadvali | çalışma programı | work schedule
+полный день | toʻliq ish kuni | tam gün | full-time
+Какая будет зарплата? | Maosh qancha boʻladi? | Maaş ne kadar olacak? | What will the salary be?
+Мы вам позвоним. | Sizga qoʻngʻiroq qilamiz. | Sizi ararız. | We will call you.
+Вы нам подходите. | Siz bizga mos kelasiz. | Bize uygunsunuz. | You are right for us.
+Спасибо за ваше время. | Vaqt ajratganingiz uchun rahmat. | Vakit ayırdığınız için teşekkürler. | Thank you for your time.
+
+@unit Texnika va muammolar | Teknoloji ve sorunlar | Technology and problems | Telefon, internet va taʼmirlash | Telefon, internet ve tamir | Phone, internet and repairs | smartphone | B1
+экран | ekran | ekran | screen
+приложение | ilova | uygulama | app
+пароль | parol | şifre | password
+связь | aloqa | bağlantı | connection
+скачать | yuklab olmoq | indirmek | to download
+удалить | oʻchirib tashlamoq | silmek | to delete
+--
+У меня разбился экран. | Ekranim sindi. | Ekranım kırıldı. | My screen broke.
+Телефон не включается. | Telefon yonmayapti. | Telefon açılmıyor. | The phone won't turn on.
+Интернет очень медленный. | Internet juda sekin. | İnternet çok yavaş. | The internet is very slow.
+Я забыл пароль. | Parolni unutdim. (erkak) | Şifreyi unuttum. (erkek) | I forgot the password. (man)
+Попробуйте перезагрузить. | Oʻchirib yoqib koʻring. | Yeniden başlatmayı deneyin. | Try restarting it.
+Сколько стоит ремонт? | Taʼmiri qancha turadi? | Tamiri ne kadar tutar? | How much is the repair?
+--
+гарантия | kafolat | garanti | warranty
+аккумулятор | batareya | batarya | battery
+обновить | yangilamoq | güncellemek | to update
+сохранить | saqlamoq | kaydetmek | to save
+К завтрашнему дню будет готово. | Ertagacha tayyor boʻladi. | Yarına hazır olur. | It will be ready by tomorrow.
+Эту деталь надо заменить. | Bu qismni almashtirish kerak. | Bu parça değiştirilmeli. | This part must be replaced.
+
+@unit Madaniyat va odatlar | Kültür ve gelenekler | Culture and customs | Mehmondoʻstlik, bayram va maqollar | Misafirlik, bayram ve atasözleri | Hospitality, holidays and proverbs | users | B1
+традиция | anʼana | gelenek | tradition
+праздник | bayram | bayram | holiday
+сосед | qoʻshni | komşu | neighbour
+уважение | hurmat | saygı | respect
+угощать | mehmon qilmoq, tortmoq | ikram etmek | to treat (to food)
+обычай | odat, urf | âdet | custom
+--
+С праздником! | Bayram bilan! | İyi bayramlar! | Happy holiday!
+С Новым годом! | Yangi yil bilan! | Mutlu yıllar! | Happy New Year!
+Угощайтесь! | Olib oʻtiring! (taomga) | Buyurun, alın! (yemek) | Help yourself!
+Чувствуйте себя как дома. | Oʻzingizni uydagidek his qiling. | Kendinizi evinizde hissedin. | Make yourself at home.
+Входя в дом, снимают обувь. | Uyga kirishda oyoq kiyim yechiladi. | Eve girerken ayakkabı çıkarılır. | People take off their shoes when entering a home.
+Приходите ещё! | Yana keling! | Yine bekleriz! | Come again!
+--
+Друг познаётся в беде. | Doʻst ogʻir kunda bilinadi. | Dost kara günde belli olur. | A friend in need is a friend indeed.
+Тише едешь — дальше будешь. | Sekin yurgan uzoqqa boradi. | Yavaş giden uzağa varır. | Slow and steady wins the race. | Maqol: shoshmaslik haqida. | Acele etmemek üzerine bir atasözü. | A proverb about not rushing.
+Век живи — век учись. | Umr boʻyi yasha, umr boʻyi oʻrgan. | Yaşadıkça öğren. | Live and learn.
+Один в поле не воин. | Yolgʻiz otning changi chiqmas. | Bir elin nesi var, iki elin sesi var. | There is safety in numbers.
+Без труда не вытащишь и рыбку из пруда. | Mehnatsiz rohat yoʻq. | Emeksiz yemek olmaz. | No pain, no gain.
+Семь раз отмерь, один раз отрежь. | Yetti oʻlchab, bir kes. | Yedi kere ölç, bir kere kes. | Measure twice, cut once.

@@ -29,3 +29,46 @@ Narx soʻrash | Спросить цену | Asking the price | Bu ne kadar? — 
 @g 10 | Yoʻnalish: -a / -e | Направление: -a / -e | Direction: -a / -e
 Qayerga | Куда | Where to | Oʻzbekcha «-ga»: okula — maktabga, sağa — oʻngga. Unlidan keyin y yoki n: havaalanına. | «Куда»: okula — в школу, sağa — направо. | «To»: okula, to school; sağa, to the right. | Okula gidiyorum.;Sağa dönün.
 -iyor — hozirgi zamon | -iyor — настоящее время | -iyor: present | Hozir boʻlayotgan ish: gidiyorum — ketyapman, gidiyorsunuz — ketyapsiz. | Действие сейчас: gidiyorum — иду, gidiyorsunuz — идёте. | Happening now: gidiyorum, I am going. | gidiyorum;Nereye gidiyorsunuz?
+@g 11 | Odat zamoni: -ar / -ır | Время привычки: -ar / -ır | The habit tense: -ar / -ır
+-ar va -ıyor | -ar и -ıyor | -ar and -ıyor | Giderim — odatda boraman, gidiyorum — hozir ketyapman. | Giderim — езжу обычно, gidiyorum — иду сейчас. | Giderim: I usually go. Gidiyorum: I am going now. | İşe otobüsle giderim.;Geç yatarım.
+Inkor: -mam / -mem | Отрицание: -mam / -mem | Negative: -mam / -mem | İçerim — ichaman, içmem — ichmayman. | İçerim — пью, içmem — не пью. | İçerim: I drink. İçmem: I don't drink. | Kahve içmem.;Hiç geç kalmam.
+@g 12 | Hozirgi zamon: -yor | Настоящее время: -yor | The present: -yor
+Shaxslar | Лица | Persons | geliyorum, geliyorsun, geliyor, geliyoruz, geliyorsunuz, geliyorlar. | geliyorum, geliyorsun, geliyor, geliyoruz, geliyorsunuz, geliyorlar. | geliyorum, geliyorsun, geliyor, geliyoruz, geliyorsunuz, geliyorlar. | Çalışıyorum.;Seni bekliyoruz.
+Inkor: -mıyor | Отрицание: -mıyor | Negative: -mıyor | Anlıyorum — tushunyapman, anlamıyorum — tushunmayapman. | Anlıyorum — понимаю, anlamıyorum — не понимаю. | Anlıyorum: I understand. Anlamıyorum: I don't. | Seni anlamıyorum.;Sesin gelmiyor.
+@g 13 | Oʻtgan zamon: -dı | Прошедшее время: -dı | The past: -dı
+-dı va -tı | -dı и -tı | -dı and -tı | Jarangsiz undoshdan keyin -tı: gittim, yaptım. Qolganlarida -dı: geldim. | После глухого согласного -tı: gittim, yaptım. Иначе -dı: geldim. | After a voiceless consonant -tı: gittim, yaptım. Otherwise -dı: geldim. | geldim;gittim;yaptım
+Savol | Вопрос | Question | mı oxirida alohida yoziladi: Beğendin mi? | mı ставится в конце отдельно: Beğendin mi? | mı comes last, written separately: Beğendin mi? | Beğendin mi?;Neden gelmedin?
+@g 14 | Kelasi zamon: -acak | Будущее время: -acak | The future: -acak
+-acak / -ecek | -acak / -ecek | -acak / -ecek | gideceğim, gideceksin, gidecek, gideceğiz, gideceksiniz, gidecekler. | gideceğim, gideceksin, gidecek, gideceğiz, gideceksiniz, gidecekler. | gideceğim, gideceksin, gidecek, gideceğiz, gideceksiniz, gidecekler. | gideceğim;Yarın çalışacağım.
+Taklif: -alım | Предложение: -alım | Suggesting: -alım | Gidelim — ketaylik, buluşalım — uchrashaylik. | Gidelim — пойдём, buluşalım — встретимся. | Gidelim: let's go. Buluşalım: let's meet. | Hadi gidelim!;Saat altıda buluşalım.
+@g 15 | Qiyoslash | Сравнение | Comparison
+Daha va en | Daha и en | Daha and en | Sifat oʻzgarmaydi: büyük, daha büyük, en büyük. | Прилагательное не меняется: büyük, daha büyük, en büyük. | The adjective does not change: büyük, daha büyük, en büyük. | daha büyük;en güzel;Tren otobüsten daha hızlı.
+@g 16 | Kerak: -malı, lazım | Нужно: -malı, lazım | Must: -malı, lazım
+Ikki usul | Два способа | Two ways | Gitmelisin yoki gitmen lazım — ikkalasi ham «borishing kerak». | Gitmelisin или gitmen lazım — «тебе надо идти». | Gitmelisin or gitmen lazım: you must go. | Doktora gitmelisin.;Dinlenmeniz lazım.
+@g 17 | Muloyim buyurtma va -mış | Вежливый заказ и -mış | Polite orders and -mış
+-ayım | -ayım | -ayım | Alayım — olay: buyurtma berishda eng tabiiy shakl. | Alayım — «возьму-ка»: самая естественная форма заказа. | Alayım is the natural way to order. | Ben mercimek çorbası alayım.
+-mış | -mış | -mış | Soğumuş — sovib qolibdi: endi bilib qoldim. | Soğumuş — оказывается, остыл. | Soğumuş: it has got cold, I see. | Çorba soğumuş.
+@g 18 | Qila olish: -abil | Умение: -abil | Ability: -abil
+-abilir / -amaz | -abilir / -amaz | -abilir / -amaz | Yapabilirim — qila olaman, yapamam — qila olmayman. | Yapabilirim — могу, yapamam — не могу. | Yapabilirim: I can. Yapamam: I can't. | yapabilirim;yapamam;Araba kullanabilir misin?
+@g 19 | Muloyim soʻrash | Вежливая просьба | Polite requests
+-r mısınız? | -r mısınız? | -r mısınız? | Yardım eder misiniz? — yordam bera olasizmi? | Yardım eder misiniz? — не поможете? | Yardım eder misiniz? Could you help? | Bana yardım eder misiniz?;Yavaş konuşur musunuz?
+@g 20 | Savdo tili | Язык торговли | Trade language
+Eng kerakli savollar | Самые нужные вопросы | Key questions | Narx, eng kam miqdor, muddat va yetkazib berishni albatta soʻrang. | Обязательно спросите цену, минимум, срок и доставку. | Always ask about price, minimum quantity, time and delivery. | Toptan fiyatı ne kadar?;En az kaç adet?;Ne zaman hazır olur?
+@g 21 | Hikoya qilish | Рассказ | Telling a story
+-ken, -ince | -ken, -ince | -ken, -ince | Yürürken — yurayotganda, gelince — kelganda. | Yürürken — когда шёл, gelince — когда пришёл. | Yürürken: while walking. Gelince: when I arrived. | Ben gelince onlar gitmişti.;Yolda yürürken onu gördüm.
+-mıştı | -mıştı | -mıştı | Undan ham oldin boʻlgan ish: gitmişti — ketib boʻlgan edi. | Действие до другого в прошлом: gitmişti. | An action before another past one: gitmişti. | Ben gelince onlar gitmişti.
+@g 22 | Fikr va sabab | Мнение и причина | Opinion and reason
+bence, bana göre | bence, bana göre | bence, bana göre | Ikkalasi ham «menimcha». Bence kundalik nutqda koʻproq. | Оба значат «по-моему». Bence чаще в разговоре. | Both mean «in my opinion». Bence is more common. | Bence bu iyi bir fikir.;Bana göre çok pahalı.
+-dığı için | -dığı için | -dığı için | Yağdığı için — yoqqani uchun. | Yağdığı için — потому что шёл. | Yağdığı için: because it rained. | Yağmur yağdığı için gelemedik.
+@g 23 | Shart: -sa / -se | Условие: -sa / -se | Conditions: -sa / -se
+Real va xayoliy | Реальное и воображаемое | Real and unreal | Gelirsem — kelsam (boʻlishi mumkin), gelsem — kelganimda edi (xayol). | Gelirsem — если приду (возможно), gelsem — если бы. | Gelirsem: if I come (possible). Gelsem: if I came (imagined). | Vaktim olursa gelirim.;Param olsa bir ev alırdım.
+@g 24 | His-tuygʻu bildirish | Выражение чувств | Expressing feelings
+Uzr soʻrash darajalari | Степени извинения | Levels of apology | Pardon — yengil, kusura bakma — doʻstona, özür dilerim — jiddiy. | Pardon — лёгкое, kusura bakma — дружеское, özür dilerim — серьёзное. | Pardon is light, kusura bakma friendly, özür dilerim serious. | Kusura bakma, bilmiyordum.
+@g 25 | Oʻzganing gapi | Чужие слова | Reported speech
+-dığını / -acağını | -dığını / -acağını | -dığını / -acağını | Geldiğini söyledi — kelganini aytdi, geleceğini söyledi — kelishini aytdi. | Geldiğini söyledi — сказал, что пришёл, geleceğini söyledi — что придёт. | Geldiğini söyledi: said he came. Geleceğini söyledi: said he would come. | Yarın geleceğini söyledi.;Nerede oturduğunu bilmiyorum.
+@g 26 | Muddat: -dır | Длительность: -dır | Duration: -dır
+...dan beri | ...лет, дней | For ... | Beş yıldır çalışıyorum — besh yildan beri ishlayman (hali ham). | Beş yıldır çalışıyorum — работаю пять лет (и сейчас). | Beş yıldır çalışıyorum: I have worked for five years (and still do). | Beş yıldır ticaret yapıyorum.
+@g 27 | Majhul nisbat | Страдательный залог | The passive
+-ıl / -ın | -ıl / -ın | -ıl / -ın | Yapmak — qilmoq, yapılmak — qilinmoq. Qoida va eʼlonlarda koʻp uchraydi. | Yapmak — делать, yapılmak — делаться. Часто в правилах и объявлениях. | Yapmak: to do. Yapılmak: to be done. Common in rules and notices. | Bu parça değiştirilmeli.
+@g 28 | Turkiyada odob | Этикет в Турции | Manners in Türkiye
+Vaziyatga mos ibora | Фраза под ситуацию | A phrase for every occasion | Ishlayotganga «Kolay gelsin», pazandaga «Elinize sağlık», mehmonga «Ayağınıza sağlık». | Работающему — «Kolay gelsin», повару — «Elinize sağlık», гостю — «Ayağınıza sağlık». | To someone working «Kolay gelsin», to the cook «Elinize sağlık», to a guest «Ayağınıza sağlık». | Ayağınıza sağlık!;Kolay gelsin!;Elinize sağlık!

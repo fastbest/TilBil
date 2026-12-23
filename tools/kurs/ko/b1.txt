@@ -1,0 +1,179 @@
+@unit Tajriba va xotira | Опыт и воспоминания | Deneyim ve anılar | «...ganmisiz?» va hikoya qilish | «Вы когда-нибудь ...?» и рассказ | «Hiç ...diniz mi?» ve anlatma | book-open | B1
+한국에 가 본 적이 있어요? | hanguge ga bon jeogi isseoyo | Koreyaga borganmisiz? | Вы бывали в Корее? | Kore'ye hiç gittiniz mi? | -아/어 본 적이 있다 — «...ib koʻrgan». | -아/어 본 적이 있다 — «доводилось». | -아/어 본 적이 있다 «...mişliği var».
+한 번 가 봤어요. | han beon ga bwasseoyo | Bir marta borganman. | Я был один раз. | Bir kere gittim.
+한 번도 안 가 봤어요. | han beondo an ga bwasseoyo | Biror marta ham bormaganman. | Я ни разу не был. | Bir kere bile gitmedim.
+어렸을 때 시골에 살았어요. | eoryeosseul ttae sigore sarasseoyo | Bolaligimda qishloqda yashaganman. | В детстве я жил в деревне. | Küçükken köyde yaşadım.
+그날을 잊을 수 없어요. | geunareul ijeul su eopseoyo | Oʻsha kunni unutolmayman. | Я не могу забыть тот день. | O günü unutamam.
+기억나요? | gieongnayo | Esingizdami? | Помните? | Hatırlıyor musunuz?
+--
+먼저 | meonjeo | avval | сначала | önce
+그다음에 | geudaeume | undan keyin | после этого | ondan sonra
+갑자기 | gapjagi | birdan | вдруг | birden
+드디어 | deudieo | nihoyat | наконец | nihayet
+그때 | geuttae | oʻsha payt | тогда | o zaman
+추억 | chueok | xotira | воспоминание | anı
+--
+집에 갔는데 아무도 없었어요. | jibe ganneunde amudo eopseosseoyo | Uyga borsam, hech kim yoʻq ekan. | Я пришёл домой, а там никого не было. | Eve gittim ama kimse yoktu. | -는데 — voqeaga kirish: «...sam». | -는데 — вводит обстановку рассказа. | -는데 anlatımda zemin hazırlar.
+밥을 먹고 나갔어요. | babeul meokgo nagasseoyo | Ovqatlanib, chiqib ketdim. | Я поел и вышел. | Yemek yiyip çıktım.
+길을 걷다가 친구를 만났어요. | gireul geotdaga chingureul mannasseoyo | Yoʻlda ketayotib doʻstimni uchratdim. | Я шёл по улице и встретил друга. | Yolda yürürken arkadaşımla karşılaştım.
+깜짝 놀랐어요. | kkamjjak nollasseoyo | Juda hayron qoldim. | Я очень удивился. | Çok şaşırdım.
+정말 많이 웃었어요. | jeongmal mani useosseoyo | Rosa kuldik. | Мы очень много смеялись. | Gerçekten çok güldük.
+좋은 경험이었어요. | joeun gyeongheomieosseoyo | Yaxshi tajriba boʻldi. | Это был хороший опыт. | İyi bir deneyimdi.
+
+@unit Fikr bildirish | Выражение мнения | Fikir bildirme | Menimcha, qoʻshilaman, chunki | По-моему, согласен, потому что | Bence, katılıyorum, çünkü | message-square | B1
+제 생각에는 | je saenggageneun | menimcha | по-моему | bence
+생각하다 | saenggakada | oʻylamoq | думать | düşünmek
+맞아요. | majayo | Toʻgʻri. | Верно. | Doğru.
+동의해요. | donguihaeyo | Qoʻshilaman. | Согласен. | Katılıyorum.
+잘 모르겠어요. | jal moreugesseoyo | Yaxshi bilmadim. | Не уверен. | Pek bilemiyorum.
+그럴 수도 있어요. | geureol sudo isseoyo | Shunday boʻlishi ham mumkin. | Может быть и так. | Öyle de olabilir.
+--
+어떻게 생각하세요? | eotteoke saenggakaseyo | Nima deb oʻylaysiz? | Что вы думаете? | Ne düşünüyorsunuz?
+좋은 생각인 것 같아요. | joeun saenggagin geot gatayo | Yaxshi fikrga oʻxshaydi. | Кажется, это хорошая идея. | Bence iyi bir fikir. | -(으)ㄴ 것 같아요 — fikrni yumshoq aytish. | -(으)ㄴ 것 같아요 — «кажется». | -(으)ㄴ 것 같아요 «galiba, bence».
+저는 다르게 생각해요. | jeoneun dareuge saenggakaeyo | Men boshqacha oʻylayman. | Я думаю иначе. | Ben farklı düşünüyorum.
+너무 비싼 것 같아요. | neomu bissan geot gatayo | Juda qimmatga oʻxshaydi. | Кажется, слишком дорого. | Galiba çok pahalı.
+비가 올 것 같아요. | biga ol geot gatayo | Yomgʻir yogʻadiganga oʻxshaydi. | Кажется, будет дождь. | Yağmur yağacak gibi.
+그건 좀 어려워요. | geugeon jom eoryeowoyo | Bu biroz qiyin. | Это немного сложно. | Bu biraz zor.
+--
+왜냐하면 | waenyahamyeon | chunki | потому что | çünkü
+그래서 | geuraeseo | shuning uchun | поэтому | bu yüzden
+하지만 | hajiman | lekin | но | ama
+그리고 | geurigo | va, hamda | и, а также | ve, ayrıca
+예를 들면 | yereul deulmyeon | masalan | например | örneğin
+그래도 | geuraedo | shunga qaramay | всё-таки | yine de
+--
+비가 와서 못 갔어요. | biga waseo mot gasseoyo | Yomgʻir yoqqani uchun bora olmadim. | Я не смог пойти из-за дождя. | Yağmur yağdığı için gidemedim. | -아/어서 — sabab: «...gani uchun». | -아/어서 — причина. | -아/어서 sebep bildirir.
+비싸지만 좋아요. | bissajiman joayo | Qimmat, lekin yaxshi. | Дорого, но хорошо. | Pahalı ama iyi.
+바쁘니까 나중에 해요. | bappeunikka najunge haeyo | Bandmiz, keyin qilaylik. | Мы заняты, давайте позже. | Meşgulüz, sonra yapalım.
+늦어서 죄송합니다. | neujeoseo joesonghamnida | Kechikkanim uchun uzr. | Простите за опоздание. | Geç kaldığım için özür dilerim.
+어려워도 해 볼게요. | eoryeowodo hae bolgeyo | Qiyin boʻlsa ham urinib koʻraman. | Хоть и трудно, я попробую. | Zor olsa da deneyeceğim.
+
+@unit Shart va maslahat | Условие и совет | Şart ve tavsiye | «-(으)면» va maslahat berish | «-(으)면» и советы | «-(으)면» ve tavsiye verme | circle-help | B1
+시간이 있으면 오세요. | sigani isseumyeon oseyo | Vaqtingiz boʻlsa, keling. | Если будет время, приходите. | Vaktiniz olursa gelin. | -(으)면 — «-sa». | -(으)면 — «если». | -(으)면 «-se».
+비가 오면 집에 있을 거예요. | biga omyeon jibe isseul geoyeyo | Yomgʻir yogʻsa, uyda boʻlaman. | Если пойдёт дождь, буду дома. | Yağmur yağarsa evde olacağım.
+도움이 필요하면 전화하세요. | doumi piryohamyeon jeonhwahaseyo | Yordam kerak boʻlsa, qoʻngʻiroq qiling. | Если нужна помощь, звоните. | Yardım lazım olursa arayın.
+돈이 많으면 집을 사고 싶어요. | doni maneumyeon jibeul sago sipeoyo | Pulim koʻp boʻlsa, uy olgim keladi. | Будь у меня много денег, я купил бы дом. | Çok param olsa ev almak isterim.
+버튼을 누르면 열려요. | beoteuneul nureumyeon yeollyeoyo | Tugmani bossangiz, ochiladi. | Если нажать кнопку, откроется. | Düğmeye basınca açılır.
+--
+조심하세요. | josimhaseyo | Ehtiyot boʻling. | Осторожно. | Dikkatli olun.
+걱정하지 마세요. | geokjeonghaji maseyo | Xavotir olmang. | Не волнуйтесь. | Merak etmeyin. | -지 마세요 — «...mang». | -지 마세요 — «не делайте». | -지 마세요 «...meyin».
+서두르지 마세요. | seodureuji maseyo | Shoshilmang. | Не торопитесь. | Acele etmeyin.
+포기하지 마세요. | pogihaji maseyo | Taslim boʻlmang. | Не сдавайтесь. | Vazgeçmeyin.
+한번 해 보세요. | hanbeon hae boseyo | Bir sinab koʻring. | Попробуйте. | Bir deneyin.
+힘내세요! | himnaeseyo | Boʻsh kelmang! | Держитесь! | Gayret, kolay gelsin!
+--
+쉬는 게 좋겠어요. | swineun ge jokesseoyo | Dam olgan yaxshi. | Лучше отдохнуть. | Dinlenmek iyi olur.
+의사에게 물어보세요. | uisaege mureoboseyo | Shifokordan soʻrang. | Спросите у врача. | Doktora sorun.
+잘 될 거예요. | jal doel geoyeyo | Hammasi yaxshi boʻladi. | Всё будет хорошо. | Her şey iyi olacak.
+천천히 생각해 보세요. | cheoncheonhi saenggakae boseyo | Shoshilmay oʻylab koʻring. | Подумайте не спеша. | Acele etmeden düşünün.
+연습하면 쉬워져요. | yeonseupamyeon swiwojyeoyo | Mashq qilsangiz, osonlashadi. | Если практиковаться, станет легче. | Alıştırma yapınca kolaylaşır.
+
+@unit His-tuygʻular | Чувства | Duygular | Kayfiyat, uzr va qoʻllab-quvvatlash | Настроение, извинение и поддержка | Ruh hâli, özür ve destek | heart | B1
+행복해요 | haengbokaeyo | baxtliman | я счастлив | mutluyum
+슬퍼요 | seulpeoyo | xafaman | мне грустно | üzgünüm
+화났어요 | hwanasseoyo | jahlim chiqdi | я злюсь | kızdım
+무서워요 | museowoyo | qoʻrqyapman | мне страшно | korkuyorum
+심심해요 | simsimhaeyo | zerikdim | мне скучно | sıkıldım
+기뻐요 | gippeoyo | xursandman | я рад | sevindim
+--
+왜 슬퍼요? | wae seulpeoyo | Nega xafasiz? | Почему вы грустите? | Neden üzgünsünüz?
+기분이 좋아요. | gibuni joayo | Kayfiyatim yaxshi. | У меня хорошее настроение. | Keyfim yerinde.
+시험 때문에 긴장돼요. | siheom ttaemune ginjangdwaeyo | Imtihon tufayli hayajondaman. | Я волнуюсь из-за экзамена. | Sınav yüzünden gerginim. | 때문에 — «tufayli». | 때문에 — «из-за». | 때문에 «yüzünden».
+보고 싶었어요. | bogo sipeosseoyo | Sogʻindim. | Я скучал. | Özledim.
+정말 자랑스러워요. | jeongmal jarangseureowoyo | Juda faxrlanaman. | Я очень горжусь. | Gerçekten gurur duyuyorum.
+마음에 들어요. | maeume deureoyo | Koʻnglimga yoqdi. | Мне по душе. | Hoşuma gitti.
+--
+제 잘못이에요. | je jalmosieyo | Bu mening aybim. | Это моя вина. | Benim hatam.
+용서해 주세요. | yongseohae juseyo | Kechiring meni. | Простите меня. | Beni affedin.
+이해해요. | ihaehaeyo | Tushunaman. | Я понимаю. | Anlıyorum.
+울지 마세요. | ulji maseyo | Yigʻlamang. | Не плачьте. | Ağlamayın.
+제가 도와줄게요. | jega dowajulgeyo | Men yordam beraman. | Я помогу. | Ben yardım ederim.
+고마워서 어떡해요. | gomawoseo eotteokaeyo | Qanday rahmat aytsam ekan. | Не знаю, как вас благодарить. | Nasıl teşekkür etsem bilmem.
+
+@unit Yangiliklar | Новости | Haberler | Oʻzganing gapini yetkazish | Передача чужих слов | Başkasının sözünü aktarma | newspaper | B1
+뉴스 | nyuseu | yangiliklar | новости | haberler
+신문 | sinmun | gazeta | газета | gazete
+사실 | sasil | fakt, haqiqat | факт, правда | gerçek
+거짓말 | geojinmal | yolgʻon | ложь | yalan
+인터넷 | inteonet | internet | интернет | internet
+사건 | sageon | voqea | происшествие | olay
+--
+그 소식 들었어요? | geu sosik deureosseoyo | Bu xabarni eshitdingizmi? | Вы слышали эту новость? | Bu haberi duydunuz mu?
+내일 온다고 했어요. | naeil ondago haesseoyo | Ertaga kelaman, dedi. | Он сказал, что придёт завтра. | Yarın geleceğini söyledi. | -다고 했어요 — «...deb aytdi». | -다고 했어요 — «сказал, что». | -다고 했어요 «...diğini söyledi».
+기다리라고 했어요. | gidarirago haesseoyo | Kutib tur, dedi. | Он сказал ждать. | Beklememi söyledi.
+어디 사는지 몰라요. | eodi saneunji mollayo | Qayerda yashashini bilmayman. | Я не знаю, где он живёт. | Nerede yaşadığını bilmiyorum.
+가격이 오른대요. | gagyeogi oreundaeyo | Narx oshar emish. | Говорят, цены вырастут. | Fiyatlar artacakmış.
+믿을 수 없어요. | mideul su eopseoyo | Ishonolmayman. | Не могу поверить. | İnanamıyorum.
+--
+댓글 | daetgeul | izoh | комментарий | yorum
+영상 | yeongsang | video | видео | video
+올리다 | ollida | joylamoq (internetga) | выкладывать | yüklemek, paylaşmak
+검색하다 | geomsaekada | qidirmoq (internetda) | искать (в сети) | aramak (internette)
+확인하다 | hwaginhada | tekshirmoq | проверять | kontrol etmek
+다 믿지 마세요. | da mitji maseyo | Hammasiga ishonmang. | Не верьте всему. | Hepsine inanmayın.
+
+@unit Ish suhbati | Собеседование | İş görüşmesi | Tajriba, maqsad va shartnoma | Опыт, цели и договор | Deneyim, hedef ve sözleşme | briefcase | B1
+면접 | myeonjeop | ish suhbati | собеседование | iş görüşmesi
+이력서 | iryeokseo | rezyume | резюме | özgeçmiş
+경험 | gyeongheom | tajriba | опыт | deneyim
+목표 | mokpyo | maqsad | цель | hedef
+계약서 | gyeyakseo | shartnoma | договор | sözleşme
+서명 | seomyeong | imzo | подпись | imza
+--
+자기소개를 해 주세요. | jagisogaereul hae juseyo | Oʻzingizni tanishtiring. | Расскажите о себе. | Kendinizi tanıtın.
+장사를 오 년 했어요. | jangsareul o nyeon haesseoyo | Besh yil savdo qildim. | Я пять лет занимался торговлей. | Beş yıl ticaret yaptım.
+일한 경험이 있어요. | ilhan gyeongheomi isseoyo | Ishlagan tajribam bor. | У меня есть опыт работы. | İş deneyimim var.
+왜 여기서 일하고 싶어요? | wae yeogiseo ilhago sipeoyo | Nega bu yerda ishlamoqchisiz? | Почему вы хотите работать здесь? | Neden burada çalışmak istiyorsunuz?
+빨리 배워요. | ppalli baewoyo | Tez oʻrganaman. | Я быстро учусь. | Çabuk öğrenirim.
+열심히 하겠습니다. | yeolsimhi hagetseumnida | Astoydil ishlayman. | Я буду стараться. | Çok çalışacağım. | -겠습니다 — rasmiy vaʼda. | -겠습니다 — официальное обещание. | -겠습니다 resmî söz verme.
+--
+언제부터 일할 수 있어요? | eonjebuteo ilhal su isseoyo | Qachondan ishlay olasiz? | С какого дня вы можете работать? | Ne zamandan itibaren çalışabilirsiniz?
+월급이 얼마예요? | wolgeubi eolmayeyo | Oylik qancha? | Какая зарплата? | Maaş ne kadar?
+하루에 몇 시간 일해요? | harue myeot sigan ilhaeyo | Kuniga necha soat ishlanadi? | Сколько часов в день работают? | Günde kaç saat çalışılıyor?
+기숙사가 있어요? | gisuksaga isseoyo | Yotoqxona bormi? | Есть общежитие? | Yurt var mı?
+연락드리겠습니다. | yeollakdeurigetseumnida | Siz bilan bogʻlanamiz. | Мы с вами свяжемся. | Sizinle iletişime geçeceğiz.
+수고하셨습니다. | sugohasyeotseumnida | Charchamang, rahmat. | Спасибо за труд. | Emeğinize sağlık.
+
+@unit Texnika va muammolar | Техника и проблемы | Teknoloji ve sorunlar | Telefon, internet va taʼmirlash | Телефон, интернет и ремонт | Telefon, internet ve tamir | smartphone | B1
+화면 | hwamyeon | ekran | экран | ekran
+앱 | aep | ilova | приложение | uygulama
+비밀번호 | bimilbeonho | parol | пароль | şifre
+배터리 | baeteori | batareya | батарея | batarya
+다운로드하다 | daunrodeuhada | yuklab olmoq | скачать | indirmek
+지우다 | jiuda | oʻchirib tashlamoq | удалить | silmek
+--
+화면이 깨졌어요. | hwamyeoni kkaejyeosseoyo | Ekran sindi. | Экран разбился. | Ekran kırıldı.
+휴대폰이 안 켜져요. | hyudaeponi an kyeojyeoyo | Telefon yonmayapti. | Телефон не включается. | Telefon açılmıyor.
+인터넷이 너무 느려요. | inteonesi neomu neuryeoyo | Internet juda sekin. | Интернет очень медленный. | İnternet çok yavaş.
+비밀번호를 잊어버렸어요. | bimilbeonhoreul ijeobeoryeosseoyo | Parolni unutdim. | Я забыл пароль. | Şifreyi unuttum.
+껐다가 켜 보세요. | kkeotdaga kyeo boseyo | Oʻchirib yoqib koʻring. | Попробуйте выключить и включить. | Kapatıp açmayı deneyin.
+수리비가 얼마예요? | suribiga eolmayeyo | Taʼmiri qancha turadi? | Сколько стоит ремонт? | Tamiri ne kadar tutar?
+--
+고치다 | gochida | tuzatmoq | чинить | tamir etmek
+바꾸다 | bakkuda | almashtirmoq | менять | değiştirmek
+저장하다 | jeojanghada | saqlamoq | сохранять | kaydetmek
+내일까지 돼요? | naeilkkaji dwaeyo | Ertagacha tayyor boʻladimi? | Будет готово к завтрашнему дню? | Yarına kadar olur mu?
+이 부품을 바꿔야 해요. | i bupumeul bakkwoya haeyo | Bu qismni almashtirish kerak. | Эту деталь надо заменить. | Bu parçayı değiştirmek lazım.
+보증이 있어요? | bojeungi isseoyo | Kafolati bormi? | Есть гарантия? | Garantisi var mı?
+
+@unit Madaniyat va odatlar | Культура и обычаи | Kültür ve gelenekler | Bayramlar, odob va maqollar | Праздники, этикет и пословицы | Bayramlar, görgü ve atasözleri | users | B1
+문화 | munhwa | madaniyat | культура | kültür
+명절 | myeongjeol | milliy bayram | национальный праздник | geleneksel bayram
+어른 | eoreun | katta yoshli odam | взрослый, старший | büyük, yetişkin
+예의 | yeui | odob | вежливость, этикет | görgü
+이웃 | iut | qoʻshni | сосед | komşu
+전통 | jeontong | anʼana | традиция | gelenek
+--
+설날 | seollal | Koreya yangi yili (Sollal) | корейский Новый год (Соллаль) | Kore yeni yılı (Seollal)
+추석 | chuseok | hosil bayrami (Chusok) | праздник урожая (Чусок) | hasat bayramı (Chuseok)
+새해 복 많이 받으세요! | saehae bok mani badeuseyo | Yangi yilingiz qutlugʻ boʻlsin! | С Новым годом! | Yeni yılınız kutlu olsun!
+신발을 벗어 주세요. | sinbareul beoseo juseyo | Oyoq kiyimingizni yeching. | Снимите обувь, пожалуйста. | Ayakkabılarınızı çıkarın lütfen.
+두 손으로 받으세요. | du soneuro badeuseyo | Ikki qoʻllab oling. | Берите двумя руками. | İki elinizle alın. | Kattalardan narsa ikki qoʻllab olinadi. | У старших берут двумя руками. | Büyüklerden bir şey iki elle alınır.
+많이 드세요. | mani deuseyo | Koʻproq oling (dasturxonda). | Кушайте на здоровье. | Bol bol yiyin.
+--
+또 오세요. | tto oseyo | Yana keling. | Приходите ещё. | Yine bekleriz.
+시작이 반이다. | sijagi banida | Boshlash — ishning yarmi. | Начало — половина дела. | Başlamak bitirmenin yarısıdır.
+티끌 모아 태산. | tikkeul moa taesan | Tomchilab koʻl boʻladi. | Копейка рубль бережёт. | Damlaya damlaya göl olur.
+고생 끝에 낙이 온다. | gosaeng kkeute nagi onda | Mehnatning tagi rohat. | После трудов приходит радость. | Sabrın sonu selamettir.
+백문이 불여일견. | baengmuni buryeoilgyeon | Yuz marta eshitgandan bir marta koʻrgan yaxshi. | Лучше один раз увидеть, чем сто раз услышать. | Bir kere görmek yüz kere duymaktan iyidir.
+천 리 길도 한 걸음부터. | cheon ri gildo han georeumbuteo | Ming chaqirimlik yoʻl bir qadamdan boshlanadi. | Дорога в тысячу ли начинается с одного шага. | Bin millik yol tek adımla başlar.

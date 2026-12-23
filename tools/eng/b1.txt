@@ -1,0 +1,218 @@
+# TilBil — Ingliz tili B1 (matn tayyor, ovozi hali yoʻq). Format a1.txt bilan bir xil.
+
+@unit e21 | Hayotiy tajriba | Жизненный опыт | Hayat deneyimi | Present Perfect: have done, for va since | Present Perfect: have done, for и since | Present Perfect: have done, for ve since | book-open | B1
+b1_experience | experience | tajriba | опыт | deneyim
+b1_already | already | allaqachon | уже | zaten, çoktan
+b1_yet | yet | hali (savol va inkorda) | ещё (в вопросе и отрицании) | henüz
+b1_just | just | hozirgina | только что | az önce
+b1_ever | ever | biror marta | когда-нибудь | hiç (soruda)
+b1_abroad | abroad | chet elda, chet elga | за границей, за границу | yurt dışında
+--
+b1_have_finished | I have already finished. | Men allaqachon tugatdim. | Я уже закончил. | Çoktan bitirdim. | have + feʼlning 3-shakli: natija hozir muhim. | have + 3-я форма: важен результат сейчас. | have + fiilin 3. hâli: sonuç şu an önemli.
+b1_havent_seen | I haven't seen him yet. | Uni hali koʻrmadim. | Я его ещё не видел. | Onu henüz görmedim.
+b1_has_just_left | She has just left. | U hozirgina ketdi. | Она только что ушла. | O az önce çıktı.
+b1_ever_worked | Have you ever worked abroad? | Chet elda ishlab koʻrganmisiz? | Вы когда-нибудь работали за границей? | Hiç yurt dışında çalıştınız mı?
+b1_best_film | It's the best film I've ever seen. | Bu men koʻrgan eng yaxshi film. | Это лучший фильм, который я видел. | Bu, gördüğüm en iyi film.
+b1_how_long | How long have you lived here? | Bu yerda qancha vaqtdan beri yashaysiz? | Как давно вы здесь живёте? | Ne kadar zamandır burada yaşıyorsunuz?
+--
+b1_for_five_years | for five years | besh yil davomida | в течение пяти лет | beş yıldır
+b1_since_2020 | since 2020 | 2020-yildan beri | с 2020 года | 2020'den beri
+b1_known_for | I've known him for ten years. | Uni oʻn yildan beri taniyman. | Я знаю его десять лет. | Onu on yıldır tanıyorum.
+b1_worked_since | She has worked here since May. | U may oyidan beri shu yerda ishlaydi. | Она работает здесь с мая. | O mayıstan beri burada çalışıyor.
+b1_been_waiting | I've been waiting for an hour. | Bir soatdan beri kutyapman. | Я жду уже час. | Bir saattir bekliyorum.
+b1_lost_keys | I've lost my keys. | Kalitlarimni yoʻqotib qoʻydim. | Я потерял ключи. | Anahtarlarımı kaybettim.
+
+@unit e22 | Hikoya qilish | Рассказываем историю | Hikâye anlatma | Past Continuous, used to va bogʻlovchilar | Past Continuous, used to и связки | Past Continuous, used to ve bağlaçlar | message-circle | B1
+b1_was_walking | I was walking home when it started to rain. | Uyga ketayotganimda yomgʻir yogʻa boshladi. | Я шёл домой, когда начался дождь. | Eve yürürken yağmur başladı. | was/were + -ing — davom etayotgan fon. | was/were + -ing — фон рассказа. | was/were + -ing: olayın arka planı.
+b1_what_were_you | What were you doing at eight? | Soat sakkizda nima qilayotgan edingiz? | Что вы делали в восемь? | Saat sekizde ne yapıyordunuz?
+b1_was_sleeping | I was sleeping when you called. | Qoʻngʻiroq qilganingizda uxlayotgan edim. | Я спал, когда вы позвонили. | Aradığınızda uyuyordum.
+b1_while_cooking | While I was cooking, the phone rang. | Ovqat pishirayotganimda telefon jiringladi. | Пока я готовил, зазвонил телефон. | Yemek yaparken telefon çaldı.
+b1_had_left | When we arrived, the train had left. | Biz yetib kelganda poyezd ketib boʻlgan edi. | Когда мы приехали, поезд уже ушёл. | Vardığımızda tren gitmişti.
+--
+b1_at_first | at first | boshida | поначалу | başta
+b1_after_that | after that | shundan keyin | после этого | ondan sonra
+b1_suddenly | suddenly | birdan | вдруг | birden
+b1_in_the_end | in the end | oxir-oqibat | в конце концов | en sonunda
+b1_while | while | ...yotganda | пока, в то время как | ...iken
+b1_fortunately | fortunately | baxtimizga | к счастью | neyse ki
+--
+b1_used_to_live | I used to live in a village. | Ilgari qishloqda yashardim. | Раньше я жил в деревне. | Eskiden köyde yaşardım. | used to — ilgari boʻlgan, hozir yoʻq odat. | used to — раньше было, сейчас нет. | used to: eskiden olan, şimdi olmayan.
+b1_used_to_play | We used to play outside every day. | Har kuni koʻchada oʻynardik. | Мы каждый день играли на улице. | Her gün dışarıda oynardık.
+b1_didnt_use_to | I didn't use to like coffee. | Ilgari qahvani yoqtirmasdim. | Раньше я не любил кофе. | Eskiden kahve sevmezdim.
+b1_grew_up | I grew up in Andijan. | Men Andijonda katta boʻlganman. | Я вырос в Андижане. | Andican'da büyüdüm.
+b1_remember | I still remember that day. | Oʻsha kunni hali ham eslayman. | Я до сих пор помню тот день. | O günü hâlâ hatırlıyorum.
+b1_what_happened | What happened next? | Keyin nima boʻldi? | Что было дальше? | Sonra ne oldu?
+
+@unit e23 | Fikr bildirish | Выражаем мнение | Fikir bildirme | Qoʻshilish, eʼtiroz va sabab | Согласие, возражение и причина | Katılma, itiraz ve sebep | message-square | B1
+b1_opinion | opinion | fikr, qarash | мнение | fikir, görüş
+b1_agree | agree | qoʻshilmoq (fikrga) | соглашаться | katılmak (fikre)
+b1_disagree | disagree | qoʻshilmaslik | не соглашаться | katılmamak
+b1_reason | reason | sabab | причина | sebep
+b1_advantage | advantage | afzallik | преимущество | avantaj
+b1_disadvantage | disadvantage | kamchilik | недостаток | dezavantaj
+--
+b1_in_my_opinion | In my opinion, it's too expensive. | Menimcha, bu juda qimmat. | По-моему, это слишком дорого. | Bence bu çok pahalı.
+b1_i_agree | I agree with you. | Sizga qoʻshilaman. | Я с вами согласен. | Size katılıyorum. | Agree — feʼl, «I am agree» deyilmaydi. | Agree — глагол, нельзя сказать «I am agree». | Agree fiildir, «I am agree» denmez.
+b1_not_sure | I'm not sure about that. | Bunga ishonchim komil emas. | Я в этом не уверен. | Bundan emin değilim.
+b1_good_point | That's a good point. | Toʻgʻri aytdingiz. | Верное замечание. | Doğru bir nokta.
+b1_see_what_you_mean | I see what you mean, but I disagree. | Fikringizni tushundim, lekin qoʻshilmayman. | Я понимаю вас, но не согласен. | Ne demek istediğinizi anlıyorum ama katılmıyorum.
+b1_depends | It depends on the price. | Bu narxga bogʻliq. | Это зависит от цены. | Bu fiyata bağlı.
+--
+b1_because_of | because of the weather | ob-havo tufayli | из-за погоды | hava yüzünden
+b1_although | Although it was late, we went out. | Kech boʻlsa ham, koʻchaga chiqdik. | Хотя было поздно, мы вышли. | Geç olmasına rağmen dışarı çıktık.
+b1_however | however | biroq | однако | ancak
+b1_so | so | shuning uchun | поэтому | bu yüzden
+b1_for_example | for example | masalan | например | örneğin
+b1_on_the_other_hand | on the other hand | boshqa tomondan | с другой стороны | öte yandan
+
+@unit e24 | Shart gaplar | Условные предложения | Şart cümleleri | If bilan real va xayoliy shart | Реальное и нереальное условие с if | If ile gerçek ve hayalî şart | circle-help | B1
+b1_if_rains | If it rains, we'll stay at home. | Yomgʻir yogʻsa, uyda qolamiz. | Если пойдёт дождь, мы останемся дома. | Yağmur yağarsa evde kalırız. | if dan keyin will emas, hozirgi zamon. | После if не will, а настоящее время. | if'ten sonra will değil, geniş zaman gelir.
+b1_if_have_time | I'll call you if I have time. | Vaqtim boʻlsa, qoʻngʻiroq qilaman. | Я позвоню, если будет время. | Vaktim olursa seni ararım.
+b1_if_dont_hurry | If we don't hurry, we'll be late. | Shoshilmasak, kechikamiz. | Если не поторопимся, опоздаем. | Acele etmezsek geç kalırız.
+b1_unless | You can't enter unless you have a ticket. | Chiptangiz boʻlmasa, kira olmaysiz. | Без билета войти нельзя. | Biletin yoksa giremezsin.
+b1_when_i_get | I'll text you when I get there. | Yetib borganimda yozaman. | Я напишу, когда доберусь. | Varınca mesaj atarım.
+--
+b1_if_were_you | If I were you, I would wait. | Oʻrningizda boʻlsam, kutardim. | На вашем месте я бы подождал. | Yerinizde olsam beklerdim.
+b1_if_had_money | If I had more money, I would buy a house. | Pulim koʻproq boʻlganda, uy olardim. | Будь у меня больше денег, я купил бы дом. | Daha çok param olsa bir ev alırdım.
+b1_what_would_you | What would you do? | Siz nima qilardingiz? | Что бы вы сделали? | Siz ne yapardınız?
+b1_wish_knew | I wish I knew the answer. | Qani edi, javobini bilsam. | Жаль, что я не знаю ответа. | Keşke cevabı bilsem.
+b1_wish_time | I wish I had more time. | Qani edi, vaqtim koʻproq boʻlsa. | Жаль, что у меня мало времени. | Keşke daha çok vaktim olsa.
+--
+b1_should_try | You should try again. | Yana bir urinib koʻring. | Вам стоит попробовать ещё раз. | Tekrar denemelisiniz.
+b1_had_better | You'd better see a doctor. | Shifokorga borganingiz maʼqul. | Вам лучше сходить к врачу. | Doktora gitseniz iyi olur.
+b1_why_dont_you | Why don't you ask him? | Undan soʻrab koʻrsangiz-chi? | Почему бы вам не спросить его? | Neden ona sormuyorsunuz?
+b1_might | It might snow tomorrow. | Ertaga qor yogʻishi mumkin. | Завтра может пойти снег. | Yarın kar yağabilir.
+b1_dont_give_up | Don't give up! | Taslim boʻlmang! | Не сдавайтесь! | Pes etmeyin!
+b1_it_is_worth | It's worth trying. | Urinib koʻrishga arziydi. | Стоит попробовать. | Denemeye değer.
+
+@unit e25 | His-tuygʻular | Чувства | Duygular | Kayfiyat, -ed va -ing sifatlari, uzr | Настроение, прилагательные на -ed и -ing, извинения | Ruh hâli, -ed ve -ing sıfatları, özür | heart | B1
+b1_bored | I'm bored. | Zerikdim. | Мне скучно. | Sıkıldım. | -ed — his qiluvchi odam: bored. -ing — sabab: boring. | -ed — о том, кто чувствует: bored. -ing — о причине: boring. | -ed hisseden kişi: bored. -ing sebep: boring.
+b1_boring | The film is boring. | Film zerikarli. | Фильм скучный. | Film sıkıcı.
+b1_excited | excited | hayajonlangan | взволнованный | heyecanlı
+b1_worried | worried | xavotirda | обеспокоенный | endişeli
+b1_disappointed | disappointed | hafsalasi pir boʻlgan | разочарованный | hayal kırıklığına uğramış
+b1_proud | proud | magʻrur | гордый | gururlu
+b1_embarrassed | embarrassed | uyalgan | смущённый | utanmış
+--
+b1_how_do_you_feel | How do you feel about it? | Bu haqda qanday his qilyapsiz? | Как вы к этому относитесь? | Bu konuda ne hissediyorsunuz?
+b1_looking_forward | I'm looking forward to seeing you. | Siz bilan koʻrishishni intiqlik bilan kutyapman. | Жду с нетерпением встречи с вами. | Sizinle görüşmeyi dört gözle bekliyorum. | looking forward to + -ing. | looking forward to + -ing. | looking forward to + -ing.
+b1_miss_you | I miss my family. | Oilamni sogʻindim. | Я скучаю по семье. | Ailemi özledim.
+b1_afraid_of | He is afraid of dogs. | U itlardan qoʻrqadi. | Он боится собак. | O köpeklerden korkar.
+b1_makes_me_happy | It makes me happy. | Bu meni xursand qiladi. | Это меня радует. | Bu beni mutlu ediyor.
+b1_proud_of_you | I'm proud of you. | Siz bilan faxrlanaman. | Я горжусь вами. | Sizinle gurur duyuyorum.
+--
+b1_apologize | I apologize for being late. | Kechikkanim uchun uzr soʻrayman. | Приношу извинения за опоздание. | Geç kaldığım için özür dilerim.
+b1_didnt_mean | I didn't mean to hurt you. | Sizni ranjitmoqchi emas edim. | Я не хотел вас обидеть. | Sizi kırmak istemedim.
+b1_my_fault | It was my fault. | Bu mening aybim edi. | Это была моя вина. | Benim hatamdı.
+b1_never_mind | Never mind. | Hechqisi yoʻq. | Ничего страшного. | Boş verin, önemli değil.
+b1_cheer_up | Cheer up! | Xafa boʻlmang! | Не грустите! | Neşelen!
+b1_sorry_to_hear | I'm sorry to hear that. | Buni eshitib, afsusdaman. | Мне очень жаль это слышать. | Bunu duyduğuma üzüldüm.
+
+@unit e26 | Yangiliklar va media | Новости и медиа | Haberler ve medya | Reported speech: he said that ... | Косвенная речь: he said that ... | Dolaylı anlatım: he said that ... | newspaper | B1
+b1_news | the news | yangiliklar | новости | haberler | News koʻplikdek koʻrinadi, lekin birlik: the news is good. | News — единственное число: the news is good. | News tekildir: the news is good.
+b1_source | source | manba | источник | kaynak
+b1_true | true | haqiqiy, toʻgʻri | правдивый, верный | doğru, gerçek
+b1_fake | fake | soxta | фальшивый | sahte
+b1_share | share | ulashmoq | делиться | paylaşmak
+b1_comment | comment | izoh | комментарий | yorum
+--
+b1_he_said | He said he was tired. | U charchaganini aytdi. | Он сказал, что устал. | Yorgun olduğunu söyledi. | said dan keyin zamon bir qadam orqaga suriladi: is → was. | После said время сдвигается: is → was. | said'den sonra zaman bir geri kayar: is → was.
+b1_she_told_me | She told me she would come. | U menga kelishini aytdi. | Она сказала мне, что придёт. | Bana geleceğini söyledi.
+b1_asked_where | He asked me where I lived. | U mendan qayerda yashashimni soʻradi. | Он спросил, где я живу. | Bana nerede yaşadığımı sordu.
+b1_told_to_wait | They told us to wait. | Ular bizga kutishimizni aytishdi. | Нам сказали подождать. | Bize beklememizi söylediler.
+b1_do_you_know_where | Do you know where the station is? | Bekat qayerdaligini bilasizmi? | Вы не знаете, где вокзал? | İstasyonun nerede olduğunu biliyor musunuz?
+b1_i_heard | I heard that prices will rise. | Narxlar oshishini eshitdim. | Я слышал, что цены вырастут. | Fiyatların artacağını duydum.
+--
+b1_according_to | according to the news | yangiliklarga koʻra | согласно новостям | haberlere göre
+b1_was_built | The bridge was built in 1990. | Koʻprik 1990-yilda qurilgan. | Мост построен в 1990 году. | Köprü 1990'da yapıldı. | be + 3-shakl — majhul nisbat: kim qilgani muhim emas. | be + 3-я форма — пассив: неважно, кто сделал. | be + 3. hâl edilgendir: yapan önemli değil.
+b1_is_made_of | It is made of leather. | Bu teridan qilingan. | Это сделано из кожи. | Bu deriden yapılmış.
+b1_was_stolen | My phone was stolen. | Telefonimni oʻgʻirlab ketishdi. | У меня украли телефон. | Telefonum çalındı.
+b1_dont_believe | Don't believe everything you read. | Oʻqigan hamma narsangizga ishonmang. | Не верьте всему, что читаете. | Okuduğunuz her şeye inanmayın.
+
+@unit e27 | Ish suhbati | Собеседование | İş görüşmesi | Tajriba, koʻnikma va shartnoma | Опыт, навыки и договор | Deneyim, beceri ve sözleşme | briefcase | B1+
+b1_interview | job interview | ish suhbati | собеседование | iş görüşmesi
+b1_apply_for | apply for a job | ishga ariza bermoq | подавать заявление на работу | işe başvurmak
+b1_skill | skill | koʻnikma | навык | beceri
+b1_salary | salary | maosh | зарплата | maaş
+b1_responsible_for | responsible for | ...ga javobgar | ответственный за | ...den sorumlu
+b1_contract | contract | shartnoma | договор | sözleşme
+--
+b1_tell_me_about | Tell me about yourself. | Oʻzingiz haqingizda gapirib bering. | Расскажите о себе. | Kendinizden bahsedin.
+b1_been_in_trade | I've been in business for five years. | Besh yildan beri biznes bilan shugʻullanaman. | Я занимаюсь бизнесом пять лет. | Beş yıldır ticaretle uğraşıyorum.
+b1_good_at | I'm good at working with people. | Odamlar bilan ishlashni yaxshi uddalayman. | Я хорошо работаю с людьми. | İnsanlarla çalışmakta iyiyim. | good at + -ing. | good at + -ing. | good at + -ing.
+b1_strengths | What are your strengths? | Kuchli tomonlaringiz qaysilar? | Какие у вас сильные стороны? | Güçlü yönleriniz neler?
+b1_why_this_job | Why do you want this job? | Nega bu ishni xohlaysiz? | Почему вы хотите эту работу? | Neden bu işi istiyorsunuz?
+b1_when_start | When can you start? | Qachon boshlay olasiz? | Когда вы можете начать? | Ne zaman başlayabilirsiniz?
+--
+b1_full_time | full-time | toʻliq stavka | полная занятость | tam zamanlı
+b1_part_time | part-time | yarim stavka | частичная занятость | yarı zamanlı
+b1_get_promoted | get promoted | lavozimi oshmoq | получить повышение | terfi etmek
+b1_deadline | The deadline is Friday. | Oxirgi muddat — juma. | Крайний срок — пятница. | Son teslim tarihi cuma.
+b1_attached | Please find the file attached. | Fayl ilova qilindi. | Файл во вложении. | Dosya ektedir.
+b1_look_forward_reply | I look forward to your reply. | Javobingizni kutaman. | Жду вашего ответа. | Cevabınızı bekliyorum.
+
+@unit e28 | Texnologiya va xizmat | Техника и сервис | Teknoloji ve servis | Muammoni tushuntirish, phrasal verbs | Как объяснить проблему, фразовые глаголы | Sorunu anlatma, phrasal verbs | smartphone | B1+
+b1_turn_on | turn on | yoqmoq (qurilmani) | включить | açmak (cihazı)
+b1_turn_off | turn off | oʻchirmoq (qurilmani) | выключить | kapatmak (cihazı)
+b1_set_up | set up | sozlamoq, oʻrnatmoq | настроить | kurmak, ayarlamak
+b1_log_in | log in | tizimga kirmoq | войти в систему | giriş yapmak
+b1_back_up | back up | zaxira nusxa olmoq | сделать резервную копию | yedeklemek
+b1_run_out | run out of | tugab qolmoq | заканчиваться | bitmek, tükenmek
+--
+b1_screen_cracked | The screen is cracked. | Ekran yorilgan. | Экран треснул. | Ekran çatlamış.
+b1_wont_turn_on | My phone won't turn on. | Telefonim yonmayapti. | Мой телефон не включается. | Telefonum açılmıyor.
+b1_forgot_password | I forgot my password. | Parolimni unutdim. | Я забыл пароль. | Şifremi unuttum.
+b1_have_you_tried | Have you tried restarting it? | Oʻchirib yoqib koʻrdingizmi? | Вы пробовали перезагрузить? | Yeniden başlatmayı denediniz mi?
+b1_get_it_repaired | I need to get it repaired. | Buni tuzattirishim kerak. | Мне нужно отдать это в ремонт. | Bunu tamir ettirmem lazım. | get + narsa + 3-shakl — birovga qildirish. | get + предмет + 3-я форма — поручить кому-то. | get + nesne + 3. hâl: birine yaptırmak.
+b1_how_much_repair | How much will the repair cost? | Taʼmiri qancha turadi? | Сколько будет стоить ремонт? | Tamiri ne kadar tutar?
+--
+b1_under_warranty | It's still under warranty. | Kafolati hali tugamagan. | Гарантия ещё действует. | Hâlâ garantisi var.
+b1_refund | I'd like a refund, please. | Pulimni qaytarib bering, iltimos. | Верните деньги, пожалуйста. | Paramı iade etmenizi rica ediyorum.
+b1_receipt_with | Do you have the receipt with you? | Chek yoningizdami? | Чек у вас с собой? | Fiş yanınızda mı?
+b1_ready_by | It will be ready by tomorrow. | Ertagacha tayyor boʻladi. | К завтрашнему дню будет готово. | Yarına kadar hazır olur.
+b1_not_satisfied | I'm not satisfied with the service. | Xizmatdan mamnun emasman. | Я недоволен обслуживанием. | Hizmetten memnun değilim.
+b1_speak_manager | May I speak to the manager? | Boshliq bilan gaplashsam boʻladimi? | Можно поговорить с менеджером? | Müdürle görüşebilir miyim?
+
+@unit e29 | Savdo va kelishuv | Торговля и переговоры | Ticaret ve pazarlık | Ulgurji buyurtma, muddat va toʻlov | Оптовый заказ, сроки и оплата | Toptan sipariş, süre ve ödeme | handshake | B1+
+b1_supplier | supplier | yetkazib beruvchi | поставщик | tedarikçi
+b1_wholesale | wholesale price | ulgurji narx | оптовая цена | toptan fiyat
+b1_sample | sample | namuna | образец | numune
+b1_delivery | delivery | yetkazib berish | доставка | teslimat
+b1_invoice | invoice | hisob-faktura | счёт-фактура | fatura
+b1_quality | quality | sifat (tovar) | качество | kalite
+--
+b1_minimum_order | What is the minimum order? | Eng kam buyurtma qancha? | Какой минимальный заказ? | En az sipariş ne kadar?
+b1_send_sample | Could you send us a sample? | Bizga namuna yubora olasizmi? | Не могли бы вы прислать образец? | Bize numune gönderebilir misiniz?
+b1_ship_to | Do you ship to Uzbekistan? | Oʻzbekistonga joʻnatasizmi? | Вы отправляете в Узбекистан? | Özbekistan'a gönderiyor musunuz?
+b1_how_long_delivery | How long does delivery take? | Yetkazib berish qancha vaqt oladi? | Сколько занимает доставка? | Teslimat ne kadar sürer?
+b1_if_order_more | If we order more, can you lower the price? | Koʻproq buyurtma qilsak, narxni tushirasizmi? | Если закажем больше, снизите цену? | Daha çok sipariş edersek fiyatı düşürür müsünüz?
+b1_best_price | Is that your best price? | Bu eng oxirgi narxingizmi? | Это ваша лучшая цена? | Bu son fiyatınız mı?
+--
+b1_pay_in_advance | Do we have to pay in advance? | Oldindan toʻlashimiz kerakmi? | Нужно платить заранее? | Önceden ödememiz gerekiyor mu?
+b1_half_now | Half now and half on delivery. | Yarmi hozir, yarmi yetkazilganda. | Половина сейчас, половина при получении. | Yarısı şimdi, yarısı teslimatta.
+b1_damaged | Some of the goods were damaged. | Tovarlarning bir qismi shikastlangan. | Часть товара повреждена. | Malların bir kısmı hasarlıydı.
+b1_replace_them | Could you replace them? | Ularni almashtirib bera olasizmi? | Не могли бы вы их заменить? | Bunları değiştirebilir misiniz?
+b1_its_a_deal | It's a deal! | Kelishdik! | Договорились! | Anlaştık!
+b1_pleasure_business | It was a pleasure doing business with you. | Siz bilan ishlash yoqimli boʻldi. | С вами было приятно работать. | Sizinle iş yapmak bir zevkti.
+
+@unit e30 | Madaniyat va maqollar | Культура и пословицы | Kültür ve atasözleri | Mehmondoʻstlik, relative clauses va iboralar | Гостеприимство, relative clauses и выражения | Misafirlik, relative clauses ve deyimler | users | B1+
+b1_tradition | tradition | anʼana | традиция | gelenek
+b1_custom | custom | odat, urf | обычай | âdet
+b1_neighbor | neighbor | qoʻshni | сосед | komşu
+b1_host | host | mezbon | хозяин (принимающий гостей) | ev sahibi
+b1_celebrate | celebrate | nishonlamoq | праздновать | kutlamak
+b1_respect | respect | hurmat | уважение | saygı
+--
+b1_man_who | The man who called you is my uncle. | Sizga qoʻngʻiroq qilgan kishi — amakim. | Мужчина, который вам звонил, — мой дядя. | Sizi arayan adam benim amcam. | who — odam, which — narsa, where — joy. | who — о людях, which — о вещах, where — о месте. | who insan, which nesne, where yer içindir.
+b1_dish_which | Plov is a dish which we cook for guests. | Palov — mehmonlarga pishiriladigan taom. | Плов — блюдо, которое готовят для гостей. | Pilav, misafirler için pişirdiğimiz bir yemektir.
+b1_place_where | This is the place where I was born. | Bu — men tugʻilgan joy. | Это место, где я родился. | Burası doğduğum yer.
+b1_supposed_to | You're supposed to take off your shoes. | Oyoq kiyimni yechish kerak. | Здесь принято снимать обувь. | Ayakkabılarınızı çıkarmanız gerekir.
+b1_make_yourself | Make yourself at home. | Oʻzingizni uydagidek his qiling. | Чувствуйте себя как дома. | Kendinizi evinizde hissedin.
+b1_help_yourself | Help yourself! | Olib oʻtiring! (taomga) | Угощайтесь! | Buyurun, alın! (yemek)
+--
+b1_practice_makes | Practice makes perfect. | Mashq qilgan usta boʻladi. | Повторение — мать учения. | Yapa yapa ustalaşılır.
+b1_better_late | Better late than never. | Hechdan koʻra kech yaxshi. | Лучше поздно, чем никогда. | Geç olsun, güç olmasın.
+b1_actions_speak | Actions speak louder than words. | Gapga emas, ishga qara. | О людях судят по делам, а не по словам. | Lafla peynir gemisi yürümez.
+b1_friend_in_need | A friend in need is a friend indeed. | Doʻst ogʻir kunda bilinadi. | Друг познаётся в беде. | Dost kara günde belli olur.
+b1_piece_of_cake | It's a piece of cake. | Bu juda oson. | Это проще простого. | Bu çocuk oyuncağı. | Aynan «bir boʻlak tort» — juda oson ish. | Дословно «кусок торта» — очень лёгкое дело. | Kelimesi kelimesine «bir dilim pasta»: çok kolay iş.
+b1_break_a_leg | Break a leg! | Omad yor boʻlsin! | Ни пуха ни пера! | Bol şans!

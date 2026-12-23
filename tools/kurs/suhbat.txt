@@ -1,0 +1,358 @@
+# Suhbat va oʻqish matnlari: hamma til kurslari uchun umumiy, yonma-yon tarjima.
+# @s id | cefr | ikon | nom uz | tr | ru | en | ko    (x = shu suhbatdagi boshqa odam: @x jins | uz | tr | ru | en | ko)
+# kim | uz | tr | ru | en | ko     kim: a Aziz, s Sardor, m Madina, z Zarina, x boshqa odam, M oʻqish matni
+
+@s 1 | A1 | handshake | Tanishuv | Tanışma | Знакомство | Meeting someone | 첫 만남
+a | Salom! Men Azizman. Ismingiz nima? | Merhaba! Ben Aziz. Adınız ne? | Здравствуйте! Я Азиз. Как вас зовут? | Hello! I'm Aziz. What's your name? | 안녕하세요! 저는 아지즈예요. 이름이 뭐예요?
+m | Mening ismim Madina. Xursandman. | Benim adım Madina. Memnun oldum. | Меня зовут Мадина. Очень приятно. | My name is Madina. Nice to meet you. | 저는 마디나예요. 반가워요.
+a | Men ham. Qayerliksiz? | Ben de. Nerelisiniz? | Мне тоже. Откуда вы? | Nice to meet you too. Where are you from? | 저도 반가워요. 어디에서 왔어요?
+m | Men Oʻzbekistondanman. Siz-chi? | Ben Özbekistanlıyım. Ya siz? | Я из Узбекистана. А вы? | I'm from Uzbekistan. And you? | 우즈베키스탄에서 왔어요. 아지즈 씨는요?
+a | Men ham. Talabamisiz? | Ben de. Öğrenci misiniz? | Я тоже. Вы студентка? | Me too. Are you a student? | 저도요. 학생이에요?
+m | Yoʻq, men oʻqituvchiman. | Hayır, ben öğretmenim. | Нет, я учительница. | No, I'm a teacher. | 아니요, 저는 선생님이에요.
+a | Juda yaxshi! Koʻrishguncha. | Çok güzel! Görüşürüz. | Отлично! До встречи. | Great! See you. | 좋네요! 또 봐요.
+m | Xayr, Aziz! | Hoşça kalın, Aziz! | До свидания, Азиз! | Goodbye, Aziz! | 안녕히 가세요, 아지즈 씨!
+M | Mening ismim Madina. | Benim adım Madina. | Меня зовут Мадина. | My name is Madina. | 제 이름은 마디나예요.
+M | Men yigirma besh yoshdaman. | Yirmi beş yaşındayım. | Мне двадцать пять лет. | I am twenty-five years old. | 저는 스물다섯 살이에요.
+M | Men Andijonda yashayman. | Andican'da yaşıyorum. | Я живу в Андижане. | I live in Andijan. | 안디잔에 살아요.
+M | Men maktabda ishlayman. | Okulda çalışıyorum. | Я работаю в школе. | I work at a school. | 학교에서 일해요.
+M | Ishimni yaxshi koʻraman. | İşimi seviyorum. | Я люблю свою работу. | I love my job. | 제 일을 좋아해요.
+
+@s 2 | A1 | house | Oila | Aile | Семья | Family | 가족
+s | Bu kim, Zarina? | Bu kim, Zarina? | Кто это, Зарина? | Who is this, Zarina? | 이 사람은 누구예요, 자리나 씨?
+z | Bu mening akam. Uning ismi Jasur. | Bu benim ağabeyim. Adı Jasur. | Это мой старший брат. Его зовут Жасур. | This is my older brother. His name is Jasur. | 우리 오빠예요. 이름은 자수르예요.
+s | Bu ayol-chi? | Peki bu kadın? | А эта женщина? | And this woman? | 이분은요?
+z | Bu mening onam. | Bu benim annem. | Это моя мама. | This is my mother. | 우리 어머니예요.
+s | Oilangiz katta ekan! | Aileniz büyükmüş! | У вас большая семья! | You have a big family! | 가족이 많네요!
+z | Ha, biz olti kishimiz. Sizning opangiz bormi? | Evet, altı kişiyiz. Sizin ablanız var mı? | Да, нас шестеро. А у вас есть старшая сестра? | Yes, there are six of us. Do you have an older sister? | 네, 여섯 명이에요. 누나가 있어요?
+s | Yoʻq, lekin bitta ukam bor. | Hayır ama bir erkek kardeşim var. | Нет, но у меня есть младший брат. | No, but I have a younger brother. | 아니요, 남동생이 하나 있어요.
+z | U necha yoshda? | Kaç yaşında? | Сколько ему лет? | How old is he? | 몇 살이에요?
+s | Oʻn ikki yoshda. | On iki yaşında. | Ему двенадцать лет. | He is twelve. | 열두 살이에요.
+M | Bizning oilamiz katta. | Bizim ailemiz büyük. | Наша семья большая. | Our family is big. | 우리 가족은 많아요.
+M | Otam shifokor, onam uy bekasi. | Babam doktor, annem ev hanımı. | Мой отец врач, мама домохозяйка. | My father is a doctor, and my mother is a housewife. | 아버지는 의사이고 어머니는 주부예요.
+M | Mening ikkita akam va bitta singlim bor. | İki ağabeyim ve bir kız kardeşim var. | У меня два старших брата и младшая сестра. | I have two older brothers and a younger sister. | 오빠가 두 명, 여동생이 한 명 있어요.
+M | Kechqurun hammamiz birga choy ichamiz. | Akşam hep birlikte çay içeriz. | Вечером мы все вместе пьём чай. | In the evening we all drink tea together. | 저녁에 모두 같이 차를 마셔요.
+
+@s 3 | A1 | coffee | Qahvaxonada | Kafede | В кафе | At the café | 카페에서
+@x a | Ofitsiant | Garson | Официантка | Waitress | 종업원
+x | Xush kelibsiz! Nima olasiz? | Hoş geldiniz! Ne alırsınız? | Добро пожаловать! Что будете заказывать? | Welcome! What would you like? | 어서 오세요! 뭐 드릴까요?
+a | Bitta qahva, iltimos. | Bir kahve, lütfen. | Один кофе, пожалуйста. | One coffee, please. | 커피 한 잔 주세요.
+x | Sutlimi? | Sütlü mü? | С молоком? | With milk? | 우유를 넣을까요?
+a | Yoʻq, sutsiz. Qand bormi? | Hayır, sütsüz. Şeker var mı? | Нет, без молока. Сахар есть? | No, without milk. Do you have sugar? | 아니요, 우유 없이 주세요. 설탕 있어요?
+x | Bor. Yana biror narsa xohlaysizmi? | Var. Başka bir şey ister misiniz? | Есть. Хотите что-нибудь ещё? | Yes. Would you like anything else? | 네, 있어요. 다른 것도 드릴까요?
+a | Bitta tort ham bering. Hammasi qancha? | Bir de pasta verin. Hepsi ne kadar? | Ещё торт, пожалуйста. Сколько всего? | A piece of cake too. How much is it all? | 케이크도 하나 주세요. 모두 얼마예요?
+x | Besh dollar. | Beş dolar. | Пять долларов. | Five dollars. | 오 달러예요.
+a | Marhamat. Rahmat! | Buyurun. Teşekkürler! | Вот, пожалуйста. Спасибо! | Here you are. Thank you! | 여기 있어요. 감사합니다!
+M | Bu kichkina qahvaxona. | Burası küçük bir kafe. | Это маленькое кафе. | This is a small café. | 여기는 작은 카페예요.
+M | Qahva mazali va arzon. | Kahve lezzetli ve ucuz. | Кофе вкусный и недорогой. | The coffee is tasty and cheap. | 커피가 맛있고 싸요.
+M | Men har kuni bu yerga kelaman. | Her gün buraya gelirim. | Я прихожу сюда каждый день. | I come here every day. | 저는 매일 여기에 와요.
+M | Kitob oʻqiyman va choy ichaman. | Kitap okurum ve çay içerim. | Я читаю книгу и пью чай. | I read a book and drink tea. | 책을 읽고 차를 마셔요.
+
+@s 4 | A1 | clock | Soat necha? | Saat kaç? | Который час? | What time is it? | 몇 시예요?
+z | Kechirasiz, soat necha boʻldi? | Affedersiniz, saat kaç? | Извините, который час? | Excuse me, what time is it? | 실례합니다, 지금 몇 시예요?
+s | Soat uch. | Saat üç. | Три часа. | It's three o'clock. | 세 시예요.
+z | Rahmat. Dars soat nechada boshlanadi? | Teşekkürler. Ders saat kaçta başlıyor? | Спасибо. Во сколько начинается урок? | Thank you. What time does the lesson start? | 감사합니다. 수업은 몇 시에 시작해요?
+s | Soat toʻrtda. | Saat dörtte. | В четыре часа. | At four o'clock. | 네 시에 시작해요.
+z | Bugun qaysi kun? | Bugün günlerden ne? | Какой сегодня день? | What day is it today? | 오늘 무슨 요일이에요?
+s | Bugun chorshanba. | Bugün çarşamba. | Сегодня среда. | Today is Wednesday. | 오늘은 수요일이에요.
+z | Demak, ertaga dars yoʻq! | Demek yarın ders yok! | Значит, завтра уроков нет! | So there is no lesson tomorrow! | 그럼 내일은 수업이 없네요!
+s | Ha, ertaga dam olamiz. | Evet, yarın dinleniyoruz. | Да, завтра мы отдыхаем. | Yes, we rest tomorrow. | 네, 내일은 쉬어요.
+M | Dushanba va juma kunlari til darsi bor. | Pazartesi ve cuma günleri dil dersi var. | В понедельник и пятницу у меня урок языка. | I have a language lesson on Monday and Friday. | 월요일과 금요일에 언어 수업이 있어요.
+M | Dars soat toʻrtda boshlanadi. | Ders saat dörtte başlıyor. | Урок начинается в четыре часа. | The lesson starts at four. | 수업은 네 시에 시작해요.
+M | Shanba kuni doʻstlarim bilan uchrashaman. | Cumartesi günü arkadaşlarımla buluşuyorum. | В субботу я встречаюсь с друзьями. | On Saturday I meet my friends. | 토요일에는 친구들을 만나요.
+M | Yakshanba kuni uyda dam olaman. | Pazar günü evde dinleniyorum. | В воскресенье я отдыхаю дома. | On Sunday I rest at home. | 일요일에는 집에서 쉬어요.
+
+@s 5 | A1 | shopping-cart | Kiyim doʻkonida | Giyim mağazasında | В магазине одежды | At a clothes shop | 옷 가게에서
+@x a | Sotuvchi | Satıcı | Продавщица | Shop assistant | 점원
+x | Yordam beraymi? | Yardımcı olabilir miyim? | Вам помочь? | Can I help you? | 도와드릴까요?
+s | Ha, oq koʻylak qidiryapman. | Evet, beyaz bir gömlek arıyorum. | Да, я ищу белую рубашку. | Yes, I'm looking for a white shirt. | 네, 흰 셔츠를 찾고 있어요.
+x | Qaysi oʻlcham? | Kaç beden? | Какой размер? | What size? | 사이즈가 어떻게 되세요?
+s | Katta. Kiyib koʻrsam boʻladimi? | Büyük beden. Deneyebilir miyim? | Большой. Можно примерить? | Large. Can I try it on? | 큰 사이즈요. 입어 봐도 돼요?
+x | Albatta. Kabina oʻng tomonda. | Tabii. Kabin sağ tarafta. | Конечно. Примерочная справа. | Of course. The fitting room is on the right. | 그럼요. 탈의실은 오른쪽이에요.
+s | Yaxshi keldi. Narxi qancha? | Tam oldu. Fiyatı ne kadar? | Подошла. Сколько стоит? | It fits well. How much is it? | 잘 맞아요. 얼마예요?
+x | Yigirma dollar. | Yirmi dolar. | Двадцать долларов. | Twenty dollars. | 이십 달러예요.
+s | Yaxshi, olaman. | Tamam, alıyorum. | Хорошо, беру. | OK, I'll take it. | 좋아요. 이걸로 주세요.
+M | Bu doʻkonda koʻp kiyim bor. | Bu mağazada çok giysi var. | В этом магазине много одежды. | There are many clothes in this shop. | 이 가게에는 옷이 많아요.
+M | Koʻylaklar chiroyli, lekin biroz qimmat. | Gömlekler güzel ama biraz pahalı. | Рубашки красивые, но немного дорогие. | The shirts are nice but a little expensive. | 셔츠가 예쁘지만 조금 비싸요.
+M | Bugun chegirma bor. | Bugün indirim var. | Сегодня скидка. | There is a discount today. | 오늘은 할인을 해요.
+M | Men ikkita koʻylak va bitta poyabzal oldim. | İki gömlek ve bir çift ayakkabı aldım. | Я купил две рубашки и пару обуви. | I bought two shirts and a pair of shoes. | 셔츠 두 벌과 신발 한 켤레를 샀어요.
+
+@s 6 | A1 | map-pin | Yoʻl soʻrash | Yol sorma | Как пройти? | Asking for directions | 길 묻기
+@x e | Yoʻlovchi | Yoldan geçen | Прохожий | Passer-by | 행인
+m | Kechirasiz, metro qayerda? | Affedersiniz, metro nerede? | Извините, где метро? | Excuse me, where is the subway? | 실례합니다, 지하철역이 어디예요?
+x | Toʻgʻriga yuring, keyin chapga buriling. | Düz gidin, sonra sola dönün. | Идите прямо, потом поверните налево. | Go straight, then turn left. | 똑바로 가다가 왼쪽으로 도세요.
+m | Uzoqmi? | Uzak mı? | Это далеко? | Is it far? | 멀어요?
+x | Yoʻq, piyoda besh daqiqa. | Hayır, yürüyerek beş dakika. | Нет, пять минут пешком. | No, it's five minutes on foot. | 아니요, 걸어서 오 분이에요.
+m | Yaqin orada dorixona ham bormi? | Yakınlarda eczane de var mı? | А аптека поблизости есть? | Is there a pharmacy nearby too? | 근처에 약국도 있어요?
+x | Ha, bankning yonida. | Evet, bankanın yanında. | Да, рядом с банком. | Yes, next to the bank. | 네, 은행 옆에 있어요.
+m | Katta rahmat! | Çok teşekkür ederim! | Большое спасибо! | Thank you very much! | 정말 감사합니다!
+x | Arzimaydi. | Rica ederim. | Не за что. | You're welcome. | 별말씀을요.
+M | Mening uyim shahar markazida. | Evim şehir merkezinde. | Мой дом в центре города. | My house is in the city centre. | 우리 집은 시내에 있어요.
+M | Uyning yonida katta bogʻ bor. | Evin yanında büyük bir park var. | Рядом с домом есть большой парк. | There is a big park next to it. | 집 옆에 큰 공원이 있어요.
+M | Bogʻning qarshisida bank va dorixona bor. | Parkın karşısında banka ve eczane var. | Напротив парка банк и аптека. | Opposite the park there is a bank and a pharmacy. | 공원 건너편에 은행과 약국이 있어요.
+M | Metro bekati juda yaqin. | Metro istasyonu çok yakın. | Станция метро очень близко. | The subway station is very close. | 지하철역이 아주 가까워요.
+
+@s 7 | A1 | sun | Mening kunim | Benim günüm | Мой день | My day | 나의 하루
+a | Zarina, soat nechada turasiz? | Zarina, saat kaçta kalkıyorsun? | Зарина, во сколько ты встаёшь? | Zarina, what time do you get up? | 자리나 씨, 몇 시에 일어나요?
+z | Soat oltida turaman. Siz-chi? | Saat altıda kalkıyorum. Ya sen? | Я встаю в шесть. А ты? | I get up at six. And you? | 여섯 시에 일어나요. 아지즈 씨는요?
+a | Men sakkizda. Ertalab nima qilasiz? | Ben sekizde. Sabah ne yapıyorsun? | Я в восемь. Что ты делаешь утром? | At eight. What do you do in the morning? | 저는 여덟 시요. 아침에 뭐 해요?
+z | Yuguraman, keyin nonushta qilaman. | Koşuyorum, sonra kahvaltı yapıyorum. | Бегаю, потом завтракаю. | I go running, then I have breakfast. | 달리기를 하고 아침을 먹어요.
+a | Har kuni yugurasizmi? | Her gün koşuyor musun? | Ты бегаешь каждый день? | Do you run every day? | 매일 달려요?
+z | Yoʻq, haftada uch marta. | Hayır, haftada üç kere. | Нет, три раза в неделю. | No, three times a week. | 아니요, 일주일에 세 번요.
+a | Kechqurun-chi? | Peki akşam? | А вечером? | And in the evening? | 저녁에는요?
+z | Kitob oʻqiyman va erta uxlayman. | Kitap okuyorum ve erken yatıyorum. | Читаю книгу и рано ложусь. | I read a book and go to bed early. | 책을 읽고 일찍 자요.
+M | Men har kuni soat yettida turaman. | Her gün saat yedide kalkarım. | Каждый день я встаю в семь часов. | I get up at seven every day. | 저는 매일 일곱 시에 일어나요.
+M | Nonushta qilaman va ishga boraman. | Kahvaltı yapıp işe giderim. | Я завтракаю и иду на работу. | I have breakfast and go to work. | 아침을 먹고 회사에 가요.
+M | Soat oltida uyga qaytaman. | Saat altıda eve dönerim. | В шесть часов я возвращаюсь домой. | I come back home at six. | 여섯 시에 집에 돌아와요.
+M | Kechqurun oilam bilan ovqatlanaman. | Akşam ailemle yemek yerim. | Вечером я ужинаю с семьёй. | In the evening I have dinner with my family. | 저녁에는 가족과 밥을 먹어요.
+
+@s 8 | A1 | phone | Telefon qoʻngʻirogʻi | Telefon görüşmesi | Телефонный звонок | A phone call | 전화 통화
+s | Allo, Madina bormi? | Alo, Madina orada mı? | Алло, можно Мадину? | Hello, is Madina there? | 여보세요, 마디나 씨 있어요?
+z | Yoʻq, u hozir uyda emas. Kim bu? | Hayır, şu an evde değil. Kimsiniz? | Нет, её сейчас нет дома. А кто это? | No, she isn't at home now. Who is this? | 아니요, 지금 집에 없어요. 누구세요?
+s | Men Sardorman, uning hamkasbiman. | Ben Sardor, iş arkadaşıyım. | Это Сардор, её коллега. | This is Sardor, her colleague. | 저는 사르도르예요. 회사 동료예요.
+z | U soat beshda keladi. | Saat beşte gelecek. | Она придёт в пять. | She'll be back at five. | 다섯 시에 올 거예요.
+s | Yaxshi, keyinroq qoʻngʻiroq qilaman. | Tamam, sonra ararım. | Хорошо, я позвоню позже. | OK, I'll call later. | 알겠어요. 나중에 전화할게요.
+z | Biror gap aytib qoʻyaymi? | Bir mesajınız var mı? | Что-нибудь передать? | Can I take a message? | 전할 말씀 있으세요?
+s | Ha, ertaga yigʻilish yoʻq, deb ayting. | Evet, yarın toplantı yok, deyin. | Да, скажите, что завтра совещания не будет. | Yes, tell her there's no meeting tomorrow. | 네, 내일 회의가 없다고 전해 주세요.
+z | Yaxshi, aytaman. Xayr! | Peki, söylerim. Hoşça kalın! | Хорошо, передам. До свидания! | All right, I'll tell her. Goodbye! | 네, 전할게요. 안녕히 계세요!
+M | Madina, salom! | Merhaba Madina! | Привет, Мадина! | Hi Madina! | 마디나 씨, 안녕하세요!
+M | Sizga hamkasbingiz qoʻngʻiroq qildi. | Seni iş arkadaşın aradı. | Тебе звонил коллега. | Your colleague called you. | 회사 동료한테서 전화가 왔어요.
+M | Ertaga yigʻilish yoʻq. | Yarın toplantı yok. | Завтра совещания нет. | There is no meeting tomorrow. | 내일은 회의가 없어요.
+M | U keyinroq yana qoʻngʻiroq qiladi. | Sonra tekrar arayacak. | Он позвонит ещё раз позже. | He will call again later. | 나중에 다시 전화할 거예요.
+
+@s 9 | A2 | calendar | Dam olish kunlari | Hafta sonu | Выходные | The weekend | 주말
+m | Aziz, dam olish kunlari nima qildingiz? | Aziz, hafta sonu ne yaptın? | Азиз, что ты делал на выходных? | Aziz, what did you do at the weekend? | 아지즈 씨, 주말에 뭐 했어요?
+a | Doʻstlarim bilan toqqa bordim. | Arkadaşlarımla dağa gittim. | Я ездил с друзьями в горы. | I went to the mountains with my friends. | 친구들하고 산에 갔어요.
+m | Zoʻr! Havo qanday edi? | Harika! Hava nasıldı? | Здорово! Какая была погода? | Great! What was the weather like? | 좋았겠네요! 날씨는 어땠어요?
+a | Sovuq, lekin quyoshli edi. Siz-chi? | Soğuktu ama güneşliydi. Ya sen? | Было холодно, но солнечно. А ты? | It was cold but sunny. What about you? | 추웠지만 맑았어요. 마디나 씨는요?
+m | Men uyda qoldim, biroz kasal edim. | Ben evde kaldım, biraz hastaydım. | Я осталась дома, немного болела. | I stayed at home. I was a little ill. | 저는 좀 아파서 집에 있었어요.
+a | Attang! Hozir yaxshimisiz? | Tüh! Şimdi iyi misin? | Как жаль! Сейчас тебе лучше? | Oh no! Are you better now? | 저런! 지금은 괜찮아요?
+m | Ha, ancha yaxshiman. Keyingi safar men ham boraman. | Evet, çok daha iyiyim. Bir dahaki sefere ben de gelirim. | Да, намного лучше. В следующий раз я тоже поеду. | Yes, much better. Next time I'll come too. | 네, 많이 좋아졌어요. 다음에는 저도 갈게요.
+a | Albatta, birga boramiz! | Tabii, birlikte gideriz! | Конечно, поедем вместе! | Of course, we'll go together! | 그럼요, 같이 가요!
+M | Oʻtgan shanba kuni biz toqqa bordik. | Geçen cumartesi dağa gittik. | В прошлую субботу мы поехали в горы. | Last Saturday we went to the mountains. | 지난 토요일에 우리는 산에 갔어요.
+M | Erta tongda avtobusga chiqdik. | Sabah erkenden otobüse bindik. | Рано утром мы сели на автобус. | We took a bus early in the morning. | 아침 일찍 버스를 탔어요.
+M | Togʻda qor bor edi. | Dağda kar vardı. | В горах был снег. | There was snow in the mountains. | 산에는 눈이 있었어요.
+M | Issiq choy ichdik va koʻp suratga tushdik. | Sıcak çay içtik ve çok fotoğraf çektik. | Мы пили горячий чай и много фотографировали. | We drank hot tea and took a lot of photos. | 따뜻한 차를 마시고 사진을 많이 찍었어요.
+M | Juda charchadik, lekin xursand edik. | Çok yorulduk ama mutluyduk. | Мы очень устали, но были счастливы. | We were very tired but happy. | 아주 피곤했지만 행복했어요.
+
+@s 10 | A2 | heart-pulse | Shifokor qabulida | Doktorda | У врача | At the doctor's | 병원에서
+@x e | Shifokor | Doktor | Врач | Doctor | 의사
+x | Xush kelibsiz. Nimangiz ogʻriyapti? | Hoş geldiniz. Şikâyetiniz ne? | Здравствуйте. Что вас беспокоит? | Hello. What seems to be the problem? | 어서 오세요. 어디가 아프세요?
+z | Tomogʻim ogʻriyapti va yoʻtalyapman. | Boğazım ağrıyor ve öksürüyorum. | У меня болит горло и кашель. | I have a sore throat and a cough. | 목이 아프고 기침이 나요.
+x | Qachondan beri? | Ne zamandan beri? | С какого времени? | Since when? | 언제부터 그랬어요?
+z | Uch kundan beri. | Üç gündür. | Уже три дня. | For three days. | 사흘 됐어요.
+x | Isitmangiz bormi? | Ateşiniz var mı? | Температура есть? | Do you have a fever? | 열이 있어요?
+z | Kecha bor edi, bugun yoʻq. | Dün vardı, bugün yok. | Вчера была, сегодня нет. | I had one yesterday, but not today. | 어제는 있었는데 오늘은 없어요.
+x | Bu shamollash. Dam oling va koʻp suv iching. | Soğuk algınlığı. Dinlenin ve bol su için. | Это простуда. Отдыхайте и пейте много воды. | It's a cold. Rest and drink plenty of water. | 감기예요. 푹 쉬고 물을 많이 드세요.
+z | Rahmat, doktor. | Teşekkür ederim, doktor bey. | Спасибо, доктор. | Thank you, doctor. | 감사합니다, 선생님.
+M | Sogʻliq juda muhim. | Sağlık çok önemlidir. | Здоровье очень важно. | Health is very important. | 건강은 아주 중요해요.
+M | Har kuni kamida yarim soat yurish kerak. | Her gün en az yarım saat yürümek lazım. | Каждый день нужно ходить хотя бы полчаса. | You should walk for at least half an hour every day. | 매일 적어도 삼십 분은 걸어야 해요.
+M | Koʻproq meva va sabzavot yeng. | Daha çok meyve ve sebze yiyin. | Ешьте больше фруктов и овощей. | Eat more fruit and vegetables. | 과일과 채소를 더 많이 드세요.
+M | Erta yoting va yaxshi uxlang. | Erken yatın ve iyi uyuyun. | Ложитесь рано и хорошо спите. | Go to bed early and sleep well. | 일찍 자고 푹 주무세요.
+
+@s 11 | A2 | utensils | Restoranda | Restoranda | В ресторане | At the restaurant | 식당에서
+@x e | Ofitsiant | Garson | Официант | Waiter | 종업원
+x | Xush kelibsiz. Necha kishisiz? | Hoş geldiniz. Kaç kişisiniz? | Добро пожаловать. Сколько вас? | Welcome. How many people? | 어서 오세요. 몇 분이세요?
+a | Ikki kishimiz. Deraza yonida joy bormi? | İki kişiyiz. Pencere kenarında yer var mı? | Нас двое. Есть место у окна? | Two. Is there a table by the window? | 두 명이에요. 창가 자리 있어요?
+x | Ha, marhamat. Mana menyu. | Evet, buyurun. Menü burada. | Да, пожалуйста. Вот меню. | Yes, this way. Here is the menu. | 네, 이쪽으로 오세요. 메뉴 여기 있어요.
+m | Bu taomda goʻsht bormi? | Bu yemekte et var mı? | В этом блюде есть мясо? | Is there meat in this dish? | 이 음식에 고기가 들어가요?
+x | Yoʻq, faqat sabzavot. Juda mazali. | Hayır, sadece sebze. Çok lezzetli. | Нет, только овощи. Очень вкусно. | No, only vegetables. It's delicious. | 아니요, 채소만 들어가요. 아주 맛있어요.
+m | Unda men shuni olaman. Achchiq boʻlmasin. | O zaman ben onu alayım. Acısız olsun. | Тогда я возьму это. Только не острое. | Then I'll have that. Not spicy, please. | 그럼 그걸로 주세요. 맵지 않게 해 주세요.
+a | Menga baliq va salat bering. | Bana balık ve salata lütfen. | Мне рыбу и салат, пожалуйста. | Fish and salad for me, please. | 저는 생선하고 샐러드 주세요.
+x | Albatta. Oʻn besh daqiqada tayyor boʻladi. | Tabii. On beş dakikada hazır olur. | Конечно. Будет готово через пятнадцать минут. | Certainly. It will be ready in fifteen minutes. | 네, 십오 분 후에 준비됩니다.
+M | Kecha yangi restoranga bordik. | Dün yeni bir restorana gittik. | Вчера мы ходили в новый ресторан. | Yesterday we went to a new restaurant. | 어제 새 식당에 갔어요.
+M | Odam koʻp edi va biroz kutdik. | Çok kalabalıktı, biraz bekledik. | Было много людей, и мы немного подождали. | There were a lot of people, so we waited a little. | 사람이 많아서 조금 기다렸어요.
+M | Ovqat mazali, lekin porsiya kichkina edi. | Yemek lezzetliydi ama porsiyon küçüktü. | Еда была вкусная, но порция маленькая. | The food was tasty, but the portion was small. | 음식은 맛있었지만 양이 적었어요.
+M | Shirinlik esa eng zoʻri edi. | Tatlı ise en güzeliydi. | А десерт был лучше всего. | The dessert was the best part. | 디저트가 제일 맛있었어요.
+
+@s 12 | A2 | plane | Aeroportda | Havaalanında | В аэропорту | At the airport | 공항에서
+@x a | Xodim | Görevli | Сотрудница | Airport staff | 직원
+x | Pasportingiz, iltimos. | Pasaportunuz, lütfen. | Ваш паспорт, пожалуйста. | Your passport, please. | 여권 보여 주세요.
+s | Marhamat. | Buyurun. | Вот, пожалуйста. | Here it is. | 여기 있어요.
+x | Nechta chamadoningiz bor? | Kaç bavulunuz var? | Сколько у вас чемоданов? | How many suitcases do you have? | 가방이 몇 개예요?
+s | Bitta. Bu sumkani oʻzim bilan olsam boʻladimi? | Bir tane. Bu çantayı yanıma alabilir miyim? | Один. Можно взять эту сумку с собой? | One. Can I take this bag with me? | 하나예요. 이 가방은 가지고 타도 돼요?
+x | Ha, boʻladi. Deraza yonimi yoki yoʻlak yonimi? | Evet, olur. Pencere mi, koridor mu? | Да, можно. У окна или у прохода? | Yes, you can. Window or aisle? | 네, 돼요. 창가 자리요, 통로 자리요?
+s | Deraza yoni, iltimos. Samolyot vaqtida uchadimi? | Pencere, lütfen. Uçak zamanında kalkıyor mu? | У окна, пожалуйста. Самолёт вылетает вовремя? | Window, please. Is the flight on time? | 창가로 주세요. 비행기가 제시간에 출발해요?
+x | Yoʻq, yarim soat kechikyapti. | Hayır, yarım saat gecikmeli. | Нет, он задерживается на полчаса. | No, it's half an hour late. | 아니요, 삼십 분 늦어요.
+s | Tushunarli. Rahmat. | Anladım. Teşekkürler. | Понятно. Спасибо. | I see. Thank you. | 알겠습니다. 감사합니다.
+M | Kelasi oy Istanbulga boraman. | Gelecek ay İstanbul'a gideceğim. | В следующем месяце я поеду в Стамбул. | Next month I will go to Istanbul. | 다음 달에 이스탄불에 갈 거예요.
+M | Chiptani internetdan sotib oldim. | Bileti internetten aldım. | Я купил билет в интернете. | I bought the ticket online. | 표는 인터넷으로 샀어요.
+M | Uch kun mehmonxonada qolaman. | Üç gün otelde kalacağım. | Три дня я проживу в гостинице. | I will stay at a hotel for three days. | 호텔에서 사흘 있을 거예요.
+M | Dengizni va eski koʻchalarni koʻrmoqchiman. | Denizi ve eski sokakları görmek istiyorum. | Я хочу увидеть море и старые улицы. | I want to see the sea and the old streets. | 바다와 오래된 골목을 보고 싶어요.
+
+@s 13 | A2 | bed | Mehmonxonada | Otelde | В гостинице | At the hotel | 호텔에서
+@x e | Administrator | Resepsiyonist | Администратор | Receptionist | 직원
+x | Xush kelibsiz! Broningiz bormi? | Hoş geldiniz! Rezervasyonunuz var mı? | Добро пожаловать! У вас есть бронь? | Welcome! Do you have a reservation? | 어서 오세요! 예약하셨어요?
+z | Ha, Zarina nomiga. Ikki kechaga. | Evet, Zarina adına. İki gecelik. | Да, на имя Зарина. На две ночи. | Yes, under the name Zarina. For two nights. | 네, 자리나로 예약했어요. 이틀이에요.
+x | Mana kalitingiz, uchinchi qavat. | Anahtarınız burada, üçüncü kat. | Вот ваш ключ, третий этаж. | Here is your key. Third floor. | 열쇠 여기 있어요. 삼 층이에요.
+z | Lift bormi? Chamadonim ogʻir. | Asansör var mı? Bavulum ağır. | Есть лифт? У меня тяжёлый чемодан. | Is there a lift? My suitcase is heavy. | 엘리베이터 있어요? 가방이 무거워요.
+x | Ha, chap tomonda. Nonushta yettidan oʻngacha. | Evet, solda. Kahvaltı yediden ona kadar. | Да, слева. Завтрак с семи до десяти. | Yes, on the left. Breakfast is from seven to ten. | 네, 왼쪽에 있어요. 아침 식사는 일곱 시부터 열 시까지예요.
+z | Internet paroli nima? | İnternet şifresi ne? | Какой пароль от интернета? | What is the internet password? | 인터넷 비밀번호가 뭐예요?
+x | Kalit yonidagi qogʻozda yozilgan. | Anahtarın yanındaki kâğıtta yazıyor. | Он написан на листке рядом с ключом. | It's on the paper next to your key. | 열쇠 옆 종이에 써 있어요.
+z | Rahmat, hayrli tun! | Teşekkürler, iyi geceler! | Спасибо, спокойной ночи! | Thank you, good night! | 감사합니다. 안녕히 주무세요!
+M | Mehmonxona dengiz yaqinida joylashgan. | Otel denize yakın. | Гостиница находится недалеко от моря. | The hotel is near the sea. | 호텔은 바다 근처에 있어요.
+M | Xona toza va yorugʻ. | Oda temiz ve aydınlık. | Номер чистый и светлый. | The room is clean and bright. | 방은 깨끗하고 밝아요.
+M | Xodimlar juda mehribon. | Çalışanlar çok nazik. | Персонал очень приветливый. | The staff are very kind. | 직원들이 아주 친절해요.
+M | Faqat kechasi koʻcha biroz shovqinli. | Yalnız gece sokak biraz gürültülü. | Только ночью на улице немного шумно. | Only the street is a little noisy at night. | 다만 밤에는 거리가 조금 시끄러워요.
+
+@s 14 | A2 | gift | Tugʻilgan kun | Doğum günü | День рождения | A birthday | 생일
+a | Ertaga Madinaning tugʻilgan kuni. | Yarın Madina'nın doğum günü. | Завтра день рождения Мадины. | Tomorrow is Madina's birthday. | 내일이 마디나 씨 생일이에요.
+z | Rostdanmi? Nima sovgʻa qilamiz? | Gerçekten mi? Ne hediye alacağız? | Правда? Что мы ей подарим? | Really? What shall we give her? | 정말요? 뭘 선물할까요?
+a | U kitoblarni yaxshi koʻradi. | O kitapları sever. | Она любит книги. | She likes books. | 책을 좋아해요.
+z | Yaxshi fikr. Tortni men pishiraman. | İyi fikir. Pastayı ben yaparım. | Хорошая идея. Торт я испеку сама. | Good idea. I'll bake the cake. | 좋은 생각이에요. 케이크는 제가 만들게요.
+a | Men gul va shar olaman. | Ben çiçek ve balon alırım. | Я куплю цветы и шары. | I'll buy flowers and balloons. | 저는 꽃하고 풍선을 살게요.
+z | Soat nechada yigʻilamiz? | Saat kaçta toplanıyoruz? | Во сколько собираемся? | What time shall we meet? | 몇 시에 모일까요?
+a | Oltida. Unga aytmang, bu syurpriz! | Altıda. Ona söyleme, bu bir sürpriz! | В шесть. Не говори ей, это сюрприз! | At six. Don't tell her, it's a surprise! | 여섯 시에요. 말하지 마세요, 깜짝 파티예요!
+z | Xoʻp, hech kimga aytmayman. | Tamam, kimseye söylemem. | Хорошо, никому не скажу. | OK, I won't tell anyone. | 네, 아무한테도 말 안 할게요.
+M | Aziz Madina, tugʻilgan kuningiz bilan! | Sevgili Madina, doğum günün kutlu olsun! | Дорогая Мадина, с днём рождения! | Dear Madina, happy birthday! | 마디나 씨, 생일 축하해요!
+M | Sizga sogʻliq va baxt tilaymiz. | Sana sağlık ve mutluluk dileriz. | Желаем тебе здоровья и счастья. | We wish you health and happiness. | 건강하고 행복하세요.
+M | Siz juda yaxshi doʻstsiz. | Sen çok iyi bir arkadaşsın. | Ты очень хороший друг. | You are a very good friend. | 마디나 씨는 정말 좋은 친구예요.
+M | Doim shunday kulib yuring! | Hep böyle gülümse! | Всегда так улыбайся! | Always keep smiling! | 항상 그렇게 웃으세요!
+
+@s 15 | A2 | briefcase | Yangi ish | Yeni iş | Новая работа | A new job | 새 직장
+m | Sardor, yangi ishingiz qanday? | Sardor, yeni işin nasıl? | Сардор, как твоя новая работа? | Sardor, how is your new job? | 사르도르 씨, 새 직장은 어때요?
+s | Yaxshi, lekin yoʻl uzoq. | İyi ama yol uzun. | Хорошо, но далеко ездить. | It's good, but it's far away. | 좋은데 좀 멀어요.
+m | Qancha vaqt ketadi? | Ne kadar sürüyor? | Сколько времени занимает дорога? | How long does it take? | 얼마나 걸려요?
+s | Avtobusda bir soat. Metro tezroq, lekin olomon. | Otobüsle bir saat. Metro daha hızlı ama kalabalık. | На автобусе час. На метро быстрее, но там много людей. | An hour by bus. The subway is faster but crowded. | 버스로 한 시간요. 지하철이 더 빠르지만 사람이 많아요.
+m | Hamkasblaringiz qanday? | İş arkadaşların nasıl? | А какие у тебя коллеги? | What are your colleagues like? | 동료들은 어때요?
+s | Juda ochiqkoʻngil. Menga koʻp yordam berishadi. | Çok cana yakınlar. Bana çok yardım ediyorlar. | Очень дружелюбные. Они мне много помогают. | Very friendly. They help me a lot. | 아주 친절해요. 많이 도와줘요.
+m | Bu eng muhimi! | En önemlisi bu! | Это самое главное! | That's the most important thing! | 그게 제일 중요하죠!
+s | Toʻgʻri. Ishni ham tez oʻrganyapman. | Doğru. İşi de çabuk öğreniyorum. | Верно. И работе я быстро учусь. | True. I'm learning the job quickly too. | 맞아요. 일도 빨리 배우고 있어요.
+M | Men bir oy oldin yangi ish boshladim. | Bir ay önce yeni bir işe başladım. | Месяц назад я начал новую работу. | I started a new job a month ago. | 한 달 전에 새 일을 시작했어요.
+M | Ish toʻqqizda boshlanadi va oltida tugaydi. | İş dokuzda başlıyor, altıda bitiyor. | Работа начинается в девять и заканчивается в шесть. | Work starts at nine and ends at six. | 일은 아홉 시에 시작해서 여섯 시에 끝나요.
+M | Avvaliga qiyin edi, hozir osonroq. | Başta zordu, şimdi daha kolay. | Сначала было трудно, теперь легче. | It was hard at first, but it is easier now. | 처음에는 어려웠지만 지금은 더 쉬워요.
+M | Har kuni yangi narsa oʻrganaman. | Her gün yeni bir şey öğreniyorum. | Каждый день я узнаю что-то новое. | I learn something new every day. | 매일 새로운 것을 배워요.
+
+@s 16 | A2 | cloud-sun | Ob-havo va reja | Hava ve plan | Погода и планы | Weather and plans | 날씨와 계획
+z | Ertaga nima qilasiz, Aziz? | Yarın ne yapacaksın, Aziz? | Что ты будешь делать завтра, Азиз? | What are you doing tomorrow, Aziz? | 아지즈 씨, 내일 뭐 할 거예요?
+a | Bogʻda futbol oʻynamoqchiman. | Parkta futbol oynamak istiyorum. | Хочу поиграть в футбол в парке. | I want to play football in the park. | 공원에서 축구를 하고 싶어요.
+z | Ertaga yomgʻir yogʻadi-ku! | Ama yarın yağmur yağacak! | Но завтра будет дождь! | But it's going to rain tomorrow! | 내일 비가 올 거예요!
+a | Rostdanmi? Unda kinoga boramizmi? | Gerçekten mi? O zaman sinemaya gidelim mi? | Правда? Тогда пойдём в кино? | Really? Then shall we go to the cinema? | 정말요? 그럼 영화 보러 갈까요?
+z | Boʻladi! Qaysi film? | Olur! Hangi film? | Давай! На какой фильм? | Sure! Which film? | 좋아요! 무슨 영화요?
+a | Yangi komediya chiqdi. Juda kulgili, deyishyapti. | Yeni bir komedi çıktı. Çok komikmiş. | Вышла новая комедия. Говорят, очень смешная. | There's a new comedy. They say it's very funny. | 새 코미디 영화가 나왔어요. 아주 재미있대요.
+z | Zoʻr. Soat uchda kinoteatr oldida. | Harika. Saat üçte sinemanın önünde. | Отлично. В три часа у кинотеатра. | Great. At three, in front of the cinema. | 좋아요. 세 시에 극장 앞에서 만나요.
+a | Kelishdik! Soyabonni unutmang. | Anlaştık! Şemsiyeni unutma. | Договорились! Не забудь зонт. | Deal! Don't forget your umbrella. | 네! 우산 잊지 마세요.
+M | Bizning shaharda toʻrt fasl bor. | Bizim şehrimizde dört mevsim yaşanır. | В нашем городе четыре времени года. | There are four seasons in our city. | 우리 도시에는 사계절이 있어요.
+M | Yoz juda issiq, qish esa sovuq. | Yaz çok sıcak, kış ise soğuk. | Лето очень жаркое, а зима холодная. | Summer is very hot, and winter is cold. | 여름은 아주 덥고 겨울은 추워요.
+M | Men eng koʻp bahorni yaxshi koʻraman. | En çok ilkbaharı severim. | Больше всего я люблю весну. | I like spring the most. | 저는 봄을 제일 좋아해요.
+M | Bahorda daraxtlar gullaydi. | İlkbaharda ağaçlar çiçek açar. | Весной цветут деревья. | In spring the trees blossom. | 봄에는 나무에 꽃이 피어요.
+
+@s 17 | B1 | briefcase | Ish suhbati | İş görüşmesi | Собеседование | A job interview | 면접
+@x a | Menejer | Müdür | Менеджер | Manager | 매니저
+x | Oʻzingiz haqingizda biroz gapirib bering. | Biraz kendinizden bahseder misiniz? | Расскажите немного о себе. | Could you tell me a little about yourself? | 자기소개를 해 주세요.
+s | Men besh yildan beri savdo sohasida ishlayman. | Beş yıldır satış alanında çalışıyorum. | Я пять лет работаю в сфере продаж. | I have worked in sales for five years. | 저는 오 년 동안 판매 일을 했습니다.
+x | Nega ishingizni oʻzgartirmoqchisiz? | Neden iş değiştirmek istiyorsunuz? | Почему вы хотите сменить работу? | Why do you want to change your job? | 왜 직장을 옮기려고 하세요?
+s | Yangi tajriba orttirmoqchiman va kompaniyangiz menga yoqadi. | Yeni deneyim kazanmak istiyorum ve şirketinizi beğeniyorum. | Хочу получить новый опыт, и мне нравится ваша компания. | I want to gain new experience, and I like your company. | 새로운 경험을 쌓고 싶고, 이 회사가 마음에 듭니다.
+x | Qaysi tillarda gaplashasiz? | Hangi dilleri konuşuyorsunuz? | На каких языках вы говорите? | Which languages do you speak? | 어떤 언어를 할 수 있으세요?
+s | Oʻzbekcha, ruscha va biroz inglizcha. | Özbekçe, Rusça ve biraz İngilizce. | На узбекском, русском и немного на английском. | Uzbek, Russian and a little English. | 우즈베크어, 러시아어, 그리고 영어를 조금 합니다.
+x | Agar ishga olsak, qachon boshlay olasiz? | Sizi işe alırsak ne zaman başlayabilirsiniz? | Если мы вас возьмём, когда вы сможете начать? | If we hire you, when can you start? | 합격하면 언제부터 일할 수 있으세요?
+s | Kelasi oyning boshidan. | Gelecek ayın başından itibaren. | С начала следующего месяца. | From the beginning of next month. | 다음 달 초부터 가능합니다.
+M | Ish suhbatiga yaxshi tayyorlanish kerak. | İş görüşmesine iyi hazırlanmak gerekir. | К собеседованию нужно хорошо подготовиться. | You should prepare well for a job interview. | 면접은 잘 준비해야 해요.
+M | Avval kompaniya haqida maʼlumot toʻplang. | Önce şirket hakkında bilgi toplayın. | Сначала соберите информацию о компании. | First, find out about the company. | 먼저 회사에 대해 알아보세요.
+M | Savollarga qisqa va aniq javob bering. | Sorulara kısa ve net cevap verin. | Отвечайте на вопросы кратко и ясно. | Answer the questions briefly and clearly. | 질문에 짧고 분명하게 대답하세요.
+M | Bilmasangiz, rostini ayting. | Bilmiyorsanız dürüstçe söyleyin. | Если не знаете, честно скажите об этом. | If you don't know something, say so honestly. | 모르면 솔직하게 말하세요.
+M | Oxirida savol berishni ham unutmang. | Sonunda soru sormayı da unutmayın. | В конце не забудьте задать свои вопросы. | And don't forget to ask questions at the end. | 마지막에 질문하는 것도 잊지 마세요.
+
+@s 18 | B1 | smartphone | Telefon taʼmirda | Telefon tamirde | Телефон в ремонте | Getting a phone repaired | 휴대폰 수리
+@x e | Usta | Tamirci | Мастер | Repairman | 수리 기사
+z | Telefonim yonmayapti. Koʻrib bera olasizmi? | Telefonum açılmıyor. Bakabilir misiniz? | Мой телефон не включается. Можете посмотреть? | My phone won't turn on. Could you have a look? | 휴대폰이 안 켜져요. 좀 봐 주시겠어요?
+x | Albatta. Suvga tushmaganmi? | Tabii. Suya düştü mü? | Конечно. Он не падал в воду? | Of course. Did it fall into water? | 그럼요. 물에 빠뜨리셨어요?
+z | Yoʻq, lekin kecha yerga tushib ketdi. | Hayır ama dün yere düştü. | Нет, но вчера он упал на пол. | No, but it fell on the floor yesterday. | 아니요, 어제 바닥에 떨어뜨렸어요.
+x | Ekran sogʻlom, demak, muammo batareyada boʻlishi mumkin. | Ekran sağlam, demek ki sorun bataryada olabilir. | Экран целый, значит, дело может быть в аккумуляторе. | The screen is fine, so it may be the battery. | 화면은 괜찮으니까 배터리 문제일 수도 있어요.
+z | Suratlarim oʻchib ketmaydimi? | Fotoğraflarım silinmez, değil mi? | Мои фотографии не удалятся? | I won't lose my photos, will I? | 사진이 지워지지는 않겠죠?
+x | Xavotir olmang, maʼlumotlaringiz saqlanadi. | Merak etmeyin, verileriniz korunur. | Не волнуйтесь, данные сохранятся. | Don't worry, your data will be safe. | 걱정하지 마세요. 데이터는 그대로 있어요.
+z | Qancha turadi va qachon tayyor boʻladi? | Ne kadar tutar ve ne zaman hazır olur? | Сколько это стоит и когда будет готово? | How much will it cost, and when will it be ready? | 얼마이고 언제 다 돼요?
+x | Oʻttiz dollar. Ertaga tushdan keyin olib ketsangiz boʻladi. | Otuz dolar. Yarın öğleden sonra alabilirsiniz. | Тридцать долларов. Можете забрать завтра после обеда. | Thirty dollars. You can pick it up tomorrow afternoon. | 삼십 달러예요. 내일 오후에 찾아가세요.
+M | Telefoningiz uzoq xizmat qilishini xohlaysizmi? | Telefonunuzun uzun ömürlü olmasını ister misiniz? | Хотите, чтобы телефон служил долго? | Do you want your phone to last a long time? | 휴대폰을 오래 쓰고 싶으세요?
+M | Uni juda issiq joyda qoldirmang. | Onu çok sıcak yerde bırakmayın. | Не оставляйте его в очень жарком месте. | Don't leave it in a very hot place. | 너무 더운 곳에 두지 마세요.
+M | Ilovalarni vaqtida yangilab turing. | Uygulamaları zamanında güncelleyin. | Вовремя обновляйте приложения. | Update your apps on time. | 앱을 제때 업데이트하세요.
+M | Muhim suratlardan zaxira nusxa oling. | Önemli fotoğrafları yedekleyin. | Делайте резервные копии важных фотографий. | Back up your important photos. | 중요한 사진은 백업하세요.
+M | Parolingizni hech kimga aytmang. | Şifrenizi kimseye söylemeyin. | Никому не говорите свой пароль. | Don't tell anyone your password. | 비밀번호는 아무에게도 알려 주지 마세요.
+
+@s 19 | B1 | handshake | Ulgurji savdo | Toptan satış | Оптовая сделка | A wholesale deal | 도매 거래
+@x a | Yetkazib beruvchi | Tedarikçi | Поставщица | Supplier | 공급업체 직원
+a | Bolalar poyabzalining ulgurji narxi qancha? | Çocuk ayakkabılarının toptan fiyatı ne kadar? | Какая оптовая цена на детскую обувь? | What is the wholesale price of the children's shoes? | 아동 신발 도매 가격이 얼마예요?
+x | Bir jufti sakkiz dollar, eng kami ellik juft. | Çifti sekiz dolar, en az elli çift. | Восемь долларов за пару, минимум пятьдесят пар. | Eight dollars a pair, minimum fifty pairs. | 한 켤레에 팔 달러이고, 최소 오십 켤레예요.
+a | Ikki yuz juft olsak, chegirma qilasizmi? | İki yüz çift alırsak indirim yapar mısınız? | Если возьмём двести пар, сделаете скидку? | If we take two hundred pairs, will you give us a discount? | 이백 켤레를 사면 할인해 주시겠어요?
+x | Unda yetti dollardan beramiz. | O zaman yedi dolardan veririz. | Тогда отдадим по семь долларов. | Then we can do seven dollars each. | 그러면 칠 달러에 드릴게요.
+a | Sifatiga ishonch hosil qilish uchun namuna olsam boʻladimi? | Kaliteden emin olmak için numune alabilir miyim? | Можно взять образец, чтобы проверить качество? | Could I have a sample to check the quality? | 품질을 확인하고 싶은데 샘플을 받을 수 있어요?
+x | Albatta, ertaga joʻnatamiz. | Elbette, yarın göndeririz. | Конечно, отправим завтра. | Of course, we'll send one tomorrow. | 물론이죠. 내일 보내 드릴게요.
+a | Toʻlov qanday boʻladi? | Ödeme nasıl olacak? | Как будет проходить оплата? | How do we pay? | 결제는 어떻게 하나요?
+x | Yarmi oldindan, qolgani yetkazib berilganda. | Yarısı peşin, kalanı teslimatta. | Половина заранее, остальное при доставке. | Half in advance, the rest on delivery. | 반은 먼저, 나머지는 배송할 때 내시면 돼요.
+M | Hurmatli mijoz, buyurtmangiz qabul qilindi. | Sayın müşterimiz, siparişiniz alındı. | Уважаемый клиент, ваш заказ принят. | Dear customer, your order has been received. | 고객님, 주문이 접수되었습니다.
+M | Tovar uch ish kunida tayyor boʻladi. | Ürünler üç iş gününde hazır olacak. | Товар будет готов через три рабочих дня. | The goods will be ready in three working days. | 상품은 영업일 기준 삼 일 후에 준비됩니다.
+M | Joʻnatilgandan keyin sizga kuzatuv raqamini yuboramiz. | Gönderimden sonra size takip numarasını ileteceğiz. | После отправки мы пришлём вам номер для отслеживания. | After shipping, we will send you a tracking number. | 발송 후에 운송장 번호를 보내 드리겠습니다.
+M | Savollaringiz boʻlsa, bizga yozing. | Sorularınız olursa bize yazın. | Если у вас есть вопросы, напишите нам. | If you have any questions, please write to us. | 질문이 있으시면 연락 주세요.
+
+@s 20 | B1 | book-open | Til oʻrganish | Dil öğrenmek | Изучение языка | Learning a language | 언어 배우기
+m | Zarina, tilni qanday qilib bunchalik tez oʻrgandingiz? | Zarina, dili nasıl bu kadar çabuk öğrendin? | Зарина, как ты так быстро выучила язык? | Zarina, how did you learn the language so quickly? | 자리나 씨, 어떻게 말을 그렇게 빨리 배웠어요?
+z | Har kuni yigirma daqiqa mashq qildim. | Her gün yirmi dakika çalıştım. | Я занималась каждый день по двадцать минут. | I practised for twenty minutes every day. | 매일 이십 분씩 연습했어요.
+m | Faqat yigirma daqiqami? | Sadece yirmi dakika mı? | Всего двадцать минут? | Only twenty minutes? | 이십 분만요?
+z | Ha, muhimi — uzilish qilmaslik. | Evet, önemli olan ara vermemek. | Да, главное — не делать перерывов. | Yes, the important thing is not to skip days. | 네, 중요한 건 쉬지 않는 거예요.
+m | Men xato qilishdan uyalaman. | Ben hata yapmaktan utanıyorum. | А я стесняюсь делать ошибки. | I'm embarrassed about making mistakes. | 저는 틀릴까 봐 부끄러워요.
+z | Xato qilmasdan oʻrganib boʻlmaydi. Men ham koʻp adashganman. | Hata yapmadan öğrenilmez. Ben de çok hata yaptım. | Без ошибок не научишься. Я тоже много ошибалась. | You can't learn without mistakes. I made a lot too. | 틀리지 않고는 배울 수 없어요. 저도 많이 틀렸어요.
+m | Haqsiz. Bugundan boshlayman! | Haklısın. Bugün başlıyorum! | Ты права. Начну сегодня же! | You're right. I'll start today! | 맞아요. 오늘부터 시작할게요!
+z | Istasangiz, birga gaplashib mashq qilamiz. | İstersen birlikte konuşarak çalışalım. | Если хочешь, будем вместе практиковаться в разговоре. | If you like, we can practise speaking together. | 원하면 같이 말하기 연습을 해요.
+M | Yangi til oʻrganish — yangi eshik ochishdir. | Yeni bir dil öğrenmek yeni bir kapı açmaktır. | Учить новый язык — значит открывать новую дверь. | Learning a new language is like opening a new door. | 새 언어를 배우는 것은 새 문을 여는 것과 같아요.
+M | Avval eng kerakli soʻzlarni yodlang. | Önce en gerekli kelimeleri ezberleyin. | Сначала выучите самые нужные слова. | First, learn the most useful words. | 먼저 꼭 필요한 단어를 외우세요.
+M | Keyin ularni gaplarda ishlating. | Sonra onları cümlelerde kullanın. | Затем используйте их в предложениях. | Then use them in sentences. | 그다음에 문장에서 써 보세요.
+M | Koʻp tinglang, chunki quloq ham oʻrganadi. | Çok dinleyin, çünkü kulak da öğrenir. | Много слушайте, ведь слух тоже учится. | Listen a lot, because your ears learn too. | 귀도 배우니까 많이 들으세요.
+M | Eng muhimi — sabr va mashq. | En önemlisi sabır ve pratik. | Самое главное — терпение и практика. | Most of all, you need patience and practice. | 가장 중요한 것은 인내와 연습이에요.
+
+@s 21 | B1 | message-square | Shaharmi yoki qishloqmi? | Şehir mi, köy mü? | Город или деревня? | City or village? | 도시와 시골
+a | Sizningcha, qayerda yashash yaxshiroq: shahardami yoki qishloqda? | Sence nerede yaşamak daha iyi: şehirde mi, köyde mi? | Как ты думаешь, где лучше жить: в городе или в деревне? | Where do you think it's better to live, in the city or in a village? | 도시와 시골 중 어디에서 사는 게 더 좋다고 생각해요?
+m | Menimcha, shaharda, chunki ish koʻproq. | Bence şehirde, çünkü daha çok iş var. | По-моему, в городе, потому что там больше работы. | In the city, I think, because there are more jobs. | 도시요. 일자리가 더 많으니까요.
+a | Toʻgʻri, lekin shaharda havo iflos va shovqin koʻp. | Doğru ama şehirde hava kirli ve gürültü çok. | Верно, но в городе грязный воздух и много шума. | True, but the air is dirty and it's noisy. | 맞아요. 하지만 도시는 공기가 나쁘고 시끄러워요.
+m | Bunga qoʻshilaman. Ammo kasalxona va maktablar yaqin. | Buna katılıyorum. Ama hastane ve okullar yakın. | С этим я согласна. Но больницы и школы рядом. | I agree. But hospitals and schools are close. | 그건 그래요. 그래도 병원과 학교가 가까워요.
+a | Qishloqda esa odamlar bir-birini taniydi. | Köyde ise insanlar birbirini tanır. | Зато в деревне люди знают друг друга. | In a village, though, people know each other. | 시골에서는 사람들이 서로 잘 알아요.
+m | Ha, bu katta afzallik. | Evet, bu büyük bir avantaj. | Да, это большое преимущество. | Yes, that's a big advantage. | 네, 그건 큰 장점이에요.
+a | Balki shahar yaqinidagi qishloq eng yaxshisidir. | Belki de en iyisi şehre yakın bir köydür. | Может быть, лучше всего деревня недалеко от города. | Maybe a village near the city is best. | 어쩌면 도시 근처의 시골이 제일 좋을지도 몰라요.
+m | Mana shu fikr menga yoqdi! | İşte bu fikri beğendim! | Вот эта мысль мне нравится! | Now that's an idea I like! | 그 생각은 정말 마음에 들어요!
+M | Koʻp odamlar ish topish uchun shaharga koʻchadi. | Birçok insan iş bulmak için şehre taşınıyor. | Многие люди переезжают в город, чтобы найти работу. | Many people move to the city to find work. | 많은 사람들이 일자리를 찾아 도시로 이사해요.
+M | Shaharda imkoniyat koʻp, lekin hayot qimmat. | Şehirde imkân çok ama hayat pahalı. | В городе много возможностей, но жизнь дорогая. | There are many opportunities in the city, but life is expensive. | 도시에는 기회가 많지만 생활비가 비싸요.
+M | Qishloqda havo toza va hayot tinchroq. | Köyde hava temiz ve hayat daha sakin. | В деревне чистый воздух и жизнь спокойнее. | In a village the air is clean and life is calmer. | 시골은 공기가 깨끗하고 생활이 더 조용해요.
+M | Har birining yaxshi va yomon tomoni bor. | Her birinin iyi ve kötü yanı var. | У каждого места есть плюсы и минусы. | Each has its good and bad sides. | 둘 다 장점과 단점이 있어요.
+
+@s 22 | B1 | camera | Yoʻqolgan sumka | Kaybolan çanta | Потерянная сумка | The lost bag | 잃어버린 가방
+z | Sardor, nega bunchalik xafasiz? | Sardor, neden bu kadar üzgünsün? | Сардор, почему ты такой грустный? | Sardor, why are you so upset? | 사르도르 씨, 왜 그렇게 우울해요?
+s | Kecha poyezdda sumkamni qoldirib ketibman. | Dün trende çantamı unutmuşum. | Вчера я забыл сумку в поезде. | I left my bag on the train yesterday. | 어제 기차에 가방을 두고 내렸어요.
+z | Voy! Ichida nima bor edi? | Eyvah! İçinde ne vardı? | Ой! А что в ней было? | Oh no! What was in it? | 어머! 안에 뭐가 있었어요?
+s | Hujjatlarim va noutbukim. | Belgelerim ve dizüstü bilgisayarım. | Мои документы и ноутбук. | My documents and my laptop. | 서류하고 노트북요.
+z | Vokzalga qoʻngʻiroq qilib koʻrdingizmi? | Garı aradın mı? | Ты звонил на вокзал? | Have you tried calling the station? | 역에 전화해 봤어요?
+s | Ha, topilsa, xabar berishar ekan. | Evet, bulunursa haber vereceklermiş. | Да, сказали, что сообщат, если найдут. | Yes, they said they'd let me know if it's found. | 네, 찾으면 연락해 준다고 했어요.
+z | Xavotir olmang. Mening sumkam ham bir marta topilgan. | Merak etme. Benim çantam da bir kere bulunmuştu. | Не волнуйся. Мою сумку однажды тоже нашли. | Don't worry. My bag was found once too. | 걱정하지 마세요. 제 가방도 한 번 찾은 적이 있어요.
+s | Oʻ, telefonim jiringlayapti. Bu vokzaldan! | Ah, telefonum çalıyor. Gardan arıyorlar! | О, мой телефон звонит. Это с вокзала! | Oh, my phone's ringing. It's the station! | 어, 전화가 와요. 역이에요!
+M | Bir kuni men avtobusda hamyonimni yoʻqotdim. | Bir gün otobüste cüzdanımı kaybettim. | Однажды я потерял в автобусе кошелёк. | One day I lost my wallet on the bus. | 어느 날 버스에서 지갑을 잃어버렸어요.
+M | Uni topolmayman deb oʻylagan edim. | Onu bulamayacağımı sanmıştım. | Я думал, что уже не найду его. | I thought I would never find it. | 못 찾을 거라고 생각했어요.
+M | Ammo kechqurun notanish odam qoʻngʻiroq qildi. | Ama akşam tanımadığım biri aradı. | Но вечером мне позвонил незнакомый человек. | But in the evening a stranger called me. | 그런데 저녁에 모르는 사람이 전화했어요.
+M | U hamyonni topib, ichidan raqamimni koʻribdi. | Cüzdanı bulmuş ve içinde numaramı görmüş. | Он нашёл кошелёк и увидел внутри мой номер. | He had found the wallet and seen my number inside. | 지갑을 찾아서 안에 있는 제 번호를 봤대요.
+M | Dunyoda yaxshi odamlar koʻp ekan. | Dünyada iyi insanlar çokmuş. | Оказывается, в мире много хороших людей. | There really are many good people in the world. | 세상에는 좋은 사람이 많아요.
+
+@s 23 | B1 | leaf | Tabiatni asrash | Doğayı korumak | Берегите природу | Protecting nature | 환경 보호
+a | Nega bozorga oʻz sumkangiz bilan borasiz? | Neden pazara kendi çantanla gidiyorsun? | Почему ты ходишь на рынок со своей сумкой? | Why do you take your own bag to the market? | 왜 시장에 자기 가방을 가져가요?
+z | Plastik paketni kamroq ishlatish uchun. | Daha az plastik poşet kullanmak için. | Чтобы меньше пользоваться пластиковыми пакетами. | To use fewer plastic bags. | 비닐봉지를 덜 쓰려고요.
+a | Bitta odam nimani oʻzgartira oladi? | Bir kişi neyi değiştirebilir ki? | Что может изменить один человек? | What can one person change? | 한 사람이 뭘 바꿀 수 있을까요?
+z | Agar hamma shunday desa, hech narsa oʻzgarmaydi. | Herkes böyle derse hiçbir şey değişmez. | Если все так скажут, ничего не изменится. | If everyone says that, nothing will change. | 모두 그렇게 말하면 아무것도 안 바뀌어요.
+a | Haqsiz. Yana nima qilish mumkin? | Haklısın. Başka ne yapılabilir? | Ты права. А что ещё можно сделать? | You're right. What else can we do? | 맞아요. 또 뭘 할 수 있어요?
+z | Suv va chiroqni tejash, daraxt ekish. | Su ve elektriği tasarruflu kullanmak, ağaç dikmek. | Экономить воду и свет, сажать деревья. | Save water and electricity, and plant trees. | 물과 전기를 아끼고 나무를 심는 거예요.
+a | Bahorda bogʻda birga daraxt ekamizmi? | İlkbaharda parkta birlikte ağaç dikelim mi? | Давай весной вместе посадим деревья в парке? | Shall we plant trees in the park together in spring? | 봄에 공원에서 같이 나무를 심을까요?
+z | Jonim bilan! Doʻstlarni ham chaqiramiz. | Seve seve! Arkadaşları da çağırırız. | С удовольствием! И друзей позовём. | I'd love to! Let's invite our friends too. | 좋아요! 친구들도 부르죠.
+M | Yer — bizning umumiy uyimiz. | Dünya bizim ortak evimizdir. | Земля — наш общий дом. | The Earth is our shared home. | 지구는 우리 모두의 집이에요.
+M | Har yili tonnalab plastik dengizga tushadi. | Her yıl tonlarca plastik denize karışıyor. | Каждый год тонны пластика попадают в море. | Every year tons of plastic end up in the sea. | 해마다 많은 플라스틱이 바다로 들어가요.
+M | Lekin kichik odatlar ham foyda beradi. | Ama küçük alışkanlıklar da işe yarar. | Но даже маленькие привычки помогают. | But even small habits help. | 하지만 작은 습관도 도움이 돼요.
+M | Chiroqni oʻchiring, suvni behuda oqizmang. | Işığı kapatın, suyu boşa akıtmayın. | Выключайте свет, не лейте воду зря. | Turn off the lights and don't waste water. | 불을 끄고 물을 아껴 쓰세요.
+M | Bugun ekilgan daraxt ertaga soya beradi. | Bugün dikilen ağaç yarın gölge verir. | Дерево, посаженное сегодня, завтра даст тень. | A tree planted today gives shade tomorrow. | 오늘 심은 나무가 내일 그늘이 됩니다.
+
+@s 24 | B1 | users | Mehmonda | Misafirlikte | В гостях | Visiting friends | 초대
+m | Kiring, kiring! Kutib turgan edik. | Buyurun, buyurun! Sizi bekliyorduk. | Заходите, заходите! Мы вас ждали. | Come in, come in! We were expecting you. | 어서 들어오세요! 기다리고 있었어요.
+s | Taklif uchun rahmat. Mana, sizga kichik sovgʻa. | Davetiniz için teşekkürler. Size küçük bir hediye. | Спасибо за приглашение. Вот вам небольшой подарок. | Thank you for inviting us. Here's a small gift. | 초대해 주셔서 감사합니다. 작은 선물이에요.
+m | Ovora boʻlibsiz! Oʻtiring, choy tayyor. | Zahmet etmişsiniz! Oturun, çay hazır. | Не стоило беспокоиться! Садитесь, чай готов. | You shouldn't have! Sit down, the tea is ready. | 이러지 않으셔도 되는데요! 앉으세요. 차가 준비됐어요.
+s | Dasturxon juda chiroyli! Hammasini oʻzingiz pishirdingizmi? | Sofra çok güzel! Hepsini kendiniz mi yaptınız? | Какой красивый стол! Вы всё сами приготовили? | What a beautiful table! Did you cook everything yourself? | 상이 정말 멋지네요! 다 직접 만드셨어요?
+m | Palovni erim pishirdi, somsani esa men. | Pilavı eşim yaptı, böreği ben. | Плов приготовил муж, а самсу я. | My husband made the plov, and I made the samsa. | 플로프는 남편이 만들고 만두는 제가 만들었어요.
+s | Juda mazali! Retseptini yozib berasizmi? | Çok lezzetli! Tarifini yazar mısınız? | Очень вкусно! Напишете рецепт? | It's delicious! Could you write down the recipe? | 정말 맛있어요! 요리법을 적어 주시겠어요?
+m | Albatta. Yana oling, tortinmang. | Tabii. Biraz daha alın, çekinmeyin. | Конечно. Берите ещё, не стесняйтесь. | Of course. Have some more, don't be shy. | 그럼요. 사양하지 말고 더 드세요.
+s | Rahmat, toʻydim. Keyingi safar biznikiga keling! | Teşekkürler, doydum. Bir dahaki sefere siz bize gelin! | Спасибо, я наелся. В следующий раз приходите к нам! | Thank you, I'm full. Next time come to our place! | 감사합니다. 배불러요. 다음에는 저희 집에 오세요!
+M | Oʻzbekistonda mehmon juda hurmat qilinadi. | Özbekistan'da misafire çok saygı gösterilir. | В Узбекистане к гостям относятся с большим уважением. | In Uzbekistan, guests are treated with great respect. | 우즈베키스탄에서는 손님을 아주 소중하게 생각해요.
+M | Mehmonga avval non va choy tortiladi. | Misafire önce ekmek ve çay ikram edilir. | Гостю сначала подают хлеб и чай. | First, the guest is offered bread and tea. | 손님에게 먼저 빵과 차를 드려요.
+M | Keyin palov yoki boshqa issiq taom keladi. | Sonra pilav ya da başka bir sıcak yemek gelir. | Потом приносят плов или другое горячее блюдо. | Then comes plov or another hot dish. | 그다음에 플로프나 다른 따뜻한 음식이 나와요.
+M | Mehmon quruq qoʻl bilan kelmaydi. | Misafir eli boş gelmez. | Гость не приходит с пустыми руками. | A guest does not come empty-handed. | 손님은 빈손으로 오지 않아요.
+M | Suhbat koʻpincha yarim tungacha davom etadi. | Sohbet çoğu zaman gece yarısına kadar sürer. | Беседа часто длится до полуночи. | The conversation often lasts until midnight. | 이야기는 자주 자정까지 이어져요.

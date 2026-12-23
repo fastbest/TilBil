@@ -1,0 +1,182 @@
+@unit Tajriba va xotira | Опыт и воспоминания | Experiences and memories | «Hiç ...dın mı?» va hikoya qilish | «Ты когда-нибудь ...?» и рассказ | «Have you ever ...?» and telling a story | book-open | B1
+Hiç Türkiye'ye gittin mi? | Hech Turkiyaga borganmisan? | Ты когда-нибудь был в Турции? | Have you ever been to Türkiye?
+İki kere gittim. | Ikki marta borganman. | Я был там два раза. | I have been there twice.
+Hayatımda hiç deniz görmedim. | Umrimda dengiz koʻrmaganman. | Я никогда в жизни не видел моря. | I have never seen the sea in my life.
+Çocukken köyde yaşıyordum. | Bolaligimda qishloqda yashardim. | В детстве я жил в деревне. | As a child I lived in a village. | -ken — «...ganda, paytida»; -yordu — «...ardi». | -ken — «когда», -yordu — длительное прошедшее. | -ken means «while, when»; -yordu is the past continuous.
+Eskiden her yaz dedeme giderdik. | Ilgari har yoz bobomnikiga borardik. | Раньше каждое лето мы ездили к дедушке. | We used to go to my grandfather's every summer.
+O günü hiç unutmam. | Oʻsha kunni hech unutmayman. | Я никогда не забуду тот день. | I will never forget that day.
+--
+önce | avval | сначала | first
+sonra | keyin | потом | then
+o sırada | oʻsha payt | в это время | at that moment
+birden | birdan | вдруг | suddenly
+sonunda | oxirida, nihoyat | в конце концов | in the end
+hatırlamak | eslamoq | помнить, вспоминать | to remember
+--
+Ben gelince onlar gitmişti. | Men kelganimda ular ketib boʻlgan edi. | Когда я пришёл, они уже ушли. | When I arrived, they had already left. | -ince — «...ganda, ...gach». | -ince — «когда, как только». | -ince means «when, once».
+Yolda yürürken onu gördüm. | Yoʻlda ketayotib uni koʻrdim. | Я увидел его, когда шёл по дороге. | I saw him while walking on the road.
+Kapıyı açtım ve şaşırdım. | Eshikni ochdim va hayron qoldim. | Я открыл дверь и удивился. | I opened the door and was surprised.
+Meğer hepsi beni bekliyormuş. | Aslida hammasi meni kutayotgan ekan. | Оказывается, все ждали меня. | It turned out they were all waiting for me.
+Çok güldük. | Juda kuldik. | Мы очень смеялись. | We laughed a lot.
+Keşke sen de orada olsaydın. | Qani edi, sen ham oʻsha yerda boʻlsang. | Жаль, что тебя там не было. | I wish you had been there.
+
+@unit Fikr bildirish | Выражение мнения | Giving opinions | Menimcha, qoʻshilaman, qoʻshilmayman | По-моему, согласен, не согласен | I think, I agree, I disagree | message-square | B1
+bence | menimcha | по-моему | in my opinion
+sence | seningcha | по-твоему | in your opinion
+haklısın | haqsan | ты прав | you are right
+katılıyorum | qoʻshilaman | я согласен | I agree
+katılmıyorum | qoʻshilmayman | я не согласен | I disagree
+emin değilim | ishonchim komil emas | я не уверен | I am not sure
+--
+Bence bu iyi bir fikir. | Menimcha, bu yaxshi fikr. | По-моему, это хорошая идея. | I think this is a good idea.
+Sana katılıyorum ama bir sorun var. | Senga qoʻshilaman, lekin bitta muammo bor. | Я согласен с тобой, но есть одна проблема. | I agree with you, but there is a problem.
+Bana göre çok pahalı. | Menga qolsa, juda qimmat. | Как по мне, слишком дорого. | To me it is too expensive.
+Ne düşünüyorsun? | Nima deb oʻylaysan? | Что ты думаешь? | What do you think?
+Haklı olabilirsin. | Haq boʻlishing mumkin. | Возможно, ты прав. | You may be right.
+Bunu hiç düşünmemiştim. | Bu haqda umuman oʻylamagan ekanman. | Я об этом даже не думал. | I had never thought of that.
+--
+çünkü | chunki | потому что | because
+bu yüzden | shuning uchun | поэтому | that is why
+ama | lekin | но | but
+yine de | shunga qaramay | всё-таки | still, even so
+örneğin | masalan | например | for example
+üstelik | buning ustiga | к тому же | moreover
+--
+Pahalı ama kaliteli. | Qimmat, lekin sifatli. | Дорого, но качественно. | Expensive but good quality.
+Yağmur yağdığı için gelemedik. | Yomgʻir yoqqani uchun kela olmadik. | Мы не смогли прийти, потому что шёл дождь. | We couldn't come because it was raining. | -dığı için — «...gani uchun». | -dığı için — «из-за того, что». | -dığı için means «because».
+Geç kaldım, bu yüzden özür dilerim. | Kechikdim, shuning uchun uzr soʻrayman. | Я опоздал, поэтому прошу прощения. | I was late, so I apologise.
+Zor olsa da vazgeçmem. | Qiyin boʻlsa ham voz kechmayman. | Хоть и трудно, я не сдамся. | Even if it is hard, I won't give up.
+Bu konuda farklı düşünüyorum. | Bu borada boshqacha fikrdaman. | Я думаю об этом иначе. | I see this differently.
+Konuyu değiştirmeyelim. | Mavzuni oʻzgartirmaylik. | Давайте не менять тему. | Let's not change the subject.
+
+@unit Shart va maslahat | Условие и совет | Conditions and advice | «-sa / -se» va maslahat berish | «-sa / -se» и советы | «-sa / -se» and giving advice | circle-help | B1
+eğer | agar | если | if
+Vaktim olursa gelirim. | Vaqtim boʻlsa, kelaman. | Если будет время, приду. | If I have time, I'll come. | -sa/-se oʻzbekchadagi bilan bir xil. | -sa/-se — «если». | -sa/-se means «if».
+Yağmur yağarsa evde kalırız. | Yomgʻir yogʻsa, uyda qolamiz. | Если пойдёт дождь, останемся дома. | If it rains, we'll stay at home.
+Yardım lazım olursa ara. | Yordam kerak boʻlsa, qoʻngʻiroq qil. | Если понадобится помощь, звони. | Call me if you need help.
+Param olsa bir ev alırdım. | Pulim boʻlsa, uy olardim. | Были бы деньги, я бы купил дом. | If I had money, I would buy a house.
+Yerinde olsam kabul ederdim. | Oʻrningda boʻlsam, rozi boʻlardim. | На твоём месте я бы согласился. | If I were you, I would accept.
+--
+tavsiye | tavsiya | совет | advice
+denemek | sinab koʻrmoq | пробовать | to try
+dikkat etmek | eʼtibor bermoq | обращать внимание | to pay attention
+vazgeçmek | voz kechmoq | отказываться | to give up
+başarmak | uddalamoq | справиться, добиться | to succeed
+acele etmek | shoshilmoq | торопиться | to hurry
+--
+Bir uzmana danışsan iyi olur. | Mutaxassis bilan maslahatlashsang yaxshi boʻladi. | Лучше посоветоваться со специалистом. | You had better ask an expert.
+Acele etme, iyice düşün. | Shoshilma, yaxshilab oʻyla. | Не торопись, подумай хорошенько. | Don't hurry, think it over.
+Bunu yapmamalısın. | Buni qilmasliging kerak. | Тебе не стоит этого делать. | You shouldn't do this.
+Denemeden bilemezsin. | Sinab koʻrmasdan bila olmaysan. | Не попробуешь — не узнаешь. | You can't know without trying.
+Kendine dikkat et. | Oʻzingni ehtiyot qil. | Береги себя. | Take care of yourself.
+Merak etme, her şey düzelir. | Xavotir olma, hammasi yaxshi boʻladi. | Не волнуйся, всё наладится. | Don't worry, everything will be fine.
+
+@unit His-tuygʻular | Чувства | Feelings | Kayfiyat, uzr va qoʻllab-quvvatlash | Настроение, извинение и поддержка | Mood, apologies and support | heart | B1
+mutlu | baxtli | счастливый | happy
+üzgün | xafa | грустный | sad
+kızgın | jahli chiqqan | сердитый | angry
+heyecanlı | hayajonli | взволнованный | excited
+gergin | asabiy, tarang | напряжённый | tense
+gururlu | magʻrur, faxrlangan | гордый | proud
+--
+Neden üzgünsün? | Nega xafasan? | Почему ты грустный? | Why are you sad?
+Bana kızdın mı? | Mendan jahling chiqdimi? | Ты на меня рассердился? | Are you angry with me?
+Seninle gurur duyuyorum. | Sen bilan faxrlanaman. | Я горжусь тобой. | I am proud of you.
+Çok heyecanlıyım. | Juda hayajondaman. | Я очень волнуюсь. | I am very excited.
+Seni özledim. | Seni sogʻindim. | Я по тебе соскучился. | I miss you.
+Buna çok sevindim. | Bundan juda xursand boʻldim. | Я очень этому рад. | I am very glad about this.
+--
+Kusura bakma, bilmiyordum. | Aybga buyurma, bilmagan edim. | Извини, я не знал. | Sorry, I didn't know.
+Seni kırmak istemedim. | Seni ranjitmoqchi emas edim. | Я не хотел тебя обидеть. | I didn't mean to hurt you.
+Önemli değil. | Hechqisi yoʻq. | Ничего страшного. | It doesn't matter.
+Her zaman yanındayım. | Doim yoningdaman. | Я всегда рядом. | I am always here for you.
+Üzülme, geçer. | Xafa boʻlma, oʻtib ketadi. | Не грусти, это пройдёт. | Don't be sad, it will pass.
+Başınız sağ olsun. | Taʼziya bildiraman. | Примите мои соболезнования. | My condolences.
+
+@unit Yangiliklar va ommaviy axborot | Новости и СМИ | News and media | Oʻzganing gapini yetkazish | Передача чужих слов | Reporting what others said | newspaper | B1
+haber | yangilik, xabar | новость | news
+gazete | gazeta | газета | newspaper
+kaynak | manba | источник | source
+gerçek | haqiqat, haqiqiy | правда, настоящий | truth, real
+yalan | yolgʻon | ложь | lie
+paylaşmak | ulashmoq | делиться | to share
+--
+Haberi duydun mu? | Xabarni eshitdingmi? | Ты слышал новость? | Did you hear the news?
+Yarın geleceğini söyledi. | Ertaga kelishini aytdi. | Он сказал, что придёт завтра. | He said he would come tomorrow. | -acağını / -dığını söyledi — «...ishini aytdi». | -acağını / -dığını söyledi — «сказал, что». | -acağını / -dığını söyledi means «said that».
+Bana beklememi söyledi. | Menga kutishimni aytdi. | Он сказал мне подождать. | He told me to wait.
+Nerede oturduğunu bilmiyorum. | Qayerda yashashini bilmayman. | Я не знаю, где он живёт. | I don't know where he lives.
+Fiyatlar artacakmış. | Narxlar oshar emish. | Говорят, цены вырастут. | They say prices will go up.
+Bunun doğru olduğunu sanmıyorum. | Buni toʻgʻri deb oʻylamayman. | Не думаю, что это правда. | I don't think this is true.
+--
+yayın | efir, koʻrsatuv | передача, трансляция | broadcast
+sosyal medya | ijtimoiy tarmoq | социальные сети | social media
+takip etmek | kuzatib bormoq | подписываться, следить | to follow
+yorum yapmak | izoh yozmoq | комментировать | to comment
+İnternette her okuduğuna inanma. | Internetda oʻqigan hamma narsangga ishonma. | Не верь всему, что читаешь в интернете. | Don't believe everything you read online.
+Kaynağını kontrol ettin mi? | Manbasini tekshirdingmi? | Ты проверил источник? | Did you check the source?
+
+@unit Ish suhbati | Собеседование | Job interview | Tajriba, maqsad va hujjatlar | Опыт, цели и документы | Experience, goals and documents | briefcase | B1
+özgeçmiş | rezyume | резюме | CV
+deneyim | tajriba | опыт | experience
+başvurmak | ariza bermoq | подавать заявку | to apply
+sorumluluk | masʼuliyat | ответственность | responsibility
+hedef | maqsad | цель | goal
+mezun olmak | bitirmoq (oʻqishni) | окончить (учёбу) | to graduate
+--
+Bana biraz kendinizden bahseder misiniz? | Oʻzingiz haqingizda biroz gapirib berasizmi? | Расскажите немного о себе. | Could you tell me about yourself?
+Beş yıldır ticaret yapıyorum. | Besh yildan beri savdo qilaman. | Я занимаюсь торговлей пять лет. | I have been in trade for five years. | -dır/-dir — «...dan beri». | -dır/-dir — «уже ... лет». | -dır/-dir means «for (a time)».
+Daha önce mağazada çalıştım. | Ilgari doʻkonda ishlaganman. | Раньше я работал в магазине. | I worked in a shop before.
+Neden bu işi istiyorsunuz? | Nega bu ishni xohlaysiz? | Почему вы хотите эту работу? | Why do you want this job?
+Yeni şeyler öğrenmek istiyorum. | Yangi narsalar oʻrganmoqchiman. | Я хочу учиться новому. | I want to learn new things.
+Ne zaman başlayabilirsiniz? | Qachon boshlay olasiz? | Когда вы можете начать? | When can you start?
+--
+sözleşme | shartnoma | договор | contract
+imza | imzo | подпись | signature
+tam zamanlı | toʻliq stavka | полная занятость | full-time
+çalışma saatleri | ish vaqti | рабочие часы | working hours
+Maaş ne kadar olacak? | Maosh qancha boʻladi? | Какая будет зарплата? | What will the salary be?
+Size haber vereceğiz. | Sizga xabar beramiz. | Мы вам сообщим. | We will let you know.
+
+@unit Texnologiya va muammo hal qilish | Техника и решение проблем | Technology and problem solving | Telefon, internet va taʼmirlash | Телефон, интернет и ремонт | Phone, internet and repairs | smartphone | B1
+ekran | ekran | экран | screen
+uygulama | ilova | приложение | app
+şifre | parol | пароль | password
+bağlantı | ulanish, havola | соединение, ссылка | connection, link
+yüklemek | yuklamoq | загружать, устанавливать | to upload, to install
+silmek | oʻchirib tashlamoq | удалять | to delete
+--
+Telefonumun ekranı kırıldı. | Telefonimning ekrani sindi. | У моего телефона разбился экран. | My phone screen broke.
+İnternet çok yavaş. | Internet juda sekin. | Интернет очень медленный. | The internet is very slow.
+Şifremi unuttum. | Parolimni unutdim. | Я забыл пароль. | I forgot my password.
+Kapatıp açmayı denediniz mi? | Oʻchirib yoqib koʻrdingizmi? | Вы пробовали выключить и включить? | Have you tried turning it off and on? | -ıp — «...ib»: kapatıp — oʻchirib. | -ıp — «сделав»: kapatıp — выключив. | -ıp joins two actions: kapatıp açmak.
+Tamiri ne kadar tutar? | Taʼmiri qancha turadi? | Сколько стоит ремонт? | How much is the repair?
+Yarına kadar hazır olur. | Ertagacha tayyor boʻladi. | К завтрашнему дню будет готово. | It will be ready by tomorrow.
+--
+garanti | kafolat | гарантия | warranty
+batarya | batareya | аккумулятор | battery
+yedeklemek | zaxira nusxa olmoq | делать резервную копию | to back up
+güncellemek | yangilamoq | обновлять | to update
+Fotoğraflarım silinmesin. | Suratlarim oʻchib ketmasin. | Чтобы мои фотографии не удалились. | I don't want to lose my photos.
+Bu parça değiştirilmeli. | Bu qism almashtirilishi kerak. | Эту деталь надо заменить. | This part must be replaced. | -il — majhul nisbat: değiştirilmek — almashtirilmoq. | -il — страдательный залог: değiştirilmek — быть заменённым. | -il makes the passive: değiştirilmek, to be replaced.
+
+@unit Madaniyat va odatlar | Культура и обычаи | Culture and customs | Mehmondoʻstlik, maqollar va iboralar | Гостеприимство, пословицы и выражения | Hospitality, proverbs and sayings | users | B1
+gelenek | anʼana | традиция | tradition
+bayram | bayram | праздник | holiday, feast
+komşu | qoʻshni | сосед | neighbour
+saygı | hurmat | уважение | respect
+ikram etmek | mehmon qilmoq, tortmoq | угощать | to offer (food)
+yöresel | mahalliy, oʻsha joyga xos | местный, региональный | local, regional
+--
+İyi bayramlar! | Bayramingiz muborak! | С праздником! | Happy holiday!
+Misafire çay ikram edilir. | Mehmonga choy tortiladi. | Гостя угощают чаем. | Guests are offered tea.
+Eve girerken ayakkabı çıkarılır. | Uyga kirishda oyoq kiyim yechiladi. | Входя в дом, снимают обувь. | Shoes are taken off when entering a home.
+Ayağınıza sağlık! | Qadamingizga hasanot! | Спасибо, что пришли! | Thank you for coming! | Mehmonga aytiladi: aynan «oyogʻingiz sogʻ boʻlsin». | Говорят гостю: дословно «здоровья вашим ногам». | Said to a guest: literally «health to your feet».
+Yine bekleriz. | Yana kutib qolamiz. | Приходите ещё. | Come again.
+Görüşmek üzere. | Koʻrishguncha. | До скорой встречи. | Until we meet again.
+--
+Damlaya damlaya göl olur. | Tomchilab koʻl boʻladi. | Капля по капле — озеро. | Drop by drop, a lake forms. | Maqol: oz-ozdan koʻp boʻladi. | Пословица: из малого складывается большое. | A proverb: small things add up.
+Bugünün işini yarına bırakma. | Bugungi ishni ertaga qoldirma. | Не откладывай на завтра то, что можно сделать сегодня. | Don't put off until tomorrow what you can do today.
+Bir elin nesi var, iki elin sesi var. | Yolgʻiz otning changi chiqmas. | Один в поле не воин. | Two hands are better than one.
+Dost kara günde belli olur. | Doʻst ogʻir kunda bilinadi. | Друг познаётся в беде. | A friend in need is a friend indeed.
+Sakla samanı, gelir zamanı. | Saqlab qoʻygan narsang bir kun kerak boʻladi. | Запас карман не тянет. | Save it, its time will come.
+Tatlı dil yılanı deliğinden çıkarır. | Shirin soʻz ilonni inidan chiqaradi. | Ласковое слово и змею выманит. | Kind words can move anyone.

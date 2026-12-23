@@ -208,8 +208,8 @@
 매워요. | maewoyo | Achchiq. | Остро. | Acılı.
 돼지고기 없이 | dwaejigogi eopsi | choʻchqa goʻshtisiz | без свинины | domuz eti olmadan
 고기를 안 먹어요. | gogireul an meogeoyo | Goʻsht yemayman. | Я не ем мясо. | Et yemiyorum.
-잘 먹겠습니다. | jal meokgesseumnida | Yoqimli ishtaha! (ovqatdan oldin) | Приятного аппетита! (перед едой) | Afiyet olsun! (yemekten önce) | Ovqat berganga rahmat maʼnosida aytiladi. | Говорят в благодарность за еду. | Yemeği verene teşekkür için söylenir.
-잘 먹었습니다. | jal meogeosseumnida | Rahmat, toʻydim. (ovqatdan keyin) | Спасибо, было вкусно. (после еды) | Elinize sağlık. (yemekten sonra)
+잘 먹겠습니다. | jal meokgetseumnida | Yoqimli ishtaha! (ovqatdan oldin) | Приятного аппетита! (перед едой) | Afiyet olsun! (yemekten önce) | Ovqat berganga rahmat maʼnosida aytiladi. | Говорят в благодарность за еду. | Yemeği verene teşekkür için söylenir.
+잘 먹었습니다. | jal meogeotseumnida | Rahmat, toʻydim. (ovqatdan keyin) | Спасибо, было вкусно. (после еды) | Elinize sağlık. (yemekten sonra)
 계산해 주세요. | gyesanhae juseyo | Hisoblab bering. | Посчитайте, пожалуйста. | Hesabı alabilir miyim?
 
 @unit Ranglar va narsalar | Цвета и вещи | Renkler ve eşyalar | Ranglar, buyumlar va «bu» | Цвета, предметы и «это» | Renkler, eşyalar ve «bu» | palette | A1

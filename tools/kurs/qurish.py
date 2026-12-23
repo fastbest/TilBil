@@ -21,7 +21,7 @@ for til, (ona, oq) in K.items():
             if T[o].get(vals[0], v) != v: print(til, n, "ZIDDIYAT", o, vals[0], "=>", T[o][vals[0]], "/", v); jami += 1
             T[o].setdefault(vals[0], v)
     u = None
-    for n, l in oqi(os.path.join(P, "xom.txt")):
+    for n, l in ((f + ":" + str(n), l) for f in ("xom.txt", "a2.txt", "b1.txt") if os.path.exists(os.path.join(P, f)) for n, l in oqi(os.path.join(P, f))):
         if l.startswith("@unit"):
             p = [x.strip() for x in l[5:].split("|")]; assert len(p) == 8, (til, n, len(p))
             u = {"id": "%s%d" % (til, len(units) + 1), "nom": p[0], "tavsif": p[3], "ikon": p[6], "cefr": p[7], "darslar": [[]]}

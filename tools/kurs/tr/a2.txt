@@ -1,0 +1,289 @@
+@unit Kundalik hayot | Повседневная жизнь | Daily life | Kun tartibi va odatlar | Распорядок дня и привычки | Daily routine and habits | sun | A2
+uyanmak | uygʻonmoq | просыпаться | to wake up | Turkcha feʼl -mak yoki -mek bilan tugaydi: oʻzbekcha «-moq». | Инфинитив кончается на -mak или -mek. | The infinitive ends in -mak or -mek.
+kalkmak | turmoq | вставать | to get up
+giyinmek | kiyinmoq | одеваться | to get dressed
+yıkanmak | yuvinmoq | мыться | to wash oneself
+çalışmak | ishlamoq | работать | to work
+uyumak | uxlamoq | спать | to sleep
+--
+Sabah yedide kalkarım. | Ertalab yettida turaman. | Я встаю в семь утра. | I get up at seven in the morning. | -ar/-ır/-r — odat zamoni: har kuni boʻladigan ish. | -ar/-ır/-r — для привычных действий. | -ar/-ır/-r is for habits.
+Kahvaltı yaparım. | Nonushta qilaman. | Я завтракаю. | I have breakfast.
+İşe otobüsle giderim. | Ishga avtobusda boraman. | Я езжу на работу на автобусе. | I go to work by bus.
+Akşam eve dönerim. | Kechqurun uyga qaytaman. | Вечером я возвращаюсь домой. | I come back home in the evening.
+Geç yatarım. | Kech yotaman. | Я поздно ложусь. | I go to bed late.
+Sabahları çay içerim. | Ertalablari choy ichaman. | По утрам я пью чай. | I drink tea in the mornings.
+--
+her zaman | har doim | всегда | always
+genellikle | odatda | обычно | usually
+bazen | baʼzan | иногда | sometimes
+sık sık | tez-tez | часто | often
+hiç | hech, umuman | совсем, никогда | never, not at all
+nadiren | kamdan-kam | редко | rarely
+--
+Kahve içmem. | Qahva ichmayman. | Я не пью кофе. | I don't drink coffee.
+Hiç geç kalmam. | Hech qachon kechikmayman. | Я никогда не опаздываю. | I am never late.
+Spor yapar mısın? | Sport bilan shugʻullanasanmi? | Ты занимаешься спортом? | Do you do sports?
+Boş zamanında ne yaparsın? | Boʻsh vaqtingda nima qilasan? | Что ты делаешь в свободное время? | What do you do in your free time?
+Kitap okurum. | Kitob oʻqiyman. | Я читаю книги. | I read books.
+Müzik dinlerim. | Musiqa tinglayman. | Я слушаю музыку. | I listen to music.
+
+@unit Hozir | Сейчас | Right now | Ayni damdagi ishlar va telefon | Действия сейчас и телефон | Current actions and the phone | phone | A2
+Ne yapıyorsun? | Nima qilyapsan? | Что ты делаешь? | What are you doing?
+Çalışıyorum. | Ishlayapman. | Я работаю. (сейчас) | I am working.
+Yemek yiyorum. | Ovqat yeyapman. | Я ем. | I am eating.
+Televizyon izliyorum. | Televizor koʻryapman. | Я смотрю телевизор. | I am watching TV.
+Çocuklar uyuyor. | Bolalar uxlayapti. | Дети спят. | The children are sleeping.
+Seni bekliyoruz. | Seni kutyapmiz. | Мы тебя ждём. | We are waiting for you.
+--
+aramak | qidirmoq; qoʻngʻiroq qilmoq | искать; звонить | to look for; to call
+konuşmak | gaplashmoq, gapirmoq | разговаривать, говорить | to talk, to speak
+beklemek | kutmoq | ждать | to wait
+Alo, kimsiniz? | Alo, kimsiz? | Алло, кто это? | Hello, who is this?
+Ali Bey orada mı? | Ali aka oʻsha yerdami? | Али-бей на месте? | Is Mr Ali there?
+Sonra ararım. | Keyinroq qoʻngʻiroq qilaman. | Я позвоню позже. | I'll call later.
+--
+Yanlış numara. | Raqam notoʻgʻri. | Вы ошиблись номером. | Wrong number.
+Hat meşgul. | Liniya band. | Линия занята. | The line is busy.
+Bir dakika, lütfen. | Bir daqiqa, iltimos. | Минутку, пожалуйста. | One minute, please.
+Şarjım bitiyor. | Quvvatim tugayapti. | У меня садится телефон. | My battery is running out.
+Mesaj atarım. | Xabar yozaman. | Я напишу сообщение. | I'll send a message.
+Sesin gelmiyor. | Ovozing eshitilmayapti. | Тебя не слышно. | I can't hear you.
+--
+Anahtarımı arıyorum. | Kalitimni qidiryapman. | Я ищу свой ключ. | I am looking for my key.
+Türkçe öğreniyorum. | Turk tilini oʻrganyapman. | Я учу турецкий. | I am learning Turkish.
+Şu an meşgulüm. | Hozir bandman. | Сейчас я занят. | I am busy at the moment.
+Nereye gidiyorsun? | Qayerga ketyapsan? | Куда ты идёшь? | Where are you going?
+Yağmur yağıyor. | Yomgʻir yogʻyapti. | Идёт дождь. | It is raining.
+Seni anlamıyorum. | Seni tushunmayapman. | Я тебя не понимаю. | I don't understand you.
+
+@unit Oʻtgan zamon | Прошедшее время | The past | Kecha nima qildingiz? | Что вы делали вчера? | What did you do yesterday? | calendar | A2
+geldim | keldim | я пришёл | I came | -dı/-di/-du/-dü oʻzbekcha «-di» bilan bir xil. | -dı/-di/-du/-dü — прошедшее время. | -dı/-di/-du/-dü marks the past.
+gittim | bordim, ketdim | я ушёл, я поехал | I went
+gördüm | koʻrdim | я увидел | I saw
+aldım | oldim | я взял, я купил | I took, I bought
+yaptım | qildim | я сделал | I did, I made
+söyledim | aytdim | я сказал | I said
+--
+Dün ne yaptın? | Kecha nima qilding? | Что ты делал вчера? | What did you do yesterday?
+Evde kaldım. | Uyda qoldim. | Я остался дома. | I stayed at home.
+Film izledim. | Kino koʻrdim. | Я посмотрел фильм. | I watched a film.
+Arkadaşımla buluştum. | Doʻstim bilan uchrashdim. | Я встретился с другом. | I met my friend.
+Çok yoruldum. | Juda charchadim. | Я очень устал. | I got very tired.
+Erken yattım. | Erta yotdim. | Я рано лёг. | I went to bed early.
+--
+geçen hafta | oʻtgan hafta | на прошлой неделе | last week
+geçen yıl | oʻtgan yil | в прошлом году | last year
+iki gün önce | ikki kun oldin | два дня назад | two days ago
+Geçen hafta İstanbul'a gittik. | Oʻtgan hafta Istanbulga bordik. | На прошлой неделе мы ездили в Стамбул. | Last week we went to Istanbul.
+Beğendin mi? | Yoqdimi? | Тебе понравилось? | Did you like it?
+Çok beğendim. | Juda yoqdi. | Мне очень понравилось. | I liked it very much.
+--
+Gelmedi. | Kelmadi. | Он не пришёл. | He didn't come.
+Anlamadım. | Tushunmadim. | Я не понял. | I didn't understand.
+Unuttum. | Unutdim. | Я забыл. | I forgot.
+Neden gelmedin? | Nega kelmading? | Почему ты не пришёл? | Why didn't you come?
+Hastaydım. | Kasal edim. | Я болел. | I was ill. | Sifat yoki ot + -dı: hasta-y-dım — kasal edim. | Прилагательное + -dı: hasta-y-dım — я был болен. | Adjective + -dı: hasta-y-dım, I was ill.
+Hava güzeldi. | Havo yaxshi edi. | Погода была хорошая. | The weather was nice.
+
+@unit Rejalar | Планы | Plans | Kelasi zamon va taklif | Будущее время и приглашение | Future and invitations | calendar-check | A2
+gideceğim | boraman (kelasida) | я пойду, я поеду | I will go | -acak/-ecek — kelasi zamon. k + unli = ğ: gidecek → gideceğim. | -acak/-ecek — будущее время. k перед гласной превращается в ğ. | -acak/-ecek is the future. k becomes ğ before a vowel.
+geleceğim | kelaman (kelasida) | я приду | I will come
+Yarın ne yapacaksın? | Ertaga nima qilasan? | Что ты будешь делать завтра? | What will you do tomorrow?
+Yarın çalışacağım. | Ertaga ishlayman. | Завтра я буду работать. | I will work tomorrow.
+Tatilde denize gideceğiz. | Taʼtilda dengizga boramiz. | В отпуске мы поедем на море. | We will go to the sea on holiday.
+Gelmeyecek. | Kelmaydi. (kelasida) | Он не придёт. | He won't come.
+--
+gelecek hafta | kelasi hafta | на следующей неделе | next week
+yakında | tez orada | скоро | soon
+belki | balki, ehtimol | может быть | maybe
+kesinlikle | albatta, aniq | обязательно, точно | definitely
+hazırlamak | tayyorlamoq | готовить, подготовить | to prepare
+karar vermek | qaror qilmoq | решать | to decide
+--
+Benimle gelir misin? | Men bilan borasanmi? | Пойдёшь со мной? | Will you come with me?
+Hadi gidelim! | Qani, ketdik! | Пойдём! | Let's go!
+Saat altıda buluşalım. | Soat oltida uchrashaylik. | Встретимся в шесть. | Let's meet at six.
+Çok isterim. | Juda xohlayman. | С удовольствием. | I'd love to.
+Maalesef gelemem. | Afsuski, bora olmayman. | К сожалению, не смогу. | Unfortunately I can't come.
+Başka zaman. | Boshqa payt. | В другой раз. | Another time.
+--
+doğum günü | tugʻilgan kun | день рождения | birthday
+düğün | toʻy | свадьба | wedding
+misafir | mehmon | гость | guest
+hediye | sovgʻa | подарок | present
+Doğum günün kutlu olsun! | Tugʻilgan kuning muborak! | С днём рождения! | Happy birthday!
+Tebrik ederim! | Tabriklayman! | Поздравляю! | Congratulations!
+
+@unit Ob-havo va qiyoslash | Погода и сравнение | Weather and comparison | Fasllar, «daha» va «en» | Времена года, «daha» и «en» | Seasons, «daha» and «en» | cloud-sun | A2
+hava | havo, ob-havo | погода, воздух | weather, air
+sıcak | issiq | жаркий, горячий | hot
+soğuk | sovuq | холодный | cold
+güneş | quyosh | солнце | sun
+yağmur | yomgʻir | дождь | rain
+kar | qor | снег | snow
+--
+ilkbahar | bahor | весна | spring
+yaz | yoz | лето | summer
+sonbahar | kuz | осень | autumn
+kış | qish | зима | winter
+Hava nasıl? | Havo qanday? | Какая погода? | What is the weather like?
+Bugün hava çok soğuk. | Bugun havo juda sovuq. | Сегодня очень холодно. | It is very cold today.
+--
+daha | yana, koʻproq (qiyoslashda) | более | more
+en | eng | самый | most
+daha büyük | kattaroq | больше | bigger
+en güzel | eng chiroyli | самый красивый | the most beautiful
+Tren otobüsten daha hızlı. | Poyezd avtobusdan tezroq. | Поезд быстрее автобуса. | The train is faster than the bus. | -dan/-den daha — oʻzbekcha «-dan ...-roq». | -dan/-den daha — «чем». | -dan/-den daha means «than».
+Bu daha ucuz. | Bu arzonroq. | Это дешевле. | This is cheaper.
+--
+dağ | togʻ | гора | mountain
+deniz | dengiz | море | sea
+nehir | daryo | река | river
+göl | koʻl | озеро | lake
+Türkiye'nin en büyük şehri İstanbul. | Turkiyaning eng katta shahri Istanbul. | Самый большой город Турции — Стамбул. | The biggest city in Türkiye is Istanbul.
+Hangisi daha iyi? | Qaysi biri yaxshiroq? | Что лучше? | Which one is better?
+
+@unit Sogʻliq | Здоровье | Health | Tana, shikoyat va dorixona | Тело, жалобы и аптека | Body, complaints and pharmacy | heart-pulse | A2+
+baş | bosh | голова | head
+göz | koʻz | глаз | eye
+diş | tish | зуб | tooth
+karın | qorin | живот | belly
+el | qoʻl | рука | hand
+ayak | oyoq | нога, ступня | foot
+--
+hasta | kasal, bemor | больной | ill, patient
+ağrı | ogʻriq | боль | pain
+ateş | isitma; olov | температура; огонь | fever; fire
+ilaç | dori | лекарство | medicine
+grip | gripp | грипп | flu
+öksürük | yoʻtal | кашель | cough
+--
+Neyiniz var? | Nimangiz ogʻriyapti? | Что у вас болит? | What is wrong?
+Başım ağrıyor. | Boshim ogʻriyapti. | У меня болит голова. | I have a headache.
+Ateşim var. | Isitmam bor. | У меня температура. | I have a fever.
+Kendimi iyi hissetmiyorum. | Oʻzimni yaxshi his qilmayapman. | Я плохо себя чувствую. | I don't feel well.
+Doktora gitmelisin. | Shifokorga borishing kerak. | Тебе надо к врачу. | You should see a doctor. | -malı/-meli — «kerak»: gitmelisin — borishing kerak. | -malı/-meli — «нужно»: gitmelisin. | -malı/-meli means «should, must».
+Geçmiş olsun! | Tuzalib keting! | Выздоравливайте! | Get well soon!
+--
+Bu ilacı günde iki kez alın. | Bu dorini kuniga ikki marta iching. | Принимайте это лекарство два раза в день. | Take this medicine twice a day.
+Yemekten sonra. | Ovqatdan keyin. | После еды. | After meals.
+Çok su için. | Koʻp suv iching. | Пейте много воды. | Drink a lot of water.
+Dinlenmeniz lazım. | Dam olishingiz kerak. | Вам нужно отдохнуть. | You need to rest.
+sağlıklı | sogʻlom | здоровый | healthy
+Ambulans çağırın! | Tez yordam chaqiring! | Вызовите скорую! | Call an ambulance!
+
+@unit Restoranda | В ресторане | At the restaurant | Buyurtma, maza va hisob | Заказ, вкус и счёт | Ordering, taste and the bill | utensils | A2+
+lokanta | oshxona (ovqatlanish joyi) | столовая, ресторан | restaurant
+garson | ofitsiant | официант | waiter
+sipariş | buyurtma | заказ | order
+bardak | stakan | стакан | glass
+tabak | likop | тарелка | plate
+kaşık | qoshiq | ложка | spoon
+--
+Boş masa var mı? | Boʻsh stol bormi? | Есть свободный столик? | Is there a free table?
+Menüyü alabilir miyim? | Menyuni olsam boʻladimi? | Можно меню? | May I have the menu?
+Ne tavsiye edersiniz? | Nimani tavsiya qilasiz? | Что вы посоветуете? | What do you recommend?
+Ben mercimek çorbası alayım. | Men yasmiq shoʻrvasi olay. | Я возьму чечевичный суп. | I'll have lentil soup.
+Bana da aynısından. | Menga ham xuddi shundan. | Мне то же самое. | The same for me.
+İçecek ne alırsınız? | Ichimlikka nima olasiz? | Что будете пить? | What would you like to drink?
+--
+tatlı | shirin; shirinlik | сладкий; десерт | sweet; dessert
+acı | achchiq | острый, горький | spicy, bitter
+tuzlu | shoʻr | солёный | salty
+taze | yangi, barra | свежий | fresh
+Etsiz bir şey var mı? | Goʻshtsiz biror narsa bormi? | Есть что-нибудь без мяса? | Is there anything without meat?
+Acısız olsun, lütfen. | Achchiqsiz boʻlsin, iltimos. | Неостро, пожалуйста. | Not spicy, please.
+--
+Çorba soğumuş. | Shoʻrva sovib qolibdi. | Суп остыл. | The soup has got cold. | -mış — oʻzi koʻrmagan yoki endi payqagan ish: oʻzbekcha «-ibdi». | -mış — то, что заметил или узнал: «оказывается». | -mış is for something just noticed or heard.
+Bunu ben istemedim. | Men buni soʻramagan edim. | Я этого не заказывал. | I didn't order this.
+Hesabı alabilir miyiz? | Hisobni olsak boʻladimi? | Можно нам счёт? | Can we have the bill?
+Hesapta bir yanlışlık var. | Hisobda xato bor. | В счёте ошибка. | There is a mistake in the bill.
+Üstü kalsın. | Qaytimi kerak emas. | Сдачи не надо. | Keep the change.
+Her şey çok güzeldi. | Hammasi juda yaxshi edi. | Всё было очень хорошо. | Everything was very good.
+
+@unit Ish va oʻqish | Работа и учёба | Work and study | «...a olaman» va «...ish kerak» | «Могу» и «нужно» | «Can» and «must» | briefcase | A2+
+iş | ish | работа | work
+iş yeri | ish joyi | место работы | workplace
+patron | xoʻjayin, boshliq | начальник, хозяин | boss
+müşteri | mijoz | клиент | customer
+toplantı | yigʻilish | совещание | meeting
+maaş | maosh | зарплата | salary
+--
+Ne iş yapıyorsunuz? | Nima ish qilasiz? | Кем вы работаете? | What do you do?
+Kendi dükkânım var. | Oʻz doʻkonim bor. | У меня свой магазин. | I have my own shop.
+Bir fabrikada çalışıyorum. | Zavodda ishlayman. | Я работаю на фабрике. | I work in a factory.
+Telefon tamir ediyorum. | Telefon tuzataman. | Я ремонтирую телефоны. | I repair phones.
+İş arıyorum. | Ish qidiryapman. | Я ищу работу. | I am looking for a job.
+Bugün izinliyim. | Bugun dam olish kunim. | У меня сегодня выходной. | I am off today.
+--
+yapabilirim | qila olaman | я могу сделать | I can do it | -abil/-ebil — «...a olmoq». | -abil/-ebil — «мочь». | -abil/-ebil means «can».
+yapamam | qila olmayman | я не могу сделать | I can't do it
+Türkçe konuşabiliyorum. | Turkcha gapira olaman. | Я могу говорить по-турецки. | I can speak Turkish.
+Araba kullanabilir misin? | Mashina hayday olasanmi? | Ты умеешь водить? | Can you drive?
+Gitmem lazım. | Ketishim kerak. | Мне надо идти. | I have to go.
+Bunu bitirmeliyim. | Buni tugatishim kerak. | Я должен это закончить. | I must finish this.
+--
+ders | dars | урок | lesson
+sınav | imtihon | экзамен | exam
+soru | savol | вопрос | question
+cevap | javob | ответ | answer
+Bu ne demek? | Bu nima degani? | Что это значит? | What does this mean?
+Tekrar eder misiniz? | Takrorlay olasizmi? | Можете повторить? | Could you repeat that?
+
+@unit Sayohatda | В путешествии | Travelling | Aeroport, mehmonxona va muammolar | Аэропорт, гостиница и проблемы | Airport, hotel and problems | plane | A2+
+pasaport | pasport | паспорт | passport
+bavul | chamadon | чемодан | suitcase
+uçuş | parvoz | рейс | flight
+kalkış | joʻnash | отправление | departure
+varış | yetib kelish | прибытие | arrival
+gidiş dönüş | borish-kelish | туда и обратно | return, round trip
+--
+Uçak saat kaçta kalkıyor? | Samolyot soat nechada uchadi? | Во сколько вылетает самолёт? | What time does the plane leave?
+Uçağım gecikti. | Samolyotim kechikdi. | Мой рейс задержался. | My flight was delayed.
+Bavulum kayboldu. | Chamadonim yoʻqoldi. | Мой чемодан потерялся. | My suitcase is lost.
+Pencere kenarı olsun. | Deraza yoni boʻlsin. | Место у окна, пожалуйста. | A window seat, please.
+Kapı numarası kaç? | Chiqish darvozasi qaysi? | Какой номер выхода? | What is the gate number?
+İyi yolculuklar! | Oq yoʻl! | Счастливого пути! | Have a good trip!
+--
+Rezervasyonum var. | Menda bron bor. | У меня есть бронь. | I have a reservation.
+İki kişilik bir oda istiyorum. | Ikki kishilik xona kerak. | Мне нужен двухместный номер. | I'd like a double room.
+Üç gece kalacağım. | Uch kecha qolaman. | Я останусь на три ночи. | I'll stay three nights.
+Kahvaltı dâhil mi? | Nonushta kiradimi? | Завтрак включён? | Is breakfast included?
+İnternet şifresi ne? | Internet paroli nima? | Какой пароль от интернета? | What is the internet password?
+Odayı görebilir miyim? | Xonani koʻrsam boʻladimi? | Можно посмотреть номер? | May I see the room?
+--
+Bana yardım eder misiniz? | Menga yordam bera olasizmi? | Вы можете мне помочь? | Can you help me?
+Pasaportumu kaybettim. | Pasportimni yoʻqotdim. | Я потерял паспорт. | I lost my passport.
+Klima çalışmıyor. | Konditsioner ishlamayapti. | Кондиционер не работает. | The air conditioner doesn't work.
+Polisi arayın! | Politsiyaga qoʻngʻiroq qiling! | Вызовите полицию! | Call the police!
+Türkçem iyi değil. | Turk tilim yaxshi emas. | Я плохо говорю по-турецки. | My Turkish is not good.
+Yavaş konuşur musunuz? | Sekinroq gapira olasizmi? | Можете говорить медленнее? | Could you speak slowly?
+
+@unit Savdo ishlari | Торговля | Doing business | Toptan, buyurtma va yetkazib berish | Опт, заказ и доставка | Wholesale, orders and delivery | handshake | A2+
+toptan | ulgurji | оптом | wholesale
+perakende | chakana | в розницу | retail
+mal | tovar, mol | товар | goods
+adet | dona | штука | piece
+kargo | yuk, joʻnatma | груз, посылка | cargo, parcel
+kalite | sifat (tovar) | качество | quality
+--
+Toptan fiyatı ne kadar? | Ulgurji narxi qancha? | Какая оптовая цена? | What is the wholesale price?
+En az kaç adet? | Eng kamida necha dona? | Какой минимальный заказ? | What is the minimum quantity?
+Yüz adet istiyorum. | Yuz dona kerak. | Мне нужно сто штук. | I want one hundred pieces.
+Hangi renkleri var? | Qaysi ranglari bor? | Какие есть цвета? | Which colours are there?
+Numune gönderir misiniz? | Namuna yubora olasizmi? | Можете прислать образец? | Can you send a sample?
+Kalitesi nasıl? | Sifati qanday? | Какое качество? | How is the quality?
+--
+Ne zaman hazır olur? | Qachon tayyor boʻladi? | Когда будет готово? | When will it be ready?
+Kargo ne kadar sürer? | Yetkazib berish qancha vaqt oladi? | Сколько идёт доставка? | How long does delivery take?
+Özbekistan'a gönderiyor musunuz? | Oʻzbekistonga joʻnatasizmi? | Вы отправляете в Узбекистан? | Do you ship to Uzbekistan?
+Parayı nasıl göndereyim? | Pulni qanday yuboray? | Как отправить деньги? | How should I send the money?
+Yarısı şimdi, yarısı sonra. | Yarmi hozir, yarmi keyin. | Половина сейчас, половина потом. | Half now, half later.
+Fatura keser misiniz? | Hisob-faktura yozib berasizmi? | Можете выписать счёт? | Can you issue an invoice?
+--
+Bu mal bozuk çıktı. | Bu tovar buzuq chiqdi. | Этот товар оказался бракованным. | These goods turned out faulty.
+Değiştirebilir miyiz? | Almashtirsak boʻladimi? | Можно обменять? | Can we exchange it?
+Son fiyat ne olur? | Oxirgi narxi qancha? | Какая последняя цена? | What is your best price?
+Anlaştık! | Kelishdik! | Договорились! | Deal!
+Bereket versin. | Baraka toping. | Спасибо за покупку. | Thank you for your business. | Sotuvchi pulni olganda aytadi. | Говорит продавец, получив деньги. | Said by the seller on receiving the money.
+Hayırlı işler! | Ishlaringizga omad! | Удачной торговли! | Good luck with your business!

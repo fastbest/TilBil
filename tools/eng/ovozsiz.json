@@ -1666,5 +1666,904 @@
   "id": "a2_have_good_trip",
   "ar": "Have a good trip!",
   "uz": "Oq yoʻl!"
+ },
+ {
+  "id": "b1_experience",
+  "ar": "experience",
+  "uz": "tajriba"
+ },
+ {
+  "id": "b1_already",
+  "ar": "already",
+  "uz": "allaqachon"
+ },
+ {
+  "id": "b1_yet",
+  "ar": "yet",
+  "uz": "hali (savol va inkorda)"
+ },
+ {
+  "id": "b1_just",
+  "ar": "just",
+  "uz": "hozirgina"
+ },
+ {
+  "id": "b1_ever",
+  "ar": "ever",
+  "uz": "biror marta"
+ },
+ {
+  "id": "b1_abroad",
+  "ar": "abroad",
+  "uz": "chet elda, chet elga"
+ },
+ {
+  "id": "b1_have_finished",
+  "ar": "I have already finished.",
+  "uz": "Men allaqachon tugatdim.",
+  "izoh": "have + feʼlning 3-shakli: natija hozir muhim."
+ },
+ {
+  "id": "b1_havent_seen",
+  "ar": "I haven't seen him yet.",
+  "uz": "Uni hali koʻrmadim."
+ },
+ {
+  "id": "b1_has_just_left",
+  "ar": "She has just left.",
+  "uz": "U hozirgina ketdi."
+ },
+ {
+  "id": "b1_ever_worked",
+  "ar": "Have you ever worked abroad?",
+  "uz": "Chet elda ishlab koʻrganmisiz?"
+ },
+ {
+  "id": "b1_best_film",
+  "ar": "It's the best film I've ever seen.",
+  "uz": "Bu men koʻrgan eng yaxshi film."
+ },
+ {
+  "id": "b1_how_long",
+  "ar": "How long have you lived here?",
+  "uz": "Bu yerda qancha vaqtdan beri yashaysiz?"
+ },
+ {
+  "id": "b1_for_five_years",
+  "ar": "for five years",
+  "uz": "besh yil davomida"
+ },
+ {
+  "id": "b1_since_2020",
+  "ar": "since 2020",
+  "uz": "2020-yildan beri"
+ },
+ {
+  "id": "b1_known_for",
+  "ar": "I've known him for ten years.",
+  "uz": "Uni oʻn yildan beri taniyman."
+ },
+ {
+  "id": "b1_worked_since",
+  "ar": "She has worked here since May.",
+  "uz": "U may oyidan beri shu yerda ishlaydi."
+ },
+ {
+  "id": "b1_been_waiting",
+  "ar": "I've been waiting for an hour.",
+  "uz": "Bir soatdan beri kutyapman."
+ },
+ {
+  "id": "b1_lost_keys",
+  "ar": "I've lost my keys.",
+  "uz": "Kalitlarimni yoʻqotib qoʻydim."
+ },
+ {
+  "id": "b1_was_walking",
+  "ar": "I was walking home when it started to rain.",
+  "uz": "Uyga ketayotganimda yomgʻir yogʻa boshladi.",
+  "izoh": "was/were + -ing — davom etayotgan fon."
+ },
+ {
+  "id": "b1_what_were_you",
+  "ar": "What were you doing at eight?",
+  "uz": "Soat sakkizda nima qilayotgan edingiz?"
+ },
+ {
+  "id": "b1_was_sleeping",
+  "ar": "I was sleeping when you called.",
+  "uz": "Qoʻngʻiroq qilganingizda uxlayotgan edim."
+ },
+ {
+  "id": "b1_while_cooking",
+  "ar": "While I was cooking, the phone rang.",
+  "uz": "Ovqat pishirayotganimda telefon jiringladi."
+ },
+ {
+  "id": "b1_had_left",
+  "ar": "When we arrived, the train had left.",
+  "uz": "Biz yetib kelganda poyezd ketib boʻlgan edi."
+ },
+ {
+  "id": "b1_at_first",
+  "ar": "at first",
+  "uz": "boshida"
+ },
+ {
+  "id": "b1_after_that",
+  "ar": "after that",
+  "uz": "shundan keyin"
+ },
+ {
+  "id": "b1_suddenly",
+  "ar": "suddenly",
+  "uz": "birdan"
+ },
+ {
+  "id": "b1_in_the_end",
+  "ar": "in the end",
+  "uz": "oxir-oqibat"
+ },
+ {
+  "id": "b1_while",
+  "ar": "while",
+  "uz": "...yotganda"
+ },
+ {
+  "id": "b1_fortunately",
+  "ar": "fortunately",
+  "uz": "baxtimizga"
+ },
+ {
+  "id": "b1_used_to_live",
+  "ar": "I used to live in a village.",
+  "uz": "Ilgari qishloqda yashardim.",
+  "izoh": "used to — ilgari boʻlgan, hozir yoʻq odat."
+ },
+ {
+  "id": "b1_used_to_play",
+  "ar": "We used to play outside every day.",
+  "uz": "Har kuni koʻchada oʻynardik."
+ },
+ {
+  "id": "b1_didnt_use_to",
+  "ar": "I didn't use to like coffee.",
+  "uz": "Ilgari qahvani yoqtirmasdim."
+ },
+ {
+  "id": "b1_grew_up",
+  "ar": "I grew up in Andijan.",
+  "uz": "Men Andijonda katta boʻlganman."
+ },
+ {
+  "id": "b1_remember",
+  "ar": "I still remember that day.",
+  "uz": "Oʻsha kunni hali ham eslayman."
+ },
+ {
+  "id": "b1_what_happened",
+  "ar": "What happened next?",
+  "uz": "Keyin nima boʻldi?"
+ },
+ {
+  "id": "b1_opinion",
+  "ar": "opinion",
+  "uz": "fikr, qarash"
+ },
+ {
+  "id": "b1_agree",
+  "ar": "agree",
+  "uz": "qoʻshilmoq (fikrga)"
+ },
+ {
+  "id": "b1_disagree",
+  "ar": "disagree",
+  "uz": "qoʻshilmaslik"
+ },
+ {
+  "id": "b1_reason",
+  "ar": "reason",
+  "uz": "sabab"
+ },
+ {
+  "id": "b1_advantage",
+  "ar": "advantage",
+  "uz": "afzallik"
+ },
+ {
+  "id": "b1_disadvantage",
+  "ar": "disadvantage",
+  "uz": "kamchilik"
+ },
+ {
+  "id": "b1_in_my_opinion",
+  "ar": "In my opinion, it's too expensive.",
+  "uz": "Menimcha, bu juda qimmat."
+ },
+ {
+  "id": "b1_i_agree",
+  "ar": "I agree with you.",
+  "uz": "Sizga qoʻshilaman.",
+  "izoh": "Agree — feʼl, «I am agree» deyilmaydi."
+ },
+ {
+  "id": "b1_not_sure",
+  "ar": "I'm not sure about that.",
+  "uz": "Bunga ishonchim komil emas."
+ },
+ {
+  "id": "b1_good_point",
+  "ar": "That's a good point.",
+  "uz": "Toʻgʻri aytdingiz."
+ },
+ {
+  "id": "b1_see_what_you_mean",
+  "ar": "I see what you mean, but I disagree.",
+  "uz": "Fikringizni tushundim, lekin qoʻshilmayman."
+ },
+ {
+  "id": "b1_depends",
+  "ar": "It depends on the price.",
+  "uz": "Bu narxga bogʻliq."
+ },
+ {
+  "id": "b1_because_of",
+  "ar": "because of the weather",
+  "uz": "ob-havo tufayli"
+ },
+ {
+  "id": "b1_although",
+  "ar": "Although it was late, we went out.",
+  "uz": "Kech boʻlsa ham, koʻchaga chiqdik."
+ },
+ {
+  "id": "b1_however",
+  "ar": "however",
+  "uz": "biroq"
+ },
+ {
+  "id": "b1_so",
+  "ar": "so",
+  "uz": "shuning uchun"
+ },
+ {
+  "id": "b1_for_example",
+  "ar": "for example",
+  "uz": "masalan"
+ },
+ {
+  "id": "b1_on_the_other_hand",
+  "ar": "on the other hand",
+  "uz": "boshqa tomondan"
+ },
+ {
+  "id": "b1_if_rains",
+  "ar": "If it rains, we'll stay at home.",
+  "uz": "Yomgʻir yogʻsa, uyda qolamiz.",
+  "izoh": "if dan keyin will emas, hozirgi zamon."
+ },
+ {
+  "id": "b1_if_have_time",
+  "ar": "I'll call you if I have time.",
+  "uz": "Vaqtim boʻlsa, qoʻngʻiroq qilaman."
+ },
+ {
+  "id": "b1_if_dont_hurry",
+  "ar": "If we don't hurry, we'll be late.",
+  "uz": "Shoshilmasak, kechikamiz."
+ },
+ {
+  "id": "b1_unless",
+  "ar": "You can't enter unless you have a ticket.",
+  "uz": "Chiptangiz boʻlmasa, kira olmaysiz."
+ },
+ {
+  "id": "b1_when_i_get",
+  "ar": "I'll text you when I get there.",
+  "uz": "Yetib borganimda yozaman."
+ },
+ {
+  "id": "b1_if_were_you",
+  "ar": "If I were you, I would wait.",
+  "uz": "Oʻrningizda boʻlsam, kutardim."
+ },
+ {
+  "id": "b1_if_had_money",
+  "ar": "If I had more money, I would buy a house.",
+  "uz": "Pulim koʻproq boʻlganda, uy olardim."
+ },
+ {
+  "id": "b1_what_would_you",
+  "ar": "What would you do?",
+  "uz": "Siz nima qilardingiz?"
+ },
+ {
+  "id": "b1_wish_knew",
+  "ar": "I wish I knew the answer.",
+  "uz": "Qani edi, javobini bilsam."
+ },
+ {
+  "id": "b1_wish_time",
+  "ar": "I wish I had more time.",
+  "uz": "Qani edi, vaqtim koʻproq boʻlsa."
+ },
+ {
+  "id": "b1_should_try",
+  "ar": "You should try again.",
+  "uz": "Yana bir urinib koʻring."
+ },
+ {
+  "id": "b1_had_better",
+  "ar": "You'd better see a doctor.",
+  "uz": "Shifokorga borganingiz maʼqul."
+ },
+ {
+  "id": "b1_why_dont_you",
+  "ar": "Why don't you ask him?",
+  "uz": "Undan soʻrab koʻrsangiz-chi?"
+ },
+ {
+  "id": "b1_might",
+  "ar": "It might snow tomorrow.",
+  "uz": "Ertaga qor yogʻishi mumkin."
+ },
+ {
+  "id": "b1_dont_give_up",
+  "ar": "Don't give up!",
+  "uz": "Taslim boʻlmang!"
+ },
+ {
+  "id": "b1_it_is_worth",
+  "ar": "It's worth trying.",
+  "uz": "Urinib koʻrishga arziydi."
+ },
+ {
+  "id": "b1_bored",
+  "ar": "I'm bored.",
+  "uz": "Zerikdim.",
+  "izoh": "-ed — his qiluvchi odam: bored. -ing — sabab: boring."
+ },
+ {
+  "id": "b1_boring",
+  "ar": "The film is boring.",
+  "uz": "Film zerikarli."
+ },
+ {
+  "id": "b1_excited",
+  "ar": "excited",
+  "uz": "hayajonlangan"
+ },
+ {
+  "id": "b1_worried",
+  "ar": "worried",
+  "uz": "xavotirda"
+ },
+ {
+  "id": "b1_disappointed",
+  "ar": "disappointed",
+  "uz": "hafsalasi pir boʻlgan"
+ },
+ {
+  "id": "b1_proud",
+  "ar": "proud",
+  "uz": "magʻrur"
+ },
+ {
+  "id": "b1_embarrassed",
+  "ar": "embarrassed",
+  "uz": "uyalgan"
+ },
+ {
+  "id": "b1_how_do_you_feel",
+  "ar": "How do you feel about it?",
+  "uz": "Bu haqda qanday his qilyapsiz?"
+ },
+ {
+  "id": "b1_looking_forward",
+  "ar": "I'm looking forward to seeing you.",
+  "uz": "Siz bilan koʻrishishni intiqlik bilan kutyapman.",
+  "izoh": "looking forward to + -ing."
+ },
+ {
+  "id": "b1_miss_you",
+  "ar": "I miss my family.",
+  "uz": "Oilamni sogʻindim."
+ },
+ {
+  "id": "b1_afraid_of",
+  "ar": "He is afraid of dogs.",
+  "uz": "U itlardan qoʻrqadi."
+ },
+ {
+  "id": "b1_makes_me_happy",
+  "ar": "It makes me happy.",
+  "uz": "Bu meni xursand qiladi."
+ },
+ {
+  "id": "b1_proud_of_you",
+  "ar": "I'm proud of you.",
+  "uz": "Siz bilan faxrlanaman."
+ },
+ {
+  "id": "b1_apologize",
+  "ar": "I apologize for being late.",
+  "uz": "Kechikkanim uchun uzr soʻrayman."
+ },
+ {
+  "id": "b1_didnt_mean",
+  "ar": "I didn't mean to hurt you.",
+  "uz": "Sizni ranjitmoqchi emas edim."
+ },
+ {
+  "id": "b1_my_fault",
+  "ar": "It was my fault.",
+  "uz": "Bu mening aybim edi."
+ },
+ {
+  "id": "b1_never_mind",
+  "ar": "Never mind.",
+  "uz": "Hechqisi yoʻq."
+ },
+ {
+  "id": "b1_cheer_up",
+  "ar": "Cheer up!",
+  "uz": "Xafa boʻlmang!"
+ },
+ {
+  "id": "b1_sorry_to_hear",
+  "ar": "I'm sorry to hear that.",
+  "uz": "Buni eshitib, afsusdaman."
+ },
+ {
+  "id": "b1_news",
+  "ar": "the news",
+  "uz": "yangiliklar",
+  "izoh": "News koʻplikdek koʻrinadi, lekin birlik: the news is good."
+ },
+ {
+  "id": "b1_source",
+  "ar": "source",
+  "uz": "manba"
+ },
+ {
+  "id": "b1_true",
+  "ar": "true",
+  "uz": "haqiqiy, toʻgʻri"
+ },
+ {
+  "id": "b1_fake",
+  "ar": "fake",
+  "uz": "soxta"
+ },
+ {
+  "id": "b1_share",
+  "ar": "share",
+  "uz": "ulashmoq"
+ },
+ {
+  "id": "b1_comment",
+  "ar": "comment",
+  "uz": "izoh"
+ },
+ {
+  "id": "b1_he_said",
+  "ar": "He said he was tired.",
+  "uz": "U charchaganini aytdi.",
+  "izoh": "said dan keyin zamon bir qadam orqaga suriladi: is → was."
+ },
+ {
+  "id": "b1_she_told_me",
+  "ar": "She told me she would come.",
+  "uz": "U menga kelishini aytdi."
+ },
+ {
+  "id": "b1_asked_where",
+  "ar": "He asked me where I lived.",
+  "uz": "U mendan qayerda yashashimni soʻradi."
+ },
+ {
+  "id": "b1_told_to_wait",
+  "ar": "They told us to wait.",
+  "uz": "Ular bizga kutishimizni aytishdi."
+ },
+ {
+  "id": "b1_do_you_know_where",
+  "ar": "Do you know where the station is?",
+  "uz": "Bekat qayerdaligini bilasizmi?"
+ },
+ {
+  "id": "b1_i_heard",
+  "ar": "I heard that prices will rise.",
+  "uz": "Narxlar oshishini eshitdim."
+ },
+ {
+  "id": "b1_according_to",
+  "ar": "according to the news",
+  "uz": "yangiliklarga koʻra"
+ },
+ {
+  "id": "b1_was_built",
+  "ar": "The bridge was built in 1990.",
+  "uz": "Koʻprik 1990-yilda qurilgan.",
+  "izoh": "be + 3-shakl — majhul nisbat: kim qilgani muhim emas."
+ },
+ {
+  "id": "b1_is_made_of",
+  "ar": "It is made of leather.",
+  "uz": "Bu teridan qilingan."
+ },
+ {
+  "id": "b1_was_stolen",
+  "ar": "My phone was stolen.",
+  "uz": "Telefonimni oʻgʻirlab ketishdi."
+ },
+ {
+  "id": "b1_dont_believe",
+  "ar": "Don't believe everything you read.",
+  "uz": "Oʻqigan hamma narsangizga ishonmang."
+ },
+ {
+  "id": "b1_interview",
+  "ar": "job interview",
+  "uz": "ish suhbati"
+ },
+ {
+  "id": "b1_apply_for",
+  "ar": "apply for a job",
+  "uz": "ishga ariza bermoq"
+ },
+ {
+  "id": "b1_skill",
+  "ar": "skill",
+  "uz": "koʻnikma"
+ },
+ {
+  "id": "b1_salary",
+  "ar": "salary",
+  "uz": "maosh"
+ },
+ {
+  "id": "b1_responsible_for",
+  "ar": "responsible for",
+  "uz": "...ga javobgar"
+ },
+ {
+  "id": "b1_contract",
+  "ar": "contract",
+  "uz": "shartnoma"
+ },
+ {
+  "id": "b1_tell_me_about",
+  "ar": "Tell me about yourself.",
+  "uz": "Oʻzingiz haqingizda gapirib bering."
+ },
+ {
+  "id": "b1_been_in_trade",
+  "ar": "I've been in business for five years.",
+  "uz": "Besh yildan beri biznes bilan shugʻullanaman."
+ },
+ {
+  "id": "b1_good_at",
+  "ar": "I'm good at working with people.",
+  "uz": "Odamlar bilan ishlashni yaxshi uddalayman.",
+  "izoh": "good at + -ing."
+ },
+ {
+  "id": "b1_strengths",
+  "ar": "What are your strengths?",
+  "uz": "Kuchli tomonlaringiz qaysilar?"
+ },
+ {
+  "id": "b1_why_this_job",
+  "ar": "Why do you want this job?",
+  "uz": "Nega bu ishni xohlaysiz?"
+ },
+ {
+  "id": "b1_when_start",
+  "ar": "When can you start?",
+  "uz": "Qachon boshlay olasiz?"
+ },
+ {
+  "id": "b1_full_time",
+  "ar": "full-time",
+  "uz": "toʻliq stavka"
+ },
+ {
+  "id": "b1_part_time",
+  "ar": "part-time",
+  "uz": "yarim stavka"
+ },
+ {
+  "id": "b1_get_promoted",
+  "ar": "get promoted",
+  "uz": "lavozimi oshmoq"
+ },
+ {
+  "id": "b1_deadline",
+  "ar": "The deadline is Friday.",
+  "uz": "Oxirgi muddat — juma."
+ },
+ {
+  "id": "b1_attached",
+  "ar": "Please find the file attached.",
+  "uz": "Fayl ilova qilindi."
+ },
+ {
+  "id": "b1_look_forward_reply",
+  "ar": "I look forward to your reply.",
+  "uz": "Javobingizni kutaman."
+ },
+ {
+  "id": "b1_turn_on",
+  "ar": "turn on",
+  "uz": "yoqmoq (qurilmani)"
+ },
+ {
+  "id": "b1_turn_off",
+  "ar": "turn off",
+  "uz": "oʻchirmoq (qurilmani)"
+ },
+ {
+  "id": "b1_set_up",
+  "ar": "set up",
+  "uz": "sozlamoq, oʻrnatmoq"
+ },
+ {
+  "id": "b1_log_in",
+  "ar": "log in",
+  "uz": "tizimga kirmoq"
+ },
+ {
+  "id": "b1_back_up",
+  "ar": "back up",
+  "uz": "zaxira nusxa olmoq"
+ },
+ {
+  "id": "b1_run_out",
+  "ar": "run out of",
+  "uz": "tugab qolmoq"
+ },
+ {
+  "id": "b1_screen_cracked",
+  "ar": "The screen is cracked.",
+  "uz": "Ekran yorilgan."
+ },
+ {
+  "id": "b1_wont_turn_on",
+  "ar": "My phone won't turn on.",
+  "uz": "Telefonim yonmayapti."
+ },
+ {
+  "id": "b1_forgot_password",
+  "ar": "I forgot my password.",
+  "uz": "Parolimni unutdim."
+ },
+ {
+  "id": "b1_have_you_tried",
+  "ar": "Have you tried restarting it?",
+  "uz": "Oʻchirib yoqib koʻrdingizmi?"
+ },
+ {
+  "id": "b1_get_it_repaired",
+  "ar": "I need to get it repaired.",
+  "uz": "Buni tuzattirishim kerak.",
+  "izoh": "get + narsa + 3-shakl — birovga qildirish."
+ },
+ {
+  "id": "b1_how_much_repair",
+  "ar": "How much will the repair cost?",
+  "uz": "Taʼmiri qancha turadi?"
+ },
+ {
+  "id": "b1_under_warranty",
+  "ar": "It's still under warranty.",
+  "uz": "Kafolati hali tugamagan."
+ },
+ {
+  "id": "b1_refund",
+  "ar": "I'd like a refund, please.",
+  "uz": "Pulimni qaytarib bering, iltimos."
+ },
+ {
+  "id": "b1_receipt_with",
+  "ar": "Do you have the receipt with you?",
+  "uz": "Chek yoningizdami?"
+ },
+ {
+  "id": "b1_ready_by",
+  "ar": "It will be ready by tomorrow.",
+  "uz": "Ertagacha tayyor boʻladi."
+ },
+ {
+  "id": "b1_not_satisfied",
+  "ar": "I'm not satisfied with the service.",
+  "uz": "Xizmatdan mamnun emasman."
+ },
+ {
+  "id": "b1_speak_manager",
+  "ar": "May I speak to the manager?",
+  "uz": "Boshliq bilan gaplashsam boʻladimi?"
+ },
+ {
+  "id": "b1_supplier",
+  "ar": "supplier",
+  "uz": "yetkazib beruvchi"
+ },
+ {
+  "id": "b1_wholesale",
+  "ar": "wholesale price",
+  "uz": "ulgurji narx"
+ },
+ {
+  "id": "b1_sample",
+  "ar": "sample",
+  "uz": "namuna"
+ },
+ {
+  "id": "b1_delivery",
+  "ar": "delivery",
+  "uz": "yetkazib berish"
+ },
+ {
+  "id": "b1_invoice",
+  "ar": "invoice",
+  "uz": "hisob-faktura"
+ },
+ {
+  "id": "b1_quality",
+  "ar": "quality",
+  "uz": "sifat (tovar)"
+ },
+ {
+  "id": "b1_minimum_order",
+  "ar": "What is the minimum order?",
+  "uz": "Eng kam buyurtma qancha?"
+ },
+ {
+  "id": "b1_send_sample",
+  "ar": "Could you send us a sample?",
+  "uz": "Bizga namuna yubora olasizmi?"
+ },
+ {
+  "id": "b1_ship_to",
+  "ar": "Do you ship to Uzbekistan?",
+  "uz": "Oʻzbekistonga joʻnatasizmi?"
+ },
+ {
+  "id": "b1_how_long_delivery",
+  "ar": "How long does delivery take?",
+  "uz": "Yetkazib berish qancha vaqt oladi?"
+ },
+ {
+  "id": "b1_if_order_more",
+  "ar": "If we order more, can you lower the price?",
+  "uz": "Koʻproq buyurtma qilsak, narxni tushirasizmi?"
+ },
+ {
+  "id": "b1_best_price",
+  "ar": "Is that your best price?",
+  "uz": "Bu eng oxirgi narxingizmi?"
+ },
+ {
+  "id": "b1_pay_in_advance",
+  "ar": "Do we have to pay in advance?",
+  "uz": "Oldindan toʻlashimiz kerakmi?"
+ },
+ {
+  "id": "b1_half_now",
+  "ar": "Half now and half on delivery.",
+  "uz": "Yarmi hozir, yarmi yetkazilganda."
+ },
+ {
+  "id": "b1_damaged",
+  "ar": "Some of the goods were damaged.",
+  "uz": "Tovarlarning bir qismi shikastlangan."
+ },
+ {
+  "id": "b1_replace_them",
+  "ar": "Could you replace them?",
+  "uz": "Ularni almashtirib bera olasizmi?"
+ },
+ {
+  "id": "b1_its_a_deal",
+  "ar": "It's a deal!",
+  "uz": "Kelishdik!"
+ },
+ {
+  "id": "b1_pleasure_business",
+  "ar": "It was a pleasure doing business with you.",
+  "uz": "Siz bilan ishlash yoqimli boʻldi."
+ },
+ {
+  "id": "b1_tradition",
+  "ar": "tradition",
+  "uz": "anʼana"
+ },
+ {
+  "id": "b1_custom",
+  "ar": "custom",
+  "uz": "odat, urf"
+ },
+ {
+  "id": "b1_neighbor",
+  "ar": "neighbor",
+  "uz": "qoʻshni"
+ },
+ {
+  "id": "b1_host",
+  "ar": "host",
+  "uz": "mezbon"
+ },
+ {
+  "id": "b1_celebrate",
+  "ar": "celebrate",
+  "uz": "nishonlamoq"
+ },
+ {
+  "id": "b1_respect",
+  "ar": "respect",
+  "uz": "hurmat"
+ },
+ {
+  "id": "b1_man_who",
+  "ar": "The man who called you is my uncle.",
+  "uz": "Sizga qoʻngʻiroq qilgan kishi — amakim.",
+  "izoh": "who — odam, which — narsa, where — joy."
+ },
+ {
+  "id": "b1_dish_which",
+  "ar": "Plov is a dish which we cook for guests.",
+  "uz": "Palov — mehmonlarga pishiriladigan taom."
+ },
+ {
+  "id": "b1_place_where",
+  "ar": "This is the place where I was born.",
+  "uz": "Bu — men tugʻilgan joy."
+ },
+ {
+  "id": "b1_supposed_to",
+  "ar": "You're supposed to take off your shoes.",
+  "uz": "Oyoq kiyimni yechish kerak."
+ },
+ {
+  "id": "b1_make_yourself",
+  "ar": "Make yourself at home.",
+  "uz": "Oʻzingizni uydagidek his qiling."
+ },
+ {
+  "id": "b1_help_yourself",
+  "ar": "Help yourself!",
+  "uz": "Olib oʻtiring! (taomga)"
+ },
+ {
+  "id": "b1_practice_makes",
+  "ar": "Practice makes perfect.",
+  "uz": "Mashq qilgan usta boʻladi."
+ },
+ {
+  "id": "b1_better_late",
+  "ar": "Better late than never.",
+  "uz": "Hechdan koʻra kech yaxshi."
+ },
+ {
+  "id": "b1_actions_speak",
+  "ar": "Actions speak louder than words.",
+  "uz": "Gapga emas, ishga qara."
+ },
+ {
+  "id": "b1_friend_in_need",
+  "ar": "A friend in need is a friend indeed.",
+  "uz": "Doʻst ogʻir kunda bilinadi."
+ },
+ {
+  "id": "b1_piece_of_cake",
+  "ar": "It's a piece of cake.",
+  "uz": "Bu juda oson.",
+  "izoh": "Aynan «bir boʻlak tort» — juda oson ish."
+ },
+ {
+  "id": "b1_break_a_leg",
+  "ar": "Break a leg!",
+  "uz": "Omad yor boʻlsin!"
  }
 ]
