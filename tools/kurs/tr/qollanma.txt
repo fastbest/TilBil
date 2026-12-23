@@ -1,0 +1,31 @@
+# @g N | sarlavha uz|ru|en ; keyin: nom uz|ru|en | izoh uz|ru|en | misollar (nishon tildagi matn, ; bilan)
+@g 1 | Salomlashish odobi | Этикет приветствия | Greeting etiquette
+Ketuvchi va qoluvchi | Кто уходит и кто остаётся | Leaving and staying | Ketayotgan odam «Hoşça kalın», qolayotgan esa «Güle güle» deydi. | Уходящий говорит «Hoşça kalın», остающийся — «Güle güle». | The person leaving says «Hoşça kalın», the one staying says «Güle güle». | Hoşça kalın!;Güle güle!
+Sen va siz | Sen и siz | Sen and siz | Oʻzbekchadagidek: sen — yaqinlarga, siz — kattalarga va notanishlarga. | Sen — «ты», siz — «вы», как в русском. | Sen is informal, siz is polite or plural. | Nasılsın?;Nasılsınız?
+@g 2 | «-man, -san» qoʻshimchalari | Окончания «я есть, ты есть» | «To be» endings
+Shaxs qoʻshimchasi | Личные окончания | Personal endings | -ım/-im/-um/-üm — «-man»: öğrenciyim — talabaman. Unlidan keyin y qoʻshiladi. | -ım/-im/-um/-üm — «я есть»: öğrenciyim. После гласной вставляется y. | -ım/-im/-um/-üm means «I am»: öğrenciyim. After a vowel, y is added. | Öğrenciyim.;Açım.
+Değil — emas | Değil — «не» | Değil: «not» | Inkor uchun otdan keyin değil keladi va qoʻshimcha unga oʻtadi: doktor değilim. | Для отрицания после слова ставится değil, окончание переходит на него: doktor değilim. | For the negative, değil follows the word and takes the ending: doktor değilim. | Hayır, doktor değilim.;Bu kitap değil.
+Unlilar uygʻunligi | Гармония гласных | Vowel harmony | Turk tilida qoʻshimcha unlisi soʻzdagi oxirgi unliga moslashadi: ev-de, okul-da. Oʻzbekchada bunday emas. | Гласная окончания подстраивается под последнюю гласную слова: ev-de, okul-da. | The vowel of an ending follows the last vowel of the word: ev-de, okul-da. | Kitap masada.;Taşkent'te oturuyorum.
+@g 3 | Var va yok | Var и yok | Var and yok
+Bor va yoʻq | Есть и нет | There is, there isn't | «Menda ... bor» — ...im var: ağabeyim var — akam bor. | «У меня есть» — ...im var: ağabeyim var. | «I have» is ...im var: ağabeyim var. | Bir ağabeyim var.;Kız kardeşim yok.
+Hayır va yok farqi | Разница hayır и yok | Hayır or yok | Hayır — savolga javob, yok — narsa mavjud emas. | Hayır — ответ на вопрос, yok — чего-то нет. | Hayır answers a question, yok says something is not there. | hayır;yok
+@g 4 | Sonlar | Числа | Numbers
+Son va ot | Число и существительное | Number and noun | Sondan keyin ot birlikda qoladi: iki çocuk (ikki bola). | После числа слово стоит в единственном числе: iki çocuk. | After a number the noun stays singular: iki çocuk. | Evet, iki çocuğum var.;İki bilet, lütfen.
+Kaç — nechta | Kaç — сколько | Kaç: how many | Kaç yaşındasınız? — necha yoshdasiz? Saat kaç? — soat necha? | Kaç yaşındasınız? — сколько вам лет? Saat kaç? — который час? | Kaç yaşındasınız? asks age, Saat kaç? asks the time. | Kaç yaşındasınız?;Saat kaç?
+@g 5 | Istak bildirish | Желания | Saying what you want
+İstiyorum | İstiyorum | İstiyorum | Narsa + istiyorum: Çay istiyorum. Doʻkonda «Bir su, lütfen» deyish ham yetarli. | Предмет + istiyorum: Çay istiyorum. В кафе достаточно «Bir su, lütfen». | Thing + istiyorum: Çay istiyorum. In a café «Bir su, lütfen» is enough. | Çay istiyorum.;Bir su, lütfen.
+Aniq narsa: -ı/-i | Определённый предмет: -ı/-i | Definite object: -ı/-i | Oʻzbekcha «-ni» bilan bir xil: kahveyi seviyorum — qahvani yaxshi koʻraman. | Винительный падеж: kahveyi seviyorum. | The object ending: kahveyi seviyorum. | Kahveyi seviyorum.
+@g 6 | Savol yuklamasi mı | Вопросительная частица mı | Question word mı
+mı / mi / mu / mü | mı / mi / mu / mü | mı / mi / mu / mü | Oʻzbekcha «-mi», lekin alohida yoziladi va unliga moslashadi: Uzak mı? Var mı? | Вопросительная частица, пишется отдельно и подстраивается под гласную: Uzak mı? Var mı? | The question particle is written separately and follows vowel harmony: Uzak mı? Var mı? | Uzak mı?;İndirim var mı?
+Aldamchi soʻzlar | Ложные друзья | False friends | Oʻxshash, lekin boshqa maʼno: «oda» — xona, «dolap» — shkaf, «pazar» — yakshanba ham. | Похожи на узбекские, но другие: «oda» — комната, «dolap» — шкаф, «pazar» — ещё и воскресенье. | Some words look like Uzbek ones but differ: «oda» is a room, «dolap» a cupboard. | oda;dolap;pazar
+@g 7 | Vaqt | Время | Time
+Soat aytish | Как назвать время | Telling the time | Saat + son: Saat üç. Yarim — buçuk: yedi buçuk. «...da» — -de/-da: sekizde. | Saat + число: Saat üç. Половина — buçuk: yedi buçuk (7:30). «В» — -de/-da: sekizde. | Saat + number: Saat üç. Half is buçuk: yedi buçuk. «At» is -de/-da: sekizde. | Saat üç.;Saat yedi buçuk.;Saat sekizde.
+@g 8 | Joy qoʻshimchalari | Окончания места | Place endings
+-da / -de | -da / -de | -da / -de | Oʻzbekcha «-da»: evde — uyda, masada — stolda. f s t k ç ş h p dan keyin -ta/-te. | «В, на»: evde, masada. После f s t k ç ş h p — -ta/-te. | «In, on, at»: evde, masada. After f s t k ç ş h p it becomes -ta/-te. | Kitap masada.;Evim üçüncü katta.
+...nın altında | ...nın altında | ...nın altında | Oʻzbekchadagidek: masanın altında — stolning ostida. | Родительный + altında: masanın altında — под столом. | Genitive + altında: masanın altında, under the table. | Çanta masanın altında.;Anahtar çantanın içinde.
+@g 9 | Xarid qilish | Покупки | Shopping
+Narx soʻrash | Спросить цену | Asking the price | Bu ne kadar? — eng oson savol. | Bu ne kadar? — самый простой вопрос. | Bu ne kadar? is the easiest question. | Bu ne kadar?;Çok pahalı.
+...ebilir miyim? | ...ebilir miyim? | ...ebilir miyim? | «...sam boʻladimi?»: Deneyebilir miyim? — kiyib koʻrsam boʻladimi? | «Можно мне ...?»: Deneyebilir miyim? — можно примерить? | «May I ...?»: Deneyebilir miyim? | Deneyebilir miyim?;Yardımcı olabilir miyim?
+@g 10 | Yoʻnalish: -a / -e | Направление: -a / -e | Direction: -a / -e
+Qayerga | Куда | Where to | Oʻzbekcha «-ga»: okula — maktabga, sağa — oʻngga. Unlidan keyin y yoki n: havaalanına. | «Куда»: okula — в школу, sağa — направо. | «To»: okula, to school; sağa, to the right. | Okula gidiyorum.;Sağa dönün.
+-iyor — hozirgi zamon | -iyor — настоящее время | -iyor: present | Hozir boʻlayotgan ish: gidiyorum — ketyapman, gidiyorsunuz — ketyapsiz. | Действие сейчас: gidiyorum — иду, gidiyorsunuz — идёте. | Happening now: gidiyorum, I am going. | gidiyorum;Nereye gidiyorsunuz?

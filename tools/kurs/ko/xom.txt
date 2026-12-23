@@ -1,0 +1,340 @@
+# koreyscha | oʻqilishi (talaffuz boʻyicha lotin yozuvi) | uz | ru | tr [| izoh uz|ru|tr]
+@unit Hangil 1 | Хангыль 1 | Hangıl 1 | Unlilar va birinchi undoshlar | Гласные и первые согласные | Ünlüler ve ilk ünsüzler | book-open | A1
+ㅏ | a | a | а | a
+ㅓ | eo | ochiq «o» | открытое «о» | açık «o» | Ogʻiz «o»dan kengroq ochiladi, lablar yumaloqlanmaydi. | Рот открыт шире, чем для «о», губы не округляются. | Ağız «o»dan daha açık, dudaklar yuvarlak değil.
+ㅗ | o | yumaloq «o» | закрытое «о» | yuvarlak «o»
+ㅜ | u | u | у | u
+ㅡ | eu | qisqa «i» (lablar yoyiq) | «ы» | «ı» | Turkcha «ı», ruscha «ы» kabi. | Как русское «ы». | Türkçe «ı» gibi.
+ㅣ | i | i | и | i
+--
+ㄱ | g, k | g / k | г / к | g / k
+ㄴ | n | n | н | n
+ㄷ | d, t | d / t | д / т | d / t
+ㄹ | r, l | r / l | р / л | r / l | Unlilar orasida «r», boʻgʻin oxirida «l». | Между гласными «р», в конце слога «л». | Ünlüler arasında «r», hece sonunda «l».
+ㅁ | m | m | м | m
+ㅂ | b, p | b / p | б / п | b / p
+--
+가 | ga | ga | га | ga | Boʻgʻin: undosh + unli bitta katakka yoziladi. | Слог: согласная и гласная пишутся в одном квадрате. | Hece: ünsüz ve ünlü tek karede yazılır.
+나 | na | na | на | na
+도 | do | do | до | do
+무 | mu | mu | му | mu
+나무 | namu | daraxt | дерево | ağaç
+나라 | nara | mamlakat | страна | ülke
+--
+ㅅ | s | s («i» oldida «sh») | с (перед «и» — щ) | s («i» önünde «ş»)
+ㅇ | ng | boshda oʻqilmaydi, oxirda «ng» | в начале не читается, в конце «нг» | başta okunmaz, sonda «ng»
+ㅈ | j | j | дж | c
+ㅎ | h | h | х | h
+아이 | ai | bola | ребёнок | çocuk
+우리 | uri | biz, bizning | мы, наш | biz, bizim
+
+@unit Hangil 2 | Хангыль 2 | Hangıl 2 | Kuchli undoshlar, «y»li unlilar va batchim | Придыхательные, гласные с «й» и патчим | Güçlü ünsüzler, «y»li ünlüler ve patchim | book-open | A1
+ㅋ | k | kuchli «k» | сильное «к» | güçlü «k»
+ㅌ | t | kuchli «t» | сильное «т» | güçlü «t»
+ㅍ | p | kuchli «p» | сильное «п» | güçlü «p»
+ㅊ | ch | kuchli «ch» | сильное «ч» | güçlü «ç»
+코 | ko | burun | нос | burun
+차 | cha | choy; mashina | чай; машина | çay; araba
+--
+ㅑ | ya | ya | я | ya
+ㅕ | yeo | ochiq «yo» | открытое «ё» | açık «yo»
+ㅛ | yo | yo | ё | yo
+ㅠ | yu | yu | ю | yu
+ㅐ | ae | e | э | e
+ㅔ | e | e (ㅐ bilan bir xil eshitiladi) | э (звучит как ㅐ) | e (ㅐ ile aynı duyulur)
+--
+우유 | uyu | sut | молоко | süt
+요리 | yori | taom, pazandalik | блюдо, готовка | yemek, aşçılık
+여자 | yeoja | ayol | женщина | kadın
+남자 | namja | erkak | мужчина | erkek
+배 | bae | nok; qorin; kema | груша; живот; корабль | armut; karın; gemi
+개 | gae | it | собака | köpek
+--
+산 | san | togʻ | гора | dağ | Boʻgʻin ostidagi undosh «batchim» deyiladi. | Согласная внизу слога называется «патчим». | Hecenin altındaki ünsüze «patchim» denir.
+물 | mul | suv | вода | su
+밥 | bap | guruch, ovqat | рис, еда | pilav, yemek
+방 | bang | xona | комната | oda
+집 | jip | uy | дом | ev
+한국 | hanguk | Koreya | Корея | Kore
+--
+ㄲ | kk | qattiq «k» | напряжённое «к» | gergin «k»
+ㄸ | tt | qattiq «t» | напряжённое «т» | gergin «t»
+ㅃ | pp | qattiq «p» | напряжённое «п» | gergin «p»
+ㅆ | ss | qattiq «s» | напряжённое «с» | gergin «s»
+빵 | ppang | non (yopilgan) | хлеб | ekmek
+꽃 | kkot | gul | цветок | çiçek
+
+@unit Salomlashish | Приветствие | Selamlaşma | Salom, rahmat va xayrlashish | Привет, спасибо и прощание | Selam, teşekkür ve veda | message-circle | A1
+안녕하세요? | annyeonghaseyo | Assalomu alaykum! | Здравствуйте! | Merhaba! | Kun davomida istalgan paytda aytiladi. | Говорят в любое время дня. | Günün her saatinde söylenir.
+안녕! | annyeong | Salom! Xayr! (norasmiy) | Привет! Пока! | Selam! Görüşürüz!
+네 | ne | ha | да | evet
+아니요 | aniyo | yoʻq | нет | hayır
+좋아요. | joayo | Yaxshi. Yoqadi. | Хорошо. Нравится. | İyi. Hoşuma gidiyor.
+괜찮아요. | gwaenchanayo | Hechqisi yoʻq. Yaxshiman. | Ничего. Всё в порядке. | Sorun değil. İyiyim.
+--
+감사합니다. | gamsahamnida | Rahmat. (rasmiy) | Спасибо. (вежливо) | Teşekkür ederim. | ㅂ + ㄴ «mn» boʻlib oʻqiladi: hamnida. | ㅂ + ㄴ читается «мн»: хамнида. | ㅂ + ㄴ «mn» okunur: hamnida.
+고마워요. | gomawoyo | Rahmat. | Спасибо. | Teşekkürler.
+아니에요. | anieyo | Arzimaydi. | Не за что. | Rica ederim.
+죄송합니다. | joesonghamnida | Uzr soʻrayman. | Прошу прощения. | Özür dilerim.
+미안해요. | mianhaeyo | Kechiring. | Извини. | Üzgünüm.
+저기요! | jeogiyo | Kechirasiz! (chaqirish) | Простите! (позвать) | Bakar mısınız!
+--
+안녕히 가세요. | annyeonghi gaseyo | Yaxshi boring! | До свидания! (уходящему) | Güle güle! | Ketayotgan odamga aytiladi. | Говорят тому, кто уходит. | Giden kişiye söylenir.
+안녕히 계세요. | annyeonghi gyeseyo | Xayr, yaxshi qoling! | До свидания! (остающемуся) | Hoşça kalın! | Qolayotgan odamga aytiladi. | Говорят тому, кто остаётся. | Kalan kişiye söylenir.
+또 만나요. | tto mannayo | Yana koʻrishamiz. | Ещё увидимся. | Yine görüşürüz.
+내일 봐요. | naeil bwayo | Ertaga koʻrishamiz. | Увидимся завтра. | Yarın görüşürüz.
+안녕히 주무세요. | annyeonghi jumuseyo | Xayrli tun. | Спокойной ночи. | İyi geceler.
+어서 오세요! | eoseo oseyo | Xush kelibsiz! | Добро пожаловать! | Hoş geldiniz!
+
+@unit Tanishuv | Знакомство | Tanışma | Ism, yurt va kasb | Имя, страна и профессия | İsim, ülke ve meslek | user-round | A1
+저 | jeo | men (kamtarona) | я (скромно) | ben (alçak gönüllü)
+이름 | ireum | ism | имя | ad
+저는 알리예요. | jeoneun alliyeyo | Men Aliman. | Я Али. | Ben Ali. | Unlidan keyin 예요, undoshdan keyin 이에요. | После гласной 예요, после согласной 이에요. | Ünlüden sonra 예요, ünsüzden sonra 이에요.
+이름이 뭐예요? | ireumi mwoyeyo | Ismingiz nima? | Как вас зовут? | Adınız ne?
+제 이름은 안나예요. | je ireumeun annayeyo | Mening ismim Anna. | Меня зовут Анна. | Benim adım Anna.
+만나서 반가워요. | mannaseo bangawoyo | Tanishganimdan xursandman. | Приятно познакомиться. | Memnun oldum.
+--
+사람 | saram | odam | человек | insan
+우즈베키스탄 | ujeubekiseutan | Oʻzbekiston | Узбекистан | Özbekistan
+한국 사람 | hanguk saram | koreys | кореец | Koreli
+어느 나라 사람이에요? | eoneu nara saramieyo | Qaysi mamlakatdansiz? | Из какой вы страны? | Hangi ülkedensiniz?
+우즈베키스탄 사람이에요. | ujeubekiseutan saramieyo | Men oʻzbekistonlikman. | Я из Узбекистана. | Özbekistanlıyım.
+어디에서 왔어요? | eodieseo wasseoyo | Qayerdan keldingiz? | Откуда вы приехали? | Nereden geldiniz?
+--
+학생 | haksaeng | oʻquvchi, talaba | ученик, студент | öğrenci
+선생님 | seonsaengnim | oʻqituvchi, ustoz | учитель | öğretmen
+의사 | uisa | shifokor | врач | doktor
+회사원 | hoesawon | kompaniya xodimi | сотрудник компании | şirket çalışanı
+저는 학생이에요. | jeoneun haksaengieyo | Men talabaman. | Я студент. | Ben öğrenciyim.
+학생이에요? | haksaengieyo | Talabamisiz? | Вы студент? | Öğrenci misiniz?
+아니요, 학생이 아니에요. | aniyo, haksaengi anieyo | Yoʻq, talaba emasman. | Нет, я не студент. | Hayır, öğrenci değilim.
+
+@unit Oila | Семья | Aile | Oila aʼzolari va «bor / yoʻq» | Члены семьи и «есть / нет» | Aile üyeleri ve «var / yok» | house | A1
+가족 | gajok | oila | семья | aile
+어머니 | eomeoni | ona | мать | anne
+아버지 | abeoji | ota | отец | baba
+엄마 | eomma | oyi | мама | anne (samimi)
+아빠 | appa | dada | папа | baba (samimi)
+부모님 | bumonim | ota-ona | родители | anne baba
+--
+형 | hyeong | aka (erkak aytadi) | старший брат (говорит мужчина) | ağabey (erkek söyler)
+오빠 | oppa | aka (ayol aytadi) | старший брат (говорит женщина) | ağabey (kadın söyler)
+누나 | nuna | opa (erkak aytadi) | старшая сестра (говорит мужчина) | abla (erkek söyler)
+언니 | eonni | opa (ayol aytadi) | старшая сестра (говорит женщина) | abla (kadın söyler)
+동생 | dongsaeng | uka, singil | младший брат или сестра | küçük kardeş
+할머니 | halmeoni | buvi | бабушка | nine
+할아버지 | harabeoji | bobo | дедушка | dede
+--
+남편 | nampyeon | er | муж | koca
+아내 | anae | xotin | жена | karı, eş
+아들 | adeul | oʻgʻil | сын | oğul
+딸 | ttal | qiz (farzand) | дочь | kız (evlat)
+친구 | chingu | doʻst | друг | arkadaş
+결혼했어요. | gyeolhonhaesseoyo | Oilaliman. | Я в браке. | Evliyim.
+--
+있어요 | isseoyo | bor | есть, имеется | var
+없어요 | eopseoyo | yoʻq (mavjud emas) | нет, отсутствует | yok
+동생이 있어요. | dongsaengi isseoyo | Ukam bor. | У меня есть младший брат. | Küçük kardeşim var.
+형이 없어요. | hyeongi eopseoyo | Akam yoʻq. | У меня нет старшего брата. | Ağabeyim yok.
+아이가 있어요? | aiga isseoyo | Bolangiz bormi? | У вас есть дети? | Çocuğunuz var mı?
+누구예요? | nuguyeyo | Kim bu? | Кто это? | Kim o?
+
+@unit Sonlar | Числа | Sayılar | Ikki xil son: koreyscha va xitoycha | Два вида чисел: корейские и китайские | İki tür sayı: Korece ve Çince kökenli | hash | A1
+일 | il | bir (1) | один (1) | bir (1) | Xitoycha sonlar: pul, sana, telefon, daqiqa uchun. | Китайские числа: для денег, дат, телефона, минут. | Çince kökenli sayılar: para, tarih, telefon ve dakika için.
+이 | i | ikki (2) | два (2) | iki (2)
+삼 | sam | uch (3) | три (3) | üç (3)
+사 | sa | toʻrt (4) | четыре (4) | dört (4)
+오 | o | besh (5) | пять (5) | beş (5)
+육 | yuk | olti (6) | шесть (6) | altı (6)
+--
+칠 | chil | yetti (7) | семь (7) | yedi (7)
+팔 | pal | sakkiz (8) | восемь (8) | sekiz (8)
+구 | gu | toʻqqiz (9) | девять (9) | dokuz (9)
+십 | sip | oʻn (10) | десять (10) | on (10)
+백 | baek | yuz (100) | сто (100) | yüz (100)
+천 | cheon | ming (1000) | тысяча (1000) | bin (1000)
+만 | man | oʻn ming (10 000) | десять тысяч (10 000) | on bin (10 000)
+--
+하나 | hana | bitta | один (штука) | bir tane | Koreyscha sonlar: narsa sanash, yosh va soat uchun. | Корейские числа: для счёта предметов, возраста и часов. | Korece sayılar: nesne sayma, yaş ve saat için.
+둘 | dul | ikkita | два (штуки) | iki tane
+셋 | set | uchta | три (штуки) | üç tane
+넷 | net | toʻrtta | четыре (штуки) | dört tane
+다섯 | daseot | beshta | пять (штук) | beş tane
+--
+여섯 | yeoseot | oltita | шесть (штук) | altı tane
+일곱 | ilgop | yettita | семь (штук) | yedi tane
+여덟 | yeodeol | sakkizta | восемь (штук) | sekiz tane
+아홉 | ahop | toʻqqizta | девять (штук) | dokuz tane
+열 | yeol | oʻnta | десять (штук) | on tane
+스물 | seumul | yigirmata | двадцать (штук) | yirmi tane
+--
+몇 | myeot | nechta | сколько (штук) | kaç
+몇 살이에요? | myeot sarieyo | Necha yoshsiz? | Сколько вам лет? | Kaç yaşındasınız?
+스무 살이에요. | seumu sarieyo | Yigirma yoshdaman. | Мне двадцать лет. | Yirmi yaşındayım.
+전화번호 | jeonhwabeonho | telefon raqami | номер телефона | telefon numarası
+전화번호가 뭐예요? | jeonhwabeonhoga mwoyeyo | Telefon raqamingiz necha? | Какой у вас номер телефона? | Telefon numaranız ne?
+커피 두 잔 | keopi du jan | ikki piyola qahva | две чашки кофе | iki fincan kahve
+
+@unit Taom va ichimlik | Еда и напитки | Yiyecek ve içecek | Ovqat va buyurtma berish | Еда и заказ | Yemek ve sipariş | utensils | A1
+커피 | keopi | qahva | кофе | kahve
+빵집 | ppangjip | novvoyxona | булочная | fırın
+고기 | gogi | goʻsht | мясо | et
+생선 | saengseon | baliq (taom) | рыба (еда) | balık (yemek)
+계란 | gyeran | tuxum | яйцо | yumurta
+과일 | gwail | meva | фрукты | meyve
+사과 | sagwa | olma | яблоко | elma
+--
+김치 | gimchi | kimchi | кимчи | kimçi
+비빔밥 | bibimbap | bibimbap (sabzavotli guruch) | пибимпап (рис с овощами) | bibimbap (sebzeli pilav)
+라면 | ramyeon | ramyon (ugra osh) | рамён (лапша) | ramyon (erişte)
+국 | guk | suyuq osh, shoʻrva | суп | çorba
+소금 | sogeum | tuz | соль | tuz
+설탕 | seoltang | shakar | сахар | şeker
+--
+주세요 | juseyo | bering | дайте | verin
+물 주세요. | mul juseyo | Suv bering. | Дайте воды. | Su verin lütfen.
+커피 한 잔 주세요. | keopi han jan juseyo | Bitta qahva bering. | Одну чашку кофе, пожалуйста. | Bir kahve lütfen.
+메뉴 좀 주세요. | menyu jom juseyo | Menyuni bering, iltimos. | Дайте, пожалуйста, меню. | Menüyü verir misiniz?
+뭐 드릴까요? | mwo deurilkkayo | Nima beray? | Что вам подать? | Ne vereyim?
+여기 있어요. | yeogi isseoyo | Mana, marhamat. | Вот, пожалуйста. | Buyurun.
+--
+먹어요 | meogeoyo | yeydi, yeyman | ем, ест | yiyor, yiyorum | Koreys feʼli shaxsga qarab oʻzgarmaydi. | Корейский глагол не меняется по лицам. | Korece fiil kişiye göre değişmez.
+마셔요 | masyeoyo | ichadi, ichaman | пью, пьёт | içiyor, içiyorum
+밥을 먹어요. | babeul meogeoyo | Ovqat yeyapman. | Я ем. | Yemek yiyorum.
+차를 마셔요. | chareul masyeoyo | Choy ichyapman. | Я пью чай. | Çay içiyorum.
+맛있어요. | masisseoyo | Mazali. | Вкусно. | Lezzetli.
+배고파요. | baegopayo | Qornim och. | Я голоден. | Acıktım.
+--
+매워요. | maewoyo | Achchiq. | Остро. | Acılı.
+돼지고기 없이 | dwaejigogi eopsi | choʻchqa goʻshtisiz | без свинины | domuz eti olmadan
+고기를 안 먹어요. | gogireul an meogeoyo | Goʻsht yemayman. | Я не ем мясо. | Et yemiyorum.
+잘 먹겠습니다. | jal meokgesseumnida | Yoqimli ishtaha! (ovqatdan oldin) | Приятного аппетита! (перед едой) | Afiyet olsun! (yemekten önce) | Ovqat berganga rahmat maʼnosida aytiladi. | Говорят в благодарность за еду. | Yemeği verene teşekkür için söylenir.
+잘 먹었습니다. | jal meogeosseumnida | Rahmat, toʻydim. (ovqatdan keyin) | Спасибо, было вкусно. (после еды) | Elinize sağlık. (yemekten sonra)
+계산해 주세요. | gyesanhae juseyo | Hisoblab bering. | Посчитайте, пожалуйста. | Hesabı alabilir miyim?
+
+@unit Ranglar va narsalar | Цвета и вещи | Renkler ve eşyalar | Ranglar, buyumlar va «bu» | Цвета, предметы и «это» | Renkler, eşyalar ve «bu» | palette | A1
+빨간색 | ppalgansaek | qizil rang | красный цвет | kırmızı renk
+파란색 | paransaek | koʻk rang | синий цвет | mavi renk
+초록색 | choroksaek | yashil rang | зелёный цвет | yeşil renk
+노란색 | noransaek | sariq rang | жёлтый цвет | sarı renk
+하얀색 | hayansaek | oq rang | белый цвет | beyaz renk
+검은색 | geomeunsaek | qora rang | чёрный цвет | siyah renk
+--
+책 | chaek | kitob | книга | kitap
+가방 | gabang | sumka | сумка | çanta
+전화 | jeonhwa | telefon | телефон | telefon
+열쇠 | yeolsoe | kalit | ключ | anahtar
+신발 | sinbal | poyabzal | обувь | ayakkabı
+시계 | sigye | soat (buyum) | часы (предмет) | saat (eşya)
+--
+이것 | igeot | bu narsa | это (близко) | bu
+그것 | geugeot | u narsa (sizda) | то (у вас) | şu (sizdeki)
+이게 뭐예요? | ige mwoyeyo | Bu nima? | Что это? | Bu ne?
+이건 책이에요. | igeon chaegieyo | Bu kitob. | Это книга. | Bu bir kitap.
+제 가방이에요. | je gabangieyo | Bu mening sumkam. | Это моя сумка. | Bu benim çantam.
+누구 거예요? | nugu geoyeyo | Bu kimniki? | Чьё это? | Bu kimin?
+--
+커요 | keoyo | katta | большой | büyük
+작아요 | jagayo | kichik | маленький | küçük
+예뻐요 | yeppeoyo | chiroyli | красивый | güzel
+새 신발 | sae sinbal | yangi poyabzal | новая обувь | yeni ayakkabı
+많아요 | manayo | koʻp | много | çok
+무슨 색이에요? | museun saegieyo | Qanaqa rangda? | Какого цвета? | Ne renk?
+
+@unit Vaqt | Время | Zaman | Hafta kunlari, soat va kun | Дни недели, часы и день | Haftanın günleri, saat ve gün | clock | A1
+오늘 | oneul | bugun | сегодня | bugün
+내일 | naeil | ertaga | завтра | yarın
+어제 | eoje | kecha | вчера | dün
+지금 | jigeum | hozir | сейчас | şimdi
+아침 | achim | ertalab; nonushta | утро; завтрак | sabah; kahvaltı
+점심 | jeomsim | tushlik | обед | öğle yemeği
+저녁 | jeonyeok | kechqurun; kechki ovqat | вечер; ужин | akşam; akşam yemeği
+--
+월요일 | woryoil | dushanba | понедельник | pazartesi
+화요일 | hwayoil | seshanba | вторник | salı
+수요일 | suyoil | chorshanba | среда | çarşamba
+목요일 | mogyoil | payshanba | четверг | perşembe
+금요일 | geumyoil | juma | пятница | cuma
+토요일 | toyoil | shanba | суббота | cumartesi
+일요일 | iryoil | yakshanba | воскресенье | pazar
+--
+시 | si | soat (vaqt) | час (на часах) | saat (kaç olduğu)
+분 | bun | daqiqa | минута | dakika
+몇 시예요? | myeot siyeyo | Soat necha? | Который час? | Saat kaç?
+세 시예요. | se siyeyo | Soat uch. | Три часа. | Saat üç. | Soat koreyscha son bilan: 세 시, daqiqa xitoycha bilan: 십 분. | Часы — корейскими числами: 세 시, минуты — китайскими: 십 분. | Saat Korece sayıyla: 세 시, dakika Çince kökenliyle: 십 분.
+일곱 시 반 | ilgop si ban | soat yetti yarim | половина восьмого | yedi buçuk
+여덟 시에 만나요. | yeodeol sie mannayo | Soat sakkizda uchrashamiz. | Встретимся в восемь. | Saat sekizde buluşalım.
+--
+매일 | maeil | har kuni | каждый день | her gün
+언제 | eonje | qachon | когда | ne zaman
+오늘 무슨 요일이에요? | oneul museun nyoirieyo | Bugun haftaning qaysi kuni? | Какой сегодня день недели? | Bugün günlerden ne?
+오늘은 월요일이에요. | oneureun woryoirieyo | Bugun dushanba. | Сегодня понедельник. | Bugün pazartesi.
+매일 일해요. | maeil ilhaeyo | Har kuni ishlayman. | Я работаю каждый день. | Her gün çalışıyorum.
+시간이 없어요. | sigani eopseoyo | Vaqtim yoʻq. | У меня нет времени. | Vaktim yok.
+
+@unit Xarid | Покупки | Alışveriş | Doʻkon, narx va kiyim | Магазин, цена и одежда | Dükkân, fiyat ve giysi | shopping-cart | A1
+가게 | gage | doʻkon | магазин | dükkân
+시장 | sijang | bozor | рынок | pazar yeri
+돈 | don | pul | деньги | para
+원 | won | von (Koreya puli) | вона (деньги Кореи) | won (Kore parası)
+싸요 | ssayo | arzon | дёшево | ucuz
+비싸요 | bissayo | qimmat | дорого | pahalı
+--
+얼마예요? | eolmayeyo | Necha pul? | Сколько стоит? | Ne kadar?
+만 원이에요. | man wonieyo | Oʻn ming von. | Десять тысяч вон. | On bin won.
+너무 비싸요. | neomu bissayo | Juda qimmat. | Слишком дорого. | Çok pahalı.
+좀 깎아 주세요. | jom kkakka juseyo | Biroz tushib bering. | Сделайте скидку, пожалуйста. | Biraz indirim yapın lütfen.
+이거 주세요. | igeo juseyo | Shuni bering. | Дайте вот это. | Bunu verin lütfen.
+이거 살게요. | igeo salgeyo | Shuni olaman. | Я возьму это. | Bunu alıyorum.
+--
+옷 | ot | kiyim | одежда | giysi
+바지 | baji | shim | брюки | pantolon
+치마 | chima | yubka | юбка | etek
+셔츠 | syeocheu | koʻylak (erkaklar) | рубашка | gömlek
+모자 | moja | bosh kiyim | шапка, кепка | şapka
+사이즈 | saijeu | oʻlcham | размер | beden
+--
+입어 봐도 돼요? | ibeo bwado dwaeyo | Kiyib koʻrsam boʻladimi? | Можно примерить? | Deneyebilir miyim?
+다른 색 있어요? | dareun saek isseoyo | Boshqa rangi bormi? | Есть другой цвет? | Başka rengi var mı?
+그냥 보는 거예요. | geunyang boneun geoyeyo | Shunchaki qarayapman. | Я просто смотрю. | Sadece bakıyorum.
+카드 돼요? | kadeu dwaeyo | Karta boʻladimi? | Можно картой? | Kart geçiyor mu?
+현금 | hyeongeum | naqd pul | наличные | nakit
+영수증 | yeongsujeung | chek | чек | fiş
+
+@unit Shahar va yoʻl | Город и дорога | Şehir ve yol | Joylar, transport va yoʻl soʻrash | Места, транспорт и как спросить дорогу | Yerler, ulaşım ve yol sorma | map-pin | A1
+학교 | hakgyo | maktab | школа | okul
+병원 | byeongwon | kasalxona | больница | hastane
+약국 | yakguk | dorixona | аптека | eczane
+은행 | eunhaeng | bank | банк | banka
+호텔 | hotel | mehmonxona | гостиница | otel
+화장실 | hwajangsil | hojatxona | туалет | tuvalet
+--
+버스 | beoseu | avtobus | автобус | otobüs
+지하철 | jihacheol | metro | метро | metro
+택시 | taeksi | taksi | такси | taksi
+기차 | gicha | poyezd | поезд | tren
+비행기 | bihaenggi | samolyot | самолёт | uçak
+공항 | gonghang | aeroport | аэропорт | havaalanı
+역 | yeok | bekat (poyezd, metro) | станция | istasyon
+--
+어디예요? | eodiyeyo | Qayerda? | Где это? | Nerede?
+여기 | yeogi | bu yer | здесь | burası
+저기 | jeogi | anavi yer | вон там | orası
+화장실이 어디예요? | hwajangsiri eodiyeyo | Hojatxona qayerda? | Где туалет? | Tuvalet nerede?
+오른쪽 | oreunjjok | oʻng tomon | правая сторона | sağ taraf
+왼쪽 | oenjjok | chap tomon | левая сторона | sol taraf
+--
+똑바로 가세요. | ttokbaro gaseyo | Toʻgʻriga yuring. | Идите прямо. | Düz gidin.
+오른쪽으로 가세요. | oreunjjogeuro gaseyo | Oʻngga yuring. | Идите направо. | Sağa gidin.
+멀어요? | meoreoyo | Uzoqmi? | Это далеко? | Uzak mı?
+가까워요. | gakkawoyo | Yaqin. | Близко. | Yakın.
+어디에 가요? | eodie gayo | Qayerga ketyapsiz? | Куда вы идёте? | Nereye gidiyorsunuz?
+학교에 가요. | hakgyoe gayo | Maktabga ketyapman. | Я иду в школу. | Okula gidiyorum.
+--
+공항까지 가 주세요. | gonghangkkaji ga juseyo | Aeroportgacha olib boring. | До аэропорта, пожалуйста. | Havaalanına götürün lütfen.
+여기서 세워 주세요. | yeogiseo sewo juseyo | Shu yerda toʻxtating. | Остановите здесь. | Burada durun lütfen.
+표 두 장 주세요. | pyo du jang juseyo | Ikkita chipta bering. | Два билета, пожалуйста. | İki bilet lütfen.
+길을 잃었어요. | gireul ireosseoyo | Adashib qoldim. | Я заблудился. | Kayboldum.
+도와주세요! | dowajuseyo | Yordam bering! | Помогите! | Yardım edin!
+한국어를 잘 못해요. | hangugeoreul jal motaeyo | Koreys tilini yaxshi bilmayman. | Я плохо говорю по-корейски. | Korecem iyi değil.
+천천히 말해 주세요. | cheoncheonhi malhae juseyo | Sekinroq gapiring. | Говорите медленнее, пожалуйста. | Yavaş konuşun lütfen.

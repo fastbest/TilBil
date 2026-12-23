@@ -1,0 +1,34 @@
+# @g N | sarlavha uz|ru|tr ; keyin: nom uz|ru|tr | izoh uz|ru|tr | misollar
+@g 1 | Hangil qanday tuzilgan | Как устроен хангыль | Hangıl nasıl kurulur
+Harflar katakka yigʻiladi | Буквы собираются в квадрат | Harfler bir karede toplanır | Har bir katak — bitta boʻgʻin: ㄴ + ㅏ = 나. | Каждый квадрат — один слог: ㄴ + ㅏ = 나. | Her kare bir hecedir: ㄴ + ㅏ = 나. | 가;나;나무
+Boʻsh ㅇ | Пустая ㅇ | Boş ㅇ | Boʻgʻin unli bilan boshlansa, oldiga ovozsiz ㅇ qoʻyiladi: 아이. | Если слог начинается с гласной, перед ней ставится немая ㅇ: 아이. | Hece ünlüyle başlarsa önüne sessiz ㅇ konur: 아이. | 아이;우리
+@g 2 | Uch xil undosh | Три вида согласных | Üç tür ünsüz
+Oddiy, kuchli, qattiq | Обычная, придыхательная, напряжённая | Normal, güçlü, gergin | ㄱ — oddiy, ㅋ — nafas bilan kuchli, ㄲ — nafassiz qattiq. | ㄱ обычная, ㅋ с выдохом, ㄲ напряжённая без выдоха. | ㄱ normal, ㅋ nefesli, ㄲ nefessiz ve gergin. | ㅋ;ㄲ;빵
+Batchim | Патчим | Patchim | Boʻgʻin ostidagi undosh. Oxirida ㅅ ㅈ ㅊ ㄷ ㅌ ㅎ hammasi «t» eshitiladi: 꽃 — kkot. | Согласная внизу слога. В конце ㅅ ㅈ ㅊ ㄷ ㅌ ㅎ звучат как «т»: 꽃 — ккот. | Hecenin altındaki ünsüz. Sonda ㅅ ㅈ ㅊ ㄷ ㅌ ㅎ hepsi «t» duyulur: 꽃 kkot. | 산;밥;꽃
+@g 3 | Hurmat shakli | Вежливая форма | Kibar biçim
+-요 | -요 | -요 | Gap oxiridagi -요 hurmatni bildiradi. Yaqin doʻstlar orasida tushib qoladi. | -요 в конце — вежливость. Между близкими друзьями опускается. | Sondaki -요 kibarlık bildirir. Yakın arkadaşlar arasında düşer. | 고마워요.;좋아요.
+Ketuvchi va qoluvchi | Уходящий и остающийся | Giden ve kalan | Ketayotganga 가세요, qolayotganga 계세요 bilan aytiladi. | Уходящему — 가세요, остающемуся — 계세요. | Gidene 가세요, kalana 계세요. | 안녕히 가세요.;안녕히 계세요.
+@g 4 | «...man» gapi | Предложение «я есть» | «...im» cümlesi
+예요 / 이에요 | 예요 / 이에요 | 예요 / 이에요 | Unlidan keyin 예요, undoshdan keyin 이에요: 알리예요, 학생이에요. | После гласной 예요, после согласной 이에요: 알리예요, 학생이에요. | Ünlüden sonra 예요, ünsüzden sonra 이에요: 알리예요, 학생이에요. | 저는 알리예요.;저는 학생이에요.
+는 / 은 | 는 / 은 | 는 / 은 | Mavzuni bildiradi: 저는 — «men esa». Unlidan keyin 는, undoshdan keyin 은. | Показывает тему: 저는 — «что до меня». После гласной 는, после согласной 은. | Konuyu gösterir: 저는 «ben ise». Ünlüden sonra 는, ünsüzden sonra 은. | 저는 학생이에요.;제 이름은 안나예요.
+Emas: 아니에요 | Не: 아니에요 | Değil: 아니에요 | 학생이 아니에요 — talaba emasman. | 학생이 아니에요 — я не студент. | 학생이 아니에요 öğrenci değilim. | 아니요, 학생이 아니에요.
+@g 5 | Bor va yoʻq | Есть и нет | Var ve yok
+있어요 va 없어요 | 있어요 и 없어요 | 있어요 ve 없어요 | Oʻzbekcha «bor» va «yoʻq» kabi: 동생이 있어요, 형이 없어요. | Как «есть» и «нет»: 동생이 있어요, 형이 없어요. | Türkçe «var» ve «yok» gibi: 동생이 있어요, 형이 없어요. | 동생이 있어요.;형이 없어요.
+Aka va opa | Старшие брат и сестра | Ağabey ve abla | Kim gapirayotganiga qarab: erkak 형, 누나, ayol 오빠, 언니 deydi. | Зависит от того, кто говорит: мужчина — 형, 누나, женщина — 오빠, 언니. | Konuşana göre değişir: erkek 형, 누나, kadın 오빠, 언니 der. | 형;오빠;누나;언니
+@g 6 | Ikki xil son | Два вида чисел | İki tür sayı
+Qaysi biri qachon | Когда какие | Hangisi ne zaman | Narsa, yosh, soat — 하나, 둘, 셋. Pul, sana, daqiqa, telefon — 일, 이, 삼. | Предметы, возраст, часы — 하나, 둘, 셋. Деньги, даты, минуты, телефон — 일, 이, 삼. | Nesne, yaş, saat: 하나, 둘, 셋. Para, tarih, dakika, telefon: 일, 이, 삼. | 하나;일;스무 살이에요.
+Qisqargan shakl | Краткая форма | Kısa biçim | Ot oldida qisqaradi: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네. | Перед словом сокращаются: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네. | İsimden önce kısalır: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네. | 커피 두 잔;커피 한 잔 주세요.
+@g 7 | Soʻz tartibi | Порядок слов | Söz dizimi
+Feʼl oxirida | Глагол в конце | Fiil sonda | Oʻzbekchadagidek: 밥을 먹어요 — «ovqat yeyman». | Глагол всегда в конце: 밥을 먹어요 — «еду ем». | Türkçedeki gibi: 밥을 먹어요 «yemek yiyorum». | 밥을 먹어요.;차를 마셔요.
+을 / 를 — «-ni» | 을 / 를 — винительный | 을 / 를: «-i» eki | Undoshdan keyin 을, unlidan keyin 를. | После согласной 을, после гласной 를. | Ünsüzden sonra 을, ünlüden sonra 를. | 밥을 먹어요.;차를 마셔요.
+주세요 — bering | 주세요 — дайте | 주세요: verin | Narsa + 주세요 — eng foydali ibora. | Предмет + 주세요 — самая полезная фраза. | Nesne + 주세요 en faydalı kalıptır. | 물 주세요.;이거 주세요.
+@g 8 | Bu, u | Это, то | Bu, şu
+이, 그, 저 | 이, 그, 저 | 이, 그, 저 | 이 — menga yaqin, 그 — sizga yaqin, 저 — ikkalamizdan uzoq. | 이 — рядом со мной, 그 — рядом с вами, 저 — далеко от обоих. | 이 bana yakın, 그 size yakın, 저 ikimize de uzak. | 이것;그것;이게 뭐예요?
+@g 9 | Vaqtni aytish | Как назвать время | Saati söyleme
+에 — vaqt va joy | 에 — время и место | 에: zaman ve yer | Vaqt soʻziga 에 qoʻshiladi: 여덟 시에 — soat sakkizda. | К времени добавляется 에: 여덟 시에 — в восемь. | Zaman kelimesine 에 eklenir: 여덟 시에 saat sekizde. | 여덟 시에 만나요.;세 시예요.
+@g 10 | Doʻkonda | В магазине | Dükkânda
+Narx: 만 | Цена: 만 | Fiyat: 만 | Koreyslar oʻn minglab sanaydi: 만 원 = 10 000 von. | Корейцы считают десятками тысяч: 만 원 = 10 000 вон. | Koreliler on binlerle sayar: 만 원 = 10 000 won. | 만 원이에요.;얼마예요?
+-도 돼요? | -도 돼요? | -도 돼요? | «...sam boʻladimi?»: 입어 봐도 돼요? | «Можно ли ...?»: 입어 봐도 돼요? | «...ebilir miyim?»: 입어 봐도 돼요? | 입어 봐도 돼요?;카드 돼요?
+@g 11 | Yoʻl soʻrash | Как спросить дорогу | Yol sorma
+어디예요? | 어디예요? | 어디예요? | Joy + 이/가 어디예요? — «... qayerda?» | Место + 이/가 어디예요? — «Где ...?» | Yer + 이/가 어디예요? «... nerede?» | 화장실이 어디예요?
+-에 가요 — ...ga boraman | -에 가요 — иду в ... | -에 가요: ...e gidiyorum | Yoʻnalish uchun ham 에: 학교에 가요. | Для направления тоже 에: 학교에 가요. | Yön için de 에: 학교에 가요. | 학교에 가요.;어디에 가요?

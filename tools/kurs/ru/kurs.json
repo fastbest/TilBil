@@ -1,0 +1,3147 @@
+{
+ "til": "ru",
+ "onatillar": [
+  "uz",
+  "tr",
+  "en"
+ ],
+ "items": [
+  {
+   "id": "ru_001",
+   "ar": "Здравствуйте!",
+   "uz": "Assalomu alaykum! (rasmiy)",
+   "izoh": "Birinchi «в» oʻqilmaydi: «zdrastvuyte»."
+  },
+  {
+   "id": "ru_002",
+   "ar": "Привет!",
+   "uz": "Salom! (norasmiy)"
+  },
+  {
+   "id": "ru_003",
+   "ar": "Доброе утро!",
+   "uz": "Xayrli tong!"
+  },
+  {
+   "id": "ru_004",
+   "ar": "Добрый день!",
+   "uz": "Xayrli kun!"
+  },
+  {
+   "id": "ru_005",
+   "ar": "Добрый вечер!",
+   "uz": "Xayrli kech!"
+  },
+  {
+   "id": "ru_006",
+   "ar": "Спокойной ночи!",
+   "uz": "Xayrli tun!"
+  },
+  {
+   "id": "ru_007",
+   "ar": "Спасибо.",
+   "uz": "Rahmat."
+  },
+  {
+   "id": "ru_008",
+   "ar": "Большое спасибо!",
+   "uz": "Katta rahmat!"
+  },
+  {
+   "id": "ru_009",
+   "ar": "пожалуйста",
+   "uz": "iltimos; arzimaydi",
+   "izoh": "Ham iltimos, ham «rahmat»ga javob."
+  },
+  {
+   "id": "ru_010",
+   "ar": "Извините.",
+   "uz": "Kechirasiz."
+  },
+  {
+   "id": "ru_011",
+   "ar": "Ничего страшного.",
+   "uz": "Hechqisi yoʻq."
+  },
+  {
+   "id": "ru_012",
+   "ar": "Можно?",
+   "uz": "Mumkinmi?"
+  },
+  {
+   "id": "ru_013",
+   "ar": "да",
+   "uz": "ha"
+  },
+  {
+   "id": "ru_014",
+   "ar": "нет",
+   "uz": "yoʻq"
+  },
+  {
+   "id": "ru_015",
+   "ar": "хорошо",
+   "uz": "yaxshi, xoʻp"
+  },
+  {
+   "id": "ru_016",
+   "ar": "Как дела?",
+   "uz": "Ishlar qalay?"
+  },
+  {
+   "id": "ru_017",
+   "ar": "Как вы?",
+   "uz": "Qalaysiz?"
+  },
+  {
+   "id": "ru_018",
+   "ar": "Нормально.",
+   "uz": "Yomon emas."
+  },
+  {
+   "id": "ru_019",
+   "ar": "Хорошо, спасибо.",
+   "uz": "Yaxshi, rahmat."
+  },
+  {
+   "id": "ru_020",
+   "ar": "Добро пожаловать!",
+   "uz": "Xush kelibsiz!"
+  },
+  {
+   "id": "ru_021",
+   "ar": "До свидания!",
+   "uz": "Xayr!"
+  },
+  {
+   "id": "ru_022",
+   "ar": "Пока!",
+   "uz": "Xayr! (norasmiy)"
+  },
+  {
+   "id": "ru_023",
+   "ar": "До завтра!",
+   "uz": "Ertagacha!"
+  },
+  {
+   "id": "ru_024",
+   "ar": "Удачи!",
+   "uz": "Omad!"
+  },
+  {
+   "id": "ru_025",
+   "ar": "Всего хорошего!",
+   "uz": "Yaxshi boring!"
+  },
+  {
+   "id": "ru_026",
+   "ar": "я",
+   "uz": "men"
+  },
+  {
+   "id": "ru_027",
+   "ar": "ты",
+   "uz": "sen"
+  },
+  {
+   "id": "ru_028",
+   "ar": "вы",
+   "uz": "siz"
+  },
+  {
+   "id": "ru_029",
+   "ar": "он",
+   "uz": "u (erkak)"
+  },
+  {
+   "id": "ru_030",
+   "ar": "она",
+   "uz": "u (ayol)"
+  },
+  {
+   "id": "ru_031",
+   "ar": "мы",
+   "uz": "biz"
+  },
+  {
+   "id": "ru_032",
+   "ar": "они",
+   "uz": "ular"
+  },
+  {
+   "id": "ru_033",
+   "ar": "имя",
+   "uz": "ism"
+  },
+  {
+   "id": "ru_034",
+   "ar": "Как вас зовут?",
+   "uz": "Ismingiz nima?"
+  },
+  {
+   "id": "ru_035",
+   "ar": "Меня зовут Анна.",
+   "uz": "Mening ismim Anna."
+  },
+  {
+   "id": "ru_036",
+   "ar": "Я Тимур.",
+   "uz": "Men Temurman."
+  },
+  {
+   "id": "ru_037",
+   "ar": "А вас?",
+   "uz": "Sizniki-chi?"
+  },
+  {
+   "id": "ru_038",
+   "ar": "Очень приятно.",
+   "uz": "Tanishganimdan xursandman."
+  },
+  {
+   "id": "ru_039",
+   "ar": "Откуда вы?",
+   "uz": "Qayerliksiz?"
+  },
+  {
+   "id": "ru_040",
+   "ar": "Я из Узбекистана.",
+   "uz": "Men Oʻzbekistondanman."
+  },
+  {
+   "id": "ru_041",
+   "ar": "Я живу в Ташкенте.",
+   "uz": "Men Toshkentda yashayman."
+  },
+  {
+   "id": "ru_042",
+   "ar": "город",
+   "uz": "shahar"
+  },
+  {
+   "id": "ru_043",
+   "ar": "страна",
+   "uz": "mamlakat"
+  },
+  {
+   "id": "ru_044",
+   "ar": "из",
+   "uz": "-dan (qayerdan)"
+  },
+  {
+   "id": "ru_045",
+   "ar": "студент",
+   "uz": "talaba (yigit)"
+  },
+  {
+   "id": "ru_046",
+   "ar": "студентка",
+   "uz": "talaba (qiz)"
+  },
+  {
+   "id": "ru_047",
+   "ar": "учитель",
+   "uz": "oʻqituvchi"
+  },
+  {
+   "id": "ru_048",
+   "ar": "врач",
+   "uz": "shifokor"
+  },
+  {
+   "id": "ru_049",
+   "ar": "продавец",
+   "uz": "sotuvchi"
+  },
+  {
+   "id": "ru_050",
+   "ar": "Я студент.",
+   "uz": "Men talabaman.",
+   "izoh": "«-man» yoki «am» uchun soʻz yoʻq: aynan «men talaba»."
+  },
+  {
+   "id": "ru_051",
+   "ar": "Вы врач?",
+   "uz": "Siz shifokormisiz?"
+  },
+  {
+   "id": "ru_052",
+   "ar": "Нет, я не врач.",
+   "uz": "Yoʻq, men shifokor emasman."
+  },
+  {
+   "id": "ru_053",
+   "ar": "семья",
+   "uz": "oila"
+  },
+  {
+   "id": "ru_054",
+   "ar": "мама",
+   "uz": "oyi"
+  },
+  {
+   "id": "ru_055",
+   "ar": "папа",
+   "uz": "dada"
+  },
+  {
+   "id": "ru_056",
+   "ar": "брат",
+   "uz": "aka, uka"
+  },
+  {
+   "id": "ru_057",
+   "ar": "сестра",
+   "uz": "opa, singil"
+  },
+  {
+   "id": "ru_058",
+   "ar": "родители",
+   "uz": "ota-ona"
+  },
+  {
+   "id": "ru_059",
+   "ar": "муж",
+   "uz": "er"
+  },
+  {
+   "id": "ru_060",
+   "ar": "жена",
+   "uz": "xotin"
+  },
+  {
+   "id": "ru_061",
+   "ar": "сын",
+   "uz": "oʻgʻil"
+  },
+  {
+   "id": "ru_062",
+   "ar": "дочь",
+   "uz": "qiz (farzand)"
+  },
+  {
+   "id": "ru_063",
+   "ar": "дети",
+   "uz": "bolalar"
+  },
+  {
+   "id": "ru_064",
+   "ar": "ребёнок",
+   "uz": "bola"
+  },
+  {
+   "id": "ru_065",
+   "ar": "дедушка",
+   "uz": "bobo"
+  },
+  {
+   "id": "ru_066",
+   "ar": "бабушка",
+   "uz": "buvi"
+  },
+  {
+   "id": "ru_067",
+   "ar": "друг",
+   "uz": "doʻst"
+  },
+  {
+   "id": "ru_068",
+   "ar": "мужчина",
+   "uz": "erkak"
+  },
+  {
+   "id": "ru_069",
+   "ar": "женщина",
+   "uz": "ayol"
+  },
+  {
+   "id": "ru_070",
+   "ar": "люди",
+   "uz": "odamlar"
+  },
+  {
+   "id": "ru_071",
+   "ar": "мой",
+   "uz": "mening (erkak jins)"
+  },
+  {
+   "id": "ru_072",
+   "ar": "моя",
+   "uz": "mening (ayol jins)"
+  },
+  {
+   "id": "ru_073",
+   "ar": "Это мой брат.",
+   "uz": "Bu mening akam."
+  },
+  {
+   "id": "ru_074",
+   "ar": "Это моя мама.",
+   "uz": "Bu mening oyim."
+  },
+  {
+   "id": "ru_075",
+   "ar": "Кто это?",
+   "uz": "Bu kim?"
+  },
+  {
+   "id": "ru_076",
+   "ar": "его",
+   "uz": "uning (erkakning)"
+  },
+  {
+   "id": "ru_077",
+   "ar": "её",
+   "uz": "uning (ayolning)"
+  },
+  {
+   "id": "ru_078",
+   "ar": "У меня есть",
+   "uz": "Menda ... bor"
+  },
+  {
+   "id": "ru_079",
+   "ar": "У меня есть сестра.",
+   "uz": "Mening opam bor."
+  },
+  {
+   "id": "ru_080",
+   "ar": "У вас есть дети?",
+   "uz": "Bolalaringiz bormi?"
+  },
+  {
+   "id": "ru_081",
+   "ar": "Да, двое детей.",
+   "uz": "Ha, ikkita bolam bor."
+  },
+  {
+   "id": "ru_082",
+   "ar": "У меня нет брата.",
+   "uz": "Mening akam yoʻq."
+  },
+  {
+   "id": "ru_083",
+   "ar": "У нас большая семья.",
+   "uz": "Bizning oilamiz katta."
+  },
+  {
+   "id": "ru_084",
+   "ar": "один",
+   "uz": "bir"
+  },
+  {
+   "id": "ru_085",
+   "ar": "два",
+   "uz": "ikki"
+  },
+  {
+   "id": "ru_086",
+   "ar": "три",
+   "uz": "uch"
+  },
+  {
+   "id": "ru_087",
+   "ar": "четыре",
+   "uz": "toʻrt"
+  },
+  {
+   "id": "ru_088",
+   "ar": "пять",
+   "uz": "besh"
+  },
+  {
+   "id": "ru_089",
+   "ar": "шесть",
+   "uz": "olti"
+  },
+  {
+   "id": "ru_090",
+   "ar": "семь",
+   "uz": "yetti"
+  },
+  {
+   "id": "ru_091",
+   "ar": "восемь",
+   "uz": "sakkiz"
+  },
+  {
+   "id": "ru_092",
+   "ar": "девять",
+   "uz": "toʻqqiz"
+  },
+  {
+   "id": "ru_093",
+   "ar": "десять",
+   "uz": "oʻn"
+  },
+  {
+   "id": "ru_094",
+   "ar": "ноль",
+   "uz": "nol"
+  },
+  {
+   "id": "ru_095",
+   "ar": "число",
+   "uz": "son; sana"
+  },
+  {
+   "id": "ru_096",
+   "ar": "одиннадцать",
+   "uz": "oʻn bir"
+  },
+  {
+   "id": "ru_097",
+   "ar": "двенадцать",
+   "uz": "oʻn ikki"
+  },
+  {
+   "id": "ru_098",
+   "ar": "пятнадцать",
+   "uz": "oʻn besh"
+  },
+  {
+   "id": "ru_099",
+   "ar": "двадцать",
+   "uz": "yigirma"
+  },
+  {
+   "id": "ru_100",
+   "ar": "тридцать",
+   "uz": "oʻttiz"
+  },
+  {
+   "id": "ru_101",
+   "ar": "сорок",
+   "uz": "qirq"
+  },
+  {
+   "id": "ru_102",
+   "ar": "пятьдесят",
+   "uz": "ellik"
+  },
+  {
+   "id": "ru_103",
+   "ar": "шестьдесят",
+   "uz": "oltmish"
+  },
+  {
+   "id": "ru_104",
+   "ar": "семьдесят",
+   "uz": "yetmish"
+  },
+  {
+   "id": "ru_105",
+   "ar": "восемьдесят",
+   "uz": "sakson"
+  },
+  {
+   "id": "ru_106",
+   "ar": "девяносто",
+   "uz": "toʻqson"
+  },
+  {
+   "id": "ru_107",
+   "ar": "сто",
+   "uz": "yuz"
+  },
+  {
+   "id": "ru_108",
+   "ar": "тысяча",
+   "uz": "ming"
+  },
+  {
+   "id": "ru_109",
+   "ar": "сколько",
+   "uz": "qancha, nechta"
+  },
+  {
+   "id": "ru_110",
+   "ar": "год",
+   "uz": "yil"
+  },
+  {
+   "id": "ru_111",
+   "ar": "Сколько вам лет?",
+   "uz": "Necha yoshdasiz?"
+  },
+  {
+   "id": "ru_112",
+   "ar": "Мне тридцать лет.",
+   "uz": "Oʻttiz yoshdaman."
+  },
+  {
+   "id": "ru_113",
+   "ar": "Мне двадцать один год.",
+   "uz": "Yigirma bir yoshdaman."
+  },
+  {
+   "id": "ru_114",
+   "ar": "номер телефона",
+   "uz": "telefon raqami"
+  },
+  {
+   "id": "ru_115",
+   "ar": "Какой у вас номер?",
+   "uz": "Raqamingiz qanday?"
+  },
+  {
+   "id": "ru_116",
+   "ar": "вода",
+   "uz": "suv"
+  },
+  {
+   "id": "ru_117",
+   "ar": "чай",
+   "uz": "choy"
+  },
+  {
+   "id": "ru_118",
+   "ar": "кофе",
+   "uz": "qahva"
+  },
+  {
+   "id": "ru_119",
+   "ar": "молоко",
+   "uz": "sut"
+  },
+  {
+   "id": "ru_120",
+   "ar": "хлеб",
+   "uz": "non"
+  },
+  {
+   "id": "ru_121",
+   "ar": "мясо",
+   "uz": "goʻsht"
+  },
+  {
+   "id": "ru_122",
+   "ar": "яблоко",
+   "uz": "olma"
+  },
+  {
+   "id": "ru_123",
+   "ar": "яйцо",
+   "uz": "tuxum"
+  },
+  {
+   "id": "ru_124",
+   "ar": "сыр",
+   "uz": "pishloq"
+  },
+  {
+   "id": "ru_125",
+   "ar": "рис",
+   "uz": "guruch"
+  },
+  {
+   "id": "ru_126",
+   "ar": "суп",
+   "uz": "shoʻrva"
+  },
+  {
+   "id": "ru_127",
+   "ar": "рыба",
+   "uz": "baliq"
+  },
+  {
+   "id": "ru_128",
+   "ar": "соль",
+   "uz": "tuz"
+  },
+  {
+   "id": "ru_129",
+   "ar": "я хочу",
+   "uz": "men xohlayman"
+  },
+  {
+   "id": "ru_130",
+   "ar": "Я хочу чай.",
+   "uz": "Choy ichgim kelyapti."
+  },
+  {
+   "id": "ru_131",
+   "ar": "Дайте, пожалуйста, воду.",
+   "uz": "Suv bering, iltimos."
+  },
+  {
+   "id": "ru_132",
+   "ar": "Без сахара.",
+   "uz": "Shakarsiz."
+  },
+  {
+   "id": "ru_133",
+   "ar": "Что вы хотите?",
+   "uz": "Nima xohlaysiz?"
+  },
+  {
+   "id": "ru_134",
+   "ar": "Вот, пожалуйста.",
+   "uz": "Mana, marhamat."
+  },
+  {
+   "id": "ru_135",
+   "ar": "я люблю",
+   "uz": "men yaxshi koʻraman"
+  },
+  {
+   "id": "ru_136",
+   "ar": "Я люблю кофе.",
+   "uz": "Men qahvani yaxshi koʻraman."
+  },
+  {
+   "id": "ru_137",
+   "ar": "Я не люблю рыбу.",
+   "uz": "Men baliqni yoqtirmayman."
+  },
+  {
+   "id": "ru_138",
+   "ar": "вкусно",
+   "uz": "mazali"
+  },
+  {
+   "id": "ru_139",
+   "ar": "Очень вкусно!",
+   "uz": "Juda mazali!"
+  },
+  {
+   "id": "ru_140",
+   "ar": "Я ем.",
+   "uz": "Men ovqatlanyapman."
+  },
+  {
+   "id": "ru_141",
+   "ar": "Я пью чай.",
+   "uz": "Men choy ichyapman."
+  },
+  {
+   "id": "ru_142",
+   "ar": "завтрак",
+   "uz": "nonushta"
+  },
+  {
+   "id": "ru_143",
+   "ar": "обед",
+   "uz": "tushlik"
+  },
+  {
+   "id": "ru_144",
+   "ar": "ужин",
+   "uz": "kechki ovqat"
+  },
+  {
+   "id": "ru_145",
+   "ar": "Приятного аппетита!",
+   "uz": "Yoqimli ishtaha!"
+  },
+  {
+   "id": "ru_146",
+   "ar": "Я голоден.",
+   "uz": "Qornim och. (erkak)",
+   "izoh": "Ayol «я голодна» deydi."
+  },
+  {
+   "id": "ru_147",
+   "ar": "Счёт, пожалуйста.",
+   "uz": "Hisobni bering, iltimos."
+  },
+  {
+   "id": "ru_148",
+   "ar": "красный",
+   "uz": "qizil"
+  },
+  {
+   "id": "ru_149",
+   "ar": "синий",
+   "uz": "koʻk"
+  },
+  {
+   "id": "ru_150",
+   "ar": "зелёный",
+   "uz": "yashil"
+  },
+  {
+   "id": "ru_151",
+   "ar": "жёлтый",
+   "uz": "sariq"
+  },
+  {
+   "id": "ru_152",
+   "ar": "белый",
+   "uz": "oq"
+  },
+  {
+   "id": "ru_153",
+   "ar": "чёрный",
+   "uz": "qora"
+  },
+  {
+   "id": "ru_154",
+   "ar": "книга",
+   "uz": "kitob"
+  },
+  {
+   "id": "ru_155",
+   "ar": "ручка",
+   "uz": "ruchka"
+  },
+  {
+   "id": "ru_156",
+   "ar": "сумка",
+   "uz": "sumka"
+  },
+  {
+   "id": "ru_157",
+   "ar": "телефон",
+   "uz": "telefon"
+  },
+  {
+   "id": "ru_158",
+   "ar": "ключ",
+   "uz": "kalit"
+  },
+  {
+   "id": "ru_159",
+   "ar": "машина",
+   "uz": "mashina"
+  },
+  {
+   "id": "ru_160",
+   "ar": "это",
+   "uz": "bu"
+  },
+  {
+   "id": "ru_161",
+   "ar": "Что это?",
+   "uz": "Bu nima?"
+  },
+  {
+   "id": "ru_162",
+   "ar": "Это книга.",
+   "uz": "Bu kitob."
+  },
+  {
+   "id": "ru_163",
+   "ar": "Это не моя сумка.",
+   "uz": "Bu mening sumkam emas."
+  },
+  {
+   "id": "ru_164",
+   "ar": "Чьё это?",
+   "uz": "Bu kimniki?"
+  },
+  {
+   "id": "ru_165",
+   "ar": "вещь",
+   "uz": "buyum, narsa"
+  },
+  {
+   "id": "ru_166",
+   "ar": "большой",
+   "uz": "katta"
+  },
+  {
+   "id": "ru_167",
+   "ar": "маленький",
+   "uz": "kichik"
+  },
+  {
+   "id": "ru_168",
+   "ar": "новый",
+   "uz": "yangi"
+  },
+  {
+   "id": "ru_169",
+   "ar": "старый",
+   "uz": "eski, qari"
+  },
+  {
+   "id": "ru_170",
+   "ar": "хороший",
+   "uz": "yaxshi (sifat)"
+  },
+  {
+   "id": "ru_171",
+   "ar": "плохой",
+   "uz": "yomon"
+  },
+  {
+   "id": "ru_172",
+   "ar": "красивый",
+   "uz": "chiroyli"
+  },
+  {
+   "id": "ru_173",
+   "ar": "новый дом",
+   "uz": "yangi uy",
+   "izoh": "«Дом» erkak jinsida: новый."
+  },
+  {
+   "id": "ru_174",
+   "ar": "новая машина",
+   "uz": "yangi mashina",
+   "izoh": "«Машина» ayol jinsida: новая."
+  },
+  {
+   "id": "ru_175",
+   "ar": "новое окно",
+   "uz": "yangi deraza",
+   "izoh": "«Окно» oʻrta jinsda: новое."
+  },
+  {
+   "id": "ru_176",
+   "ar": "новые ключи",
+   "uz": "yangi kalitlar"
+  },
+  {
+   "id": "ru_177",
+   "ar": "Какого цвета?",
+   "uz": "Qanaqa rangda?"
+  },
+  {
+   "id": "ru_178",
+   "ar": "Мой телефон чёрный.",
+   "uz": "Telefonim qora."
+  },
+  {
+   "id": "ru_179",
+   "ar": "сегодня",
+   "uz": "bugun",
+   "izoh": "«г» bu yerda «v» oʻqiladi: «sivodnya»."
+  },
+  {
+   "id": "ru_180",
+   "ar": "завтра",
+   "uz": "ertaga"
+  },
+  {
+   "id": "ru_181",
+   "ar": "вчера",
+   "uz": "kecha"
+  },
+  {
+   "id": "ru_182",
+   "ar": "сейчас",
+   "uz": "hozir"
+  },
+  {
+   "id": "ru_183",
+   "ar": "день",
+   "uz": "kun"
+  },
+  {
+   "id": "ru_184",
+   "ar": "неделя",
+   "uz": "hafta"
+  },
+  {
+   "id": "ru_185",
+   "ar": "понедельник",
+   "uz": "dushanba"
+  },
+  {
+   "id": "ru_186",
+   "ar": "вторник",
+   "uz": "seshanba"
+  },
+  {
+   "id": "ru_187",
+   "ar": "среда",
+   "uz": "chorshanba"
+  },
+  {
+   "id": "ru_188",
+   "ar": "четверг",
+   "uz": "payshanba"
+  },
+  {
+   "id": "ru_189",
+   "ar": "пятница",
+   "uz": "juma"
+  },
+  {
+   "id": "ru_190",
+   "ar": "суббота",
+   "uz": "shanba"
+  },
+  {
+   "id": "ru_191",
+   "ar": "воскресенье",
+   "uz": "yakshanba"
+  },
+  {
+   "id": "ru_192",
+   "ar": "утро",
+   "uz": "tong, ertalab"
+  },
+  {
+   "id": "ru_193",
+   "ar": "вечер",
+   "uz": "kechqurun"
+  },
+  {
+   "id": "ru_194",
+   "ar": "ночь",
+   "uz": "tun"
+  },
+  {
+   "id": "ru_195",
+   "ar": "утром",
+   "uz": "ertalab (qachon)"
+  },
+  {
+   "id": "ru_196",
+   "ar": "вечером",
+   "uz": "kechqurun (qachon)"
+  },
+  {
+   "id": "ru_197",
+   "ar": "месяц",
+   "uz": "oy"
+  },
+  {
+   "id": "ru_198",
+   "ar": "Который час?",
+   "uz": "Soat necha?"
+  },
+  {
+   "id": "ru_199",
+   "ar": "Три часа.",
+   "uz": "Soat uch."
+  },
+  {
+   "id": "ru_200",
+   "ar": "Половина восьмого.",
+   "uz": "Soat yetti yarim.",
+   "izoh": "Aynan «sakkizinchining yarmi»."
+  },
+  {
+   "id": "ru_201",
+   "ar": "Во сколько?",
+   "uz": "Soat nechada?"
+  },
+  {
+   "id": "ru_202",
+   "ar": "В восемь часов.",
+   "uz": "Soat sakkizda."
+  },
+  {
+   "id": "ru_203",
+   "ar": "минута",
+   "uz": "daqiqa"
+  },
+  {
+   "id": "ru_204",
+   "ar": "Сегодня понедельник.",
+   "uz": "Bugun dushanba."
+  },
+  {
+   "id": "ru_205",
+   "ar": "в пятницу",
+   "uz": "juma kuni"
+  },
+  {
+   "id": "ru_206",
+   "ar": "рано",
+   "uz": "erta"
+  },
+  {
+   "id": "ru_207",
+   "ar": "поздно",
+   "uz": "kech"
+  },
+  {
+   "id": "ru_208",
+   "ar": "каждый день",
+   "uz": "har kuni"
+  },
+  {
+   "id": "ru_209",
+   "ar": "Я работаю каждый день.",
+   "uz": "Men har kuni ishlayman."
+  },
+  {
+   "id": "ru_210",
+   "ar": "дом",
+   "uz": "uy"
+  },
+  {
+   "id": "ru_211",
+   "ar": "квартира",
+   "uz": "kvartira"
+  },
+  {
+   "id": "ru_212",
+   "ar": "комната",
+   "uz": "xona"
+  },
+  {
+   "id": "ru_213",
+   "ar": "кухня",
+   "uz": "oshxona"
+  },
+  {
+   "id": "ru_214",
+   "ar": "ванная",
+   "uz": "vannaxona"
+  },
+  {
+   "id": "ru_215",
+   "ar": "окно",
+   "uz": "deraza"
+  },
+  {
+   "id": "ru_216",
+   "ar": "дверь",
+   "uz": "eshik"
+  },
+  {
+   "id": "ru_217",
+   "ar": "стол",
+   "uz": "stol"
+  },
+  {
+   "id": "ru_218",
+   "ar": "стул",
+   "uz": "stul"
+  },
+  {
+   "id": "ru_219",
+   "ar": "кровать",
+   "uz": "karavot"
+  },
+  {
+   "id": "ru_220",
+   "ar": "шкаф",
+   "uz": "shkaf"
+  },
+  {
+   "id": "ru_221",
+   "ar": "холодильник",
+   "uz": "muzlatkich"
+  },
+  {
+   "id": "ru_222",
+   "ar": "лампа",
+   "uz": "lampa, chiroq"
+  },
+  {
+   "id": "ru_223",
+   "ar": "где",
+   "uz": "qayerda"
+  },
+  {
+   "id": "ru_224",
+   "ar": "здесь",
+   "uz": "bu yerda"
+  },
+  {
+   "id": "ru_225",
+   "ar": "там",
+   "uz": "u yerda"
+  },
+  {
+   "id": "ru_226",
+   "ar": "Где кухня?",
+   "uz": "Oshxona qayerda?"
+  },
+  {
+   "id": "ru_227",
+   "ar": "Вот она.",
+   "uz": "Mana u."
+  },
+  {
+   "id": "ru_228",
+   "ar": "Мама дома.",
+   "uz": "Oyim uyda."
+  },
+  {
+   "id": "ru_229",
+   "ar": "в",
+   "uz": "ichida, -da"
+  },
+  {
+   "id": "ru_230",
+   "ar": "на",
+   "uz": "ustida, -da"
+  },
+  {
+   "id": "ru_231",
+   "ar": "под",
+   "uz": "ostida"
+  },
+  {
+   "id": "ru_232",
+   "ar": "рядом",
+   "uz": "yonida"
+  },
+  {
+   "id": "ru_233",
+   "ar": "Книга на столе.",
+   "uz": "Kitob stol ustida."
+  },
+  {
+   "id": "ru_234",
+   "ar": "Сумка под столом.",
+   "uz": "Sumka stol ostida."
+  },
+  {
+   "id": "ru_235",
+   "ar": "Ключи в сумке.",
+   "uz": "Kalitlar sumkada."
+  },
+  {
+   "id": "ru_236",
+   "ar": "этаж",
+   "uz": "qavat"
+  },
+  {
+   "id": "ru_237",
+   "ar": "сад",
+   "uz": "bogʻ"
+  },
+  {
+   "id": "ru_238",
+   "ar": "Я живу на третьем этаже.",
+   "uz": "Men uchinchi qavatda yashayman."
+  },
+  {
+   "id": "ru_239",
+   "ar": "Проходите, пожалуйста.",
+   "uz": "Marhamat, oʻting."
+  },
+  {
+   "id": "ru_240",
+   "ar": "Садитесь.",
+   "uz": "Oʻtiring."
+  },
+  {
+   "id": "ru_241",
+   "ar": "У вас красивый дом.",
+   "uz": "Uyingiz chiroyli ekan."
+  },
+  {
+   "id": "ru_242",
+   "ar": "магазин",
+   "uz": "doʻkon"
+  },
+  {
+   "id": "ru_243",
+   "ar": "рынок",
+   "uz": "bozor"
+  },
+  {
+   "id": "ru_244",
+   "ar": "деньги",
+   "uz": "pul"
+  },
+  {
+   "id": "ru_245",
+   "ar": "цена",
+   "uz": "narx"
+  },
+  {
+   "id": "ru_246",
+   "ar": "дёшево",
+   "uz": "arzon"
+  },
+  {
+   "id": "ru_247",
+   "ar": "дорого",
+   "uz": "qimmat"
+  },
+  {
+   "id": "ru_248",
+   "ar": "Сколько стоит?",
+   "uz": "Necha pul?"
+  },
+  {
+   "id": "ru_249",
+   "ar": "Это стоит сто рублей.",
+   "uz": "Bu yuz rubl turadi."
+  },
+  {
+   "id": "ru_250",
+   "ar": "Слишком дорого.",
+   "uz": "Juda qimmat."
+  },
+  {
+   "id": "ru_251",
+   "ar": "Есть скидка?",
+   "uz": "Chegirma bormi?"
+  },
+  {
+   "id": "ru_252",
+   "ar": "Можно дешевле?",
+   "uz": "Arzonroq boʻladimi?"
+  },
+  {
+   "id": "ru_253",
+   "ar": "Я беру.",
+   "uz": "Olaman."
+  },
+  {
+   "id": "ru_254",
+   "ar": "рубашка",
+   "uz": "koʻylak (erkaklar)"
+  },
+  {
+   "id": "ru_255",
+   "ar": "платье",
+   "uz": "koʻylak (ayollar)"
+  },
+  {
+   "id": "ru_256",
+   "ar": "брюки",
+   "uz": "shim"
+  },
+  {
+   "id": "ru_257",
+   "ar": "куртка",
+   "uz": "kurtka"
+  },
+  {
+   "id": "ru_258",
+   "ar": "обувь",
+   "uz": "poyabzal"
+  },
+  {
+   "id": "ru_259",
+   "ar": "размер",
+   "uz": "oʻlcham"
+  },
+  {
+   "id": "ru_260",
+   "ar": "Вам помочь?",
+   "uz": "Yordam beraymi?"
+  },
+  {
+   "id": "ru_261",
+   "ar": "Я просто смотрю.",
+   "uz": "Shunchaki qarayapman."
+  },
+  {
+   "id": "ru_262",
+   "ar": "Можно примерить?",
+   "uz": "Kiyib koʻrsam boʻladimi?"
+  },
+  {
+   "id": "ru_263",
+   "ar": "Есть другой цвет?",
+   "uz": "Boshqa rangi bormi?"
+  },
+  {
+   "id": "ru_264",
+   "ar": "Покажите, пожалуйста.",
+   "uz": "Koʻrsating, iltimos."
+  },
+  {
+   "id": "ru_265",
+   "ar": "Мне нужны туфли.",
+   "uz": "Menga tufli kerak."
+  },
+  {
+   "id": "ru_266",
+   "ar": "наличные",
+   "uz": "naqd pul"
+  },
+  {
+   "id": "ru_267",
+   "ar": "карта",
+   "uz": "karta; xarita"
+  },
+  {
+   "id": "ru_268",
+   "ar": "чек",
+   "uz": "chek"
+  },
+  {
+   "id": "ru_269",
+   "ar": "Карта или наличные?",
+   "uz": "Kartami yoki naqd?"
+  },
+  {
+   "id": "ru_270",
+   "ar": "открыто",
+   "uz": "ochiq"
+  },
+  {
+   "id": "ru_271",
+   "ar": "закрыто",
+   "uz": "yopiq"
+  },
+  {
+   "id": "ru_272",
+   "ar": "Пакет нужен?",
+   "uz": "Paket kerakmi?"
+  },
+  {
+   "id": "ru_273",
+   "ar": "улица",
+   "uz": "koʻcha"
+  },
+  {
+   "id": "ru_274",
+   "ar": "школа",
+   "uz": "maktab"
+  },
+  {
+   "id": "ru_275",
+   "ar": "больница",
+   "uz": "kasalxona"
+  },
+  {
+   "id": "ru_276",
+   "ar": "аптека",
+   "uz": "dorixona"
+  },
+  {
+   "id": "ru_277",
+   "ar": "гостиница",
+   "uz": "mehmonxona"
+  },
+  {
+   "id": "ru_278",
+   "ar": "банк",
+   "uz": "bank"
+  },
+  {
+   "id": "ru_279",
+   "ar": "автобус",
+   "uz": "avtobus"
+  },
+  {
+   "id": "ru_280",
+   "ar": "такси",
+   "uz": "taksi"
+  },
+  {
+   "id": "ru_281",
+   "ar": "поезд",
+   "uz": "poyezd"
+  },
+  {
+   "id": "ru_282",
+   "ar": "самолёт",
+   "uz": "samolyot"
+  },
+  {
+   "id": "ru_283",
+   "ar": "остановка",
+   "uz": "bekat"
+  },
+  {
+   "id": "ru_284",
+   "ar": "вокзал",
+   "uz": "vokzal"
+  },
+  {
+   "id": "ru_285",
+   "ar": "аэропорт",
+   "uz": "aeroport"
+  },
+  {
+   "id": "ru_286",
+   "ar": "направо",
+   "uz": "oʻngga"
+  },
+  {
+   "id": "ru_287",
+   "ar": "налево",
+   "uz": "chapga"
+  },
+  {
+   "id": "ru_288",
+   "ar": "прямо",
+   "uz": "toʻgʻriga"
+  },
+  {
+   "id": "ru_289",
+   "ar": "близко",
+   "uz": "yaqin"
+  },
+  {
+   "id": "ru_290",
+   "ar": "далеко",
+   "uz": "uzoq"
+  },
+  {
+   "id": "ru_291",
+   "ar": "угол",
+   "uz": "burchak"
+  },
+  {
+   "id": "ru_292",
+   "ar": "Извините, где метро?",
+   "uz": "Kechirasiz, metro qayerda?"
+  },
+  {
+   "id": "ru_293",
+   "ar": "Идите прямо.",
+   "uz": "Toʻgʻriga yuring."
+  },
+  {
+   "id": "ru_294",
+   "ar": "Поверните направо.",
+   "uz": "Oʻngga buriling."
+  },
+  {
+   "id": "ru_295",
+   "ar": "Это далеко?",
+   "uz": "Bu uzoqmi?"
+  },
+  {
+   "id": "ru_296",
+   "ar": "Нет, пять минут пешком.",
+   "uz": "Yoʻq, piyoda besh daqiqa."
+  },
+  {
+   "id": "ru_297",
+   "ar": "Я заблудился.",
+   "uz": "Adashib qoldim. (erkak)",
+   "izoh": "Ayol «я заблудилась» deydi."
+  },
+  {
+   "id": "ru_298",
+   "ar": "Я иду в школу.",
+   "uz": "Men maktabga ketyapman. (piyoda)",
+   "izoh": "Идти — piyoda, ехать — transportda."
+  },
+  {
+   "id": "ru_299",
+   "ar": "Я еду на автобусе.",
+   "uz": "Avtobusda ketyapman."
+  },
+  {
+   "id": "ru_300",
+   "ar": "Куда вы едете?",
+   "uz": "Qayerga ketyapsiz?"
+  },
+  {
+   "id": "ru_301",
+   "ar": "билет",
+   "uz": "chipta"
+  },
+  {
+   "id": "ru_302",
+   "ar": "Один билет до Москвы.",
+   "uz": "Moskvagacha bitta chipta."
+  },
+  {
+   "id": "ru_303",
+   "ar": "Остановите здесь, пожалуйста.",
+   "uz": "Shu yerda toʻxtating, iltimos."
+  },
+  {
+   "id": "ru_304",
+   "ar": "Я не понимаю.",
+   "uz": "Tushunmayapman."
+  },
+  {
+   "id": "ru_305",
+   "ar": "Говорите медленнее, пожалуйста.",
+   "uz": "Sekinroq gapiring, iltimos."
+  }
+ ],
+ "units": [
+  {
+   "id": "ru1",
+   "nom": "Salomlashish",
+   "tavsif": "Salom berish, xayrlashish, muloyim soʻzlar",
+   "ikon": "message-circle",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ru_001",
+     "ru_002",
+     "ru_003",
+     "ru_004",
+     "ru_005",
+     "ru_006"
+    ],
+    [
+     "ru_007",
+     "ru_008",
+     "ru_009",
+     "ru_010",
+     "ru_011",
+     "ru_012"
+    ],
+    [
+     "ru_013",
+     "ru_014",
+     "ru_015",
+     "ru_016",
+     "ru_017",
+     "ru_018",
+     "ru_019"
+    ],
+    [
+     "ru_020",
+     "ru_021",
+     "ru_022",
+     "ru_023",
+     "ru_024",
+     "ru_025"
+    ]
+   ]
+  },
+  {
+   "id": "ru2",
+   "nom": "Tanishuv",
+   "tavsif": "Ism, yurt va kasb",
+   "ikon": "user-round",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ru_026",
+     "ru_027",
+     "ru_028",
+     "ru_029",
+     "ru_030",
+     "ru_031",
+     "ru_032"
+    ],
+    [
+     "ru_033",
+     "ru_034",
+     "ru_035",
+     "ru_036",
+     "ru_037",
+     "ru_038"
+    ],
+    [
+     "ru_039",
+     "ru_040",
+     "ru_041",
+     "ru_042",
+     "ru_043",
+     "ru_044"
+    ],
+    [
+     "ru_045",
+     "ru_046",
+     "ru_047",
+     "ru_048",
+     "ru_049",
+     "ru_050",
+     "ru_051",
+     "ru_052"
+    ]
+   ]
+  },
+  {
+   "id": "ru3",
+   "nom": "Oila",
+   "tavsif": "Oila aʼzolari va «у меня есть»",
+   "ikon": "house",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ru_053",
+     "ru_054",
+     "ru_055",
+     "ru_056",
+     "ru_057",
+     "ru_058"
+    ],
+    [
+     "ru_059",
+     "ru_060",
+     "ru_061",
+     "ru_062",
+     "ru_063",
+     "ru_064"
+    ],
+    [
+     "ru_065",
+     "ru_066",
+     "ru_067",
+     "ru_068",
+     "ru_069",
+     "ru_070"
+    ],
+    [
+     "ru_071",
+     "ru_072",
+     "ru_073",
+     "ru_074",
+     "ru_075",
+     "ru_076",
+     "ru_077"
+    ],
+    [
+     "ru_078",
+     "ru_079",
+     "ru_080",
+     "ru_081",
+     "ru_082",
+     "ru_083"
+    ]
+   ]
+  },
+  {
+   "id": "ru4",
+   "nom": "Sonlar",
+   "tavsif": "1 dan 1000 gacha, yosh va telefon",
+   "ikon": "hash",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ru_084",
+     "ru_085",
+     "ru_086",
+     "ru_087",
+     "ru_088",
+     "ru_089"
+    ],
+    [
+     "ru_090",
+     "ru_091",
+     "ru_092",
+     "ru_093",
+     "ru_094",
+     "ru_095"
+    ],
+    [
+     "ru_096",
+     "ru_097",
+     "ru_098",
+     "ru_099",
+     "ru_100",
+     "ru_101"
+    ],
+    [
+     "ru_102",
+     "ru_103",
+     "ru_104",
+     "ru_105",
+     "ru_106",
+     "ru_107",
+     "ru_108"
+    ],
+    [
+     "ru_109",
+     "ru_110",
+     "ru_111",
+     "ru_112",
+     "ru_113",
+     "ru_114",
+     "ru_115"
+    ]
+   ]
+  },
+  {
+   "id": "ru5",
+   "nom": "Taom va ichimlik",
+   "tavsif": "Ovqat, istak va buyurtma",
+   "ikon": "utensils",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ru_116",
+     "ru_117",
+     "ru_118",
+     "ru_119",
+     "ru_120",
+     "ru_121"
+    ],
+    [
+     "ru_122",
+     "ru_123",
+     "ru_124",
+     "ru_125",
+     "ru_126",
+     "ru_127",
+     "ru_128"
+    ],
+    [
+     "ru_129",
+     "ru_130",
+     "ru_131",
+     "ru_132",
+     "ru_133",
+     "ru_134"
+    ],
+    [
+     "ru_135",
+     "ru_136",
+     "ru_137",
+     "ru_138",
+     "ru_139",
+     "ru_140",
+     "ru_141"
+    ],
+    [
+     "ru_142",
+     "ru_143",
+     "ru_144",
+     "ru_145",
+     "ru_146",
+     "ru_147"
+    ]
+   ]
+  },
+  {
+   "id": "ru6",
+   "nom": "Ranglar va narsalar",
+   "tavsif": "Ranglar, buyumlar va jins",
+   "ikon": "palette",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ru_148",
+     "ru_149",
+     "ru_150",
+     "ru_151",
+     "ru_152",
+     "ru_153"
+    ],
+    [
+     "ru_154",
+     "ru_155",
+     "ru_156",
+     "ru_157",
+     "ru_158",
+     "ru_159"
+    ],
+    [
+     "ru_160",
+     "ru_161",
+     "ru_162",
+     "ru_163",
+     "ru_164",
+     "ru_165"
+    ],
+    [
+     "ru_166",
+     "ru_167",
+     "ru_168",
+     "ru_169",
+     "ru_170",
+     "ru_171",
+     "ru_172"
+    ],
+    [
+     "ru_173",
+     "ru_174",
+     "ru_175",
+     "ru_176",
+     "ru_177",
+     "ru_178"
+    ]
+   ]
+  },
+  {
+   "id": "ru7",
+   "nom": "Vaqt",
+   "tavsif": "Hafta kunlari, soat va kun qismlari",
+   "ikon": "clock",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ru_179",
+     "ru_180",
+     "ru_181",
+     "ru_182",
+     "ru_183",
+     "ru_184"
+    ],
+    [
+     "ru_185",
+     "ru_186",
+     "ru_187",
+     "ru_188",
+     "ru_189",
+     "ru_190",
+     "ru_191"
+    ],
+    [
+     "ru_192",
+     "ru_193",
+     "ru_194",
+     "ru_195",
+     "ru_196",
+     "ru_197"
+    ],
+    [
+     "ru_198",
+     "ru_199",
+     "ru_200",
+     "ru_201",
+     "ru_202",
+     "ru_203"
+    ],
+    [
+     "ru_204",
+     "ru_205",
+     "ru_206",
+     "ru_207",
+     "ru_208",
+     "ru_209"
+    ]
+   ]
+  },
+  {
+   "id": "ru8",
+   "nom": "Uy",
+   "tavsif": "Xonalar, jihozlar va joylashuv",
+   "ikon": "home",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ru_210",
+     "ru_211",
+     "ru_212",
+     "ru_213",
+     "ru_214",
+     "ru_215",
+     "ru_216"
+    ],
+    [
+     "ru_217",
+     "ru_218",
+     "ru_219",
+     "ru_220",
+     "ru_221",
+     "ru_222"
+    ],
+    [
+     "ru_223",
+     "ru_224",
+     "ru_225",
+     "ru_226",
+     "ru_227",
+     "ru_228"
+    ],
+    [
+     "ru_229",
+     "ru_230",
+     "ru_231",
+     "ru_232",
+     "ru_233",
+     "ru_234",
+     "ru_235"
+    ],
+    [
+     "ru_236",
+     "ru_237",
+     "ru_238",
+     "ru_239",
+     "ru_240",
+     "ru_241"
+    ]
+   ]
+  },
+  {
+   "id": "ru9",
+   "nom": "Xarid",
+   "tavsif": "Doʻkon, narx va kiyim",
+   "ikon": "shopping-cart",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ru_242",
+     "ru_243",
+     "ru_244",
+     "ru_245",
+     "ru_246",
+     "ru_247"
+    ],
+    [
+     "ru_248",
+     "ru_249",
+     "ru_250",
+     "ru_251",
+     "ru_252",
+     "ru_253"
+    ],
+    [
+     "ru_254",
+     "ru_255",
+     "ru_256",
+     "ru_257",
+     "ru_258",
+     "ru_259"
+    ],
+    [
+     "ru_260",
+     "ru_261",
+     "ru_262",
+     "ru_263",
+     "ru_264",
+     "ru_265"
+    ],
+    [
+     "ru_266",
+     "ru_267",
+     "ru_268",
+     "ru_269",
+     "ru_270",
+     "ru_271",
+     "ru_272"
+    ]
+   ]
+  },
+  {
+   "id": "ru10",
+   "nom": "Shahar va yoʻl",
+   "tavsif": "Joylar, transport va yoʻl soʻrash",
+   "ikon": "map-pin",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ru_273",
+     "ru_274",
+     "ru_275",
+     "ru_276",
+     "ru_277",
+     "ru_278"
+    ],
+    [
+     "ru_279",
+     "ru_280",
+     "ru_281",
+     "ru_282",
+     "ru_283",
+     "ru_284",
+     "ru_285"
+    ],
+    [
+     "ru_286",
+     "ru_287",
+     "ru_288",
+     "ru_289",
+     "ru_290",
+     "ru_291"
+    ],
+    [
+     "ru_292",
+     "ru_293",
+     "ru_294",
+     "ru_295",
+     "ru_296",
+     "ru_297"
+    ],
+    [
+     "ru_298",
+     "ru_299",
+     "ru_300",
+     "ru_301",
+     "ru_302",
+     "ru_303",
+     "ru_304",
+     "ru_305"
+    ]
+   ]
+  }
+ ],
+ "qollanma": {
+  "ru1": {
+   "sarlavha": "Rasmiy va norasmiy",
+   "qoidalar": [
+    {
+     "nom": "Здравствуйте va привет",
+     "izoh": "Kattalarga va notanishlarga «Здравствуйте», doʻstlarga «Привет».",
+     "misollar": [
+      {
+       "ar": "Здравствуйте!",
+       "uz": "Assalomu alaykum! (rasmiy)",
+       "id": "ru_001"
+      },
+      {
+       "ar": "Привет!",
+       "uz": "Salom! (norasmiy)",
+       "id": "ru_002"
+      }
+     ]
+    },
+    {
+     "nom": "Urgʻusiz «о»",
+     "izoh": "Urgʻu tushmagan «о» «a» kabi oʻqiladi: хорошо — «xarasho».",
+     "misollar": [
+      {
+       "ar": "хорошо",
+       "uz": "yaxshi, xoʻp",
+       "id": "ru_015"
+      },
+      {
+       "ar": "Спасибо.",
+       "uz": "Rahmat.",
+       "id": "ru_007"
+      }
+     ]
+    }
+   ]
+  },
+  "ru2": {
+   "sarlavha": "«-man, -san» yoʻq",
+   "qoidalar": [
+    {
+     "nom": "Я студент",
+     "izoh": "Hozirgi zamonda bogʻlama aytilmaydi: aynan «men talaba».",
+     "misollar": [
+      {
+       "ar": "Я студент.",
+       "uz": "Men talabaman.",
+       "id": "ru_050"
+      },
+      {
+       "ar": "Вы врач?",
+       "uz": "Siz shifokormisiz?",
+       "id": "ru_051"
+      }
+     ]
+    },
+    {
+     "nom": "Inkor: не",
+     "izoh": "«Emas» — не, soʻzdan oldin turadi: я не врач.",
+     "misollar": [
+      {
+       "ar": "Нет, я не врач.",
+       "uz": "Yoʻq, men shifokor emasman.",
+       "id": "ru_052"
+      },
+      {
+       "ar": "Это не моя сумка.",
+       "uz": "Bu mening sumkam emas.",
+       "id": "ru_163"
+      }
+     ]
+    }
+   ]
+  },
+  "ru3": {
+   "sarlavha": "Mening: мой va моя",
+   "qoidalar": [
+    {
+     "nom": "Jins boʻyicha moslashish",
+     "izoh": "Erkak jins — мой брат, ayol jins — моя мама, koʻplik — мои дети.",
+     "misollar": [
+      {
+       "ar": "Это мой брат.",
+       "uz": "Bu mening akam.",
+       "id": "ru_073"
+      },
+      {
+       "ar": "Это моя мама.",
+       "uz": "Bu mening oyim.",
+       "id": "ru_074"
+      }
+     ]
+    },
+    {
+     "nom": "У меня есть",
+     "izoh": "«Menda ... bor». Yoʻq boʻlsa: у меня нет + qaratqich kelishigi: нет брата.",
+     "misollar": [
+      {
+       "ar": "У меня есть сестра.",
+       "uz": "Mening opam bor.",
+       "id": "ru_079"
+      },
+      {
+       "ar": "У меня нет брата.",
+       "uz": "Mening akam yoʻq.",
+       "id": "ru_082"
+      }
+     ]
+    }
+   ]
+  },
+  "ru4": {
+   "sarlavha": "Yosh va sonlar",
+   "qoidalar": [
+    {
+     "nom": "Год, года, лет",
+     "izoh": "1 год, 2–4 года, 5 va undan koʻp — лет. 21 yana год: двадцать один год.",
+     "misollar": [
+      {
+       "ar": "Мне тридцать лет.",
+       "uz": "Oʻttiz yoshdaman.",
+       "id": "ru_112"
+      },
+      {
+       "ar": "Мне двадцать один год.",
+       "uz": "Yigirma bir yoshdaman.",
+       "id": "ru_113"
+      }
+     ]
+    },
+    {
+     "nom": "Мне ... лет",
+     "izoh": "Aynan «menga ... yil»: joʻnalish shakli ishlatiladi.",
+     "misollar": [
+      {
+       "ar": "Сколько вам лет?",
+       "uz": "Necha yoshdasiz?",
+       "id": "ru_111"
+      },
+      {
+       "ar": "Мне тридцать лет.",
+       "uz": "Oʻttiz yoshdaman.",
+       "id": "ru_112"
+      }
+     ]
+    }
+   ]
+  },
+  "ru5": {
+   "sarlavha": "Xohlash va yoqtirish",
+   "qoidalar": [
+    {
+     "nom": "Хочу va люблю",
+     "izoh": "Я хочу чай — hozir xohlayman. Я люблю кофе — umuman yoqtiraman.",
+     "misollar": [
+      {
+       "ar": "Я хочу чай.",
+       "uz": "Choy ichgim kelyapti.",
+       "id": "ru_130"
+      },
+      {
+       "ar": "Я люблю кофе.",
+       "uz": "Men qahvani yaxshi koʻraman.",
+       "id": "ru_136"
+      }
+     ]
+    },
+    {
+     "nom": "Tushum kelishigi",
+     "izoh": "Ayol jinsida -а → -у: рыба → рыбу, вода → воду.",
+     "misollar": [
+      {
+       "ar": "Я не люблю рыбу.",
+       "uz": "Men baliqni yoqtirmayman.",
+       "id": "ru_137"
+      },
+      {
+       "ar": "Дайте, пожалуйста, воду.",
+       "uz": "Suv bering, iltimos.",
+       "id": "ru_131"
+      }
+     ]
+    }
+   ]
+  },
+  "ru6": {
+   "sarlavha": "Uchta jins",
+   "qoidalar": [
+    {
+     "nom": "Jinsni bilish",
+     "izoh": "Undosh bilan tugasa erkak (дом), -а/-я ayol (книга), -о/-е oʻrta jins (окно).",
+     "misollar": [
+      {
+       "ar": "новый дом",
+       "uz": "yangi uy",
+       "id": "ru_173"
+      },
+      {
+       "ar": "новая машина",
+       "uz": "yangi mashina",
+       "id": "ru_174"
+      },
+      {
+       "ar": "новое окно",
+       "uz": "yangi deraza",
+       "id": "ru_175"
+      }
+     ]
+    },
+    {
+     "nom": "Sifat moslashadi",
+     "izoh": "новый — новая — новое — новые.",
+     "misollar": [
+      {
+       "ar": "новая машина",
+       "uz": "yangi mashina",
+       "id": "ru_174"
+      },
+      {
+       "ar": "новые ключи",
+       "uz": "yangi kalitlar",
+       "id": "ru_176"
+      }
+     ]
+    }
+   ]
+  },
+  "ru7": {
+   "sarlavha": "Vaqt",
+   "qoidalar": [
+    {
+     "nom": "Час, часа, часов",
+     "izoh": "1 час, 2–4 часа, 5 va undan koʻp — часов.",
+     "misollar": [
+      {
+       "ar": "Три часа.",
+       "uz": "Soat uch.",
+       "id": "ru_199"
+      },
+      {
+       "ar": "В восемь часов.",
+       "uz": "Soat sakkizda.",
+       "id": "ru_202"
+      }
+     ]
+    },
+    {
+     "nom": "Hafta kunida: в",
+     "izoh": "«Juma kuni» — в пятницу: -а → -у oʻzgaradi.",
+     "misollar": [
+      {
+       "ar": "в пятницу",
+       "uz": "juma kuni",
+       "id": "ru_205"
+      }
+     ]
+    }
+   ]
+  },
+  "ru8": {
+   "sarlavha": "В va на",
+   "qoidalar": [
+    {
+     "nom": "Ichida va ustida",
+     "izoh": "в — ichida, на — ustida. Keyingi soʻz koʻpincha -е bilan tugaydi: на столе, в сумке.",
+     "misollar": [
+      {
+       "ar": "Книга на столе.",
+       "uz": "Kitob stol ustida.",
+       "id": "ru_233"
+      },
+      {
+       "ar": "Ключи в сумке.",
+       "uz": "Kalitlar sumkada.",
+       "id": "ru_235"
+      }
+     ]
+    }
+   ]
+  },
+  "ru9": {
+   "sarlavha": "Doʻkonda",
+   "qoidalar": [
+    {
+     "nom": "Muloyim soʻrash",
+     "izoh": "Можно + feʼl: Можно примерить? — kiyib koʻrsam boʻladimi?",
+     "misollar": [
+      {
+       "ar": "Можно примерить?",
+       "uz": "Kiyib koʻrsam boʻladimi?",
+       "id": "ru_262"
+      },
+      {
+       "ar": "Можно дешевле?",
+       "uz": "Arzonroq boʻladimi?",
+       "id": "ru_252"
+      }
+     ]
+    }
+   ]
+  },
+  "ru10": {
+   "sarlavha": "Harakat feʼllari",
+   "qoidalar": [
+    {
+     "nom": "Идти va ехать",
+     "izoh": "Я иду — piyoda ketyapman. Я еду — transportda ketyapman.",
+     "misollar": [
+      {
+       "ar": "Я иду в школу.",
+       "uz": "Men maktabga ketyapman. (piyoda)",
+       "id": "ru_298"
+      },
+      {
+       "ar": "Я еду на автобусе.",
+       "uz": "Avtobusda ketyapman.",
+       "id": "ru_299"
+      }
+     ]
+    },
+    {
+     "nom": "Где va куда",
+     "izoh": "Где? — qayerda: в школе. Куда? — qayerga: в школу.",
+     "misollar": [
+      {
+       "ar": "Я живу в Ташкенте.",
+       "uz": "Men Toshkentda yashayman.",
+       "id": "ru_041"
+      },
+      {
+       "ar": "Куда вы едете?",
+       "uz": "Qayerga ketyapsiz?",
+       "id": "ru_300"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "tarjima": {
+  "tr": {
+   "Salomlashish": "Selamlaşma",
+   "Salom berish, xayrlashish, muloyim soʻzlar": "Selam, veda ve nazik sözler",
+   "Assalomu alaykum! (rasmiy)": "Merhaba! (resmî)",
+   "Birinchi «в» oʻqilmaydi: «zdrastvuyte».": "İlk «в» okunmaz: «zdrastvuyte».",
+   "Salom! (norasmiy)": "Selam!",
+   "Xayrli tong!": "Günaydın!",
+   "Xayrli kun!": "İyi günler!",
+   "Xayrli kech!": "İyi akşamlar!",
+   "Xayrli tun!": "İyi geceler!",
+   "Rahmat.": "Teşekkür ederim.",
+   "Katta rahmat!": "Çok teşekkürler!",
+   "iltimos; arzimaydi": "lütfen; rica ederim",
+   "Ham iltimos, ham «rahmat»ga javob.": "Hem «lütfen» hem «rica ederim» demektir.",
+   "Kechirasiz.": "Affedersiniz.",
+   "Hechqisi yoʻq.": "Önemli değil.",
+   "Mumkinmi?": "Olur mu?",
+   "ha": "evet",
+   "yoʻq": "hayır",
+   "yaxshi, xoʻp": "iyi, tamam",
+   "Ishlar qalay?": "Nasılsın?",
+   "Qalaysiz?": "Nasılsınız?",
+   "Yomon emas.": "Fena değil.",
+   "Yaxshi, rahmat.": "İyiyim, teşekkürler.",
+   "Xush kelibsiz!": "Hoş geldiniz!",
+   "Xayr!": "Hoşça kalın!",
+   "Xayr! (norasmiy)": "Görüşürüz! (samimi)",
+   "Ertagacha!": "Yarın görüşürüz!",
+   "Omad!": "Bol şans!",
+   "Yaxshi boring!": "Her şey gönlünüzce olsun!",
+   "Tanishuv": "Tanışma",
+   "Ism, yurt va kasb": "İsim, ülke ve meslek",
+   "men": "ben",
+   "sen": "sen",
+   "siz": "siz",
+   "u (erkak)": "o (erkek)",
+   "u (ayol)": "o (kadın)",
+   "biz": "biz",
+   "ular": "onlar",
+   "ism": "ad",
+   "Ismingiz nima?": "Adınız ne?",
+   "Mening ismim Anna.": "Benim adım Anna.",
+   "Men Temurman.": "Ben Timur.",
+   "Sizniki-chi?": "Peki sizin?",
+   "Tanishganimdan xursandman.": "Memnun oldum.",
+   "Qayerliksiz?": "Nerelisiniz?",
+   "Men Oʻzbekistondanman.": "Özbekistanlıyım.",
+   "Men Toshkentda yashayman.": "Taşkent'te yaşıyorum.",
+   "shahar": "şehir",
+   "mamlakat": "ülke",
+   "-dan (qayerdan)": "-den (nereden)",
+   "talaba (yigit)": "öğrenci (erkek)",
+   "talaba (qiz)": "öğrenci (kız)",
+   "oʻqituvchi": "öğretmen",
+   "shifokor": "doktor",
+   "sotuvchi": "satıcı",
+   "Men talabaman.": "Ben öğrenciyim.",
+   "«-man» yoki «am» uchun soʻz yoʻq: aynan «men talaba».": "«-im» eki yoktur: kelimesi kelimesine «ben öğrenci».",
+   "Siz shifokormisiz?": "Doktor musunuz?",
+   "Yoʻq, men shifokor emasman.": "Hayır, doktor değilim.",
+   "Oila": "Aile",
+   "Oila aʼzolari va «у меня есть»": "Aile üyeleri ve «у меня есть»",
+   "oila": "aile",
+   "oyi": "anne",
+   "dada": "baba",
+   "aka, uka": "erkek kardeş",
+   "opa, singil": "kız kardeş",
+   "ota-ona": "anne baba",
+   "er": "koca",
+   "xotin": "karı, eş",
+   "oʻgʻil": "oğul",
+   "qiz (farzand)": "kız (evlat)",
+   "bolalar": "çocuklar",
+   "bola": "çocuk",
+   "bobo": "dede",
+   "buvi": "nine",
+   "doʻst": "arkadaş",
+   "erkak": "erkek",
+   "ayol": "kadın",
+   "odamlar": "insanlar",
+   "mening (erkak jins)": "benim (eril)",
+   "mening (ayol jins)": "benim (dişil)",
+   "Bu mening akam.": "Bu benim ağabeyim.",
+   "Bu mening oyim.": "Bu benim annem.",
+   "Bu kim?": "Bu kim?",
+   "uning (erkakning)": "onun (erkeğin)",
+   "uning (ayolning)": "onun (kadının)",
+   "Menda ... bor": "Benim ... var",
+   "Mening opam bor.": "Benim ablam var.",
+   "Bolalaringiz bormi?": "Çocuğunuz var mı?",
+   "Ha, ikkita bolam bor.": "Evet, iki çocuğum var.",
+   "Mening akam yoʻq.": "Erkek kardeşim yok.",
+   "Bizning oilamiz katta.": "Ailemiz büyük.",
+   "Sonlar": "Sayılar",
+   "1 dan 1000 gacha, yosh va telefon": "1'den 1000'e, yaş ve telefon",
+   "bir": "bir",
+   "ikki": "iki",
+   "uch": "üç",
+   "toʻrt": "dört",
+   "besh": "beş",
+   "olti": "altı",
+   "yetti": "yedi",
+   "sakkiz": "sekiz",
+   "toʻqqiz": "dokuz",
+   "oʻn": "on",
+   "nol": "sıfır",
+   "son; sana": "sayı; tarih",
+   "oʻn bir": "on bir",
+   "oʻn ikki": "on iki",
+   "oʻn besh": "on beş",
+   "yigirma": "yirmi",
+   "oʻttiz": "otuz",
+   "qirq": "kırk",
+   "ellik": "elli",
+   "oltmish": "altmış",
+   "yetmish": "yetmiş",
+   "sakson": "seksen",
+   "toʻqson": "doksan",
+   "yuz": "yüz",
+   "ming": "bin",
+   "qancha, nechta": "kaç, ne kadar",
+   "yil": "yıl",
+   "Necha yoshdasiz?": "Kaç yaşındasınız?",
+   "Oʻttiz yoshdaman.": "Otuz yaşındayım.",
+   "Yigirma bir yoshdaman.": "Yirmi bir yaşındayım.",
+   "telefon raqami": "telefon numarası",
+   "Raqamingiz qanday?": "Numaranız kaç?",
+   "Taom va ichimlik": "Yiyecek ve içecek",
+   "Ovqat, istak va buyurtma": "Yemek, istek ve sipariş",
+   "suv": "su",
+   "choy": "çay",
+   "qahva": "kahve",
+   "sut": "süt",
+   "non": "ekmek",
+   "goʻsht": "et",
+   "olma": "elma",
+   "tuxum": "yumurta",
+   "pishloq": "peynir",
+   "guruch": "pirinç",
+   "shoʻrva": "çorba",
+   "baliq": "balık",
+   "tuz": "tuz",
+   "men xohlayman": "istiyorum",
+   "Choy ichgim kelyapti.": "Çay istiyorum.",
+   "Suv bering, iltimos.": "Su verin, lütfen.",
+   "Shakarsiz.": "Şekersiz.",
+   "Nima xohlaysiz?": "Ne istersiniz?",
+   "Mana, marhamat.": "Buyurun.",
+   "men yaxshi koʻraman": "seviyorum",
+   "Men qahvani yaxshi koʻraman.": "Kahveyi severim.",
+   "Men baliqni yoqtirmayman.": "Balık sevmem.",
+   "mazali": "lezzetli",
+   "Juda mazali!": "Çok lezzetli!",
+   "Men ovqatlanyapman.": "Yemek yiyorum.",
+   "Men choy ichyapman.": "Çay içiyorum.",
+   "nonushta": "kahvaltı",
+   "tushlik": "öğle yemeği",
+   "kechki ovqat": "akşam yemeği",
+   "Yoqimli ishtaha!": "Afiyet olsun!",
+   "Qornim och. (erkak)": "Açım. (erkek)",
+   "Ayol «я голодна» deydi.": "Kadın «я голодна» der.",
+   "Hisobni bering, iltimos.": "Hesap, lütfen.",
+   "Ranglar va narsalar": "Renkler ve eşyalar",
+   "Ranglar, buyumlar va jins": "Renkler, eşyalar ve cinsiyet",
+   "qizil": "kırmızı",
+   "koʻk": "mavi",
+   "yashil": "yeşil",
+   "sariq": "sarı",
+   "oq": "beyaz",
+   "qora": "siyah",
+   "kitob": "kitap",
+   "ruchka": "tükenmez kalem",
+   "sumka": "çanta",
+   "telefon": "telefon",
+   "kalit": "anahtar",
+   "mashina": "araba",
+   "bu": "bu",
+   "Bu nima?": "Bu ne?",
+   "Bu kitob.": "Bu bir kitap.",
+   "Bu mening sumkam emas.": "Bu benim çantam değil.",
+   "Bu kimniki?": "Bu kimin?",
+   "buyum, narsa": "eşya",
+   "katta": "büyük",
+   "kichik": "küçük",
+   "yangi": "yeni",
+   "eski, qari": "eski, yaşlı",
+   "yaxshi (sifat)": "iyi",
+   "yomon": "kötü",
+   "chiroyli": "güzel",
+   "yangi uy": "yeni ev",
+   "«Дом» erkak jinsida: новый.": "«Дом» erildir: новый.",
+   "yangi mashina": "yeni araba",
+   "«Машина» ayol jinsida: новая.": "«Машина» dişildir: новая.",
+   "yangi deraza": "yeni pencere",
+   "«Окно» oʻrta jinsda: новое.": "«Окно» nötrdür: новое.",
+   "yangi kalitlar": "yeni anahtarlar",
+   "Qanaqa rangda?": "Ne renk?",
+   "Telefonim qora.": "Telefonum siyah.",
+   "Vaqt": "Zaman",
+   "Hafta kunlari, soat va kun qismlari": "Günler, saat ve günün bölümleri",
+   "bugun": "bugün",
+   "«г» bu yerda «v» oʻqiladi: «sivodnya».": "«г» burada «v» okunur: «sivodnya».",
+   "ertaga": "yarın",
+   "kecha": "dün",
+   "hozir": "şimdi",
+   "kun": "gün",
+   "hafta": "hafta",
+   "dushanba": "pazartesi",
+   "seshanba": "salı",
+   "chorshanba": "çarşamba",
+   "payshanba": "perşembe",
+   "juma": "cuma",
+   "shanba": "cumartesi",
+   "yakshanba": "pazar",
+   "tong, ertalab": "sabah",
+   "kechqurun": "akşam",
+   "tun": "gece",
+   "ertalab (qachon)": "sabahleyin",
+   "kechqurun (qachon)": "akşamleyin",
+   "oy": "ay",
+   "Soat necha?": "Saat kaç?",
+   "Soat uch.": "Saat üç.",
+   "Soat yetti yarim.": "Yedi buçuk.",
+   "Aynan «sakkizinchining yarmi».": "Kelimesi kelimesine «sekizincinin yarısı».",
+   "Soat nechada?": "Saat kaçta?",
+   "Soat sakkizda.": "Saat sekizde.",
+   "daqiqa": "dakika",
+   "Bugun dushanba.": "Bugün pazartesi.",
+   "juma kuni": "cuma günü",
+   "erta": "erken",
+   "kech": "geç",
+   "har kuni": "her gün",
+   "Men har kuni ishlayman.": "Her gün çalışıyorum.",
+   "Uy": "Ev",
+   "Xonalar, jihozlar va joylashuv": "Odalar, eşyalar ve yer",
+   "uy": "ev",
+   "kvartira": "daire",
+   "xona": "oda",
+   "oshxona": "mutfak",
+   "vannaxona": "banyo",
+   "deraza": "pencere",
+   "eshik": "kapı",
+   "stol": "masa",
+   "stul": "sandalye",
+   "karavot": "yatak",
+   "shkaf": "dolap",
+   "muzlatkich": "buzdolabı",
+   "lampa, chiroq": "lamba",
+   "qayerda": "nerede",
+   "bu yerda": "burada",
+   "u yerda": "orada",
+   "Oshxona qayerda?": "Mutfak nerede?",
+   "Mana u.": "İşte burada.",
+   "Oyim uyda.": "Annem evde.",
+   "ichida, -da": "içinde, -de",
+   "ustida, -da": "üstünde, -de",
+   "ostida": "altında",
+   "yonida": "yanında",
+   "Kitob stol ustida.": "Kitap masanın üstünde.",
+   "Sumka stol ostida.": "Çanta masanın altında.",
+   "Kalitlar sumkada.": "Anahtarlar çantada.",
+   "qavat": "kat",
+   "bogʻ": "bahçe",
+   "Men uchinchi qavatda yashayman.": "Üçüncü katta oturuyorum.",
+   "Marhamat, oʻting.": "Buyurun, geçin.",
+   "Oʻtiring.": "Oturun.",
+   "Uyingiz chiroyli ekan.": "Eviniz güzelmiş.",
+   "Xarid": "Alışveriş",
+   "Doʻkon, narx va kiyim": "Dükkân, fiyat ve giysi",
+   "doʻkon": "mağaza",
+   "bozor": "pazar yeri",
+   "pul": "para",
+   "narx": "fiyat",
+   "arzon": "ucuz",
+   "qimmat": "pahalı",
+   "Necha pul?": "Ne kadar?",
+   "Bu yuz rubl turadi.": "Bu yüz ruble.",
+   "Juda qimmat.": "Çok pahalı.",
+   "Chegirma bormi?": "İndirim var mı?",
+   "Arzonroq boʻladimi?": "Daha ucuz olur mu?",
+   "Olaman.": "Alıyorum.",
+   "koʻylak (erkaklar)": "gömlek",
+   "koʻylak (ayollar)": "elbise",
+   "shim": "pantolon",
+   "kurtka": "mont",
+   "poyabzal": "ayakkabı",
+   "oʻlcham": "beden",
+   "Yordam beraymi?": "Yardım edeyim mi?",
+   "Shunchaki qarayapman.": "Sadece bakıyorum.",
+   "Kiyib koʻrsam boʻladimi?": "Deneyebilir miyim?",
+   "Boshqa rangi bormi?": "Başka rengi var mı?",
+   "Koʻrsating, iltimos.": "Gösterin, lütfen.",
+   "Menga tufli kerak.": "Bana ayakkabı lazım.",
+   "naqd pul": "nakit",
+   "karta; xarita": "kart; harita",
+   "chek": "fiş",
+   "Kartami yoki naqd?": "Kart mı, nakit mi?",
+   "ochiq": "açık",
+   "yopiq": "kapalı",
+   "Paket kerakmi?": "Poşet ister misiniz?",
+   "Shahar va yoʻl": "Şehir ve yol",
+   "Joylar, transport va yoʻl soʻrash": "Yerler, ulaşım ve yol sorma",
+   "koʻcha": "sokak",
+   "maktab": "okul",
+   "kasalxona": "hastane",
+   "dorixona": "eczane",
+   "mehmonxona": "otel",
+   "bank": "banka",
+   "avtobus": "otobüs",
+   "taksi": "taksi",
+   "poyezd": "tren",
+   "samolyot": "uçak",
+   "bekat": "durak",
+   "vokzal": "gar",
+   "aeroport": "havaalanı",
+   "oʻngga": "sağa",
+   "chapga": "sola",
+   "toʻgʻriga": "düz",
+   "yaqin": "yakın",
+   "uzoq": "uzak",
+   "burchak": "köşe",
+   "Kechirasiz, metro qayerda?": "Affedersiniz, metro nerede?",
+   "Toʻgʻriga yuring.": "Düz gidin.",
+   "Oʻngga buriling.": "Sağa dönün.",
+   "Bu uzoqmi?": "Uzak mı?",
+   "Yoʻq, piyoda besh daqiqa.": "Hayır, yürüyerek beş dakika.",
+   "Adashib qoldim. (erkak)": "Kayboldum. (erkek)",
+   "Ayol «я заблудилась» deydi.": "Kadın «я заблудилась» der.",
+   "Men maktabga ketyapman. (piyoda)": "Okula gidiyorum. (yürüyerek)",
+   "Идти — piyoda, ехать — transportda.": "Идти yürüyerek, ехать araçla gitmektir.",
+   "Avtobusda ketyapman.": "Otobüsle gidiyorum.",
+   "Qayerga ketyapsiz?": "Nereye gidiyorsunuz?",
+   "chipta": "bilet",
+   "Moskvagacha bitta chipta.": "Moskova'ya bir bilet.",
+   "Shu yerda toʻxtating, iltimos.": "Burada durun, lütfen.",
+   "Tushunmayapman.": "Anlamıyorum.",
+   "Sekinroq gapiring, iltimos.": "Daha yavaş konuşun, lütfen.",
+   "Rasmiy va norasmiy": "Resmî ve samimi",
+   "Здравствуйте va привет": "Здравствуйте ve привет",
+   "Kattalarga va notanishlarga «Здравствуйте», doʻstlarga «Привет».": "Büyüklere ve tanımadıklara «Здравствуйте», arkadaşlara «Привет».",
+   "Urgʻusiz «о»": "Vurgusuz «о»",
+   "Urgʻu tushmagan «о» «a» kabi oʻqiladi: хорошо — «xarasho».": "Vurgusuz «о», «a» gibi okunur: хорошо «haraşo».",
+   "«-man, -san» yoʻq": "Ek-fiil yok",
+   "Я студент": "Я студент",
+   "Hozirgi zamonda bogʻlama aytilmaydi: aynan «men talaba».": "Şimdiki zamanda ek yoktur: kelimesi kelimesine «ben öğrenci».",
+   "Inkor: не": "Olumsuzluk: не",
+   "«Emas» — не, soʻzdan oldin turadi: я не врач.": "«Değil» не ile söylenir ve kelimeden önce gelir: я не врач.",
+   "Mening: мой va моя": "Benim: мой ve моя",
+   "Jins boʻyicha moslashish": "Cinsiyete göre uyum",
+   "Erkak jins — мой брат, ayol jins — моя мама, koʻplik — мои дети.": "Eril мой брат, dişil моя мама, çoğul мои дети.",
+   "У меня есть": "У меня есть",
+   "«Menda ... bor». Yoʻq boʻlsa: у меня нет + qaratqich kelishigi: нет брата.": "«Benim ... var». Yoksa: у меня нет + tamlayan hâli: нет брата.",
+   "Yosh va sonlar": "Yaş ve sayılar",
+   "Год, года, лет": "Год, года, лет",
+   "1 год, 2–4 года, 5 va undan koʻp — лет. 21 yana год: двадцать один год.": "1 год, 2–4 года, 5 ve üstü лет. 21 yine год: двадцать один год.",
+   "Мне ... лет": "Мне ... лет",
+   "Aynan «menga ... yil»: joʻnalish shakli ishlatiladi.": "Kelimesi kelimesine «bana ... yıl».",
+   "Xohlash va yoqtirish": "İstemek ve sevmek",
+   "Хочу va люблю": "Хочу ve люблю",
+   "Я хочу чай — hozir xohlayman. Я люблю кофе — umuman yoqtiraman.": "Я хочу чай şimdi istiyorum. Я люблю кофе genel olarak severim.",
+   "Tushum kelishigi": "Belirtme durumu",
+   "Ayol jinsida -а → -у: рыба → рыбу, вода → воду.": "Dişilde -а → -у: рыба → рыбу, вода → воду.",
+   "Uchta jins": "Üç cinsiyet",
+   "Jinsni bilish": "Cinsiyeti anlamak",
+   "Undosh bilan tugasa erkak (дом), -а/-я ayol (книга), -о/-е oʻrta jins (окно).": "Ünsüzle biterse eril (дом), -а/-я dişil (книга), -о/-е nötr (окно).",
+   "Sifat moslashadi": "Sıfat uyum sağlar",
+   "новый — новая — новое — новые.": "новый, новая, новое, новые.",
+   "Час, часа, часов": "Час, часа, часов",
+   "1 час, 2–4 часа, 5 va undan koʻp — часов.": "1 час, 2–4 часа, 5 ve üstü часов.",
+   "Hafta kunida: в": "Günlerde: в",
+   "«Juma kuni» — в пятницу: -а → -у oʻzgaradi.": "«Cuma günü» в пятницу: -а → -у olur.",
+   "В va на": "В ve на",
+   "Ichida va ustida": "İçinde ve üstünde",
+   "в — ichida, на — ustida. Keyingi soʻz koʻpincha -е bilan tugaydi: на столе, в сумке.": "в içinde, на üstünde. Sonraki kelime çoğunlukla -е ile biter: на столе, в сумке.",
+   "Doʻkonda": "Mağazada",
+   "Muloyim soʻrash": "Kibarca sormak",
+   "Можно + feʼl: Можно примерить? — kiyib koʻrsam boʻladimi?": "Можно + fiil: Можно примерить? deneyebilir miyim?",
+   "Harakat feʼllari": "Hareket fiilleri",
+   "Идти va ехать": "Идти ve ехать",
+   "Я иду — piyoda ketyapman. Я еду — transportda ketyapman.": "Я иду yürüyerek gidiyorum. Я еду araçla gidiyorum.",
+   "Где va куда": "Где ve куда",
+   "Где? — qayerda: в школе. Куда? — qayerga: в школу.": "Где? nerede: в школе. Куда? nereye: в школу."
+  },
+  "en": {
+   "Salomlashish": "Greetings",
+   "Salom berish, xayrlashish, muloyim soʻzlar": "Hello, goodbye and polite words",
+   "Assalomu alaykum! (rasmiy)": "Hello! (formal)",
+   "Birinchi «в» oʻqilmaydi: «zdrastvuyte».": "The first «в» is silent: «zdrastvuyte».",
+   "Salom! (norasmiy)": "Hi!",
+   "Xayrli tong!": "Good morning!",
+   "Xayrli kun!": "Good afternoon!",
+   "Xayrli kech!": "Good evening!",
+   "Xayrli tun!": "Good night!",
+   "Rahmat.": "Thank you.",
+   "Katta rahmat!": "Thank you very much!",
+   "iltimos; arzimaydi": "please; you're welcome",
+   "Ham iltimos, ham «rahmat»ga javob.": "Means both «please» and «you're welcome».",
+   "Kechirasiz.": "Excuse me. I'm sorry.",
+   "Hechqisi yoʻq.": "It's all right.",
+   "Mumkinmi?": "May I?",
+   "ha": "yes",
+   "yoʻq": "no",
+   "yaxshi, xoʻp": "good, OK",
+   "Ishlar qalay?": "How are you?",
+   "Qalaysiz?": "How are you? (polite)",
+   "Yomon emas.": "Not bad.",
+   "Yaxshi, rahmat.": "Fine, thank you.",
+   "Xush kelibsiz!": "Welcome!",
+   "Xayr!": "Goodbye!",
+   "Xayr! (norasmiy)": "Bye!",
+   "Ertagacha!": "See you tomorrow!",
+   "Omad!": "Good luck!",
+   "Yaxshi boring!": "All the best!",
+   "Tanishuv": "Introductions",
+   "Ism, yurt va kasb": "Name, country and job",
+   "men": "I",
+   "sen": "you",
+   "siz": "you (polite, plural)",
+   "u (erkak)": "he",
+   "u (ayol)": "she",
+   "biz": "we",
+   "ular": "they",
+   "ism": "name",
+   "Ismingiz nima?": "What is your name?",
+   "Mening ismim Anna.": "My name is Anna.",
+   "Men Temurman.": "I am Timur.",
+   "Sizniki-chi?": "And yours?",
+   "Tanishganimdan xursandman.": "Nice to meet you.",
+   "Qayerliksiz?": "Where are you from?",
+   "Men Oʻzbekistondanman.": "I am from Uzbekistan.",
+   "Men Toshkentda yashayman.": "I live in Tashkent.",
+   "shahar": "city",
+   "mamlakat": "country",
+   "-dan (qayerdan)": "from",
+   "talaba (yigit)": "student (male)",
+   "talaba (qiz)": "student (female)",
+   "oʻqituvchi": "teacher",
+   "shifokor": "doctor",
+   "sotuvchi": "shop assistant",
+   "Men talabaman.": "I am a student.",
+   "«-man» yoki «am» uchun soʻz yoʻq: aynan «men talaba».": "There is no word for «am»: literally «I student».",
+   "Siz shifokormisiz?": "Are you a doctor?",
+   "Yoʻq, men shifokor emasman.": "No, I am not a doctor.",
+   "Oila": "Family",
+   "Oila aʼzolari va «у меня есть»": "Family members and «у меня есть»",
+   "oila": "family",
+   "oyi": "mum",
+   "dada": "dad",
+   "aka, uka": "brother",
+   "opa, singil": "sister",
+   "ota-ona": "parents",
+   "er": "husband",
+   "xotin": "wife",
+   "oʻgʻil": "son",
+   "qiz (farzand)": "daughter",
+   "bolalar": "children",
+   "bola": "child",
+   "bobo": "grandfather",
+   "buvi": "grandmother",
+   "doʻst": "friend",
+   "erkak": "man",
+   "ayol": "woman",
+   "odamlar": "people",
+   "mening (erkak jins)": "my (masculine)",
+   "mening (ayol jins)": "my (feminine)",
+   "Bu mening akam.": "This is my brother.",
+   "Bu mening oyim.": "This is my mum.",
+   "Bu kim?": "Who is this?",
+   "uning (erkakning)": "his",
+   "uning (ayolning)": "her",
+   "Menda ... bor": "I have",
+   "Mening opam bor.": "I have a sister.",
+   "Bolalaringiz bormi?": "Do you have children?",
+   "Ha, ikkita bolam bor.": "Yes, two children.",
+   "Mening akam yoʻq.": "I don't have a brother.",
+   "Bizning oilamiz katta.": "We have a big family.",
+   "Sonlar": "Numbers",
+   "1 dan 1000 gacha, yosh va telefon": "From 1 to 1000, age and phone",
+   "bir": "one",
+   "ikki": "two",
+   "uch": "three",
+   "toʻrt": "four",
+   "besh": "five",
+   "olti": "six",
+   "yetti": "seven",
+   "sakkiz": "eight",
+   "toʻqqiz": "nine",
+   "oʻn": "ten",
+   "nol": "zero",
+   "son; sana": "number; date",
+   "oʻn bir": "eleven",
+   "oʻn ikki": "twelve",
+   "oʻn besh": "fifteen",
+   "yigirma": "twenty",
+   "oʻttiz": "thirty",
+   "qirq": "forty",
+   "ellik": "fifty",
+   "oltmish": "sixty",
+   "yetmish": "seventy",
+   "sakson": "eighty",
+   "toʻqson": "ninety",
+   "yuz": "one hundred",
+   "ming": "one thousand",
+   "qancha, nechta": "how many, how much",
+   "yil": "year",
+   "Necha yoshdasiz?": "How old are you?",
+   "Oʻttiz yoshdaman.": "I am thirty years old.",
+   "Yigirma bir yoshdaman.": "I am twenty-one.",
+   "telefon raqami": "phone number",
+   "Raqamingiz qanday?": "What is your number?",
+   "Taom va ichimlik": "Food and drink",
+   "Ovqat, istak va buyurtma": "Food, wishes and ordering",
+   "suv": "water",
+   "choy": "tea",
+   "qahva": "coffee",
+   "sut": "milk",
+   "non": "bread",
+   "goʻsht": "meat",
+   "olma": "apple",
+   "tuxum": "egg",
+   "pishloq": "cheese",
+   "guruch": "rice",
+   "shoʻrva": "soup",
+   "baliq": "fish",
+   "tuz": "salt",
+   "men xohlayman": "I want",
+   "Choy ichgim kelyapti.": "I want tea.",
+   "Suv bering, iltimos.": "Give me water, please.",
+   "Shakarsiz.": "Without sugar.",
+   "Nima xohlaysiz?": "What would you like?",
+   "Mana, marhamat.": "Here you are.",
+   "men yaxshi koʻraman": "I love, I like",
+   "Men qahvani yaxshi koʻraman.": "I like coffee.",
+   "Men baliqni yoqtirmayman.": "I don't like fish.",
+   "mazali": "tasty",
+   "Juda mazali!": "Very tasty!",
+   "Men ovqatlanyapman.": "I am eating.",
+   "Men choy ichyapman.": "I am drinking tea.",
+   "nonushta": "breakfast",
+   "tushlik": "lunch",
+   "kechki ovqat": "dinner",
+   "Yoqimli ishtaha!": "Enjoy your meal!",
+   "Qornim och. (erkak)": "I am hungry. (man)",
+   "Ayol «я голодна» deydi.": "A woman says «я голодна».",
+   "Hisobni bering, iltimos.": "The bill, please.",
+   "Ranglar va narsalar": "Colours and things",
+   "Ranglar, buyumlar va jins": "Colours, objects and gender",
+   "qizil": "red",
+   "koʻk": "blue",
+   "yashil": "green",
+   "sariq": "yellow",
+   "oq": "white",
+   "qora": "black",
+   "kitob": "book",
+   "ruchka": "pen",
+   "sumka": "bag",
+   "telefon": "phone",
+   "kalit": "key",
+   "mashina": "car",
+   "bu": "this, it",
+   "Bu nima?": "What is this?",
+   "Bu kitob.": "This is a book.",
+   "Bu mening sumkam emas.": "This is not my bag.",
+   "Bu kimniki?": "Whose is this?",
+   "buyum, narsa": "thing",
+   "katta": "big",
+   "kichik": "small",
+   "yangi": "new",
+   "eski, qari": "old",
+   "yaxshi (sifat)": "good",
+   "yomon": "bad",
+   "chiroyli": "beautiful",
+   "yangi uy": "a new house",
+   "«Дом» erkak jinsida: новый.": "«Дом» is masculine: новый.",
+   "yangi mashina": "a new car",
+   "«Машина» ayol jinsida: новая.": "«Машина» is feminine: новая.",
+   "yangi deraza": "a new window",
+   "«Окно» oʻrta jinsda: новое.": "«Окно» is neuter: новое.",
+   "yangi kalitlar": "new keys",
+   "Qanaqa rangda?": "What colour?",
+   "Telefonim qora.": "My phone is black.",
+   "Vaqt": "Time",
+   "Hafta kunlari, soat va kun qismlari": "Days, hours and parts of the day",
+   "bugun": "today",
+   "«г» bu yerda «v» oʻqiladi: «sivodnya».": "«г» is read as «v» here: «sivodnya».",
+   "ertaga": "tomorrow",
+   "kecha": "yesterday",
+   "hozir": "now",
+   "kun": "day",
+   "hafta": "week",
+   "dushanba": "Monday",
+   "seshanba": "Tuesday",
+   "chorshanba": "Wednesday",
+   "payshanba": "Thursday",
+   "juma": "Friday",
+   "shanba": "Saturday",
+   "yakshanba": "Sunday",
+   "tong, ertalab": "morning",
+   "kechqurun": "evening",
+   "tun": "night",
+   "ertalab (qachon)": "in the morning",
+   "kechqurun (qachon)": "in the evening",
+   "oy": "month",
+   "Soat necha?": "What time is it?",
+   "Soat uch.": "Three o'clock.",
+   "Soat yetti yarim.": "Half past seven.",
+   "Aynan «sakkizinchining yarmi».": "Literally «half of the eighth».",
+   "Soat nechada?": "At what time?",
+   "Soat sakkizda.": "At eight o'clock.",
+   "daqiqa": "minute",
+   "Bugun dushanba.": "Today is Monday.",
+   "juma kuni": "on Friday",
+   "erta": "early",
+   "kech": "late",
+   "har kuni": "every day",
+   "Men har kuni ishlayman.": "I work every day.",
+   "Uy": "Home",
+   "Xonalar, jihozlar va joylashuv": "Rooms, furniture and location",
+   "uy": "house, home",
+   "kvartira": "flat",
+   "xona": "room",
+   "oshxona": "kitchen",
+   "vannaxona": "bathroom",
+   "deraza": "window",
+   "eshik": "door",
+   "stol": "table",
+   "stul": "chair",
+   "karavot": "bed",
+   "shkaf": "wardrobe",
+   "muzlatkich": "fridge",
+   "lampa, chiroq": "lamp",
+   "qayerda": "where",
+   "bu yerda": "here",
+   "u yerda": "there",
+   "Oshxona qayerda?": "Where is the kitchen?",
+   "Mana u.": "Here it is.",
+   "Oyim uyda.": "Mum is at home.",
+   "ichida, -da": "in",
+   "ustida, -da": "on",
+   "ostida": "under",
+   "yonida": "next to",
+   "Kitob stol ustida.": "The book is on the table.",
+   "Sumka stol ostida.": "The bag is under the table.",
+   "Kalitlar sumkada.": "The keys are in the bag.",
+   "qavat": "floor",
+   "bogʻ": "garden",
+   "Men uchinchi qavatda yashayman.": "I live on the third floor.",
+   "Marhamat, oʻting.": "Please come in.",
+   "Oʻtiring.": "Have a seat.",
+   "Uyingiz chiroyli ekan.": "You have a beautiful home.",
+   "Xarid": "Shopping",
+   "Doʻkon, narx va kiyim": "Shop, prices and clothes",
+   "doʻkon": "shop",
+   "bozor": "market",
+   "pul": "money",
+   "narx": "price",
+   "arzon": "cheap",
+   "qimmat": "expensive",
+   "Necha pul?": "How much is it?",
+   "Bu yuz rubl turadi.": "It costs one hundred roubles.",
+   "Juda qimmat.": "Too expensive.",
+   "Chegirma bormi?": "Is there a discount?",
+   "Arzonroq boʻladimi?": "Can it be cheaper?",
+   "Olaman.": "I'll take it.",
+   "koʻylak (erkaklar)": "shirt",
+   "koʻylak (ayollar)": "dress",
+   "shim": "trousers",
+   "kurtka": "jacket",
+   "poyabzal": "shoes",
+   "oʻlcham": "size",
+   "Yordam beraymi?": "Can I help you?",
+   "Shunchaki qarayapman.": "I'm just looking.",
+   "Kiyib koʻrsam boʻladimi?": "Can I try it on?",
+   "Boshqa rangi bormi?": "Is there another colour?",
+   "Koʻrsating, iltimos.": "Please show me.",
+   "Menga tufli kerak.": "I need shoes.",
+   "naqd pul": "cash",
+   "karta; xarita": "card; map",
+   "chek": "receipt",
+   "Kartami yoki naqd?": "Card or cash?",
+   "ochiq": "open",
+   "yopiq": "closed",
+   "Paket kerakmi?": "Do you need a bag?",
+   "Shahar va yoʻl": "City and directions",
+   "Joylar, transport va yoʻl soʻrash": "Places, transport and directions",
+   "koʻcha": "street",
+   "maktab": "school",
+   "kasalxona": "hospital",
+   "dorixona": "pharmacy",
+   "mehmonxona": "hotel",
+   "bank": "bank",
+   "avtobus": "bus",
+   "taksi": "taxi",
+   "poyezd": "train",
+   "samolyot": "plane",
+   "bekat": "bus stop",
+   "vokzal": "railway station",
+   "aeroport": "airport",
+   "oʻngga": "to the right",
+   "chapga": "to the left",
+   "toʻgʻriga": "straight on",
+   "yaqin": "near",
+   "uzoq": "far",
+   "burchak": "corner",
+   "Kechirasiz, metro qayerda?": "Excuse me, where is the metro?",
+   "Toʻgʻriga yuring.": "Go straight.",
+   "Oʻngga buriling.": "Turn right.",
+   "Bu uzoqmi?": "Is it far?",
+   "Yoʻq, piyoda besh daqiqa.": "No, five minutes on foot.",
+   "Adashib qoldim. (erkak)": "I am lost. (man)",
+   "Ayol «я заблудилась» deydi.": "A woman says «я заблудилась».",
+   "Men maktabga ketyapman. (piyoda)": "I am going to school. (on foot)",
+   "Идти — piyoda, ехать — transportda.": "Идти is on foot, ехать is by transport.",
+   "Avtobusda ketyapman.": "I am going by bus.",
+   "Qayerga ketyapsiz?": "Where are you going?",
+   "chipta": "ticket",
+   "Moskvagacha bitta chipta.": "One ticket to Moscow.",
+   "Shu yerda toʻxtating, iltimos.": "Stop here, please.",
+   "Tushunmayapman.": "I don't understand.",
+   "Sekinroq gapiring, iltimos.": "Please speak more slowly.",
+   "Rasmiy va norasmiy": "Formal and informal",
+   "Здравствуйте va привет": "Здравствуйте and привет",
+   "Kattalarga va notanishlarga «Здравствуйте», doʻstlarga «Привет».": "«Здравствуйте» for strangers and elders, «Привет» for friends.",
+   "Urgʻusiz «о»": "Unstressed «о»",
+   "Urgʻu tushmagan «о» «a» kabi oʻqiladi: хорошо — «xarasho».": "An unstressed «о» sounds like «a»: хорошо is «kharasho».",
+   "«-man, -san» yoʻq": "No «am, is, are»",
+   "Я студент": "Я студент",
+   "Hozirgi zamonda bogʻlama aytilmaydi: aynan «men talaba».": "In the present there is no «am»: literally «I student».",
+   "Inkor: не": "Negation: не",
+   "«Emas» — не, soʻzdan oldin turadi: я не врач.": "«Not» is не, placed before the word: я не врач.",
+   "Mening: мой va моя": "My: мой and моя",
+   "Jins boʻyicha moslashish": "Agreement by gender",
+   "Erkak jins — мой брат, ayol jins — моя мама, koʻplik — мои дети.": "Masculine мой брат, feminine моя мама, plural мои дети.",
+   "У меня есть": "У меня есть",
+   "«Menda ... bor». Yoʻq boʻlsa: у меня нет + qaratqich kelishigi: нет брата.": "«I have». If not: у меня нет + genitive: нет брата.",
+   "Yosh va sonlar": "Age and numbers",
+   "Год, года, лет": "Год, года, лет",
+   "1 год, 2–4 года, 5 va undan koʻp — лет. 21 yana год: двадцать один год.": "1 год, 2–4 года, 5 and more лет. 21 is год again.",
+   "Мне ... лет": "Мне ... лет",
+   "Aynan «menga ... yil»: joʻnalish shakli ishlatiladi.": "Literally «to me ... years».",
+   "Xohlash va yoqtirish": "Wanting and liking",
+   "Хочу va люблю": "Хочу and люблю",
+   "Я хочу чай — hozir xohlayman. Я люблю кофе — umuman yoqtiraman.": "Я хочу чай: I want now. Я люблю кофе: I like in general.",
+   "Tushum kelishigi": "Accusative",
+   "Ayol jinsida -а → -у: рыба → рыбу, вода → воду.": "Feminine -а becomes -у: рыба → рыбу, вода → воду.",
+   "Uchta jins": "Three genders",
+   "Jinsni bilish": "Telling the gender",
+   "Undosh bilan tugasa erkak (дом), -а/-я ayol (книга), -о/-е oʻrta jins (окно).": "Consonant ending: masculine (дом), -а/-я feminine (книга), -о/-е neuter (окно).",
+   "Sifat moslashadi": "Adjectives agree",
+   "новый — новая — новое — новые.": "новый, новая, новое, новые.",
+   "Час, часа, часов": "Час, часа, часов",
+   "1 час, 2–4 часа, 5 va undan koʻp — часов.": "1 час, 2–4 часа, 5 and more часов.",
+   "Hafta kunida: в": "On a day: в",
+   "«Juma kuni» — в пятницу: -а → -у oʻzgaradi.": "«On Friday» is в пятницу: -а becomes -у.",
+   "В va на": "В and на",
+   "Ichida va ustida": "In and on",
+   "в — ichida, на — ustida. Keyingi soʻz koʻpincha -е bilan tugaydi: на столе, в сумке.": "в means in, на means on. The next word usually ends in -е: на столе, в сумке.",
+   "Doʻkonda": "In the shop",
+   "Muloyim soʻrash": "Asking politely",
+   "Можно + feʼl: Можно примерить? — kiyib koʻrsam boʻladimi?": "Можно + verb: Можно примерить? May I try it on?",
+   "Harakat feʼllari": "Verbs of motion",
+   "Идти va ехать": "Идти and ехать",
+   "Я иду — piyoda ketyapman. Я еду — transportda ketyapman.": "Я иду: I am going on foot. Я еду: I am going by transport.",
+   "Где va куда": "Где and куда",
+   "Где? — qayerda: в школе. Куда? — qayerga: в школу.": "Где? where at: в школе. Куда? where to: в школу."
+  }
+ }
+}

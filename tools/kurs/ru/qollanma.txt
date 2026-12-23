@@ -1,0 +1,29 @@
+# @g N | sarlavha uz|tr|en ; keyin: nom uz|tr|en | izoh uz|tr|en | misollar
+@g 1 | Rasmiy va norasmiy | Resmî ve samimi | Formal and informal
+Здравствуйте va привет | Здравствуйте ve привет | Здравствуйте and привет | Kattalarga va notanishlarga «Здравствуйте», doʻstlarga «Привет». | Büyüklere ve tanımadıklara «Здравствуйте», arkadaşlara «Привет». | «Здравствуйте» for strangers and elders, «Привет» for friends. | Здравствуйте!;Привет!
+Urgʻusiz «о» | Vurgusuz «о» | Unstressed «о» | Urgʻu tushmagan «о» «a» kabi oʻqiladi: хорошо — «xarasho». | Vurgusuz «о», «a» gibi okunur: хорошо «haraşo». | An unstressed «о» sounds like «a»: хорошо is «kharasho». | хорошо;Спасибо.
+@g 2 | «-man, -san» yoʻq | Ek-fiil yok | No «am, is, are»
+Я студент | Я студент | Я студент | Hozirgi zamonda bogʻlama aytilmaydi: aynan «men talaba». | Şimdiki zamanda ek yoktur: kelimesi kelimesine «ben öğrenci». | In the present there is no «am»: literally «I student». | Я студент.;Вы врач?
+Inkor: не | Olumsuzluk: не | Negation: не | «Emas» — не, soʻzdan oldin turadi: я не врач. | «Değil» не ile söylenir ve kelimeden önce gelir: я не врач. | «Not» is не, placed before the word: я не врач. | Нет, я не врач.;Это не моя сумка.
+@g 3 | Mening: мой va моя | Benim: мой ve моя | My: мой and моя
+Jins boʻyicha moslashish | Cinsiyete göre uyum | Agreement by gender | Erkak jins — мой брат, ayol jins — моя мама, koʻplik — мои дети. | Eril мой брат, dişil моя мама, çoğul мои дети. | Masculine мой брат, feminine моя мама, plural мои дети. | Это мой брат.;Это моя мама.
+У меня есть | У меня есть | У меня есть | «Menda ... bor». Yoʻq boʻlsa: у меня нет + qaratqich kelishigi: нет брата. | «Benim ... var». Yoksa: у меня нет + tamlayan hâli: нет брата. | «I have». If not: у меня нет + genitive: нет брата. | У меня есть сестра.;У меня нет брата.
+@g 4 | Yosh va sonlar | Yaş ve sayılar | Age and numbers
+Год, года, лет | Год, года, лет | Год, года, лет | 1 год, 2–4 года, 5 va undan koʻp — лет. 21 yana год: двадцать один год. | 1 год, 2–4 года, 5 ve üstü лет. 21 yine год: двадцать один год. | 1 год, 2–4 года, 5 and more лет. 21 is год again. | Мне тридцать лет.;Мне двадцать один год.
+Мне ... лет | Мне ... лет | Мне ... лет | Aynan «menga ... yil»: joʻnalish shakli ishlatiladi. | Kelimesi kelimesine «bana ... yıl». | Literally «to me ... years». | Сколько вам лет?;Мне тридцать лет.
+@g 5 | Xohlash va yoqtirish | İstemek ve sevmek | Wanting and liking
+Хочу va люблю | Хочу ve люблю | Хочу and люблю | Я хочу чай — hozir xohlayman. Я люблю кофе — umuman yoqtiraman. | Я хочу чай şimdi istiyorum. Я люблю кофе genel olarak severim. | Я хочу чай: I want now. Я люблю кофе: I like in general. | Я хочу чай.;Я люблю кофе.
+Tushum kelishigi | Belirtme durumu | Accusative | Ayol jinsida -а → -у: рыба → рыбу, вода → воду. | Dişilde -а → -у: рыба → рыбу, вода → воду. | Feminine -а becomes -у: рыба → рыбу, вода → воду. | Я не люблю рыбу.;Дайте, пожалуйста, воду.
+@g 6 | Uchta jins | Üç cinsiyet | Three genders
+Jinsni bilish | Cinsiyeti anlamak | Telling the gender | Undosh bilan tugasa erkak (дом), -а/-я ayol (книга), -о/-е oʻrta jins (окно). | Ünsüzle biterse eril (дом), -а/-я dişil (книга), -о/-е nötr (окно). | Consonant ending: masculine (дом), -а/-я feminine (книга), -о/-е neuter (окно). | новый дом;новая машина;новое окно
+Sifat moslashadi | Sıfat uyum sağlar | Adjectives agree | новый — новая — новое — новые. | новый, новая, новое, новые. | новый, новая, новое, новые. | новая машина;новые ключи
+@g 7 | Vaqt | Zaman | Time
+Час, часа, часов | Час, часа, часов | Час, часа, часов | 1 час, 2–4 часа, 5 va undan koʻp — часов. | 1 час, 2–4 часа, 5 ve üstü часов. | 1 час, 2–4 часа, 5 and more часов. | Три часа.;В восемь часов.
+Hafta kunida: в | Günlerde: в | On a day: в | «Juma kuni» — в пятницу: -а → -у oʻzgaradi. | «Cuma günü» в пятницу: -а → -у olur. | «On Friday» is в пятницу: -а becomes -у. | в пятницу
+@g 8 | В va на | В ve на | В and на
+Ichida va ustida | İçinde ve üstünde | In and on | в — ichida, на — ustida. Keyingi soʻz koʻpincha -е bilan tugaydi: на столе, в сумке. | в içinde, на üstünde. Sonraki kelime çoğunlukla -е ile biter: на столе, в сумке. | в means in, на means on. The next word usually ends in -е: на столе, в сумке. | Книга на столе.;Ключи в сумке.
+@g 9 | Doʻkonda | Mağazada | In the shop
+Muloyim soʻrash | Kibarca sormak | Asking politely | Можно + feʼl: Можно примерить? — kiyib koʻrsam boʻladimi? | Можно + fiil: Можно примерить? deneyebilir miyim? | Можно + verb: Можно примерить? May I try it on? | Можно примерить?;Можно дешевле?
+@g 10 | Harakat feʼllari | Hareket fiilleri | Verbs of motion
+Идти va ехать | Идти ve ехать | Идти and ехать | Я иду — piyoda ketyapman. Я еду — transportda ketyapman. | Я иду yürüyerek gidiyorum. Я еду araçla gidiyorum. | Я иду: I am going on foot. Я еду: I am going by transport. | Я иду в школу.;Я еду на автобусе.
+Где va куда | Где ve куда | Где and куда | Где? — qayerda: в школе. Куда? — qayerga: в школу. | Где? nerede: в школе. Куда? nereye: в школу. | Где? where at: в школе. Куда? where to: в школу. | Я живу в Ташкенте.;Куда вы едете?

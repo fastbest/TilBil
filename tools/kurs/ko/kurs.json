@@ -1,0 +1,3389 @@
+{
+ "til": "ko",
+ "onatillar": [
+  "uz",
+  "ru",
+  "tr"
+ ],
+ "items": [
+  {
+   "id": "ko_001",
+   "ar": "ㅏ",
+   "oq": "a",
+   "uz": "a"
+  },
+  {
+   "id": "ko_002",
+   "ar": "ㅓ",
+   "oq": "eo",
+   "uz": "ochiq «o»",
+   "izoh": "Ogʻiz «o»dan kengroq ochiladi, lablar yumaloqlanmaydi."
+  },
+  {
+   "id": "ko_003",
+   "ar": "ㅗ",
+   "oq": "o",
+   "uz": "yumaloq «o»"
+  },
+  {
+   "id": "ko_004",
+   "ar": "ㅜ",
+   "oq": "u",
+   "uz": "u"
+  },
+  {
+   "id": "ko_005",
+   "ar": "ㅡ",
+   "oq": "eu",
+   "uz": "qisqa «i» (lablar yoyiq)",
+   "izoh": "Turkcha «ı», ruscha «ы» kabi."
+  },
+  {
+   "id": "ko_006",
+   "ar": "ㅣ",
+   "oq": "i",
+   "uz": "i"
+  },
+  {
+   "id": "ko_007",
+   "ar": "ㄱ",
+   "oq": "g, k",
+   "uz": "g / k"
+  },
+  {
+   "id": "ko_008",
+   "ar": "ㄴ",
+   "oq": "n",
+   "uz": "n"
+  },
+  {
+   "id": "ko_009",
+   "ar": "ㄷ",
+   "oq": "d, t",
+   "uz": "d / t"
+  },
+  {
+   "id": "ko_010",
+   "ar": "ㄹ",
+   "oq": "r, l",
+   "uz": "r / l",
+   "izoh": "Unlilar orasida «r», boʻgʻin oxirida «l»."
+  },
+  {
+   "id": "ko_011",
+   "ar": "ㅁ",
+   "oq": "m",
+   "uz": "m"
+  },
+  {
+   "id": "ko_012",
+   "ar": "ㅂ",
+   "oq": "b, p",
+   "uz": "b / p"
+  },
+  {
+   "id": "ko_013",
+   "ar": "가",
+   "oq": "ga",
+   "uz": "ga",
+   "izoh": "Boʻgʻin: undosh + unli bitta katakka yoziladi."
+  },
+  {
+   "id": "ko_014",
+   "ar": "나",
+   "oq": "na",
+   "uz": "na"
+  },
+  {
+   "id": "ko_015",
+   "ar": "도",
+   "oq": "do",
+   "uz": "do"
+  },
+  {
+   "id": "ko_016",
+   "ar": "무",
+   "oq": "mu",
+   "uz": "mu"
+  },
+  {
+   "id": "ko_017",
+   "ar": "나무",
+   "oq": "namu",
+   "uz": "daraxt"
+  },
+  {
+   "id": "ko_018",
+   "ar": "나라",
+   "oq": "nara",
+   "uz": "mamlakat"
+  },
+  {
+   "id": "ko_019",
+   "ar": "ㅅ",
+   "oq": "s",
+   "uz": "s («i» oldida «sh»)"
+  },
+  {
+   "id": "ko_020",
+   "ar": "ㅇ",
+   "oq": "ng",
+   "uz": "boshda oʻqilmaydi, oxirda «ng»"
+  },
+  {
+   "id": "ko_021",
+   "ar": "ㅈ",
+   "oq": "j",
+   "uz": "j"
+  },
+  {
+   "id": "ko_022",
+   "ar": "ㅎ",
+   "oq": "h",
+   "uz": "h"
+  },
+  {
+   "id": "ko_023",
+   "ar": "아이",
+   "oq": "ai",
+   "uz": "bola"
+  },
+  {
+   "id": "ko_024",
+   "ar": "우리",
+   "oq": "uri",
+   "uz": "biz, bizning"
+  },
+  {
+   "id": "ko_025",
+   "ar": "ㅋ",
+   "oq": "k",
+   "uz": "kuchli «k»"
+  },
+  {
+   "id": "ko_026",
+   "ar": "ㅌ",
+   "oq": "t",
+   "uz": "kuchli «t»"
+  },
+  {
+   "id": "ko_027",
+   "ar": "ㅍ",
+   "oq": "p",
+   "uz": "kuchli «p»"
+  },
+  {
+   "id": "ko_028",
+   "ar": "ㅊ",
+   "oq": "ch",
+   "uz": "kuchli «ch»"
+  },
+  {
+   "id": "ko_029",
+   "ar": "코",
+   "oq": "ko",
+   "uz": "burun"
+  },
+  {
+   "id": "ko_030",
+   "ar": "차",
+   "oq": "cha",
+   "uz": "choy; mashina"
+  },
+  {
+   "id": "ko_031",
+   "ar": "ㅑ",
+   "oq": "ya",
+   "uz": "ya"
+  },
+  {
+   "id": "ko_032",
+   "ar": "ㅕ",
+   "oq": "yeo",
+   "uz": "ochiq «yo»"
+  },
+  {
+   "id": "ko_033",
+   "ar": "ㅛ",
+   "oq": "yo",
+   "uz": "yo"
+  },
+  {
+   "id": "ko_034",
+   "ar": "ㅠ",
+   "oq": "yu",
+   "uz": "yu"
+  },
+  {
+   "id": "ko_035",
+   "ar": "ㅐ",
+   "oq": "ae",
+   "uz": "e"
+  },
+  {
+   "id": "ko_036",
+   "ar": "ㅔ",
+   "oq": "e",
+   "uz": "e (ㅐ bilan bir xil eshitiladi)"
+  },
+  {
+   "id": "ko_037",
+   "ar": "우유",
+   "oq": "uyu",
+   "uz": "sut"
+  },
+  {
+   "id": "ko_038",
+   "ar": "요리",
+   "oq": "yori",
+   "uz": "taom, pazandalik"
+  },
+  {
+   "id": "ko_039",
+   "ar": "여자",
+   "oq": "yeoja",
+   "uz": "ayol"
+  },
+  {
+   "id": "ko_040",
+   "ar": "남자",
+   "oq": "namja",
+   "uz": "erkak"
+  },
+  {
+   "id": "ko_041",
+   "ar": "배",
+   "oq": "bae",
+   "uz": "nok; qorin; kema"
+  },
+  {
+   "id": "ko_042",
+   "ar": "개",
+   "oq": "gae",
+   "uz": "it"
+  },
+  {
+   "id": "ko_043",
+   "ar": "산",
+   "oq": "san",
+   "uz": "togʻ",
+   "izoh": "Boʻgʻin ostidagi undosh «batchim» deyiladi."
+  },
+  {
+   "id": "ko_044",
+   "ar": "물",
+   "oq": "mul",
+   "uz": "suv"
+  },
+  {
+   "id": "ko_045",
+   "ar": "밥",
+   "oq": "bap",
+   "uz": "guruch, ovqat"
+  },
+  {
+   "id": "ko_046",
+   "ar": "방",
+   "oq": "bang",
+   "uz": "xona"
+  },
+  {
+   "id": "ko_047",
+   "ar": "집",
+   "oq": "jip",
+   "uz": "uy"
+  },
+  {
+   "id": "ko_048",
+   "ar": "한국",
+   "oq": "hanguk",
+   "uz": "Koreya"
+  },
+  {
+   "id": "ko_049",
+   "ar": "ㄲ",
+   "oq": "kk",
+   "uz": "qattiq «k»"
+  },
+  {
+   "id": "ko_050",
+   "ar": "ㄸ",
+   "oq": "tt",
+   "uz": "qattiq «t»"
+  },
+  {
+   "id": "ko_051",
+   "ar": "ㅃ",
+   "oq": "pp",
+   "uz": "qattiq «p»"
+  },
+  {
+   "id": "ko_052",
+   "ar": "ㅆ",
+   "oq": "ss",
+   "uz": "qattiq «s»"
+  },
+  {
+   "id": "ko_053",
+   "ar": "빵",
+   "oq": "ppang",
+   "uz": "non (yopilgan)"
+  },
+  {
+   "id": "ko_054",
+   "ar": "꽃",
+   "oq": "kkot",
+   "uz": "gul"
+  },
+  {
+   "id": "ko_055",
+   "ar": "안녕하세요?",
+   "oq": "annyeonghaseyo",
+   "uz": "Assalomu alaykum!",
+   "izoh": "Kun davomida istalgan paytda aytiladi."
+  },
+  {
+   "id": "ko_056",
+   "ar": "안녕!",
+   "oq": "annyeong",
+   "uz": "Salom! Xayr! (norasmiy)"
+  },
+  {
+   "id": "ko_057",
+   "ar": "네",
+   "oq": "ne",
+   "uz": "ha"
+  },
+  {
+   "id": "ko_058",
+   "ar": "아니요",
+   "oq": "aniyo",
+   "uz": "yoʻq"
+  },
+  {
+   "id": "ko_059",
+   "ar": "좋아요.",
+   "oq": "joayo",
+   "uz": "Yaxshi. Yoqadi."
+  },
+  {
+   "id": "ko_060",
+   "ar": "괜찮아요.",
+   "oq": "gwaenchanayo",
+   "uz": "Hechqisi yoʻq. Yaxshiman."
+  },
+  {
+   "id": "ko_061",
+   "ar": "감사합니다.",
+   "oq": "gamsahamnida",
+   "uz": "Rahmat. (rasmiy)",
+   "izoh": "ㅂ + ㄴ «mn» boʻlib oʻqiladi: hamnida."
+  },
+  {
+   "id": "ko_062",
+   "ar": "고마워요.",
+   "oq": "gomawoyo",
+   "uz": "Rahmat."
+  },
+  {
+   "id": "ko_063",
+   "ar": "아니에요.",
+   "oq": "anieyo",
+   "uz": "Arzimaydi."
+  },
+  {
+   "id": "ko_064",
+   "ar": "죄송합니다.",
+   "oq": "joesonghamnida",
+   "uz": "Uzr soʻrayman."
+  },
+  {
+   "id": "ko_065",
+   "ar": "미안해요.",
+   "oq": "mianhaeyo",
+   "uz": "Kechiring."
+  },
+  {
+   "id": "ko_066",
+   "ar": "저기요!",
+   "oq": "jeogiyo",
+   "uz": "Kechirasiz! (chaqirish)"
+  },
+  {
+   "id": "ko_067",
+   "ar": "안녕히 가세요.",
+   "oq": "annyeonghi gaseyo",
+   "uz": "Yaxshi boring!",
+   "izoh": "Ketayotgan odamga aytiladi."
+  },
+  {
+   "id": "ko_068",
+   "ar": "안녕히 계세요.",
+   "oq": "annyeonghi gyeseyo",
+   "uz": "Xayr, yaxshi qoling!",
+   "izoh": "Qolayotgan odamga aytiladi."
+  },
+  {
+   "id": "ko_069",
+   "ar": "또 만나요.",
+   "oq": "tto mannayo",
+   "uz": "Yana koʻrishamiz."
+  },
+  {
+   "id": "ko_070",
+   "ar": "내일 봐요.",
+   "oq": "naeil bwayo",
+   "uz": "Ertaga koʻrishamiz."
+  },
+  {
+   "id": "ko_071",
+   "ar": "안녕히 주무세요.",
+   "oq": "annyeonghi jumuseyo",
+   "uz": "Xayrli tun."
+  },
+  {
+   "id": "ko_072",
+   "ar": "어서 오세요!",
+   "oq": "eoseo oseyo",
+   "uz": "Xush kelibsiz!"
+  },
+  {
+   "id": "ko_073",
+   "ar": "저",
+   "oq": "jeo",
+   "uz": "men (kamtarona)"
+  },
+  {
+   "id": "ko_074",
+   "ar": "이름",
+   "oq": "ireum",
+   "uz": "ism"
+  },
+  {
+   "id": "ko_075",
+   "ar": "저는 알리예요.",
+   "oq": "jeoneun alliyeyo",
+   "uz": "Men Aliman.",
+   "izoh": "Unlidan keyin 예요, undoshdan keyin 이에요."
+  },
+  {
+   "id": "ko_076",
+   "ar": "이름이 뭐예요?",
+   "oq": "ireumi mwoyeyo",
+   "uz": "Ismingiz nima?"
+  },
+  {
+   "id": "ko_077",
+   "ar": "제 이름은 안나예요.",
+   "oq": "je ireumeun annayeyo",
+   "uz": "Mening ismim Anna."
+  },
+  {
+   "id": "ko_078",
+   "ar": "만나서 반가워요.",
+   "oq": "mannaseo bangawoyo",
+   "uz": "Tanishganimdan xursandman."
+  },
+  {
+   "id": "ko_079",
+   "ar": "사람",
+   "oq": "saram",
+   "uz": "odam"
+  },
+  {
+   "id": "ko_080",
+   "ar": "우즈베키스탄",
+   "oq": "ujeubekiseutan",
+   "uz": "Oʻzbekiston"
+  },
+  {
+   "id": "ko_081",
+   "ar": "한국 사람",
+   "oq": "hanguk saram",
+   "uz": "koreys"
+  },
+  {
+   "id": "ko_082",
+   "ar": "어느 나라 사람이에요?",
+   "oq": "eoneu nara saramieyo",
+   "uz": "Qaysi mamlakatdansiz?"
+  },
+  {
+   "id": "ko_083",
+   "ar": "우즈베키스탄 사람이에요.",
+   "oq": "ujeubekiseutan saramieyo",
+   "uz": "Men oʻzbekistonlikman."
+  },
+  {
+   "id": "ko_084",
+   "ar": "어디에서 왔어요?",
+   "oq": "eodieseo wasseoyo",
+   "uz": "Qayerdan keldingiz?"
+  },
+  {
+   "id": "ko_085",
+   "ar": "학생",
+   "oq": "haksaeng",
+   "uz": "oʻquvchi, talaba"
+  },
+  {
+   "id": "ko_086",
+   "ar": "선생님",
+   "oq": "seonsaengnim",
+   "uz": "oʻqituvchi, ustoz"
+  },
+  {
+   "id": "ko_087",
+   "ar": "의사",
+   "oq": "uisa",
+   "uz": "shifokor"
+  },
+  {
+   "id": "ko_088",
+   "ar": "회사원",
+   "oq": "hoesawon",
+   "uz": "kompaniya xodimi"
+  },
+  {
+   "id": "ko_089",
+   "ar": "저는 학생이에요.",
+   "oq": "jeoneun haksaengieyo",
+   "uz": "Men talabaman."
+  },
+  {
+   "id": "ko_090",
+   "ar": "학생이에요?",
+   "oq": "haksaengieyo",
+   "uz": "Talabamisiz?"
+  },
+  {
+   "id": "ko_091",
+   "ar": "아니요, 학생이 아니에요.",
+   "oq": "aniyo, haksaengi anieyo",
+   "uz": "Yoʻq, talaba emasman."
+  },
+  {
+   "id": "ko_092",
+   "ar": "가족",
+   "oq": "gajok",
+   "uz": "oila"
+  },
+  {
+   "id": "ko_093",
+   "ar": "어머니",
+   "oq": "eomeoni",
+   "uz": "ona"
+  },
+  {
+   "id": "ko_094",
+   "ar": "아버지",
+   "oq": "abeoji",
+   "uz": "ota"
+  },
+  {
+   "id": "ko_095",
+   "ar": "엄마",
+   "oq": "eomma",
+   "uz": "oyi"
+  },
+  {
+   "id": "ko_096",
+   "ar": "아빠",
+   "oq": "appa",
+   "uz": "dada"
+  },
+  {
+   "id": "ko_097",
+   "ar": "부모님",
+   "oq": "bumonim",
+   "uz": "ota-ona"
+  },
+  {
+   "id": "ko_098",
+   "ar": "형",
+   "oq": "hyeong",
+   "uz": "aka (erkak aytadi)"
+  },
+  {
+   "id": "ko_099",
+   "ar": "오빠",
+   "oq": "oppa",
+   "uz": "aka (ayol aytadi)"
+  },
+  {
+   "id": "ko_100",
+   "ar": "누나",
+   "oq": "nuna",
+   "uz": "opa (erkak aytadi)"
+  },
+  {
+   "id": "ko_101",
+   "ar": "언니",
+   "oq": "eonni",
+   "uz": "opa (ayol aytadi)"
+  },
+  {
+   "id": "ko_102",
+   "ar": "동생",
+   "oq": "dongsaeng",
+   "uz": "uka, singil"
+  },
+  {
+   "id": "ko_103",
+   "ar": "할머니",
+   "oq": "halmeoni",
+   "uz": "buvi"
+  },
+  {
+   "id": "ko_104",
+   "ar": "할아버지",
+   "oq": "harabeoji",
+   "uz": "bobo"
+  },
+  {
+   "id": "ko_105",
+   "ar": "남편",
+   "oq": "nampyeon",
+   "uz": "er"
+  },
+  {
+   "id": "ko_106",
+   "ar": "아내",
+   "oq": "anae",
+   "uz": "xotin"
+  },
+  {
+   "id": "ko_107",
+   "ar": "아들",
+   "oq": "adeul",
+   "uz": "oʻgʻil"
+  },
+  {
+   "id": "ko_108",
+   "ar": "딸",
+   "oq": "ttal",
+   "uz": "qiz (farzand)"
+  },
+  {
+   "id": "ko_109",
+   "ar": "친구",
+   "oq": "chingu",
+   "uz": "doʻst"
+  },
+  {
+   "id": "ko_110",
+   "ar": "결혼했어요.",
+   "oq": "gyeolhonhaesseoyo",
+   "uz": "Oilaliman."
+  },
+  {
+   "id": "ko_111",
+   "ar": "있어요",
+   "oq": "isseoyo",
+   "uz": "bor"
+  },
+  {
+   "id": "ko_112",
+   "ar": "없어요",
+   "oq": "eopseoyo",
+   "uz": "yoʻq (mavjud emas)"
+  },
+  {
+   "id": "ko_113",
+   "ar": "동생이 있어요.",
+   "oq": "dongsaengi isseoyo",
+   "uz": "Ukam bor."
+  },
+  {
+   "id": "ko_114",
+   "ar": "형이 없어요.",
+   "oq": "hyeongi eopseoyo",
+   "uz": "Akam yoʻq."
+  },
+  {
+   "id": "ko_115",
+   "ar": "아이가 있어요?",
+   "oq": "aiga isseoyo",
+   "uz": "Bolangiz bormi?"
+  },
+  {
+   "id": "ko_116",
+   "ar": "누구예요?",
+   "oq": "nuguyeyo",
+   "uz": "Kim bu?"
+  },
+  {
+   "id": "ko_117",
+   "ar": "일",
+   "oq": "il",
+   "uz": "bir (1)",
+   "izoh": "Xitoycha sonlar: pul, sana, telefon, daqiqa uchun."
+  },
+  {
+   "id": "ko_118",
+   "ar": "이",
+   "oq": "i",
+   "uz": "ikki (2)"
+  },
+  {
+   "id": "ko_119",
+   "ar": "삼",
+   "oq": "sam",
+   "uz": "uch (3)"
+  },
+  {
+   "id": "ko_120",
+   "ar": "사",
+   "oq": "sa",
+   "uz": "toʻrt (4)"
+  },
+  {
+   "id": "ko_121",
+   "ar": "오",
+   "oq": "o",
+   "uz": "besh (5)"
+  },
+  {
+   "id": "ko_122",
+   "ar": "육",
+   "oq": "yuk",
+   "uz": "olti (6)"
+  },
+  {
+   "id": "ko_123",
+   "ar": "칠",
+   "oq": "chil",
+   "uz": "yetti (7)"
+  },
+  {
+   "id": "ko_124",
+   "ar": "팔",
+   "oq": "pal",
+   "uz": "sakkiz (8)"
+  },
+  {
+   "id": "ko_125",
+   "ar": "구",
+   "oq": "gu",
+   "uz": "toʻqqiz (9)"
+  },
+  {
+   "id": "ko_126",
+   "ar": "십",
+   "oq": "sip",
+   "uz": "oʻn (10)"
+  },
+  {
+   "id": "ko_127",
+   "ar": "백",
+   "oq": "baek",
+   "uz": "yuz (100)"
+  },
+  {
+   "id": "ko_128",
+   "ar": "천",
+   "oq": "cheon",
+   "uz": "ming (1000)"
+  },
+  {
+   "id": "ko_129",
+   "ar": "만",
+   "oq": "man",
+   "uz": "oʻn ming (10 000)"
+  },
+  {
+   "id": "ko_130",
+   "ar": "하나",
+   "oq": "hana",
+   "uz": "bitta",
+   "izoh": "Koreyscha sonlar: narsa sanash, yosh va soat uchun."
+  },
+  {
+   "id": "ko_131",
+   "ar": "둘",
+   "oq": "dul",
+   "uz": "ikkita"
+  },
+  {
+   "id": "ko_132",
+   "ar": "셋",
+   "oq": "set",
+   "uz": "uchta"
+  },
+  {
+   "id": "ko_133",
+   "ar": "넷",
+   "oq": "net",
+   "uz": "toʻrtta"
+  },
+  {
+   "id": "ko_134",
+   "ar": "다섯",
+   "oq": "daseot",
+   "uz": "beshta"
+  },
+  {
+   "id": "ko_135",
+   "ar": "여섯",
+   "oq": "yeoseot",
+   "uz": "oltita"
+  },
+  {
+   "id": "ko_136",
+   "ar": "일곱",
+   "oq": "ilgop",
+   "uz": "yettita"
+  },
+  {
+   "id": "ko_137",
+   "ar": "여덟",
+   "oq": "yeodeol",
+   "uz": "sakkizta"
+  },
+  {
+   "id": "ko_138",
+   "ar": "아홉",
+   "oq": "ahop",
+   "uz": "toʻqqizta"
+  },
+  {
+   "id": "ko_139",
+   "ar": "열",
+   "oq": "yeol",
+   "uz": "oʻnta"
+  },
+  {
+   "id": "ko_140",
+   "ar": "스물",
+   "oq": "seumul",
+   "uz": "yigirmata"
+  },
+  {
+   "id": "ko_141",
+   "ar": "몇",
+   "oq": "myeot",
+   "uz": "nechta"
+  },
+  {
+   "id": "ko_142",
+   "ar": "몇 살이에요?",
+   "oq": "myeot sarieyo",
+   "uz": "Necha yoshsiz?"
+  },
+  {
+   "id": "ko_143",
+   "ar": "스무 살이에요.",
+   "oq": "seumu sarieyo",
+   "uz": "Yigirma yoshdaman."
+  },
+  {
+   "id": "ko_144",
+   "ar": "전화번호",
+   "oq": "jeonhwabeonho",
+   "uz": "telefon raqami"
+  },
+  {
+   "id": "ko_145",
+   "ar": "전화번호가 뭐예요?",
+   "oq": "jeonhwabeonhoga mwoyeyo",
+   "uz": "Telefon raqamingiz necha?"
+  },
+  {
+   "id": "ko_146",
+   "ar": "커피 두 잔",
+   "oq": "keopi du jan",
+   "uz": "ikki piyola qahva"
+  },
+  {
+   "id": "ko_147",
+   "ar": "커피",
+   "oq": "keopi",
+   "uz": "qahva"
+  },
+  {
+   "id": "ko_148",
+   "ar": "빵집",
+   "oq": "ppangjip",
+   "uz": "novvoyxona"
+  },
+  {
+   "id": "ko_149",
+   "ar": "고기",
+   "oq": "gogi",
+   "uz": "goʻsht"
+  },
+  {
+   "id": "ko_150",
+   "ar": "생선",
+   "oq": "saengseon",
+   "uz": "baliq (taom)"
+  },
+  {
+   "id": "ko_151",
+   "ar": "계란",
+   "oq": "gyeran",
+   "uz": "tuxum"
+  },
+  {
+   "id": "ko_152",
+   "ar": "과일",
+   "oq": "gwail",
+   "uz": "meva"
+  },
+  {
+   "id": "ko_153",
+   "ar": "사과",
+   "oq": "sagwa",
+   "uz": "olma"
+  },
+  {
+   "id": "ko_154",
+   "ar": "김치",
+   "oq": "gimchi",
+   "uz": "kimchi"
+  },
+  {
+   "id": "ko_155",
+   "ar": "비빔밥",
+   "oq": "bibimbap",
+   "uz": "bibimbap (sabzavotli guruch)"
+  },
+  {
+   "id": "ko_156",
+   "ar": "라면",
+   "oq": "ramyeon",
+   "uz": "ramyon (ugra osh)"
+  },
+  {
+   "id": "ko_157",
+   "ar": "국",
+   "oq": "guk",
+   "uz": "suyuq osh, shoʻrva"
+  },
+  {
+   "id": "ko_158",
+   "ar": "소금",
+   "oq": "sogeum",
+   "uz": "tuz"
+  },
+  {
+   "id": "ko_159",
+   "ar": "설탕",
+   "oq": "seoltang",
+   "uz": "shakar"
+  },
+  {
+   "id": "ko_160",
+   "ar": "주세요",
+   "oq": "juseyo",
+   "uz": "bering"
+  },
+  {
+   "id": "ko_161",
+   "ar": "물 주세요.",
+   "oq": "mul juseyo",
+   "uz": "Suv bering."
+  },
+  {
+   "id": "ko_162",
+   "ar": "커피 한 잔 주세요.",
+   "oq": "keopi han jan juseyo",
+   "uz": "Bitta qahva bering."
+  },
+  {
+   "id": "ko_163",
+   "ar": "메뉴 좀 주세요.",
+   "oq": "menyu jom juseyo",
+   "uz": "Menyuni bering, iltimos."
+  },
+  {
+   "id": "ko_164",
+   "ar": "뭐 드릴까요?",
+   "oq": "mwo deurilkkayo",
+   "uz": "Nima beray?"
+  },
+  {
+   "id": "ko_165",
+   "ar": "여기 있어요.",
+   "oq": "yeogi isseoyo",
+   "uz": "Mana, marhamat."
+  },
+  {
+   "id": "ko_166",
+   "ar": "먹어요",
+   "oq": "meogeoyo",
+   "uz": "yeydi, yeyman",
+   "izoh": "Koreys feʼli shaxsga qarab oʻzgarmaydi."
+  },
+  {
+   "id": "ko_167",
+   "ar": "마셔요",
+   "oq": "masyeoyo",
+   "uz": "ichadi, ichaman"
+  },
+  {
+   "id": "ko_168",
+   "ar": "밥을 먹어요.",
+   "oq": "babeul meogeoyo",
+   "uz": "Ovqat yeyapman."
+  },
+  {
+   "id": "ko_169",
+   "ar": "차를 마셔요.",
+   "oq": "chareul masyeoyo",
+   "uz": "Choy ichyapman."
+  },
+  {
+   "id": "ko_170",
+   "ar": "맛있어요.",
+   "oq": "masisseoyo",
+   "uz": "Mazali."
+  },
+  {
+   "id": "ko_171",
+   "ar": "배고파요.",
+   "oq": "baegopayo",
+   "uz": "Qornim och."
+  },
+  {
+   "id": "ko_172",
+   "ar": "매워요.",
+   "oq": "maewoyo",
+   "uz": "Achchiq."
+  },
+  {
+   "id": "ko_173",
+   "ar": "돼지고기 없이",
+   "oq": "dwaejigogi eopsi",
+   "uz": "choʻchqa goʻshtisiz"
+  },
+  {
+   "id": "ko_174",
+   "ar": "고기를 안 먹어요.",
+   "oq": "gogireul an meogeoyo",
+   "uz": "Goʻsht yemayman."
+  },
+  {
+   "id": "ko_175",
+   "ar": "잘 먹겠습니다.",
+   "oq": "jal meokgesseumnida",
+   "uz": "Yoqimli ishtaha! (ovqatdan oldin)",
+   "izoh": "Ovqat berganga rahmat maʼnosida aytiladi."
+  },
+  {
+   "id": "ko_176",
+   "ar": "잘 먹었습니다.",
+   "oq": "jal meogeosseumnida",
+   "uz": "Rahmat, toʻydim. (ovqatdan keyin)"
+  },
+  {
+   "id": "ko_177",
+   "ar": "계산해 주세요.",
+   "oq": "gyesanhae juseyo",
+   "uz": "Hisoblab bering."
+  },
+  {
+   "id": "ko_178",
+   "ar": "빨간색",
+   "oq": "ppalgansaek",
+   "uz": "qizil rang"
+  },
+  {
+   "id": "ko_179",
+   "ar": "파란색",
+   "oq": "paransaek",
+   "uz": "koʻk rang"
+  },
+  {
+   "id": "ko_180",
+   "ar": "초록색",
+   "oq": "choroksaek",
+   "uz": "yashil rang"
+  },
+  {
+   "id": "ko_181",
+   "ar": "노란색",
+   "oq": "noransaek",
+   "uz": "sariq rang"
+  },
+  {
+   "id": "ko_182",
+   "ar": "하얀색",
+   "oq": "hayansaek",
+   "uz": "oq rang"
+  },
+  {
+   "id": "ko_183",
+   "ar": "검은색",
+   "oq": "geomeunsaek",
+   "uz": "qora rang"
+  },
+  {
+   "id": "ko_184",
+   "ar": "책",
+   "oq": "chaek",
+   "uz": "kitob"
+  },
+  {
+   "id": "ko_185",
+   "ar": "가방",
+   "oq": "gabang",
+   "uz": "sumka"
+  },
+  {
+   "id": "ko_186",
+   "ar": "전화",
+   "oq": "jeonhwa",
+   "uz": "telefon"
+  },
+  {
+   "id": "ko_187",
+   "ar": "열쇠",
+   "oq": "yeolsoe",
+   "uz": "kalit"
+  },
+  {
+   "id": "ko_188",
+   "ar": "신발",
+   "oq": "sinbal",
+   "uz": "poyabzal"
+  },
+  {
+   "id": "ko_189",
+   "ar": "시계",
+   "oq": "sigye",
+   "uz": "soat (buyum)"
+  },
+  {
+   "id": "ko_190",
+   "ar": "이것",
+   "oq": "igeot",
+   "uz": "bu narsa"
+  },
+  {
+   "id": "ko_191",
+   "ar": "그것",
+   "oq": "geugeot",
+   "uz": "u narsa (sizda)"
+  },
+  {
+   "id": "ko_192",
+   "ar": "이게 뭐예요?",
+   "oq": "ige mwoyeyo",
+   "uz": "Bu nima?"
+  },
+  {
+   "id": "ko_193",
+   "ar": "이건 책이에요.",
+   "oq": "igeon chaegieyo",
+   "uz": "Bu kitob."
+  },
+  {
+   "id": "ko_194",
+   "ar": "제 가방이에요.",
+   "oq": "je gabangieyo",
+   "uz": "Bu mening sumkam."
+  },
+  {
+   "id": "ko_195",
+   "ar": "누구 거예요?",
+   "oq": "nugu geoyeyo",
+   "uz": "Bu kimniki?"
+  },
+  {
+   "id": "ko_196",
+   "ar": "커요",
+   "oq": "keoyo",
+   "uz": "katta"
+  },
+  {
+   "id": "ko_197",
+   "ar": "작아요",
+   "oq": "jagayo",
+   "uz": "kichik"
+  },
+  {
+   "id": "ko_198",
+   "ar": "예뻐요",
+   "oq": "yeppeoyo",
+   "uz": "chiroyli"
+  },
+  {
+   "id": "ko_199",
+   "ar": "새 신발",
+   "oq": "sae sinbal",
+   "uz": "yangi poyabzal"
+  },
+  {
+   "id": "ko_200",
+   "ar": "많아요",
+   "oq": "manayo",
+   "uz": "koʻp"
+  },
+  {
+   "id": "ko_201",
+   "ar": "무슨 색이에요?",
+   "oq": "museun saegieyo",
+   "uz": "Qanaqa rangda?"
+  },
+  {
+   "id": "ko_202",
+   "ar": "오늘",
+   "oq": "oneul",
+   "uz": "bugun"
+  },
+  {
+   "id": "ko_203",
+   "ar": "내일",
+   "oq": "naeil",
+   "uz": "ertaga"
+  },
+  {
+   "id": "ko_204",
+   "ar": "어제",
+   "oq": "eoje",
+   "uz": "kecha"
+  },
+  {
+   "id": "ko_205",
+   "ar": "지금",
+   "oq": "jigeum",
+   "uz": "hozir"
+  },
+  {
+   "id": "ko_206",
+   "ar": "아침",
+   "oq": "achim",
+   "uz": "ertalab; nonushta"
+  },
+  {
+   "id": "ko_207",
+   "ar": "점심",
+   "oq": "jeomsim",
+   "uz": "tushlik"
+  },
+  {
+   "id": "ko_208",
+   "ar": "저녁",
+   "oq": "jeonyeok",
+   "uz": "kechqurun; kechki ovqat"
+  },
+  {
+   "id": "ko_209",
+   "ar": "월요일",
+   "oq": "woryoil",
+   "uz": "dushanba"
+  },
+  {
+   "id": "ko_210",
+   "ar": "화요일",
+   "oq": "hwayoil",
+   "uz": "seshanba"
+  },
+  {
+   "id": "ko_211",
+   "ar": "수요일",
+   "oq": "suyoil",
+   "uz": "chorshanba"
+  },
+  {
+   "id": "ko_212",
+   "ar": "목요일",
+   "oq": "mogyoil",
+   "uz": "payshanba"
+  },
+  {
+   "id": "ko_213",
+   "ar": "금요일",
+   "oq": "geumyoil",
+   "uz": "juma"
+  },
+  {
+   "id": "ko_214",
+   "ar": "토요일",
+   "oq": "toyoil",
+   "uz": "shanba"
+  },
+  {
+   "id": "ko_215",
+   "ar": "일요일",
+   "oq": "iryoil",
+   "uz": "yakshanba"
+  },
+  {
+   "id": "ko_216",
+   "ar": "시",
+   "oq": "si",
+   "uz": "soat (vaqt)"
+  },
+  {
+   "id": "ko_217",
+   "ar": "분",
+   "oq": "bun",
+   "uz": "daqiqa"
+  },
+  {
+   "id": "ko_218",
+   "ar": "몇 시예요?",
+   "oq": "myeot siyeyo",
+   "uz": "Soat necha?"
+  },
+  {
+   "id": "ko_219",
+   "ar": "세 시예요.",
+   "oq": "se siyeyo",
+   "uz": "Soat uch.",
+   "izoh": "Soat koreyscha son bilan: 세 시, daqiqa xitoycha bilan: 십 분."
+  },
+  {
+   "id": "ko_220",
+   "ar": "일곱 시 반",
+   "oq": "ilgop si ban",
+   "uz": "soat yetti yarim"
+  },
+  {
+   "id": "ko_221",
+   "ar": "여덟 시에 만나요.",
+   "oq": "yeodeol sie mannayo",
+   "uz": "Soat sakkizda uchrashamiz."
+  },
+  {
+   "id": "ko_222",
+   "ar": "매일",
+   "oq": "maeil",
+   "uz": "har kuni"
+  },
+  {
+   "id": "ko_223",
+   "ar": "언제",
+   "oq": "eonje",
+   "uz": "qachon"
+  },
+  {
+   "id": "ko_224",
+   "ar": "오늘 무슨 요일이에요?",
+   "oq": "oneul museun nyoirieyo",
+   "uz": "Bugun haftaning qaysi kuni?"
+  },
+  {
+   "id": "ko_225",
+   "ar": "오늘은 월요일이에요.",
+   "oq": "oneureun woryoirieyo",
+   "uz": "Bugun dushanba."
+  },
+  {
+   "id": "ko_226",
+   "ar": "매일 일해요.",
+   "oq": "maeil ilhaeyo",
+   "uz": "Har kuni ishlayman."
+  },
+  {
+   "id": "ko_227",
+   "ar": "시간이 없어요.",
+   "oq": "sigani eopseoyo",
+   "uz": "Vaqtim yoʻq."
+  },
+  {
+   "id": "ko_228",
+   "ar": "가게",
+   "oq": "gage",
+   "uz": "doʻkon"
+  },
+  {
+   "id": "ko_229",
+   "ar": "시장",
+   "oq": "sijang",
+   "uz": "bozor"
+  },
+  {
+   "id": "ko_230",
+   "ar": "돈",
+   "oq": "don",
+   "uz": "pul"
+  },
+  {
+   "id": "ko_231",
+   "ar": "원",
+   "oq": "won",
+   "uz": "von (Koreya puli)"
+  },
+  {
+   "id": "ko_232",
+   "ar": "싸요",
+   "oq": "ssayo",
+   "uz": "arzon"
+  },
+  {
+   "id": "ko_233",
+   "ar": "비싸요",
+   "oq": "bissayo",
+   "uz": "qimmat"
+  },
+  {
+   "id": "ko_234",
+   "ar": "얼마예요?",
+   "oq": "eolmayeyo",
+   "uz": "Necha pul?"
+  },
+  {
+   "id": "ko_235",
+   "ar": "만 원이에요.",
+   "oq": "man wonieyo",
+   "uz": "Oʻn ming von."
+  },
+  {
+   "id": "ko_236",
+   "ar": "너무 비싸요.",
+   "oq": "neomu bissayo",
+   "uz": "Juda qimmat."
+  },
+  {
+   "id": "ko_237",
+   "ar": "좀 깎아 주세요.",
+   "oq": "jom kkakka juseyo",
+   "uz": "Biroz tushib bering."
+  },
+  {
+   "id": "ko_238",
+   "ar": "이거 주세요.",
+   "oq": "igeo juseyo",
+   "uz": "Shuni bering."
+  },
+  {
+   "id": "ko_239",
+   "ar": "이거 살게요.",
+   "oq": "igeo salgeyo",
+   "uz": "Shuni olaman."
+  },
+  {
+   "id": "ko_240",
+   "ar": "옷",
+   "oq": "ot",
+   "uz": "kiyim"
+  },
+  {
+   "id": "ko_241",
+   "ar": "바지",
+   "oq": "baji",
+   "uz": "shim"
+  },
+  {
+   "id": "ko_242",
+   "ar": "치마",
+   "oq": "chima",
+   "uz": "yubka"
+  },
+  {
+   "id": "ko_243",
+   "ar": "셔츠",
+   "oq": "syeocheu",
+   "uz": "koʻylak (erkaklar)"
+  },
+  {
+   "id": "ko_244",
+   "ar": "모자",
+   "oq": "moja",
+   "uz": "bosh kiyim"
+  },
+  {
+   "id": "ko_245",
+   "ar": "사이즈",
+   "oq": "saijeu",
+   "uz": "oʻlcham"
+  },
+  {
+   "id": "ko_246",
+   "ar": "입어 봐도 돼요?",
+   "oq": "ibeo bwado dwaeyo",
+   "uz": "Kiyib koʻrsam boʻladimi?"
+  },
+  {
+   "id": "ko_247",
+   "ar": "다른 색 있어요?",
+   "oq": "dareun saek isseoyo",
+   "uz": "Boshqa rangi bormi?"
+  },
+  {
+   "id": "ko_248",
+   "ar": "그냥 보는 거예요.",
+   "oq": "geunyang boneun geoyeyo",
+   "uz": "Shunchaki qarayapman."
+  },
+  {
+   "id": "ko_249",
+   "ar": "카드 돼요?",
+   "oq": "kadeu dwaeyo",
+   "uz": "Karta boʻladimi?"
+  },
+  {
+   "id": "ko_250",
+   "ar": "현금",
+   "oq": "hyeongeum",
+   "uz": "naqd pul"
+  },
+  {
+   "id": "ko_251",
+   "ar": "영수증",
+   "oq": "yeongsujeung",
+   "uz": "chek"
+  },
+  {
+   "id": "ko_252",
+   "ar": "학교",
+   "oq": "hakgyo",
+   "uz": "maktab"
+  },
+  {
+   "id": "ko_253",
+   "ar": "병원",
+   "oq": "byeongwon",
+   "uz": "kasalxona"
+  },
+  {
+   "id": "ko_254",
+   "ar": "약국",
+   "oq": "yakguk",
+   "uz": "dorixona"
+  },
+  {
+   "id": "ko_255",
+   "ar": "은행",
+   "oq": "eunhaeng",
+   "uz": "bank"
+  },
+  {
+   "id": "ko_256",
+   "ar": "호텔",
+   "oq": "hotel",
+   "uz": "mehmonxona"
+  },
+  {
+   "id": "ko_257",
+   "ar": "화장실",
+   "oq": "hwajangsil",
+   "uz": "hojatxona"
+  },
+  {
+   "id": "ko_258",
+   "ar": "버스",
+   "oq": "beoseu",
+   "uz": "avtobus"
+  },
+  {
+   "id": "ko_259",
+   "ar": "지하철",
+   "oq": "jihacheol",
+   "uz": "metro"
+  },
+  {
+   "id": "ko_260",
+   "ar": "택시",
+   "oq": "taeksi",
+   "uz": "taksi"
+  },
+  {
+   "id": "ko_261",
+   "ar": "기차",
+   "oq": "gicha",
+   "uz": "poyezd"
+  },
+  {
+   "id": "ko_262",
+   "ar": "비행기",
+   "oq": "bihaenggi",
+   "uz": "samolyot"
+  },
+  {
+   "id": "ko_263",
+   "ar": "공항",
+   "oq": "gonghang",
+   "uz": "aeroport"
+  },
+  {
+   "id": "ko_264",
+   "ar": "역",
+   "oq": "yeok",
+   "uz": "bekat (poyezd, metro)"
+  },
+  {
+   "id": "ko_265",
+   "ar": "어디예요?",
+   "oq": "eodiyeyo",
+   "uz": "Qayerda?"
+  },
+  {
+   "id": "ko_266",
+   "ar": "여기",
+   "oq": "yeogi",
+   "uz": "bu yer"
+  },
+  {
+   "id": "ko_267",
+   "ar": "저기",
+   "oq": "jeogi",
+   "uz": "anavi yer"
+  },
+  {
+   "id": "ko_268",
+   "ar": "화장실이 어디예요?",
+   "oq": "hwajangsiri eodiyeyo",
+   "uz": "Hojatxona qayerda?"
+  },
+  {
+   "id": "ko_269",
+   "ar": "오른쪽",
+   "oq": "oreunjjok",
+   "uz": "oʻng tomon"
+  },
+  {
+   "id": "ko_270",
+   "ar": "왼쪽",
+   "oq": "oenjjok",
+   "uz": "chap tomon"
+  },
+  {
+   "id": "ko_271",
+   "ar": "똑바로 가세요.",
+   "oq": "ttokbaro gaseyo",
+   "uz": "Toʻgʻriga yuring."
+  },
+  {
+   "id": "ko_272",
+   "ar": "오른쪽으로 가세요.",
+   "oq": "oreunjjogeuro gaseyo",
+   "uz": "Oʻngga yuring."
+  },
+  {
+   "id": "ko_273",
+   "ar": "멀어요?",
+   "oq": "meoreoyo",
+   "uz": "Uzoqmi?"
+  },
+  {
+   "id": "ko_274",
+   "ar": "가까워요.",
+   "oq": "gakkawoyo",
+   "uz": "Yaqin."
+  },
+  {
+   "id": "ko_275",
+   "ar": "어디에 가요?",
+   "oq": "eodie gayo",
+   "uz": "Qayerga ketyapsiz?"
+  },
+  {
+   "id": "ko_276",
+   "ar": "학교에 가요.",
+   "oq": "hakgyoe gayo",
+   "uz": "Maktabga ketyapman."
+  },
+  {
+   "id": "ko_277",
+   "ar": "공항까지 가 주세요.",
+   "oq": "gonghangkkaji ga juseyo",
+   "uz": "Aeroportgacha olib boring."
+  },
+  {
+   "id": "ko_278",
+   "ar": "여기서 세워 주세요.",
+   "oq": "yeogiseo sewo juseyo",
+   "uz": "Shu yerda toʻxtating."
+  },
+  {
+   "id": "ko_279",
+   "ar": "표 두 장 주세요.",
+   "oq": "pyo du jang juseyo",
+   "uz": "Ikkita chipta bering."
+  },
+  {
+   "id": "ko_280",
+   "ar": "길을 잃었어요.",
+   "oq": "gireul ireosseoyo",
+   "uz": "Adashib qoldim."
+  },
+  {
+   "id": "ko_281",
+   "ar": "도와주세요!",
+   "oq": "dowajuseyo",
+   "uz": "Yordam bering!"
+  },
+  {
+   "id": "ko_282",
+   "ar": "한국어를 잘 못해요.",
+   "oq": "hangugeoreul jal motaeyo",
+   "uz": "Koreys tilini yaxshi bilmayman."
+  },
+  {
+   "id": "ko_283",
+   "ar": "천천히 말해 주세요.",
+   "oq": "cheoncheonhi malhae juseyo",
+   "uz": "Sekinroq gapiring."
+  }
+ ],
+ "units": [
+  {
+   "id": "ko1",
+   "nom": "Hangil 1",
+   "tavsif": "Unlilar va birinchi undoshlar",
+   "ikon": "book-open",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ko_001",
+     "ko_002",
+     "ko_003",
+     "ko_004",
+     "ko_005",
+     "ko_006"
+    ],
+    [
+     "ko_007",
+     "ko_008",
+     "ko_009",
+     "ko_010",
+     "ko_011",
+     "ko_012"
+    ],
+    [
+     "ko_013",
+     "ko_014",
+     "ko_015",
+     "ko_016",
+     "ko_017",
+     "ko_018"
+    ],
+    [
+     "ko_019",
+     "ko_020",
+     "ko_021",
+     "ko_022",
+     "ko_023",
+     "ko_024"
+    ]
+   ]
+  },
+  {
+   "id": "ko2",
+   "nom": "Hangil 2",
+   "tavsif": "Kuchli undoshlar, «y»li unlilar va batchim",
+   "ikon": "book-open",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ko_025",
+     "ko_026",
+     "ko_027",
+     "ko_028",
+     "ko_029",
+     "ko_030"
+    ],
+    [
+     "ko_031",
+     "ko_032",
+     "ko_033",
+     "ko_034",
+     "ko_035",
+     "ko_036"
+    ],
+    [
+     "ko_037",
+     "ko_038",
+     "ko_039",
+     "ko_040",
+     "ko_041",
+     "ko_042"
+    ],
+    [
+     "ko_043",
+     "ko_044",
+     "ko_045",
+     "ko_046",
+     "ko_047",
+     "ko_048"
+    ],
+    [
+     "ko_049",
+     "ko_050",
+     "ko_051",
+     "ko_052",
+     "ko_053",
+     "ko_054"
+    ]
+   ]
+  },
+  {
+   "id": "ko3",
+   "nom": "Salomlashish",
+   "tavsif": "Salom, rahmat va xayrlashish",
+   "ikon": "message-circle",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ko_055",
+     "ko_056",
+     "ko_057",
+     "ko_058",
+     "ko_059",
+     "ko_060"
+    ],
+    [
+     "ko_061",
+     "ko_062",
+     "ko_063",
+     "ko_064",
+     "ko_065",
+     "ko_066"
+    ],
+    [
+     "ko_067",
+     "ko_068",
+     "ko_069",
+     "ko_070",
+     "ko_071",
+     "ko_072"
+    ]
+   ]
+  },
+  {
+   "id": "ko4",
+   "nom": "Tanishuv",
+   "tavsif": "Ism, yurt va kasb",
+   "ikon": "user-round",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ko_073",
+     "ko_074",
+     "ko_075",
+     "ko_076",
+     "ko_077",
+     "ko_078"
+    ],
+    [
+     "ko_079",
+     "ko_080",
+     "ko_081",
+     "ko_082",
+     "ko_083",
+     "ko_084"
+    ],
+    [
+     "ko_085",
+     "ko_086",
+     "ko_087",
+     "ko_088",
+     "ko_089",
+     "ko_090",
+     "ko_091"
+    ]
+   ]
+  },
+  {
+   "id": "ko5",
+   "nom": "Oila",
+   "tavsif": "Oila aʼzolari va «bor / yoʻq»",
+   "ikon": "house",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ko_092",
+     "ko_093",
+     "ko_094",
+     "ko_095",
+     "ko_096",
+     "ko_097"
+    ],
+    [
+     "ko_098",
+     "ko_099",
+     "ko_100",
+     "ko_101",
+     "ko_102",
+     "ko_103",
+     "ko_104"
+    ],
+    [
+     "ko_105",
+     "ko_106",
+     "ko_107",
+     "ko_108",
+     "ko_109",
+     "ko_110"
+    ],
+    [
+     "ko_111",
+     "ko_112",
+     "ko_113",
+     "ko_114",
+     "ko_115",
+     "ko_116"
+    ]
+   ]
+  },
+  {
+   "id": "ko6",
+   "nom": "Sonlar",
+   "tavsif": "Ikki xil son: koreyscha va xitoycha",
+   "ikon": "hash",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ko_117",
+     "ko_118",
+     "ko_119",
+     "ko_120",
+     "ko_121",
+     "ko_122"
+    ],
+    [
+     "ko_123",
+     "ko_124",
+     "ko_125",
+     "ko_126",
+     "ko_127",
+     "ko_128",
+     "ko_129"
+    ],
+    [
+     "ko_130",
+     "ko_131",
+     "ko_132",
+     "ko_133",
+     "ko_134"
+    ],
+    [
+     "ko_135",
+     "ko_136",
+     "ko_137",
+     "ko_138",
+     "ko_139",
+     "ko_140"
+    ],
+    [
+     "ko_141",
+     "ko_142",
+     "ko_143",
+     "ko_144",
+     "ko_145",
+     "ko_146"
+    ]
+   ]
+  },
+  {
+   "id": "ko7",
+   "nom": "Taom va ichimlik",
+   "tavsif": "Ovqat va buyurtma berish",
+   "ikon": "utensils",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ko_147",
+     "ko_148",
+     "ko_149",
+     "ko_150",
+     "ko_151",
+     "ko_152",
+     "ko_153"
+    ],
+    [
+     "ko_154",
+     "ko_155",
+     "ko_156",
+     "ko_157",
+     "ko_158",
+     "ko_159"
+    ],
+    [
+     "ko_160",
+     "ko_161",
+     "ko_162",
+     "ko_163",
+     "ko_164",
+     "ko_165"
+    ],
+    [
+     "ko_166",
+     "ko_167",
+     "ko_168",
+     "ko_169",
+     "ko_170",
+     "ko_171"
+    ],
+    [
+     "ko_172",
+     "ko_173",
+     "ko_174",
+     "ko_175",
+     "ko_176",
+     "ko_177"
+    ]
+   ]
+  },
+  {
+   "id": "ko8",
+   "nom": "Ranglar va narsalar",
+   "tavsif": "Ranglar, buyumlar va «bu»",
+   "ikon": "palette",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ko_178",
+     "ko_179",
+     "ko_180",
+     "ko_181",
+     "ko_182",
+     "ko_183"
+    ],
+    [
+     "ko_184",
+     "ko_185",
+     "ko_186",
+     "ko_187",
+     "ko_188",
+     "ko_189"
+    ],
+    [
+     "ko_190",
+     "ko_191",
+     "ko_192",
+     "ko_193",
+     "ko_194",
+     "ko_195"
+    ],
+    [
+     "ko_196",
+     "ko_197",
+     "ko_198",
+     "ko_199",
+     "ko_200",
+     "ko_201"
+    ]
+   ]
+  },
+  {
+   "id": "ko9",
+   "nom": "Vaqt",
+   "tavsif": "Hafta kunlari, soat va kun",
+   "ikon": "clock",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ko_202",
+     "ko_203",
+     "ko_204",
+     "ko_205",
+     "ko_206",
+     "ko_207",
+     "ko_208"
+    ],
+    [
+     "ko_209",
+     "ko_210",
+     "ko_211",
+     "ko_212",
+     "ko_213",
+     "ko_214",
+     "ko_215"
+    ],
+    [
+     "ko_216",
+     "ko_217",
+     "ko_218",
+     "ko_219",
+     "ko_220",
+     "ko_221"
+    ],
+    [
+     "ko_222",
+     "ko_223",
+     "ko_224",
+     "ko_225",
+     "ko_226",
+     "ko_227"
+    ]
+   ]
+  },
+  {
+   "id": "ko10",
+   "nom": "Xarid",
+   "tavsif": "Doʻkon, narx va kiyim",
+   "ikon": "shopping-cart",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ko_228",
+     "ko_229",
+     "ko_230",
+     "ko_231",
+     "ko_232",
+     "ko_233"
+    ],
+    [
+     "ko_234",
+     "ko_235",
+     "ko_236",
+     "ko_237",
+     "ko_238",
+     "ko_239"
+    ],
+    [
+     "ko_240",
+     "ko_241",
+     "ko_242",
+     "ko_243",
+     "ko_244",
+     "ko_245"
+    ],
+    [
+     "ko_246",
+     "ko_247",
+     "ko_248",
+     "ko_249",
+     "ko_250",
+     "ko_251"
+    ]
+   ]
+  },
+  {
+   "id": "ko11",
+   "nom": "Shahar va yoʻl",
+   "tavsif": "Joylar, transport va yoʻl soʻrash",
+   "ikon": "map-pin",
+   "cefr": "A1",
+   "darslar": [
+    [
+     "ko_252",
+     "ko_253",
+     "ko_254",
+     "ko_255",
+     "ko_256",
+     "ko_257"
+    ],
+    [
+     "ko_258",
+     "ko_259",
+     "ko_260",
+     "ko_261",
+     "ko_262",
+     "ko_263",
+     "ko_264"
+    ],
+    [
+     "ko_265",
+     "ko_266",
+     "ko_267",
+     "ko_268",
+     "ko_269",
+     "ko_270"
+    ],
+    [
+     "ko_271",
+     "ko_272",
+     "ko_273",
+     "ko_274",
+     "ko_275",
+     "ko_276"
+    ],
+    [
+     "ko_277",
+     "ko_278",
+     "ko_279",
+     "ko_280",
+     "ko_281",
+     "ko_282",
+     "ko_283"
+    ]
+   ]
+  }
+ ],
+ "qollanma": {
+  "ko1": {
+   "sarlavha": "Hangil qanday tuzilgan",
+   "qoidalar": [
+    {
+     "nom": "Harflar katakka yigʻiladi",
+     "izoh": "Har bir katak — bitta boʻgʻin: ㄴ + ㅏ = 나.",
+     "misollar": [
+      {
+       "ar": "가",
+       "uz": "ga",
+       "id": "ko_013"
+      },
+      {
+       "ar": "나",
+       "uz": "na",
+       "id": "ko_014"
+      },
+      {
+       "ar": "나무",
+       "uz": "daraxt",
+       "id": "ko_017"
+      }
+     ]
+    },
+    {
+     "nom": "Boʻsh ㅇ",
+     "izoh": "Boʻgʻin unli bilan boshlansa, oldiga ovozsiz ㅇ qoʻyiladi: 아이.",
+     "misollar": [
+      {
+       "ar": "아이",
+       "uz": "bola",
+       "id": "ko_023"
+      },
+      {
+       "ar": "우리",
+       "uz": "biz, bizning",
+       "id": "ko_024"
+      }
+     ]
+    }
+   ]
+  },
+  "ko2": {
+   "sarlavha": "Uch xil undosh",
+   "qoidalar": [
+    {
+     "nom": "Oddiy, kuchli, qattiq",
+     "izoh": "ㄱ — oddiy, ㅋ — nafas bilan kuchli, ㄲ — nafassiz qattiq.",
+     "misollar": [
+      {
+       "ar": "ㅋ",
+       "uz": "kuchli «k»",
+       "id": "ko_025"
+      },
+      {
+       "ar": "ㄲ",
+       "uz": "qattiq «k»",
+       "id": "ko_049"
+      },
+      {
+       "ar": "빵",
+       "uz": "non (yopilgan)",
+       "id": "ko_053"
+      }
+     ]
+    },
+    {
+     "nom": "Batchim",
+     "izoh": "Boʻgʻin ostidagi undosh. Oxirida ㅅ ㅈ ㅊ ㄷ ㅌ ㅎ hammasi «t» eshitiladi: 꽃 — kkot.",
+     "misollar": [
+      {
+       "ar": "산",
+       "uz": "togʻ",
+       "id": "ko_043"
+      },
+      {
+       "ar": "밥",
+       "uz": "guruch, ovqat",
+       "id": "ko_045"
+      },
+      {
+       "ar": "꽃",
+       "uz": "gul",
+       "id": "ko_054"
+      }
+     ]
+    }
+   ]
+  },
+  "ko3": {
+   "sarlavha": "Hurmat shakli",
+   "qoidalar": [
+    {
+     "nom": "-요",
+     "izoh": "Gap oxiridagi -요 hurmatni bildiradi. Yaqin doʻstlar orasida tushib qoladi.",
+     "misollar": [
+      {
+       "ar": "고마워요.",
+       "uz": "Rahmat.",
+       "id": "ko_062"
+      },
+      {
+       "ar": "좋아요.",
+       "uz": "Yaxshi. Yoqadi.",
+       "id": "ko_059"
+      }
+     ]
+    },
+    {
+     "nom": "Ketuvchi va qoluvchi",
+     "izoh": "Ketayotganga 가세요, qolayotganga 계세요 bilan aytiladi.",
+     "misollar": [
+      {
+       "ar": "안녕히 가세요.",
+       "uz": "Yaxshi boring!",
+       "id": "ko_067"
+      },
+      {
+       "ar": "안녕히 계세요.",
+       "uz": "Xayr, yaxshi qoling!",
+       "id": "ko_068"
+      }
+     ]
+    }
+   ]
+  },
+  "ko4": {
+   "sarlavha": "«...man» gapi",
+   "qoidalar": [
+    {
+     "nom": "예요 / 이에요",
+     "izoh": "Unlidan keyin 예요, undoshdan keyin 이에요: 알리예요, 학생이에요.",
+     "misollar": [
+      {
+       "ar": "저는 알리예요.",
+       "uz": "Men Aliman.",
+       "id": "ko_075"
+      },
+      {
+       "ar": "저는 학생이에요.",
+       "uz": "Men talabaman.",
+       "id": "ko_089"
+      }
+     ]
+    },
+    {
+     "nom": "는 / 은",
+     "izoh": "Mavzuni bildiradi: 저는 — «men esa». Unlidan keyin 는, undoshdan keyin 은.",
+     "misollar": [
+      {
+       "ar": "저는 학생이에요.",
+       "uz": "Men talabaman.",
+       "id": "ko_089"
+      },
+      {
+       "ar": "제 이름은 안나예요.",
+       "uz": "Mening ismim Anna.",
+       "id": "ko_077"
+      }
+     ]
+    },
+    {
+     "nom": "Emas: 아니에요",
+     "izoh": "학생이 아니에요 — talaba emasman.",
+     "misollar": [
+      {
+       "ar": "아니요, 학생이 아니에요.",
+       "uz": "Yoʻq, talaba emasman.",
+       "id": "ko_091"
+      }
+     ]
+    }
+   ]
+  },
+  "ko5": {
+   "sarlavha": "Bor va yoʻq",
+   "qoidalar": [
+    {
+     "nom": "있어요 va 없어요",
+     "izoh": "Oʻzbekcha «bor» va «yoʻq» kabi: 동생이 있어요, 형이 없어요.",
+     "misollar": [
+      {
+       "ar": "동생이 있어요.",
+       "uz": "Ukam bor.",
+       "id": "ko_113"
+      },
+      {
+       "ar": "형이 없어요.",
+       "uz": "Akam yoʻq.",
+       "id": "ko_114"
+      }
+     ]
+    },
+    {
+     "nom": "Aka va opa",
+     "izoh": "Kim gapirayotganiga qarab: erkak 형, 누나, ayol 오빠, 언니 deydi.",
+     "misollar": [
+      {
+       "ar": "형",
+       "uz": "aka (erkak aytadi)",
+       "id": "ko_098"
+      },
+      {
+       "ar": "오빠",
+       "uz": "aka (ayol aytadi)",
+       "id": "ko_099"
+      },
+      {
+       "ar": "누나",
+       "uz": "opa (erkak aytadi)",
+       "id": "ko_100"
+      },
+      {
+       "ar": "언니",
+       "uz": "opa (ayol aytadi)",
+       "id": "ko_101"
+      }
+     ]
+    }
+   ]
+  },
+  "ko6": {
+   "sarlavha": "Ikki xil son",
+   "qoidalar": [
+    {
+     "nom": "Qaysi biri qachon",
+     "izoh": "Narsa, yosh, soat — 하나, 둘, 셋. Pul, sana, daqiqa, telefon — 일, 이, 삼.",
+     "misollar": [
+      {
+       "ar": "하나",
+       "uz": "bitta",
+       "id": "ko_130"
+      },
+      {
+       "ar": "일",
+       "uz": "bir (1)",
+       "id": "ko_117"
+      },
+      {
+       "ar": "스무 살이에요.",
+       "uz": "Yigirma yoshdaman.",
+       "id": "ko_143"
+      }
+     ]
+    },
+    {
+     "nom": "Qisqargan shakl",
+     "izoh": "Ot oldida qisqaradi: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네.",
+     "misollar": [
+      {
+       "ar": "커피 두 잔",
+       "uz": "ikki piyola qahva",
+       "id": "ko_146"
+      },
+      {
+       "ar": "커피 한 잔 주세요.",
+       "uz": "Bitta qahva bering.",
+       "id": "ko_162"
+      }
+     ]
+    }
+   ]
+  },
+  "ko7": {
+   "sarlavha": "Soʻz tartibi",
+   "qoidalar": [
+    {
+     "nom": "Feʼl oxirida",
+     "izoh": "Oʻzbekchadagidek: 밥을 먹어요 — «ovqat yeyman».",
+     "misollar": [
+      {
+       "ar": "밥을 먹어요.",
+       "uz": "Ovqat yeyapman.",
+       "id": "ko_168"
+      },
+      {
+       "ar": "차를 마셔요.",
+       "uz": "Choy ichyapman.",
+       "id": "ko_169"
+      }
+     ]
+    },
+    {
+     "nom": "을 / 를 — «-ni»",
+     "izoh": "Undoshdan keyin 을, unlidan keyin 를.",
+     "misollar": [
+      {
+       "ar": "밥을 먹어요.",
+       "uz": "Ovqat yeyapman.",
+       "id": "ko_168"
+      },
+      {
+       "ar": "차를 마셔요.",
+       "uz": "Choy ichyapman.",
+       "id": "ko_169"
+      }
+     ]
+    },
+    {
+     "nom": "주세요 — bering",
+     "izoh": "Narsa + 주세요 — eng foydali ibora.",
+     "misollar": [
+      {
+       "ar": "물 주세요.",
+       "uz": "Suv bering.",
+       "id": "ko_161"
+      },
+      {
+       "ar": "이거 주세요.",
+       "uz": "Shuni bering.",
+       "id": "ko_238"
+      }
+     ]
+    }
+   ]
+  },
+  "ko8": {
+   "sarlavha": "Bu, u",
+   "qoidalar": [
+    {
+     "nom": "이, 그, 저",
+     "izoh": "이 — menga yaqin, 그 — sizga yaqin, 저 — ikkalamizdan uzoq.",
+     "misollar": [
+      {
+       "ar": "이것",
+       "uz": "bu narsa",
+       "id": "ko_190"
+      },
+      {
+       "ar": "그것",
+       "uz": "u narsa (sizda)",
+       "id": "ko_191"
+      },
+      {
+       "ar": "이게 뭐예요?",
+       "uz": "Bu nima?",
+       "id": "ko_192"
+      }
+     ]
+    }
+   ]
+  },
+  "ko9": {
+   "sarlavha": "Vaqtni aytish",
+   "qoidalar": [
+    {
+     "nom": "에 — vaqt va joy",
+     "izoh": "Vaqt soʻziga 에 qoʻshiladi: 여덟 시에 — soat sakkizda.",
+     "misollar": [
+      {
+       "ar": "여덟 시에 만나요.",
+       "uz": "Soat sakkizda uchrashamiz.",
+       "id": "ko_221"
+      },
+      {
+       "ar": "세 시예요.",
+       "uz": "Soat uch.",
+       "id": "ko_219"
+      }
+     ]
+    }
+   ]
+  },
+  "ko10": {
+   "sarlavha": "Doʻkonda",
+   "qoidalar": [
+    {
+     "nom": "Narx: 만",
+     "izoh": "Koreyslar oʻn minglab sanaydi: 만 원 = 10 000 von.",
+     "misollar": [
+      {
+       "ar": "만 원이에요.",
+       "uz": "Oʻn ming von.",
+       "id": "ko_235"
+      },
+      {
+       "ar": "얼마예요?",
+       "uz": "Necha pul?",
+       "id": "ko_234"
+      }
+     ]
+    },
+    {
+     "nom": "-도 돼요?",
+     "izoh": "«...sam boʻladimi?»: 입어 봐도 돼요?",
+     "misollar": [
+      {
+       "ar": "입어 봐도 돼요?",
+       "uz": "Kiyib koʻrsam boʻladimi?",
+       "id": "ko_246"
+      },
+      {
+       "ar": "카드 돼요?",
+       "uz": "Karta boʻladimi?",
+       "id": "ko_249"
+      }
+     ]
+    }
+   ]
+  },
+  "ko11": {
+   "sarlavha": "Yoʻl soʻrash",
+   "qoidalar": [
+    {
+     "nom": "어디예요?",
+     "izoh": "Joy + 이/가 어디예요? — «... qayerda?»",
+     "misollar": [
+      {
+       "ar": "화장실이 어디예요?",
+       "uz": "Hojatxona qayerda?",
+       "id": "ko_268"
+      }
+     ]
+    },
+    {
+     "nom": "-에 가요 — ...ga boraman",
+     "izoh": "Yoʻnalish uchun ham 에: 학교에 가요.",
+     "misollar": [
+      {
+       "ar": "학교에 가요.",
+       "uz": "Maktabga ketyapman.",
+       "id": "ko_276"
+      },
+      {
+       "ar": "어디에 가요?",
+       "uz": "Qayerga ketyapsiz?",
+       "id": "ko_275"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "tarjima": {
+  "ru": {
+   "Hangil 1": "Хангыль 1",
+   "Unlilar va birinchi undoshlar": "Гласные и первые согласные",
+   "a": "а",
+   "ochiq «o»": "открытое «о»",
+   "Ogʻiz «o»dan kengroq ochiladi, lablar yumaloqlanmaydi.": "Рот открыт шире, чем для «о», губы не округляются.",
+   "yumaloq «o»": "закрытое «о»",
+   "u": "у",
+   "qisqa «i» (lablar yoyiq)": "«ы»",
+   "Turkcha «ı», ruscha «ы» kabi.": "Как русское «ы».",
+   "i": "и",
+   "g / k": "г / к",
+   "n": "н",
+   "d / t": "д / т",
+   "r / l": "р / л",
+   "Unlilar orasida «r», boʻgʻin oxirida «l».": "Между гласными «р», в конце слога «л».",
+   "m": "м",
+   "b / p": "б / п",
+   "ga": "га",
+   "Boʻgʻin: undosh + unli bitta katakka yoziladi.": "Слог: согласная и гласная пишутся в одном квадрате.",
+   "na": "на",
+   "do": "до",
+   "mu": "му",
+   "daraxt": "дерево",
+   "mamlakat": "страна",
+   "s («i» oldida «sh»)": "с (перед «и» — щ)",
+   "boshda oʻqilmaydi, oxirda «ng»": "в начале не читается, в конце «нг»",
+   "j": "дж",
+   "h": "х",
+   "bola": "ребёнок",
+   "biz, bizning": "мы, наш",
+   "Hangil 2": "Хангыль 2",
+   "Kuchli undoshlar, «y»li unlilar va batchim": "Придыхательные, гласные с «й» и патчим",
+   "kuchli «k»": "сильное «к»",
+   "kuchli «t»": "сильное «т»",
+   "kuchli «p»": "сильное «п»",
+   "kuchli «ch»": "сильное «ч»",
+   "burun": "нос",
+   "choy; mashina": "чай; машина",
+   "ya": "я",
+   "ochiq «yo»": "открытое «ё»",
+   "yo": "ё",
+   "yu": "ю",
+   "e": "э",
+   "e (ㅐ bilan bir xil eshitiladi)": "э (звучит как ㅐ)",
+   "sut": "молоко",
+   "taom, pazandalik": "блюдо, готовка",
+   "ayol": "женщина",
+   "erkak": "мужчина",
+   "nok; qorin; kema": "груша; живот; корабль",
+   "it": "собака",
+   "togʻ": "гора",
+   "Boʻgʻin ostidagi undosh «batchim» deyiladi.": "Согласная внизу слога называется «патчим».",
+   "suv": "вода",
+   "guruch, ovqat": "рис, еда",
+   "xona": "комната",
+   "uy": "дом",
+   "Koreya": "Корея",
+   "qattiq «k»": "напряжённое «к»",
+   "qattiq «t»": "напряжённое «т»",
+   "qattiq «p»": "напряжённое «п»",
+   "qattiq «s»": "напряжённое «с»",
+   "non (yopilgan)": "хлеб",
+   "gul": "цветок",
+   "Salomlashish": "Приветствие",
+   "Salom, rahmat va xayrlashish": "Привет, спасибо и прощание",
+   "Assalomu alaykum!": "Здравствуйте!",
+   "Kun davomida istalgan paytda aytiladi.": "Говорят в любое время дня.",
+   "Salom! Xayr! (norasmiy)": "Привет! Пока!",
+   "ha": "да",
+   "yoʻq": "нет",
+   "Yaxshi. Yoqadi.": "Хорошо. Нравится.",
+   "Hechqisi yoʻq. Yaxshiman.": "Ничего. Всё в порядке.",
+   "Rahmat. (rasmiy)": "Спасибо. (вежливо)",
+   "ㅂ + ㄴ «mn» boʻlib oʻqiladi: hamnida.": "ㅂ + ㄴ читается «мн»: хамнида.",
+   "Rahmat.": "Спасибо.",
+   "Arzimaydi.": "Не за что.",
+   "Uzr soʻrayman.": "Прошу прощения.",
+   "Kechiring.": "Извини.",
+   "Kechirasiz! (chaqirish)": "Простите! (позвать)",
+   "Yaxshi boring!": "До свидания! (уходящему)",
+   "Ketayotgan odamga aytiladi.": "Говорят тому, кто уходит.",
+   "Xayr, yaxshi qoling!": "До свидания! (остающемуся)",
+   "Qolayotgan odamga aytiladi.": "Говорят тому, кто остаётся.",
+   "Yana koʻrishamiz.": "Ещё увидимся.",
+   "Ertaga koʻrishamiz.": "Увидимся завтра.",
+   "Xayrli tun.": "Спокойной ночи.",
+   "Xush kelibsiz!": "Добро пожаловать!",
+   "Tanishuv": "Знакомство",
+   "Ism, yurt va kasb": "Имя, страна и профессия",
+   "men (kamtarona)": "я (скромно)",
+   "ism": "имя",
+   "Men Aliman.": "Я Али.",
+   "Unlidan keyin 예요, undoshdan keyin 이에요.": "После гласной 예요, после согласной 이에요.",
+   "Ismingiz nima?": "Как вас зовут?",
+   "Mening ismim Anna.": "Меня зовут Анна.",
+   "Tanishganimdan xursandman.": "Приятно познакомиться.",
+   "odam": "человек",
+   "Oʻzbekiston": "Узбекистан",
+   "koreys": "кореец",
+   "Qaysi mamlakatdansiz?": "Из какой вы страны?",
+   "Men oʻzbekistonlikman.": "Я из Узбекистана.",
+   "Qayerdan keldingiz?": "Откуда вы приехали?",
+   "oʻquvchi, talaba": "ученик, студент",
+   "oʻqituvchi, ustoz": "учитель",
+   "shifokor": "врач",
+   "kompaniya xodimi": "сотрудник компании",
+   "Men talabaman.": "Я студент.",
+   "Talabamisiz?": "Вы студент?",
+   "Yoʻq, talaba emasman.": "Нет, я не студент.",
+   "Oila": "Семья",
+   "Oila aʼzolari va «bor / yoʻq»": "Члены семьи и «есть / нет»",
+   "oila": "семья",
+   "ona": "мать",
+   "ota": "отец",
+   "oyi": "мама",
+   "dada": "папа",
+   "ota-ona": "родители",
+   "aka (erkak aytadi)": "старший брат (говорит мужчина)",
+   "aka (ayol aytadi)": "старший брат (говорит женщина)",
+   "opa (erkak aytadi)": "старшая сестра (говорит мужчина)",
+   "opa (ayol aytadi)": "старшая сестра (говорит женщина)",
+   "uka, singil": "младший брат или сестра",
+   "buvi": "бабушка",
+   "bobo": "дедушка",
+   "er": "муж",
+   "xotin": "жена",
+   "oʻgʻil": "сын",
+   "qiz (farzand)": "дочь",
+   "doʻst": "друг",
+   "Oilaliman.": "Я в браке.",
+   "bor": "есть, имеется",
+   "yoʻq (mavjud emas)": "нет, отсутствует",
+   "Ukam bor.": "У меня есть младший брат.",
+   "Akam yoʻq.": "У меня нет старшего брата.",
+   "Bolangiz bormi?": "У вас есть дети?",
+   "Kim bu?": "Кто это?",
+   "Sonlar": "Числа",
+   "Ikki xil son: koreyscha va xitoycha": "Два вида чисел: корейские и китайские",
+   "bir (1)": "один (1)",
+   "Xitoycha sonlar: pul, sana, telefon, daqiqa uchun.": "Китайские числа: для денег, дат, телефона, минут.",
+   "ikki (2)": "два (2)",
+   "uch (3)": "три (3)",
+   "toʻrt (4)": "четыре (4)",
+   "besh (5)": "пять (5)",
+   "olti (6)": "шесть (6)",
+   "yetti (7)": "семь (7)",
+   "sakkiz (8)": "восемь (8)",
+   "toʻqqiz (9)": "девять (9)",
+   "oʻn (10)": "десять (10)",
+   "yuz (100)": "сто (100)",
+   "ming (1000)": "тысяча (1000)",
+   "oʻn ming (10 000)": "десять тысяч (10 000)",
+   "bitta": "один (штука)",
+   "Koreyscha sonlar: narsa sanash, yosh va soat uchun.": "Корейские числа: для счёта предметов, возраста и часов.",
+   "ikkita": "два (штуки)",
+   "uchta": "три (штуки)",
+   "toʻrtta": "четыре (штуки)",
+   "beshta": "пять (штук)",
+   "oltita": "шесть (штук)",
+   "yettita": "семь (штук)",
+   "sakkizta": "восемь (штук)",
+   "toʻqqizta": "девять (штук)",
+   "oʻnta": "десять (штук)",
+   "yigirmata": "двадцать (штук)",
+   "nechta": "сколько (штук)",
+   "Necha yoshsiz?": "Сколько вам лет?",
+   "Yigirma yoshdaman.": "Мне двадцать лет.",
+   "telefon raqami": "номер телефона",
+   "Telefon raqamingiz necha?": "Какой у вас номер телефона?",
+   "ikki piyola qahva": "две чашки кофе",
+   "Taom va ichimlik": "Еда и напитки",
+   "Ovqat va buyurtma berish": "Еда и заказ",
+   "qahva": "кофе",
+   "novvoyxona": "булочная",
+   "goʻsht": "мясо",
+   "baliq (taom)": "рыба (еда)",
+   "tuxum": "яйцо",
+   "meva": "фрукты",
+   "olma": "яблоко",
+   "kimchi": "кимчи",
+   "bibimbap (sabzavotli guruch)": "пибимпап (рис с овощами)",
+   "ramyon (ugra osh)": "рамён (лапша)",
+   "suyuq osh, shoʻrva": "суп",
+   "tuz": "соль",
+   "shakar": "сахар",
+   "bering": "дайте",
+   "Suv bering.": "Дайте воды.",
+   "Bitta qahva bering.": "Одну чашку кофе, пожалуйста.",
+   "Menyuni bering, iltimos.": "Дайте, пожалуйста, меню.",
+   "Nima beray?": "Что вам подать?",
+   "Mana, marhamat.": "Вот, пожалуйста.",
+   "yeydi, yeyman": "ем, ест",
+   "Koreys feʼli shaxsga qarab oʻzgarmaydi.": "Корейский глагол не меняется по лицам.",
+   "ichadi, ichaman": "пью, пьёт",
+   "Ovqat yeyapman.": "Я ем.",
+   "Choy ichyapman.": "Я пью чай.",
+   "Mazali.": "Вкусно.",
+   "Qornim och.": "Я голоден.",
+   "Achchiq.": "Остро.",
+   "choʻchqa goʻshtisiz": "без свинины",
+   "Goʻsht yemayman.": "Я не ем мясо.",
+   "Yoqimli ishtaha! (ovqatdan oldin)": "Приятного аппетита! (перед едой)",
+   "Ovqat berganga rahmat maʼnosida aytiladi.": "Говорят в благодарность за еду.",
+   "Rahmat, toʻydim. (ovqatdan keyin)": "Спасибо, было вкусно. (после еды)",
+   "Hisoblab bering.": "Посчитайте, пожалуйста.",
+   "Ranglar va narsalar": "Цвета и вещи",
+   "Ranglar, buyumlar va «bu»": "Цвета, предметы и «это»",
+   "qizil rang": "красный цвет",
+   "koʻk rang": "синий цвет",
+   "yashil rang": "зелёный цвет",
+   "sariq rang": "жёлтый цвет",
+   "oq rang": "белый цвет",
+   "qora rang": "чёрный цвет",
+   "kitob": "книга",
+   "sumka": "сумка",
+   "telefon": "телефон",
+   "kalit": "ключ",
+   "poyabzal": "обувь",
+   "soat (buyum)": "часы (предмет)",
+   "bu narsa": "это (близко)",
+   "u narsa (sizda)": "то (у вас)",
+   "Bu nima?": "Что это?",
+   "Bu kitob.": "Это книга.",
+   "Bu mening sumkam.": "Это моя сумка.",
+   "Bu kimniki?": "Чьё это?",
+   "katta": "большой",
+   "kichik": "маленький",
+   "chiroyli": "красивый",
+   "yangi poyabzal": "новая обувь",
+   "koʻp": "много",
+   "Qanaqa rangda?": "Какого цвета?",
+   "Vaqt": "Время",
+   "Hafta kunlari, soat va kun": "Дни недели, часы и день",
+   "bugun": "сегодня",
+   "ertaga": "завтра",
+   "kecha": "вчера",
+   "hozir": "сейчас",
+   "ertalab; nonushta": "утро; завтрак",
+   "tushlik": "обед",
+   "kechqurun; kechki ovqat": "вечер; ужин",
+   "dushanba": "понедельник",
+   "seshanba": "вторник",
+   "chorshanba": "среда",
+   "payshanba": "четверг",
+   "juma": "пятница",
+   "shanba": "суббота",
+   "yakshanba": "воскресенье",
+   "soat (vaqt)": "час (на часах)",
+   "daqiqa": "минута",
+   "Soat necha?": "Который час?",
+   "Soat uch.": "Три часа.",
+   "Soat koreyscha son bilan: 세 시, daqiqa xitoycha bilan: 십 분.": "Часы — корейскими числами: 세 시, минуты — китайскими: 십 분.",
+   "soat yetti yarim": "половина восьмого",
+   "Soat sakkizda uchrashamiz.": "Встретимся в восемь.",
+   "har kuni": "каждый день",
+   "qachon": "когда",
+   "Bugun haftaning qaysi kuni?": "Какой сегодня день недели?",
+   "Bugun dushanba.": "Сегодня понедельник.",
+   "Har kuni ishlayman.": "Я работаю каждый день.",
+   "Vaqtim yoʻq.": "У меня нет времени.",
+   "Xarid": "Покупки",
+   "Doʻkon, narx va kiyim": "Магазин, цена и одежда",
+   "doʻkon": "магазин",
+   "bozor": "рынок",
+   "pul": "деньги",
+   "von (Koreya puli)": "вона (деньги Кореи)",
+   "arzon": "дёшево",
+   "qimmat": "дорого",
+   "Necha pul?": "Сколько стоит?",
+   "Oʻn ming von.": "Десять тысяч вон.",
+   "Juda qimmat.": "Слишком дорого.",
+   "Biroz tushib bering.": "Сделайте скидку, пожалуйста.",
+   "Shuni bering.": "Дайте вот это.",
+   "Shuni olaman.": "Я возьму это.",
+   "kiyim": "одежда",
+   "shim": "брюки",
+   "yubka": "юбка",
+   "koʻylak (erkaklar)": "рубашка",
+   "bosh kiyim": "шапка, кепка",
+   "oʻlcham": "размер",
+   "Kiyib koʻrsam boʻladimi?": "Можно примерить?",
+   "Boshqa rangi bormi?": "Есть другой цвет?",
+   "Shunchaki qarayapman.": "Я просто смотрю.",
+   "Karta boʻladimi?": "Можно картой?",
+   "naqd pul": "наличные",
+   "chek": "чек",
+   "Shahar va yoʻl": "Город и дорога",
+   "Joylar, transport va yoʻl soʻrash": "Места, транспорт и как спросить дорогу",
+   "maktab": "школа",
+   "kasalxona": "больница",
+   "dorixona": "аптека",
+   "bank": "банк",
+   "mehmonxona": "гостиница",
+   "hojatxona": "туалет",
+   "avtobus": "автобус",
+   "metro": "метро",
+   "taksi": "такси",
+   "poyezd": "поезд",
+   "samolyot": "самолёт",
+   "aeroport": "аэропорт",
+   "bekat (poyezd, metro)": "станция",
+   "Qayerda?": "Где это?",
+   "bu yer": "здесь",
+   "anavi yer": "вон там",
+   "Hojatxona qayerda?": "Где туалет?",
+   "oʻng tomon": "правая сторона",
+   "chap tomon": "левая сторона",
+   "Toʻgʻriga yuring.": "Идите прямо.",
+   "Oʻngga yuring.": "Идите направо.",
+   "Uzoqmi?": "Это далеко?",
+   "Yaqin.": "Близко.",
+   "Qayerga ketyapsiz?": "Куда вы идёте?",
+   "Maktabga ketyapman.": "Я иду в школу.",
+   "Aeroportgacha olib boring.": "До аэропорта, пожалуйста.",
+   "Shu yerda toʻxtating.": "Остановите здесь.",
+   "Ikkita chipta bering.": "Два билета, пожалуйста.",
+   "Adashib qoldim.": "Я заблудился.",
+   "Yordam bering!": "Помогите!",
+   "Koreys tilini yaxshi bilmayman.": "Я плохо говорю по-корейски.",
+   "Sekinroq gapiring.": "Говорите медленнее, пожалуйста.",
+   "Hangil qanday tuzilgan": "Как устроен хангыль",
+   "Harflar katakka yigʻiladi": "Буквы собираются в квадрат",
+   "Har bir katak — bitta boʻgʻin: ㄴ + ㅏ = 나.": "Каждый квадрат — один слог: ㄴ + ㅏ = 나.",
+   "Boʻsh ㅇ": "Пустая ㅇ",
+   "Boʻgʻin unli bilan boshlansa, oldiga ovozsiz ㅇ qoʻyiladi: 아이.": "Если слог начинается с гласной, перед ней ставится немая ㅇ: 아이.",
+   "Uch xil undosh": "Три вида согласных",
+   "Oddiy, kuchli, qattiq": "Обычная, придыхательная, напряжённая",
+   "ㄱ — oddiy, ㅋ — nafas bilan kuchli, ㄲ — nafassiz qattiq.": "ㄱ обычная, ㅋ с выдохом, ㄲ напряжённая без выдоха.",
+   "Batchim": "Патчим",
+   "Boʻgʻin ostidagi undosh. Oxirida ㅅ ㅈ ㅊ ㄷ ㅌ ㅎ hammasi «t» eshitiladi: 꽃 — kkot.": "Согласная внизу слога. В конце ㅅ ㅈ ㅊ ㄷ ㅌ ㅎ звучат как «т»: 꽃 — ккот.",
+   "Hurmat shakli": "Вежливая форма",
+   "-요": "-요",
+   "Gap oxiridagi -요 hurmatni bildiradi. Yaqin doʻstlar orasida tushib qoladi.": "-요 в конце — вежливость. Между близкими друзьями опускается.",
+   "Ketuvchi va qoluvchi": "Уходящий и остающийся",
+   "Ketayotganga 가세요, qolayotganga 계세요 bilan aytiladi.": "Уходящему — 가세요, остающемуся — 계세요.",
+   "«...man» gapi": "Предложение «я есть»",
+   "예요 / 이에요": "예요 / 이에요",
+   "Unlidan keyin 예요, undoshdan keyin 이에요: 알리예요, 학생이에요.": "После гласной 예요, после согласной 이에요: 알리예요, 학생이에요.",
+   "는 / 은": "는 / 은",
+   "Mavzuni bildiradi: 저는 — «men esa». Unlidan keyin 는, undoshdan keyin 은.": "Показывает тему: 저는 — «что до меня». После гласной 는, после согласной 은.",
+   "Emas: 아니에요": "Не: 아니에요",
+   "학생이 아니에요 — talaba emasman.": "학생이 아니에요 — я не студент.",
+   "Bor va yoʻq": "Есть и нет",
+   "있어요 va 없어요": "있어요 и 없어요",
+   "Oʻzbekcha «bor» va «yoʻq» kabi: 동생이 있어요, 형이 없어요.": "Как «есть» и «нет»: 동생이 있어요, 형이 없어요.",
+   "Aka va opa": "Старшие брат и сестра",
+   "Kim gapirayotganiga qarab: erkak 형, 누나, ayol 오빠, 언니 deydi.": "Зависит от того, кто говорит: мужчина — 형, 누나, женщина — 오빠, 언니.",
+   "Ikki xil son": "Два вида чисел",
+   "Qaysi biri qachon": "Когда какие",
+   "Narsa, yosh, soat — 하나, 둘, 셋. Pul, sana, daqiqa, telefon — 일, 이, 삼.": "Предметы, возраст, часы — 하나, 둘, 셋. Деньги, даты, минуты, телефон — 일, 이, 삼.",
+   "Qisqargan shakl": "Краткая форма",
+   "Ot oldida qisqaradi: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네.": "Перед словом сокращаются: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네.",
+   "Soʻz tartibi": "Порядок слов",
+   "Feʼl oxirida": "Глагол в конце",
+   "Oʻzbekchadagidek: 밥을 먹어요 — «ovqat yeyman».": "Глагол всегда в конце: 밥을 먹어요 — «еду ем».",
+   "을 / 를 — «-ni»": "을 / 를 — винительный",
+   "Undoshdan keyin 을, unlidan keyin 를.": "После согласной 을, после гласной 를.",
+   "주세요 — bering": "주세요 — дайте",
+   "Narsa + 주세요 — eng foydali ibora.": "Предмет + 주세요 — самая полезная фраза.",
+   "Bu, u": "Это, то",
+   "이, 그, 저": "이, 그, 저",
+   "이 — menga yaqin, 그 — sizga yaqin, 저 — ikkalamizdan uzoq.": "이 — рядом со мной, 그 — рядом с вами, 저 — далеко от обоих.",
+   "Vaqtni aytish": "Как назвать время",
+   "에 — vaqt va joy": "에 — время и место",
+   "Vaqt soʻziga 에 qoʻshiladi: 여덟 시에 — soat sakkizda.": "К времени добавляется 에: 여덟 시에 — в восемь.",
+   "Doʻkonda": "В магазине",
+   "Narx: 만": "Цена: 만",
+   "Koreyslar oʻn minglab sanaydi: 만 원 = 10 000 von.": "Корейцы считают десятками тысяч: 만 원 = 10 000 вон.",
+   "-도 돼요?": "-도 돼요?",
+   "«...sam boʻladimi?»: 입어 봐도 돼요?": "«Можно ли ...?»: 입어 봐도 돼요?",
+   "Yoʻl soʻrash": "Как спросить дорогу",
+   "어디예요?": "어디예요?",
+   "Joy + 이/가 어디예요? — «... qayerda?»": "Место + 이/가 어디예요? — «Где ...?»",
+   "-에 가요 — ...ga boraman": "-에 가요 — иду в ...",
+   "Yoʻnalish uchun ham 에: 학교에 가요.": "Для направления тоже 에: 학교에 가요."
+  },
+  "tr": {
+   "Hangil 1": "Hangıl 1",
+   "Unlilar va birinchi undoshlar": "Ünlüler ve ilk ünsüzler",
+   "a": "a",
+   "ochiq «o»": "açık «o»",
+   "Ogʻiz «o»dan kengroq ochiladi, lablar yumaloqlanmaydi.": "Ağız «o»dan daha açık, dudaklar yuvarlak değil.",
+   "yumaloq «o»": "yuvarlak «o»",
+   "u": "u",
+   "qisqa «i» (lablar yoyiq)": "«ı»",
+   "Turkcha «ı», ruscha «ы» kabi.": "Türkçe «ı» gibi.",
+   "i": "i",
+   "g / k": "g / k",
+   "n": "n",
+   "d / t": "d / t",
+   "r / l": "r / l",
+   "Unlilar orasida «r», boʻgʻin oxirida «l».": "Ünlüler arasında «r», hece sonunda «l».",
+   "m": "m",
+   "b / p": "b / p",
+   "ga": "ga",
+   "Boʻgʻin: undosh + unli bitta katakka yoziladi.": "Hece: ünsüz ve ünlü tek karede yazılır.",
+   "na": "na",
+   "do": "do",
+   "mu": "mu",
+   "daraxt": "ağaç",
+   "mamlakat": "ülke",
+   "s («i» oldida «sh»)": "s («i» önünde «ş»)",
+   "boshda oʻqilmaydi, oxirda «ng»": "başta okunmaz, sonda «ng»",
+   "j": "c",
+   "h": "h",
+   "bola": "çocuk",
+   "biz, bizning": "biz, bizim",
+   "Hangil 2": "Hangıl 2",
+   "Kuchli undoshlar, «y»li unlilar va batchim": "Güçlü ünsüzler, «y»li ünlüler ve patchim",
+   "kuchli «k»": "güçlü «k»",
+   "kuchli «t»": "güçlü «t»",
+   "kuchli «p»": "güçlü «p»",
+   "kuchli «ch»": "güçlü «ç»",
+   "burun": "burun",
+   "choy; mashina": "çay; araba",
+   "ya": "ya",
+   "ochiq «yo»": "açık «yo»",
+   "yo": "yo",
+   "yu": "yu",
+   "e": "e",
+   "e (ㅐ bilan bir xil eshitiladi)": "e (ㅐ ile aynı duyulur)",
+   "sut": "süt",
+   "taom, pazandalik": "yemek, aşçılık",
+   "ayol": "kadın",
+   "erkak": "erkek",
+   "nok; qorin; kema": "armut; karın; gemi",
+   "it": "köpek",
+   "togʻ": "dağ",
+   "Boʻgʻin ostidagi undosh «batchim» deyiladi.": "Hecenin altındaki ünsüze «patchim» denir.",
+   "suv": "su",
+   "guruch, ovqat": "pilav, yemek",
+   "xona": "oda",
+   "uy": "ev",
+   "Koreya": "Kore",
+   "qattiq «k»": "gergin «k»",
+   "qattiq «t»": "gergin «t»",
+   "qattiq «p»": "gergin «p»",
+   "qattiq «s»": "gergin «s»",
+   "non (yopilgan)": "ekmek",
+   "gul": "çiçek",
+   "Salomlashish": "Selamlaşma",
+   "Salom, rahmat va xayrlashish": "Selam, teşekkür ve veda",
+   "Assalomu alaykum!": "Merhaba!",
+   "Kun davomida istalgan paytda aytiladi.": "Günün her saatinde söylenir.",
+   "Salom! Xayr! (norasmiy)": "Selam! Görüşürüz!",
+   "ha": "evet",
+   "yoʻq": "hayır",
+   "Yaxshi. Yoqadi.": "İyi. Hoşuma gidiyor.",
+   "Hechqisi yoʻq. Yaxshiman.": "Sorun değil. İyiyim.",
+   "Rahmat. (rasmiy)": "Teşekkür ederim.",
+   "ㅂ + ㄴ «mn» boʻlib oʻqiladi: hamnida.": "ㅂ + ㄴ «mn» okunur: hamnida.",
+   "Rahmat.": "Teşekkürler.",
+   "Arzimaydi.": "Rica ederim.",
+   "Uzr soʻrayman.": "Özür dilerim.",
+   "Kechiring.": "Üzgünüm.",
+   "Kechirasiz! (chaqirish)": "Bakar mısınız!",
+   "Yaxshi boring!": "Güle güle!",
+   "Ketayotgan odamga aytiladi.": "Giden kişiye söylenir.",
+   "Xayr, yaxshi qoling!": "Hoşça kalın!",
+   "Qolayotgan odamga aytiladi.": "Kalan kişiye söylenir.",
+   "Yana koʻrishamiz.": "Yine görüşürüz.",
+   "Ertaga koʻrishamiz.": "Yarın görüşürüz.",
+   "Xayrli tun.": "İyi geceler.",
+   "Xush kelibsiz!": "Hoş geldiniz!",
+   "Tanishuv": "Tanışma",
+   "Ism, yurt va kasb": "İsim, ülke ve meslek",
+   "men (kamtarona)": "ben (alçak gönüllü)",
+   "ism": "ad",
+   "Men Aliman.": "Ben Ali.",
+   "Unlidan keyin 예요, undoshdan keyin 이에요.": "Ünlüden sonra 예요, ünsüzden sonra 이에요.",
+   "Ismingiz nima?": "Adınız ne?",
+   "Mening ismim Anna.": "Benim adım Anna.",
+   "Tanishganimdan xursandman.": "Memnun oldum.",
+   "odam": "insan",
+   "Oʻzbekiston": "Özbekistan",
+   "koreys": "Koreli",
+   "Qaysi mamlakatdansiz?": "Hangi ülkedensiniz?",
+   "Men oʻzbekistonlikman.": "Özbekistanlıyım.",
+   "Qayerdan keldingiz?": "Nereden geldiniz?",
+   "oʻquvchi, talaba": "öğrenci",
+   "oʻqituvchi, ustoz": "öğretmen",
+   "shifokor": "doktor",
+   "kompaniya xodimi": "şirket çalışanı",
+   "Men talabaman.": "Ben öğrenciyim.",
+   "Talabamisiz?": "Öğrenci misiniz?",
+   "Yoʻq, talaba emasman.": "Hayır, öğrenci değilim.",
+   "Oila": "Aile",
+   "Oila aʼzolari va «bor / yoʻq»": "Aile üyeleri ve «var / yok»",
+   "oila": "aile",
+   "ona": "anne",
+   "ota": "baba",
+   "oyi": "anne (samimi)",
+   "dada": "baba (samimi)",
+   "ota-ona": "anne baba",
+   "aka (erkak aytadi)": "ağabey (erkek söyler)",
+   "aka (ayol aytadi)": "ağabey (kadın söyler)",
+   "opa (erkak aytadi)": "abla (erkek söyler)",
+   "opa (ayol aytadi)": "abla (kadın söyler)",
+   "uka, singil": "küçük kardeş",
+   "buvi": "nine",
+   "bobo": "dede",
+   "er": "koca",
+   "xotin": "karı, eş",
+   "oʻgʻil": "oğul",
+   "qiz (farzand)": "kız (evlat)",
+   "doʻst": "arkadaş",
+   "Oilaliman.": "Evliyim.",
+   "bor": "var",
+   "yoʻq (mavjud emas)": "yok",
+   "Ukam bor.": "Küçük kardeşim var.",
+   "Akam yoʻq.": "Ağabeyim yok.",
+   "Bolangiz bormi?": "Çocuğunuz var mı?",
+   "Kim bu?": "Kim o?",
+   "Sonlar": "Sayılar",
+   "Ikki xil son: koreyscha va xitoycha": "İki tür sayı: Korece ve Çince kökenli",
+   "bir (1)": "bir (1)",
+   "Xitoycha sonlar: pul, sana, telefon, daqiqa uchun.": "Çince kökenli sayılar: para, tarih, telefon ve dakika için.",
+   "ikki (2)": "iki (2)",
+   "uch (3)": "üç (3)",
+   "toʻrt (4)": "dört (4)",
+   "besh (5)": "beş (5)",
+   "olti (6)": "altı (6)",
+   "yetti (7)": "yedi (7)",
+   "sakkiz (8)": "sekiz (8)",
+   "toʻqqiz (9)": "dokuz (9)",
+   "oʻn (10)": "on (10)",
+   "yuz (100)": "yüz (100)",
+   "ming (1000)": "bin (1000)",
+   "oʻn ming (10 000)": "on bin (10 000)",
+   "bitta": "bir tane",
+   "Koreyscha sonlar: narsa sanash, yosh va soat uchun.": "Korece sayılar: nesne sayma, yaş ve saat için.",
+   "ikkita": "iki tane",
+   "uchta": "üç tane",
+   "toʻrtta": "dört tane",
+   "beshta": "beş tane",
+   "oltita": "altı tane",
+   "yettita": "yedi tane",
+   "sakkizta": "sekiz tane",
+   "toʻqqizta": "dokuz tane",
+   "oʻnta": "on tane",
+   "yigirmata": "yirmi tane",
+   "nechta": "kaç",
+   "Necha yoshsiz?": "Kaç yaşındasınız?",
+   "Yigirma yoshdaman.": "Yirmi yaşındayım.",
+   "telefon raqami": "telefon numarası",
+   "Telefon raqamingiz necha?": "Telefon numaranız ne?",
+   "ikki piyola qahva": "iki fincan kahve",
+   "Taom va ichimlik": "Yiyecek ve içecek",
+   "Ovqat va buyurtma berish": "Yemek ve sipariş",
+   "qahva": "kahve",
+   "novvoyxona": "fırın",
+   "goʻsht": "et",
+   "baliq (taom)": "balık (yemek)",
+   "tuxum": "yumurta",
+   "meva": "meyve",
+   "olma": "elma",
+   "kimchi": "kimçi",
+   "bibimbap (sabzavotli guruch)": "bibimbap (sebzeli pilav)",
+   "ramyon (ugra osh)": "ramyon (erişte)",
+   "suyuq osh, shoʻrva": "çorba",
+   "tuz": "tuz",
+   "shakar": "şeker",
+   "bering": "verin",
+   "Suv bering.": "Su verin lütfen.",
+   "Bitta qahva bering.": "Bir kahve lütfen.",
+   "Menyuni bering, iltimos.": "Menüyü verir misiniz?",
+   "Nima beray?": "Ne vereyim?",
+   "Mana, marhamat.": "Buyurun.",
+   "yeydi, yeyman": "yiyor, yiyorum",
+   "Koreys feʼli shaxsga qarab oʻzgarmaydi.": "Korece fiil kişiye göre değişmez.",
+   "ichadi, ichaman": "içiyor, içiyorum",
+   "Ovqat yeyapman.": "Yemek yiyorum.",
+   "Choy ichyapman.": "Çay içiyorum.",
+   "Mazali.": "Lezzetli.",
+   "Qornim och.": "Acıktım.",
+   "Achchiq.": "Acılı.",
+   "choʻchqa goʻshtisiz": "domuz eti olmadan",
+   "Goʻsht yemayman.": "Et yemiyorum.",
+   "Yoqimli ishtaha! (ovqatdan oldin)": "Afiyet olsun! (yemekten önce)",
+   "Ovqat berganga rahmat maʼnosida aytiladi.": "Yemeği verene teşekkür için söylenir.",
+   "Rahmat, toʻydim. (ovqatdan keyin)": "Elinize sağlık. (yemekten sonra)",
+   "Hisoblab bering.": "Hesabı alabilir miyim?",
+   "Ranglar va narsalar": "Renkler ve eşyalar",
+   "Ranglar, buyumlar va «bu»": "Renkler, eşyalar ve «bu»",
+   "qizil rang": "kırmızı renk",
+   "koʻk rang": "mavi renk",
+   "yashil rang": "yeşil renk",
+   "sariq rang": "sarı renk",
+   "oq rang": "beyaz renk",
+   "qora rang": "siyah renk",
+   "kitob": "kitap",
+   "sumka": "çanta",
+   "telefon": "telefon",
+   "kalit": "anahtar",
+   "poyabzal": "ayakkabı",
+   "soat (buyum)": "saat (eşya)",
+   "bu narsa": "bu",
+   "u narsa (sizda)": "şu (sizdeki)",
+   "Bu nima?": "Bu ne?",
+   "Bu kitob.": "Bu bir kitap.",
+   "Bu mening sumkam.": "Bu benim çantam.",
+   "Bu kimniki?": "Bu kimin?",
+   "katta": "büyük",
+   "kichik": "küçük",
+   "chiroyli": "güzel",
+   "yangi poyabzal": "yeni ayakkabı",
+   "koʻp": "çok",
+   "Qanaqa rangda?": "Ne renk?",
+   "Vaqt": "Zaman",
+   "Hafta kunlari, soat va kun": "Haftanın günleri, saat ve gün",
+   "bugun": "bugün",
+   "ertaga": "yarın",
+   "kecha": "dün",
+   "hozir": "şimdi",
+   "ertalab; nonushta": "sabah; kahvaltı",
+   "tushlik": "öğle yemeği",
+   "kechqurun; kechki ovqat": "akşam; akşam yemeği",
+   "dushanba": "pazartesi",
+   "seshanba": "salı",
+   "chorshanba": "çarşamba",
+   "payshanba": "perşembe",
+   "juma": "cuma",
+   "shanba": "cumartesi",
+   "yakshanba": "pazar",
+   "soat (vaqt)": "saat (kaç olduğu)",
+   "daqiqa": "dakika",
+   "Soat necha?": "Saat kaç?",
+   "Soat uch.": "Saat üç.",
+   "Soat koreyscha son bilan: 세 시, daqiqa xitoycha bilan: 십 분.": "Saat Korece sayıyla: 세 시, dakika Çince kökenliyle: 십 분.",
+   "soat yetti yarim": "yedi buçuk",
+   "Soat sakkizda uchrashamiz.": "Saat sekizde buluşalım.",
+   "har kuni": "her gün",
+   "qachon": "ne zaman",
+   "Bugun haftaning qaysi kuni?": "Bugün günlerden ne?",
+   "Bugun dushanba.": "Bugün pazartesi.",
+   "Har kuni ishlayman.": "Her gün çalışıyorum.",
+   "Vaqtim yoʻq.": "Vaktim yok.",
+   "Xarid": "Alışveriş",
+   "Doʻkon, narx va kiyim": "Dükkân, fiyat ve giysi",
+   "doʻkon": "dükkân",
+   "bozor": "pazar yeri",
+   "pul": "para",
+   "von (Koreya puli)": "won (Kore parası)",
+   "arzon": "ucuz",
+   "qimmat": "pahalı",
+   "Necha pul?": "Ne kadar?",
+   "Oʻn ming von.": "On bin won.",
+   "Juda qimmat.": "Çok pahalı.",
+   "Biroz tushib bering.": "Biraz indirim yapın lütfen.",
+   "Shuni bering.": "Bunu verin lütfen.",
+   "Shuni olaman.": "Bunu alıyorum.",
+   "kiyim": "giysi",
+   "shim": "pantolon",
+   "yubka": "etek",
+   "koʻylak (erkaklar)": "gömlek",
+   "bosh kiyim": "şapka",
+   "oʻlcham": "beden",
+   "Kiyib koʻrsam boʻladimi?": "Deneyebilir miyim?",
+   "Boshqa rangi bormi?": "Başka rengi var mı?",
+   "Shunchaki qarayapman.": "Sadece bakıyorum.",
+   "Karta boʻladimi?": "Kart geçiyor mu?",
+   "naqd pul": "nakit",
+   "chek": "fiş",
+   "Shahar va yoʻl": "Şehir ve yol",
+   "Joylar, transport va yoʻl soʻrash": "Yerler, ulaşım ve yol sorma",
+   "maktab": "okul",
+   "kasalxona": "hastane",
+   "dorixona": "eczane",
+   "bank": "banka",
+   "mehmonxona": "otel",
+   "hojatxona": "tuvalet",
+   "avtobus": "otobüs",
+   "metro": "metro",
+   "taksi": "taksi",
+   "poyezd": "tren",
+   "samolyot": "uçak",
+   "aeroport": "havaalanı",
+   "bekat (poyezd, metro)": "istasyon",
+   "Qayerda?": "Nerede?",
+   "bu yer": "burası",
+   "anavi yer": "orası",
+   "Hojatxona qayerda?": "Tuvalet nerede?",
+   "oʻng tomon": "sağ taraf",
+   "chap tomon": "sol taraf",
+   "Toʻgʻriga yuring.": "Düz gidin.",
+   "Oʻngga yuring.": "Sağa gidin.",
+   "Uzoqmi?": "Uzak mı?",
+   "Yaqin.": "Yakın.",
+   "Qayerga ketyapsiz?": "Nereye gidiyorsunuz?",
+   "Maktabga ketyapman.": "Okula gidiyorum.",
+   "Aeroportgacha olib boring.": "Havaalanına götürün lütfen.",
+   "Shu yerda toʻxtating.": "Burada durun lütfen.",
+   "Ikkita chipta bering.": "İki bilet lütfen.",
+   "Adashib qoldim.": "Kayboldum.",
+   "Yordam bering!": "Yardım edin!",
+   "Koreys tilini yaxshi bilmayman.": "Korecem iyi değil.",
+   "Sekinroq gapiring.": "Yavaş konuşun lütfen.",
+   "Hangil qanday tuzilgan": "Hangıl nasıl kurulur",
+   "Harflar katakka yigʻiladi": "Harfler bir karede toplanır",
+   "Har bir katak — bitta boʻgʻin: ㄴ + ㅏ = 나.": "Her kare bir hecedir: ㄴ + ㅏ = 나.",
+   "Boʻsh ㅇ": "Boş ㅇ",
+   "Boʻgʻin unli bilan boshlansa, oldiga ovozsiz ㅇ qoʻyiladi: 아이.": "Hece ünlüyle başlarsa önüne sessiz ㅇ konur: 아이.",
+   "Uch xil undosh": "Üç tür ünsüz",
+   "Oddiy, kuchli, qattiq": "Normal, güçlü, gergin",
+   "ㄱ — oddiy, ㅋ — nafas bilan kuchli, ㄲ — nafassiz qattiq.": "ㄱ normal, ㅋ nefesli, ㄲ nefessiz ve gergin.",
+   "Batchim": "Patchim",
+   "Boʻgʻin ostidagi undosh. Oxirida ㅅ ㅈ ㅊ ㄷ ㅌ ㅎ hammasi «t» eshitiladi: 꽃 — kkot.": "Hecenin altındaki ünsüz. Sonda ㅅ ㅈ ㅊ ㄷ ㅌ ㅎ hepsi «t» duyulur: 꽃 kkot.",
+   "Hurmat shakli": "Kibar biçim",
+   "-요": "-요",
+   "Gap oxiridagi -요 hurmatni bildiradi. Yaqin doʻstlar orasida tushib qoladi.": "Sondaki -요 kibarlık bildirir. Yakın arkadaşlar arasında düşer.",
+   "Ketuvchi va qoluvchi": "Giden ve kalan",
+   "Ketayotganga 가세요, qolayotganga 계세요 bilan aytiladi.": "Gidene 가세요, kalana 계세요.",
+   "«...man» gapi": "«...im» cümlesi",
+   "예요 / 이에요": "예요 / 이에요",
+   "Unlidan keyin 예요, undoshdan keyin 이에요: 알리예요, 학생이에요.": "Ünlüden sonra 예요, ünsüzden sonra 이에요: 알리예요, 학생이에요.",
+   "는 / 은": "는 / 은",
+   "Mavzuni bildiradi: 저는 — «men esa». Unlidan keyin 는, undoshdan keyin 은.": "Konuyu gösterir: 저는 «ben ise». Ünlüden sonra 는, ünsüzden sonra 은.",
+   "Emas: 아니에요": "Değil: 아니에요",
+   "학생이 아니에요 — talaba emasman.": "학생이 아니에요 öğrenci değilim.",
+   "Bor va yoʻq": "Var ve yok",
+   "있어요 va 없어요": "있어요 ve 없어요",
+   "Oʻzbekcha «bor» va «yoʻq» kabi: 동생이 있어요, 형이 없어요.": "Türkçe «var» ve «yok» gibi: 동생이 있어요, 형이 없어요.",
+   "Aka va opa": "Ağabey ve abla",
+   "Kim gapirayotganiga qarab: erkak 형, 누나, ayol 오빠, 언니 deydi.": "Konuşana göre değişir: erkek 형, 누나, kadın 오빠, 언니 der.",
+   "Ikki xil son": "İki tür sayı",
+   "Qaysi biri qachon": "Hangisi ne zaman",
+   "Narsa, yosh, soat — 하나, 둘, 셋. Pul, sana, daqiqa, telefon — 일, 이, 삼.": "Nesne, yaş, saat: 하나, 둘, 셋. Para, tarih, dakika, telefon: 일, 이, 삼.",
+   "Qisqargan shakl": "Kısa biçim",
+   "Ot oldida qisqaradi: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네.": "İsimden önce kısalır: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네.",
+   "Soʻz tartibi": "Söz dizimi",
+   "Feʼl oxirida": "Fiil sonda",
+   "Oʻzbekchadagidek: 밥을 먹어요 — «ovqat yeyman».": "Türkçedeki gibi: 밥을 먹어요 «yemek yiyorum».",
+   "을 / 를 — «-ni»": "을 / 를: «-i» eki",
+   "Undoshdan keyin 을, unlidan keyin 를.": "Ünsüzden sonra 을, ünlüden sonra 를.",
+   "주세요 — bering": "주세요: verin",
+   "Narsa + 주세요 — eng foydali ibora.": "Nesne + 주세요 en faydalı kalıptır.",
+   "Bu, u": "Bu, şu",
+   "이, 그, 저": "이, 그, 저",
+   "이 — menga yaqin, 그 — sizga yaqin, 저 — ikkalamizdan uzoq.": "이 bana yakın, 그 size yakın, 저 ikimize de uzak.",
+   "Vaqtni aytish": "Saati söyleme",
+   "에 — vaqt va joy": "에: zaman ve yer",
+   "Vaqt soʻziga 에 qoʻshiladi: 여덟 시에 — soat sakkizda.": "Zaman kelimesine 에 eklenir: 여덟 시에 saat sekizde.",
+   "Doʻkonda": "Dükkânda",
+   "Narx: 만": "Fiyat: 만",
+   "Koreyslar oʻn minglab sanaydi: 만 원 = 10 000 von.": "Koreliler on binlerle sayar: 만 원 = 10 000 won.",
+   "-도 돼요?": "-도 돼요?",
+   "«...sam boʻladimi?»: 입어 봐도 돼요?": "«...ebilir miyim?»: 입어 봐도 돼요?",
+   "Yoʻl soʻrash": "Yol sorma",
+   "어디예요?": "어디예요?",
+   "Joy + 이/가 어디예요? — «... qayerda?»": "Yer + 이/가 어디예요? «... nerede?»",
+   "-에 가요 — ...ga boraman": "-에 가요: ...e gidiyorum",
+   "Yoʻnalish uchun ham 에: 학교에 가요.": "Yön için de 에: 학교에 가요."
+  }
+ }
+}
