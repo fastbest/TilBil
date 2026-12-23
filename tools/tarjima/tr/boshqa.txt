@@ -1,0 +1,559 @@
+# @indeks|tr  yoki  uz|tr
+@1|Uzun «a» sesi ve hemze için taşıyıcı.
+@5|İngilizce «think» kelimesindeki «th» gibi: dil ucu dişlerin arasında.
+@7|Boğazdan çıkan güçlü, hırıltısız «h».
+@9|Boğazdan hırıltılı «h» (Almanca «Bach» gibi).
+@12|İngilizce «this» kelimesindeki «th» gibi.
+@18|Kalın, ağız dolusu söylenen «s».
+@20|Kalın «d». Arapçaya özgü bir harf.
+@22|Kalın «t».
+@24|Kalın «ẕ».
+@26|Boğazı sıkarak çıkarılan ses. Türkçede yok.
+@28|Boğazdan gelen «ğ», Fransızca «r» gibi.
+@31|Dilin arkasından söylenen derin «k». «g» değil!
+@37|Hafif «h», nefesle.
+@39|Ünsüz «v» ya da uzun «ū».
+@41|Ünsüz «y» ya da uzun «ī».
+@43|Harfin üstündeki eğik çizgi fetha (üstün), «a» okunur.
+@45|Harfin altındaki çizgi kesra (esre), «i» okunur.
+@47|Harfin üstündeki küçük vav damme (ötre), «u» okunur.
+@55|Sondaki iki işaret tenvindir, «-un» okunur.
+@58|Harfin üstündeki küçük daire sükûndur: ünlü yok.
+@60|Harfin üstündeki «w» işareti şeddedir: harf iki kere söylenir.
+@64|Uzun «aa» elif ile yazılır.
+@66|En sık kullanılan selamlaşma. Cevabı: «ve ʼaleykümü's-selâm».
+@73|Erkeğe «keyfe hâlüke», kadına «keyfe hâlüki» denir.
+@82|«yâ» seslenme edatıdır: birine seslenirken adından önce gelir.
+@85|Erkeğe «ente», kadına «enti» denir.
+@87|Kadına «enti», erkeğe «ente» denir.
+@91|Erkeğe «mesmüke», kadına «mesmüki» denir.
+@96|Erkek «tâlib», kadın «tâlibe» der.
+@105|Eril kişi ve nesneler için «hâzâ», dişiller için «hâzihî» denir.
+@107|Dişil kişi ve nesneler için «hâzihî», eriller için «hâzâ» denir.
+@109|Kelime sonundaki «-î» «benim» anlamı verir: eb → ebî (babam).
+@116|«ث» harfi dil dişlerin arasına konarak, İngilizcedeki «th» gibi söylenir.
+@118|«ث» harfi dil dişlerin arasına konarak söylenir.
+@128|«ʼindî» «bende var» demektir. «ihve», «eḫ» (erkek kardeş) kelimesinin çoğuludur.
+@137|Erkeğe «min fadlike», kadına «min fadliki» denir.
+@140|Erkek «câiʼ», kadın «câiʼa» der.
+@145|«ve» bağlacı Türkçedeki «ve»dir, sonraki kelimeye bitişik yazılır.
+@157|Dişil kelimelerle renk de değişir: ezrak → zerkâʼ. «seyyâre» (araba) dişildir.
+@161|«غ» harfi boğazdan, güçlü bir «ğ» gibi söylenir.
+@172|Erkek «meşgûl», kadın «meşgûle» der.
+@194|Erkeğe «ʼindeke», kadına «ʼindeki» denir.
+@208|Bu emir erkeğe söylenir. Kadına: «izhebî yemînen».
+@210|«ilâ» «-e, -a» (yönünde) demektir. Kadın «zâhibe» der.
+@1178|Alfabe 1
+@1179|Alfabe 2
+@1180|Alfabe 3
+@1181|Alfabe 4
+@1182|Harekeler
+@1184|Selamlaşma
+@1186|Tanışma
+@1188|Aile
+@1190|Sayılar
+@1192|Yiyecek ve içecek
+@1194|Renkler
+@1198|Ev
+@1200|Alışveriş
+@1202|Yolda
+@1204|Günlük hayat
+@1206|Çevremizdeki dünya
+@1207|Yolculuk ve iş
+@1208|Hayat ve toplum
+@1209|Tartışma
+@1210|Serbest düşünce
+@1220|Aziz
+@1221|Sardor
+@1222|Jasur
+@1223|Madina
+@1224|Zarina
+@1225|Nilufar
+@1226|Doktor
+@1227|İki arkadaş tanışıyor
+@1236|Yeni öğrenci
+@1251|Sınıfta
+@1252|Bu ne?
+@1260|Çanta nerede?
+@1272|Evde
+@1273|Evin nerede?
+@1281|Telefonda
+@1293|Aile fotoğrafı
+@1302|Annem ve ablam
+@1314|Meslekler
+@1315|Ne iş yapıyorsun?
+@1323|Hemşire ve öğretmen
+@1336|Cihazlar
+@1337|Yeni telefon
+@1344|Şarj aleti nerede?
+@1356|Renkler ve giysiler
+@1357|Ne renk?
+@1364|Güzel elbise
+@1376|Sayılar ve yaş
+@1377|Kaç yaşındasın?
+@1385|Kız kardeşim
+@1397|Çarşıda
+@1398|Elma kaç para?
+@1406|Ekmek ve süt
+@1424|Ne zaman uyanıyorsun?
+@1433|Günlük program
+@1434|Sabahları ne yapıyorsun?
+@1440|Evde yardım
+@1451|Yol sorma
+@1452|Kütüphane nerede?
+@1459|Metro istasyonu
+@1471|Şehirde
+@1472|Semerkant
+@1479|Taşkent'te
+@1490|Tatil
+@1491|Dedemin köyü
+@1498|Buhara'da
+@1510|Misafirperverlik
+@1511|Buyur, gir
+@1518|Küçük hediye
+@1530|Restoranda
+@1531|Ne yiyelim?
+@1540|Tatlı
+@1553|Şekil ve ölçü
+@1554|Hangi masa?
+@1562|Halı
+@1570|Konut
+@1571|Kiralık daire
+@1580|Yurtta
+@1592|Dinlenme günü
+@1593|Pazar günü
+@1600|Teyzemde
+@1612|Hadi oynayalım
+@1613|Futbol
+@1621|Satranç
+@1633|Hobi
+@1634|Kitap ve hat sanatı
+@1642|Çiçek ve yemek
+@1654|Giyim mağazasında
+@1655|Beyaz gömlek
+@1664|Başka rengi var mı?
+@1676|Hayvanlar
+@1677|Köyde
+@1684|Hangi hayvan?
+@1694|Hava durumu
+@1695|Yarın kar var
+@1702|Hangi mevsim?
+@1713|Karşılaştırma
+@1714|Kim daha uzun?
+@1721|Hangi şehir?
+@1732|Hayranlık
+@1733|Dağda
+@1740|Düğünde
+@1752|Hasta ziyareti
+@1753|Ağabeyi hastanede
+@1761|Arkadaşını ziyaret
+@1772|Kütüphanede
+@1773|Kitap almak
+@1782|Kaç günlüğüne?
+@1794|Özbekistan
+@1795|Ülkemiz hakkında
+@1803|Yemekler ve şehirler
+@1815|Doktorda
+@1816|Neyden şikâyetçisiniz?
+@1824|Eczanede
+@1836|Neden Arapça?
+@1844|Kelime defteri
+@1856|Trafik
+@1857|Toplantıya gecikme
+@1865|Yağmurlu gün
+@1875|Garda
+@1876|Bilet almak
+@1884|Tren beklerken
+@1896|Trende
+@1897|Bilet kontrolü
+@1905|Pencere kenarında
+@1917|Uçakta
+@1918|Uçuş kaydı
+@1926|İlk uçuş
+@1937|Otelde
+@1938|Rezervasyon
+@1947|Klima çalışmıyor
+@1960|Bankada
+@1961|Hesap açmak
+@1969|Döviz bozdurmak
+@1980|İş görüşmesi
+@1981|Kendiniz hakkında
+@1991|Görüşmeden sonra
+@2004|Fabrikada
+@2005|Ayakkabı fabrikası
+@2015|Tekstil fabrikası
+@2027|İnternetten alışveriş
+@2028|Yeni saat
+@2036|Nasıl ödüyorsun?
+@2047|Şikâyet
+@2048|Bozuk makine
+@2066|Buluşma
+@2067|Perşembe günü
+@2076|Erteleme
+@2087|Güzel söz
+@2088|Nazik konuşma
+@2095|Övgü ve eleştiri
+@2105|Düğün
+@2106|Davetiye
+@2114|Düğün salonunda
+@2125|Gelecek planları
+@2126|Mezun olduktan sonra
+@2135|On yıl sonra
+@2145|Uzaktan eğitim
+@2146|Fikir alışverişi
+@2153|Çevrim içi kurs
+@2164|Gençler
+@2165|Genelleme yapmayalım
+@2172|Blog yazan kardeşim
+@2182|Dünyanın harikaları
+@2183|Yedi harika
+@2190|Piramitler
+@2199|Sağlıklı yaşam
+@2200|Doktor tavsiyesi
+@2208|Stres
+@2217|İklim değişikliği
+@2218|Sıcak yaz
+@2226|Aral Gölü
+@2236|Doğal afetler
+@2237|Deprem
+@2245|Sel
+@2255|Telefonun zararları
+@2256|Üç saat ekranda
+@2263|Sofrada telefon
+@2273|Sosyal medya adabı
+@2274|Yalan haber
+@2281|Özel fotoğraf
+@2290|Yapay zekâ
+@2291|Çeviri
+@2298|Ev ödevi
+@2308|Şehir mi, köy mü?
+@2309|Tartışma
+@2316|Köy özlemi
+@2326|Kitap okumak
+@2327|Her ay bir kitap
+@2334|Kâğıt mı, elektronik mi?
+@2345|İş ve aile
+@2346|On iki saat iş
+@2353|Düzen ve iş birliği
+@2364|Turizm
+@2365|Turistler arttı
+@2373|Rehberlik
+@2382|Zaman yönetimi
+@2383|Gün yetmiyor
+@2391|Erteleme alışkanlığı
+@2401|Hayatın tadını çıkar
+@2402|Umudunu yitirme
+@2409|Basit mutluluk
+@2421|Arap yazısıyla tanışma
+@2422|Sağdan sola
+@2423|Arapçada kelimeler ve cümleler sağdan sola yazılır ve okunur. Kitap da sağ taraftan açılır.
+@2424|28 harf, hepsi ünsüz
+@2425|Alfabede 28 harf var. Kısa ünlüler (a, i, u) harf değildir, harfin üstüne ya da altına konan işaretlerle yazılır. Onları «Harekeler» bölümünde öğreneceksin.
+@2426|Noktaların farkı
+@2427|Birçok harfin şekli aynıdır, yalnızca noktalarıyla ayrılır: ب (altta 1 nokta), ت (üstte 2 nokta), ث (üstte 3 nokta).
+@2428|ح ve خ
+@2429|ح boğazdan çıkan güçlü «h»dir, Türkçede yoktur. خ hırıltılı «h»dir. Farkları noktadadır.
+@2430|Bitişmeyen harfler
+@2431|Altı «bitişmez» harf
+@2432|ا د ذ ر ز و harfleri kendinden sonraki harfe bitişmez. Bu yüzden kelime içinde bu harflerden sonra küçük bir boşluk olur.
+@2433|س ve ص
+@2434|س sıradan «s»dir. ص kalın «s»dir, ağız dolusu, dilin arkası kaldırılarak söylenir. Birbirinin yerine kullanılırsa kelimenin anlamı değişir.
+@2435|ذ ve ز
+@2436|ذ dil dişlerin arasına konarak söylenen «z»dir (İngilizce this). ز sıradan «z»dir.
+@2437|Kalın harfler ve boğaz harfleri
+@2438|Kalın harfler
+@2439|ض ط ظ ص harfleri kalın söylenir: ağız boşluğu genişler, ses «daha dolgun» çıkar. Onlardan sonraki ünlü de daha kalın duyulur.
+@2440|ق «g» değil!
+@2441|ق dilin arkasıyla derinden söylenen «k»dir. Onu «g» ya da ince «k» gibi okuma: قَلَم «kalem»dir, «galem» değil.
+@2442|ع ve غ
+@2443|ع boğazı sıkarak çıkarılan bir sestir, Türkçede yoktur. غ boğazdan gelen güçlü «ğ»dir.
+@2444|Son harfler
+@2445|و ve ي iki görevlidir
+@2446|و ve ي hem ünsüz (v, y) hem uzun ünlü (ū, ī) olarak kullanılır.
+@2447|لا birleşimi
+@2448|ل ve ا yan yana gelince özel bir şekilde yazılır: لا (lā, «hayır»).
+@2449|ه ve ح farkı
+@2450|ه hafif «h»dir, nefesle. ح boğazdan ve daha güçlüdür.
+@2451|Harekeler ve işaretler
+@2452|Fetha, kesra, damme
+@2453|Fetha (ـَ) «a», kesra (ـِ) «i», damme (ـُ) «u» okunur. Harften sonra okunurlar.
+@2454|Tenvin
+@2455|Kelime sonundaki çift işaret (ـٌ ـٍ ـً) «-un, -in, -an» okunur. Tenvin, kelimenin belirsiz olduğunu gösterir: «bir kitap».
+@2456|Sükûn ve şedde
+@2457|Sükûn (ـْ): harfte ünlü yok. Şedde (ـّ): harf iki kere söylenir: أُمّ = «ümm».
+@2458|Uzun ünlüler
+@2459|ا و ي harfleri kendinden önceki ünlüyü uzatır: كِتَاب «kitāb».
+@2460|Selamlaşma adabı
+@2461|Selama cevap
+@2462|«es-Selâmü ʼaleyküm» denince «Ve ʼaleykümü's-selâm» diye cevap verilir.
+@2463|Cevapta kelime değişir
+@2464|«Sabâhu'l-hayr»a (hayırlı sabah) «Sabâhu'n-nûr» (nurlu sabah) diye cevap vermek âdettir.
+@2465|ال belirlilik takısı
+@2466|Kelimenin başındaki ال «el» Türkçede yoktur, İngilizce «the» gibi belirlilik bildirir: الْخَيْر «iyilik».
+@2467|Erkeğe ve kadına
+@2468|Kelime sonundaki -ke (ـكَ) erkeğe, -ki (ـكِ) kadına seslenir: كَيْفَ حَالُكَ / حَالُكِ؟
+@2469|Zamirler ve eksiz cümle
+@2470|Kişi zamirleri
+@2471|أَنَا ben, أَنْتَ sen (erkek), أَنْتِ sen (kadın), هُوَ o (erkek), هِيَ o (kadın).
+@2472|«-im, -sin» eki yok
+@2473|Arapçada «-im, -sin, -dir» gibi ekler yoktur: أَنَا طَالِبٌ = «Ben öğrenci(yim)».
+@2474|ـي «benim»
+@2475|Kelime sonundaki ـي iyelik bildirir: اسْم (ad) → اسْمِي (adım).
+@2476|Soru kelimeleri
+@2477|مَا ne, مِنْ أَيْنَ nereden, هَلْ «mi?» (evet/hayır sorusu).
+@2478|Cinsiyet ve işaret
+@2479|Eril ve dişil
+@2480|Arapçada her isim ya eril ya dişildir. Dişil isimler çoğunlukla ـة (te marbuta) ile biter: طَالِبٌ → طَالِبَةٌ.
+@2481|öğrenci (erkek) — öğrenci (kız)
+@2482|هَذَا ve هَذِهِ
+@2483|«Bu» kelimesi de cinsiyete göre değişir: هَذَا eril için, هَذِهِ dişil için.
+@2484|İyelik eki
+@2485|ـي «benim»: أَخ → أَخِي (kardeşim), أُخْت → أُخْتِي (kız kardeşim).
+@2486|1'den 10'a kadar
+@2487|Sayıları ezberle ve seslerini dinle. 1 ve 2 isimden sonra, 3–10 isimden önce gelir.
+@2488|Ters cinsiyet kuralı
+@2489|3–10 arası sayılar, sayılan ismin cinsiyetinin tersini alır: ثَلَاثَةُ إِخْوَةٍ (eril isim, sayı ة ile), ثَلَاثُ أَخَوَاتٍ (dişil isim, sayı ة olmadan).
+@2490|كَمْ kaç tane?
+@2491|كَمْ kelimesinden sonra isim tekil olur ve -an tenvini alır: كَمْ أَخًا لَكَ؟
+@2492|İstek ve rica
+@2493|أُرِيدُ istiyorum
+@2494|أُرِيدُ kelimesinden sonra isim «-an» ile biter (belirtme durumu): مَاءٌ → أُرِيدُ مَاءً.
+@2495|Rica
+@2496|مِنْ فَضْلِكَ erkeğe, مِنْ فَضْلِكِ kadına.
+@2497|Sıfatlı cümle
+@2498|«Yemek lezzetli»: الطَّعَامُ لَذِيذٌ. İlk kelime ال ile, sıfat ال olmadan gelir ve ek gerekmez.
+@2499|Renkler ve sıfatlar
+@2500|Sıfat isimden sonra
+@2501|Arapçada sıfat isimden sonra gelir ve cinsiyetine uyar: الْبَابُ أَبْيَضُ kapı beyaz.
+@2502|Renklerin dişil hâli
+@2503|Renkler dişilde değişir: أَزْرَقُ → زَرْقَاءُ, أَحْمَرُ → حَمْرَاءُ, أَبْيَضُ → بَيْضَاءُ.
+@2504|ـهُ «onun»
+@2505|Kelime sonundaki ـهُ «onun» demektir: لَوْن (renk) → لَوْنُهُ (onun rengi).
+@2506|Zaman ifadeleri
+@2507|-an ile zaman
+@2508|Bazı kelimeler «-an» tenviniyle zaman bildirir: صَبَاحًا sabahleyin, مَسَاءً akşamleyin, غَدًا yarın.
+@2509|Haftanın günleri
+@2510|Gün adından önce يَوْمُ (gün) gelir: يَوْمُ الْجُمُعَةِ cuma günü.
+@2511|Saat
+@2512|Saat sıra sayısıyla söylenir: السَّاعَةُ الثَّالِثَةُ saat üç (kelimesi kelimesine: üçüncü saat).
+@2513|Yer ve edatlar
+@2514|فِي ve عَلَى
+@2515|فِي içinde (-de), عَلَى üstünde. Onlardan sonraki isim -i ile biter: فِي الْمَطْبَخِ.
+@2516|Güneş harfleri
+@2517|ال takısından sonra ت ث د ذ ر ز س ش ص ض ط ظ ل ن gelirse ل okunmaz ve sonraki harf çift söylenir: الطَّاوِلَة «eṭ-ṭāvile».
+@2518|Ay harfleri
+@2519|Diğer harflerde ل okunur: الْكِتَاب «el-kitāb», الْمَطْبَخ «el-maṭbaḫ».
+@2520|Var, yok ve fiyat
+@2521|عِنْدِي bende var
+@2522|«Var» fiili yerine عِنْدَ (yanında) kullanılır: عِنْدِي bende var, عِنْدَكَ sende var.
+@2523|لَيْسَ değil / yok
+@2524|Olumsuzluk için لَيْسَ: لَيْسَ عِنْدِي bende yok.
+@2525|Fiyat sorma
+@2526|بِكَمْ هَذَا؟ Bu kaç para? Cevap: بِعَشَرَةِ آلَافٍ...
+@2527|أُرِيدُ أَنْ + fiil
+@2528|«...mek istiyorum»: أُرِيدُ أَنْ أَشْتَرِيَ satın almak istiyorum.
+@2529|Yön ve emir
+@2530|Emir
+@2531|اذْهَبْ git (erkeğe), اذْهَبِي git (kadına). يَمِينًا / يَسَارًا sağa / sola.
+@2532|إِلَى yönünde, -e
+@2533|Yön için إِلَى: إِلَى الْمَدْرَسَةِ okula.
+@2534|Yakın ve uzak
+@2535|قَرِيبٌ مِنْ ...e yakın, بَعِيدٌ عَنْ ...den uzak.
+@2536|Fiil: şimdiki ve geçmiş zaman
+@2537|Şimdiki zaman kişileri
+@2538|Fiilin başındaki harf kişiyi gösterir: أَـ ben, تَـ sen/o (kadın), يَـ o (erkek), نَـ biz. أُحِبُّ severim, نَشْرَبُ içeriz.
+@2539|«...i severim»: أُحِبُّ + isim ya da أُحِبُّ أَنْ + fiil; «tercih ederim»: أُفَضِّلُ.
+@2540|Geçmiş zaman
+@2541|Geçmiş zamanda kişi sondaki ekle belli olur: ذَهَبْتُ gittim, ذَهَبْنَا gittik, طَلَبَ (erkek) sipariş etti, طَلَبَتْ (kadın) sipariş etti.
+@2542|Karşılaştırma ve hayranlık
+@2543|Karşılaştırma derecesi
+@2544|أَفْعَلُ مِنْ «...den daha ...»: أَطْوَلُ مِنِّي benden daha uzun.
+@2545|En üstünlük derecesi
+@2546|أَفْعَلُ + isim «en ...»: أَكْبَرُ مُدُنِ en büyük şehri.
+@2547|Hayranlık: مَا أَفْعَلَ
+@2548|«Ne kadar ...!»: مَا أَجْمَلَ هَذَا الْمَنْظَرَ!
+@2549|Gelecek zaman سَـ
+@2550|Fiilin başına سَـ gelirse gelecek zaman olur: سَنَرْجِعُ döneceğiz.
+@2551|Amaç, şart ve «idi»
+@2552|سَـ ve سَوْفَ
+@2553|İkisi de gelecek zamandır. سَوْفَ biraz daha uzak gelecek içindir: وَسَوْفَ أُسَافِرُ.
+@2554|لِكَيْ ...mek için
+@2555|Amaç: لِكَيْ لَا أَتَأَخَّرَ gecikmemek için.
+@2556|كَانَ idi
+@2557|كَانَ kelimesinden sonra sıfat -an ile gelir: كَانَ الْجَوُّ حَارًّا hava sıcaktı.
+@2558|İkil (iki kişi)
+@2559|İki kişiye seslenme: أَنْتُمَا, fiilde ـتُمَا / ـا: تَفَضَّلَا buyurun (ikiniz).
+@2560|Edilgen çatı ve ilgi zamiri
+@2561|Edilgen fiil
+@2562|İşi yapan söylenmezse: فُتِحَتْ مَصَانِعُ fabrikalar açıldı, يُطْبَخُ pişirilir.
+@2563|Nispet sıfatı ـِيّ
+@2564|Yer ya da milletten sıfat yapılır: أُوزْبَكِسْتَان → أُوزْبَكِيّ, عَرَب → عَرَبِيّ.
+@2565|«...en, ...an» anlamındaki ilgi zamiri: الْإِنْسَانُ الَّذِي يَصِلُ فِي الْوَقْتِ zamanında gelen insan.
+@2566|Fikir bildirme ve bağlaçlar
+@2567|Fikir bildirme
+@2568|فِي رَأْيِي bence, أَعْتَقِدُ أَنَّ ... olduğunu düşünüyorum, أَتَّفِقُ مَعَكَ sana katılıyorum, لَا أُوَافِقُ katılmıyorum.
+@2569|«...e gelince, ...»: أَمَّا مُعَارِضُوهُ فَيَرَوْنَ karşı çıkanlar ise ... düşünüyor.
+@2570|«... değil, bilakis ...»: الْحَلُّ لَيْسَ فِي اللَّوْمِ، بَلْ فِي ...
+@2571|Bu edatlardan sonraki isim -a ile biter: لَا شَكَّ أَنَّ الْهَاتِفَ ...
+@2572|Mastar ve birleşik cümle
+@2573|Mastar (eylem adı)
+@2574|Fiilden türeyen isim: عَلَّمَ → التَّعْلِيم (eğitim), اسْتَخْدَمَ → الِاسْتِخْدَام (kullanım).
+@2575|لَنْ gelecekte olumsuzluk
+@2576|لَنْ + fiil gelecek zamanın olumsuzudur, «...meyecek»: لَنْ يَخْسَرَ kaybetmeyecek.
+@2577|Tavsiye verme
+@2578|جَرِّبْ أَنْ ...meyi dene, يَجِبُ أَنْ ...mek gerekir.
+@2579|Şart: مَنْ ...
+@2580|«Kim ... yaparsa, ...»: مَنْ يَتَعَلَّمُ بِاسْتِمْرَارٍ لَنْ يَخْسَرَ.
+@2584|Yavaş
+@2586|bölüm
+@2604|Seri dondurucu
+@2628|Üç görevi de tamamlarsan: büyük sandık ve seri dondurucu
+@2640|Üç görev de tamamlandı! Ek ödül: 1 seri dondurucu.
+@2641|sabâhu'l-hayr
+@2676|gün ders yapmadın ama seri dondurucu serini korudu.
+@2724|Hafif
+@2726|Normal
+@2728|Ciddi
+@2730|Yoğun
+@2843|radyo
+@2879|Açık
+@2973|Mükemmel
+izladi|aradı
+mustahkam turdi|sağlam durdu
+oʻqidi (dars qildi)|okudu (ders çalıştı)
+chiqdi|çıktı
+ichdi|içti
+sabr qildi|sabretti
+qoʻriqladi|korudu, bekçilik etti
+ochdi|açtı
+pishirdi|pişirdi
+bildi, tanidi|bildi, tanıdı
+ekdi (daraxt)|dikti (ağaç)
+yiqildi|düştü
+yozdi|yazdı
+ketdi|gitti
+oʻtirdi|oturdu
+oʻgʻil bola|erkek çocuk
+qoʻl|el
+baa (choʻziq)|baa (uzun)
+bii (choʻziq)|bii (uzun)
+buu (choʻziq)|buu (uzun)
+naa (choʻziq)|naa (uzun)
+nii (choʻziq)|nii (uzun)
+nuu (choʻziq)|nuu (uzun)
+bun (tanvin)|bun (tenvin)
+bin (tanvin)|bin (tenvin)
+ban (tanvin)|ban (tenvin)
+eshik (aniq: «al-»)|kapı (belirli: «el-»)
+oy (osmondagi)|ay (gökteki)
+quyosh (aniq: «al-»)|güneş (belirli: «el-»)
+nur|nur, ışık
+Soʻz oxiridagi ikki zamma (ـٌ) — tanvin, «-un» deb oʻqiladi.|Kelime sonundaki iki damme (ـٌ) tenvindir, «-un» okunur.
+Harakatli harfdan keyingi ا unlini choʻzadi: تَا — «taa».|Harekeli harften sonraki ا ünlüyü uzatır: تَا «taa».
+Uchala harf ham fatha bilan: ba-ḥa-s̱a.|Üç harf de fethalı: ba-ḥa-s̱a.
+Oʻrtadagi harf kasra bilan: sha-ri-ba.|Ortadaki harf kesralı: şa-ri-ba.
+Fathadan keyin ا — «a» choʻziladi: baa.|Fethadan sonra ا gelirse «a» uzar: baa.
+Kasradan keyin ي — «i» choʻziladi: bii.|Kesradan sonra ي gelirse «i» uzar: bii.
+Zammadan keyin و — «u» choʻziladi: buu.|Dammeden sonra و gelirse «u» uzar: buu.
+Ikki zamma — «-un».|İki damme: «-un».
+Ikki kasra — «-in».|İki kesra: «-in».
+Ikki fatha — «-an». Odatda ortidan ا yoziladi, lekin u oʻqilmaydi.|İki fetha: «-an». Genellikle ardından ا yazılır ama okunmaz.
+ال — «al-» aniqlik qoʻshimchasi. ب — oy harfi, ل oʻqiladi: al-baab.|ال «el-» belirlilik takısıdır. ب ay harfidir, ل okunur: el-bāb.
+ق — oy harfi: ل aniq eshitiladi.|ق ay harfidir: ل açıkça duyulur.
+ش — quyosh harfi: ل oʻqilmaydi, ش ikki marta aytiladi.|ش güneş harfidir: ل okunmaz, ش iki kere söylenir.
+ن — quyosh harfi: «an-nuur».|ن güneş harfidir: «en-nūr».
+Soʻz oxiridagi ة — ta marbuta. Toʻxtaganda «h» kabi, ulanganda «t» deb oʻqiladi.|Kelime sonundaki ة te marbutadır. Durunca «h» gibi, devam edince «t» okunur.
+Arabcha nol — kichik nuqta: ٠|Arapça sıfır küçük bir noktadır: ٠
+Raqamlar ham chapdan oʻngga oʻqiladi: ١٢ = 12.|Rakamlar soldan sağa okunur: ١٢ = 12.
+٢ (2) va ٣ (3) ni adashtirmang: ٣ da tepasida ikki tishcha bor.|٢ (2) ile ٣ (3) rakamını karıştırma: ٣ rakamının üstünde iki diş var.
+٤ (4) va ٦ (6) oʻxshash — ٤ ning tepasida ikki burilish bor.|٤ (4) ile ٦ (6) benzer: ٤ rakamının üstünde iki kıvrım var.
+٥ — beshi kichik doirachaga oʻxshaydi. Uni ٠ (nol) bilan adashtirmang.|٥ (beş) küçük bir daireye benzer. Onu ٠ (sıfır) ile karıştırma.
+٦ — ٧ ning teskarisi emas: tepasi chapga egilgan.|٦ rakamı ٧ rakamının tersi değildir: tepesi sola kıvrıktır.
+٧ — V harfiga oʻxshaydi.|٧ V harfine benzer.
+٨ — ٧ ning teskarisi (ochiq tomoni pastda).|٨ rakamı ٧ rakamının tersidir (açık tarafı aşağıda).
+Ikki xonali sonlar ham chapdan oʻngga: ١٠ = 10.|İki basamaklı sayılar da soldan sağa: ١٠ = 10.
+11–19: birlik + عَشَرَ (oʻn).|11–19: birler + عَشَرَ (on).
+مِائَة — yozilgan ا oʻqilmaydi: «miʼa».|مِائَة kelimesinde yazılan ا okunmaz: «miʼe».
+Oʻnliklar -uuna bilan tugaydi: ʼishruuna (20), s̱alaas̱uuna (30).|Onluklar -ūne ile biter: ʼişrūne (20), s̱elās̱ūne (30).
+Harf 4 xil koʻrinishda yoziladi|Harf 4 şekilde yazılır
+Arab harflari soʻzda qoʻshni harflarga ulanib yoziladi. Shuning uchun bitta harfning 4 ta shakli bor: alohida, soʻz boshida, oʻrtasida va oxirida. Pastdagi jadvalda har bir harfning shakllari bor.|Arap harfleri kelime içinde komşu harflere bitişerek yazılır. Bu yüzden bir harfin 4 şekli vardır: yalın, başta, ortada ve sonda. Aşağıdaki tabloda her harfin şekilleri var.
+Bā: alohida · boshida · oʻrtasida · oxirida|Bā: yalın · başta · ortada · sonda
+Boʻgʻin: harf + harakat|Hece: harf + hareke
+Harfga harakat qoʻyilsa, boʻgʻin hosil boʻladi. Fatha (ـَ) — «a», kasra (ـِ) — «i», zamma (ـُ) — «u». Avval boʻgʻinlarni, keyin ulardan soʻzlarni oʻqiymiz.|Harfe hareke konunca hece oluşur. Fetha (ـَ) «a», kesra (ـِ) «i», damme (ـُ) «u». Önce heceleri, sonra onlardan oluşan kelimeleri okuruz.
+ba-ḥa-s̱a — izladi|ba-ḥa-s̱a — aradı
+Choʻziq «aa» uchun ishlatiladi, hamza (ء) uchun tayanch boʻladi.|Uzun «aa» için kullanılır, hemzeye (ء) taşıyıcı olur.
+Oʻzbekcha «b».|Türkçe «b».
+Oʻzbekcha «t».|Türkçe «t».
+Inglizcha «think» dagi «th»: til uchi tishlar orasida.|İngilizce «think»teki «th»: dil ucu dişlerin arasında.
+Oʻzbekcha «j» (joʻja dagi kabi).|Türkçe «c».
+Boʻgʻizdan, nafasni siqib chiqariladigan kuchli «h». Oʻzbek tilida yoʻq.|Boğazdan, nefesi sıkarak çıkarılan güçlü «h». Türkçede yok.
+Oʻzbekcha «x».|Hırıltılı «h» (Almanca «Bach» gibi).
+Ulanmaydigan harfdan keyin|Bitişmeyen harften sonra
+د ذ ر ز dan keyingi harf yangi soʻz boshlanayotgandek, «boshida» shaklida yoziladi. Masalan, دَرَسَ da ر dan keyin س alohida turibdi.|د ذ ر ز harflerinden sonraki harf, yeni bir kelime başlıyormuş gibi «başta» şekliyle yazılır. Örneğin دَرَسَ kelimesinde ر harfinden sonra س ayrı durur.
+da-ra-sa — oʻqidi|da-ra-sa — okudu
+xa-ra-ja — chiqdi|ḫa-ra-ca — çıktı
+Oʻzbekcha «d».|Türkçe «d».
+Inglizcha «this» dagi «th»: til tishlar orasida, ovoz bilan.|İngilizce «this»teki «th»: dil dişlerin arasında, sesli.
+Oʻzbekcha «r».|Türkçe «r».
+Oʻzbekcha «z».|Türkçe «z».
+Oʻzbekcha «s».|Türkçe «s».
+Oʻzbekcha «sh».|Türkçe «ş».
+Qalin «s»: til orqasi koʻtariladi, ogʻiz «toʻla».|Kalın «s»: dilin arkası kalkar, ağız «dolu».
+Qalin harfdan keyingi unli|Kalın harften sonraki ünlü
+ص ض ط ظ ق dan keyin fatha «o» ga yaqinroq, qalin eshitiladi: طَ — «ṭa», lekin ogʻiz toʻla. ت va ط ni, س va ص ni juft qilib tinglab, farqini sezing.|ص ض ط ظ ق harflerinden sonra fetha kalın duyulur, diğerlerinden sonra ise «e»ye yaklaşır: طَ «ṭa», ama تَ «te»ye yakın. ت ile ط, س ile ص harflerini çift çift dinleyip farkı duy.
+ta (ingichka)|ta (ince)
+ṭa (qalin)|ṭa (kalın)
+sa (ingichka)|sa (ince)
+ṣa (qalin)|ṣa (kalın)
+Qalin «ẕ» (til tishlar orasida, qalin).|Kalın «ẕ» (dil dişlerin arasında, kalın).
+Boʻgʻizni siqib chiqariladigan tovush. Oʻzbek tilida yoʻq — koʻp tinglang.|Boğazı sıkarak çıkarılan ses. Türkçede yok, bol bol dinle.
+Oʻzbekcha «gʻ».|Boğazdan gelen güçlü «ğ».
+Oʻzbekcha «f».|Türkçe «f».
+Til orqasi bilan chuqur «q». «g» yoki «k» emas.|Dilin arkasıyla derin «k». «g» ya da ince «k» değil.
+Endi istalgan soʻzni oʻqiy olasiz|Artık istediğin kelimeyi okuyabilirsin
+28 ta harfning hammasini bildingiz! Harakatli soʻzni boʻgʻinlarga boʻlib oʻqing: كَتَبَ — ka-ta-ba.|28 harfin hepsini öğrendin! Harekeli kelimeyi hecelere bölerek oku: كَتَبَ ka-ta-ba.
+ka-ta-ba — yozdi|ka-ta-ba — yazdı
+ja-la-sa — oʻtirdi|ca-la-sa — oturdu
+Oʻzbekcha «k».|Türkçe ince «k» (kedi).
+Oʻzbekcha «l».|Türkçe ince «l».
+Oʻzbekcha «m».|Türkçe «m».
+Oʻzbekcha «n».|Türkçe «n».
+Yengil «h», nafas bilan (ح dan yumshoq).|Hafif «h», nefesle (ح harfinden yumuşak).
+Undosh «v» (w) yoki choʻziq «uu».|Ünsüz «v» (w) ya da uzun «uu».
+Undosh «y» yoki choʻziq «ii».|Ünsüz «y» ya da uzun «ii».
+Choʻziq unlilar: ا و ي|Uzun ünlüler: ا و ي
+Fathadan keyin ا, kasradan keyin ي, zammadan keyin و kelsa, unli ikki baravar choʻziladi: بَا — baa, بِي — bii, بُو — buu.|Fethadan sonra ا, kesradan sonra ي, dammeden sonra و gelirse ünlü iki kat uzar: بَا baa, بِي bii, بُو buu.
+baa|baa
+bii|bii
+buu|buu
+ال: quyosh va oy harflari|ال: güneş ve ay harfleri
+ال dan keyin oy harflari kelsa ل oʻqiladi (al-baab). Quyosh harflari (ت ث د ذ ر ز س ش ص ض ط ظ ل ن) kelsa, ل oʻqilmaydi va keyingi harf ikki marta aytiladi (ash-shams).|ال takısından sonra ay harfi gelirse ل okunur (el-bāb). Güneş harfi (ت ث د ذ ر ز س ش ص ض ط ظ ل ن) gelirse ل okunmaz ve sonraki harf iki kere söylenir (eş-şems).
+al-qamar — oy|el-kamer — ay
+ash-shams — quyosh|eş-şems — güneş
+ة — ta marbuta|ة te marbuta
+Soʻz oxiridagi ة (ikki nuqtali ه) koʻpincha ayol jinsini bildiradi. Toʻxtab oʻqilsa «h»/«a», davom etib oʻqilsa «t» eshitiladi: مَدْرَسَةٌ — madrasatun.|Kelime sonundaki ة (iki noktalı ه) çoğunlukla dişil olduğunu gösterir. Durulursa «h»/«e», devam edilirse «t» duyulur: مَدْرَسَةٌ medresetün.
+madrasatun — maktab|medresetün — okul
+Arabcha raqamlar va sonlar|Arapça rakamlar ve sayılar
+Raqamlar chapdan oʻngga|Rakamlar soldan sağa
+Arab yozuvi oʻngdan chapga yozilsa ham, raqamlar chapdan oʻngga yoziladi: ٢٠٢٦ = 2026. Arab davlatlarida bu raqamlar (٠١٢٣) ham, biz biladigan raqamlar (0123) ham ishlatiladi.|Arap yazısı sağdan sola yazılsa da rakamlar soldan sağa yazılır: ٢٠٢٦ = 2026. Arap ülkelerinde hem bu rakamlar (٠١٢٣) hem bildiğimiz rakamlar (0123) kullanılır.
+Adashtiriladigan raqamlar|Karıştırılan rakamlar
+٠ (nol) — nuqta, ٥ (besh) — doiracha. ٢ (2) da bitta, ٣ (3) da ikkita tishcha. ٧ (7) va ٨ (8) bir-birining teskarisi. ٤ (4) va ٦ (6) ga diqqat qiling.|٠ (sıfır) nokta, ٥ (beş) küçük dairedir. ٢ (2) bir, ٣ (3) iki dişlidir. ٧ (7) ve ٨ (8) birbirinin tersidir. ٤ (4) ve ٦ (6) rakamlarına dikkat et.
+11 dan 19 gacha|11'den 19'a kadar
+Birlik + عَشَرَ (oʻn): ثَلَاثَةَ عَشَرَ — oʻn uch. Faqat 11 (أَحَدَ عَشَرَ) va 12 (اثْنَا عَشَرَ) biroz boshqacha.|Birler + عَشَرَ (on): ثَلَاثَةَ عَشَرَ on üç. Yalnızca 11 (أَحَدَ عَشَرَ) ve 12 (اثْنَا عَشَرَ) biraz farklıdır.
+Oʻnliklar, yuz va ming|Onluklar, yüz ve bin
+Oʻnliklar -uuna bilan tugaydi: ثَلَاثُونَ (30), خَمْسُونَ (50). 20 — عِشْرُونَ. 100 — مِائَة, 1000 — أَلْف.|Onluklar -ūne ile biter: ثَلَاثُونَ (30), خَمْسُونَ (50). 20: عِشْرُونَ. 100: مِائَة, 1000: أَلْف.
+Harfning baʼzi qismlari chizilmadi. Kulrang shaklning hammasidan yuring.|Harfin bazı kısımları çizilmedi. Gri şeklin tamamının üstünden geç.
+ba (fatha — «a»)|ba (fetha: «a»)
+bi (kasra — «i»)|bi (kesra: «i»)
+bu (zamma — «u»)|bu (damme: «u»)
+eshik|kapı
+qalam|kalem
+quyosh|güneş
+gul|gül
+kitob|kitap
+ba|ba
+oʻgʻil bola|erkek çocuk
+yigirma|yirmi
+oʻttiz|otuz
+qirq|kırk
+suhbat|diyalog

@@ -38,7 +38,7 @@ D1 = [
     ("z", "أَنَا مُعَلِّمَةٌ فِي مَدْرَسَةٍ.", "Men maktabda oʻqituvchiman."),
     ("m", "عَمَلٌ جَمِيلٌ!", "Chiroyli kasb!")])],
   ("e", "فِي حَيِّنَا جِيرَانٌ كَثِيرُونَ. هَذَا الرَّجُلُ خَبَّازٌ، يَعْمَلُ فِي الْمَخْبَزِ. وَذَلِكَ الرَّجُلُ نَجَّارٌ. وَهَذِهِ الْمَرْأَةُ طَبِيبَةٌ، تَعْمَلُ فِي الْمُسْتَشْفَى. كُلُّ عَمَلٍ مُهِمٌّ.",
-   "Mahallamizda qoʻshnilar koʻp. Bu kishi novvoy, nonvoyxonada ishlaydi. Anavi kishi duradgor. Bu ayol shifokor, kasalxonada ishlaydi. Har bir ish muhim.")),
+   "Mahallamizda qoʻshnilar koʻp. Bu kishi novvoy, novvoyxonada ishlaydi. Anavi kishi duradgor. Bu ayol shifokor, kasalxonada ishlaydi. Har bir ish muhim.")),
  ("s6", "Qurilmalar", "الْأَجْهِزَةُ", "smartphone", [
    ("Yangi telefon", [
     ("s", "هَلْ هَذَا هَاتِفُكَ الْجَدِيدُ؟", "Bu yangi telefoningizmi?"),
@@ -55,7 +55,7 @@ D1 = [
     ("m", "وَهَلْ عِنْدَكِ سَمَّاعَاتٌ؟", "Quloqchiningiz bormi?"),
     ("z", "نَعَمْ، فِي حَقِيبَتِي.", "Ha, sumkamda.")])],
   ("e", "فِي بَيْتِنَا أَجْهِزَةٌ كَثِيرَةٌ. فِي غُرْفَةِ الْجُلُوسِ تِلْفَازٌ كَبِيرٌ. فِي الْمَطْبَخِ ثَلَّاجَةٌ وَغَسَّالَةٌ. وَلِكُلِّ وَاحِدٍ مِنَّا هَاتِفٌ.",
-   "Uyimizda qurilmalar koʻp. Mehmonxonada katta televizor bor. Oshxonada muzlatgich va kir yuvish mashinasi bor. Har birimizning telefonimiz bor.")),
+   "Uyimizda qurilmalar koʻp. Mehmonxonada katta televizor bor. Oshxonada muzlatkich va kir yuvish mashinasi bor. Har birimizning telefonimiz bor.")),
  ("s7", "Ranglar va kiyim", "الْأَلْوَانُ وَالْمَلَابِسُ", "palette", [
    ("Qanday rangda?", [
     ("a", "مَا لَوْنُ قَمِيصِكَ الْجَدِيدِ؟", "Yangi koʻylagingiz qanday rangda?"),
@@ -158,7 +158,7 @@ D1 = [
     ("z", "كَمْ دَقِيقَةً مَشْيًا؟", "Piyoda necha daqiqa?"),
     ("m", "خَمْسُ دَقَائِقَ فَقَطْ.", "Atigi besh daqiqa.")])],
   ("e", "بَيْتِي قَرِيبٌ مِنَ الْجَامِعَةِ. أَخْرُجُ مِنَ الْبَيْتِ وَأَمْشِي مُسْتَقِيمًا. عِنْدَ الْمَخْبَزِ آخُذُ الْيَسَارَ. الْجَامِعَةُ أَمَامَ الْحَدِيقَةِ الْكَبِيرَةِ.",
-   "Uyim universitetga yaqin. Uydan chiqib toʻgʻriga yuraman. Nonvoyxona oldida chapga buraman. Universitet katta bogʻ roʻparasida.")),
+   "Uyim universitetga yaqin. Uydan chiqib toʻgʻriga yuraman. Novvoyxona oldida chapga buraman. Universitet katta bogʻ roʻparasida.")),
  ("s13", "Shaharda", "فِي الْمَدِينَةِ", "building-2", [
    ("Samarqand", [
     ("s", "هَلْ زُرْتَ سَمَرْقَنْد؟", "Samarqandga borganmisiz?"),
@@ -217,7 +217,7 @@ D2 = [
    ("Nima yeymiz?", [
     ("a", "هَذَا مَطْعَمٌ جَيِّدٌ. هَيَّا نَجْلِسْ هُنَا.", "Bu yaxshi restoran. Keling, shu yerga oʻtiramiz."),
     ("s", "مَاذَا تُحِبُّ أَنْ تَأْكُلَ يَا جَاسُور؟", "Nima yeyishni xohlaysiz, Jasur?"),
-    ("j", "أُحِبُّ أَنْ آكُلَ الدَّجَاجَ الْمَشْوِيَّ.", "Qovurilgan tovuq yeyishni xohlayman."),
+    ("j", "أُحِبُّ أَنْ آكُلَ الدَّجَاجَ الْمَشْوِيَّ.", "Grilda pishirilgan tovuq yeyishni xohlayman."),
     ("a", "وَأَنَا أُفَضِّلُ السَّمَكَ. وَأَنْتَ يَا سَرْدَار؟", "Men baliqni afzal koʻraman. Siz-chi, Sardor?"),
     ("s", "أَنَا جَائِعٌ جِدًّا، أُرِيدُ الْبِلَافَ!", "Men juda ochman, palov xohlayman!"),
     ("j", "وَمَاذَا نَشْرَبُ؟", "Nima ichamiz?"),
@@ -461,7 +461,7 @@ D2 = [
     ("n", "سَمَرْقَنْد وَبُخَارَى وَخِيوَة.", "Samarqand, Buxoro va Xiva."),
     ("m", "يَأْتِي إِلَيْهَا سُيَّاحٌ مِنْ كُلِّ الْعَالَمِ.", "Ularga butun dunyodan sayyohlar keladi.")])],
   ("e", "تَقَعُ أُوزْبَكِسْتَان فِي آسِيَا الْوُسْطَى. فِيهَا نَهْرَانِ كَبِيرَانِ: آمُو دَارْيَا وَسِيرْ دَارْيَا. يَشْتَهِرُ الْبَلَدُ بِالْقُطْنِ وَالْفَوَاكِهِ اللَّذِيذَةِ، مِثْلِ الْبِطِّيخِ وَالْعِنَبِ وَالرُّمَّانِ. وَأَهْلُهُ مَعْرُوفُونَ بِالْكَرَمِ.",
-   "Oʻzbekiston Markaziy Osiyoda joylashgan. Unda ikkita katta daryo bor: Amudaryo va Sirdaryo. Mamlakat paxtasi va qovun, uzum, anor kabi mazali mevalari bilan mashhur. Xalqi saxiyligi bilan tanilgan.")),
+   "Oʻzbekiston Markaziy Osiyoda joylashgan. Unda ikkita katta daryo bor: Amudaryo va Sirdaryo. Mamlakat paxtasi va tarvuz, uzum, anor kabi mazali mevalari bilan mashhur. Xalqi saxiyligi bilan tanilgan.")),
  ("s30", "Shifokor qabulida", "عِنْدَ الطَّبِيبِ", "stethoscope", [
    ("Nimadan shikoyat qilasiz?", [
     ("sh", "مِمَّ تَشْكُو؟", "Nimadan shikoyat qilasiz?"),

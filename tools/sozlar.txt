@@ -370,7 +370,7 @@ s29|تَقَعُ|joylashgan
 s29|آسِيَا الْوُسْطَى|Markaziy Osiyo
 s29|يَشْتَهِرُ بِـ|...bilan mashhur
 s29|بَلَدٌ|mamlakat
-s29|بِطِّيخٌ|tarvuz, qovun
+s29|بِطِّيخٌ|tarvuz
 s29|عِنَبٌ|uzum
 s29|رُمَّانٌ|anor
 s29|كَرَمٌ|saxiylik
@@ -679,7 +679,7 @@ s46|نَجَاحٌ|muvaffaqiyat
 s46|تَوَاصُلٌ|muloqot
 s46|يَحْتَاجُ إِلَى|...ga muhtoj
 s46|أَعْتَقِدُ|o'ylayman, ishonaman
-s46|تَنْظِيمٌ|tartib, tashkillik
+s46|تَنْظِيمٌ|tartib, tashkil etish
 s46|اِسْتِمْرَارٌ|davomiylik
 s46|مَعْرِفَةٌ|bilim
 s46|يَعْتَمِدُ عَلَى|...ga tayanadi

@@ -237,7 +237,7 @@
 570|Central Asia|Центральная Азия
 571|famous for…|известен своим…
 572|country|страна
-573|melon, watermelon|дыня, арбуз
+573|watermelon|арбуз
 574|grapes|виноград
 575|pomegranate|гранат
 576|generosity|щедрость

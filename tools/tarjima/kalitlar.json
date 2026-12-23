@@ -2334,7 +2334,7 @@
 "i": 388
 },
 {
-"k": "toʻrtburchak",
+"k": "toʻgʻri toʻrtburchak",
 "tur": "soz",
 "ar": "مُسْتَطِيلٌ",
 "i": 389
@@ -3438,7 +3438,7 @@
 "i": 572
 },
 {
-"k": "tarvuz, qovun",
+"k": "tarvuz",
 "tur": "soz",
 "ar": "بِطِّيخٌ",
 "i": 573
@@ -4278,7 +4278,7 @@
 "i": 712
 },
 {
-"k": "umid qilaman",
+"k": "tilayman, umid qilaman",
 "tur": "soz",
 "ar": "أَتَمَنَّى",
 "i": 713
@@ -5256,7 +5256,7 @@
 "i": 875
 },
 {
-"k": "tartib, tashkillik",
+"k": "tartib, tashkil etish",
 "tur": "soz",
 "ar": "تَنْظِيمٌ",
 "i": 876
@@ -7980,7 +7980,7 @@
 "i": 1329
 },
 {
-"k": "Mahallamizda qoʻshnilar koʻp. Bu kishi novvoy, nonvoyxonada ishlaydi. Anavi kishi duradgor. Bu ayol shifokor, kasalxonada ishlaydi. Har bir ish muhim.",
+"k": "Mahallamizda qoʻshnilar koʻp. Bu kishi novvoy, novvoyxonada ishlaydi. Anavi kishi duradgor. Bu ayol shifokor, kasalxonada ishlaydi. Har bir ish muhim.",
 "tur": "matn",
 "ar": "فِي حَيِّنَا جِيرَانٌ كَثِيرُونَ. هَذَا الرَّجُلُ خَبَّازٌ، يَعْمَلُ فِي الْمَخْبَزِ. وَذَلِكَ الرَّجُلُ نَجَّارٌ. وَهَذِهِ الْمَرْأَةُ طَبِيبَةٌ، تَعْمَلُ فِي الْمُسْتَشْفَى. كُلُّ عَمَلٍ مُهِمٌّ.",
 "i": 1330
@@ -7992,7 +7992,7 @@
 "i": 1331
 },
 {
-"k": "Bu kishi novvoy, nonvoyxonada ishlaydi.",
+"k": "Bu kishi novvoy, novvoyxonada ishlaydi.",
 "tur": "qator",
 "ar": "هَذَا الرَّجُلُ خَبَّازٌ، يَعْمَلُ فِي الْمَخْبَزِ.",
 "i": 1332
@@ -8106,7 +8106,7 @@
 "i": 1350
 },
 {
-"k": "Uyimizda qurilmalar koʻp. Mehmonxonada katta televizor bor. Oshxonada muzlatgich va kir yuvish mashinasi bor. Har birimizning telefonimiz bor.",
+"k": "Uyimizda qurilmalar koʻp. Mehmonxonada katta televizor bor. Oshxonada muzlatkich va kir yuvish mashinasi bor. Har birimizning telefonimiz bor.",
 "tur": "matn",
 "ar": "فِي بَيْتِنَا أَجْهِزَةٌ كَثِيرَةٌ. فِي غُرْفَةِ الْجُلُوسِ تِلْفَازٌ كَبِيرٌ. فِي الْمَطْبَخِ ثَلَّاجَةٌ وَغَسَّالَةٌ. وَلِكُلِّ وَاحِدٍ مِنَّا هَاتِفٌ.",
 "i": 1351
@@ -8124,7 +8124,7 @@
 "i": 1353
 },
 {
-"k": "Oshxonada muzlatgich va kir yuvish mashinasi bor.",
+"k": "Oshxonada muzlatkich va kir yuvish mashinasi bor.",
 "tur": "qator",
 "ar": "فِي الْمَطْبَخِ ثَلَّاجَةٌ وَغَسَّالَةٌ.",
 "i": 1354
@@ -8796,7 +8796,7 @@
 "i": 1465
 },
 {
-"k": "Uyim universitetga yaqin. Uydan chiqib toʻgʻriga yuraman. Nonvoyxona oldida chapga buraman. Universitet katta bogʻ roʻparasida.",
+"k": "Uyim universitetga yaqin. Uydan chiqib toʻgʻriga yuraman. Novvoyxona oldida chapga buraman. Universitet katta bogʻ roʻparasida.",
 "tur": "matn",
 "ar": "بَيْتِي قَرِيبٌ مِنَ الْجَامِعَةِ. أَخْرُجُ مِنَ الْبَيْتِ وَأَمْشِي مُسْتَقِيمًا. عِنْدَ الْمَخْبَزِ آخُذُ الْيَسَارَ. الْجَامِعَةُ أَمَامَ الْحَدِيقَةِ الْكَبِيرَةِ.",
 "i": 1466
@@ -8814,7 +8814,7 @@
 "i": 1468
 },
 {
-"k": "Nonvoyxona oldida chapga buraman.",
+"k": "Novvoyxona oldida chapga buraman.",
 "tur": "qator",
 "ar": "عِنْدَ الْمَخْبَزِ آخُذُ الْيَسَارَ.",
 "i": 1469
@@ -9204,7 +9204,7 @@
 "i": 1533
 },
 {
-"k": "Qovurilgan tovuq yeyishni xohlayman.",
+"k": "Grilda pishirilgan tovuq yeyishni xohlayman.",
 "tur": "qator",
 "ar": "أُحِبُّ أَنْ آكُلَ الدَّجَاجَ الْمَشْوِيَّ.",
 "i": 1534
@@ -10860,7 +10860,7 @@
 "i": 1809
 },
 {
-"k": "Oʻzbekiston Markaziy Osiyoda joylashgan. Unda ikkita katta daryo bor: Amudaryo va Sirdaryo. Mamlakat paxtasi va qovun, uzum, anor kabi mazali mevalari bilan mashhur. Xalqi saxiyligi bilan tanilgan.",
+"k": "Oʻzbekiston Markaziy Osiyoda joylashgan. Unda ikkita katta daryo bor: Amudaryo va Sirdaryo. Mamlakat paxtasi va tarvuz, uzum, anor kabi mazali mevalari bilan mashhur. Xalqi saxiyligi bilan tanilgan.",
 "tur": "matn",
 "ar": "تَقَعُ أُوزْبَكِسْتَان فِي آسِيَا الْوُسْطَى. فِيهَا نَهْرَانِ كَبِيرَانِ: آمُو دَارْيَا وَسِيرْ دَارْيَا. يَشْتَهِرُ الْبَلَدُ بِالْقُطْنِ وَالْفَوَاكِهِ اللَّذِيذَةِ، مِثْلِ الْبِطِّيخِ وَالْعِنَبِ وَالرُّمَّانِ. وَأَهْلُهُ مَعْرُوفُونَ بِالْكَرَمِ.",
 "i": 1810
@@ -10878,7 +10878,7 @@
 "i": 1812
 },
 {
-"k": "Mamlakat paxtasi va qovun, uzum, anor kabi mazali mevalari bilan mashhur.",
+"k": "Mamlakat paxtasi va tarvuz, uzum, anor kabi mazali mevalari bilan mashhur.",
 "tur": "qator",
 "ar": "يَشْتَهِرُ الْبَلَدُ بِالْقُطْنِ وَالْفَوَاكِهِ اللَّذِيذَةِ، مِثْلِ الْبِطِّيخِ وَالْعِنَبِ وَالرُّمَّانِ.",
 "i": 1813
@@ -15234,7 +15234,7 @@
 "i": 2538
 },
 {
-"k": "«...ni yoqtiraman» — أُحِبُّ أَنْ + feʼl yoki ot; «afzal koʻraman» — أُفَضِّلُ.",
+"k": "«...ni yoqtiraman» — أُحِبُّ + ot yoki أُحِبُّ أَنْ + feʼl; «afzal koʻraman» — أُفَضِّلُ.",
 "tur": "qoida",
 "ar": "",
 "i": 2539
@@ -15456,7 +15456,7 @@
 "i": 2575
 },
 {
-"k": "لَنْ + feʼl: «hech qachon ...maydi»: لَنْ يَخْسَرَ — yutqazmaydi.",
+"k": "لَنْ + feʼl — kelasi zamon inkori, «...maydi»: لَنْ يَخْسَرَ — yutqazmaydi.",
 "tur": "qoida",
 "ar": "",
 "i": 2576
@@ -15624,7 +15624,7 @@
 "i": 2603
 },
 {
-"k": "Seriya muzlatgichi",
+"k": "Seriya muzlatkichi",
 "tur": "ui",
 "ar": "",
 "i": 2604
@@ -15768,7 +15768,7 @@
 "i": 2627
 },
 {
-"k": "Uchala vazifani bajarsangiz — katta sandiq va seriya muzlatgichi",
+"k": "Uchala vazifani bajarsangiz — katta sandiq va seriya muzlatkichi",
 "tur": "ui",
 "ar": "",
 "i": 2628
@@ -15840,7 +15840,7 @@
 "i": 2639
 },
 {
-"k": "Uchala vazifa bajarildi! Qoʻshimcha: 1 ta seriya muzlatgichi.",
+"k": "Uchala vazifa bajarildi! Qoʻshimcha: 1 ta seriya muzlatkichi.",
 "tur": "ui",
 "ar": "",
 "i": 2640
@@ -16056,7 +16056,7 @@
 "i": 2675
 },
 {
-"k": "kun dars qilmadingiz, lekin seriya muzlatgichi seriyangizni saqlab qoldi.",
+"k": "kun dars qilmadingiz, lekin seriya muzlatkichi seriyangizni saqlab qoldi.",
 "tur": "ui",
 "ar": "",
 "i": 2676

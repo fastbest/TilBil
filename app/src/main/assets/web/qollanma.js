@@ -1538,7 +1538,7 @@ window.TILBIL_QOLLANMA = {
      },
      {
       "ar": "بَيْتِي قَرِيبٌ مِنَ الْجَامِعَةِ. أَخْرُجُ مِنَ الْبَيْتِ وَأَمْشِي مُسْتَقِيمًا. عِنْدَ الْمَخْبَزِ آخُذُ الْيَسَارَ. الْجَامِعَةُ أَمَامَ الْحَدِيقَةِ الْكَبِيرَةِ.",
-      "uz": "Uyim universitetga yaqin. Uydan chiqib toʻgʻriga yuraman. Nonvoyxona oldida chapga buraman. Universitet katta bogʻ roʻparasida.",
+      "uz": "Uyim universitetga yaqin. Uydan chiqib toʻgʻriga yuraman. Novvoyxona oldida chapga buraman. Universitet katta bogʻ roʻparasida.",
       "id": "s12_m"
      }
     ]
@@ -1554,7 +1554,7 @@ window.TILBIL_QOLLANMA = {
     "misollar": [
      {
       "ar": "أُحِبُّ أَنْ آكُلَ الدَّجَاجَ الْمَشْوِيَّ.",
-      "uz": "Qovurilgan tovuq yeyishni xohlayman.",
+      "uz": "Grilda pishirilgan tovuq yeyishni xohlayman.",
       "id": "s16_1_3"
      },
      {
@@ -1566,7 +1566,7 @@ window.TILBIL_QOLLANMA = {
    },
    {
     "nom": "أُحِبُّ أَنْ / أُفَضِّلُ",
-    "izoh": "«...ni yoqtiraman» — أُحِبُّ أَنْ + feʼl yoki ot; «afzal koʻraman» — أُفَضِّلُ.",
+    "izoh": "«...ni yoqtiraman» — أُحِبُّ + ot yoki أُحِبُّ أَنْ + feʼl; «afzal koʻraman» — أُفَضِّلُ.",
     "misollar": [
      {
       "ar": "وَأَنَا أُفَضِّلُ السَّمَكَ. وَأَنْتَ يَا سَرْدَار؟",
@@ -1804,7 +1804,7 @@ window.TILBIL_QOLLANMA = {
    },
    {
     "nom": "لَنْ — kelasida inkor",
-    "izoh": "لَنْ + feʼl: «hech qachon ...maydi»: لَنْ يَخْسَرَ — yutqazmaydi.",
+    "izoh": "لَنْ + feʼl — kelasi zamon inkori, «...maydi»: لَنْ يَخْسَرَ — yutqazmaydi.",
     "misollar": [
      {
       "ar": "أَظُنُّ أَنَّهُ سَيُغَيِّرُ طَبِيعَةَ الْوَظَائِفِ، وَمَنْ يَتَعَلَّمُ بِاسْتِمْرَارٍ لَنْ يَخْسَرَ.",

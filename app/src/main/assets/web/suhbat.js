@@ -668,7 +668,7 @@ window.TILBIL_SUHBAT = {
     "id": "s5_m",
     "jins": "e",
     "ar": "فِي حَيِّنَا جِيرَانٌ كَثِيرُونَ. هَذَا الرَّجُلُ خَبَّازٌ، يَعْمَلُ فِي الْمَخْبَزِ. وَذَلِكَ الرَّجُلُ نَجَّارٌ. وَهَذِهِ الْمَرْأَةُ طَبِيبَةٌ، تَعْمَلُ فِي الْمُسْتَشْفَى. كُلُّ عَمَلٍ مُهِمٌّ.",
-    "uz": "Mahallamizda qoʻshnilar koʻp. Bu kishi novvoy, nonvoyxonada ishlaydi. Anavi kishi duradgor. Bu ayol shifokor, kasalxonada ishlaydi. Har bir ish muhim."
+    "uz": "Mahallamizda qoʻshnilar koʻp. Bu kishi novvoy, novvoyxonada ishlaydi. Anavi kishi duradgor. Bu ayol shifokor, kasalxonada ishlaydi. Har bir ish muhim."
    }
   },
   {
@@ -778,7 +778,7 @@ window.TILBIL_SUHBAT = {
     "id": "s6_m",
     "jins": "e",
     "ar": "فِي بَيْتِنَا أَجْهِزَةٌ كَثِيرَةٌ. فِي غُرْفَةِ الْجُلُوسِ تِلْفَازٌ كَبِيرٌ. فِي الْمَطْبَخِ ثَلَّاجَةٌ وَغَسَّالَةٌ. وَلِكُلِّ وَاحِدٍ مِنَّا هَاتِفٌ.",
-    "uz": "Uyimizda qurilmalar koʻp. Mehmonxonada katta televizor bor. Oshxonada muzlatgich va kir yuvish mashinasi bor. Har birimizning telefonimiz bor."
+    "uz": "Uyimizda qurilmalar koʻp. Mehmonxonada katta televizor bor. Oshxonada muzlatkich va kir yuvish mashinasi bor. Har birimizning telefonimiz bor."
    }
   },
   {
@@ -1445,7 +1445,7 @@ window.TILBIL_SUHBAT = {
     "id": "s12_m",
     "jins": "e",
     "ar": "بَيْتِي قَرِيبٌ مِنَ الْجَامِعَةِ. أَخْرُجُ مِنَ الْبَيْتِ وَأَمْشِي مُسْتَقِيمًا. عِنْدَ الْمَخْبَزِ آخُذُ الْيَسَارَ. الْجَامِعَةُ أَمَامَ الْحَدِيقَةِ الْكَبِيرَةِ.",
-    "uz": "Uyim universitetga yaqin. Uydan chiqib toʻgʻriga yuraman. Nonvoyxona oldida chapga buraman. Universitet katta bogʻ roʻparasida."
+    "uz": "Uyim universitetga yaqin. Uydan chiqib toʻgʻriga yuraman. Novvoyxona oldida chapga buraman. Universitet katta bogʻ roʻparasida."
    }
   },
   {
@@ -1808,7 +1808,7 @@ window.TILBIL_SUHBAT = {
        "k": "jasur",
        "jins": "e",
        "ar": "أُحِبُّ أَنْ آكُلَ الدَّجَاجَ الْمَشْوِيَّ.",
-       "uz": "Qovurilgan tovuq yeyishni xohlayman."
+       "uz": "Grilda pishirilgan tovuq yeyishni xohlayman."
       },
       {
        "id": "s16_1_4",
@@ -3392,7 +3392,7 @@ window.TILBIL_SUHBAT = {
     "id": "s29_m",
     "jins": "e",
     "ar": "تَقَعُ أُوزْبَكِسْتَان فِي آسِيَا الْوُسْطَى. فِيهَا نَهْرَانِ كَبِيرَانِ: آمُو دَارْيَا وَسِيرْ دَارْيَا. يَشْتَهِرُ الْبَلَدُ بِالْقُطْنِ وَالْفَوَاكِهِ اللَّذِيذَةِ، مِثْلِ الْبِطِّيخِ وَالْعِنَبِ وَالرُّمَّانِ. وَأَهْلُهُ مَعْرُوفُونَ بِالْكَرَمِ.",
-    "uz": "Oʻzbekiston Markaziy Osiyoda joylashgan. Unda ikkita katta daryo bor: Amudaryo va Sirdaryo. Mamlakat paxtasi va qovun, uzum, anor kabi mazali mevalari bilan mashhur. Xalqi saxiyligi bilan tanilgan."
+    "uz": "Oʻzbekiston Markaziy Osiyoda joylashgan. Unda ikkita katta daryo bor: Amudaryo va Sirdaryo. Mamlakat paxtasi va tarvuz, uzum, anor kabi mazali mevalari bilan mashhur. Xalqi saxiyligi bilan tanilgan."
    }
   },
   {

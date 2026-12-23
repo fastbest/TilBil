@@ -1,0 +1,72 @@
+# unite | sirayla anlamlar (data.js sirasi)
+r|sıfır (0)|on bir (11)|on iki (12)|on üç (13)|on dört (14)|on beş (15)|on altı (16)|on yedi (17)|on sekiz (18)|on dokuz (19)|elli (50)|altmış (60)|yetmiş (70)|seksen (80)|doksan (90)|yüz (100)|bin (1000)
+u1|Selamün aleyküm|Ve aleyküm selam|Merhaba|Hoş geldin|Günaydın|İyi akşamlar|Nasılsın?|İyiyim|Allah'a hamdolsun|Teşekkürler|Rica ederim|Güle güle, sağlıcakla kal|Merhaba, nasılsın?|İyiyim, teşekkürler|Günaydın Ahmet
+u2|ben|sen (erkek)|sen (kadın)|evet|hayır|Adın ne?|Benim adım Ahmet|Nerelisin?|Ben Özbekistanlıyım|Ben öğrenciyim|Tanıştığımıza memnun oldum|Evet, öğrenciyim|Hayır, ben Özbekistanlıyım
+u3|baba|anne|erkek kardeş, ağabey|kız kardeş, abla|oğul|kız|bu (eril)|bu (dişil)|Bu benim babam|Bu benim annem|Bu benim ağabeyim|Bu benim ablam|Bu benim kızım
+u4|bir (1)|iki (2)|üç (3)|dört (4)|beş (5)|altı (6)|yedi (7)|sekiz (8)|dokuz (9)|on (10)|kaç tane?|Üç erkek kardeşim var
+u5|su|ekmek|çay|kahve|süt|elma|istiyorum|lütfen|Su istiyorum|Acıktım|Susadım|Çay lütfen|Yemek lezzetli|Ekmek ve çay istiyorum
+u6|renk|kırmızı|mavi|yeşil|sarı|beyaz|siyah|Onun rengi ne?|Kapı beyaz|Kitap kırmızı|Araba mavi|Elma yeşil
+u7|bugün|yarın|dün|sabahleyin|akşamleyin|cuma günü|cumartesi günü|pazar günü|ne zaman?|Saat kaç?|Saat üç|Bugün meşgulüm
+u8|ev|oda|mutfak|yatak|masa|pencere|nerede?|içinde, -de|üstünde|Kitap nerede?|Kitap masanın üstünde|Annem mutfakta|Bu benim evim
+u9|çarşı, pazar|para|pahalı|ucuz|çok (pek)|Bu kaç para?|Bu çok pahalı|Sende süt var mı?|Hayır, bende yok|Ekmek satın almak istiyorum
+u10|yol|okul|cami|hastane|sağ|sol|yakın|uzak|Cami nerede?|Cami yakın|Sağa git|Okula gidiyorum
+w1|şehir|o (erkek)|de, da (dahi)|yeni|öğrenci (kız)|arkadaş|O şeref bana ait
+w2|ne|şu (eril)|şu (dişil)|çanta|sınıf|yazı tahtası|hoca|cetvel|defter|... mi? (soru edatı)
+w5|her, bütün|ne (fiille)|iş|çalışıyor|doktor|önemli|fabrika|fırın (ekmek)|şoför|hemşire|marangoz|adam|kadın|komşu
+w4|o (kadın)|biz|çok|kim|aile|mühendis|öğretmen (kadın)|dede|nine|yaşıyor
+w8|yıl|yirmi (20)|otuz (30)|kırk (40)|yaş (ömür)|Kaç yaşındasın?|numara|ders|birinci|başlıyor
+w15|burada|...medi (olumsuzluk)|alışkanlık|misafir|otur|gir|...ince, ne zaman ki|geliyor|misafirperverlik|Eline sağlık|Gerek yok
+w7|seviyorum|hava (hava durumu)|soğuk|hediye|gömlek|elbise|pantolon|ayakkabı|palto|rahat|çünkü
+w6|çok|telefon|yanında|şarj aleti|televizyon|...siz|bilgisayar|buzdolabı|çamaşır makinesi|kulaklık
+w10|öyleyse|yarım|hadi|hafta|erken|uyuyorum|uyanıyorum|geceleyin|perşembe|pazartesi
+w11|...den sonra|sonra|sadece|okuyorum|üniversite|kahvaltı|otobüs|yemek pişiriyorum|dönüyorum|yıkıyorum|temizliyorum
+w3|güzel|küçük|büyük|bahçe|önünde|geniş|banyo|ama|Maşallah (beğeni ifadesi)
+w9|orada|buyur|bin|meyveler|sebzeler|taze|kilogram|indirim|Çok teşekkürler|bir somun ekmek|satın alıyoruz
+w12|dakika|kütüphane|...de, yanında|durak, istasyon|dümdüz|al|metro|yürüyorum|yürüyerek
+w13|insanlar|araba|eski, kadim|ziyaret ettim|gördüm|merkez, orta|kalabalık|müze|yaşıyorum|cömert
+w14|idi|köy|yaz|dağ|tatil|uzun|yolculuk ediyorum|sıcak|hava|temiz|meyve bahçesi|oynuyoruz
+w16|tercih ederim|fikir|lokanta|iyi|oturuyoruz|Öyle değil mi?|Evet, tabii (olumsuz soruya)|tatlı|meyve suyu|çorba|şeker|balık|et|salata|garson|mükemmel
+w17|...en (ki o)|hangisi (ikisinden)|yuvarlak|uygun|şekil|kare|daha ucuz|daha küçük|dikdörtgen|üçgen|daire|uzunluk|genişlik|metre|halı
+w18|hakkında|çocuklar|biraz|kat|her zaman|daire (konut)|temiz|biliyorum|ay|kiralık|asansör|apartman|...i arıyorum|dar|merdiven
+w19|şey|...e gelince|kere, defa|ağaç|birlikte|dinlenme|gittim|futbol|gelecek (önümüzdeki)|çıkıyoruz|yaptım|kaldım|arkadaşlar|teyze|kayısı
+w20|zor|faydalı|Olsun, zararı yok|gol; hedef|Aferin|oyun|spor|vücut|...e karşı|satranç|oynuyorum|adım|eğlenceli|basketbol|yüzüyor|yüzme havuzu
+w21|vakit|daha çok|insan|hangi|kitaplar|yürüyüş|okuma|tarih|hobi|hat sanatı|bisiklet|boş zaman|ekiyorum|çiçekler|yemek pişirme|posta pulu
+w22|...den önce|daha güzel|mümkün|elbette|başka|pamuk|satın aldım|başlangıç|beden (ölçü)|deniyorum|deneme kabini|öğrenim|döndük|memnun, sevinçli
+w23|daha büyük|daha uzun|çöl|yapabiliyor|güçlü|hayvan|fil|zürafa|yaşıyor|ağır|inek|koyunlar|kedi|kuşlar|deve|sabırlı|taşıyor
+w24|gerekli, şart|duydum|kar|sıcaklık|giysiler|kış|ilkbahar|sonbahar|hava durumu|gökyüzü|bulutlu|kaygan|ılıman|mevsimler|derece|yapraklar|Yağmur yağıyor
+w25|tren|şehirler|dünya|uçak|görüş, fikir|daha hızlı|daha eski|nehir|daha yüksek|sakin, sessiz|daha güçlü|okyanus|Sence
+w26|yer|dedi|yüksek|...i koruyoruz|bak|manzara|daha berrak|daha hoş|usta, becerikli|ziyaret ettik|göl|berrak|etrafında|yurt, ülke|Bu ne kadar güzel!
+w27|meydana geldi, oldu|hasta|...den beri|ziyaret|kırdı|maç|Geçmiş olsun|nezle|dinlen|portakal|daha iyi|şifa|dileriz|uzun süre
+w28|eğer|yanında (var)|dil|kart, kimlik|Özür dilerim|sessizce|ödünç alıyorum|ikinci|üçüncü|ilim, bilim|raf|Sesini alçalt|para cezası|geç kaldık
+w29|gibi|nüfus|en ünlü|turistler|sayı, miktar|yaklaşık|başkent|vilayet, il|milyon|yer alıyor|Orta Asya|...ile ünlü|ülke|karpuz|üzüm|nar|cömertlik|tanınmış
+w30|uyku|sağlık|değil|taç|aç|ilaç|bal|...mek için|Neyden şikâyetçisin?|baş ağrısı|ağız|tehlikeli, ciddi|öksürük|reçete|kaşık|kalıyoruz
+w31|niçin|kelime|(geçmiş zamanda) çoktan|haberler|diller|şirket|günlük konuşma dili|yeterli|konuşuyor|gelecek|kurallar, dil bilgisi|daha kolay|hatalar|...i dinliyorum|resmî|ezberliyorum|tekrar ediyorum|anlıyorum|devlet|Korkma
+w32|sorun|Haklısın|oldu, dönüştü|kısa|yağmur|uygulama|trafik sıkışıklığı|kullanım|ulaşım|toplantı|başladı|sıkışıp kalmış|kaza, olay|köprü|Merak etme|...yüzünden|harita|çözüm
+w33|yolculuk|bekleme salonu|bilet|hızlı|gidiş dönüş|gezi, sefer|hareket ediyor|sürüyor (zaman alıyor)|yaklaşık|tutar|vardı|modern|kafe|peron|duyuru|nihayet|bilet gişesi|yolcu
+w34|randevu, belirlenen vakit|vagon|varıyoruz|mutlu|koltuk|tarla|yolculuk ettim|geçen|konuştum|yaşlı|İyi yolculuklar!
+w35|pasaport|kapı (gate)|ulaşım araçları|güvenli|emniyet kemeri|daha az|el çantası|ağırlık|korkmuş|havalanıyor|havaalanı|gün batımı|kontrol, arama|talimatlar|kabin görevlisi
+w36|şifre|...süresince|fiyat|gönderiyoruz|rezervasyon|iki kişilik|gece|fiyata dâhil|anahtar|klima|teknisyen|derhal|bana lazım|havlu|ek, ilave|Peki|ayrılıyoruz|otel|görevli
+w37|doğru|para|aracılığıyla|yapabilirim|ekran|komisyon|hizmet|elektrik|...siz|hesap|kimlik|form|imzala|...i elde ediyor|banka kartı|hazır|fatura|havale ediyorum|dolar|döviz kuru|makbuz
+w38|diliyorum, umuyorum|başka (dişil)|iş görüşmesi|ekonomi|İngilizce|sonuç|açıkça|mezun oldum|fakülte|deneyim|muhasebeci|gelişiyorum|Rusça|...süresince, içinde|heyecanlı, gergin|çalışkan|özgeçmiş|hazırlanıyorsun
+w39|gençler|yurt dışı|fırsat|kısım, parça|devletler|son|açıldı|...e doğru; yaklaşık|çoğu|harika|tekstil|yorucu|sanayi|üretiyoruz|ayakkabılar|deri|yerel|satıyoruz|ürünler|ihraç ediyoruz|üretim|kumaşlar|meşhur
+w40|satın alma|internet sitesi|izin veriyor|teslim alma|ödeme|hayat|tasarruf ettiriyor|fiyatlar|teslimat|güveniyorum|iade ediyorsun|değiştiriyorsun|yorum|alıcı|nakit|bağlantı (link)|alışveriş|günlük|karşılaştırma|kolaylıkla|şartlar
+w41|Müsaade edersen|şikâyet|tamir|ulaşmadı|terbiye, edep|garanti|durum|değiştiriyoruz|özür diliyorum|hemen|...hesabına|anlayış|açıklıyoruz|...i saklıyoruz|belgeler|bağırma|çözüyor|söz, konuşma
+w42|sınav|olacağım|diğerleri|buluşuyoruz|proje|saygı|katılım|boş|konuşuyoruz|Peki, tamam|tabii ki|Anlaştık|buluşma|erteliyoruz|ders çalışıyorum|ahlak|gösteriyor|özür diliyoruz
+w43|bu yüzden|bazen|hatta; ...e kadar|fark ettim|nezaketle|deneyeceğim|hissettim|... boyunca|müdür|öfkeli|sakinleşti|kalp|unutuyoruz|etki, iz|gülümsüyorum|sevindim|övgü|samimi, dürüst|teşvik ediyor|eleştiri|güç|akıllı
+w44|kutlama, tören|sunuyorlar|onların bazısı|davetiye|düğün|Hayırlı olsun|tam olarak|hediye ediyoruz|gelin ve damat|cihaz, alet|süs|gelin|geleneksel|gelenekler|hazırlık|toplanıyor|akrabalar|kazan (yemek)|düzenleniyor
+w45|özel, kendine ait|mezuniyet|açacağım|öğreneceğim|tamamlayacağım|yüksek lisans|dükkân|Başarılar!|azimle|sabır|klinik, muayenehane|...ecek (gelecek zaman)|hayal, rüya|gerçekleştiriyoruz|plan|açık, net|adımlar|tek başına
+w46|eğitim|arasında|köyler|görüyorum; sanıyorum|başarı|iletişim|...e ihtiyaç duyuyor|düşünüyorum, inanıyorum|düzen, organizasyon|süreklilik|bilgi|...e dayanıyor|yararlar|kaybediyor|doğrudan, canlı|iş arkadaşları, sınıf arkadaşları|irade|...e katılıyorum|kurs|tasarım|sıkıntı (can sıkıntısı)|program, tablo|sabit, değişmez|bağlı kaldım, uydum
+w47|enerji, güç|umut|bilakis|boşa harcıyor|sağlama, tasarruf|toplum|kabul ediyorum|genelleme|suçlama|kulüp|programlama|blog yazarı|kötü|içerik|endişe ediyorum|...uğruna|şöhret|temel|dayanak, direk
+w48|harikalar|dünya|sur|yüce, büyük|liste|inşa edildi|bilim insanları|yıl|seçti|binalar|oyulmuş|kayalar|hak ediyor, değer|piramitler|mezarlar|krallar|taşlar|devasa|hâlâ|teori|farklı, çeşitli|gerçekten|oylama|dünya çapında
+w49|basit|her gün|stres|doğa|azlık, yetersizlik|tahliller|arttı|sana tavsiye ederim|azalt|...i etkiliyor|hafifletiyorum|ruhsal|önem|hastalıklar|...ile bağlantılı|yaşam tarzı|zayıflatıyor|buna karşılık|düzenli|hissediyorum
+w50|sebep|küresel ısınma|gazlar|kullanıyoruz|deniz|afetler|tarım|yükselme|sebep oluyor|kesme|ormanlar|birey|değiştiriyor|kurudu|çevresel|ana, başlıca|sular|miktar|başarılı oluyor|Dünya, yer|erime|buz|seviye|bölge|iş birliği yapıyor
+w51|deprem|pencereler|sel|iş birliği|dün|sarsıldı|hafif|...den uzaklaşıyoruz|saklanıyoruz|duruyor|açık|izledim|görüntüler|acı verici|kaybettiler|gönüllü|hızla|bağış yapıyoruz|zarar görmüş|yanardağ|önleme|azaltma|zararlar|erken uyarı|eğitim, antrenman|kurtarıyor
+w52|hepsi|...dışında|kural|ilişkiler|izliyorum|video klipler|uygulamalar|tasarlanmış|dikkat|inkâr ediyorum|aşırılık|zarar veriyor|odaklanma|belirliyorum|yaygın|sofra|bilge|taklit ediyor|Şüphesiz|zeki|kolaylaştırdı|incitiyor|boyun
+w53|mektup, mesaj|mahremiyet|seçim, tercih|haber|yayılıyor|grup|paylaşıyorum, yayımlıyorum|kaynak|... değil, başka|paylaşıyorum|emin oluyorum|altın (sıfat)|fotoğraf|siliyorsun|dikkatli|adap, görgü kuralları|meclisler, toplantılar|kibar|tartışma|...memek
+w54|yapay zekâ|görevler|sorumluluk|çeviri|öğreniyor|yöntem|girdi|görev|kullandım|düzelttim|kendim|üslup|makine|meslekler, işler|sanıyorum|sürekli olarak|...meyecek (gelecekte olumsuz)|kaybediyor (yeniliyor)|ödevler|kopyalıyor|cevap|fark
+w55|...siz|yön, taraf|tereddüt|avantajlar|kusurlar|taşındı|...i özlüyorum|...enler (çoğul)|biliyor|ziyaret ediyorum|kökler|...arayışıyla|uzmanlar|geliştirme|en ideal
+w56|başlıyorum|elektronik|bırakıyorum|konu|alışacaksın|yavaş yavaş|kâğıt (sıfat)|koku|kâğıt|daha hafif|sesli|boşa giden, kayıp|araç, vasıta|gıda|akıl|genişletiyor|zenginleştiriyor|eskiden|sohbet arkadaşı|zaman
+w57|mutluluk|dene|çocuklar|uyuyan|sağlıyorum|hediyeler|canımı acıtıyor|ayırıyorsun|...i dengeliyorsun|kocam|küçük çocuk|sükûnet|tuzak|kesintisiz|araştırmalar|...e işaret ediyor|ailevi|sebepler|denge|lüks|zorunluluk
+w58|turizm|tarihî|ipek|tarihî eserler|arttı, çoğaldı|birkaç|kolaylaştırma|vize|iyileştirme|çekiyor (cezbediyor)|olumsuz yönler|yükseliyor|sorumlu|rehber|ziyaretçiler|kale|minare|zanaatkâr|bağladı|yüzyıllar|miras|nesiller|koruyoruz
+w59|daha zor|geri dönüyor|...e göre|kapat|bildirimler|iki kere|tavsiye|bitirdim|parçalar|tamamladım|erteliyorum|an|erteleme|kolaylaşıyor|en değerli|sahibiz|kayboldu|başarılı insanlar|belirliyorlar
+w60|üzgün|başarısız oldum|değer, kıymet|başarılı|tökezledi|yoruldum|geri getirdi, yeniden yaptı|bardak|bekliyorum|güzellik|sıradan|okur|...e özen göster|Erteleme|hatırla|başarı (elde edilen)

@@ -3023,7 +3023,7 @@ window.TILBIL_DATA = {
    "id": "w17_9",
    "ar": "مُسْتَطِيلٌ",
    "oq": "mustatiil",
-   "uz": "toʻrtburchak"
+   "uz": "toʻgʻri toʻrtburchak"
   },
   {
    "id": "w17_10",
@@ -4139,7 +4139,7 @@ window.TILBIL_DATA = {
    "id": "w29_14",
    "ar": "بِطِّيخٌ",
    "oq": "bittiix",
-   "uz": "tarvuz, qovun"
+   "uz": "tarvuz"
   },
   {
    "id": "w29_15",
@@ -4997,7 +4997,7 @@ window.TILBIL_DATA = {
    "id": "w38_1",
    "ar": "أَتَمَنَّى",
    "oq": "atamannaa",
-   "uz": "umid qilaman"
+   "uz": "tilayman, umid qilaman"
   },
   {
    "id": "w38_2",
@@ -5987,7 +5987,7 @@ window.TILBIL_DATA = {
    "id": "w46_9",
    "ar": "تَنْظِيمٌ",
    "oq": "tanziim",
-   "uz": "tartib, tashkillik"
+   "uz": "tartib, tashkil etish"
   },
   {
    "id": "w46_10",

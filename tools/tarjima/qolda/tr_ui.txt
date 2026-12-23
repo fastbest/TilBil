@@ -347,7 +347,7 @@ xatolarim|hatalarım
 {n}-koʻrsatuv|{n}. yayın
 Oldingi koʻrsatuv|Önceki yayın
 Keyingi koʻrsatuv|Sonraki yayın
-Darajangizga mos suhbatlar — koʻrsatuvma-koʻrsatuv|Seviyene uygun diyaloglar, yayın yayın
+Darajangizga mos suhbatlar — koʻrsatuvma-koʻrsatuv|Seviyene uygun diyaloglar, art arda
 Yozuvsiz, faqat quloq bilan tinglang — keyin savollar boʻladi|Yazı yok — sadece dinle. Sorular sonra gelecek
 Yana tinglash mumkin|Tekrar dinleyebilirsin
 Savollarga oʻtish|Sorulara geç

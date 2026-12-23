@@ -2,7 +2,7 @@
 1529|For us, a guest is dear.|Гость для нас дорог.
 1532|This is a good restaurant. Let's sit here.|Хороший ресторан. Давай сядем здесь.
 1533|What would you like to eat, Jasur?|Что ты хочешь поесть, Джасур?
-1534|I'd like fried chicken.|Я хочу жареную курицу.
+1534|I'd like grilled chicken.|Я хочу курицу на гриле.
 1535|I prefer fish. And you, Sardor?|А я предпочитаю рыбу. А ты, Сардор?
 1536|I'm very hungry, I want plov!|Я очень голоден, хочу плов!
 1537|What shall we drink?|Что будем пить?
@@ -228,7 +228,7 @@
 1809|Tourists come to them from all over the world.|Туда приезжают туристы со всего мира.
 1811|Uzbekistan is located in Central Asia.|Узбекистан расположен в Центральной Азии.
 1812|It has two big rivers: the Amu Darya and the Syr Darya.|В нём две большие реки: Амударья и Сырдарья.
-1813|The country is famous for its cotton and delicious fruits such as melons, grapes and pomegranates.|Страна славится хлопком и вкусными фруктами: дынями, виноградом, гранатами.
+1813|The country is famous for its cotton and delicious fruits such as watermelons, grapes and pomegranates.|Страна славится хлопком и вкусными фруктами: арбузами, виноградом, гранатами.
 1814|Its people are known for their generosity.|Её народ известен своей щедростью.
 1817|I've had a headache and a fever since yesterday.|Со вчерашнего дня у меня болит голова и температура.
 1818|Open your mouth, please.|Откройте рот, пожалуйста.

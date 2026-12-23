@@ -67,7 +67,8 @@ keys = {x["k"] for x in L} | ekstra
 out = {"en": {k: en[k] for k in en if k in keys}, "ru": {k: ru[k] for k in ru if k in keys}}
 # Turkcha interfeys (hozircha ingliz kursi uchun): qolda/tr_ui.txt — «uz|tr»
 out["tr"] = {}
-for line in open(os.path.join(D, "qolda", "tr_ui.txt"), encoding="utf-8"):
+TRF = [l for f in ("tr_kurs.txt", "tr_ui.txt") for l in open(os.path.join(D, "qolda", f), encoding="utf-8")]
+for line in TRF:
     p = line.rstrip("\n").split("|", 1)
     if len(p) == 2 and p[1]: out["tr"][p[0]] = p[1]
 p = os.path.join(D, "..", "..", "app", "src", "main", "assets", "web", "tarjima.js")

@@ -1,0 +1,2770 @@
+nol (0)|sıfır (0)
+oʻn bir (11)|on bir (11)
+oʻn ikki (12)|on iki (12)
+oʻn uch (13)|on üç (13)
+oʻn toʻrt (14)|on dört (14)
+oʻn besh (15)|on beş (15)
+oʻn olti (16)|on altı (16)
+oʻn yetti (17)|on yedi (17)
+oʻn sakkiz (18)|on sekiz (18)
+oʻn toʻqqiz (19)|on dokuz (19)
+ellik (50)|elli (50)
+oltmish (60)|altmış (60)
+yetmish (70)|yetmiş (70)
+sakson (80)|seksen (80)
+toʻqson (90)|doksan (90)
+yuz (100)|yüz (100)
+ming (1000)|bin (1000)
+Assalomu alaykum|Selamün aleyküm
+Va alaykum assalom|Ve aleyküm selam
+Salom|Merhaba
+Xush kelibsiz|Hoş geldin
+Xayrli tong|Günaydın
+Xayrli kech|İyi akşamlar
+Ahvolingiz qanday?|Nasılsın?
+Men yaxshiman|İyiyim
+Allohga hamd boʻlsin|Allah'a hamdolsun
+Rahmat|Teşekkürler
+Arzimaydi|Rica ederim
+Xayr, salomat boʻling|Güle güle, sağlıcakla kal
+Salom, ahvolingiz qanday?|Merhaba, nasılsın?
+Men yaxshiman, rahmat|İyiyim, teşekkürler
+Xayrli tong, Ahmad|Günaydın Ahmet
+men|ben
+sen (erkak)|sen (erkek)
+sen (ayol)|sen (kadın)
+ha|evet
+yoʻq|hayır
+Ismingiz nima?|Adın ne?
+Mening ismim Ahmad|Benim adım Ahmet
+Qayerdansiz?|Nerelisin?
+Men Oʻzbekistondanman|Ben Özbekistanlıyım
+Men talabaman|Ben öğrenciyim
+Tanishganimdan xursandman|Tanıştığımıza memnun oldum
+Ha, men talabaman|Evet, öğrenciyim
+Yoʻq, men Oʻzbekistondanman|Hayır, ben Özbekistanlıyım
+ota|baba
+ona|anne
+aka, uka|erkek kardeş, ağabey
+opa, singil|kız kardeş, abla
+oʻgʻil|oğul
+qiz|kız
+bu (erkak uchun)|bu (eril)
+bu (ayol uchun)|bu (dişil)
+Bu mening otam|Bu benim babam
+Bu mening onam|Bu benim annem
+Bu mening akam|Bu benim ağabeyim
+Bu mening opam|Bu benim ablam
+Bu mening qizim|Bu benim kızım
+bir (1)|bir (1)
+ikki (2)|iki (2)
+uch (3)|üç (3)
+toʻrt (4)|dört (4)
+besh (5)|beş (5)
+olti (6)|altı (6)
+yetti (7)|yedi (7)
+sakkiz (8)|sekiz (8)
+toʻqqiz (9)|dokuz (9)
+oʻn (10)|on (10)
+nechta?|kaç tane?
+Mening uchta aka-ukam bor|Üç erkek kardeşim var
+suv|su
+non|ekmek
+choy|çay
+qahva|kahve
+sut|süt
+olma|elma
+xohlayman|istiyorum
+iltimos|lütfen
+Men suv xohlayman|Su istiyorum
+Men ochman|Acıktım
+Men chanqadim|Susadım
+Choy, iltimos|Çay lütfen
+Taom mazali|Yemek lezzetli
+Men non va choy xohlayman|Ekmek ve çay istiyorum
+rang|renk
+qizil|kırmızı
+koʻk|mavi
+yashil|yeşil
+sariq|sarı
+oq|beyaz
+qora|siyah
+Uning rangi qanday?|Onun rengi ne?
+Eshik oq|Kapı beyaz
+Kitob qizil|Kitap kırmızı
+Mashina koʻk|Araba mavi
+Olma yashil|Elma yeşil
+bugun|bugün
+ertaga|yarın
+kecha|dün
+ertalab|sabahleyin
+kechqurun|akşamleyin
+juma kuni|cuma günü
+shanba kuni|cumartesi günü
+yakshanba kuni|pazar günü
+qachon?|ne zaman?
+Soat necha?|Saat kaç?
+Soat uch|Saat üç
+Men bugun bandman|Bugün meşgulüm
+uy|ev
+xona|oda
+oshxona|mutfak
+karavot|yatak
+stol|masa
+deraza|pencere
+qayerda?|nerede?
+ichida, -da|içinde, -de
+ustida|üstünde
+Kitob qayerda?|Kitap nerede?
+Kitob stol ustida|Kitap masanın üstünde
+Onam oshxonada|Annem mutfakta
+Bu mening uyim|Bu benim evim
+bozor|çarşı, pazar
+pul|para
+qimmat|pahalı
+arzon|ucuz
+juda|çok (pek)
+Bu necha pul?|Bu kaç para?
+Bu juda qimmat|Bu çok pahalı
+Sizda sut bormi?|Sende süt var mı?
+Yoʻq, menda yoʻq|Hayır, bende yok
+Men non sotib olmoqchiman|Ekmek satın almak istiyorum
+yoʻl|yol
+maktab|okul
+masjid|cami
+kasalxona|hastane
+oʻng|sağ
+chap|sol
+yaqin|yakın
+uzoq|uzak
+Masjid qayerda?|Cami nerede?
+Masjid yaqin|Cami yakın
+Oʻngga boring|Sağa git
+Men maktabga ketyapman|Okula gidiyorum
+shahar|şehir
+u (erkak)|o (erkek)
+ham|de, da (dahi)
+yangi|yeni
+talaba (qiz)|öğrenci (kız)
+doʻst|arkadaş
+Men ham sharafdorman|O şeref bana ait
+nima|ne
+ana u (erkak jins)|şu (eril)
+ana u (ayol jins)|şu (dişil)
+sumka|çanta
+sinf xonasi|sınıf
+doska|yazı tahtası
+ustoz|hoca
+chizgʻich|cetvel
+daftar|defter
+...mi? (soʻroq yuklamasi)|... mi? (soru edatı)
+har bir, hamma|her, bütün
+nima (feʼl bilan)|ne (fiille)
+ish|iş
+ishlaydi|çalışıyor
+shifokor|doktor
+muhim|önemli
+zavod, fabrika|fabrika
+novvoyxona|fırın (ekmek)
+haydovchi|şoför
+hamshira|hemşire
+duradgor|marangoz
+erkak kishi|adam
+ayol kishi|kadın
+qoʻshni|komşu
+u (ayol)|o (kadın)
+biz|biz
+koʻp|çok
+kim|kim
+oila|aile
+muhandis|mühendis
+oʻqituvchi (ayol)|öğretmen (kadın)
+bobo|dede
+buvi|nine
+yashaydi|yaşıyor
+yil|yıl
+yigirma (20)|yirmi (20)
+oʻttiz (30)|otuz (30)
+qirq (40)|kırk (40)
+yosh (umr)|yaş (ömür)
+Necha yoshdasan?|Kaç yaşındasın?
+raqam|numara
+dars|ders
+birinchi|birinci
+boshlanadi|başlıyor
+bu yerda|burada
+...madi (inkor)|...medi (olumsuzluk)
+odat|alışkanlık
+mehmon|misafir
+oʻtir|otur
+kir|gir
+...ganda, qachonki|...ince, ne zaman ki
+keladi|geliyor
+mehmondoʻstlik|misafirperverlik
+Qoʻlingiz dard koʻrmasin|Eline sağlık
+Hojati yoʻq|Gerek yok
+yaxshi koʻraman|seviyorum
+havo (ob-havo)|hava (hava durumu)
+sovuq|soğuk
+sovgʻa|hediye
+koʻylak (erkaklar)|gömlek
+koʻylak (ayollar)|elbise
+shim|pantolon
+poyabzal|ayakkabı
+palto|palto
+qulay|rahat
+chunki|çünkü
+telefon|telefon
+yonida|yanında
+quvvatlagich|şarj aleti
+televizor|televizyon
+...siz|...siz
+kompyuter|bilgisayar
+muzlatkich|buzdolabı
+kir yuvish mashinasi|çamaşır makinesi
+quloqchin|kulaklık
+unda, demak|öyleyse
+yarim|yarım
+qani, ketdik|hadi
+hafta|hafta
+erta|erken
+uxlayman|uyuyorum
+uygʻonaman|uyanıyorum
+kechasi|geceleyin
+payshanba|perşembe
+dushanba|pazartesi
+...dan keyin|...den sonra
+soʻng|sonra
+faqat|sadece
+oʻqiyman|okuyorum
+universitet|üniversite
+nonushta|kahvaltı
+avtobus|otobüs
+ovqat pishiraman|yemek pişiriyorum
+qaytaman|dönüyorum
+yuvaman|yıkıyorum
+tozalayman|temizliyorum
+chiroyli|güzel
+kichik|küçük
+katta|büyük
+bogʻ|bahçe
+oldida|önünde
+keng|geniş
+vannaxona|banyo
+lekin|ama
+Mashaalloh (zavq bildirish)|Maşallah (beğeni ifadesi)
+u yerda|orada
+marhamat|buyur
+ming|bin
+mevalar|meyveler
+sabzavotlar|sebzeler
+yangi uzilgan|taze
+kilogramm|kilogram
+chegirma|indirim
+Katta rahmat|Çok teşekkürler
+bir dona non|bir somun ekmek
+sotib olamiz|satın alıyoruz
+daqiqa|dakika
+kutubxona|kütüphane
+...da, yonida|...de, yanında
+bekat|durak, istasyon
+toʻgʻriga|dümdüz
+ol|al
+metro|metro
+piyoda yuraman|yürüyorum
+piyoda|yürüyerek
+odamlar|insanlar
+mashina|araba
+eski, qadimiy|eski, kadim
+borib koʻrdim|ziyaret ettim
+koʻrdim|gördüm
+markaz, oʻrta|merkez, orta
+gavjum|kalabalık
+muzey|müze
+yashayman|yaşıyorum
+saxiy|cömert
+edi|idi
+qishloq|köy
+yoz|yaz
+togʻ|dağ
+taʼtil|tatil
+uzun|uzun
+safar qilaman|yolculuk ediyorum
+issiq|sıcak
+havo|hava
+toza|temiz
+mevali bogʻ|meyve bahçesi
+oʻynaymiz|oynuyoruz
+afzal koʻraman|tercih ederim
+fikr, gʻoya|fikir
+restoran|lokanta
+yaxshi|iyi
+oʻtiramiz|oturuyoruz
+Shunday emasmi?|Öyle değil mi?
+Ha, albatta (inkorli savolga)|Evet, tabii (olumsuz soruya)
+shirinlik|tatlı
+sharbat|meyve suyu
+shoʻrva|çorba
+shakar|şeker
+baliq|balık
+goʻsht|et
+salat|salata
+ofitsiant|garson
+aʼlo|mükemmel
+...gan (qaysiki)|...en (ki o)
+qaysi biri (ikkitadan)|hangisi (ikisinden)
+dumaloq|yuvarlak
+mos|uygun
+shakl|şekil
+kvadrat|kare
+arzonroq|daha ucuz
+kichikroq|daha küçük
+toʻgʻri toʻrtburchak|dikdörtgen
+uchburchak|üçgen
+doira|daire
+uzunlik|uzunluk
+kenglik|genişlik
+metr|metre
+gilam|halı
+haqida|hakkında
+bolalar|çocuklar
+ozgina|biraz
+qavat|kat
+doim|her zaman
+kvartira|daire (konut)
+bilaman|biliyorum
+oy|ay
+ijaraga|kiralık
+lift|asansör
+koʻp qavatli uy|apartman
+...ni qidiryapman|...i arıyorum
+tor|dar
+zinapoya|merdiven
+narsa|şey
+...ga kelsak|...e gelince
+marta|kere, defa
+daraxt|ağaç
+birga|birlikte
+dam olish|dinlenme
+bordim|gittim
+futbol|futbol
+kelasi|gelecek (önümüzdeki)
+chiqamiz|çıkıyoruz
+qildim|yaptım
+qoldim|kaldım
+doʻstlar|arkadaşlar
+xola|teyze
+oʻrik|kayısı
+qiyin|zor
+foydali|faydalı
+Mayli, hechqisi yoʻq|Olsun, zararı yok
+gol; maqsad|gol; hedef
+Barakalla|Aferin
+oʻyin|oyun
+sport|spor
+tana|vücut
+...ga qarshi|...e karşı
+shaxmat|satranç
+oʻynayman|oynuyorum
+qadam|adım
+qiziqarli|eğlenceli
+basketbol|basketbol
+suzadi|yüzüyor
+basseyn|yüzme havuzu
+vaqt|vakit
+koʻproq|daha çok
+inson|insan
+qaysi|hangi
+kitoblar|kitaplar
+piyoda yurish|yürüyüş
+kitob oʻqish|okuma
+tarix|tarih
+sevimli mashgʻulot|hobi
+xattotlik|hat sanatı
+velosiped|bisiklet
+boʻsh vaqt|boş zaman
+ekaman|ekiyorum
+gullar|çiçekler
+ovqat pishirish|yemek pişirme
+pochta markasi|posta pulu
+...dan oldin|...den önce
+chiroyliroq|daha güzel
+mumkin|mümkün
+albatta|elbette
+boshqa|başka
+paxta|pamuk
+sotib oldim|satın aldım
+boshlanish|başlangıç
+oʻlcham (razmer)|beden (ölçü)
+sinab koʻraman|deniyorum
+kiyinib koʻrish xonasi|deneme kabini
+oʻqish, tahsil|öğrenim
+qaytdik|döndük
+xursand|memnun, sevinçli
+kattaroq|daha büyük
+uzunroq|daha uzun
+choʻl|çöl
+qila oladi|yapabiliyor
+kuchli|güçlü
+hayvon|hayvan
+fil|fil
+jirafa|zürafa
+ogʻir|ağır
+sigir|inek
+qoʻylar|koyunlar
+mushuk|kedi
+qushlar|kuşlar
+tuya|deve
+sabrli|sabırlı
+koʻtaradi, tashiydi|taşıyor
+kerak, shart|gerekli, şart
+eshitdim|duydum
+qor|kar
+harorat|sıcaklık
+kiyimlar|giysiler
+qish|kış
+bahor|ilkbahar
+kuz|sonbahar
+ob-havo|hava durumu
+osmon|gökyüzü
+bulutli|bulutlu
+sirpanchiq|kaygan
+moʻtadil|ılıman
+yil fasllari|mevsimler
+daraja|derece
+barglar|yapraklar
+Yomgʻir yogʻadi|Yağmur yağıyor
+poyezd|tren
+shaharlar|şehirler
+dunyo|dünya
+samolyot|uçak
+fikr, nazar|görüş, fikir
+tezroq|daha hızlı
+qadimiyroq|daha eski
+daryo|nehir
+balandroq|daha yüksek
+tinch, sokin|sakin, sessiz
+kuchliroq|daha güçlü
+okean|okyanus
+Sening fikringcha|Sence
+joy|yer
+aytdi|dedi
+baland|yüksek
+...ni asraymiz|...i koruyoruz
+qara|bak
+manzara|manzara
+tiniqroq|daha berrak
+yoqimliroq|daha hoş
+mohir|usta, becerikli
+borib koʻrdik|ziyaret ettik
+koʻl|göl
+tiniq|berrak
+atrofida|etrafında
+yurt, mamlakat|yurt, ülke
+Bu naqadar goʻzal!|Bu ne kadar güzel!
+sodir boʻldi|meydana geldi, oldu
+kasal|hasta
+...dan beri|...den beri
+ziyorat, borib koʻrish|ziyaret
+sindirdi|kırdı
+musobaqa|maç
+Tezroq tuzalib keting|Geçmiş olsun
+tumov|nezle
+dam ol|dinlen
+apelsin|portakal
+yaxshiroq|daha iyi
+shifo|şifa
+tilaymiz|dileriz
+uzoq vaqt|uzun süre
+agar|eğer
+yoningda|yanında (var)
+til|dil
+karta, guvohnoma|kart, kimlik
+Kechirasiz (uzr)|Özür dilerim
+jimgina|sessizce
+vaqtincha olaman|ödünç alıyorum
+ikkinchi|ikinci
+uchinchi|üçüncü
+ilm, fan|ilim, bilim
+javon|raf
+Ovozingni pasaytir|Sesini alçalt
+jarima|para cezası
+kechikdik|geç kaldık
+kabi, ...dek|gibi
+aholi|nüfus
+eng mashhur|en ünlü
+sayyohlar|turistler
+son, miqdor|sayı, miktar
+taxminan|yaklaşık
+poytaxt|başkent
+viloyat|vilayet, il
+million|milyon
+joylashgan|yer alıyor
+Markaziy Osiyo|Orta Asya
+...bilan mashhur|...ile ünlü
+mamlakat|ülke
+tarvuz|karpuz
+uzum|üzüm
+anor|nar
+saxiylik|cömertlik
+taniqli|tanınmış
+uyqu|uyku
+sogʻliq|sağlık
+emas|değil
+toj|taç
+och|aç
+dori|ilaç
+asal|bal
+...ish uchun|...mek için
+Nimadan shikoyat qilyapsiz?|Neyden şikâyetçisin?
+bosh ogʻrigʻi|baş ağrısı
+ogʻiz|ağız
+xavfli, jiddiy|tehlikeli, ciddi
+yoʻtal|öksürük
+retsept|reçete
+qoshiq|kaşık
+qolamiz|kalıyoruz
+nega|niçin
+soʻz|kelime
+(oʻtgan zamonda) allaqachon|(geçmiş zamanda) çoktan
+yangiliklar|haberler
+tillar|diller
+kompaniya|şirket
+soʻzlashuv lahjasi|günlük konuşma dili
+yetarli|yeterli
+gapiradi|konuşuyor
+kelajak|gelecek
+qoidalar, grammatika|kurallar, dil bilgisi
+osonroq|daha kolay
+xatolar|hatalar
+...ni tinglayman|...i dinliyorum
+rasmiy|resmî
+yodlayman|ezberliyorum
+takrorlayman|tekrar ediyorum
+tushunaman|anlıyorum
+davlat|devlet
+Qoʻrqma|Korkma
+muammo|sorun
+Haqsan|Haklısın
+boʻldi, aylandi|oldu, dönüştü
+qisqa|kısa
+yomgʻir|yağmur
+ilova|uygulama
+tirbandlik|trafik sıkışıklığı
+foydalanish|kullanım
+transport|ulaşım
+yigʻilish|toplantı
+boshlandi|başladı
+tiqilib qolgan|sıkışıp kalmış
+avariya, hodisa|kaza, olay
+koʻprik|köprü
+Xavotir olma|Merak etme
+...sababli|...yüzünden
+xarita|harita
+yechim|çözüm
+safar|yolculuk
+kutish zali|bekleme salonu
+chipta|bilet
+tez|hızlı
+borish-qaytish|gidiş dönüş
+sayohat, reys|gezi, sefer
+joʻnaydi|hareket ediyor
+vaqt oladi, davom etadi|sürüyor (zaman alıyor)
+summa|tutar
+yetib keldi|vardı
+zamonaviy|modern
+kafe|kafe
+perron|peron
+eʼlon|duyuru
+nihoyat|nihayet
+chipta kassasi|bilet gişesi
+yoʻlovchi|yolcu
+belgilangan vaqt|randevu, belirlenen vakit
+vagon|vagon
+yetib boramiz|varıyoruz
+baxtli|mutlu
+oʻrindiq|koltuk
+dala|tarla
+safar qildim|yolculuk ettim
+oʻtgan|geçen
+gaplashdim|konuştum
+keksa|yaşlı
+Oq yoʻl!|İyi yolculuklar!
+pasport|pasaport
+darvoza (gate)|kapı (gate)
+transport vositalari|ulaşım araçları
+xavfsiz|güvenli
+xavfsizlik kamari|emniyet kemeri
+kamroq|daha az
+qoʻl yuki|el çantası
+ogʻirlik, vazn|ağırlık
+qoʻrqib turgan|korkmuş
+havoga koʻtariladi|havalanıyor
+aeroport|havaalanı
+quyosh botishi|gün batımı
+tekshiruv|kontrol, arama
+koʻrsatmalar|talimatlar
+styuard|kabin görevlisi
+parol|şifre
+...davomida|...süresince
+narx|fiyat
+yuboramiz|gönderiyoruz
+bron|rezervasyon
+ikki kishi uchun|iki kişilik
+tun|gece
+narxga kiritilgan|fiyata dâhil
+kalit|anahtar
+konditsioner|klima
+texnik usta|teknisyen
+darhol|derhal
+menga kerak|bana lazım
+sochiq|havlu
+qoʻshimcha|ek, ilave
+Xoʻp|Peki
+joʻnab ketamiz|ayrılıyoruz
+mehmonxona|otel
+xodim|görevli
+toʻgʻri|doğru
+orqali|aracılığıyla
+qila olaman|yapabilirim
+ekran|ekran
+komissiya|komisyon
+xizmat|hizmet
+elektr|elektrik
+hisob raqam|hesap
+shaxsiy guvohnoma|kimlik
+anketa, blanka|form
+imzo qoʻy|imzala
+...ga ega boʻladi|...i elde ediyor
+bank kartasi|banka kartı
+tayyor|hazır
+toʻlov hisobi|fatura
+oʻtkazaman|havale ediyorum
+dollar|dolar
+valyuta kursi|döviz kuru
+kvitansiya|makbuz
+tilayman, umid qilaman|diliyorum, umuyorum
+boshqa (ayol jins)|başka (dişil)
+ish suhbati|iş görüşmesi
+iqtisod|ekonomi
+ingliz tili|İngilizce
+natija|sonuç
+aniq-ravshan|açıkça
+bitirdim|mezun oldum
+fakultet|fakülte
+tajriba|deneyim
+buxgalter|muhasebeci
+rivojlanaman|gelişiyorum
+rus tili|Rusça
+...davomida, ichida|...süresince, içinde
+hayajonli, asabiy|heyecanlı, gergin
+tirishqoq|çalışkan
+rezyume|özgeçmiş
+tayyorlanasan|hazırlanıyorsun
+yoshlar|gençler
+chet el|yurt dışı
+imkoniyat|fırsat
+qism|kısım, parça
+davlatlar|devletler
+oxirgi|son
+ochildi|açıldı
+tomon; taxminan|...e doğru; yaklaşık
+koʻpchiligi|çoğu
+ajoyib|harika
+toʻqimachilik|tekstil
+charchatadigan|yorucu
+sanoat|sanayi
+ishlab chiqaramiz|üretiyoruz
+poyabzallar|ayakkabılar
+charm, teri|deri
+mahalliy|yerel
+sotamiz|satıyoruz
+mahsulotlar|ürünler
+eksport qilamiz|ihraç ediyoruz
+ishlab chiqarish|üretim
+matolar|kumaşlar
+mashhur|meşhur
+xarid|satın alma
+sayt|internet sitesi
+ruxsat beradi|izin veriyor
+qabul qilib olish|teslim alma
+toʻlov|ödeme
+hayot|hayat
+tejaydi|tasarruf ettiriyor
+narxlar|fiyatlar
+yetkazib berish|teslimat
+ishonaman|güveniyorum
+qaytarasan|iade ediyorsun
+almashtirasan|değiştiriyorsun
+izoh, sharh|yorum
+xaridor|alıcı
+naqd pulda|nakit
+havola|bağlantı (link)
+xarid qilish|alışveriş
+kundalik|günlük
+solishtirish|karşılaştırma
+osonlik bilan|kolaylıkla
+shartlar|şartlar
+Ruxsat bersangiz|Müsaade edersen
+shikoyat|şikâyet
+taʼmirlash|tamir
+yetib kelmadi|ulaşmadı
+odob|terbiye, edep
+kafolat|garanti
+holat|durum
+almashtiramiz|değiştiriyoruz
+uzr soʻrayman|özür diliyorum
+...hisobidan|...hesabına
+tushunish|anlayış
+tushuntiramiz|açıklıyoruz
+...ni saqlaymiz|...i saklıyoruz
+hujjatlar|belgeler
+baqirish|bağırma
+hal qiladi|çözüyor
+gap, nutq|söz, konuşma
+imtihon|sınav
+boʻlaman|olacağım
+boshqalar|diğerleri
+uchrashamiz|buluşuyoruz
+loyiha|proje
+hurmat|saygı
+qatnashish|katılım
+boʻsh|boş
+gaplashamiz|konuşuyoruz
+Xoʻp, yaxshi|Peki, tamam
+Kelishdik|Anlaştık
+uchrashuv|buluşma
+ortga suramiz|erteliyoruz
+dars tayyorlayman|ders çalışıyorum
+axloq|ahlak
+koʻrsatadi|gösteriyor
+uzr soʻraymiz|özür diliyoruz
+shuning uchun|bu yüzden
+baʼzan|bazen
+hatto; ...gacha|hatta; ...e kadar
+payqadim|fark ettim
+muloyimlik bilan|nezaketle
+harakat qilaman|deneyeceğim
+his qildim|hissettim
+butun ... davomida|... boyunca
+rahbar, direktor|müdür
+jahli chiqqan|öfkeli
+tinchlandi|sakinleşti
+qalb, yurak|kalp
+unutamiz|unutuyoruz
+taʼsir, iz|etki, iz
+jilmayaman|gülümsüyorum
+xursand boʻldim|sevindim
+maqtov|övgü
+samimiy, rostgoʻy|samimi, dürüst
+ragʻbatlantiradi|teşvik ediyor
+tanqid|eleştiri
+kuch|güç
+aqlli|akıllı
+bazm, tantana|kutlama, tören
+taqdim etadilar|sunuyorlar
+ularning baʼzilari|onların bazısı
+taklifnoma|davetiye
+toʻy|düğün
+Muborak boʻlsin|Hayırlı olsun
+aynan|tam olarak
+sovgʻa qilamiz|hediye ediyoruz
+kelin-kuyov|gelin ve damat
+jihoz, asbob|cihaz, alet
+bezak|süs
+kelin|gelin
+anʼanaviy|geleneksel
+urf-odatlar|gelenekler
+tayyorgarlik|hazırlık
+yigʻiladi|toplanıyor
+qarindoshlar|akrabalar
+qozon|kazan (yemek)
+oʻtkaziladi|düzenleniyor
+xususiy, oʻz|özel, kendine ait
+bitirish|mezuniyet
+ochaman|açacağım
+oʻrganaman|öğreneceğim
+davom ettiraman|tamamlayacağım
+magistratura|yüksek lisans
+doʻkon|dükkân
+Omad yor boʻlsin!|Başarılar!
+astoydil|azimle
+sabr|sabır
+klinika|klinik, muayenehane
+...ajak (kelasi zamon)|...ecek (gelecek zaman)
+orzu|hayal, rüya
+amalga oshiramiz|gerçekleştiriyoruz
+reja|plan
+aniq|açık, net
+qadamlar|adımlar
+yolgʻiz oʻzi|tek başına
+taʼlim|eğitim
+orasida|arasında
+qishloqlar|köyler
+koʻraman; deb hisoblayman|görüyorum; sanıyorum
+muvaffaqiyat|başarı
+muloqot|iletişim
+...ga muhtoj|...e ihtiyaç duyuyor
+oʻylayman, ishonaman|düşünüyorum, inanıyorum
+tartib, tashkil etish|düzen, organizasyon
+davomiylik|süreklilik
+bilim|bilgi
+...ga tayanadi|...e dayanıyor
+foydalar|yararlar
+yoʻqotadi|kaybediyor
+bevosita, jonli|doğrudan, canlı
+hamkasblar, sinfdoshlar|iş arkadaşları, sınıf arkadaşları
+iroda|irade
+...ga qoʻshilaman|...e katılıyorum
+kurs|kurs
+dizayn|tasarım
+zerikish|sıkıntı (can sıkıntısı)
+jadval|program, tablo
+doimiy, barqaror|sabit, değişmez
+rioya qildim|bağlı kaldım, uydum
+quvvat, energiya|enerji, güç
+umid|umut
+balki|bilakis
+behuda sarflaydi|boşa harcıyor
+taʼminlash, tejash|sağlama, tasarruf
+jamiyat|toplum
+roziman|kabul ediyorum
+umumlashtirish|genelleme
+ayblash|suçlama
+klub|kulüp
+dasturlash|programlama
+bloger|blog yazarı
+yomon|kötü
+kontent, mazmun|içerik
+xavotirdaman|endişe ediyorum
+...uchun|...uğruna
+shuhrat|şöhret
+asos|temel
+tayanch, ustun|dayanak, direk
+moʻjizalar|harikalar
+qalʼa devori|sur
+buyuk|yüce, büyük
+roʻyxat|liste
+qurildi|inşa edildi
+olimlar|bilim insanları
+tanladi|seçti
+binolar|binalar
+oʻyib ishlangan|oyulmuş
+qoyalar|kayalar
+arziydi|hak ediyor, değer
+ehromlar|piramitler
+qabrlar|mezarlar
+podshohlar|krallar
+toshlar|taşlar
+ulkan|devasa
+hali ham|hâlâ
+nazariya|teori
+turli, boshqacha|farklı, çeşitli
+rostdan|gerçekten
+ovoz berish|oylama
+jahon miqyosidagi|dünya çapında
+oddiy|basit
+har kuni|her gün
+stress|stres
+tabiat|doğa
+kamlik, yetishmaslik|azlık, yetersizlik
+tahlillar|tahliller
+oshdi|arttı
+senga maslahat beraman|sana tavsiye ederim
+kamaytir|azalt
+...ga taʼsir qiladi|...i etkiliyor
+yengillashtiraman|hafifletiyorum
+ruhiy|ruhsal
+ahamiyat|önem
+kasalliklar|hastalıklar
+...ga bogʻliq|...ile bağlantılı
+turmush tarzi|yaşam tarzı
+zaiflashtiradi|zayıflatıyor
+aksincha|buna karşılık
+muntazam|düzenli
+his qilaman|hissediyorum
+sabab|sebep
+global isish|küresel ısınma
+gazlar|gazlar
+foydalanamiz|kullanıyoruz
+dengiz|deniz
+ofatlar|afetler
+dehqonchilik|tarım
+koʻtarilish|yükselme
+sabab boʻladi|sebep oluyor
+kesish|kesme
+oʻrmonlar|ormanlar
+alohida shaxs|birey
+oʻzgartiradi|değiştiriyor
+qurib qoldi|kurudu
+ekologik|çevresel
+asosiy|ana, başlıca
+suvlar|sular
+miqdor|miktar
+muvaffaq boʻladi|başarılı oluyor
+Yer|Dünya, yer
+erish|erime
+muz|buz
+daraja, sath|seviye
+hudud|bölge
+hamkorlik qiladi|iş birliği yapıyor
+zilzila|deprem
+derazalar|pencereler
+toshqin|sel
+hamkorlik|iş birliği
+tebrandi|sarsıldı
+yengil|hafif
+...dan uzoqlashamiz|...den uzaklaşıyoruz
+yashirinamiz|saklanıyoruz
+toʻxtaydi|duruyor
+ochiq|açık
+tomosha qildim|izledim
+lavhalar|görüntüler
+ogʻriqli|acı verici
+yoʻqotdilar|kaybettiler
+koʻngilli|gönüllü
+tezda|hızla
+xayriya qilamiz|bağış yapıyoruz
+zarar koʻrgan|zarar görmüş
+vulqon|yanardağ
+oldini olish|önleme
+kamaytirish|azaltma
+zararlar|zararlar
+erta ogohlantirish|erken uyarı
+mashgʻulot, trening|eğitim, antrenman
+qutqaradi|kurtarıyor
+hammasi|hepsi
+...dan tashqari|...dışında
+qoida|kural
+munosabatlar|ilişkiler
+tomosha qilaman|izliyorum
+videolavhalar|video klipler
+ilovalar|uygulamalar
+ishlab chiqilgan|tasarlanmış
+diqqat|dikkat
+inkor qilaman|inkâr ediyorum
+haddan oshish|aşırılık
+zarar qiladi|zarar veriyor
+diqqatni jamlash|odaklanma
+belgilayman|belirliyorum
+keng tarqalgan|yaygın
+dasturxon|sofra
+dono|bilge
+taqlid qiladi|taklit ediyor
+Shubhasiz|Şüphesiz
+osonlashtirdi|kolaylaştırdı
+ziyon yetkazadi|incitiyor
+boʻyin|boyun
+xat, xabar|mektup, mesaj
+shaxsiy hayot daxlsizligi|mahremiyet
+tanlov|seçim, tercih
+yangilik|haber
+tarqaladi|yayılıyor
+guruh|grup
+joylayman, tarqataman|paylaşıyorum, yayımlıyorum
+manba|kaynak
+...emas, boshqa|... değil, başka
+ulashaman|paylaşıyorum
+ishonch hosil qilaman|emin oluyorum
+oltin (sifat)|altın (sıfat)
+surat|fotoğraf
+oʻchirasan|siliyorsun
+ehtiyotkor|dikkatli
+odoblar|adap, görgü kuralları
+davralar, majlislar|meclisler, toplantılar
+odobli|kibar
+munozara|tartışma
+...maslik|...memek
+sunʼiy intellekt|yapay zekâ
+vazifalar|görevler
+masʼuliyat|sorumluluk
+tarjima|çeviri
+oʻrganadi|öğreniyor
+usul|yöntem
+kirdi|girdi
+vazifa|görev
+foydalandim|kullandım
+tuzatdim|düzelttim
+oʻzim|kendim
+uslub|üslup
+mashina, apparat|makine
+ish oʻrinlari|meslekler, işler
+oʻylayman|sanıyorum
+doimiy ravishda|sürekli olarak
+...maydi (kelasida inkor)|...meyecek (gelecekte olumsuz)
+yutqazadi|kaybediyor (yeniliyor)
+uy vazifalari|ödevler
+koʻchiradi|kopyalıyor
+javob|cevap
+farq|fark
+tomon|yön, taraf
+ikkilanish|tereddüt
+afzalliklar|avantajlar
+kamchiliklar|kusurlar
+koʻchdi|taşındı
+...ni sogʻinaman|...i özlüyorum
+...ganlar (koʻplik)|...enler (çoğul)
+biladi|biliyor
+borib turaman|ziyaret ediyorum
+ildizlar|kökler
+...ni izlab|...arayışıyla
+mutaxassislar|uzmanlar
+rivojlantirish|geliştirme
+eng maqbul|en ideal
+boshlayman|başlıyorum
+elektron|elektronik
+tashlab qoʻyaman|bırakıyorum
+mavzu|konu
+oʻrganib qolasan|alışacaksın
+asta-sekin|yavaş yavaş
+qogʻoz (sifat)|kâğıt (sıfat)
+hid|koku
+qogʻoz|kâğıt
+yengilroq|daha hafif
+ovozli (audio)|sesli
+behuda, yoʻqolgan|boşa giden, kayıp
+vosita|araç, vasıta
+ozuqa|gıda
+aql|akıl
+kengaytiradi|genişletiyor
+boyitadi|zenginleştiriyor
+qadimda|eskiden
+hamsuhbat|sohbet arkadaşı
+zamon|zaman
+baxt|mutluluk
+sinab koʻr|dene
+uxlab yotgan|uyuyan
+taʼminlayman|sağlıyorum
+sovgʻalar|hediyeler
+meni ogʻritadi|canımı acıtıyor
+ajratasan|ayırıyorsun
+...ni muvofiqlashtirasan|...i dengeliyorsun
+erim|kocam
+goʻdak|küçük çocuk
+osoyishtalik|sükûnet
+tuzoq|tuzak
+uzluksiz|kesintisiz
+tadqiqotlar|araştırmalar
+...ga ishora qiladi|...e işaret ediyor
+oilaviy|ailevi
+sabablar|sebepler
+muvozanat|denge
+hashamat|lüks
+zarurat|zorunluluk
+turizm|turizm
+tarixiy|tarihî
+ipak|ipek
+obidalar|tarihî eserler
+koʻpaydi|arttı, çoğaldı
+bir necha|birkaç
+osonlashtirish|kolaylaştırma
+viza|vize
+yaxshilash|iyileştirme
+jalb qiladi|çekiyor (cezbediyor)
+salbiy tomonlar|olumsuz yönler
+koʻtariladi|yükseliyor
+masʼuliyatli|sorumlu
+gid|rehber
+tashrif buyuruvchilar|ziyaretçiler
+qalʼa|kale
+minora|minare
+hunarmand|zanaatkâr
+bogʻladi|bağladı
+asrlar|yüzyıllar
+meros|miras
+avlodlar|nesiller
+himoya qilamiz|koruyoruz
+qiyinroq|daha zor
+qaytadi|geri dönüyor
+...ga koʻra|...e göre
+yop|kapat
+bildirishnomalar|bildirimler
+ikki marta|iki kere
+maslahat|tavsiye
+tugatdim|bitirdim
+qismlar|parçalar
+bajardim|tamamladım
+ortga suraman|erteliyorum
+lahza|an
+kechiktirish|erteleme
+osonlashadi|kolaylaşıyor
+eng qimmatli|en değerli
+egamiz|sahibiz
+yoʻqoldi|kayboldu
+muvaffaqiyatli odamlar|başarılı insanlar
+belgilaydilar|belirliyorlar
+gʻamgin|üzgün
+muvaffaqiyatsizlikka uchradim|başarısız oldum
+qadr, qiymat|değer, kıymet
+muvaffaqiyatli|başarılı
+qoqildi|tökezledi
+charchadim|yoruldum
+qaytadan qildi|geri getirdi, yeniden yaptı
+stakan|bardak
+kutaman|bekliyorum
+goʻzallik|güzellik
+kitobxon|okur
+...ga gʻamxoʻrlik qil|...e özen göster
+Ortga surma|Erteleme
+eslab qol|hatırla
+yutuq|başarı (elde edilen)
+Assalomu alaykum.|Selamün aleyküm.
+Va alaykum assalom.|Ve aleyküm selam.
+Men Azizman. Ismingiz nima?|Ben Aziz. Adın ne?
+Ismim Sardor.|Adım Sardor.
+Qayerliksiz, Sardor?|Nerelisin, Sardor?
+Men Andijondanman. Siz-chi?|Ben Andicanlıyım. Ya sen?
+Men Toshkentdanman. Tanishganimdan xursandman.|Ben Taşkentliyim. Tanıştığımıza memnun oldum.
+Men ham. Xayr.|Ben de. Hoşça kal.
+Xayrli tong.|Günaydın.
+Xayrli tong (javob).|Günaydın (cevap).
+Men Madinaman. Siz kimsiz?|Ben Madina. Sen kimsin?
+Men Zarinaman. Yangi talabaman.|Ben Zarina. Yeni öğrenciyim.
+Xush kelibsiz. Ahvolingiz qanday?|Hoş geldin. Nasılsın?
+Yaxshi, Allohga hamd. Siz-chi?|İyiyim, Allah'a hamdolsun. Ya sen?
+Yaxshiman. Samarqanddanmisiz?|İyiyim. Semerkantlı mısın?
+Yoʻq, men Fargʻonadanman.|Hayır, ben Ferganalıyım.
+Men Azizman. Men talabaman. Men Toshkentdanman. Doʻstim Sardor Andijondan. U ham talaba.|Ben Aziz. Öğrenciyim. Taşkentliyim. Arkadaşım Sardor Andicanlı. O da öğrenci.
+Bu nima?|Bu ne?
+Bu kitob.|Bu bir kitap.
+Anavi-chi?|Peki şu ne?
+Anavi qalam.|Şu bir kalem.
+Bu sizning kitobingizmi?|Bu senin kitabın mı?
+Ha, bu mening kitobim.|Evet, bu benim kitabım.
+Anavi qalam ham siznikimi?|Peki şu kalem senin mi?
+Yoʻq, u ustozning qalami.|Hayır, o hocanın kalemi.
+Bu chizgʻich.|Bu bir cetvel.
+Anavi doska.|Şu bir yazı tahtası.
+Bu sizning sumkangizmi?|Bu senin çantan mı?
+Ha, bu mening sumkam.|Evet, bu benim çantam.
+Daftaringiz qayerda?|Defterin nerede?
+Daftarim sumkada.|Defterim çantada.
+Bu mening sinfim. Sinfda doska, stol va stullar bor. Bu ustozning stoli. Stol ustida kitob va qalam bor.|Bu benim sınıfım. Sınıfta yazı tahtası, masa ve sandalyeler var. Bu, hocanın masası. Masanın üstünde kitap ve kalem var.
+Uyingiz qayerda, Aziz?|Evin nerede, Aziz?
+Uyim masjidga yaqin.|Evim camiye yakın.
+Uyingiz kattami?|Evin büyük mü?
+Ha, katta. Unda toʻrtta xona bor.|Evet, evim büyük. İçinde dört oda var.
+Bogʻi ham bormi?|Bahçesi de var mı?
+Ha, kichkina bogʻi bor.|Evet, küçük bir bahçesi var.
+Mashaalloh!|Maşallah!
+Hozir qayerdasiz, Madina?|Şu an neredesin, Madina?
+Oshxonadaman.|Mutfaktayım.
+Onangiz-chi?|Peki annen nerede?
+Onam mehmonxonada.|Annem oturma odasında.
+Xonangiz kengmi?|Odan geniş mi?
+Yoʻq, xonam kichkina, lekin chiroyli.|Hayır, odam küçük ama güzel.
+Bu bizning uyimiz. Uyimiz Andijonda. Uyda oshxona, hammom va uchta xona bor. Uy oldida chiroyli bogʻ bor.|Bu bizim evimiz. Evimiz Andican'da. Evde mutfak, banyo ve üç oda var. Evin önünde güzel bir bahçe var.
+Bu kim, Aziz?|Bu kim, Aziz?
+Bu otam.|Bu babam.
+Uning ishi nima?|Peki işi ne?
+Otam muhandis.|Babam mühendis.
+Bu bola kim?|Peki bu çocuk kim?
+Bu ukam. Ismi Yusuf.|Bu küçük kardeşim. Adı Yusuf.
+Nechta aka-ukangiz bor?|Kaç erkek kardeşin var?
+Ikkita aka-ukam va bitta opa-singlim bor.|İki erkek kardeşim ve bir kız kardeşim var.
+Bu onangizmi, Madina?|Bu annen mi, Madina?
+Ha, bu onam. U oʻqituvchi.|Evet, bu annem. O öğretmen.
+Bu qiz kim?|Peki bu kız kim?
+Bu opam, Sora.|Bu ablam, Sara.
+Buvingiz qayerda yashaydi?|Ninen nerede yaşıyor?
+Buvim biz bilan uyda yashaydi.|Ninem evde bizimle yaşıyor.
+Oilam katta. Otam muhandis, onam oʻqituvchi. Ikkita aka-ukam va bitta opa-singlim bor. Bobom va buvim biz bilan yashaydi. Biz bir-birimizni juda yaxshi koʻramiz.|Ailem büyük. Babam mühendis, annem öğretmen. İki erkek kardeşim ve bir kız kardeşim var. Dedem ve ninem bizimle yaşıyor. Birbirimizi çok seviyoruz.
+Nima ish qilasiz, Sardor?|Ne iş yapıyorsun, Sardor?
+Men shifokorman. Kasalxonada ishlayman.|Ben doktorum. Hastanede çalışıyorum.
+Mashaalloh. Akangiz-chi?|Maşallah. Peki ağabeyin?
+Akam haydovchi. Siz-chi, nima ish qilasiz?|Ağabeyim şoför. Ya sen, ne iş yapıyorsun?
+Men zavodda muhandisman.|Ben bir fabrikada mühendisim.
+Ishingizni yaxshi koʻrasizmi?|İşini seviyor musun?
+Ha, juda yaxshi koʻraman.|Evet, çok seviyorum.
+Talabamisiz, Madina?|Öğrenci misin, Madina?
+Yoʻq, men hamshiraman.|Hayır, ben hemşireyim.
+Qayerda ishlaysiz?|Nerede çalışıyorsun?
+Andijon kasalxonasida ishlayman. Siz-chi?|Andican hastanesinde çalışıyorum. Ya sen?
+Men maktabda oʻqituvchiman.|Ben bir okulda öğretmenim.
+Chiroyli kasb!|Güzel bir iş!
+Mahallamizda qoʻshnilar koʻp. Bu kishi novvoy, novvoyxonada ishlaydi. Anavi kishi duradgor. Bu ayol shifokor, kasalxonada ishlaydi. Har bir ish muhim.|Mahallemizde çok komşu var. Bu adam fırıncı, fırında çalışıyor. Şu adam marangoz. Bu kadın doktor, hastanede çalışıyor. Her iş önemlidir.
+Bu yangi telefoningizmi?|Bu yeni telefonun mu?
+Ha, kecha sotib oldim.|Evet, dün satın aldım.
+Juda chiroyli! Qimmatmi?|Çok güzel! Pahalı mı?
+Yoʻq, qimmat emas.|Hayır, pahalı değil.
+Kompyuteringiz qayerda?|Peki bilgisayarın nerede?
+Kompyuterim xonamdagi stol ustida.|Bilgisayarım odamdaki masanın üstünde.
+Zarina, quvvatlagich qayerda?|Zarina, şarj aleti nerede?
+Quvvatlagich televizor yonida.|Şarj aleti televizyonun yanında.
+Rahmat. Telefonim quvvatsiz qoldi.|Teşekkürler. Telefonumun şarjı bitti.
+Mana, oling.|Al, işte burada.
+Quloqchiningiz bormi?|Kulaklığın var mı?
+Ha, sumkamda.|Evet, çantamda.
+Uyimizda qurilmalar koʻp. Mehmonxonada katta televizor bor. Oshxonada muzlatkich va kir yuvish mashinasi bor. Har birimizning telefonimiz bor.|Evimizde çok cihaz var. Oturma odasında büyük bir televizyon var. Mutfakta buzdolabı ve çamaşır makinesi var. Her birimizin telefonu var.
+Yangi koʻylagingiz qanday rangda?|Yeni gömleğin ne renk?
+Koʻylagim koʻk.|Gömleğim mavi.
+Bu shim-chi, qanday rangda?|Peki bu pantolon ne renk?
+Shimim qora.|Pantolonum siyah.
+Men yashil rangni yaxshi koʻraman.|Ben yeşil rengi seviyorum.
+Men esa oq rangni.|Ben de beyaz rengi seviyorum.
+Koʻylagingiz chiroyli, Madina!|Elbisen çok güzel, Madina!
+Rahmat. Bu onamdan sovgʻa.|Teşekkürler. Annemin hediyesi.
+Rangi qizilmi yoki pushti?|Rengi kırmızı mı, pembe mi?
+Rangi pushti.|Rengi pembe.
+Tuflingiz ham chiroyli.|Ayakkabın da güzel.
+Tuflim jigarrang va qulay.|Ayakkabım kahverengi ve rahat.
+Bugun togʻamning toʻyi. Akam oq koʻylak va koʻk shim kiydi. Opam yashil koʻylak kiydi. Men esa kulrang palto kiydim, chunki havo sovuq.|Bugün dayımın düğünü var. Ağabeyim beyaz gömlek ve mavi pantolon giydi. Ablam yeşil elbise giydi. Ben gri palto giydim, çünkü hava soğuk.
+Yoshingiz nechada, Aziz?|Kaç yaşındasın, Aziz?
+Yigirma yoshdaman. Siz-chi?|Yirmi yaşındayım. Ya sen?
+Yigirma ikki yoshdaman.|Yirmi iki yaşındayım.
+Sinfingizda nechta talaba bor?|Sınıfında kaç öğrenci var?
+Sinfimda oʻn besh talaba bor.|Sınıfımda on beş öğrenci var.
+Telefon raqamingiz nechchi?|Telefon numaran kaç?
+Raqamim: toʻqqiz, uch, yetti, besh.|Numaram: dokuz, üç, yedi, beş.
+Nechta opa-singlingiz bor, Zarina?|Kaç kız kardeşin var, Zarina?
+Uchta opa-singlim bor.|Üç kız kardeşim var.
+Singlingiz necha yoshda?|Küçük kardeşin kaç yaşında?
+U yetti yoshda.|Yedi yaşında.
+Maktabga boradimi?|Okula gidiyor mu?
+Ha, u birinchi sinfda.|Evet, birinci sınıfta.
+Maktabimizda yigirmata sinf bor. Har bir sinfda oʻttiz oʻquvchi bor. Maktabda qirqta oʻqituvchi bor. Darslar soat sakkizda boshlanadi.|Okulumuzda yirmi sınıf var. Her sınıfta otuz öğrenci var. Okulda kırk öğretmen var. Dersler saat sekizde başlıyor.
+Assalomu alaykum. Bu olma necha pul?|Selamün aleyküm. Bu elma kaç para?
+Va alaykum assalom. Kilosi oʻn ming soʻm.|Ve aleyküm selam. Kilosu on bin som.
+Bu qimmat! Chegirma bormi?|Bu pahalı! İndirim var mı?
+Sizga sakkiz mingdan.|Sana sekiz binden olur.
+Yaxshi, ikki kilo olaman.|Tamam, iki kilo istiyorum.
+Marhamat.|Buyur.
+Katta rahmat.|Çok teşekkürler.
+Non bering, iltimos.|Ekmek istiyorum, lütfen.
+Nechta non olasiz?|Kaç ekmek istiyorsun?
+Uchta non. Sutingiz bormi?|Üç ekmek. Süt de var mı?
+Ha, sut yangi.|Evet, süt taze.
+Hammasi qancha?|Hepsi ne kadar?
+Oʻn besh ming soʻm.|On beş bin som.
+Yakshanba kuni otam bilan bozorga boraman. Sabzavot va meva olamiz. Bozor katta va gavjum. Sotuvchilar baland ovozda chaqirishadi.|Pazar günü babamla çarşıya gidiyorum. Sebze ve meyve alıyoruz. Çarşı büyük ve kalabalık. Satıcılar yüksek sesle bağırıyor.
+Hozir soat necha?|Şu an saat kaç?
+Soat oʻn yarim.|Saat on buçuk.
+Dars qachon boshlanadi?|Ders ne zaman başlıyor?
+Oʻn birda boshlanadi.|On birde başlıyor.
+Demak, yarim soatimiz bor.|Öyleyse yarım saatimiz var.
+Ha, keling choy ichamiz.|Evet, hadi çay içelim.
+Qachon uygʻonasiz, Madina?|Ne zaman uyanıyorsun, Madina?
+Ertalab soat oltida uygʻonaman.|Sabah saat altıda uyanıyorum.
+Erta ekan! Qachon uxlaysiz?|Erkenmiş! Peki ne zaman uyuyorsun?
+Kechasi soat oʻnda uxlayman.|Gece saat onda uyuyorum.
+Men esa kech uxlayman.|Ben de geç uyuyorum.
+Haftada yetti kun bor: shanba, yakshanba, dushanba, seshanba, chorshanba, payshanba, juma. Besh kun oʻqiyman, ikki kun dam olaman.|Haftanın yedi günü var: cumartesi, pazar, pazartesi, salı, çarşamba, perşembe, cuma. Beş gün ders çalışıyorum, iki gün dinleniyorum.
+Ertalab nima qilasiz?|Sabahları ne yapıyorsun?
+Yuzimni yuvaman, keyin nonushta qilaman.|Yüzümü yıkıyorum, sonra kahvaltı yapıyorum.
+Universitetga qanday borasiz?|Üniversiteye nasıl gidiyorsun?
+Avtobusda boraman.|Otobüsle gidiyorum.
+Darslardan keyin nima qilasiz?|Derslerden sonra ne yapıyorsun?
+Uyga qaytaman va darslarimni takrorlayman.|Eve dönüyorum ve derslerimi tekrar ediyorum.
+Uyda onangizga yordam berasizmi?|Evde annene yardım ediyor musun?
+Ha, har kuni xonamni tozalayman.|Evet, her gün odamı temizliyorum.
+Ovqat pishirasizmi?|Yemek de pişiriyor musun?
+Faqat juma kuni pishiraman.|Sadece cuma günü pişiriyorum.
+Nima pishirasiz?|Ne pişiriyorsun?
+Palov pishiraman!|Pilav pişiriyorum!
+Erta uygʻonaman. Oilam bilan nonushta qilaman, keyin universitetga boraman. Kechqurun kitob oʻqiyman va soat oʻn birda uxlayman.|Erken uyanıyorum. Ailemle kahvaltı yapıyorum, sonra üniversiteye gidiyorum. Akşam kitap okuyorum ve saat on birde uyuyorum.
+Kechirasiz, kutubxona qayerda?|Affedersin, kütüphane nerede?
+Toʻgʻriga yuring, keyin oʻngga buriling.|Dümdüz git, sonra sağa dön.
+Uzoqmi?|Uzak mı?
+Yoʻq, yaqin, bank yonida.|Hayır, yakın, bankanın yanında.
+Rahmat sizga.|Teşekkür ederim.
+Arzimaydi.|Rica ederim.
+Iltimos, metro bekati qayerda?|Affedersin, metro istasyonu nerede?
+Bogʻ roʻparasida.|Parkın karşısında.
+Chapga boraymi?|Sola mı gideyim?
+Ha, chapga, keyin toʻgʻriga yuring.|Evet, sola, sonra dümdüz git.
+Piyoda necha daqiqa?|Yürüyerek kaç dakika?
+Atigi besh daqiqa.|Sadece beş dakika.
+Uyim universitetga yaqin. Uydan chiqib toʻgʻriga yuraman. Novvoyxona oldida chapga buraman. Universitet katta bogʻ roʻparasida.|Evim üniversiteye yakın. Evden çıkıp dümdüz yürüyorum. Fırının yanında sola dönüyorum. Üniversite büyük parkın karşısında.
+Samarqandga borganmisiz?|Semerkant'a hiç gittin mi?
+Ha, oʻtgan yili borganman.|Evet, geçen yıl gittim.
+Qanday ekan?|Nasıl bir yer?
+Juda qadimiy va chiroyli shahar.|Çok eski ve çok güzel bir şehir.
+U yerda nimalarni koʻrdingiz?|Orada neler gördün?
+Registon va eski bozorni koʻrdim.|Registan'ı ve eski çarşıyı gördüm.
+Hozir qayerda yashaysiz?|Şu an nerede yaşıyorsun?
+Toshkentda, shahar markazida yashayman.|Taşkent'te, şehir merkezinde yaşıyorum.
+Shahar gavjummi?|Şehir kalabalık mı?
+Ha, unda mashinalar koʻp.|Evet, çok araba var.
+Bogʻlari ham bormi?|Parkları da var mı?
+Ha, chiroyli bogʻlar va muzeylar bor.|Evet, güzel parkları ve müzeleri var.
+Andijon Oʻzbekistonning sharqidagi shahar. Unda katta bozorlar, maktablar va universitetlar bor. Odamlari saxiy, taomlari mazali.|Andican, Özbekistan'ın doğusunda bir şehirdir. Orada büyük çarşılar, okullar ve üniversiteler var. İnsanları cömert, yemekleri lezzetli.
+Taʼtilni qayerda oʻtkazasiz, Sardor?|Tatili nerede geçiriyorsun, Sardor?
+Bobomning qishlogʻiga boraman.|Dedemin köyüne gidiyorum.
+Qishloq uzoqmi?|Köy uzak mı?
+Yoʻq, mashinada ikki soat.|Hayır, arabayla iki saat.
+U yerda nima qilasiz?|Orada ne yapıyorsun?
+Bobomga bogʻda yordam beraman.|Dedeme meyve bahçesinde yardım ediyorum.
+Taʼtilda qayerda edingiz?|Tatilde neredeydin?
+Oilam bilan Buxoroda edim.|Ailemle Buhara'daydım.
+U yerda necha kun qoldingizlar?|Orada kaç gün kaldınız?
+Bir hafta toʻliq qoldik.|Tam bir hafta kaldık.
+Havo issiqmidi?|Hava sıcak mıydı?
+Ha, juda issiq edi.|Evet, çok sıcaktı.
+Yozda uzoq taʼtilimiz boʻladi. Togʻlarga sayohat qilamiz. U yerda havo toza, suv sovuq. Oʻynaymiz, sayr qilamiz va dam olamiz.|Yazın uzun bir tatilimiz oluyor. Dağlara gidiyoruz. Orada hava temiz, su soğuk. Oynuyoruz, yürüyoruz ve dinleniyoruz.
+Marhamat, Sardor, kiring.|Buyur Sardor, gir.
+Rahmat. Uyingiz chiroyli.|Teşekkürler. Evin güzelmiş.
+Bu yerga oʻtiring. Nima ichasiz? Choymi yoki qahva?|Buraya otur. Ne içersin? Çay mı, kahve mi?
+Choy, iltimos.|Çay, lütfen.
+Marhamat, mana bu yangi non.|Buyur, bu da taze ekmek.
+Qoʻlingiz dard koʻrmasin!|Eline sağlık!
+Xush kelibsiz, Zarina!|Hoş geldin, Zarina!
+Rahmat. Bu sizga kichik sovgʻa.|Hoş bulduk. Bu sana küçük bir hediye.
+Rahmat, ovora boʻlmasangiz ham boʻlardi.|Teşekkürler, hiç gerek yoktu.
+Onangiz yaxshimi?|Annen nasıl?
+Yaxshi, oshxonada ovqat tayyorlayapti.|İyi, mutfakta yemek hazırlıyor.
+Hidi juda yoqimli!|Kokusu çok güzel!
+Mehmondoʻstlik Oʻzbekistonda goʻzal odat. Mehmon kelganda unga choy, non va meva tortamiz. Keyin palov tortamiz. Bizda mehmon aziz.|Misafirperverlik Özbekistan'da güzel bir gelenektir. Misafir gelince ona çay, ekmek ve meyve ikram ederiz. Sonra pilav ikram ederiz. Bizde misafir değerlidir.
+Bu yaxshi restoran. Keling, shu yerga oʻtiramiz.|Bu iyi bir lokanta. Hadi buraya oturalım.
+Nima yeyishni xohlaysiz, Jasur?|Ne yemek istersin, Jasur?
+Grilda pishirilgan tovuq yeyishni xohlayman.|Izgara tavuk yemek istiyorum.
+Men baliqni afzal koʻraman. Siz-chi, Sardor?|Ben balığı tercih ederim. Ya sen, Sardor?
+Men juda ochman, palov xohlayman!|Ben çok açım, pilav istiyorum!
+Nima ichamiz?|Peki ne içelim?
+Men sovuq sharbatni afzal koʻraman.|Ben soğuk meyve suyunu tercih ederim.
+Men esa ovqatdan keyin koʻk choy ichaman.|Ben de yemekten sonra yeşil çay içerim.
+Bu yerda taom mazali, shunday emasmi?|Buradaki yemek lezzetli, öyle değil mi?
+Albatta, shoʻrva juda mazali.|Evet, çorba çok lezzetli.
+Shirinlik yoqtirasizmi, Nilufar?|Tatlı sever misin, Nilufar?
+Ha, shokoladli tortni yaxshi koʻraman.|Evet, çikolatalı pastayı severim.
+Men koʻp shakar yemayman. Mevani afzal koʻraman.|Ben fazla şeker yemem. Meyveyi tercih ederim.
+Unda bitta tort va bir likop meva buyurtma qilamiz.|Öyleyse bir pasta ve bir tabak meyve sipariş edelim.
+Ajoyib fikr!|Harika fikir!
+Dam olish kunida yangi restoranga bordik. Otam kabob, onam salat, men esa palov buyurtma qildim. Taom mazali, xizmat tez edi. Ovqatdan keyin choy ichdik va ofitsiantga rahmat aytdik.|Hafta sonu yeni bir lokantaya gittik. Babam ızgara et, annem salata, ben de pilav sipariş ettim. Yemek lezzetli, hizmet hızlıydı. Yemekten sonra çay içtik ve garsona teşekkür ettik.
+Bu stolning shakli qanday?|Bu masanın şekli nasıl?
+Shakli kvadrat.|Şekli kare.
+Anavi stol esa dumaloq.|Şu masa ise yuvarlak.
+Oshxona uchun qaysi birini afzal koʻrasiz?|Mutfak için hangisini tercih edersin?
+Dumalogʻini, chunki u kichikroq.|Yuvarlağı, çünkü o daha küçük.
+Lekin kvadrati arzonroq.|Ama kare olan daha ucuz.
+Unda dumalogʻini olamiz.|Öyleyse yuvarlağı alalım.
+Bu gilamga qarang!|Şu halıya bak!
+Naqadar chiroyli! Shakli toʻgʻri toʻrtburchak.|Ne kadar güzel! Şekli dikdörtgen.
+Unda uchburchaklar va kichik doirachalar bor.|Üzerinde üçgenler ve küçük daireler var.
+Xonam uchun kattamasmi?|Odam için büyük değil mi?
+Uzunligi uch metr, eni ikki metr.|Uzunluğu üç metre, genişliği iki metre.
+Unda aynan mos.|Öyleyse tam uygun.
+Sinfimizda shakllar koʻp. Doska toʻgʻri toʻrtburchak, soat dumaloq, deraza kvadrat. Ustoz soʻradi: uchta tomoni bor shakl qaysi? Biz: uchburchak! dedik.|Sınıfımızda çok şekil var. Tahta dikdörtgen, saat yuvarlak, pencere kare. Öğretmen sordu: Üç kenarı olan şekil hangisi? Biz: Üçgen! dedik.
+Ijaraga kvartira qidiryapman.|Kiralık bir daire arıyorum.
+Nechta xona kerak?|Kaç oda istiyorsun?
+Ikki xona va oshxona.|İki oda ve bir mutfak.
+Universitetga yaqin bir kvartirani bilaman.|Üniversiteye yakın bir daire biliyorum.
+Oylik ijara qancha?|Aylık kira ne kadar?
+Uch million soʻm.|Üç milyon som.
+Bu maqul. Qachon koʻramiz?|Bu uygun. Onu ne zaman görebiliriz?
+Ertaga tushdan keyin, inshaalloh.|Yarın öğleden sonra, inşallah.
+Talabalar yotoqxonasida yashaysizmi?|Kız öğrenci yurdunda mı kalıyorsun?
+Ha, ikki kursdoshim bilan yashayman.|Evet, iki sınıf arkadaşımla kalıyorum.
+Xona qulaymi?|Oda rahat mı?
+Toza, lekin biroz tor.|Temiz ama biraz dar.
+Qayerda ovqat pishirasizlar?|Yemeği nerede pişiriyorsunuz?
+Birinchi qavatdagi umumiy oshxonada.|Birinci kattaki ortak mutfakta.
+Oilam toʻrtinchi qavatdagi kvartirada yashaydi. Binoda lift bor, lekin men doim zinadan chiqaman. Qoʻshnilarimiz yaxshi odamlar. Bino oldida bolalar uchun kichik maydoncha bor.|Ailem dördüncü kattaki bir dairede yaşıyor. Binada asansör var ama ben hep merdivenden çıkıyorum. Komşularımız iyi insanlar. Binanın önünde çocuklar için küçük bir oyun alanı var.
+Yakshanba kuni nima qildingiz?|Pazar günü ne yaptın?
+Otam bilan bogʻga bordim.|Babamla meyve bahçesine gittim.
+U yerda nima qildinglar?|Orada ne yaptınız?
+Daraxtlarni sugʻordik va oʻrik terdik.|Ağaçları suladık ve kayısı topladık.
+Men uyda qolib kitob oʻqidim.|Ben evde kalıp kitap okudum.
+Men esa doʻstlarim bilan futbol oʻynadim.|Ben ise arkadaşlarımla futbol oynadım.
+Dam olishingiz qanday oʻtdi, Nilufar?|Tatilin nasıl geçti, Nilufar?
+Yaxshi. Xolamnikiga bordim.|Güzeldi. Teyzemi ziyaret ettim.
+Biror narsa pishirdingizlarmi?|Bir şey pişirdiniz mi?
+Ha, birga somsa qildik.|Evet, birlikte somsa yaptık.
+Somsa naqadar mazali!|Somsa ne kadar lezzetli!
+Keyingi safar bizni ham chaqiring!|Bir dahaki sefere bizi de çağır!
+Yakshanba dam olish kuni. Ertalab birga nonushta qilamiz. Keyin otam mashinani tuzatadi, onam uyni yigʻishtiradi. Kechqurun bogʻga chiqib, biroz sayr qilamiz.|Pazar dinlenme günüdür. Sabah birlikte kahvaltı yaparız. Sonra babam arabayı tamir eder, annem evi toplar. Akşam parka çıkıp biraz yürürüz.
+Keling, futbol oʻynaymiz!|Hadi futbol oynayalım!
+Yaxshi fikr. Toʻp qayerda?|İyi fikir. Top nerede?
+Toʻp menda. Lekin biz atigi uch kishimiz.|Top bende. Ama sadece üç kişiyiz.
+Mayli, men darvozabonman.|Olsun, ben kaleciyim.
+Men va Sardor bir-birimizga qarshi oʻynaymiz.|Ben ve Sardor birbirimize karşı oynarız.
+Gol!|Gol!
+Barakalla, Sardor!|Aferin, Sardor!
+Shaxmat oʻyinini yoqtirasizmi?|Satranç oynamayı sever misin?
+Ha, lekin yaxshi oʻynamayman.|Evet ama iyi oynamıyorum.
+Men sizga oʻrgataman. Bu shoh, bu farzin.|Ben sana öğretirim. Bu şah, bu da vezir.
+Ot qanday yuradi?|At nasıl hareket eder?
+Ikki qadam, keyin bir qadam yonga yuradi.|İki adım, sonra bir adım yana gider.
+Oʻyin qiyin, lekin qiziqarli!|Oyun zor ama eğlenceli!
+Sport tana uchun foydali. Akam basketbol oʻynaydi, opam basseynda suzadi. Men esa har tong bogʻda yuguraman. Sport bizni kuchli va gʻayratli qiladi.|Spor vücut için faydalıdır. Ağabeyim basketbol oynuyor, ablam havuzda yüzüyor. Ben ise her sabah parkta koşuyorum. Spor bizi güçlü ve dinç yapar.
+Sevimli mashgʻulotingiz nima, Jasur?|Hobin ne, Jasur?
+Mashgʻulotim kitob oʻqish. Har kuni oʻqiyman.|Hobim okumak. Her gün okurum.
+Qanday kitoblarni yoqtirasiz?|Hangi kitapları seversin?
+Tarix kitoblarini yoqtiraman. Siz-chi?|Tarih kitaplarını severim. Ya sen?
+Men arab xattotligini yaxshi koʻraman.|Ben Arap hat sanatını seviyorum.
+Mening mashgʻulotim velosiped haydash.|Benim hobim de bisiklete binmek.
+Hammasi chiroyli mashgʻulotlar!|Hepsi güzel hobiler!
+Boʻsh vaqtingizda nima qilasiz?|Boş zamanlarında ne yaparsın?
+Bogʻda gul ekaman.|Bahçede çiçek ekerim.
+Men esa ovqat pishirishni yaxshi koʻraman. Yangi taomlar pishiraman.|Ben yemek yapmayı severim. Yeni yemekler pişiririm.
+Arab taomlarini ham pishirasizmi?|Arap yemekleri de pişirir misin?
+Ha, kecha kabsa pishirdim.|Evet, dün kebse pişirdim.
+Uni sizdan oʻrganmoqchiman!|Onu senden öğrenmek istiyorum!
+Har bir insonning sevimli mashgʻuloti bor. Doʻstim marka yigʻishni yaxshi koʻradi, unda mingdan ortiq marka bor. Men esa togʻlarda sayr qilishni yoqtiraman. Sevimli mashgʻulot ishdan keyin koʻngilni dam oldiradi.|Her insanın bir hobisi vardır. Arkadaşım pul toplamayı sever, binden fazla pulu var. Ben ise dağlarda yürümeyi severim. Hobi, işten sonra ruhu dinlendirir.
+Xush kelibsiz, qanday yordam beray?|Hoş geldiniz, nasıl yardımcı olabilirim?
+Oq koʻylak kerak.|Beyaz bir gömlek istiyorum.
+Oʻlchamingiz qancha?|Bedeniniz kaç?
+Oʻlchamim katta.|Bedenim büyük.
+Marhamat, bu koʻylak paxtadan.|Buyurun, bu gömlek pamuklu.
+Chiroyli, lekin anavisi chiroyliroq.|Güzel ama şu daha güzel.
+Anavi koʻylak necha pul?|Şu gömlek kaç para?
+Ikki yuz ming soʻm.|İki yüz bin som.
+Bu koʻylakning boshqa rangi bormi?|Bu elbisenin başka rengi var mı?
+Ha, koʻki va yashili bor.|Evet, mavisi ve yeşili var.
+Koʻki yashilidan chiroyliroq.|Mavisi yeşilinden daha güzel.
+Kiyib koʻrsam boʻladimi?|Deneyebilir miyim?
+Albatta, kiyib koʻrish xonasi u yerda.|Elbette, deneme kabini orada.
+Mos ekan. Olaman.|Uygunmuş. Alıyorum.
+Oʻqish boshlanishidan oldin onam bilan bozorga bordim. Qora poyabzal va yangi sumka oldim. Poyabzal qimmat edi, shuning uchun undan arzonrogʻini tanladim. Uyga xursand qaytdik.|Okul başlamadan önce annemle çarşıya gittim. Siyah ayakkabı ve yeni bir çanta aldım. Ayakkabı pahalıydı, bu yüzden daha ucuz bir ayakkabı seçtim. Eve sevinçle döndük.
+Bobongizning qishloqda hayvonlari bormi?|Dedenin köyde hayvanları var mı?
+Ha, ikkita sigiri va oʻnta qoʻyi bor.|Evet, iki ineği ve on koyunu var.
+Oti ham bormi?|Atı da var mı?
+Yoʻq, lekin kuchli eshagi bor!|Hayır ama güçlü bir eşeği var!
+Qoʻylarni kim boqadi?|Koyunları kim güdüyor?
+Amakivachcham har kuni boqadi.|Amcamın oğlu her gün güdüyor.
+Qaysi hayvonni yoqtirasiz?|Hangi hayvanı seversin?
+Mushuklarni yaxshi koʻraman. Kichkina mushugim bor.|Kedileri severim. Küçük bir kedim var.
+Men qushlarni yoqtiraman. Ovozi chiroyli.|Ben kuşları severim. Sesleri güzel.
+Qaysi biri kattaroq: fil yoki jirafa?|Hangisi daha büyük: fil mi, zürafa mı?
+Fil ogʻirroq, jirafa esa balandroq.|Fil daha ağır, zürafa ise daha uzun.
+Tuya sabrli hayvon. Choʻlda yashaydi va suvsiz bir necha kun yura oladi. Odamlar uni choʻl kemasi deb atashadi, u odamlarni va ogʻir yuklarni koʻtaradi.|Deve sabırlı bir hayvandır. Çölde yaşar ve günlerce susuz yürüyebilir. İnsanlar ona çöl gemisi der; insanları ve ağır yükleri taşır.
+Bugun havo qanday?|Bugün hava nasıl?
+Havo sovuq, osmon bulutli.|Hava soğuk, gökyüzü bulutlu.
+Ertaga qor yogʻadi deb eshitdim.|Yarın kar yağacağını duydum.
+Qor naqadar goʻzal!|Kar ne kadar güzel!
+Lekin yoʻllar sirpanchiq boʻladi.|Ama yollar kaygan oluyor.
+Unda qalin kiyim kiyishimiz kerak.|Öyleyse kalın giysiler giymeliyiz.
+Yozni yoqtirasizmi yoki qishni?|Yazı mı seversin, kışı mı?
+Bahorni afzal koʻraman. Unda havo moʻtadil.|İlkbaharı tercih ederim. O zaman hava ılımandır.
+Men esa kuzni yaxshi koʻraman, u eng sokin fasl.|Ben sonbaharı severim, o en sakin mevsimdir.
+Bizda yozda harorat qirq darajaga yetadi.|Bizde yazın sıcaklık kırk dereceye ulaşır.
+Bu juda issiq!|Bu çok sıcak!
+Yilda toʻrt fasl bor. Bahorda gullar ochiladi, yozda havo issiq boʻladi. Kuzda daraxt barglari toʻkiladi, qishda qor yogʻadi. Har faslning oʻz goʻzalligi bor.|Yılın dört mevsimi var. İlkbaharda çiçekler açar, yazın hava sıcak olur. Sonbaharda ağaçların yaprakları dökülür, kışın kar yağar. Her mevsimin kendi güzelliği vardır.
+Kim balandroq: sizmi yoki akangiz?|Kim daha uzun: sen mi, ağabeyin mi?
+Akam mendan balandroq, lekin men undan kuchliroqman!|Ağabeyim benden uzun ama ben ondan güçlüyüm!
+Kim yoshi kattaroq?|Peki kim yaşça daha büyük?
+U mendan uch yosh katta.|O benden üç yaş büyük.
+Qaysi biri tezroq: poyezdmi yoki avtobus?|Hangisi daha hızlı: tren mi, otobüs mü?
+Poyezd tezroq, samolyot esa ikkalasidan ham tezroq.|Tren daha hızlı, uçak ise ikisinden de hızlı.
+Qaysi shahar kattaroq: Toshkentmi yoki Samarqand?|Hangi şehir daha büyük: Taşkent mi, Semerkant mı?
+Toshkent Oʻzbekistonning eng katta shahri.|Taşkent, Özbekistan'ın en büyük şehridir.
+Lekin Samarqand qadimiyroq.|Ama Semerkant daha eski.
+Sizningcha qaysi biri chiroyliroq?|Sence hangisi daha güzel?
+Ikkalasi ham chiroyli!|İkisi de güzel!
+Nil dunyodagi eng uzun daryolardan biri. Everest dunyodagi eng baland togʻ. Tinch okeani eng katta okean. Sahroi Kabir esa eng katta issiq choʻl.|Nil dünyanın en uzun nehirlerinden biridir. Everest dünyanın en yüksek dağıdır. Büyük Okyanus okyanusların en büyüğüdür. Büyük Sahra ise en büyük sıcak çöldür.
+Qaranglar! Bu manzara naqadar goʻzal!|Bakın! Bu manzara ne kadar güzel!
+Bu togʻlar naqadar baland!|Bu dağlar ne kadar yüksek!
+Daryo suvi naqadar tiniq!|Nehrin suyu ne kadar berrak!
+Keling, shu yerda oʻtirib choy ichamiz.|Hadi buraya oturup çay içelim.
+Bu yerda havo naqadar yoqimli!|Buranın havası ne kadar hoş!
+Kelasi yoz yana shu yerga qaytamiz.|Gelecek yaz yine buraya döneceğiz.
+Koʻylagingiz naqadar chiroyli, Nilufar!|Elbisen ne kadar güzel, Nilufar!
+Rahmat! Onam tikkan.|Teşekkürler! Annem dikti.
+Onangiz naqadar mohir!|Annen ne kadar usta!
+Bu shirinlik naqadar mazali! Kim qilgan?|Bu tatlı da ne kadar lezzetli! Kim yaptı?
+Opam qilgan.|Ablam yaptı.
+Butun oilangiz mohir ekan!|Bütün ailen becerikli!
+Yozda Chorvoq koʻliga bordik. Suv tiniq moviy, atrofidagi togʻlar baland edi. Otamga: «Bu joy naqadar goʻzal!» dedim. U: «Yurtimiz goʻzal, uni asrashimiz kerak», dedi.|Yazın Çarvak Gölü'ne gittik. Su masmavi ve berraktı, çevresindeki dağlar yüksekti. Babama: «Burası ne kadar güzel!» dedim. O da: «Ülkemiz güzel, onu korumalıyız» dedi.
+Akangiz kasal deb eshitdim.|Ağabeyinin hasta olduğunu duydum.
+Ha, ikki kundan beri kasalxonada.|Evet, iki gündür hastanede.
+Unga nima boʻldi?|Ona ne oldu?
+Oʻyinda oyogʻini sindirib oldi.|Maçta bacağını kırdı.
+Tuzalib ketsin! Bugun yoʻqlaymizmi?|Geçmiş olsun! Bugün onu ziyaret edelim mi?
+Ha, ziyorat soat toʻrtdan.|Evet, ziyaret saat dörtten itibaren.
+Unga meva olib boramiz.|Ona meyve götürelim.
+Bugun ahvolingiz qanday, Madina?|Bugün nasılsın, Madina?
+Kechagidan yaxshiroq, Allohga hamd.|Dünden daha iyiyim, Allah'a hamdolsun.
+Shifokor nima dedi?|Doktor ne dedi?
+«Shamollagansiz, koʻp iching va dam oling», dedi.|«Nezle olmuşsun, bol bol iç ve dinlen» dedi.
+Sizga apelsin sharbati olib keldik.|Sana portakal suyu getirdik.
+Ikkalangizga rahmat, sodiq dugonalarsiz.|İkinize de teşekkürler, siz vefalı arkadaşlarsınız.
+Bemorni yoʻqlash yaxshi odat. Bemorni yoʻqlaganimizda uning koʻngliga xursandchilik olib kiramiz. Uning oldida uzoq oʻtirmaymiz va unga shifo tilaymiz.|Hasta ziyareti güzel bir gelenektir. Hastayı ziyaret edince onun kalbine sevinç katarız. Yanında uzun oturmayız ve ona şifa dileriz.
+Kitob olib turmoqchiman.|Bir kitap ödünç almak istiyorum.
+Kutubxona kartangiz bormi?|Kütüphane kartınız yanınızda mı?
+Ha, marhamat.|Evet, buyurun.
+Kitobning nomi nima?|Kitabın adı ne?
+«Buxoro tarixi».|«Buhara Tarihi».
+U yerdagi uchinchi tokchada.|Oradaki üçüncü rafta.
+Aziz, ovozingizni pasaytiring, kutubxonadamiz!|Aziz, sesini alçalt, kütüphanedeyiz!
+Kechirasiz!|Özür dilerim!
+Kitobni necha kun ushlab tursam boʻladi?|Kitabı kaç gün tutabilirim?
+Faqat ikki hafta.|Sadece iki hafta.
+Kechiksak-chi?|Peki gecikirsek?
+Kichik jarima toʻlaysizlar.|Küçük bir para cezası ödersiniz.
+Kutubxonada arab tilidagi kitoblar bormi?|Kütüphanede Arapça kitaplar var mı?
+Ha, ikkinchi qavatda.|Evet, ikinci katta.
+Kutubxona — ilm uyi. Unda har sohada minglab kitoblar bor. Haftada bir marta boraman. U yerda jimgina oʻqiyman, keyin uyga kitob olaman.|Kütüphane ilim evidir. Orada her alanda binlerce kitap var. Haftada bir kere giderim. Orada sessizce okurum, sonra eve bir kitap ödünç alırım.
+Oʻzbekiston aholisi qancha?|Özbekistan'ın nüfusu ne kadar?
+Taxminan oʻttiz yetti million.|Yaklaşık otuz yedi milyon.
+Poytaxti qaysi?|Peki başkenti neresi?
+Poytaxti Toshkent.|Başkenti Taşkent.
+Nechta viloyati bor?|Kaç vilayeti var?
+Oʻn ikkita viloyat va Qoraqalpogʻiston Respublikasi bor.|On iki vilayeti ve Karakalpakistan Cumhuriyeti var.
+Siz hamma narsani bilasiz!|Sen her şeyi biliyorsun!
+Oʻzbekistondagi eng mashhur taom qaysi?|Özbekistan'ın en ünlü yemeği hangisi?
+Albatta, palov!|Tabii ki pilav!
+Somsa va lagʻmon ham.|Somsa ve lagman da.
+Eng mashhur sayyohlik shaharlari qaysilar?|En ünlü turistik şehirler hangileri?
+Samarqand, Buxoro va Xiva.|Semerkant, Buhara ve Hive.
+Ularga butun dunyodan sayyohlar keladi.|Oralara dünyanın her yerinden turistler geliyor.
+Oʻzbekiston Markaziy Osiyoda joylashgan. Unda ikkita katta daryo bor: Amudaryo va Sirdaryo. Mamlakat paxtasi va tarvuz, uzum, anor kabi mazali mevalari bilan mashhur. Xalqi saxiyligi bilan tanilgan.|Özbekistan Orta Asya'da yer alır. İki büyük nehri var: Amuderya ve Sirderya. Ülke, pamuğuyla ve karpuz, üzüm, nar gibi lezzetli meyveleriyle ünlüdür. Halkı cömertliğiyle tanınır.
+Nimadan shikoyat qilasiz?|Neyden şikâyetçisiniz?
+Kechadan beri boshim ogʻriyapti va isitmam bor.|Dünden beri başım ağrıyor ve ateşim var.
+Ogʻzingizni oching, iltimos.|Ağzınızı açın, lütfen.
+Jiddiymi, doktor?|Durum ciddi mi, doktor?
+Yoʻq, bu gripp. Bu dorini kuniga uch mahal iching.|Hayır, bu grip. Bu ilacı günde üç kere alın.
+Ovqatdan oldinmi yoki keyinmi?|Yemekten önce mi, sonra mı?
+Ovqatdan keyin. Va yaxshi uxlang.|Yemekten sonra. Bir de iyi uyuyun.
+Rahmat, doktor.|Teşekkürler, doktor.
+Yoʻtal uchun dori bering, iltimos.|Öksürük için ilaç istiyorum, lütfen.
+Shifokordan retseptingiz bormi?|Doktor reçeteniz var mı?
+Yoʻq, yonimda yoʻq.|Hayır, yanımda yok.
+Unda bu sharbatni oling, uxlashdan oldin bir qoshiq.|Öyleyse bu şurubu alın, uyumadan önce bir kaşık.
+Asalli choy ham iching.|Ballı çay da için.
+Ikkalangizga rahmat.|İkinize de teşekkürler.
+Sogʻliq — sogʻlomlar boshidagi toj. Sogʻlom qolish uchun foydali ovqat yeyishimiz, suv ichishimiz, erta uxlashimiz va har kuni piyoda yurishimiz kerak. Kasal boʻlsak, shifokorga boramiz.|Sağlık, sağlıklı insanların başındaki taçtır. Sağlıklı kalmak için faydalı yemekler yemeli, su içmeli, erken uyumalı ve her gün yürümeliyiz. Hastalanırsak doktora gideriz.
+Nega arab tilini oʻrganyapsiz, Jasur?|Neden Arapça öğreniyorsun, Jasur?
+Chunki u goʻzal va boy til, unda yuz millionlab odamlar gapiradi.|Çünkü güzel ve zengin bir dil, onu yüz milyonlarca insan konuşuyor.
+Men esa kelajakda arab kompaniyasida ishlamoqchiman.|Ben de gelecekte bir Arap şirketinde çalışmak istiyorum.
+Sizningcha grammatika qiyinmi?|Sizce dil bilgisi zor mu?
+Boshida qiyin edi, lekin hozir osonroq.|Başta zordu ama şimdi daha kolay.
+Muhimi har kuni gapirish va xatolardan qoʻrqmaslik.|Önemli olan her gün konuşmak ve hatalardan korkmamak.
+Toʻgʻri aytdingiz! Bugundan sizlar bilan arabcha gaplashaman.|Doğru söyledin! Bugünden itibaren sizinle Arapça konuşacağım.
+Yangi soʻzlarni qanday yodlaysiz, Madina?|Yeni kelimeleri nasıl ezberliyorsun, Madina?
+Kichik daftarga yozaman va har kechqurun takrorlayman.|Küçük bir deftere yazıyorum ve her akşam tekrar ediyorum.
+Men esa arabcha yangiliklarni tinglayman.|Ben de Arapça haberleri dinliyorum.
+Hammasini tushunasizmi?|Her şeyi anlıyor musun?
+Yoʻq, faqat umumiy fikrni tushunaman, hozircha bu yetarli.|Hayır, sadece genel fikri anlıyorum, şimdilik bu yeterli.
+Vaqt oʻtib yaxshilanamiz, inshaalloh.|Zamanla gelişeceğiz, inşallah.
+Arab tili dunyodagi eng qadimiy tirik tillardan biri. U yigirmadan ortiq davlatda rasmiy til va BMTning olti rasmiy tilidan biri. Oʻngdan chapga yoziladi va unda 28 ta harf bor. Oʻzbek tiliga koʻplab arabcha soʻzlar kirgan, masalan: kitob, maktab, vaqt.|Arapça, dünyanın yaşayan en eski dillerinden biridir. Yirmiden fazla devlette resmî dildir ve Birleşmiş Milletler'in altı resmî dilinden biridir. Sağdan sola yazılır ve 28 harfi vardır. Özbekçeye birçok Arapça kelime girmiştir, örneğin: kitap, mektep, vakit.
+Qayerdasiz, Jasur? Majlis boshlandi!|Neredesin, Jasur? Toplantı başladı!
+Juda uzr, tirbandlikda qolib ketdim.|Çok özür dilerim, trafikte sıkışıp kaldım.
+Nima boʻldi?|Ne oldu?
+Koʻprik oldida kichik avariya bor, mashinalar qimirlamayapti.|Köprünün yanında küçük bir kaza var, arabalar hareket etmiyor.
+Nega mashinani qoldirib, metroga oʻtirmaysiz?|Neden arabayı bırakıp metroya binmiyorsun?
+Yaxshi fikr, bekat yaqinimda.|İyi fikir, istasyon bana yakın.
+Sizni kutamiz, xavotir olmang.|Seni bekleriz, merak etme.
+Bugun nega kechikdingiz, Nilufar?|Bugün neden geciktin, Nilufar?
+Yomgʻir tufayli yoʻl juda tirband edi.|Yağmur yüzünden yol çok kalabalıktı.
+Men kechikmaslik uchun uydan erta chiqaman.|Ben gecikmemek için evden erken çıkıyorum.
+Haqsiz. Ertadan yarim soat oldin chiqaman.|Haklısın. Yarından itibaren yarım saat önce çıkacağım.
+Eng tez yoʻlni bilish uchun xarita ilovasidan foydalanishingiz ham mumkin.|En hızlı yolu öğrenmek için harita uygulamasını da kullanabilirsin.
+Tirbandlik katta shaharlarda katta muammoga aylandi. Odamlar yoʻlda uzoq soatlar oʻtkazadi, ishlaridan kechikadi va charchaydi. Foydali yechimlar: jamoat transportidan foydalanish, qisqa masofalarga piyoda yurish yoki velosiped minish va uydan erta chiqish.|Trafik sıkışıklığı büyük şehirlerde büyük bir sorun oldu. İnsanlar yolda uzun saatler geçiriyor, işlerine gecikiyor ve yoruluyor. Faydalı çözümler: toplu taşımayı kullanmak, kısa mesafelerde yürümek veya bisiklete binmek ve evden erken çıkmak.
+Iltimos, Samarqandga bitta chipta.|Lütfen, Semerkant'a bir bilet istiyorum.
+Faqat borishgami yoki borib-kelishga?|Sadece gidiş mi, gidiş dönüş mü?
+Borib-kelishga. Keyingi poyezd qachon joʻnaydi?|Gidiş dönüş. Bir sonraki tren ne zaman kalkıyor?
+Soat toʻqqizda, uchinchi platformadan joʻnaydi.|Saat dokuzda, üçüncü perondan kalkıyor.
+Safar necha soat davom etadi?|Yolculuk kaç saat sürüyor?
+Tezyurar poyezdda taxminan ikki soat.|Hızlı trenle yaklaşık iki saat.
+Ajoyib. Marhamat, mana pul.|Harika. Buyurun, ücreti burada.
+Poyezd yigirma daqiqa kechikdi!|Tren yirmi dakika gecikti!
+Eʼlonda tez orada yetib keladi deb eshitdim.|Duyuruda birazdan geleceğini duydum.
+Keling, kutish zalida oʻtiraylik, bu yer sovuq.|Hadi bekleme salonunda oturalım, burası soğuk.
+Sumkalarimiz qayerda?|Çantalarımız nerede?
+Mana, yonimda. Xavotir olmang.|Burada, yanımda. Merak etme.
+Qaranglar! Poyezd nihoyat keldi.|Bakın! Tren nihayet geldi.
+Toshkentdagi temir yoʻl vokzali katta va zamonaviy. Unda chipta kassalari, kutish zali va kichik qahvaxona bor. U yerdan koʻplab shaharlarga poyezdlar joʻnaydi. Yoʻlovchi chiptani safardan oldin internetdan ham sotib olishi mumkin.|Taşkent'teki tren garı büyük ve moderndir. Orada bilet gişeleri, bekleme salonu ve küçük bir kafe var. Oradan birçok şehre tren kalkıyor. Yolcu, biletini yolculuktan önce internetten de alabilir.
+Chiptalaringizni, iltimos.|Biletleriniz, lütfen.
+Marhamat, bu mening chiptam, bu doʻstimning chiptasi.|Buyurun, bu benim biletim, bu da arkadaşımın bileti.
+Rahmat. Oʻrinlaringiz beshinchi vagonda.|Teşekkürler. Yerleriniz beşinci vagonda.
+Poyezdda vagon-restoran bormi?|Trende yemek vagonu var mı?
+Ha, uchinchi vagonda.|Evet, üçüncü vagonda.
+Buxoroga qachon yetamiz?|Buhara'ya ne zaman varıyoruz?
+Taxminan toʻrt soatdan keyin. Oq yoʻl!|Yaklaşık dört saat sonra. İyi yolculuklar!
+Poyezd derazasidan manzaralar naqadar goʻzal!|Tren penceresinden manzara ne kadar güzel!
+Ha, dalalar yam-yashil, togʻlar esa uzoqda.|Evet, tarlalar yemyeşil, dağlar uzakta.
+Men poyezdni avtobusdan afzal koʻraman.|Ben treni otobüse tercih ederim.
+Nega?|Neden?
+Chunki u tezroq va qulayroq, unda kitob ham oʻqiy olaman.|Çünkü daha hızlı ve daha rahat, içinde kitap da okuyabiliyorum.
+Men esa yoʻlda uxlashni yaxshi koʻraman!|Ben de yolda uyumayı seviyorum!
+Oʻtgan oy Toshkentdan Buxoroga tezyurar poyezdda bordim. Oʻrindiqlar qulay, vagonlar toza edi. Yoʻlda choy ichdim, kitob oʻqidim va bir keksa kishi bilan shahar tarixi haqida suhbatlashdim. Aynan oʻz vaqtida yetib keldik.|Geçen ay Taşkent'ten Buhara'ya hızlı trenle gittim. Koltuklar rahat, vagonlar temizdi. Yolda çay içtim, kitap okudum ve yaşlı bir adamla şehrin tarihi hakkında konuştum. Tam zamanında vardık.
+Pasport va chiptangiz, iltimos.|Pasaport ve bilet, lütfen.
+Marhamat. Deraza yonida oʻtirsam boʻladimi?|Buyurun. Pencere kenarına oturabilir miyim?
+Ha, oʻrningiz oʻn ikkinchi qatorda, deraza yonida. Nechta sumkangiz bor?|Evet, yeriniz on ikinci sırada, pencere kenarında. Kaç çantanız var?
+Bitta topshiriladigan sumka va kichik qoʻl yuki.|Bagaja verilecek bir çanta ve küçük bir el çantası.
+Sumka vazni yigirma kilo. Muammo yoʻq.|Çantanın ağırlığı yirmi kilo. Sorun yok.
+Samolyotga qaysi darvozadan chiqamiz?|Uçağa hangi kapıdan bineceğiz?
+Yettinchi darvozadan. Chiqish bir soatdan keyin boshlanadi.|Yedinci kapıdan. Biniş bir saat sonra başlıyor.
+Bu samolyotdagi birinchi safarim. Biroz qoʻrqyapman.|Bu uçakla ilk yolculuğum. Biraz korkuyorum.
+Qoʻrqmang, samolyot eng xavfsiz transport turlaridan biri.|Korkma, uçak en güvenli ulaşım araçlarından biridir.
+Xavfsizlik kamarini taqing, samolyot hozir uchadi.|Emniyet kemerini bağla, uçak şimdi kalkacak.
+Dubayga parvoz qancha davom etadi?|Dubai'ye uçuş ne kadar sürüyor?
+Taxminan uch yarim soat.|Yaklaşık üç buçuk saat.
+Quyosh botishidan oldin yetib boramiz.|Gün batımından önce varacağız.
+Samolyotda safar qilishdan oldin aeroportga parvozdan kamida ikki soat oldin yetib borishimiz kerak. Pasportni koʻrsatamiz, katta sumkalarni topshiramiz, keyin tekshiruvdan oʻtamiz. Samolyotda styuardlarning koʻrsatmalarini tinglaymiz va xavfsizlik kamarini taqamiz.|Uçakla yolculuktan önce havaalanına kalkıştan en az iki saat önce varmalıyız. Pasaportu gösteririz, büyük çantaları bagaja veririz, sonra kontrolden geçeriz. Uçakta kabin görevlilerinin talimatlarını dinleriz ve emniyet kemerini bağlarız.
+Xayrli kech. Aziz Karimov nomiga bron bor.|İyi akşamlar. Aziz Karimov adına rezervasyonum var.
+Xush kelibsiz. Ha, ikki kishilik xona, uch kechaga.|Hoş geldiniz. Evet, üç gecelik, iki kişilik bir oda.
+Nonushta narxga kiradimi?|Kahvaltı fiyata dâhil mi?
+Ha, nonushta restoranda, soat yettidan oʻngacha.|Evet, kahvaltı yediden ona kadar restoranda.
+Xonada internet bormi?|Odada internet var mı?
+Albatta, parol kartada yozilgan. Mana xona kaliti.|Elbette, şifre kartın üstünde yazıyor. Bu da odanın anahtarı.
+Rahmat. Xona nechanchi qavatda?|Teşekkürler. Oda kaçıncı katta?
+Beshinchi qavatda, 510-xona.|Beşinci katta, 510 numara.
+Allo, men 304-xonadaman. Konditsioner ishlamayapti.|Alo, ben 304 numaralı odadayım. Klima çalışmıyor.
+Juda uzr. Hozir texnik yuboramiz.|Çok özür dilerim. Hemen teknisyen gönderiyoruz.
+Yana qoʻshimcha sochiq kerak, iltimos.|Ek bir havluya da ihtiyacım var, lütfen.
+Xoʻp. Yana biror narsa kerakmi?|Peki. Başka bir şeye ihtiyacınız var mı?
+Ertaga xonani qachon boʻshatishimiz kerak?|Yarın odadan ne zaman ayrılmalıyız?
+Peshin soat oʻn ikkigacha.|Öğlen saat on ikiden önce.
+Xona endi salqin boʻldi, Allohga shukr!|Oda artık serin, Allah'a hamdolsun!
+Samarqand markazidagi kichik mehmonxonaga joylashdik. Xodimlar xushmuomala, xona toza va tinch edi. Derazamizdan Registonning moviy gumbazlarini koʻrardik. Ertalab bizga issiq non, asal va mevalardan iborat mazali nonushta berishdi.|Semerkant'ın merkezinde küçük bir otelde kaldık. Görevliler nazik, oda temiz ve sessizdi. Penceremizden Registan'ın mavi kubbelerini görüyorduk. Sabah bize sıcak ekmek, bal ve meyveden oluşan lezzetli bir kahvaltı sundular.
+Yangi hisob ochmoqchiman.|Yeni bir hesap açmak istiyorum.
+Xush kelibsiz. Shaxsiy guvohnomangiz bormi?|Hoş geldiniz. Kimlik kartınız yanınızda mı?
+Bu anketani toʻldiring va pastda imzo qoʻying.|Bu formu doldurun ve aşağıyı imzalayın.
+Bugun bank kartasini ola oladimi?|Banka kartını bugün alabilir mi?
+Ha, yigirma daqiqadan keyin tayyor boʻladi.|Evet, yirmi dakika sonra hazır olur.
+Telefondagi ilovadan foydalana olamanmi?|Telefondaki uygulamayı kullanabilir miyim?
+Albatta, u orqali toʻlovlarni ham qilishingiz mumkin.|Elbette, faturaları da oradan ödeyebilirsiniz.
+Yuz dollarni soʻmga almashtirmoqchiman.|Yüz doları soma çevirmek istiyorum.
+Bugungi kurs ekranda yozilgan.|Bugünkü kur ekranda yazıyor.
+Komissiya bormi?|Komisyon var mı?
+Yoʻq, komissiya yoʻq. Mana pul va kvitansiya.|Hayır, komisyon yok. Buyurun paranız ve makbuzunuz.
+Chiqishdan oldin pulni sanang.|Çıkmadan önce parayı sayın.
+Sanadim, hammasi toʻgʻri.|Saydım, her şey doğru.
+Bugun banklar telefon orqali koʻp xizmat koʻrsatadi. Inson bankka bormasdan pul joʻnata oladi, elektr va suv toʻlovlarini qila oladi. Lekin parolni sir saqlashimiz va uni hech kimga bermasligimiz kerak.|Bugün bankalar telefon üzerinden birçok hizmet sunuyor. İnsan bankaya gitmeden para gönderebiliyor, elektrik ve su faturalarını ödeyebiliyor. Ama şifreyi gizli tutmalı ve onu hiç kimseye vermemeliyiz.
+Oʻzingiz haqingizda biroz gapirib bering.|Bana biraz kendinizden bahsedin.
+Ismim Jasur. Ikki yil oldin iqtisod fakultetini tugatganman.|Adım Jasur. İki yıl önce ekonomi fakültesinden mezun oldum.
+Ish tajribangiz bormi?|İş deneyiminiz var mı?
+Ha, kichik kompaniyada hisobchi boʻlib ishlaganman.|Evet, küçük bir şirkette muhasebeci olarak çalıştım.
+Nega biz bilan ishlamoqchisiz?|Neden bizimle çalışmak istiyorsunuz?
+Chunki kompaniyangiz katta, men oʻrganib, rivojlanmoqchiman.|Çünkü şirketiniz büyük; öğrenmek ve gelişmek istiyorum.
+Boshqa tillarda gapirasizmi?|Başka diller konuşuyor musunuz?
+Ruscha va inglizcha gapiraman, hozir arab tilini oʻrganyapman.|Rusça ve İngilizce konuşuyorum, şimdi de Arapça öğreniyorum.
+Ajoyib. Bir hafta ichida siz bilan bogʻlanamiz.|Harika. Bir hafta içinde sizi arayacağız.
+Ish suhbati qanday oʻtdi, Zarina?|İş görüşmesi nasıldı, Zarina?
+Yaxshi oʻtdi, lekin hayajonlandim.|İyiydi ama heyecanlandım.
+Sizdan nimalarni soʻrashdi?|Sana ne sordular?
+Oʻqishim, tajribam va maqsadlarim haqida soʻrashdi.|Eğitimimi, deneyimimi ve hedeflerimi sordular.
+Natijani qachon aytishadi?|Sonucu ne zaman bildirecekler?
+Bir haftadan keyin. Qabul qilishlarini istayman.|Bir hafta sonra. Umarım beni kabul ederler.
+Inshaalloh qabul qilishadi, siz tirishqoqsiz.|İnşallah kabul ederler, sen çalışkansın.
+Ish suhbatidan oldin yaxshi tayyorlanishingiz kerak. Kompaniya haqida oʻqing, rezyumeingizni tayyorlang va ozoda kiyining. Suhbatda aniq va ishonch bilan gapiring, belgilangan vaqtdan kechikmang. Oxirida suhbatdoshingizga rahmat ayting.|İş görüşmesinden önce iyi hazırlanmalısın. Şirket hakkında oku, özgeçmişini hazırla ve düzgün giyin. Görüşmede açık ve güvenle konuş, belirlenen saate geç kalma. Sonunda da seninle görüşen kişiye teşekkür et.
+Zavodimizga xush kelibsizlar. Bu yerda poyabzal ishlab chiqaramiz.|Fabrikamıza hoş geldiniz. Burada ayakkabı üretiyoruz.
+Kuniga necha juft ishlab chiqarasizlar?|Günde kaç çift üretiyorsunuz?
+Taxminan ming juft.|Yaklaşık bin çift.
+Terini qayerdan sotib olasizlar?|Deriyi nereden alıyorsunuz?
+Asosan mahalliy bozordan olamiz.|Çoğunu yerel pazardan alıyoruz.
+Mahsulotlarni qayerda sotasizlar?|Ürünleri nerede satıyorsunuz?
+Oʻzbekistonda sotamiz, bir qismini chet elga eksport qilamiz.|Özbekistan'da satıyoruz, bir kısmını da yurt dışına ihraç ediyoruz.
+Ajoyib ish! Ishlab chiqarish liniyasini koʻrsak boʻladimi?|Harika bir iş! Üretim hattını görebilir miyiz?
+Albatta, men bilan yuringlar.|Elbette, benimle gelin.
+Opam toʻqimachilik fabrikasida ishlaydi.|Ablam bir tekstil fabrikasında çalışıyor.
+Ishi charchatadimi?|İşi yorucu mu?
+Biroz, chunki uzoq soat tik turadi. Lekin ishini yaxshi koʻradi.|Biraz, çünkü uzun saatler ayakta duruyor. Ama işini seviyor.
+U yerda nima ishlab chiqarishadi?|Orada ne üretiyorlar?
+Paxta matolari ishlab chiqarib, koʻp davlatlarga eksport qilishadi.|Pamuklu kumaş üretip birçok ülkeye ihraç ediyorlar.
+Oʻzbek paxtasi dunyoda mashhur.|Özbek pamuğu dünyada ünlüdür.
+Soʻnggi yillarda Oʻzbekistonda sanoat ancha rivojlandi. Avtomobil, toʻqimachilik va oziq-ovqat uchun yangi zavodlar ochildi. Bu zavodlar yoshlarga ish oʻrinlari yaratadi va mahsulotlarini chet elga eksport qiladi. Shu tariqa mamlakat iqtisodi oʻsadi.|Son yıllarda Özbekistan'da sanayi çok gelişti. Otomobil, tekstil ve gıda için yeni fabrikalar açıldı. Bu fabrikalar gençlere iş imkânı sağlıyor ve ürünlerini yurt dışına ihraç ediyor. Böylece ülkenin ekonomisi büyüyor.
+Bu soatni internetdan sotib oldim.|Bu saati internetten aldım.
+Chiroyli! Yetkazib berish necha kun oldi?|Güzelmiş! Teslimat kaç gün sürdü?
+Atigi uch kun, uyning eshigigacha keldi.|Sadece üç gün, evin kapısına kadar geldi.
+Men internetdan xarid qilishga ishonmayman.|Ben internetten alışverişe güvenmiyorum.
+Bir marta koʻylak buyurtma qilgandim, boshqa oʻlcham keldi.|Bir keresinde bir gömlek sipariş ettim, başka beden geldi.
+Uni qaytarib almashtirishingiz mumkin. Aksar saytlar bunga ruxsat beradi.|Onu iade edip değiştirebilirsin. Sitelerin çoğu buna izin veriyor.
+Xariddan oldin xaridorlarning sharhlarini ham oʻqing.|Satın almadan önce alıcıların yorumlarını da oku.
+Karta bilan toʻlaysizmi yoki olganda naqd?|Kartla mı ödüyorsun, teslim alırken nakit mi?
+Olganda toʻlashni afzal koʻraman, u xavfsizroq.|Teslim alırken ödemeyi tercih ederim, daha güvenli.
+Men esa karta bilan toʻlayman, chunki osonroq.|Ben kartla ödüyorum, çünkü daha kolay.
+Bu safar nima buyurtma qildingiz, Madina?|Bu sefer ne sipariş ettin, Madina?
+Arab tilidagi bolalar kitoblarini buyurtma qildim.|Çocuklar için Arapça kitaplar sipariş ettim.
+Ajoyib fikr! Sayt havolasini menga yuboring.|Güzel fikir! Sitenin bağlantısını bana gönder.
+Internet orqali xarid kundalik hayotimizning bir qismiga aylandi. U vaqtni tejaydi va narxlarni osongina solishtirish imkonini beradi. Lekin taniqli saytlardan xarid qilishimiz va toʻlovdan oldin qaytarish shartlarini oʻqishimiz kerak.|İnternetten alışveriş günlük hayatımızın bir parçası oldu. Zaman kazandırıyor ve fiyatları kolayca karşılaştırmamızı sağlıyor. Ama tanınmış sitelerden alışveriş yapmalı ve ödemeden önce iade şartlarını okumalıyız.
+Ruxsat bersangiz, shikoyat bildirmoqchiman.|Müsaadenizle, bir şikâyette bulunmak istiyorum.
+Marhamat, muammo nima?|Buyurun, sorun nedir?
+Bu kir yuvish mashinasini bir hafta oldin olgandim, hozir ishlamayapti.|Bu çamaşır makinesini bir hafta önce aldım, şimdi çalışmıyor.
+Uzr. Xarid cheki yoningizdami?|Üzgünüm. Satın alma faturası yanınızda mı?
+Ha, kafolati esa ikki yil.|Evet, garantisi de iki yıl.
+Ertaga tuzatish uchun uyingizga texnik yuboramiz.|Yarın tamir etmesi için evinize bir teknisyen göndereceğiz.
+Agar tuzata olmasa-chi?|Peki tamir edemezse?
+Bu holda yangisiga almashtiramiz.|O durumda yeni bir makineyle değiştiririz.
+Kechirasiz, bir soat oldin ovqat buyurtma qilgandik, haligacha kelmadi.|Affedersiniz, bir saat önce yemek sipariş ettik, hâlâ gelmedi.
+Ikkalangizdan uzr soʻrayman. Bugun oshxona juda band.|İkinizden de özür dilerim. Mutfak bugün çok yoğun.
+Kelgan shoʻrva esa sovuq edi.|Gelen çorba da soğuktu.
+Darhol almashtiraman, shirinlik esa restoran hisobidan.|Onu hemen değiştireceğim, tatlı da restorandan.
+Tushunganingiz uchun rahmat.|Anlayışınız için teşekkürler.
+Shikoyat qilganimizda xotirjam va odob bilan gapirishimiz kerak. Muammoni aniq tushuntiramiz, chek va hujjatlarni saqlaymiz. Baqirish muammoni hal qilmaydi, xotirjam gap esa tez yechim topishga yordam beradi.|Şikâyet ederken sakin ve nazik konuşmalıyız. Sorunu açıkça anlatırız, faturayı ve belgeleri saklarız. Bağırmak sorunu çözmez, sakin söz ise hızlı bir çözüme ulaşmaya yardım eder.
+Payshanba kuni bandmisiz?|Perşembe günü meşgul müsün?
+Ertalab bandman, lekin tushdan keyin boʻshman. Nega?|Sabah evet ama öğleden sonra boşum. Neden?
+Yangi loyiha haqida gaplashish uchun uchrashmoqchiman.|Yeni projeyi konuşmak için buluşmak istiyorum.
+Yaxshi. Qayerda uchrashamiz?|Peki. Nerede buluşalım?
+Universitet yaqinidagi qahvaxonada, soat uchda.|Üniversiteye yakın kafede, saat üçte.
+Sizlar bilan kelsam boʻladimi?|Ben de sizinle gelebilir miyim?
+Albatta, fikringiz foydali boʻladi.|Tabii ki, senin fikrin faydalı olur.
+Kelishdik unda. Payshanba kuni koʻrishguncha.|Anlaştık öyleyse. Perşembe günü görüşmek üzere.
+Madina, uchrashuvimizni keyinga qoldirsak boʻladimi?|Madina, buluşmamızı erteleyebilir miyiz?
+Nega? Biror narsa boʻldimi?|Neden? Bir şey mi oldu?
+Ertaga imtihonim bor, tayyorlanishim kerak.|Yarın sınavım var, çalışmam gerek.
+Muammo yoʻq. Shanba kuniga nima deysiz?|Sorun değil. Cumartesi gününe ne dersin?
+Shanba juda mos. Nilufarni ham chaqiramiz.|Cumartesi çok uygun. Nilufar'ı da çağıralım.
+Jon deb sizlar bilan boʻlaman!|Seve seve sizinle olurum!
+Vaqtni hurmat qilish yaxshi axloqdandir. Oʻz vaqtida kelgan inson boshqalarga hurmatini koʻrsatadi. Agar kela olmasak, uchrashuvdan keyin emas, oldin qoʻngʻiroq qilib uzr soʻrashimiz kerak.|Randevulara saygı güzel ahlaktandır. Zamanında gelen insan başkalarına saygısını gösterir. Gelemeyeceksek, randevudan sonra değil, önce arayıp özür dilemeliyiz.
+Bugun direktor jahldor ekanini payqadim.|Bugün müdürün öfkeli olduğunu fark ettim.
+Ha, lekin Sardor u bilan muloyim gaplashdi va u tinchlandi.|Evet ama Sardor onunla nazikçe konuştu, o da sakinleşti.
+Yaxshi soʻz qalblarni ochadi.|Güzel söz kalpleri açar.
+Toʻgʻri. Baʼzan «rahmat» va «iltimos» deyishni unutamiz.|Doğru. Bazen «teşekkürler» ve «lütfen» demeyi unutuyoruz.
+Bu kichik soʻzlarning taʼsiri esa katta.|Oysa bu küçük kelimelerin etkisi büyük.
+Qiyin kunlarda ham doim tabassum qilishga harakat qilaman.|Zor günlerde bile hep gülümsemeye çalışacağım.
+Kecha ustozim menga: «Siz aʼlo talabasiz», dedi.|Dün öğretmenim bana: «Sen mükemmel bir öğrencisin» dedi.
+Naqadar goʻzal gap! Oʻzingizni qanday his qildingiz?|Ne güzel bir söz! Nasıl hissettin?
+Juda xursand boʻldim va yanada gʻayrat bilan oʻqidim.|Çok sevindim ve daha büyük bir şevkle çalıştım.
+Samimiy maqtov insonni ruhlantiradi.|Samimi övgü insanı teşvik eder.
+Ogʻritadigan tanqid esa xafa qiladi. Shuning uchun soʻzlarimizni tanlashimiz kerak.|Kırıcı eleştiri ise üzer. Bu yüzden kelimelerimizi seçmeliyiz.
+Soʻzning ajib kuchi bor. Bitta soʻz insonni kun boʻyi xursand qilishi, boshqasi esa uni xafa qilishi mumkin. Shuning uchun aqlli odam soʻzlarini ehtiyotkorlik bilan tanlaydi va odamlar bilan, hatto kelishmasa ham, hurmat bilan gaplashadi.|Sözün şaşırtıcı bir gücü vardır. Tek bir söz insanı bütün gün mutlu edebilir, başka bir söz ise üzebilir. Bu yüzden akıllı insan kelimelerini özenle seçer ve insanlarla, onlarla aynı fikirde olmasa bile, saygıyla konuşur.
+Akamning toʻyiga taklifnoma oldingizmi?|Ağabeyimin düğün davetiyesi sana ulaştı mı?
+Ha, muborak boʻlsin! Toʻy aniq qachon?|Evet, hayırlı olsun! Düğün tam olarak ne zaman?
+Kelasi shanba, «Gul» toʻyxonasida.|Gelecek cumartesi, «Gül» salonunda.
+Kelin-kuyovga nima sovgʻa qilamiz?|Gelin ve damada ne hediye edelim?
+Oshxona jihoziga nima deysizlar?|Mutfak aletine ne dersiniz?
+Yaxshi fikr, ular yangi kvartirada yashashadi.|İyi fikir, zaten yeni bir dairede yaşayacaklar.
+Unda sovgʻani ertaga birga olamiz.|Öyleyse hediyeyi yarın birlikte alalım.
+Zal naqadar chiroyli! Bezaklar ajoyib.|Salon ne kadar güzel! Süslemeler de harika.
+Kelin esa anʼanaviy oq koʻylak kiygan.|Gelin de geleneksel beyaz bir elbise giymiş.
+Bizning toʻylarimizda doim palov tortishadi, shunday emasmi?|Bizim düğünlerde hep pilav ikram edilir, öyle değil mi?
+Albatta, ertalab mehmonlarga toʻy oshi tortishadi.|Evet, sabah misafirlere düğün pilavı ikram edilir.
+Urf-odatlarimiz goʻzal, ularni asrashimiz kerak.|Geleneklerimiz güzel, onları korumalıyız.
+Oʻzbekistonda toʻy katta tadbir. Unga tayyorgarlik oylar oldin boshlanadi. Qarindoshlar va qoʻshnilar yigʻilib, bir-biriga yordam beradi. Ertalab katta qozonlarda toʻy oshi damlanadi, kechqurun esa keng zalda bazm boʻladi.|Özbekistan'da düğün büyük bir olaydır. Hazırlığı aylar önce başlar. Akrabalar ve komşular toplanıp birbirine yardım eder. Sabah büyük kazanlarda düğün pilavı pişirilir, akşam ise geniş bir salonda kutlama yapılır.
+Oʻqishni bitirgach nima qilasiz, Aziz?|Mezun olduktan sonra ne yapacaksın, Aziz?
+Inshaalloh, magistraturada oʻqishni davom ettiraman.|İnşallah yüksek lisansla eğitimime devam edeceğim.
+Oʻzbekistondami yoki chet eldami?|Özbekistan'da mı, yurt dışında mı?
+Ikki yil chet elda oʻqib, keyin yurtimga qaytishni orzu qilaman.|İki yıl yurt dışında okuyup sonra ülkeme dönmeyi diliyorum.
+Men esa akam bilan kichik biznes ochaman.|Ben de ağabeyimle küçük bir iş kuracağım.
+Qanday biznes?|Nasıl bir iş?
+Telefon sotish va taʼmirlash doʻkoni.|Telefon satış ve tamir dükkânı.
+Omad! Muhimi tirishqoqlik va sabr bilan ishlash.|Başarılar! Önemli olan azim ve sabırla çalışmak.
+Oʻn yildan keyin oʻzingizni qayerda koʻrasiz?|On yıl sonra kendini nerede görüyorsun?
+Bolalar shifokori boʻlaman va oʻz klinikamni ochaman.|Çocuk doktoru olacağım ve kendi muayenehanemi açacağım.
+Men esa bolalar uchun kitoblar yozmoqchiman.|Ben de çocuklar için kitap yazmak istiyorum.
+Men esa koʻp mamlakatlarga sayohat qilib, ularning tillarini oʻrganaman.|Ben ise birçok ülkeye gidip dillerini öğreneceğim.
+Orzularimiz goʻzal, ularni mehnat bilan amalga oshiramiz.|Hayallerimiz güzel, onları çalışarak gerçekleştireceğiz.
+Har bir insonning orzulari bor, lekin faqat orzu yetarli emas. Aniq reja tuzishimiz va katta maqsadni kichik qadamlarga boʻlishimiz kerak. Men har kuni oʻnta arabcha soʻz oʻrganaman va bir yildan keyin uch mingdan ortiq soʻzni bilaman.|Her insanın hayalleri vardır ama hayal tek başına yetmez. Açık bir plan yapmalı ve büyük hedefi küçük adımlara bölmeliyiz. Ben her gün on Arapça kelime öğreneceğim, bir yıl sonra üç binden fazla kelime bileceğim.
+Masofaviy taʼlim haqida fikringiz qanday, Jasur?|Uzaktan eğitim hakkında ne düşünüyorsun, Jasur?
+Menimcha, uning foydasi koʻp: vaqt va pulni tejaydi.|Bence birçok yararı var: zamandan ve paradan tasarruf ettiriyor.
+Lekin talaba ustoz va kursdoshlari bilan bevosita muloqotni yoʻqotadi.|Ama öğrenci, öğretmeni ve arkadaşlarıyla doğrudan iletişimi kaybediyor.
+Toʻgʻri, lekin yozib olingan darslar xohlagan vaqtda takrorlash imkonini beradi.|Bu doğru, ama kayıtlı dersler ona istediği zaman tekrar etme imkânı veriyor.
+Menimcha, bu turdagi taʼlim kuchli iroda talab qiladi.|Bence bu tür eğitim güçlü bir irade gerektiriyor.
+Qoʻshilaman, shuning uchun eng yaxshisi ikki turni birlashtirish deb oʻylayman.|Sana katılıyorum, bu yüzden en iyisinin iki türü birleştirmek olduğunu düşünüyorum.
+Internetdan biror narsa oʻrgandingizmi, Nilufar?|İnternetten bir şey öğrendin mi, Nilufar?
+Ha, dizayn kursini oʻtdim, juda foydali boʻldi.|Evet, bir tasarım kursu aldım, çok faydalıydı.
+Yolgʻiz oʻqiyotganda zerikmadingizmi?|Tek başına çalışırken sıkılmadın mı?
+Baʼzan, lekin doimiy jadval tuzib, unga amal qildim.|Bazen, ama sabit bir program yaptım ve ona uydum.
+Muvaffaqiyat siri shu: tartib va izchillik.|Başarının sırrı işte bu: düzen ve süreklilik.
+Soʻnggi yillarda masofaviy taʼlim keng tarqaldi. Tarafdorlari u bilim eshiklarini hammaga, ayniqsa uzoq qishloqlar aholisiga ochadi deb hisoblaydi. Muxoliflari esa ekran haqiqiy sinf oʻrnini bosa olmaydi deb biladi. Haqiqat shuki, uning muvaffaqiyati avvalo talabaning oʻziga bogʻliq.|Uzaktan eğitim son yıllarda çok yaygınlaştı. Destekleyenler, bilginin kapılarını herkese, özellikle uzak köylerde yaşayanlara açtığını düşünüyor. Karşı çıkanlar ise ekranın gerçek sınıfın yerini tutmadığını söylüyor. Gerçek şu ki başarısı her şeyden önce öğrencinin kendisine bağlıdır.
+Aytishlaricha, bugungi yoshlar oʻqimaydi ham, ishlamaydi ham. Fikringiz?|Bugünün gençlerinin okumadığı ve çalışmadığı söyleniyor. Ne dersin?
+Bu umumlashtirishga qoʻshilmayman. Koʻp yoshlar bir vaqtda ham oʻqiydi, ham ishlaydi.|Bu genellemeye katılmıyorum. Birçok genç aynı anda hem okuyor hem çalışıyor.
+Lekin baʼzilari ekran oldida uzoq soatlarni behuda oʻtkazadi.|Ama bazıları ekran karşısında uzun saatleri boşa harcıyor.
+Toʻgʻri, yechim esa ayblashda emas, ularga foydali imkoniyatlar yaratishda.|Bu doğru, çözüm ise suçlamakta değil, onlara faydalı fırsatlar sunmakta.
+Masalan?|Ne gibi?
+Sport klublari, til va dasturlash kurslari kabi.|Spor kulüpleri, dil ve programlama kursları gibi.
+Ukam mashhur bloger boʻlmoqchi.|Küçük kardeşim ünlü bir blog yazarı olmak istiyor.
+Agar foydali kontent bersa, bu yomon emas.|Faydalı içerik sunarsa bu kötü değil.
+Shuhrat uchun oʻqishini tashlab qoʻyishidan qoʻrqaman.|Şöhret uğruna okulunu bırakmasından korkuyorum.
+U bilan xotirjam gaplashing va ilm har qanday muvaffaqiyat asosi ekanini tushuntiring.|Onunla sakince konuş ve ilmin her başarının temeli olduğunu anlat.
+Haqsiz, uni ikkalasini birga olib borishga undayman.|Haklısın, onu ikisini birlikte yürütmeye teşvik edeceğim.
+Yoshlar — jamiyatning tayanchi va kelajak umidi. Oʻzbekistonda aholining qariyb yarmi oʻttiz yoshdan kichik, bu toʻgʻri yoʻnaltirilsa, katta kuch. Yaxshi taʼlim, ish oʻrinlari va yaxshi ibrat kuchli va ijodkor avlodni yaratadi.|Gençler toplumun direği ve geleceğin umududur. Özbekistan'da nüfusun yaklaşık yarısı otuz yaşın altındadır; doğru yönlendirilirse bu büyük bir güçtür. İyi eğitim, iş fırsatları ve iyi örnekler güçlü ve yaratıcı bir nesil yetiştirir.
+Dunyoning yangi yetti moʻjizasini bilasizmi?|Dünyanın yeni yedi harikasını biliyor musun?
+Baʼzilarini bilaman, masalan Buyuk Xitoy devori va Toj Mahal.|Bazılarını biliyorum, örneğin Çin Seddi ve Tac Mahal.
+Ular orasida Iordaniyadagi Petra shahri ham bor.|Ürdün'deki Petra şehri de onlardan biri.
+Pushti qoyalarga oʻyib ishlangan deb eshitganman.|Pembe kayalara oyulduğunu duymuştum.
+Ha, bir kun uni koʻrishni orzu qilaman.|Evet, bir gün orayı ziyaret etmeyi diliyorum.
+Menimcha esa Samarqand bu roʻyxatga loyiq!|Bence Semerkant da bu listede olmayı hak ediyor!
+Sizningcha piramidalar nima uchun qurilgan?|Sence piramitler neden inşa edildi?
+Qadimgi Misrda shohlar uchun qabr sifatida qurilgan.|Eski Mısır'da krallara mezar olarak inşa edildi.
+Bu ulkan toshlarni qanday koʻtarishgan?|O devasa taşları nasıl kaldırdılar?
+Olimlar hali ham buni tadqiq qilmoqda, ularning turli nazariyalari bor.|Bilim insanları bunu hâlâ araştırıyor, farklı teorileri var.
+Bu chindan ham inson yaratgan eng buyuk narsalardan.|Gerçekten insanın yaptığı en büyük eserlerden biri.
+2007-yilda odamlar jahon ovoz berishida dunyoning yangi yetti moʻjizasini tanladi, jumladan: Buyuk Xitoy devori, Petra shahri, Rimdagi Kolizey va Hindistondagi Toj Mahal. Bu inshootlar asrlar davomida insonning dahosi va sabriga guvohlik beradi.|2007 yılında insanlar dünya çapında bir oylamayla dünyanın yeni yedi harikasını seçti; bunlardan bazıları: Çin Seddi, Petra şehri, Roma'daki Kolezyum ve Hindistan'daki Tac Mahal. Bu yapılar, insanın dehasına ve sabrına çağlar boyunca tanıklık ediyor.
+Tahlillaringiz natijasi yaxshi, lekin vazningiz biroz oshgan.|Tahlil sonuçlarınız iyi ama kilonuz biraz artmış.
+Ha, kun boʻyi kompyuter oldida oʻtiraman.|Evet, bütün gün bilgisayarın karşısında oturuyorum.
+Sizga kuniga kamida oʻttiz daqiqa piyoda yurishni maslahat beraman.|Size her gün en az otuz dakika yürümenizi tavsiye ederim.
+Ovqat-chi?|Peki ya yemek?
+Shakar va oq nonni kamaytiring, sabzavotni koʻpaytiring.|Şekeri ve beyaz ekmeği azaltın, sebzeyi çoğaltın.
+Harakat qilaman. Yetti soat uyqu yetarlimi?|Deneyeceğim. Yedi saat uyku yeterli mi?
+Ha, kattalar uchun yetti-sakkiz soat mos.|Evet, yetişkinler için yedi sekiz saat uygundur.
+Stress sogʻliqqa yomon ovqat kabi taʼsir qiladi deb oʻqidim.|Stresin sağlığı kötü beslenme kadar etkilediğini okudum.
+Toʻgʻri. Men stressni tabiatda sayr qilib kamaytiraman.|Doğru. Ben stresi doğada yürüyerek hafifletiyorum.
+Men esa dugonalarim bilan gaplashaman va yengil tortaman.|Ben de arkadaşlarımla konuşuyorum, rahatlıyorum.
+Ruhiy salomatlik jismoniy salomatlikdan kam ahamiyatli emas.|Ruh sağlığı beden sağlığından daha az önemli değildir.
+Shifokorlarning aytishicha, koʻplab zamonaviy kasalliklar turmush tarziga bogʻliq. Uzoq oʻtirish, uyqu yetishmasligi va fastfud vaqt oʻtib tanani zaiflashtiradi. Aksincha, piyoda yurish, suv ichish va muntazam uyqu kabi oddiy odatlar katta farq yaratadi.|Doktorlar, birçok modern hastalığın yaşam tarzıyla bağlantılı olduğunu söylüyor. Uzun süre oturmak, az uyumak ve hazır yemek zamanla vücudu zayıflatıyor. Buna karşılık yürümek, su içmek ve düzenli uyumak gibi basit alışkanlıklar büyük fark yaratıyor.
+Yoz avvalgidan issiqroq boʻlib qolganini payqadingizmi?|Yazın eskisinden daha sıcak olduğunu fark ettin mi?
+Ha, olimlar sababi global isish deyishadi.|Evet, bilim insanları sebebinin küresel ısınma olduğunu söylüyor.
+Unga nima sabab boʻladi?|Peki ona ne sebep oluyor?
+Zavod va mashinalardan chiqadigan gazlar hamda oʻrmonlarning kesilishi.|Fabrikalardan ve arabalardan çıkan gazlar ve ormanların kesilmesi.
+Bir kishi biror narsani oʻzgartira oladimi?|Birey bir şeyi değiştirebilir mi?
+Albatta. Elektrni tejaymiz, daraxt ekamiz, jamoat transportidan foydalanamiz.|Elbette. Elektrikten tasarruf ederiz, ağaç dikeriz, toplu taşımayı kullanırız.
+Agar har kim kichik bir narsa qilsa, natija katta boʻladi.|Herkes küçük bir şey yaparsa sonuç büyük olur.
+Orol dengizining katta qismi qurib qolgan deb eshitdim.|Aral Gölü'nün büyük kısmının kuruduğunu duydum.
+Ha, bu dunyodagi eng katta ekologik falokatlardan biri.|Evet, bu dünyadaki en büyük çevre felaketlerinden biri.
+Sababi nima?|Sebebi ne?
+Asosiy sababi ikki daryo suvining dehqonchilik uchun katta miqdorda olinishi.|Asıl sebep, iki nehrin suyunun tarım için büyük miktarda alınması.
+Qurigan dengiz tubida daraxt ekish loyihalari muvaffaqiyatli boʻlishini istayman.|Kuruyan göl tabanına ağaç dikme projelerinin başarılı olmasını diliyorum.
+Global isish — Yer oʻrtacha haroratining koʻtarilishi. Uning oqibatlaridan: muzlarning erishi, dengizlar sathining koʻtarilishi va baʼzi hududlarda suv tanqisligi. Shuning uchun dunyo davlatlari zararli gazlarni kamaytirish va quyosh, shamol kabi toza energiyaga tayanish uchun hamkorlik qilmoqda.|Küresel ısınma, Dünya'nın ortalama sıcaklığının yükselmesidir. Sonuçlarından bazıları: buzların erimesi, deniz seviyesinin yükselmesi ve bazı bölgelerde su kıtlığı. Bu yüzden dünya devletleri zararlı gazları azaltmak ve güneş, rüzgâr gibi temiz enerjilere dayanmak için iş birliği yapıyor.
+Kecha zilzilani sezdingizmi?|Dün depremi hissettin mi?
+Ha, derazalar biroz silkindi, bolalar uygʻonib ketdi.|Evet, pencereler biraz sallandı, çocuklar uyandı.
+Allohga shukr, yengil boʻldi.|Allah'a hamdolsun, hafifti.
+Kuchli zilzila boʻlsa nima qilishni bilasizmi?|Güçlü bir deprem olursa ne yapacağımızı biliyor musun?
+Derazalardan uzoqlashamiz, mustahkam stol ostiga yashirinamiz va liftdan foydalanmaymiz.|Pencerelerden uzaklaşırız, sağlam bir masanın altına saklanırız ve asansörü kullanmayız.
+Silkinish toʻxtagach, ochiq joyga chiqamiz.|Sarsıntı durduktan sonra açık bir yere çıkarız.
+Bu qoidalarni bolalarimizga oʻrgatishimiz kerak.|Bu kuralları çocuklarımıza öğretmeliyiz.
+Suv toshqinlari haqidagi yangiliklarni koʻrdingizmi?|Sellerle ilgili haberleri izledin mi?
+Ha, manzaralar ogʻriqli edi. Minglab odamlar uyidan ayrildi.|Evet, görüntüler acı vericiydi. Binlerce insan evini kaybetti.
+Lekin koʻngillilar ularga tezda yordam berishdi.|Ama gönüllüler onlara hızla yardım etti.
+Bizga umid beradigan narsa shu: qiyin paytlarda odamlarning hamkorligi.|Bize umut veren şey bu: zor zamanlarda insanların iş birliği.
+Keling, jabrlanganlarga biror narsa xayriya qilaylik.|Hadi zarar görenlere bir şey bağışlayalım.
+Zilzila, suv toshqini va vulqon kabi tabiiy ofatlarning oldini olib boʻlmaydi, lekin ularning zararini kamaytirish mumkin. Mustahkam binolar, erta ogohlantirish tizimlari va odamlarni toʻgʻri harakat qilishga oʻrgatish minglab hayotni saqlab qoladi. Toshkent 1966-yilda kuchli zilzilani boshdan kechirgan, keyin qayta qurilgan.|Deprem, sel ve yanardağ gibi doğal afetler önlenemez ama zararları azaltılabilir. Sağlam binalar, erken uyarı sistemleri ve insanlara doğru davranmayı öğretmek binlerce hayat kurtarır. Taşkent 1966 yılında büyük bir deprem yaşadı, sonra yeniden inşa edildi.
+Jasur, uch soatdan beri telefoningizga qarab oʻtiribsiz!|Jasur, üç saattir telefonuna bakıyorsun!
+Qisqa videolar koʻrayotgandim, vaqtni sezmay qolibman.|Kısa videolar izliyordum, zamanı fark etmemişim.
+Muammo ham shunda. Baʼzi ilovalar diqqatimizni oʻgʻirlash uchun yaratilgan.|İşte sorun bu. Bazı uygulamalar dikkatimizi çalmak için tasarlanmış.
+Lekin baʼzan ulardan oʻrganaman.|Ama bazen onlardan bir şeyler öğreniyorum.
+Buni inkor etmayman, lekin haddan oshirish koʻz, uyqu va diqqatga zarar beradi.|Bunu inkâr etmiyorum, ama aşırısı gözlere, uykuya ve dikkate zarar veriyor.
+Haqsiz. Oʻzimga kuniga bir soat belgilayman.|Haklısın. Kendime günde bir saat sınır koyacağım.
+Oʻgʻlim faqat qoʻlida telefon bilan ovqat yeydi.|Oğlum elinde telefon olmadan yemek yemek istemiyor.
+Bu keng tarqalgan odat, lekin bolalarga zarar.|Bu yaygın bir alışkanlık ama çocuklara zarar veriyor.
+Nima qilay?|Ne yapayım?
+Butun uy uchun qoida qoʻying: ovqat dasturxonida telefon yoʻq, hatto kattalar uchun ham.|Bütün ev için bir kural koy: yemek sofrasında telefon yok, büyükler için bile.
+Dono fikr. Bolalar gapimizni eshitishdan oldin bizga taqlid qiladi.|Bilgece bir fikir. Çocuklar sözümüzü dinlemeden önce bizi taklit ediyor.
+Shubhasiz, smartfon hayotimizni ancha osonlashtirdi. Lekin undan haddan ortiq foydalanishning zararlari bor: u koʻzni charchatadi, boʻyinga zarar beradi, uyqu soatlarini oʻgʻirlaydi va oila aʼzolari orasidagi munosabatlarni susaytiradi. Telefon yaxshi xizmatkor, lekin yomon xoʻjayin.|Akıllı telefonun hayatımızı çok kolaylaştırdığından şüphe yok. Ama aşırı kullanımının zararları var: gözleri yoruyor, boyna zarar veriyor, uyku saatlerini çalıyor ve aile bireyleri arasındaki ilişkileri zayıflatıyor. Telefon iyi bir hizmetkâr ama kötü bir efendidir.
+Bugun guruhlarda tarqalayotgan xabarni oʻqidingizmi?|Bugün gruplarda yayılan haberi okudun mu?
+Ha, lekin tarqatmadim, chunki manbasini bilmayman.|Evet ama paylaşmadım, çünkü kaynağını bilmiyorum.
+Barakalla. Internetdagi koʻp xabarlar toʻgʻri emas.|Aferin. İnternetteki birçok haber doğru değil.
+Qoidam oddiy: biror narsani tekshirmay turib ulashmayman.|Kuralım basit: emin olmadan hiçbir şey paylaşmam.
+Men esa egasining yuziga ayta olmaydigan izohni yozmayman.|Ben de sahibinin yüzüne söyleyemeyeceğim bir yorumu yazmam.
+Bu oltin qoida!|Bu altın bir kural!
+Dugonam mendan soʻramay suratimni joylabdi.|Arkadaşım fotoğrafımı bana sormadan paylaşmış.
+Bu odobdan emas. Har bir insonning shaxsiy hayotiga haqqi bor.|Bu nezakete uymaz. Her insanın mahremiyet hakkı vardır.
+Uni oʻchirishini soʻraymi?|Onu silmesini isteyeyim mi?
+Ha, buni muloyimlik bilan va shaxsiy xabarda soʻrang.|Evet, bunu nazikçe ve özel bir mesajla iste.
+Shunday qilaman, oʻzim ham joylaydigan narsalarimda ehtiyotkorroq boʻlaman.|Öyle yapacağım, ben de paylaştıklarımda daha dikkatli olacağım.
+Ijtimoiy tarmoqlar — dunyoga ochilgan deraza, ularning ham majlislar kabi odobi bor. Ulardan: xabarlarni tarqatishdan oldin tekshirish, boshqalarning shaxsiy hayotini hurmat qilish, bahsda odobli soʻzlarni tanlash va foydasiz narsalarga vaqt sarflamaslik.|Sosyal medya dünyaya açılan bir penceredir ve meclislerin adabı gibi onun da adabı vardır. Bunlardan bazıları: haberleri paylaşmadan önce doğrulamak, başkalarının mahremiyetine saygı göstermek, tartışmada kibar kelimeler seçmek ve faydasız şeylerle vakit kaybetmemek.
+Xatni arab tiliga tarjima qilish uchun sunʼiy intellektdan foydalandim.|Bir mektubu Arapçaya çevirmek için yapay zekâ kullandım.
+Tarjima aniq boʻldimi?|Çeviri doğru muydu?
+Yaxshi edi, lekin baʼzi soʻzlarni oʻzim tuzatdim.|İyiydi ama bazı kelimeleri kendim düzelttim.
+Toʻgʻri usul shu: mashina yordam beradi, inson tekshiradi.|Doğru yöntem bu: makine yardım eder, insan kontrol eder.
+Baʼzi odamlar sunʼiy intellekt ishlarini olib qoʻyishidan qoʻrqadi.|Bazı insanlar yapay zekânın işlerini almasından korkuyor.
+Menimcha u ishlarning tabiatini oʻzgartiradi, doim oʻrganib boradigan esa yutqazmaydi.|Bence işlerin doğasını değiştirecek, sürekli öğrenen ise kaybetmeyecek.
+Bolalaringizga uy vazifasida sunʼiy intellektdan foydalanishga ruxsat berasizmi?|Çocuklarının ödevlerde yapay zekâ kullanmasına izin veriyor musun?
+Tushunish uchun soʻrashlariga ruxsat beraman, javobni koʻchirish uchun emas.|Anlamak için sormalarına izin veriyorum, cevabı kopyalamak için değil.
+Farqini qanday bilasiz?|Farkı nasıl anlıyorsun?
+Yechimni menga oʻz soʻzlari bilan tushuntirib berishlarini soʻrayman.|Onlardan çözümü bana kendi kelimeleriyle anlatmalarını istiyorum.
+Aqlli usul!|Zekice bir yöntem!
+Sunʼiy intellekt — kompyuterning odatda inson aqlini talab qiladigan vazifalarni, masalan tarjima va nutqni tushunishni bajarish qobiliyati. U tibbiyot, taʼlim va sanoatga kirib keldi. Katta foydalari bilan birga u shaxsiy hayot, mehnat va masʼuliyat haqida muhim savollarni oʻrtaga qoʻyadi, jamiyat ularga donolik bilan javob berishi kerak.|Yapay zekâ, bilgisayarın normalde insan zekâsı gerektiren görevleri, örneğin çeviriyi ve konuşmayı anlamayı yerine getirme yeteneğidir. Tıbba, eğitime ve sanayiye girdi. Büyük yararlarının yanında mahremiyet, iş ve sorumluluk hakkında toplumun bilgelikle cevaplaması gereken önemli sorular ortaya koyuyor.
+Tanlash imkoni boʻlsa, shaharda yashardingizmi yoki qishloqda?|Seçme şansın olsa şehirde mi yaşardın, köyde mi?
+Ikkilanmay qishloqni tanlayman: havo toza, hayot sokin.|Tereddütsüz köyü seçerim: hava temiz, hayat sakin.
+Lekin shaharda ish imkoniyatlari koʻproq, universitet va kasalxonalar yaxshiroq.|Ama şehirde daha çok iş fırsatı, daha iyi üniversiteler ve hastaneler var.
+Toʻgʻri, lekin bugun internet istalgan joydan ishlash imkonini beradi.|Bu doğru, ama bugün internet her yerden çalışmamıza imkân veriyor.
+Hamma ishlar unday emas. Shifokor va muhandis joyida boʻlishi kerak.|Bütün işler öyle değil. Doktorun ve mühendisin iş başında olması gerekir.
+Demak, ikkalasining ham afzallik va kamchiliklari bor, tanlov insonning oʻziga bogʻliq.|Demek ki ikisinin de avantajları ve kusurları var, seçim insanın kendisine bağlı.
+Oilam besh yil oldin qishloqdan Toshkentga koʻchib keldi.|Ailem beş yıl önce köyden Taşkent'e taşındı.
+Qishloqni sogʻinasizmi?|Köyü özlüyor musun?
+Juda. Xuddi oilamizdek boʻlgan qoʻshnilarni sogʻinaman.|Çok. Ailemiz gibi olan komşuları özlüyorum.
+Shaharda qoʻshni qoʻshnisini bilmasligi mumkin.|Şehirde komşu komşusunu tanımayabilir.
+Shuning uchun ildizlarimni saqlash uchun har taʼtilda qishloqqa boraman.|Bu yüzden köklerimi korumak için her tatilde köye gidiyorum.
+Har yili millionlab odamlar ish va taʼlim izlab qishloqlardan shaharlarga koʻchadi. Bu bir tomondan shaharlarning gavjumligiga, ikkinchi tomondan qishloqlarning yoshlardan boʻshab qolishiga sabab boʻladi. Mutaxassislar qishloqlarni rivojlantirish va u yerda xizmatlarni yaratishni eng maqbul yechim deb biladi.|Her yıl milyonlarca insan iş ve eğitim arayışıyla köylerden şehirlere taşınıyor. Bu, bir yandan şehirlerin kalabalıklaşmasına, diğer yandan köylerin gençlerden boşalmasına yol açıyor. Uzmanlar en ideal çözümün köyleri geliştirmek ve oralarda hizmet sağlamak olduğunu düşünüyor.
+Bu yil nechta kitob oʻqidingiz?|Bu yıl kaç kitap okudun?
+Oʻn ikkita, har oy bitta kitob.|On iki kitap, her ay bir kitap.
+Vaqtni qayerdan topasiz?|Zamanı nereden buluyorsun?
+Uxlashdan oldin va avtobusda yigirma daqiqa oʻqiyman.|Uyumadan önce yirmi dakika ve otobüste okuyorum.
+Men kitobni boshlayman, keyin zerikib tashlab qoʻyaman.|Ben kitaba başlıyorum, sonra sıkılıp bırakıyorum.
+Oʻzingiz yoqtirgan mavzudagi qisqa kitoblardan boshlang, asta-sekin oʻrganib qolasiz.|Sevdiğin bir konuda kısa kitaplarla başla, yavaş yavaş alışırsın.
+Qaysi birini afzal koʻrasiz: qogʻoz kitobnimi yoki elektronni?|Hangisini tercih edersin: kâğıt kitabı mı, elektroniği mi?
+Qogʻoz hidini yaxshi koʻraman, lekin elektron kitob safarda yengilroq.|Kâğıt kokusunu severim ama elektronik kitap yolculukta daha hafif.
+Audio kitoblar-chi?|Peki sesli kitaplar?
+Ovqat pishirayotganda tinglayman. Ular behuda vaqtni foydali vaqtga aylantiradi.|Yemek yaparken dinliyorum. Boşa giden zamanı faydalı zamana çeviriyor.
+Muhimi oʻqish, vositasi qanday boʻlmasin.|Önemli olan okumak, aracı ne olursa olsun.
+Oʻqish — aql ozuqasi. U bilimni kengaytiradi, tilni boyitadi va boshqalarni tushunishga oʻrgatadi. Oʻqigan odam bir hayotda koʻp hayotlarni yashaydi. Qadimda aytilgan: zamonaning eng yaxshi hamsuhbati — kitob.|Okumak aklın gıdasıdır. Bilgiyi genişletir, dili zenginleştirir ve bize başkalarını anlamayı öğretir. Okuyan kişi bir hayatta birçok hayat yaşar. Eskiden denmiştir ki: Zamanın en iyi arkadaşı kitaptır.
+Kuniga oʻn ikki soat ishlayman, bolalarimni faqat uxlab yotganda koʻraman.|Günde on iki saat çalışıyorum, çocuklarımı sadece uyurken görüyorum.
+Bu siz uchun ham, ular uchun ham ogʻir. Ish shuncha vaqtni talab qiladimi?|Bu hem senin hem onlar için yorucu. İş bu kadar zamanı gerektiriyor mu?
+Ularga yaxshiroq hayot taʼminlamoqchiman.|Onlara daha iyi bir hayat sağlamak istiyorum.
+Lekin bolalarga sovgʻalaringizdan koʻra vaqtingiz koʻproq kerak.|Ama çocukların hediyelerinden çok zamanına ihtiyacı var.
+Gapingiz ogʻritadi, lekin toʻgʻri.|Sözün canımı acıtıyor ama doğru.
+Yakshanba kunini toʻliq oilaga ajratib koʻring, telefonsiz va ishsiz.|Pazar gününü tamamen aileye ayırmayı dene, telefonsuz ve işsiz.
+Ish va uyni qanday muvofiqlashtirasiz, Madina?|İşinle evini nasıl dengeliyorsun, Madina?
+Tartib va hamkorlik bilan. Turmush oʻrtogʻim uy ishlarida yordam beradi.|Düzen ve iş birliğiyle. Kocam ev işlerinde bana yardım ediyor.
+Bolalar-chi?|Peki çocuklar?
+Har bir bolaning kichik vazifasi bor, shu bilan masʼuliyatni oʻrganadi.|Her çocuğun küçük bir görevi var, böylece sorumluluğu öğreniyor.
+Oʻzingiz uchun vaqt topasizmi?|Kendine zaman buluyor musun?
+Har tong yarim soat oʻqish va sokinlik uchun. Bu menga butun kunga quvvat beradi.|Her sabah yarım saat okumak ve sükûnet için. Bu bana bütün gün için enerji veriyor.
+Koʻp odamlar baxt faqat pulda deb oʻylab, toʻxtovsiz ish tuzogʻiga tushadi. Lekin tadqiqotlar mustahkam oilaviy munosabatlar baxtning eng muhim sabablaridan biri ekanini koʻrsatadi. Muvozanat hashamat emas, balki sogʻliq va muvaffaqiyat uchun zarurat.|Birçok insan mutluluğun yalnızca parada olduğunu sanarak kesintisiz çalışma tuzağına düşüyor. Oysa araştırmalar, güçlü aile ilişkilerinin mutluluğun en önemli sebeplerinden olduğunu gösteriyor. Denge bir lüks değil, hem sağlık hem başarı için bir zorunluluktur.
+Nega Oʻzbekistonda sayyohlar soni koʻpaydi?|Özbekistan'da turist sayısı neden arttı?
+Bir necha sabab bilan: vizaning yengillashtirilishi, mehmonxonalarning yaxshilanishi va shaharlar orasidagi tezyurar poyezdlar.|Birkaç sebepten: vizelerin kolaylaşması, otellerin iyileşmesi ve şehirler arası hızlı trenler.
+Sayyohlarni koʻproq nima jalb qiladi?|Turistleri en çok ne çekiyor?
+Ipak yoʻlidagi tarixiy shaharlar, taomlar va odamlarning saxiyligi.|İpek Yolu üzerindeki tarihî şehirler, yemekler ve insanların cömertliği.
+Turizmning salbiy tomonlari ham bormi?|Turizmin olumsuz yönleri de var mı?
+Narxlar oshishi, yaxshi himoya qilinmasa yodgorliklar zarar koʻrishi mumkin.|Fiyatlar yükselebilir, iyi korunmazsa tarihî eserler zarar görebilir.
+Demak, bizga masʼuliyatli turizm kerak.|Öyleyse sorumlu bir turizme ihtiyacımız var.
+Yozda gid boʻlib ishlayman.|Yazın turist rehberi olarak çalışacağım.
+Ajoyib! Qaysi tilda?|Harika! Hangi dilde?
+Arab va ingliz tilida. Koʻp mehmonlar arab davlatlaridan keladi.|Arapça ve İngilizce. Ziyaretçilerin çoğu Arap ülkelerinden geliyor.
+Buxoroda ularga nimalarni koʻrsatasiz?|Buhara'da onlara ne göstereceksin?
+Qadimiy qalʼani, baland minorani va hunarmandlar bozorlarini.|Eski kaleyi, yüksek minareyi ve zanaatkâr çarşılarını.
+Oʻzbekiston asrlar davomida Xitoyni Yevropa bilan bogʻlagan Buyuk Ipak yoʻlining markazida boʻlgan, shuning uchun uning shaharlari tarixiy obidalarga toʻla. Bugun turizm muhim daromad manbai, lekin u masʼuliyat ham: merosimizni kelajak avlodlar uchun asrashimiz kerak.|Özbekistan, uzun yüzyıllar boyunca Çin'i Avrupa'ya bağlayan büyük İpek Yolu'nun kalbindeydi; bu yüzden şehirleri tarihî eserlerle doludur. Bugün turizm önemli bir gelir kaynağıdır, ama aynı zamanda bir sorumluluktur: mirasımızı gelecek nesiller için korumalıyız.
+Doim kun barcha ishlarimga yetmayotgandek tuyuladi.|Hep günün bütün işlerime yetmediğini hissediyorum.
+Har tong vazifalar roʻyxatini yozasizmi?|Her sabah görev listesi yazıyor musun?
+Yoʻq, oldimga kelgan ishdan boshlayman.|Hayır, önüme gelen işten başlıyorum.
+Vazifalarni muhimligiga qarab tartiblab koʻring va eng qiyinidan boshlang.|Görevleri önemine göre sıralamayı dene ve en zorundan başla.
+Ishimni boʻladigan xabarlarni nima qilay?|İşimi bölen mesajları ne yapayım?
+Bildirishnomalarni oʻchiring va xabarlarga kuniga faqat ikki marta javob bering.|Bildirimleri kapat ve mesajlara günde sadece iki kere cevap ver.
+Oddiy maslahat, lekin butun kunimni oʻzgartirishi mumkin.|Basit bir tavsiye ama bütün günümü değiştirebilir.
+Tadqiqotingizni muddatdan oldin qanday tugatdingiz?|Araştırmanı vaktinden önce nasıl bitirdin?
+Uni kichik qismlarga boʻlib, har kuni bir qismini bajardim.|Onu küçük parçalara böldüm ve her gün bir parçasını tamamladım.
+Men esa hamma narsani soʻnggi daqiqaga qoldiraman!|Ben ise her şeyi son ana bırakıyorum!
+Kechiktirish — odat, uni oʻzgartirish mumkin. Atigi besh daqiqadan boshlang.|Ertelemek bir alışkanlıktır ve değiştirilebilir. Sadece beş dakikayla başla.
+Besh daqiqa?|Beş dakika mı?
+Ha, eng qiyini boshlash, keyin davom etish oson.|Evet, en zor şey başlamaktır, ondan sonra devam etmek kolaylaşır.
+Vaqt — bizdagi eng qimmatli narsa: pul yoʻqolsa qaytishi mumkin, vaqt esa hech qachon qaytmaydi. Muvaffaqiyatli odamlarning soatlari boshqalarnikidan koʻp emas, lekin ular ulardan qanday foydalanishni biladi: maqsadlarini belgilaydi, ustuvorliklarini tartiblaydi va vaqtini behuda ketkazadigan narsalarga «yoʻq» deydi.|Zaman sahip olduğumuz en değerli şeydir: para kaybolursa geri gelebilir, zaman ise asla geri gelmez. Başarılı insanların saati başkalarından fazla değildir, ama onu nasıl kullanacaklarını bilirler: hedeflerini belirler, önceliklerini sıralar ve zamanlarını boşa harcatan şeylere «hayır» derler.
+Nega xafasiz, Sardor?|Neden üzgünsün, Sardor?
+Imtihondan oʻtolmadim, hamma narsada yutqazgandek his qilyapman.|Sınavı geçemedim, her şeyde başarısız olmuşum gibi hissediyorum.
+Bitta imtihon qadringizni belgilamaydi. Har bir muvaffaqiyatli odam koʻp marta qoqilgan.|Tek bir sınav senin değerini belirlemez. Her başarılı insan defalarca tökezlemiştir.
+Lekin juda charchadim.|Ama çok yoruldum.
+Unda bir kun dam oling, keyin yaxshiroq reja bilan qaytadan boshlang. Men siz bilanman.|Öyleyse bir gün dinlen, sonra daha iyi bir planla yeniden başla. Ben yanındayım.
+Rahmat sizga. Gapingiz menga umid qaytardi.|Teşekkür ederim. Sözlerin bana umudumu geri verdi.
+Hayotda sizni nima xursand qiladi, Nilufar?|Hayatta seni ne mutlu ediyor, Nilufar?
+Oddiy narsalar: onam bilan bir piyola choy, yomgʻirdan keyin sayr va yaxshi kitob.|Basit şeyler: annemle bir bardak çay, yağmurdan sonra yürüyüş ve iyi bir kitap.
+Men esa baxtli boʻlish uchun doim katta bir narsani kutardim.|Ben ise mutlu olmak için hep büyük bir şey bekliyordum.
+Baxt biz yetib boradigan bekat emas, balki safar qilish usuli.|Mutluluk vardığımız bir durak değil, yolculuk etmenin bir biçimidir.
+Oddiy kunda goʻzallikni koʻrishni oʻrganaman.|Sıradan bir günde güzelliği görmeyi öğreneceğim.
+Aziz oʻquvchi, baxtingizni ertaga qoldirmang. Borligingizga shukr qiling, sogʻligʻingizni asrang va yaxshi koʻrganlaringiz bilan vaqt oʻtkazing. Har kuni yangi narsa oʻrganing va xatolardan qoʻrqmang, ular — saboqlar. Shu yergacha yetib kelganingizni va hozir arabcha oʻqiyotganingizni eslang. Bu goʻzal yutuq emasmi?|Sevgili okur, mutluluğunu yarına erteleme. Sahip oldukların için şükret, sağlığına özen göster ve sevdiklerinle vakit geçir. Her gün yeni bir şey öğren ve hatalardan korkma, onlar birer derstir. Buraya kadar geldiğini ve şu an Arapça okuduğunu hatırla. Bu güzel bir başarı değil mi?
+Alif (a)|Elif (a)
+Bā (b)|Bā (b)
+Tā (t)|Tā (t)
+Sā (s̱)|Sā (s̱)
+Jīm (j)|Cīm (c)
+Ḥā (ḥ)|Ḥā (ḥ)
+Xā (x)|Ḫā (ḫ)
+Dāl (d)|Dāl (d)
+Ẕāl (ẕ)|Ẕāl (ẕ)
+Rā (r)|Rā (r)
+Zāy (z)|Zāy (z)
+Sīn (s)|Sīn (s)
+Shīn (sh)|Şīn (ş)
+Ṣād (qalin s)|Ṣād (kalın s)
+Ḍād (qalin d)|Ḍād (kalın d)
+Ṭā (qalin t)|Ṭā (kalın t)
+Ẓā (qalin z)|Ẓā (kalın z)
+ʼAyn (ʼ)|ʼAyn (ʼ)
+Gʻayn (gʻ)|Ğayn (ğ)
+Fā (f)|Fā (f)
+Qāf (q)|Ḳāf (ḳ)
+Kāf (k)|Kāf (k)
+Lām (l)|Lām (l)
+Mīm (m)|Mīm (m)
+Nūn (n)|Nūn (n)
+Hā (h)|Hā (h)
+Vāv (v / ū)|Vāv (v / ū)
+Yā (y / ī)|Yā (y / ī)
+ma|ma
+mi|mi
+mu|mu
+ka|ka
+ki|ki
+ku|ku
+ta|ta
+s̱a|s̱a
+ja|ca
+ḥa|ḥa
+xa|ḫa
+ti|ti
+s̱u|s̱u
+ji|ci
+ḥu|ḥu
+xi|ḫi
+da|da
+ẕa|ẕa
+ra|ra
+za|za
+sa|sa
+sha|şa
+ṣa|ṣa
+du|du
+ẕi|ẕi
+ru|ru
+zi|zi
+su|su
+shi|şi
+ṣu|ṣu
+ḍa|ḍa
+ṭa|ṭa
+ẓa|ẓa
+ʼa|ʼa
+gʻa|ğa
+fa|fa
+qa|ḳa
+ḍi|ḍi
+ṭu|ṭu
+ẓu|ẓu
+ʼi|ʼi
+gʻu|ğu
+fi|fi
+qu|ḳu
+la|la
+na|na
+va|va
+ya|ya
+li|li
+nu|nu
+hu|hu
+Choʻziq «a» tovushi va hamza uchun tayanch.|Uzun «a» sesi ve hemze için taşıyıcı.
+Inglizcha «think» soʻzidagi «th» kabi: til uchi tishlar orasida.|İngilizce «think» kelimesindeki «th» gibi: dil ucu dişlerin arasında.
+Boʻgʻizdan chiqadigan kuchli, xirildoqsiz «h».|Boğazdan çıkan güçlü, hırıltısız «h».
+Oʻzbekcha «x» kabi.|Boğazdan hırıltılı «h» (Almanca «Bach» gibi).
+Inglizcha «this» soʻzidagi «th» kabi.|İngilizce «this» kelimesindeki «th» gibi.
+Qalin, ogʻiz toʻla aytiladigan «s».|Kalın, ağız dolusu söylenen «s».
+Qalin «d». Arab tiliga xos harf.|Kalın «d». Arapçaya özgü bir harf.
+Qalin «t».|Kalın «t».
+Qalin «ẕ».|Kalın «ẕ».
+Boʻgʻizni siqib chiqariladigan tovush. Oʻzbek tilida yoʻq.|Boğazı sıkarak çıkarılan ses. Türkçede yok.
+Oʻzbekcha «gʻ» kabi.|Boğazdan gelen «ğ», Fransızca «r» gibi.
+Til orqasidan aytiladigan chuqur «q». «g» emas!|Dilin arkasından söylenen derin «k». «g» değil!
+Yengil «h», nafas bilan.|Hafif «h», nefesle.
+Undosh «v» yoki choʻziq «ū».|Ünsüz «v» ya da uzun «ū».
+Undosh «y» yoki choʻziq «ī».|Ünsüz «y» ya da uzun «ī».
+Harf ustidagi qiya chiziq — fatha, «a» deb oʻqiladi.|Harfin üstündeki eğik çizgi fetha (üstün), «a» okunur.
+Harf ostidagi chiziq — kasra, «i» deb oʻqiladi.|Harfin altındaki çizgi kesra (esre), «i» okunur.
+Harf ustidagi kichik vav — zamma, «u» deb oʻqiladi.|Harfin üstündeki küçük vav damme (ötre), «u» okunur.
+Oxiridagi ikki chiziq — tanvin, «-un» deb oʻqiladi.|Sondaki iki işaret tenvindir, «-un» okunur.
+Harf ustidagi kichik doira — sukun: unli yoʻq.|Harfin üstündeki küçük daire sükûndur: ünlü yok.
+Harf ustidagi «w» belgisi — shadda: harf ikki marta aytiladi.|Harfin üstündeki «w» işareti şeddedir: harf iki kere söylenir.
+Choʻziq «aa» alif bilan yoziladi.|Uzun «aa» elif ile yazılır.
+Eng koʻp ishlatiladigan salomlashish. Javobi: «va ʼalaykumu-s-salaam».|En sık kullanılan selamlaşma. Cevabı: «ve ʼaleykümü's-selâm».
+Erkakka «kayfa haaluka», ayolga «kayfa haaluki» deyiladi.|Erkeğe «keyfe hâlüke», kadına «keyfe hâlüki» denir.
+«yaa» — murojaat soʻzi: kimgadir gapirganda ismidan oldin keladi.|«yâ» seslenme edatıdır: birine seslenirken adından önce gelir.
+Erkakka «anta», ayolga «anti» deyiladi.|Erkeğe «ente», kadına «enti» denir.
+Ayolga «anti», erkakka «anta» deyiladi.|Kadına «enti», erkeğe «ente» denir.
+Erkakka «masmuka», ayolga «masmuki» deyiladi.|Erkeğe «mesmüke», kadına «mesmüki» denir.
+Erkak «taalib», ayol «taaliba» deydi.|Erkek «tâlib», kadın «tâlibe» der.
+Erkak jinsidagi narsa yoki odamga «haazaa», ayol jinsidagiga «haazihi» deyiladi.|Eril kişi ve nesneler için «hâzâ», dişiller için «hâzihî» denir.
+Ayol jinsidagi narsa yoki odamga «haazihi», erkak jinsidagiga «haazaa» deyiladi.|Dişil kişi ve nesneler için «hâzihî», eriller için «hâzâ» denir.
+Soʻz oxiridagi «-ii» «mening» degan maʼnoni beradi: ab → abii (otam).|Kelime sonundaki «-î» «benim» anlamı verir: eb → ebî (babam).
+«ث» harfi tilni tishlar orasiga qoʻyib, ingliz tilidagi «th» kabi aytiladi.|«ث» harfi dil dişlerin arasına konarak, İngilizcedeki «th» gibi söylenir.
+«ث» harfi tilni tishlar orasiga qoʻyib aytiladi.|«ث» harfi dil dişlerin arasına konarak söylenir.
+«ʼindii» — «menda bor». «ixva» — «ax» (aka) soʻzining koʻpligi.|«ʼindî» «bende var» demektir. «ihve», «eḫ» (erkek kardeş) kelimesinin çoğuludur.
+Erkakka «min fadlika», ayolga «min fadliki» deyiladi.|Erkeğe «min fadlike», kadına «min fadliki» denir.
+Erkak «jaaiʼ», ayol «jaaiʼa» deydi.|Erkek «câiʼ», kadın «câiʼa» der.
+«va» — «va» bogʻlovchisi, keyingi soʻzga qoʻshib yoziladi.|«ve» bağlacı Türkçedeki «ve»dir, sonraki kelimeye bitişik yazılır.
+Ayol jinsidagi soʻzlar bilan rang ham oʻzgaradi: azraq → zarqaaʼ. «sayyaara» (mashina) — ayol jinsida.|Dişil kelimelerle renk de değişir: ezrak → zerkâʼ. «seyyâre» (araba) dişildir.
+«غ» harfi oʻzbekcha «gʻ» kabi aytiladi.|«غ» harfi boğazdan, güçlü bir «ğ» gibi söylenir.
+Erkak «mashgʻuul», ayol «mashgʻuula» deydi.|Erkek «meşgûl», kadın «meşgûle» der.
+Erkakka «ʼindaka», ayolga «ʼindaki» deyiladi.|Erkeğe «ʼindeke», kadına «ʼindeki» denir.
+Bu buyruq erkakka aytiladi. Ayolga: «izhabii yamiinan».|Bu emir erkeğe söylenir. Kadına: «izhebî yemînen».
+«ilaa» — «-ga» (tomon) degani. Ayol «zaahiba» deydi.|«ilâ» «-e, -a» (yönünde) demektir. Kadın «zâhibe» der.
+Alifbo 1|Alfabe 1
+Alifbo 2|Alfabe 2
+Alifbo 3|Alfabe 3
+Alifbo 4|Alfabe 4
+Harakatlar|Harekeler
+Salomlashish|Selamlaşma
+Tanishuv|Tanışma
+Oila|Aile
+Sonlar|Sayılar
+Taom va ichimlik|Yiyecek ve içecek
+Ranglar|Renkler
+Uy|Ev
+Xarid|Alışveriş
+Yoʻlda|Yolda
+Kundalik hayot|Günlük hayat
+Atrofimizdagi dunyo|Çevremizdeki dünya
+Safar va ish|Yolculuk ve iş
+Hayot va jamiyat|Hayat ve toplum
+Munozara|Tartışma
+Erkin fikr|Serbest düşünce
+Aziz|Aziz
+Sardor|Sardor
+Jasur|Jasur
+Madina|Madina
+Zarina|Zarina
+Nilufar|Nilufar
+Shifokor|Doktor
+Ikki doʻst tanishadi|İki arkadaş tanışıyor
+Yangi talaba|Yeni öğrenci
+Sinfda|Sınıfta
+Sumka qayerda?|Çanta nerede?
+Uyda|Evde
+Uying qayerda?|Evin nerede?
+Telefonda|Telefonda
+Oila surati|Aile fotoğrafı
+Onam va opam|Annem ve ablam
+Kasblar|Meslekler
+Nima ish qilasiz?|Ne iş yapıyorsun?
+Hamshira va oʻqituvchi|Hemşire ve öğretmen
+Qurilmalar|Cihazlar
+Yangi telefon|Yeni telefon
+Quvvatlagich qayerda?|Şarj aleti nerede?
+Ranglar va kiyim|Renkler ve giysiler
+Qanday rangda?|Ne renk?
+Chiroyli koʻylak|Güzel elbise
+Sonlar va yosh|Sayılar ve yaş
+Necha yoshdasiz?|Kaç yaşındasın?
+Singlim|Kız kardeşim
+Bozorda|Çarşıda
+Olma necha pul?|Elma kaç para?
+Non va sut|Ekmek ve süt
+Qachon uygʻonasiz?|Ne zaman uyanıyorsun?
+Kun tartibi|Günlük program
+Uyda yordam|Evde yardım
+Yoʻl soʻrash|Yol sorma
+Kutubxona qayerda?|Kütüphane nerede?
+Metro bekati|Metro istasyonu
+Shaharda|Şehirde
+Samarqand|Semerkant
+Toshkentda|Taşkent'te
+Taʼtil|Tatil
+Bobomning qishlogʻi|Dedemin köyü
+Buxoroda|Buhara'da
+Mehmondoʻstlik|Misafirperverlik
+Marhamat, kiring|Buyur, gir
+Kichik sovgʻa|Küçük hediye
+Restoranda|Restoranda
+Nima yeymiz?|Ne yiyelim?
+Shirinlik|Tatlı
+Shakl va oʻlcham|Şekil ve ölçü
+Qaysi stol?|Hangi masa?
+Gilam|Halı
+Turar joy|Konut
+Ijaraga kvartira|Kiralık daire
+Yotoqxonada|Yurtta
+Dam olish kuni|Dinlenme günü
+Yakshanba kuni|Pazar günü
+Xolamnikida|Teyzemde
+Keling, oʻynaymiz|Hadi oynayalım
+Futbol|Futbol
+Shaxmat|Satranç
+Sevimli mashgʻulot|Hobi
+Kitob va xattotlik|Kitap ve hat sanatı
+Gul va taom|Çiçek ve yemek
+Kiyim doʻkonida|Giyim mağazasında
+Oq koʻylak|Beyaz gömlek
+Boshqa rangi bormi?|Başka rengi var mı?
+Hayvonlar|Hayvanlar
+Qishloqda|Köyde
+Qaysi hayvon?|Hangi hayvan?
+Ob-havo|Hava durumu
+Ertaga qor|Yarın kar var
+Qaysi fasl?|Hangi mevsim?
+Qiyoslash|Karşılaştırma
+Kim balandroq?|Kim daha uzun?
+Qaysi shahar?|Hangi şehir?
+Hayrat|Hayranlık
+Togʻda|Dağda
+Toʻyda|Düğünde
+Bemorni yoʻqlash|Hasta ziyareti
+Akasi kasalxonada|Ağabeyi hastanede
+Dugonasini yoʻqlash|Arkadaşını ziyaret
+Kutubxonada|Kütüphanede
+Kitob olish|Kitap almak
+Necha kunga?|Kaç günlüğüne?
+Oʻzbekiston|Özbekistan
+Yurtimiz haqida|Ülkemiz hakkında
+Taom va shaharlar|Yemekler ve şehirler
+Shifokor qabulida|Doktorda
+Dorixonada|Eczanede
+Nega arab tili?|Neden Arapça?
+Lugʻat daftari|Kelime defteri
+Tirbandlik|Trafik
+Majlisga kechikish|Toplantıya gecikme
+Yomgʻirli kun|Yağmurlu gün
+Vokzalda|Garda
+Chipta olish|Bilet almak
+Poyezdni kutish|Tren beklerken
+Poyezdda|Trende
+Chiptalarni tekshirish|Bilet kontrolü
+Deraza oldida|Pencere kenarında
+Samolyotda|Uçakta
+Roʻyxatdan oʻtish|Uçuş kaydı
+Birinchi parvoz|İlk uçuş
+Mehmonxonada|Otelde
+Bron|Rezervasyon
+Konditsioner ishlamayapti|Klima çalışmıyor
+Bankda|Bankada
+Hisob ochish|Hesap açmak
+Pul almashtirish|Döviz bozdurmak
+Ish suhbati|İş görüşmesi
+Oʻzingiz haqingizda|Kendiniz hakkında
+Suhbatdan keyin|Görüşmeden sonra
+Zavodda|Fabrikada
+Poyabzal zavodi|Ayakkabı fabrikası
+Toʻqimachilik fabrikasi|Tekstil fabrikası
+Internetdan xarid|İnternetten alışveriş
+Yangi soat|Yeni saat
+Qanday toʻlaysiz?|Nasıl ödüyorsun?
+Shikoyat|Şikâyet
+Buzilgan mashina|Bozuk makine
+Uchrashuv|Buluşma
+Payshanba kuni|Perşembe günü
+Keyinga qoldirish|Erteleme
+Yaxshi soʻz|Güzel söz
+Muloyim gap|Nazik konuşma
+Maqtov va tanqid|Övgü ve eleştiri
+Toʻy|Düğün
+Taklifnoma|Davetiye
+Toʻyxonada|Düğün salonunda
+Kelajak rejalari|Gelecek planları
+Bitirgandan keyin|Mezun olduktan sonra
+Oʻn yildan keyin|On yıl sonra
+Masofaviy taʼlim|Uzaktan eğitim
+Fikr almashish|Fikir alışverişi
+Onlayn kurs|Çevrim içi kurs
+Yoshlar|Gençler
+Umumlashtirmaylik|Genelleme yapmayalım
+Bloger ukam|Blog yazan kardeşim
+Dunyo moʻjizalari|Dünyanın harikaları
+Yetti moʻjiza|Yedi harika
+Piramidalar|Piramitler
+Sogʻlom turmush|Sağlıklı yaşam
+Shifokor maslahati|Doktor tavsiyesi
+Stress|Stres
+Iqlim oʻzgarishi|İklim değişikliği
+Issiq yoz|Sıcak yaz
+Orol dengizi|Aral Gölü
+Tabiiy ofatlar|Doğal afetler
+Zilzila|Deprem
+Suv toshqini|Sel
+Telefon zararlari|Telefonun zararları
+Uch soat ekranda|Üç saat ekranda
+Dasturxonda telefon|Sofrada telefon
+Ijtimoiy tarmoq odobi|Sosyal medya adabı
+Yolgʻon xabar|Yalan haber
+Shaxsiy surat|Özel fotoğraf
+Sunʼiy intellekt|Yapay zekâ
+Tarjima|Çeviri
+Uy vazifasi|Ev ödevi
+Shahar yoki qishloq?|Şehir mi, köy mü?
+Bahs|Tartışma
+Qishloqni sogʻinish|Köy özlemi
+Kitob oʻqish|Kitap okumak
+Har oy bitta kitob|Her ay bir kitap
+Qogʻozmi, elektronmi?|Kâğıt mı, elektronik mi?
+Ish va oila|İş ve aile
+Oʻn ikki soat ish|On iki saat iş
+Tartib va hamkorlik|Düzen ve iş birliği
+Turizm|Turizm
+Sayyohlar koʻpaydi|Turistler arttı
+Gid boʻlib ishlash|Rehberlik
+Vaqtni boshqarish|Zaman yönetimi
+Kun yetmaydi|Gün yetmiyor
+Kechiktirish odati|Erteleme alışkanlığı
+Hayotdan zavqlan|Hayatın tadını çıkar
+Umidni yoʻqotma|Umudunu yitirme
+Oddiy baxt|Basit mutluluk
+Arab yozuvi bilan tanishuv|Arap yazısıyla tanışma
+Oʻngdan chapga|Sağdan sola
+Arab tilida soʻz va gaplar oʻngdan chapga yoziladi va oʻqiladi. Kitob ham oʻng tomondan ochiladi.|Arapçada kelimeler ve cümleler sağdan sola yazılır ve okunur. Kitap da sağ taraftan açılır.
+28 harf — hammasi undosh|28 harf, hepsi ünsüz
+Alifboda 28 harf bor. Qisqa unlilar (a, i, u) harf emas, harf ustiga yoki ostiga qoʻyiladigan belgilar bilan yoziladi. Ularni «Harakatlar» boʻlimida oʻrganasiz.|Alfabede 28 harf var. Kısa ünlüler (a, i, u) harf değildir, harfin üstüne ya da altına konan işaretlerle yazılır. Onları «Harekeler» bölümünde öğreneceksin.
+Nuqtalar farqi|Noktaların farkı
+Koʻp harflar bir xil shaklda boʻlib, faqat nuqtalari bilan farq qiladi: ب (1 nuqta pastda), ت (2 nuqta tepada), ث (3 nuqta tepada).|Birçok harfin şekli aynıdır, yalnızca noktalarıyla ayrılır: ب (altta 1 nokta), ت (üstte 2 nokta), ث (üstte 3 nokta).
+ح va خ|ح ve خ
+ح — boʻgʻizdan chiqadigan kuchli «h», oʻzbek tilida yoʻq. خ — oʻzbekcha «x» bilan bir xil. Farqi — nuqtada.|ح boğazdan çıkan güçlü «h»dir, Türkçede yoktur. خ hırıltılı «h»dir. Farkları noktadadır.
+Ulanmaydigan harflar|Bitişmeyen harfler
+Olti «ulanmas» harf|Altı «bitişmez» harf
+ا د ذ ر ز و harflari oʻzidan keyingi harfga ulanmaydi. Shuning uchun soʻz ichida bu harflardan keyin kichik boʻshliq paydo boʻladi.|ا د ذ ر ز و harfleri kendinden sonraki harfe bitişmez. Bu yüzden kelime içinde bu harflerden sonra küçük bir boşluk olur.
+س va ص|س ve ص
+س — oddiy «s». ص — qalin «s», ogʻiz toʻla, til orqasi koʻtarilib aytiladi. Bir-biriga almashtirilsa, soʻz maʼnosi oʻzgaradi.|س sıradan «s»dir. ص kalın «s»dir, ağız dolusu, dilin arkası kaldırılarak söylenir. Birbirinin yerine kullanılırsa kelimenin anlamı değişir.
+ذ va ز|ذ ve ز
+ذ — tilni tishlar orasiga qoʻyib aytiladigan «z» (inglizcha this). ز — oddiy «z».|ذ dil dişlerin arasına konarak söylenen «z»dir (İngilizce this). ز sıradan «z»dir.
+Qalin va boʻgʻiz harflari|Kalın harfler ve boğaz harfleri
+Qalin harflar|Kalın harfler
+ض ط ظ ص harflari qalin aytiladi: ogʻiz boʻshligʻi kattalashadi, ovoz «toʻlaroq» chiqadi. Ulardan keyingi unli ham qalinroq eshitiladi.|ض ط ظ ص harfleri kalın söylenir: ağız boşluğu genişler, ses «daha dolgun» çıkar. Onlardan sonraki ünlü de daha kalın duyulur.
+ق — «g» emas!|ق «g» değil!
+ق til orqasi bilan chuqur aytiladigan «q». Uni «g» yoki «k» deb oʻqimang: قَلَم (qalam) — «galam» emas.|ق dilin arkasıyla derinden söylenen «k»dir. Onu «g» ya da ince «k» gibi okuma: قَلَم «kalem»dir, «galem» değil.
+ع va غ|ع ve غ
+ع — boʻgʻizni siqib chiqariladigan tovush, oʻzbek tilida yoʻq. غ — oʻzbekcha «gʻ» bilan bir xil.|ع boğazı sıkarak çıkarılan bir sestir, Türkçede yoktur. غ boğazdan gelen güçlü «ğ»dir.
+Oxirgi harflar|Son harfler
+و va ي ikki vazifali|و ve ي iki görevlidir
+و va ي ham undosh (v, y), ham choʻziq unli (ū, ī) boʻlib keladi.|و ve ي hem ünsüz (v, y) hem uzun ünlü (ū, ī) olarak kullanılır.
+لا birikmasi|لا birleşimi
+ل va ا yonma-yon kelsa, maxsus shaklda yoziladi: لا (lā — «yoʻq»).|ل ve ا yan yana gelince özel bir şekilde yazılır: لا (lā, «hayır»).
+ه va ح farqi|ه ve ح farkı
+ه — yengil «h», nafas bilan. ح — boʻgʻizdan, kuchliroq.|ه hafif «h»dir, nefesle. ح boğazdan ve daha güçlüdür.
+Harakatlar va belgilar|Harekeler ve işaretler
+Fatha, kasra, zamma|Fetha, kesra, damme
+Fatha (ـَ) — «a», kasra (ـِ) — «i», zamma (ـُ) — «u». Ular harfdan keyin oʻqiladi.|Fetha (ـَ) «a», kesra (ـِ) «i», damme (ـُ) «u» okunur. Harften sonra okunurlar.
+Tanvin|Tenvin
+Soʻz oxiridagi ikki belgi (ـٌ ـٍ ـً) «-un, -in, -an» deb oʻqiladi. Tanvin soʻzning noaniqligini bildiradi: «bir kitob».|Kelime sonundaki çift işaret (ـٌ ـٍ ـً) «-un, -in, -an» okunur. Tenvin, kelimenin belirsiz olduğunu gösterir: «bir kitap».
+Sukun va shadda|Sükûn ve şedde
+Sukun (ـْ) — harfda unli yoʻq. Shadda (ـّ) — harf ikki marta aytiladi: أُمّ = «umm».|Sükûn (ـْ): harfte ünlü yok. Şedde (ـّ): harf iki kere söylenir: أُمّ = «ümm».
+Choʻziq unlilar|Uzun ünlüler
+ا و ي harflari oldingi unlini choʻzadi: كِتَاب — «kitāb».|ا و ي harfleri kendinden önceki ünlüyü uzatır: كِتَاب «kitāb».
+Salomlashish odobi|Selamlaşma adabı
+Salomga javob|Selama cevap
+«As-salāmu ʼalaykum» deyilsa, «Va ʼalaykumu s-salām» deb javob beriladi.|«es-Selâmü ʼaleyküm» denince «Ve ʼaleykümü's-selâm» diye cevap verilir.
+Javobda soʻz almashadi|Cevapta kelime değişir
+«Ṣabāḥ al-xayr» (yaxshilik tongi) ga «Ṣabāḥ an-nūr» (nur tongi) deb javob berish odat.|«Sabâhu'l-hayr»a (hayırlı sabah) «Sabâhu'n-nûr» (nurlu sabah) diye cevap vermek âdettir.
+ال — aniqlik artikli|ال belirlilik takısı
+Soʻz oldidagi ال «al» — oʻzbekchada yoʻq, inglizcha «the» kabi aniqlik bildiradi: الْخَيْر — «yaxshilik».|Kelimenin başındaki ال «el» Türkçede yoktur, İngilizce «the» gibi belirlilik bildirir: الْخَيْر «iyilik».
+Erkakka va ayolga|Erkeğe ve kadına
+Soʻz oxiridagi -ka (ـكَ) erkakka, -ki (ـكِ) ayolga murojaat: كَيْفَ حَالُكَ / حَالُكِ؟|Kelime sonundaki -ke (ـكَ) erkeğe, -ki (ـكِ) kadına seslenir: كَيْفَ حَالُكَ / حَالُكِ؟
+Olmoshlar va «bogʻlamasiz» gap|Zamirler ve eksiz cümle
+Kishilik olmoshlari|Kişi zamirleri
+أَنَا — men, أَنْتَ — sen (erkak), أَنْتِ — sen (ayol), هُوَ — u (erkak), هِيَ — u (ayol).|أَنَا ben, أَنْتَ sen (erkek), أَنْتِ sen (kadın), هُوَ o (erkek), هِيَ o (kadın).
+«...man» qoʻshimchasi yoʻq|«-im, -sin» eki yok
+Arab tilida «-man, -san, -dir» kabi bogʻlama yoʻq: أَنَا طَالِبٌ = «Men talaba(man)».|Arapçada «-im, -sin, -dir» gibi ekler yoktur: أَنَا طَالِبٌ = «Ben öğrenci(yim)».
+ـي — «mening»|ـي «benim»
+Soʻz oxiridagi ـي egalikni bildiradi: اسْم (ism) → اسْمِي (ismim).|Kelime sonundaki ـي iyelik bildirir: اسْم (ad) → اسْمِي (adım).
+Savol soʻzlari|Soru kelimeleri
+مَا — nima, مِنْ أَيْنَ — qayerdan, هَلْ — «-mi?» (ha/yoʻq savoli).|مَا ne, مِنْ أَيْنَ nereden, هَلْ «mi?» (evet/hayır sorusu).
+Jins va koʻrsatish|Cinsiyet ve işaret
+Erkak va ayol jinsi|Eril ve dişil
+Arab tilida har bir ot yo erkak, yo ayol jinsida. Ayol jinsi koʻpincha ـة (ta marbuta) bilan tugaydi: طَالِبٌ → طَالِبَةٌ.|Arapçada her isim ya eril ya dişildir. Dişil isimler çoğunlukla ـة (te marbuta) ile biter: طَالِبٌ → طَالِبَةٌ.
+talaba (yigit) — talaba (qiz)|öğrenci (erkek) — öğrenci (kız)
+هَذَا va هَذِهِ|هَذَا ve هَذِهِ
+«Bu» soʻzi ham jinsga qarab oʻzgaradi: هَذَا — erkak jinsi uchun, هَذِهِ — ayol jinsi uchun.|«Bu» kelimesi de cinsiyete göre değişir: هَذَا eril için, هَذِهِ dişil için.
+Egalik qoʻshimchasi|İyelik eki
+ـي «mening»: أَخ → أَخِي (akam), أُخْت → أُخْتِي (opam).|ـي «benim»: أَخ → أَخِي (kardeşim), أُخْت → أُخْتِي (kız kardeşim).
+1 dan 10 gacha|1'den 10'a kadar
+Sonlarni yod oling va ovozini tinglang. 1 va 2 otdan keyin, 3–10 otdan oldin keladi.|Sayıları ezberle ve seslerini dinle. 1 ve 2 isimden sonra, 3–10 isimden önce gelir.
+Teskari jins qoidasi|Ters cinsiyet kuralı
+3–10 sonlari sanalayotgan otning jinsiga teskari keladi: ثَلَاثَةُ إِخْوَةٍ (erkak ot — son ة bilan), ثَلَاثُ أَخَوَاتٍ (ayol ot — son ةsiz).|3–10 arası sayılar, sayılan ismin cinsiyetinin tersini alır: ثَلَاثَةُ إِخْوَةٍ (eril isim, sayı ة ile), ثَلَاثُ أَخَوَاتٍ (dişil isim, sayı ة olmadan).
+كَمْ — nechta?|كَمْ kaç tane?
+كَمْ dan keyin ot birlikda va -an tanvin bilan keladi: كَمْ أَخًا لَكَ؟|كَمْ kelimesinden sonra isim tekil olur ve -an tenvini alır: كَمْ أَخًا لَكَ؟
+Xohish va soʻrov|İstek ve rica
+أُرِيدُ — xohlayman|أُرِيدُ istiyorum
+أُرِيدُ dan keyin ot «-an» bilan tugaydi (tushum kelishigi): مَاءٌ → أُرِيدُ مَاءً.|أُرِيدُ kelimesinden sonra isim «-an» ile biter (belirtme durumu): مَاءٌ → أُرِيدُ مَاءً.
+Iltimos|Rica
+مِنْ فَضْلِكَ — erkakka, مِنْ فَضْلِكِ — ayolga.|مِنْ فَضْلِكَ erkeğe, مِنْ فَضْلِكِ kadına.
+Sifatli gap|Sıfatlı cümle
+«Taom mazali» — الطَّعَامُ لَذِيذٌ. Birinchi soʻz ال bilan, sifat ال siz keladi va bogʻlama kerak emas.|«Yemek lezzetli»: الطَّعَامُ لَذِيذٌ. İlk kelime ال ile, sıfat ال olmadan gelir ve ek gerekmez.
+Ranglar va sifatlar|Renkler ve sıfatlar
+Sifat otdan keyin|Sıfat isimden sonra
+Arab tilida sifat otdan keyin keladi va jinsi bilan moslashadi: الْبَابُ أَبْيَضُ — eshik oq.|Arapçada sıfat isimden sonra gelir ve cinsiyetine uyar: الْبَابُ أَبْيَضُ kapı beyaz.
+Ranglarning ayol shakli|Renklerin dişil hâli
+Ranglar ayol jinsida oʻzgaradi: أَزْرَقُ → زَرْقَاءُ, أَحْمَرُ → حَمْرَاءُ, أَبْيَضُ → بَيْضَاءُ.|Renkler dişilde değişir: أَزْرَقُ → زَرْقَاءُ, أَحْمَرُ → حَمْرَاءُ, أَبْيَضُ → بَيْضَاءُ.
+ـهُ — «uning»|ـهُ «onun»
+Soʻz oxiridagi ـهُ «uning» degani: لَوْن (rang) → لَوْنُهُ (uning rangi).|Kelime sonundaki ـهُ «onun» demektir: لَوْن (renk) → لَوْنُهُ (onun rengi).
+Vaqt ifodalari|Zaman ifadeleri
+-an bilan payt|-an ile zaman
+Ayrim soʻzlar «-an» tanvin bilan payt bildiradi: صَبَاحًا — ertalab, مَسَاءً — kechqurun, غَدًا — ertaga.|Bazı kelimeler «-an» tenviniyle zaman bildirir: صَبَاحًا sabahleyin, مَسَاءً akşamleyin, غَدًا yarın.
+Hafta kunlari|Haftanın günleri
+Kun nomi oldidan يَوْمُ (kuni) keladi: يَوْمُ الْجُمُعَةِ — juma kuni.|Gün adından önce يَوْمُ (gün) gelir: يَوْمُ الْجُمُعَةِ cuma günü.
+Soat|Saat
+Soat tartib son bilan aytiladi: السَّاعَةُ الثَّالِثَةُ — soat uch (aynan: uchinchi soat).|Saat sıra sayısıyla söylenir: السَّاعَةُ الثَّالِثَةُ saat üç (kelimesi kelimesine: üçüncü saat).
+Joy va old qoʻshimchalar|Yer ve edatlar
+فِي va عَلَى|فِي ve عَلَى
+فِي — ichida (-da), عَلَى — ustida. Ulardan keyingi ot -i bilan tugaydi: فِي الْمَطْبَخِ.|فِي içinde (-de), عَلَى üstünde. Onlardan sonraki isim -i ile biter: فِي الْمَطْبَخِ.
+Quyosh harflari|Güneş harfleri
+ال dan keyin ت ث د ذ ر ز س ش ص ض ط ظ ل ن kelsa, ل oʻqilmaydi va keyingi harf qoʻshaloq aytiladi: الطَّاوِلَة — «aṭ-ṭāwila».|ال takısından sonra ت ث د ذ ر ز س ش ص ض ط ظ ل ن gelirse ل okunmaz ve sonraki harf çift söylenir: الطَّاوِلَة «eṭ-ṭāvile».
+Oy harflari|Ay harfleri
+Qolgan harflarda ل oʻqiladi: الْكِتَاب — «al-kitāb», الْمَطْبَخ — «al-maṭbax».|Diğer harflerde ل okunur: الْكِتَاب «el-kitāb», الْمَطْبَخ «el-maṭbaḫ».
+Bor, yoʻq va narx|Var, yok ve fiyat
+عِنْدِي — menda bor|عِنْدِي bende var
+«Bor» feʼli oʻrniga عِنْدَ (yonida) ishlatiladi: عِنْدِي — menda bor, عِنْدَكَ — sizda bor.|«Var» fiili yerine عِنْدَ (yanında) kullanılır: عِنْدِي bende var, عِنْدَكَ sende var.
+لَيْسَ — emas / yoʻq|لَيْسَ değil / yok
+Inkor uchun لَيْسَ: لَيْسَ عِنْدِي — menda yoʻq.|Olumsuzluk için لَيْسَ: لَيْسَ عِنْدِي bende yok.
+Narx soʻrash|Fiyat sorma
+بِكَمْ هَذَا؟ — Bu necha pul? Javob: بِعَشَرَةِ آلَافٍ...|بِكَمْ هَذَا؟ Bu kaç para? Cevap: بِعَشَرَةِ آلَافٍ...
+أُرِيدُ أَنْ + feʼl|أُرِيدُ أَنْ + fiil
+«...moqchiman»: أُرِيدُ أَنْ أَشْتَرِيَ — sotib olmoqchiman.|«...mek istiyorum»: أُرِيدُ أَنْ أَشْتَرِيَ satın almak istiyorum.
+Yoʻnalish va buyruq|Yön ve emir
+Buyruq|Emir
+اذْهَبْ — bor (erkakka), اذْهَبِي — bor (ayolga). يَمِينًا / يَسَارًا — oʻngga / chapga.|اذْهَبْ git (erkeğe), اذْهَبِي git (kadına). يَمِينًا / يَسَارًا sağa / sola.
+إِلَى — tomon, -ga|إِلَى yönünde, -e
+Yoʻnalish uchun إِلَى: إِلَى الْمَدْرَسَةِ — maktabga.|Yön için إِلَى: إِلَى الْمَدْرَسَةِ okula.
+Yaqin va uzoq|Yakın ve uzak
+قَرِيبٌ مِنْ — ...ga yaqin, بَعِيدٌ عَنْ — ...dan uzoq.|قَرِيبٌ مِنْ ...e yakın, بَعِيدٌ عَنْ ...den uzak.
+Feʼl: hozirgi va oʻtgan zamon|Fiil: şimdiki ve geçmiş zaman
+Hozirgi zamon shaxslari|Şimdiki zaman kişileri
+Feʼl oldidagi harf shaxsni bildiradi: أَـ men, تَـ sen/u (ayol), يَـ u (erkak), نَـ biz. أُحِبُّ — yaxshi koʻraman, نَشْرَبُ — ichamiz.|Fiilin başındaki harf kişiyi gösterir: أَـ ben, تَـ sen/o (kadın), يَـ o (erkek), نَـ biz. أُحِبُّ severim, نَشْرَبُ içeriz.
+«...ni yoqtiraman» — أُحِبُّ + ot yoki أُحِبُّ أَنْ + feʼl; «afzal koʻraman» — أُفَضِّلُ.|«...i severim»: أُحِبُّ + isim ya da أُحِبُّ أَنْ + fiil; «tercih ederim»: أُفَضِّلُ.
+Oʻtgan zamon|Geçmiş zaman
+Oʻtgan zamonda shaxs qoʻshimcha bilan: ذَهَبْتُ — bordim, ذَهَبْنَا — bordik, طَلَبَ — u (erkak) buyurdi, طَلَبَتْ — u (ayol) buyurdi.|Geçmiş zamanda kişi sondaki ekle belli olur: ذَهَبْتُ gittim, ذَهَبْنَا gittik, طَلَبَ (erkek) sipariş etti, طَلَبَتْ (kadın) sipariş etti.
+Qiyoslash va hayrat|Karşılaştırma ve hayranlık
+Qiyosiy daraja|Karşılaştırma derecesi
+أَفْعَلُ مِنْ — «...dan ...roq»: أَطْوَلُ مِنِّي — mendan balandroq.|أَفْعَلُ مِنْ «...den daha ...»: أَطْوَلُ مِنِّي benden daha uzun.
+Orttirma daraja|En üstünlük derecesi
+أَفْعَلُ + ot — «eng ...»: أَكْبَرُ مُدُنِ — eng katta shahri.|أَفْعَلُ + isim «en ...»: أَكْبَرُ مُدُنِ en büyük şehri.
+Hayrat: مَا أَفْعَلَ|Hayranlık: مَا أَفْعَلَ
+«Naqadar ...!» — مَا أَجْمَلَ هَذَا الْمَنْظَرَ!|«Ne kadar ...!»: مَا أَجْمَلَ هَذَا الْمَنْظَرَ!
+Kelasi zamon سَـ|Gelecek zaman سَـ
+Feʼl oldiga سَـ qoʻshilsa, kelasi zamon boʻladi: سَنَرْجِعُ — qaytamiz.|Fiilin başına سَـ gelirse gelecek zaman olur: سَنَرْجِعُ döneceğiz.
+Maqsad, shart va «edi»|Amaç, şart ve «idi»
+سَـ va سَوْفَ|سَـ ve سَوْفَ
+Ikkalasi ham kelasi zamon. سَوْفَ biroz uzoqroq kelajak uchun: وَسَوْفَ أُسَافِرُ.|İkisi de gelecek zamandır. سَوْفَ biraz daha uzak gelecek içindir: وَسَوْفَ أُسَافِرُ.
+لِكَيْ — ...ish uchun|لِكَيْ ...mek için
+Maqsad: لِكَيْ لَا أَتَأَخَّرَ — kechikmaslik uchun.|Amaç: لِكَيْ لَا أَتَأَخَّرَ gecikmemek için.
+كَانَ — edi|كَانَ idi
+كَانَ dan keyin sifat -an bilan: كَانَ الْجَوُّ حَارًّا — havo issiq edi.|كَانَ kelimesinden sonra sıfat -an ile gelir: كَانَ الْجَوُّ حَارًّا hava sıcaktı.
+Ikkilik (ikki kishi)|İkil (iki kişi)
+Ikki kishiga murojaat: أَنْتُمَا, feʼlda ـتُمَا / ـا: تَفَضَّلَا — marhamat (ikkingiz).|İki kişiye seslenme: أَنْتُمَا, fiilde ـتُمَا / ـا: تَفَضَّلَا buyurun (ikiniz).
+Majhul nisbat va nisbiy olmosh|Edilgen çatı ve ilgi zamiri
+Majhul (passiv) feʼl|Edilgen fiil
+Ish bajaruvchi aytilmasa: فُتِحَتْ مَصَانِعُ — zavodlar ochildi, يُطْبَخُ — pishiriladi.|İşi yapan söylenmezse: فُتِحَتْ مَصَانِعُ fabrikalar açıldı, يُطْبَخُ pişirilir.
+Nisba sifati ـِيّ|Nispet sıfatı ـِيّ
+Joy yoki millatdan sifat yasaladi: أُوزْبَكِسْتَان → أُوزْبَكِيّ, عَرَب → عَرَبِيّ.|Yer ya da milletten sıfat yapılır: أُوزْبَكِسْتَان → أُوزْبَكِيّ, عَرَب → عَرَبِيّ.
+«...gan» maʼnosidagi nisbiy olmosh: الْإِنْسَانُ الَّذِي يَصِلُ فِي الْوَقْتِ — oʻz vaqtida keladigan inson.|«...en, ...an» anlamındaki ilgi zamiri: الْإِنْسَانُ الَّذِي يَصِلُ فِي الْوَقْتِ zamanında gelen insan.
+Fikr bildirish va bogʻlovchilar|Fikir bildirme ve bağlaçlar
+Fikr bildirish|Fikir bildirme
+فِي رَأْيِي — menimcha, أَعْتَقِدُ أَنَّ — ...deb oʻylayman, أَتَّفِقُ مَعَكَ — qoʻshilaman, لَا أُوَافِقُ — qoʻshilmayman.|فِي رَأْيِي bence, أَعْتَقِدُ أَنَّ ... olduğunu düşünüyorum, أَتَّفِقُ مَعَكَ sana katılıyorum, لَا أُوَافِقُ katılmıyorum.
+«...ga kelsak, ...»: أَمَّا مُعَارِضُوهُ فَيَرَوْنَ — muxoliflari esa ... deb biladi.|«...e gelince, ...»: أَمَّا مُعَارِضُوهُ فَيَرَوْنَ karşı çıkanlar ise ... düşünüyor.
+«...emas, balki ...»: الْحَلُّ لَيْسَ فِي اللَّوْمِ، بَلْ فِي ...|«... değil, bilakis ...»: الْحَلُّ لَيْسَ فِي اللَّوْمِ، بَلْ فِي ...
+Bu yuklamalardan keyingi ot -a bilan tugaydi: لَا شَكَّ أَنَّ الْهَاتِفَ ...|Bu edatlardan sonraki isim -a ile biter: لَا شَكَّ أَنَّ الْهَاتِفَ ...
+Masdar va murakkab gap|Mastar ve birleşik cümle
+Masdar (harakat nomi)|Mastar (eylem adı)
+Feʼldan yasalgan ot: عَلَّمَ → التَّعْلِيم (taʼlim), اسْتَخْدَمَ → الِاسْتِخْدَام (foydalanish).|Fiilden türeyen isim: عَلَّمَ → التَّعْلِيم (eğitim), اسْتَخْدَمَ → الِاسْتِخْدَام (kullanım).
+لَنْ — kelasida inkor|لَنْ gelecekte olumsuzluk
+لَنْ + feʼl — kelasi zamon inkori, «...maydi»: لَنْ يَخْسَرَ — yutqazmaydi.|لَنْ + fiil gelecek zamanın olumsuzudur, «...meyecek»: لَنْ يَخْسَرَ kaybetmeyecek.
+Maslahat berish|Tavsiye verme
+جَرِّبْ أَنْ — ...ib koʻring, يَجِبُ أَنْ — ...ish kerak.|جَرِّبْ أَنْ ...meyi dene, يَجِبُ أَنْ ...mek gerekir.
+Shart: مَنْ ...|Şart: مَنْ ...
+«Kim ... qilsa, ...»: مَنْ يَتَعَلَّمُ بِاسْتِمْرَارٍ لَنْ يَخْسَرَ.|«Kim ... yaparsa, ...»: مَنْ يَتَعَلَّمُ بِاسْتِمْرَارٍ لَنْ يَخْسَرَ.
+Sekin|Yavaş
+boʻlim|bölüm
+Seriya muzlatkichi|Seri dondurucu
+Uchala vazifani bajarsangiz — katta sandiq va seriya muzlatkichi|Üç görevi de tamamlarsan: büyük sandık ve seri dondurucu
+Uchala vazifa bajarildi! Qoʻshimcha: 1 ta seriya muzlatkichi.|Üç görev de tamamlandı! Ek ödül: 1 seri dondurucu.
+sabaah al-xayr|sabâhu'l-hayr
+kun dars qilmadingiz, lekin seriya muzlatkichi seriyangizni saqlab qoldi.|gün ders yapmadın ama seri dondurucu serini korudu.
+Yengil|Hafif
+Oddiy|Normal
+Jiddiy|Ciddi
+Kuchli|Yoğun
+varaq radio|radyo
+Yorugʻ|Açık
+Aʼlo|Mükemmel
+izladi|aradı
+mustahkam turdi|sağlam durdu
+oʻqidi (dars qildi)|okudu (ders çalıştı)
+chiqdi|çıktı
+ichdi|içti
+sabr qildi|sabretti
+qoʻriqladi|korudu, bekçilik etti
+ochdi|açtı
+pishirdi|pişirdi
+bildi, tanidi|bildi, tanıdı
+ekdi (daraxt)|dikti (ağaç)
+yiqildi|düştü
+yozdi|yazdı
+ketdi|gitti
+oʻtirdi|oturdu
+oʻgʻil bola|erkek çocuk
+qoʻl|el
+baa (choʻziq)|baa (uzun)
+bii (choʻziq)|bii (uzun)
+buu (choʻziq)|buu (uzun)
+naa (choʻziq)|naa (uzun)
+nii (choʻziq)|nii (uzun)
+nuu (choʻziq)|nuu (uzun)
+bun (tanvin)|bun (tenvin)
+bin (tanvin)|bin (tenvin)
+ban (tanvin)|ban (tenvin)
+eshik (aniq: «al-»)|kapı (belirli: «el-»)
+oy (osmondagi)|ay (gökteki)
+quyosh (aniq: «al-»)|güneş (belirli: «el-»)
+nur|nur, ışık
+Soʻz oxiridagi ikki zamma (ـٌ) — tanvin, «-un» deb oʻqiladi.|Kelime sonundaki iki damme (ـٌ) tenvindir, «-un» okunur.
+Harakatli harfdan keyingi ا unlini choʻzadi: تَا — «taa».|Harekeli harften sonraki ا ünlüyü uzatır: تَا «taa».
+Uchala harf ham fatha bilan: ba-ḥa-s̱a.|Üç harf de fethalı: ba-ḥa-s̱a.
+Oʻrtadagi harf kasra bilan: sha-ri-ba.|Ortadaki harf kesralı: şa-ri-ba.
+Fathadan keyin ا — «a» choʻziladi: baa.|Fethadan sonra ا gelirse «a» uzar: baa.
+Kasradan keyin ي — «i» choʻziladi: bii.|Kesradan sonra ي gelirse «i» uzar: bii.
+Zammadan keyin و — «u» choʻziladi: buu.|Dammeden sonra و gelirse «u» uzar: buu.
+Ikki zamma — «-un».|İki damme: «-un».
+Ikki kasra — «-in».|İki kesra: «-in».
+Ikki fatha — «-an». Odatda ortidan ا yoziladi, lekin u oʻqilmaydi.|İki fetha: «-an». Genellikle ardından ا yazılır ama okunmaz.
+ال — «al-» aniqlik qoʻshimchasi. ب — oy harfi, ل oʻqiladi: al-baab.|ال «el-» belirlilik takısıdır. ب ay harfidir, ل okunur: el-bāb.
+ق — oy harfi: ل aniq eshitiladi.|ق ay harfidir: ل açıkça duyulur.
+ش — quyosh harfi: ل oʻqilmaydi, ش ikki marta aytiladi.|ش güneş harfidir: ل okunmaz, ش iki kere söylenir.
+ن — quyosh harfi: «an-nuur».|ن güneş harfidir: «en-nūr».
+Soʻz oxiridagi ة — ta marbuta. Toʻxtaganda «h» kabi, ulanganda «t» deb oʻqiladi.|Kelime sonundaki ة te marbutadır. Durunca «h» gibi, devam edince «t» okunur.
+Arabcha nol — kichik nuqta: ٠|Arapça sıfır küçük bir noktadır: ٠
+Raqamlar ham chapdan oʻngga oʻqiladi: ١٢ = 12.|Rakamlar soldan sağa okunur: ١٢ = 12.
+٢ (2) va ٣ (3) ni adashtirmang: ٣ da tepasida ikki tishcha bor.|٢ (2) ile ٣ (3) rakamını karıştırma: ٣ rakamının üstünde iki diş var.
+٤ (4) va ٦ (6) oʻxshash — ٤ ning tepasida ikki burilish bor.|٤ (4) ile ٦ (6) benzer: ٤ rakamının üstünde iki kıvrım var.
+٥ — beshi kichik doirachaga oʻxshaydi. Uni ٠ (nol) bilan adashtirmang.|٥ (beş) küçük bir daireye benzer. Onu ٠ (sıfır) ile karıştırma.
+٦ — ٧ ning teskarisi emas: tepasi chapga egilgan.|٦ rakamı ٧ rakamının tersi değildir: tepesi sola kıvrıktır.
+٧ — V harfiga oʻxshaydi.|٧ V harfine benzer.
+٨ — ٧ ning teskarisi (ochiq tomoni pastda).|٨ rakamı ٧ rakamının tersidir (açık tarafı aşağıda).
+Ikki xonali sonlar ham chapdan oʻngga: ١٠ = 10.|İki basamaklı sayılar da soldan sağa: ١٠ = 10.
+11–19: birlik + عَشَرَ (oʻn).|11–19: birler + عَشَرَ (on).
+مِائَة — yozilgan ا oʻqilmaydi: «miʼa».|مِائَة kelimesinde yazılan ا okunmaz: «miʼe».
+Oʻnliklar -uuna bilan tugaydi: ʼishruuna (20), s̱alaas̱uuna (30).|Onluklar -ūne ile biter: ʼişrūne (20), s̱elās̱ūne (30).
+Harf 4 xil koʻrinishda yoziladi|Harf 4 şekilde yazılır
+Arab harflari soʻzda qoʻshni harflarga ulanib yoziladi. Shuning uchun bitta harfning 4 ta shakli bor: alohida, soʻz boshida, oʻrtasida va oxirida. Pastdagi jadvalda har bir harfning shakllari bor.|Arap harfleri kelime içinde komşu harflere bitişerek yazılır. Bu yüzden bir harfin 4 şekli vardır: yalın, başta, ortada ve sonda. Aşağıdaki tabloda her harfin şekilleri var.
+Bā: alohida · boshida · oʻrtasida · oxirida|Bā: yalın · başta · ortada · sonda
+Boʻgʻin: harf + harakat|Hece: harf + hareke
+Harfga harakat qoʻyilsa, boʻgʻin hosil boʻladi. Fatha (ـَ) — «a», kasra (ـِ) — «i», zamma (ـُ) — «u». Avval boʻgʻinlarni, keyin ulardan soʻzlarni oʻqiymiz.|Harfe hareke konunca hece oluşur. Fetha (ـَ) «a», kesra (ـِ) «i», damme (ـُ) «u». Önce heceleri, sonra onlardan oluşan kelimeleri okuruz.
+ba-ḥa-s̱a — izladi|ba-ḥa-s̱a — aradı
+Choʻziq «aa» uchun ishlatiladi, hamza (ء) uchun tayanch boʻladi.|Uzun «aa» için kullanılır, hemzeye (ء) taşıyıcı olur.
+Oʻzbekcha «b».|Türkçe «b».
+Oʻzbekcha «t».|Türkçe «t».
+Inglizcha «think» dagi «th»: til uchi tishlar orasida.|İngilizce «think»teki «th»: dil ucu dişlerin arasında.
+Oʻzbekcha «j» (joʻja dagi kabi).|Türkçe «c».
+Boʻgʻizdan, nafasni siqib chiqariladigan kuchli «h». Oʻzbek tilida yoʻq.|Boğazdan, nefesi sıkarak çıkarılan güçlü «h». Türkçede yok.
+Oʻzbekcha «x».|Hırıltılı «h» (Almanca «Bach» gibi).
+Ulanmaydigan harfdan keyin|Bitişmeyen harften sonra
+د ذ ر ز dan keyingi harf yangi soʻz boshlanayotgandek, «boshida» shaklida yoziladi. Masalan, دَرَسَ da ر dan keyin س alohida turibdi.|د ذ ر ز harflerinden sonraki harf, yeni bir kelime başlıyormuş gibi «başta» şekliyle yazılır. Örneğin دَرَسَ kelimesinde ر harfinden sonra س ayrı durur.
+da-ra-sa — oʻqidi|da-ra-sa — okudu
+xa-ra-ja — chiqdi|ḫa-ra-ca — çıktı
+Oʻzbekcha «d».|Türkçe «d».
+Inglizcha «this» dagi «th»: til tishlar orasida, ovoz bilan.|İngilizce «this»teki «th»: dil dişlerin arasında, sesli.
+Oʻzbekcha «r».|Türkçe «r».
+Oʻzbekcha «z».|Türkçe «z».
+Oʻzbekcha «s».|Türkçe «s».
+Oʻzbekcha «sh».|Türkçe «ş».
+Qalin «s»: til orqasi koʻtariladi, ogʻiz «toʻla».|Kalın «s»: dilin arkası kalkar, ağız «dolu».
+Qalin harfdan keyingi unli|Kalın harften sonraki ünlü
+ص ض ط ظ ق dan keyin fatha «o» ga yaqinroq, qalin eshitiladi: طَ — «ṭa», lekin ogʻiz toʻla. ت va ط ni, س va ص ni juft qilib tinglab, farqini sezing.|ص ض ط ظ ق harflerinden sonra fetha kalın duyulur, diğerlerinden sonra ise «e»ye yaklaşır: طَ «ṭa», ama تَ «te»ye yakın. ت ile ط, س ile ص harflerini çift çift dinleyip farkı duy.
+ta (ingichka)|ta (ince)
+ṭa (qalin)|ṭa (kalın)
+sa (ingichka)|sa (ince)
+ṣa (qalin)|ṣa (kalın)
+Qalin «ẕ» (til tishlar orasida, qalin).|Kalın «ẕ» (dil dişlerin arasında, kalın).
+Boʻgʻizni siqib chiqariladigan tovush. Oʻzbek tilida yoʻq — koʻp tinglang.|Boğazı sıkarak çıkarılan ses. Türkçede yok, bol bol dinle.
+Oʻzbekcha «gʻ».|Boğazdan gelen güçlü «ğ».
+Oʻzbekcha «f».|Türkçe «f».
+Til orqasi bilan chuqur «q». «g» yoki «k» emas.|Dilin arkasıyla derin «k». «g» ya da ince «k» değil.
+Endi istalgan soʻzni oʻqiy olasiz|Artık istediğin kelimeyi okuyabilirsin
+28 ta harfning hammasini bildingiz! Harakatli soʻzni boʻgʻinlarga boʻlib oʻqing: كَتَبَ — ka-ta-ba.|28 harfin hepsini öğrendin! Harekeli kelimeyi hecelere bölerek oku: كَتَبَ ka-ta-ba.
+ka-ta-ba — yozdi|ka-ta-ba — yazdı
+ja-la-sa — oʻtirdi|ca-la-sa — oturdu
+Oʻzbekcha «k».|Türkçe ince «k» (kedi).
+Oʻzbekcha «l».|Türkçe ince «l».
+Oʻzbekcha «m».|Türkçe «m».
+Oʻzbekcha «n».|Türkçe «n».
+Yengil «h», nafas bilan (ح dan yumshoq).|Hafif «h», nefesle (ح harfinden yumuşak).
+Undosh «v» (w) yoki choʻziq «uu».|Ünsüz «v» (w) ya da uzun «uu».
+Undosh «y» yoki choʻziq «ii».|Ünsüz «y» ya da uzun «ii».
+Choʻziq unlilar: ا و ي|Uzun ünlüler: ا و ي
+Fathadan keyin ا, kasradan keyin ي, zammadan keyin و kelsa, unli ikki baravar choʻziladi: بَا — baa, بِي — bii, بُو — buu.|Fethadan sonra ا, kesradan sonra ي, dammeden sonra و gelirse ünlü iki kat uzar: بَا baa, بِي bii, بُو buu.
+baa|baa
+bii|bii
+buu|buu
+ال: quyosh va oy harflari|ال: güneş ve ay harfleri
+ال dan keyin oy harflari kelsa ل oʻqiladi (al-baab). Quyosh harflari (ت ث د ذ ر ز س ش ص ض ط ظ ل ن) kelsa, ل oʻqilmaydi va keyingi harf ikki marta aytiladi (ash-shams).|ال takısından sonra ay harfi gelirse ل okunur (el-bāb). Güneş harfi (ت ث د ذ ر ز س ش ص ض ط ظ ل ن) gelirse ل okunmaz ve sonraki harf iki kere söylenir (eş-şems).
+al-qamar — oy|el-kamer — ay
+ash-shams — quyosh|eş-şems — güneş
+ة — ta marbuta|ة te marbuta
+Soʻz oxiridagi ة (ikki nuqtali ه) koʻpincha ayol jinsini bildiradi. Toʻxtab oʻqilsa «h»/«a», davom etib oʻqilsa «t» eshitiladi: مَدْرَسَةٌ — madrasatun.|Kelime sonundaki ة (iki noktalı ه) çoğunlukla dişil olduğunu gösterir. Durulursa «h»/«e», devam edilirse «t» duyulur: مَدْرَسَةٌ medresetün.
+madrasatun — maktab|medresetün — okul
+Arabcha raqamlar va sonlar|Arapça rakamlar ve sayılar
+Raqamlar chapdan oʻngga|Rakamlar soldan sağa
+Arab yozuvi oʻngdan chapga yozilsa ham, raqamlar chapdan oʻngga yoziladi: ٢٠٢٦ = 2026. Arab davlatlarida bu raqamlar (٠١٢٣) ham, biz biladigan raqamlar (0123) ham ishlatiladi.|Arap yazısı sağdan sola yazılsa da rakamlar soldan sağa yazılır: ٢٠٢٦ = 2026. Arap ülkelerinde hem bu rakamlar (٠١٢٣) hem bildiğimiz rakamlar (0123) kullanılır.
+Adashtiriladigan raqamlar|Karıştırılan rakamlar
+٠ (nol) — nuqta, ٥ (besh) — doiracha. ٢ (2) da bitta, ٣ (3) da ikkita tishcha. ٧ (7) va ٨ (8) bir-birining teskarisi. ٤ (4) va ٦ (6) ga diqqat qiling.|٠ (sıfır) nokta, ٥ (beş) küçük dairedir. ٢ (2) bir, ٣ (3) iki dişlidir. ٧ (7) ve ٨ (8) birbirinin tersidir. ٤ (4) ve ٦ (6) rakamlarına dikkat et.
+11 dan 19 gacha|11'den 19'a kadar
+Birlik + عَشَرَ (oʻn): ثَلَاثَةَ عَشَرَ — oʻn uch. Faqat 11 (أَحَدَ عَشَرَ) va 12 (اثْنَا عَشَرَ) biroz boshqacha.|Birler + عَشَرَ (on): ثَلَاثَةَ عَشَرَ on üç. Yalnızca 11 (أَحَدَ عَشَرَ) ve 12 (اثْنَا عَشَرَ) biraz farklıdır.
+Oʻnliklar, yuz va ming|Onluklar, yüz ve bin
+Oʻnliklar -uuna bilan tugaydi: ثَلَاثُونَ (30), خَمْسُونَ (50). 20 — عِشْرُونَ. 100 — مِائَة, 1000 — أَلْف.|Onluklar -ūne ile biter: ثَلَاثُونَ (30), خَمْسُونَ (50). 20: عِشْرُونَ. 100: مِائَة, 1000: أَلْف.
+Harfning baʼzi qismlari chizilmadi. Kulrang shaklning hammasidan yuring.|Harfin bazı kısımları çizilmedi. Gri şeklin tamamının üstünden geç.
+ba (fatha — «a»)|ba (fetha: «a»)
+bi (kasra — «i»)|bi (kesra: «i»)
+bu (zamma — «u»)|bu (damme: «u»)
+eshik|kapı
+qalam|kalem
+quyosh|güneş
+gul|gül
+kitob|kitap
+ba|ba
+yigirma|yirmi
+oʻttiz|otuz
+qirq|kırk
+suhbat|diyalog
+Men Azizman.|Ben Aziz.
+Men talabaman.|Öğrenciyim.
+Men Toshkentdanman.|Taşkentliyim.
+Doʻstim Sardor Andijondan.|Arkadaşım Sardor Andicanlı.
+U ham talaba.|O da öğrenci.
+Bu mening sinfim.|Bu benim sınıfım.
+Sinfda doska, stol va stullar bor.|Sınıfta yazı tahtası, masa ve sandalyeler var.
+Bu ustozning stoli.|Bu, hocanın masası.
+Stol ustida kitob va qalam bor.|Masanın üstünde kitap ve kalem var.
+Bu bizning uyimiz.|Bu bizim evimiz.
+Uyimiz Andijonda.|Evimiz Andican'da.
+Uyda oshxona, hammom va uchta xona bor.|Evde mutfak, banyo ve üç oda var.
+Uy oldida chiroyli bogʻ bor.|Evin önünde güzel bir bahçe var.
+Oilam katta.|Ailem büyük.
+Otam muhandis, onam oʻqituvchi.|Babam mühendis, annem öğretmen.
+Bobom va buvim biz bilan yashaydi.|Dedem ve ninem bizimle yaşıyor.
+Biz bir-birimizni juda yaxshi koʻramiz.|Birbirimizi çok seviyoruz.
+Mahallamizda qoʻshnilar koʻp.|Mahallemizde çok komşu var.
+Bu kishi novvoy, novvoyxonada ishlaydi.|Bu adam fırıncı, fırında çalışıyor.
+Anavi kishi duradgor.|Şu adam marangoz.
+Bu ayol shifokor, kasalxonada ishlaydi.|Bu kadın doktor, hastanede çalışıyor.
+Har bir ish muhim.|Her iş önemlidir.
+Uyimizda qurilmalar koʻp.|Evimizde çok cihaz var.
+Mehmonxonada katta televizor bor.|Oturma odasında büyük bir televizyon var.
+Oshxonada muzlatkich va kir yuvish mashinasi bor.|Mutfakta buzdolabı ve çamaşır makinesi var.
+Har birimizning telefonimiz bor.|Her birimizin telefonu var.
+Bugun togʻamning toʻyi.|Bugün dayımın düğünü var.
+Akam oq koʻylak va koʻk shim kiydi.|Ağabeyim beyaz gömlek ve mavi pantolon giydi.
+Opam yashil koʻylak kiydi.|Ablam yeşil elbise giydi.
+Men esa kulrang palto kiydim, chunki havo sovuq.|Ben gri palto giydim, çünkü hava soğuk.
+Maktabimizda yigirmata sinf bor.|Okulumuzda yirmi sınıf var.
+Har bir sinfda oʻttiz oʻquvchi bor.|Her sınıfta otuz öğrenci var.
+Maktabda qirqta oʻqituvchi bor.|Okulda kırk öğretmen var.
+Darslar soat sakkizda boshlanadi.|Dersler saat sekizde başlıyor.
+Yakshanba kuni otam bilan bozorga boraman.|Pazar günü babamla çarşıya gidiyorum.
+Sabzavot va meva olamiz.|Sebze ve meyve alıyoruz.
+Bozor katta va gavjum.|Çarşı büyük ve kalabalık.
+Sotuvchilar baland ovozda chaqirishadi.|Satıcılar yüksek sesle bağırıyor.
+Haftada yetti kun bor: shanba, yakshanba, dushanba, seshanba, chorshanba, payshanba, juma.|Haftanın yedi günü var: cumartesi, pazar, pazartesi, salı, çarşamba, perşembe, cuma.
+Besh kun oʻqiyman, ikki kun dam olaman.|Beş gün ders çalışıyorum, iki gün dinleniyorum.
+Erta uygʻonaman.|Erken uyanıyorum.
+Oilam bilan nonushta qilaman, keyin universitetga boraman.|Ailemle kahvaltı yapıyorum, sonra üniversiteye gidiyorum.
+Kechqurun kitob oʻqiyman va soat oʻn birda uxlayman.|Akşam kitap okuyorum ve saat on birde uyuyorum.
+Uyim universitetga yaqin.|Evim üniversiteye yakın.
+Uydan chiqib toʻgʻriga yuraman.|Evden çıkıp dümdüz yürüyorum.
+Novvoyxona oldida chapga buraman.|Fırının yanında sola dönüyorum.
+Universitet katta bogʻ roʻparasida.|Üniversite büyük parkın karşısında.
+Andijon Oʻzbekistonning sharqidagi shahar.|Andican, Özbekistan'ın doğusunda bir şehirdir.
+Unda katta bozorlar, maktablar va universitetlar bor.|Orada büyük çarşılar, okullar ve üniversiteler var.
+Odamlari saxiy, taomlari mazali.|İnsanları cömert, yemekleri lezzetli.
+Yozda uzoq taʼtilimiz boʻladi.|Yazın uzun bir tatilimiz oluyor.
+Togʻlarga sayohat qilamiz.|Dağlara gidiyoruz.
+U yerda havo toza, suv sovuq.|Orada hava temiz, su soğuk.
+Oʻynaymiz, sayr qilamiz va dam olamiz.|Oynuyoruz, yürüyoruz ve dinleniyoruz.
+Mehmondoʻstlik Oʻzbekistonda goʻzal odat.|Misafirperverlik Özbekistan'da güzel bir gelenektir.
+Mehmon kelganda unga choy, non va meva tortamiz.|Misafir gelince ona çay, ekmek ve meyve ikram ederiz.
+Keyin palov tortamiz.|Sonra pilav ikram ederiz.
+Bizda mehmon aziz.|Bizde misafir değerlidir.
+Dam olish kunida yangi restoranga bordik.|Hafta sonu yeni bir lokantaya gittik.
+Otam kabob, onam salat, men esa palov buyurtma qildim.|Babam ızgara et, annem salata, ben de pilav sipariş ettim.
+Taom mazali, xizmat tez edi.|Yemek lezzetli, hizmet hızlıydı.
+Ovqatdan keyin choy ichdik va ofitsiantga rahmat aytdik.|Yemekten sonra çay içtik ve garsona teşekkür ettik.
+Sinfimizda shakllar koʻp.|Sınıfımızda çok şekil var.
+Doska toʻgʻri toʻrtburchak, soat dumaloq, deraza kvadrat.|Tahta dikdörtgen, saat yuvarlak, pencere kare.
+Ustoz soʻradi: uchta tomoni bor shakl qaysi?|Öğretmen sordu: Üç kenarı olan şekil hangisi?
+Biz: uchburchak!|Biz: Üçgen!
+dedik.|dedik.
+Oilam toʻrtinchi qavatdagi kvartirada yashaydi.|Ailem dördüncü kattaki bir dairede yaşıyor.
+Binoda lift bor, lekin men doim zinadan chiqaman.|Binada asansör var ama ben hep merdivenden çıkıyorum.
+Qoʻshnilarimiz yaxshi odamlar.|Komşularımız iyi insanlar.
+Bino oldida bolalar uchun kichik maydoncha bor.|Binanın önünde çocuklar için küçük bir oyun alanı var.
+Yakshanba dam olish kuni.|Pazar dinlenme günüdür.
+Ertalab birga nonushta qilamiz.|Sabah birlikte kahvaltı yaparız.
+Keyin otam mashinani tuzatadi, onam uyni yigʻishtiradi.|Sonra babam arabayı tamir eder, annem evi toplar.
+Kechqurun bogʻga chiqib, biroz sayr qilamiz.|Akşam parka çıkıp biraz yürürüz.
+Sport tana uchun foydali.|Spor vücut için faydalıdır.
+Akam basketbol oʻynaydi, opam basseynda suzadi.|Ağabeyim basketbol oynuyor, ablam havuzda yüzüyor.
+Men esa har tong bogʻda yuguraman.|Ben ise her sabah parkta koşuyorum.
+Sport bizni kuchli va gʻayratli qiladi.|Spor bizi güçlü ve dinç yapar.
+Har bir insonning sevimli mashgʻuloti bor.|Her insanın bir hobisi vardır.
+Doʻstim marka yigʻishni yaxshi koʻradi, unda mingdan ortiq marka bor.|Arkadaşım pul toplamayı sever, binden fazla pulu var.
+Men esa togʻlarda sayr qilishni yoqtiraman.|Ben ise dağlarda yürümeyi severim.
+Sevimli mashgʻulot ishdan keyin koʻngilni dam oldiradi.|Hobi, işten sonra ruhu dinlendirir.
+Oʻqish boshlanishidan oldin onam bilan bozorga bordim.|Okul başlamadan önce annemle çarşıya gittim.
+Qora poyabzal va yangi sumka oldim.|Siyah ayakkabı ve yeni bir çanta aldım.
+Poyabzal qimmat edi, shuning uchun undan arzonrogʻini tanladim.|Ayakkabı pahalıydı, bu yüzden daha ucuz bir ayakkabı seçtim.
+Uyga xursand qaytdik.|Eve sevinçle döndük.
+Tuya sabrli hayvon.|Deve sabırlı bir hayvandır.
+Choʻlda yashaydi va suvsiz bir necha kun yura oladi.|Çölde yaşar ve günlerce susuz yürüyebilir.
+Odamlar uni choʻl kemasi deb atashadi, u odamlarni va ogʻir yuklarni koʻtaradi.|İnsanlar ona çöl gemisi der; insanları ve ağır yükleri taşır.
+Yilda toʻrt fasl bor.|Yılın dört mevsimi var.
+Bahorda gullar ochiladi, yozda havo issiq boʻladi.|İlkbaharda çiçekler açar, yazın hava sıcak olur.
+Kuzda daraxt barglari toʻkiladi, qishda qor yogʻadi.|Sonbaharda ağaçların yaprakları dökülür, kışın kar yağar.
+Har faslning oʻz goʻzalligi bor.|Her mevsimin kendi güzelliği vardır.
+Nil dunyodagi eng uzun daryolardan biri.|Nil dünyanın en uzun nehirlerinden biridir.
+Everest dunyodagi eng baland togʻ.|Everest dünyanın en yüksek dağıdır.
+Tinch okeani eng katta okean.|Büyük Okyanus okyanusların en büyüğüdür.
+Sahroi Kabir esa eng katta issiq choʻl.|Büyük Sahra ise en büyük sıcak çöldür.
+Yozda Chorvoq koʻliga bordik.|Yazın Çarvak Gölü'ne gittik.
+Suv tiniq moviy, atrofidagi togʻlar baland edi.|Su masmavi ve berraktı, çevresindeki dağlar yüksekti.
+Otamga: «Bu joy naqadar goʻzal!» dedim.|Babama: «Burası ne kadar güzel!» dedim.
+U: «Yurtimiz goʻzal, uni asrashimiz kerak», dedi.|O da: «Ülkemiz güzel, onu korumalıyız» dedi.
+Bemorni yoʻqlash yaxshi odat.|Hasta ziyareti güzel bir gelenektir.
+Bemorni yoʻqlaganimizda uning koʻngliga xursandchilik olib kiramiz.|Hastayı ziyaret edince onun kalbine sevinç katarız.
+Uning oldida uzoq oʻtirmaymiz va unga shifo tilaymiz.|Yanında uzun oturmayız ve ona şifa dileriz.
+Kutubxona — ilm uyi.|Kütüphane ilim evidir.
+Unda har sohada minglab kitoblar bor.|Orada her alanda binlerce kitap var.
+Haftada bir marta boraman.|Haftada bir kere giderim.
+U yerda jimgina oʻqiyman, keyin uyga kitob olaman.|Orada sessizce okurum, sonra eve bir kitap ödünç alırım.
+Oʻzbekiston Markaziy Osiyoda joylashgan.|Özbekistan Orta Asya'da yer alır.
+Unda ikkita katta daryo bor: Amudaryo va Sirdaryo.|İki büyük nehri var: Amuderya ve Sirderya.
+Mamlakat paxtasi va tarvuz, uzum, anor kabi mazali mevalari bilan mashhur.|Ülke, pamuğuyla ve karpuz, üzüm, nar gibi lezzetli meyveleriyle ünlüdür.
+Xalqi saxiyligi bilan tanilgan.|Halkı cömertliğiyle tanınır.
+Sogʻliq — sogʻlomlar boshidagi toj.|Sağlık, sağlıklı insanların başındaki taçtır.
+Sogʻlom qolish uchun foydali ovqat yeyishimiz, suv ichishimiz, erta uxlashimiz va har kuni piyoda yurishimiz kerak.|Sağlıklı kalmak için faydalı yemekler yemeli, su içmeli, erken uyumalı ve her gün yürümeliyiz.
+Kasal boʻlsak, shifokorga boramiz.|Hastalanırsak doktora gideriz.
+Arab tili dunyodagi eng qadimiy tirik tillardan biri.|Arapça, dünyanın yaşayan en eski dillerinden biridir.
+U yigirmadan ortiq davlatda rasmiy til va BMTning olti rasmiy tilidan biri.|Yirmiden fazla devlette resmî dildir ve Birleşmiş Milletler'in altı resmî dilinden biridir.
+Oʻngdan chapga yoziladi va unda 28 ta harf bor.|Sağdan sola yazılır ve 28 harfi vardır.
+Oʻzbek tiliga koʻplab arabcha soʻzlar kirgan, masalan: kitob, maktab, vaqt.|Özbekçeye birçok Arapça kelime girmiştir, örneğin: kitap, mektep, vakit.
+Tirbandlik katta shaharlarda katta muammoga aylandi.|Trafik sıkışıklığı büyük şehirlerde büyük bir sorun oldu.
+Odamlar yoʻlda uzoq soatlar oʻtkazadi, ishlaridan kechikadi va charchaydi.|İnsanlar yolda uzun saatler geçiriyor, işlerine gecikiyor ve yoruluyor.
+Foydali yechimlar: jamoat transportidan foydalanish, qisqa masofalarga piyoda yurish yoki velosiped minish va uydan erta chiqish.|Faydalı çözümler: toplu taşımayı kullanmak, kısa mesafelerde yürümek veya bisiklete binmek ve evden erken çıkmak.
+Toshkentdagi temir yoʻl vokzali katta va zamonaviy.|Taşkent'teki tren garı büyük ve moderndir.
+Unda chipta kassalari, kutish zali va kichik qahvaxona bor.|Orada bilet gişeleri, bekleme salonu ve küçük bir kafe var.
+U yerdan koʻplab shaharlarga poyezdlar joʻnaydi.|Oradan birçok şehre tren kalkıyor.
+Yoʻlovchi chiptani safardan oldin internetdan ham sotib olishi mumkin.|Yolcu, biletini yolculuktan önce internetten de alabilir.
+Oʻtgan oy Toshkentdan Buxoroga tezyurar poyezdda bordim.|Geçen ay Taşkent'ten Buhara'ya hızlı trenle gittim.
+Oʻrindiqlar qulay, vagonlar toza edi.|Koltuklar rahat, vagonlar temizdi.
+Yoʻlda choy ichdim, kitob oʻqidim va bir keksa kishi bilan shahar tarixi haqida suhbatlashdim.|Yolda çay içtim, kitap okudum ve yaşlı bir adamla şehrin tarihi hakkında konuştum.
+Aynan oʻz vaqtida yetib keldik.|Tam zamanında vardık.
+Samolyotda safar qilishdan oldin aeroportga parvozdan kamida ikki soat oldin yetib borishimiz kerak.|Uçakla yolculuktan önce havaalanına kalkıştan en az iki saat önce varmalıyız.
+Pasportni koʻrsatamiz, katta sumkalarni topshiramiz, keyin tekshiruvdan oʻtamiz.|Pasaportu gösteririz, büyük çantaları bagaja veririz, sonra kontrolden geçeriz.
+Samolyotda styuardlarning koʻrsatmalarini tinglaymiz va xavfsizlik kamarini taqamiz.|Uçakta kabin görevlilerinin talimatlarını dinleriz ve emniyet kemerini bağlarız.
+Samarqand markazidagi kichik mehmonxonaga joylashdik.|Semerkant'ın merkezinde küçük bir otelde kaldık.
+Xodimlar xushmuomala, xona toza va tinch edi.|Görevliler nazik, oda temiz ve sessizdi.
+Derazamizdan Registonning moviy gumbazlarini koʻrardik.|Penceremizden Registan'ın mavi kubbelerini görüyorduk.
+Ertalab bizga issiq non, asal va mevalardan iborat mazali nonushta berishdi.|Sabah bize sıcak ekmek, bal ve meyveden oluşan lezzetli bir kahvaltı sundular.
+Bugun banklar telefon orqali koʻp xizmat koʻrsatadi.|Bugün bankalar telefon üzerinden birçok hizmet sunuyor.
+Inson bankka bormasdan pul joʻnata oladi, elektr va suv toʻlovlarini qila oladi.|İnsan bankaya gitmeden para gönderebiliyor, elektrik ve su faturalarını ödeyebiliyor.
+Lekin parolni sir saqlashimiz va uni hech kimga bermasligimiz kerak.|Ama şifreyi gizli tutmalı ve onu hiç kimseye vermemeliyiz.
+Ish suhbatidan oldin yaxshi tayyorlanishingiz kerak.|İş görüşmesinden önce iyi hazırlanmalısın.
+Kompaniya haqida oʻqing, rezyumeingizni tayyorlang va ozoda kiyining.|Şirket hakkında oku, özgeçmişini hazırla ve düzgün giyin.
+Suhbatda aniq va ishonch bilan gapiring, belgilangan vaqtdan kechikmang.|Görüşmede açık ve güvenle konuş, belirlenen saate geç kalma.
+Oxirida suhbatdoshingizga rahmat ayting.|Sonunda da seninle görüşen kişiye teşekkür et.
+Soʻnggi yillarda Oʻzbekistonda sanoat ancha rivojlandi.|Son yıllarda Özbekistan'da sanayi çok gelişti.
+Avtomobil, toʻqimachilik va oziq-ovqat uchun yangi zavodlar ochildi.|Otomobil, tekstil ve gıda için yeni fabrikalar açıldı.
+Bu zavodlar yoshlarga ish oʻrinlari yaratadi va mahsulotlarini chet elga eksport qiladi.|Bu fabrikalar gençlere iş imkânı sağlıyor ve ürünlerini yurt dışına ihraç ediyor.
+Shu tariqa mamlakat iqtisodi oʻsadi.|Böylece ülkenin ekonomisi büyüyor.
+Internet orqali xarid kundalik hayotimizning bir qismiga aylandi.|İnternetten alışveriş günlük hayatımızın bir parçası oldu.
+U vaqtni tejaydi va narxlarni osongina solishtirish imkonini beradi.|Zaman kazandırıyor ve fiyatları kolayca karşılaştırmamızı sağlıyor.
+Lekin taniqli saytlardan xarid qilishimiz va toʻlovdan oldin qaytarish shartlarini oʻqishimiz kerak.|Ama tanınmış sitelerden alışveriş yapmalı ve ödemeden önce iade şartlarını okumalıyız.
+Shikoyat qilganimizda xotirjam va odob bilan gapirishimiz kerak.|Şikâyet ederken sakin ve nazik konuşmalıyız.
+Muammoni aniq tushuntiramiz, chek va hujjatlarni saqlaymiz.|Sorunu açıkça anlatırız, faturayı ve belgeleri saklarız.
+Baqirish muammoni hal qilmaydi, xotirjam gap esa tez yechim topishga yordam beradi.|Bağırmak sorunu çözmez, sakin söz ise hızlı bir çözüme ulaşmaya yardım eder.
+Vaqtni hurmat qilish yaxshi axloqdandir.|Randevulara saygı güzel ahlaktandır.
+Oʻz vaqtida kelgan inson boshqalarga hurmatini koʻrsatadi.|Zamanında gelen insan başkalarına saygısını gösterir.
+Agar kela olmasak, uchrashuvdan keyin emas, oldin qoʻngʻiroq qilib uzr soʻrashimiz kerak.|Gelemeyeceksek, randevudan sonra değil, önce arayıp özür dilemeliyiz.
+Soʻzning ajib kuchi bor.|Sözün şaşırtıcı bir gücü vardır.
+Bitta soʻz insonni kun boʻyi xursand qilishi, boshqasi esa uni xafa qilishi mumkin.|Tek bir söz insanı bütün gün mutlu edebilir, başka bir söz ise üzebilir.
+Shuning uchun aqlli odam soʻzlarini ehtiyotkorlik bilan tanlaydi va odamlar bilan, hatto kelishmasa ham, hurmat bilan gaplashadi.|Bu yüzden akıllı insan kelimelerini özenle seçer ve insanlarla, onlarla aynı fikirde olmasa bile, saygıyla konuşur.
+Oʻzbekistonda toʻy katta tadbir.|Özbekistan'da düğün büyük bir olaydır.
+Unga tayyorgarlik oylar oldin boshlanadi.|Hazırlığı aylar önce başlar.
+Qarindoshlar va qoʻshnilar yigʻilib, bir-biriga yordam beradi.|Akrabalar ve komşular toplanıp birbirine yardım eder.
+Ertalab katta qozonlarda toʻy oshi damlanadi, kechqurun esa keng zalda bazm boʻladi.|Sabah büyük kazanlarda düğün pilavı pişirilir, akşam ise geniş bir salonda kutlama yapılır.
+Har bir insonning orzulari bor, lekin faqat orzu yetarli emas.|Her insanın hayalleri vardır ama hayal tek başına yetmez.
+Aniq reja tuzishimiz va katta maqsadni kichik qadamlarga boʻlishimiz kerak.|Açık bir plan yapmalı ve büyük hedefi küçük adımlara bölmeliyiz.
+Men har kuni oʻnta arabcha soʻz oʻrganaman va bir yildan keyin uch mingdan ortiq soʻzni bilaman.|Ben her gün on Arapça kelime öğreneceğim, bir yıl sonra üç binden fazla kelime bileceğim.
+Soʻnggi yillarda masofaviy taʼlim keng tarqaldi.|Uzaktan eğitim son yıllarda çok yaygınlaştı.
+Tarafdorlari u bilim eshiklarini hammaga, ayniqsa uzoq qishloqlar aholisiga ochadi deb hisoblaydi.|Destekleyenler, bilginin kapılarını herkese, özellikle uzak köylerde yaşayanlara açtığını düşünüyor.
+Muxoliflari esa ekran haqiqiy sinf oʻrnini bosa olmaydi deb biladi.|Karşı çıkanlar ise ekranın gerçek sınıfın yerini tutmadığını söylüyor.
+Haqiqat shuki, uning muvaffaqiyati avvalo talabaning oʻziga bogʻliq.|Gerçek şu ki başarısı her şeyden önce öğrencinin kendisine bağlıdır.
+Yoshlar — jamiyatning tayanchi va kelajak umidi.|Gençler toplumun direği ve geleceğin umududur.
+Oʻzbekistonda aholining qariyb yarmi oʻttiz yoshdan kichik, bu toʻgʻri yoʻnaltirilsa, katta kuch.|Özbekistan'da nüfusun yaklaşık yarısı otuz yaşın altındadır; doğru yönlendirilirse bu büyük bir güçtür.
+Yaxshi taʼlim, ish oʻrinlari va yaxshi ibrat kuchli va ijodkor avlodni yaratadi.|İyi eğitim, iş fırsatları ve iyi örnekler güçlü ve yaratıcı bir nesil yetiştirir.
+2007-yilda odamlar jahon ovoz berishida dunyoning yangi yetti moʻjizasini tanladi, jumladan: Buyuk Xitoy devori, Petra shahri, Rimdagi Kolizey va Hindistondagi Toj Mahal.|2007 yılında insanlar dünya çapında bir oylamayla dünyanın yeni yedi harikasını seçti; bunlardan bazıları: Çin Seddi, Petra şehri, Roma'daki Kolezyum ve Hindistan'daki Tac Mahal.
+Bu inshootlar asrlar davomida insonning dahosi va sabriga guvohlik beradi.|Bu yapılar, insanın dehasına ve sabrına çağlar boyunca tanıklık ediyor.
+Shifokorlarning aytishicha, koʻplab zamonaviy kasalliklar turmush tarziga bogʻliq.|Doktorlar, birçok modern hastalığın yaşam tarzıyla bağlantılı olduğunu söylüyor.
+Uzoq oʻtirish, uyqu yetishmasligi va fastfud vaqt oʻtib tanani zaiflashtiradi.|Uzun süre oturmak, az uyumak ve hazır yemek zamanla vücudu zayıflatıyor.
+Aksincha, piyoda yurish, suv ichish va muntazam uyqu kabi oddiy odatlar katta farq yaratadi.|Buna karşılık yürümek, su içmek ve düzenli uyumak gibi basit alışkanlıklar büyük fark yaratıyor.
+Global isish — Yer oʻrtacha haroratining koʻtarilishi.|Küresel ısınma, Dünya'nın ortalama sıcaklığının yükselmesidir.
+Uning oqibatlaridan: muzlarning erishi, dengizlar sathining koʻtarilishi va baʼzi hududlarda suv tanqisligi.|Sonuçlarından bazıları: buzların erimesi, deniz seviyesinin yükselmesi ve bazı bölgelerde su kıtlığı.
+Shuning uchun dunyo davlatlari zararli gazlarni kamaytirish va quyosh, shamol kabi toza energiyaga tayanish uchun hamkorlik qilmoqda.|Bu yüzden dünya devletleri zararlı gazları azaltmak ve güneş, rüzgâr gibi temiz enerjilere dayanmak için iş birliği yapıyor.
+Zilzila, suv toshqini va vulqon kabi tabiiy ofatlarning oldini olib boʻlmaydi, lekin ularning zararini kamaytirish mumkin.|Deprem, sel ve yanardağ gibi doğal afetler önlenemez ama zararları azaltılabilir.
+Mustahkam binolar, erta ogohlantirish tizimlari va odamlarni toʻgʻri harakat qilishga oʻrgatish minglab hayotni saqlab qoladi.|Sağlam binalar, erken uyarı sistemleri ve insanlara doğru davranmayı öğretmek binlerce hayat kurtarır.
+Toshkent 1966-yilda kuchli zilzilani boshdan kechirgan, keyin qayta qurilgan.|Taşkent 1966 yılında büyük bir deprem yaşadı, sonra yeniden inşa edildi.
+Shubhasiz, smartfon hayotimizni ancha osonlashtirdi.|Akıllı telefonun hayatımızı çok kolaylaştırdığından şüphe yok.
+Lekin undan haddan ortiq foydalanishning zararlari bor: u koʻzni charchatadi, boʻyinga zarar beradi, uyqu soatlarini oʻgʻirlaydi va oila aʼzolari orasidagi munosabatlarni susaytiradi.|Ama aşırı kullanımının zararları var: gözleri yoruyor, boyna zarar veriyor, uyku saatlerini çalıyor ve aile bireyleri arasındaki ilişkileri zayıflatıyor.
+Telefon yaxshi xizmatkor, lekin yomon xoʻjayin.|Telefon iyi bir hizmetkâr ama kötü bir efendidir.
+Ijtimoiy tarmoqlar — dunyoga ochilgan deraza, ularning ham majlislar kabi odobi bor.|Sosyal medya dünyaya açılan bir penceredir ve meclislerin adabı gibi onun da adabı vardır.
+Ulardan: xabarlarni tarqatishdan oldin tekshirish, boshqalarning shaxsiy hayotini hurmat qilish, bahsda odobli soʻzlarni tanlash va foydasiz narsalarga vaqt sarflamaslik.|Bunlardan bazıları: haberleri paylaşmadan önce doğrulamak, başkalarının mahremiyetine saygı göstermek, tartışmada kibar kelimeler seçmek ve faydasız şeylerle vakit kaybetmemek.
+Sunʼiy intellekt — kompyuterning odatda inson aqlini talab qiladigan vazifalarni, masalan tarjima va nutqni tushunishni bajarish qobiliyati.|Yapay zekâ, bilgisayarın normalde insan zekâsı gerektiren görevleri, örneğin çeviriyi ve konuşmayı anlamayı yerine getirme yeteneğidir.
+U tibbiyot, taʼlim va sanoatga kirib keldi.|Tıbba, eğitime ve sanayiye girdi.
+Katta foydalari bilan birga u shaxsiy hayot, mehnat va masʼuliyat haqida muhim savollarni oʻrtaga qoʻyadi, jamiyat ularga donolik bilan javob berishi kerak.|Büyük yararlarının yanında mahremiyet, iş ve sorumluluk hakkında toplumun bilgelikle cevaplaması gereken önemli sorular ortaya koyuyor.
+Har yili millionlab odamlar ish va taʼlim izlab qishloqlardan shaharlarga koʻchadi.|Her yıl milyonlarca insan iş ve eğitim arayışıyla köylerden şehirlere taşınıyor.
+Bu bir tomondan shaharlarning gavjumligiga, ikkinchi tomondan qishloqlarning yoshlardan boʻshab qolishiga sabab boʻladi.|Bu, bir yandan şehirlerin kalabalıklaşmasına, diğer yandan köylerin gençlerden boşalmasına yol açıyor.
+Mutaxassislar qishloqlarni rivojlantirish va u yerda xizmatlarni yaratishni eng maqbul yechim deb biladi.|Uzmanlar en ideal çözümün köyleri geliştirmek ve oralarda hizmet sağlamak olduğunu düşünüyor.
+Oʻqish — aql ozuqasi.|Okumak aklın gıdasıdır.
+U bilimni kengaytiradi, tilni boyitadi va boshqalarni tushunishga oʻrgatadi.|Bilgiyi genişletir, dili zenginleştirir ve bize başkalarını anlamayı öğretir.
+Oʻqigan odam bir hayotda koʻp hayotlarni yashaydi.|Okuyan kişi bir hayatta birçok hayat yaşar.
+Qadimda aytilgan: zamonaning eng yaxshi hamsuhbati — kitob.|Eskiden denmiştir ki: Zamanın en iyi arkadaşı kitaptır.
+Koʻp odamlar baxt faqat pulda deb oʻylab, toʻxtovsiz ish tuzogʻiga tushadi.|Birçok insan mutluluğun yalnızca parada olduğunu sanarak kesintisiz çalışma tuzağına düşüyor.
+Lekin tadqiqotlar mustahkam oilaviy munosabatlar baxtning eng muhim sabablaridan biri ekanini koʻrsatadi.|Oysa araştırmalar, güçlü aile ilişkilerinin mutluluğun en önemli sebeplerinden olduğunu gösteriyor.
+Muvozanat hashamat emas, balki sogʻliq va muvaffaqiyat uchun zarurat.|Denge bir lüks değil, hem sağlık hem başarı için bir zorunluluktur.
+Oʻzbekiston asrlar davomida Xitoyni Yevropa bilan bogʻlagan Buyuk Ipak yoʻlining markazida boʻlgan, shuning uchun uning shaharlari tarixiy obidalarga toʻla.|Özbekistan, uzun yüzyıllar boyunca Çin'i Avrupa'ya bağlayan büyük İpek Yolu'nun kalbindeydi; bu yüzden şehirleri tarihî eserlerle doludur.
+Bugun turizm muhim daromad manbai, lekin u masʼuliyat ham: merosimizni kelajak avlodlar uchun asrashimiz kerak.|Bugün turizm önemli bir gelir kaynağıdır, ama aynı zamanda bir sorumluluktur: mirasımızı gelecek nesiller için korumalıyız.
+Vaqt — bizdagi eng qimmatli narsa: pul yoʻqolsa qaytishi mumkin, vaqt esa hech qachon qaytmaydi.|Zaman sahip olduğumuz en değerli şeydir: para kaybolursa geri gelebilir, zaman ise asla geri gelmez.
+Muvaffaqiyatli odamlarning soatlari boshqalarnikidan koʻp emas, lekin ular ulardan qanday foydalanishni biladi: maqsadlarini belgilaydi, ustuvorliklarini tartiblaydi va vaqtini behuda ketkazadigan narsalarga «yoʻq» deydi.|Başarılı insanların saati başkalarından fazla değildir, ama onu nasıl kullanacaklarını bilirler: hedeflerini belirler, önceliklerini sıralar ve zamanlarını boşa harcatan şeylere «hayır» derler.
+Aziz oʻquvchi, baxtingizni ertaga qoldirmang.|Sevgili okur, mutluluğunu yarına erteleme.
+Borligingizga shukr qiling, sogʻligʻingizni asrang va yaxshi koʻrganlaringiz bilan vaqt oʻtkazing.|Sahip oldukların için şükret, sağlığına özen göster ve sevdiklerinle vakit geçir.
+Har kuni yangi narsa oʻrganing va xatolardan qoʻrqmang, ular — saboqlar.|Her gün yeni bir şey öğren ve hatalardan korkma, onlar birer derstir.
+Shu yergacha yetib kelganingizni va hozir arabcha oʻqiyotganingizni eslang.|Buraya kadar geldiğini ve şu an Arapça okuduğunu hatırla.
+Bu goʻzal yutuq emasmi?|Bu güzel bir başarı değil mi?

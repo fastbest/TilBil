@@ -136,8 +136,14 @@
   function tart(n, s) { if (S.til === "tr") return n + ". " + TART.tr[s]; if (S.til === "en" || S.til === "ru") return TART[S.til][s] + " " + n; return n + "-" + t(s); }
   function oqT(s) {
     if (S.til === "ru") return rusOq(s || "");
-    if (S.til === "en" || S.til === "tr") return s || "";
+    if (S.til === "tr") return turkOq(s || "");
+    if (S.til === "en") return s || "";
     return t(s || "");
+  }
+  // oʻqilishi turkcha harflar bilan: sh→ş, j→c, gʻ→ğ, x→ḫ, q→ḳ
+  function turkOq(s) {
+    return String(s).replace(/sh/g, "ş").replace(/Sh/g, "Ş").replace(/gʻ/g, "ğ").replace(/Gʻ/g, "Ğ").replace(/j/g, "c").replace(/J/g, "C")
+      .replace(/x/g, "ḫ").replace(/X/g, "Ḫ").replace(/q/g, "ḳ").replace(/Q/g, "Ḳ");
   }
   function rusOq(s) {
     s = String(s).replace(/(^|[\s-])al-/g, "$1аль-").replace(/gʻ/g, "г").replace(/sh/g, "ш").replace(/ya/g, "я").replace(/yu/g, "ю").replace(/yaa/g, "яа");
@@ -752,6 +758,7 @@
     ["ar", "uz", "UZ", "Ona tilim", "Oʻzbekcha", "Oʻrganaman", "Arab tili", '<span class="ar">ع</span>', "Lotin yoki kirill alifbosi keyingi qadamda tanlanadi"],
     ["ar", "en", "EN", "I speak", "English", "I'm learning", "Arabic", '<span class="ar">ع</span>', ""],
     ["ar", "ru", "RU", "Мой язык", "Русский", "Изучаю", "Арабский", '<span class="ar">ع</span>', ""],
+    ["ar", "tr", "TR", "Ana dilim", "Türkçe", "Öğreniyorum", "Arapça", '<span class="ar">ع</span>', ""],
     ["en", "uz", "UZ", "Ona tilim", "Oʻzbekcha", "Oʻrganaman", "Ingliz tili", '<span class="kurs-en-b">Aa</span>', ""],
     ["en", "ru", "RU", "Мой язык", "Русский", "Изучаю", "Английский", '<span class="kurs-en-b">Aa</span>', ""],
     ["en", "tr", "TR", "Ana dilim", "Türkçe", "Öğreniyorum", "İngilizce", '<span class="kurs-en-b">Aa</span>', ""]].filter(function (x) { return window.TILBIL_OCHIQ.indexOf(x[0]) >= 0; });
@@ -2107,7 +2114,7 @@
         qator(t("Dam olish rejimi"), havola("tatil-s", tatilFaol() ? t("Yoqiq") : t("Oʻchiq")))) +
       guruh(t("Til"),
         qator(t("Kurs"), havola("kurs-s", (EN ? t("Ingliz tili") : t("Arab tili")))) +
-        qator(t("Ilova tili"), '<div class="almash til-almash">' + (EN ? [["uz", "UZ"], ["ru", "RU"], ["tr", "TR"]] : [["uz", "UZ"], ["en", "EN"], ["ru", "RU"]]).map(function (x) {
+        qator(t("Ilova tili"), '<div class="almash til-almash">' + (EN ? [["uz", "UZ"], ["ru", "RU"], ["tr", "TR"]] : [["uz", "UZ"], ["en", "EN"], ["ru", "RU"], ["tr", "TR"]]).map(function (x) {
           return '<button data-til="' + x[0] + '" class="' + ((S.til || "uz") === x[0] ? "on" : "") + '">' + x[1] + '</button>'; }).join("") + '</div>') +
         (S.til && S.til !== "uz" ? "" : qator(t("Alifbo"), '<div class="almash"><button data-a="lotin" class="' + (S.alifbo === "lotin" ? "on" : "") +
           '">Lotin</button><button data-a="kirill" class="' + (S.alifbo === "kirill" ? "on" : "") + '">Кирилл</button></div>'))) +
