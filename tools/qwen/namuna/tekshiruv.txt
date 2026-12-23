@@ -1,0 +1,33 @@
+en_Aiden_1.wav	1.8	Good morning! How are you today?
+en_Aiden_2.wav	1.4	I get up at seven o'clock.
+en_Aiden_3.wav	1.1	Could you help me please?
+en_Ryan_1.wav	3.7	Good morning! How are you today?
+en_Ryan_2.wav	2.2	I get up at seven o'clock.
+en_Ryan_3.wav	2.2	Could you help me please?
+en_Serena_1.wav	1.9	Good morning. How are you today?
+en_Serena_2.wav	1.8	A get up at 7 o'clock!
+en_Serena_3.wav	1.4	Could you help me please?
+en_dizayn-erkak_1.wav	1.8	Good morning. How are you today?
+en_dizayn-erkak_2.wav	1.5	I get up at seven o'clock.
+en_dizayn-erkak_3.wav	1.1	Could you help me please?
+ko_Ryan_1.wav	3.9	하하하하하하 안녕하세요 만나서 반가워요
+ko_Ryan_2.wav	3.4	저는 7시에 일어나요?
+ko_Ryan_3.wav	1.9	좀 도와주시겠어요?
+ko_Sohee_1.wav	2.1	안녕하세요. 만나서 반가워요.
+ko_Sohee_2.wav	2.7	저는 7시에 일어나요?
+ko_Sohee_3.wav	1.4	좀 도와주시겠어요?
+ko_dizayn-erkak_1.wav	3.4	안녕하세요. 만나서 반가워요.
+ko_dizayn-erkak_2.wav	3.6	저는 7시에 일어나요.
+ko_dizayn-erkak_3.wav	1.8	좀 도와주시겠어요?
+ru_Ryan_1.wav	2.2	Здравствуйте! Как у вас дела?
+ru_Ryan_2.wav	3.8	Я встаю в семь часов.
+ru_Ryan_3.wav	2.0	Вы не могли бы мне помочь?
+ru_Serena_1.wav	2.1	Здравствуйте! Как у вас дело?
+ru_Serena_2.wav	4.1	Я встаю в 7 часов
+ru_Serena_3.wav	2.1	Вы не могли бы мне помочь?
+ru_dizayn-ayol_1.wav	2.0	Здравствуйте! Как у вас дела?
+ru_dizayn-ayol_2.wav	2.6	И я встаю в 7 часов.
+ru_dizayn-ayol_3.wav	2.0	Вы не могли бы мне помочь?
+ru_dizayn-erkak_1.wav	2.1	Здравствуйте! Как у вас дела?
+ru_dizayn-erkak_2.wav	2.6	Я встаю в 7 часов.
+ru_dizayn-erkak_3.wav	1.8	Вы не могли бы мне помочь?

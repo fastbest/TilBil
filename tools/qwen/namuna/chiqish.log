@@ -1,0 +1,75 @@
+[0;93m2026-12-23 07:55:59.011326201 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  8.41it/s]Fetching 4 files: 100%|██████████| 4/4 [00:05<00:00,  1.41s/it]Fetching 4 files: 100%|██████████| 4/4 [00:05<00:00,  1.41s/it]
+['aiden', 'dylan', 'eric', 'ono_anna', 'ryan', 'serena', 'sohee', 'uncle_fu', 'vivian'] ['auto', 'chinese', 'english', 'french', 'german', 'italian', 'japanese', 'korean', 'portuguese', 'russian', 'spanish']
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+en_Ryan_1 ses 3.7s, vaqt 26s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+en_Ryan_2 ses 2.2s, vaqt 15s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+en_Ryan_3 ses 2.2s, vaqt 15s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+en_Aiden_1 ses 1.8s, vaqt 13s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+en_Aiden_2 ses 1.4s, vaqt 10s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+en_Aiden_3 ses 1.1s, vaqt 8s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+en_Serena_1 ses 1.9s, vaqt 13s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+en_Serena_2 ses 1.8s, vaqt 12s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+en_Serena_3 ses 1.4s, vaqt 10s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ru_Ryan_1 ses 2.2s, vaqt 16s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ru_Ryan_2 ses 3.8s, vaqt 26s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ru_Ryan_3 ses 2.0s, vaqt 14s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ru_Serena_1 ses 2.1s, vaqt 14s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ru_Serena_2 ses 4.1s, vaqt 27s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ru_Serena_3 ses 2.1s, vaqt 14s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ko_Sohee_1 ses 2.1s, vaqt 14s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ko_Sohee_2 ses 2.7s, vaqt 18s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ko_Sohee_3 ses 1.4s, vaqt 9s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ko_Ryan_1 ses 3.9s, vaqt 27s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ko_Ryan_2 ses 3.4s, vaqt 23s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ko_Ryan_3 ses 1.9s, vaqt 13s
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  8.82it/s]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.10s/it]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.10s/it]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ru_dizayn-erkak_1 ses 2.1s, vaqt 15s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ru_dizayn-erkak_2 ses 2.6s, vaqt 19s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ru_dizayn-erkak_3 ses 1.8s, vaqt 13s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ru_dizayn-ayol_1 ses 2.0s, vaqt 15s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ru_dizayn-ayol_2 ses 2.6s, vaqt 20s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ru_dizayn-ayol_3 ses 2.0s, vaqt 15s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ko_dizayn-erkak_1 ses 3.4s, vaqt 24s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ko_dizayn-erkak_2 ses 3.6s, vaqt 27s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ko_dizayn-erkak_3 ses 1.8s, vaqt 14s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+en_dizayn-erkak_1 ses 1.8s, vaqt 14s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+en_dizayn-erkak_2 ses 1.5s, vaqt 12s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+en_dizayn-erkak_3 ses 1.1s, vaqt 9s
