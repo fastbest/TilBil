@@ -15,6 +15,10 @@ def main():
     global MODEL; MODEL = O.get("model", MODEL)
     raw = open(os.path.join(WEB, "data.js"), encoding="utf-8").read()
     D = json.loads(raw[raw.index("{"): raw.rindex("}") + 1])
+    kutq = os.path.join(ROOT, "tools", "eng", "ovozsiz.json")  # matni bor, ovozi yoʻq boʻlimlar (qurish.py yozadi)
+    if os.path.exists(kutq):
+        K = json.load(open(kutq, encoding="utf-8"))
+        if K: D["items"] += K; D["units"].append({"darslar": [[x["id"] for x in K]]})
     os.makedirs(OUT, exist_ok=True)
     man = json.load(open(MAN)) if os.path.exists(MAN) else {}
     yangi = 0

@@ -2061,7 +2061,6 @@ window.TILBIL_DATA = {
   }
  ],
  "cefr": {
-  "A1": "Oddiy kundalik iboralar: salomlashish, tanishuv, oila, narsalar.",
-  "A1+": "Raqamlar, vaqt, bozor, yoʻl soʻrash: oddiy savol-javoblar."
+  "A1": "Oddiy kundalik iboralar: salomlashish, tanishuv, oila, narsalar."
  }
 };

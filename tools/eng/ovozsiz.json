@@ -1,0 +1,1670 @@
+[
+ {
+  "id": "a2_wake_up",
+  "ar": "wake up",
+  "uz": "uygʻonmoq"
+ },
+ {
+  "id": "a2_get_dressed",
+  "ar": "get dressed",
+  "uz": "kiyinmoq"
+ },
+ {
+  "id": "a2_brush_teeth",
+  "ar": "brush my teeth",
+  "uz": "tishimni yuvmoq"
+ },
+ {
+  "id": "a2_take_shower",
+  "ar": "take a shower",
+  "uz": "dush qabul qilmoq"
+ },
+ {
+  "id": "a2_go_to_bed",
+  "ar": "go to bed",
+  "uz": "uxlashga yotmoq"
+ },
+ {
+  "id": "a2_i_wake_up_six",
+  "ar": "I wake up at six.",
+  "uz": "Men soat oltida uygʻonaman."
+ },
+ {
+  "id": "a2_always",
+  "ar": "always",
+  "uz": "doim"
+ },
+ {
+  "id": "a2_usually",
+  "ar": "usually",
+  "uz": "odatda"
+ },
+ {
+  "id": "a2_often",
+  "ar": "often",
+  "uz": "tez-tez"
+ },
+ {
+  "id": "a2_sometimes",
+  "ar": "sometimes",
+  "uz": "baʼzan"
+ },
+ {
+  "id": "a2_never",
+  "ar": "never",
+  "uz": "hech qachon"
+ },
+ {
+  "id": "a2_usually_walk",
+  "ar": "I usually walk to work.",
+  "uz": "Odatda ishga piyoda boraman."
+ },
+ {
+  "id": "a2_never_late",
+  "ar": "He is never late.",
+  "uz": "U hech qachon kechikmaydi."
+ },
+ {
+  "id": "a2_cook",
+  "ar": "cook",
+  "uz": "ovqat pishirmoq"
+ },
+ {
+  "id": "a2_clean",
+  "ar": "clean",
+  "uz": "tozalamoq"
+ },
+ {
+  "id": "a2_wash_dishes",
+  "ar": "wash the dishes",
+  "uz": "idish yuvmoq"
+ },
+ {
+  "id": "a2_do_homework",
+  "ar": "do homework",
+  "uz": "uy vazifasini qilmoq"
+ },
+ {
+  "id": "a2_she_cooks",
+  "ar": "She cooks dinner every evening.",
+  "uz": "U har kuni kechqurun ovqat pishiradi.",
+  "izoh": "He, she, it bilan feʼlga -s qoʻshiladi: cook → cooks."
+ },
+ {
+  "id": "a2_he_doesnt_cook",
+  "ar": "He doesn't cook.",
+  "uz": "U ovqat pishirmaydi."
+ },
+ {
+  "id": "a2_before",
+  "ar": "before",
+  "uz": "oldin"
+ },
+ {
+  "id": "a2_after",
+  "ar": "after",
+  "uz": "keyin"
+ },
+ {
+  "id": "a2_then",
+  "ar": "then",
+  "uz": "soʻng"
+ },
+ {
+  "id": "a2_early",
+  "ar": "early",
+  "uz": "erta"
+ },
+ {
+  "id": "a2_after_work",
+  "ar": "after work",
+  "uz": "ishdan keyin"
+ },
+ {
+  "id": "a2_then_go_home",
+  "ar": "Then I go home.",
+  "uz": "Soʻng uyga ketaman."
+ },
+ {
+  "id": "a2_what_time_get_up",
+  "ar": "What time do you get up?",
+  "uz": "Soat nechada turasiz?"
+ },
+ {
+  "id": "a2_free_time",
+  "ar": "free time",
+  "uz": "boʻsh vaqt"
+ },
+ {
+  "id": "a2_read_books",
+  "ar": "read books",
+  "uz": "kitob oʻqimoq"
+ },
+ {
+  "id": "a2_listen_music",
+  "ar": "listen to music",
+  "uz": "musiqa tinglamoq"
+ },
+ {
+  "id": "a2_watch_tv",
+  "ar": "watch TV",
+  "uz": "televizor koʻrmoq"
+ },
+ {
+  "id": "a2_what_do_free",
+  "ar": "What do you do in your free time?",
+  "uz": "Boʻsh vaqtingizda nima qilasiz?"
+ },
+ {
+  "id": "a2_i_often_read",
+  "ar": "I often read before bed.",
+  "uz": "Uxlashdan oldin tez-tez kitob oʻqiyman."
+ },
+ {
+  "id": "a2_twice_week",
+  "ar": "twice a week",
+  "uz": "haftada ikki marta"
+ },
+ {
+  "id": "a2_doing",
+  "ar": "What are you doing?",
+  "uz": "Nima qilyapsiz?"
+ },
+ {
+  "id": "a2_im_working",
+  "ar": "I am working.",
+  "uz": "Men ishlayapman.",
+  "izoh": "am/is/are + feʼl + -ing: aynan hozir boʻlayotgan ish."
+ },
+ {
+  "id": "a2_im_eating",
+  "ar": "I am eating.",
+  "uz": "Men ovqatlanyapman."
+ },
+ {
+  "id": "a2_she_sleeping",
+  "ar": "She is sleeping.",
+  "uz": "U uxlayapti."
+ },
+ {
+  "id": "a2_they_playing",
+  "ar": "They are playing.",
+  "uz": "Ular oʻynashyapti."
+ },
+ {
+  "id": "a2_right_now",
+  "ar": "right now",
+  "uz": "ayni damda"
+ },
+ {
+  "id": "a2_wait",
+  "ar": "wait",
+  "uz": "kutmoq"
+ },
+ {
+  "id": "a2_talk",
+  "ar": "talk",
+  "uz": "gaplashmoq"
+ },
+ {
+  "id": "a2_write",
+  "ar": "write",
+  "uz": "yozmoq"
+ },
+ {
+  "id": "a2_drive",
+  "ar": "drive",
+  "uz": "mashina haydamoq"
+ },
+ {
+  "id": "a2_waiting_bus",
+  "ar": "We are waiting for the bus.",
+  "uz": "Biz avtobus kutyapmiz."
+ },
+ {
+  "id": "a2_im_driving",
+  "ar": "I can't talk, I'm driving.",
+  "uz": "Gaplasha olmayman, mashina haydayapman."
+ },
+ {
+  "id": "a2_hello_this_is",
+  "ar": "Hello, this is Anna.",
+  "uz": "Alo, bu Anna."
+ },
+ {
+  "id": "a2_can_i_speak",
+  "ar": "Can I speak to Tom?",
+  "uz": "Tom bilan gaplashsam boʻladimi?"
+ },
+ {
+  "id": "a2_hold_on",
+  "ar": "Hold on, please.",
+  "uz": "Bir daqiqa kutib turing."
+ },
+ {
+  "id": "a2_call_back",
+  "ar": "I'll call you back.",
+  "uz": "Sizga qayta qoʻngʻiroq qilaman."
+ },
+ {
+  "id": "a2_message",
+  "ar": "message",
+  "uz": "xabar"
+ },
+ {
+  "id": "a2_wrong_number",
+  "ar": "Wrong number.",
+  "uz": "Raqam adashdi."
+ },
+ {
+  "id": "a2_wear",
+  "ar": "wear",
+  "uz": "kiyib yurmoq"
+ },
+ {
+  "id": "a2_carry",
+  "ar": "carry",
+  "uz": "koʻtarib yurmoq"
+ },
+ {
+  "id": "a2_look_for",
+  "ar": "look for",
+  "uz": "qidirmoq"
+ },
+ {
+  "id": "a2_wearing_red",
+  "ar": "He is wearing a red jacket.",
+  "uz": "U qizil kurtka kiygan."
+ },
+ {
+  "id": "a2_looking_keys",
+  "ar": "I'm looking for my keys.",
+  "uz": "Kalitlarimni qidiryapman."
+ },
+ {
+  "id": "a2_are_you_busy",
+  "ar": "Are you busy?",
+  "uz": "Bandmisiz?"
+ },
+ {
+  "id": "a2_not_busy",
+  "ar": "No, I'm not busy.",
+  "uz": "Yoʻq, band emasman."
+ },
+ {
+  "id": "a2_at_the_moment",
+  "ar": "at the moment",
+  "uz": "hozirgi paytda"
+ },
+ {
+  "id": "a2_these_days",
+  "ar": "these days",
+  "uz": "shu kunlarda"
+ },
+ {
+  "id": "a2_learn",
+  "ar": "learn",
+  "uz": "oʻrganmoq"
+ },
+ {
+  "id": "a2_learning_english",
+  "ar": "I'm learning English these days.",
+  "uz": "Shu kunlarda ingliz tilini oʻrganyapman."
+ },
+ {
+  "id": "a2_is_it_raining",
+  "ar": "Is it raining?",
+  "uz": "Yomgʻir yogʻyaptimi?"
+ },
+ {
+  "id": "a2_not_raining",
+  "ar": "No, it isn't raining now.",
+  "uz": "Yoʻq, hozir yomgʻir yogʻmayapti."
+ },
+ {
+  "id": "a2_was",
+  "ar": "I was",
+  "uz": "men edim"
+ },
+ {
+  "id": "a2_were",
+  "ar": "you were",
+  "uz": "siz edingiz"
+ },
+ {
+  "id": "a2_at_home",
+  "ar": "at home",
+  "uz": "uyda"
+ },
+ {
+  "id": "a2_was_home",
+  "ar": "I was at home yesterday.",
+  "uz": "Kecha uyda edim."
+ },
+ {
+  "id": "a2_where_were",
+  "ar": "Where were you?",
+  "uz": "Qayerda edingiz?"
+ },
+ {
+  "id": "a2_was_tired",
+  "ar": "She was tired.",
+  "uz": "U charchagan edi."
+ },
+ {
+  "id": "a2_last_night",
+  "ar": "last night",
+  "uz": "kecha kechqurun"
+ },
+ {
+  "id": "a2_last_week",
+  "ar": "last week",
+  "uz": "oʻtgan hafta"
+ },
+ {
+  "id": "a2_ago",
+  "ar": "ago",
+  "uz": "oldin, avval"
+ },
+ {
+  "id": "a2_two_days_ago",
+  "ar": "two days ago",
+  "uz": "ikki kun oldin"
+ },
+ {
+  "id": "a2_it_was_cold",
+  "ar": "It was cold last week.",
+  "uz": "Oʻtgan hafta sovuq edi."
+ },
+ {
+  "id": "a2_wasnt_there",
+  "ar": "He wasn't there.",
+  "uz": "U oʻsha yerda emas edi."
+ },
+ {
+  "id": "a2_worked",
+  "ar": "worked",
+  "uz": "ishladi",
+  "izoh": "Oʻtgan zamon uchun feʼlga -ed qoʻshiladi: work → worked."
+ },
+ {
+  "id": "a2_watched",
+  "ar": "watched",
+  "uz": "tomosha qildi"
+ },
+ {
+  "id": "a2_cleaned",
+  "ar": "cleaned",
+  "uz": "tozaladi"
+ },
+ {
+  "id": "a2_visited",
+  "ar": "visited",
+  "uz": "borib koʻrdi"
+ },
+ {
+  "id": "a2_i_cleaned_room",
+  "ar": "I cleaned my room.",
+  "uz": "Xonamni tozaladim."
+ },
+ {
+  "id": "a2_visited_grandma",
+  "ar": "We visited my grandmother.",
+  "uz": "Buvimni koʻrgani bordik."
+ },
+ {
+  "id": "a2_did_you",
+  "ar": "Did you work yesterday?",
+  "uz": "Kecha ishladingizmi?"
+ },
+ {
+  "id": "a2_yes_i_did",
+  "ar": "Yes, I did.",
+  "uz": "Ha, shunday qildim."
+ },
+ {
+  "id": "a2_no_i_didnt",
+  "ar": "No, I didn't.",
+  "uz": "Yoʻq, qilmadim."
+ },
+ {
+  "id": "a2_didnt_call",
+  "ar": "He didn't call me.",
+  "uz": "U menga qoʻngʻiroq qilmadi.",
+  "izoh": "Inkorda did ishlatiladi va -ed tushib qoladi: didn't call."
+ },
+ {
+  "id": "a2_what_did_you",
+  "ar": "What did you do last night?",
+  "uz": "Kecha kechqurun nima qildingiz?"
+ },
+ {
+  "id": "a2_stayed_home",
+  "ar": "I stayed at home and watched a film.",
+  "uz": "Uyda qolib, kino koʻrdim."
+ },
+ {
+  "id": "a2_party",
+  "ar": "party",
+  "uz": "bazm"
+ },
+ {
+  "id": "a2_weekend",
+  "ar": "weekend",
+  "uz": "dam olish kunlari"
+ },
+ {
+  "id": "a2_fun",
+  "ar": "fun",
+  "uz": "maroqli"
+ },
+ {
+  "id": "a2_boring",
+  "ar": "boring",
+  "uz": "zerikarli"
+ },
+ {
+  "id": "a2_how_was_weekend",
+  "ar": "How was your weekend?",
+  "uz": "Dam olish kunlaringiz qanday oʻtdi?"
+ },
+ {
+  "id": "a2_it_was_fun",
+  "ar": "It was a lot of fun.",
+  "uz": "Juda maroqli boʻldi."
+ },
+ {
+  "id": "a2_went",
+  "ar": "went",
+  "uz": "bordi",
+  "izoh": "go → went: bu feʼl -ed olmaydi, yod olinadi."
+ },
+ {
+  "id": "a2_saw",
+  "ar": "saw",
+  "uz": "koʻrdi"
+ },
+ {
+  "id": "a2_ate",
+  "ar": "ate",
+  "uz": "yedi"
+ },
+ {
+  "id": "a2_bought",
+  "ar": "bought",
+  "uz": "sotib oldi"
+ },
+ {
+  "id": "a2_took",
+  "ar": "took",
+  "uz": "oldi"
+ },
+ {
+  "id": "a2_went_samarkand",
+  "ar": "We went to Samarkand.",
+  "uz": "Biz Samarqandga bordik."
+ },
+ {
+  "id": "a2_saw_museum",
+  "ar": "We saw an old museum.",
+  "uz": "Eski bir muzeyni koʻrdik."
+ },
+ {
+  "id": "a2_trip",
+  "ar": "trip",
+  "uz": "safar"
+ },
+ {
+  "id": "a2_holiday",
+  "ar": "holiday",
+  "uz": "taʼtil"
+ },
+ {
+  "id": "a2_photo",
+  "ar": "photo",
+  "uz": "surat"
+ },
+ {
+  "id": "a2_souvenir",
+  "ar": "souvenir",
+  "uz": "esdalik sovgʻa"
+ },
+ {
+  "id": "a2_took_photos",
+  "ar": "I took a lot of photos.",
+  "uz": "Koʻp suratga oldim."
+ },
+ {
+  "id": "a2_bought_souvenirs",
+  "ar": "She bought some souvenirs.",
+  "uz": "U esdalik sovgʻalar sotib oldi."
+ },
+ {
+  "id": "a2_came",
+  "ar": "came",
+  "uz": "keldi"
+ },
+ {
+  "id": "a2_had",
+  "ar": "had",
+  "uz": "ega edi"
+ },
+ {
+  "id": "a2_met",
+  "ar": "met",
+  "uz": "uchratdi"
+ },
+ {
+  "id": "a2_left_v",
+  "ar": "left the house",
+  "uz": "uydan chiqdi"
+ },
+ {
+  "id": "a2_met_nice_people",
+  "ar": "We met nice people.",
+  "uz": "Yaxshi odamlar bilan tanishdik."
+ },
+ {
+  "id": "a2_had_lunch",
+  "ar": "We had lunch in a small cafe.",
+  "uz": "Kichik kafeda tushlik qildik."
+ },
+ {
+  "id": "a2_came_back",
+  "ar": "They came back on Sunday.",
+  "uz": "Ular yakshanba kuni qaytib kelishdi."
+ },
+ {
+  "id": "a2_where_did_go",
+  "ar": "Where did you go?",
+  "uz": "Qayerga bordingiz?"
+ },
+ {
+  "id": "a2_how_get_there",
+  "ar": "How did you get there?",
+  "uz": "U yerga qanday yetib bordingiz?"
+ },
+ {
+  "id": "a2_who_with",
+  "ar": "Who did you go with?",
+  "uz": "Kim bilan bordingiz?"
+ },
+ {
+  "id": "a2_with_friends",
+  "ar": "I went with my friends.",
+  "uz": "Doʻstlarim bilan bordim."
+ },
+ {
+  "id": "a2_by_train_took",
+  "ar": "We went by train. It took two hours.",
+  "uz": "Poyezdda bordik. Ikki soat ketdi."
+ },
+ {
+  "id": "a2_did_like",
+  "ar": "Did you like it?",
+  "uz": "Sizga yoqdimi?"
+ },
+ {
+  "id": "a2_first",
+  "ar": "first",
+  "uz": "avval, birinchi"
+ },
+ {
+  "id": "a2_next",
+  "ar": "next",
+  "uz": "keyingi"
+ },
+ {
+  "id": "a2_finally",
+  "ar": "finally",
+  "uz": "nihoyat"
+ },
+ {
+  "id": "a2_beautiful",
+  "ar": "beautiful",
+  "uz": "goʻzal"
+ },
+ {
+  "id": "a2_first_we_went",
+  "ar": "First, we went to the hotel.",
+  "uz": "Avval mehmonxonaga bordik."
+ },
+ {
+  "id": "a2_finally_home",
+  "ar": "Finally, we came home.",
+  "uz": "Nihoyat, uyga keldik."
+ },
+ {
+  "id": "a2_want_go_again",
+  "ar": "I want to go there again.",
+  "uz": "U yerga yana borishni xohlayman."
+ },
+ {
+  "id": "a2_going_to",
+  "ar": "I am going to ...",
+  "uz": "Men ... moqchiman",
+  "izoh": "Oldindan rejalashtirilgan ish uchun: I am going to travel."
+ },
+ {
+  "id": "a2_plan",
+  "ar": "plan",
+  "uz": "reja"
+ },
+ {
+  "id": "a2_next_week",
+  "ar": "next week",
+  "uz": "kelasi hafta"
+ },
+ {
+  "id": "a2_next_year",
+  "ar": "next year",
+  "uz": "kelasi yil"
+ },
+ {
+  "id": "a2_going_travel",
+  "ar": "I am going to travel next year.",
+  "uz": "Kelasi yil sayohat qilmoqchiman."
+ },
+ {
+  "id": "a2_going_buy_car",
+  "ar": "They are going to buy a car.",
+  "uz": "Ular mashina sotib olishmoqchi."
+ },
+ {
+  "id": "a2_will",
+  "ar": "will",
+  "uz": "kelasi zamon belgisi"
+ },
+ {
+  "id": "a2_i_will_help",
+  "ar": "I will help you.",
+  "uz": "Men sizga yordam beraman.",
+  "izoh": "Hozirgina qaror qilingan ish yoki vaʼda uchun will ishlatiladi."
+ },
+ {
+  "id": "a2_it_will_be_ok",
+  "ar": "It will be OK.",
+  "uz": "Hammasi yaxshi boʻladi."
+ },
+ {
+  "id": "a2_wont_be_late",
+  "ar": "I won't be late.",
+  "uz": "Kechikmayman."
+ },
+ {
+  "id": "a2_will_you_come",
+  "ar": "Will you come tomorrow?",
+  "uz": "Ertaga kelasizmi?"
+ },
+ {
+  "id": "a2_ill_think",
+  "ar": "I'll think about it.",
+  "uz": "Bu haqda oʻylab koʻraman."
+ },
+ {
+  "id": "a2_invite",
+  "ar": "invite",
+  "uz": "taklif qilmoq"
+ },
+ {
+  "id": "a2_meet_v",
+  "ar": "meet",
+  "uz": "uchrashmoq"
+ },
+ {
+  "id": "a2_lets",
+  "ar": "Let's go!",
+  "uz": "Ketdik!"
+ },
+ {
+  "id": "a2_lets_meet_six",
+  "ar": "Let's meet at six.",
+  "uz": "Soat oltida uchrashaylik."
+ },
+ {
+  "id": "a2_would_you_like",
+  "ar": "Would you like to come?",
+  "uz": "Kelishni xohlaysizmi?"
+ },
+ {
+  "id": "a2_id_love_to",
+  "ar": "I'd love to!",
+  "uz": "Jonim bilan!"
+ },
+ {
+  "id": "a2_sorry_cant",
+  "ar": "Sorry, I can't.",
+  "uz": "Afsuski, bora olmayman."
+ },
+ {
+  "id": "a2_birthday",
+  "ar": "birthday",
+  "uz": "tugʻilgan kun"
+ },
+ {
+  "id": "a2_present",
+  "ar": "present",
+  "uz": "sovgʻa"
+ },
+ {
+  "id": "a2_wedding",
+  "ar": "wedding",
+  "uz": "toʻy"
+ },
+ {
+  "id": "a2_guest",
+  "ar": "guest",
+  "uz": "mehmon"
+ },
+ {
+  "id": "a2_happy_birthday",
+  "ar": "Happy birthday!",
+  "uz": "Tugʻilgan kuningiz bilan!"
+ },
+ {
+  "id": "a2_when_birthday",
+  "ar": "When is your birthday?",
+  "uz": "Tugʻilgan kuningiz qachon?"
+ },
+ {
+  "id": "a2_congrats",
+  "ar": "Congratulations!",
+  "uz": "Tabriklayman!"
+ },
+ {
+  "id": "a2_hope",
+  "ar": "hope",
+  "uz": "umid qilmoq"
+ },
+ {
+  "id": "a2_maybe",
+  "ar": "maybe",
+  "uz": "balki"
+ },
+ {
+  "id": "a2_sure",
+  "ar": "sure",
+  "uz": "albatta, ishonchli"
+ },
+ {
+  "id": "a2_dream",
+  "ar": "dream",
+  "uz": "orzu"
+ },
+ {
+  "id": "a2_hope_see_soon",
+  "ar": "I hope to see you soon.",
+  "uz": "Tez orada koʻrishamiz degan umiddaman."
+ },
+ {
+  "id": "a2_what_going_do",
+  "ar": "What are you going to do this weekend?",
+  "uz": "Bu dam olish kunlari nima qilmoqchisiz?"
+ },
+ {
+  "id": "a2_im_not_sure",
+  "ar": "I'm not sure yet.",
+  "uz": "Hali aniq bilmayman."
+ },
+ {
+  "id": "a2_weather",
+  "ar": "weather",
+  "uz": "ob-havo"
+ },
+ {
+  "id": "a2_sun",
+  "ar": "sun",
+  "uz": "quyosh"
+ },
+ {
+  "id": "a2_rain",
+  "ar": "rain",
+  "uz": "yomgʻir"
+ },
+ {
+  "id": "a2_snow",
+  "ar": "snow",
+  "uz": "qor"
+ },
+ {
+  "id": "a2_wind",
+  "ar": "wind",
+  "uz": "shamol"
+ },
+ {
+  "id": "a2_whats_weather",
+  "ar": "What's the weather like?",
+  "uz": "Ob-havo qanday?"
+ },
+ {
+  "id": "a2_sunny_today",
+  "ar": "It is sunny today.",
+  "uz": "Bugun havo ochiq."
+ },
+ {
+  "id": "a2_spring",
+  "ar": "spring",
+  "uz": "bahor"
+ },
+ {
+  "id": "a2_summer",
+  "ar": "summer",
+  "uz": "yoz"
+ },
+ {
+  "id": "a2_autumn",
+  "ar": "fall",
+  "uz": "kuz",
+  "izoh": "Amerikada «fall», Britaniyada «autumn» deyiladi."
+ },
+ {
+  "id": "a2_winter",
+  "ar": "winter",
+  "uz": "qish"
+ },
+ {
+  "id": "a2_hot",
+  "ar": "hot",
+  "uz": "issiq"
+ },
+ {
+  "id": "a2_cold",
+  "ar": "cold",
+  "uz": "sovuq"
+ },
+ {
+  "id": "a2_hot_summer",
+  "ar": "It is very hot in summer.",
+  "uz": "Yozda juda issiq boʻladi."
+ },
+ {
+  "id": "a2_bigger",
+  "ar": "bigger",
+  "uz": "kattaroq"
+ },
+ {
+  "id": "a2_smaller",
+  "ar": "smaller",
+  "uz": "kichikroq"
+ },
+ {
+  "id": "a2_faster",
+  "ar": "faster",
+  "uz": "tezroq"
+ },
+ {
+  "id": "a2_cheaper",
+  "ar": "cheaper",
+  "uz": "arzonroq"
+ },
+ {
+  "id": "a2_better",
+  "ar": "better",
+  "uz": "yaxshiroq",
+  "izoh": "good → better → the best: bu soʻz qoidaga boʻysunmaydi."
+ },
+ {
+  "id": "a2_train_faster",
+  "ar": "The train is faster than the bus.",
+  "uz": "Poyezd avtobusdan tezroq."
+ },
+ {
+  "id": "a2_more_expensive",
+  "ar": "This phone is more expensive.",
+  "uz": "Bu telefon qimmatroq."
+ },
+ {
+  "id": "a2_the_biggest",
+  "ar": "the biggest",
+  "uz": "eng katta"
+ },
+ {
+  "id": "a2_the_best",
+  "ar": "the best",
+  "uz": "eng yaxshi"
+ },
+ {
+  "id": "a2_most_beautiful",
+  "ar": "the most beautiful",
+  "uz": "eng goʻzal"
+ },
+ {
+  "id": "a2_world",
+  "ar": "world",
+  "uz": "dunyo"
+ },
+ {
+  "id": "a2_biggest_city",
+  "ar": "It is the biggest city in the country.",
+  "uz": "Bu mamlakatdagi eng katta shahar."
+ },
+ {
+  "id": "a2_best_friend",
+  "ar": "You are my best friend.",
+  "uz": "Siz mening eng yaxshi doʻstimsiz."
+ },
+ {
+  "id": "a2_mountain",
+  "ar": "mountain",
+  "uz": "togʻ"
+ },
+ {
+  "id": "a2_river",
+  "ar": "river",
+  "uz": "daryo"
+ },
+ {
+  "id": "a2_sea",
+  "ar": "sea",
+  "uz": "dengiz"
+ },
+ {
+  "id": "a2_tree",
+  "ar": "tree",
+  "uz": "daraxt"
+ },
+ {
+  "id": "a2_which_better",
+  "ar": "Which one is better?",
+  "uz": "Qaysi biri yaxshiroq?"
+ },
+ {
+  "id": "a2_colder_than",
+  "ar": "Today is colder than yesterday.",
+  "uz": "Bugun kechagidan sovuqroq."
+ },
+ {
+  "id": "a2_take_umbrella",
+  "ar": "Take an umbrella.",
+  "uz": "Soyabon oling."
+ },
+ {
+  "id": "a2_head",
+  "ar": "head",
+  "uz": "bosh"
+ },
+ {
+  "id": "a2_eye",
+  "ar": "eye",
+  "uz": "koʻz"
+ },
+ {
+  "id": "a2_ear",
+  "ar": "ear",
+  "uz": "quloq"
+ },
+ {
+  "id": "a2_hand",
+  "ar": "hand",
+  "uz": "qoʻl"
+ },
+ {
+  "id": "a2_leg",
+  "ar": "leg",
+  "uz": "oyoq"
+ },
+ {
+  "id": "a2_back",
+  "ar": "back",
+  "uz": "orqa, bel"
+ },
+ {
+  "id": "a2_stomach",
+  "ar": "stomach",
+  "uz": "qorin"
+ },
+ {
+  "id": "a2_sick",
+  "ar": "sick",
+  "uz": "kasal"
+ },
+ {
+  "id": "a2_pain",
+  "ar": "pain",
+  "uz": "ogʻriq"
+ },
+ {
+  "id": "a2_headache",
+  "ar": "headache",
+  "uz": "bosh ogʻrigʻi"
+ },
+ {
+  "id": "a2_fever",
+  "ar": "fever",
+  "uz": "isitma"
+ },
+ {
+  "id": "a2_cough",
+  "ar": "cough",
+  "uz": "yoʻtal"
+ },
+ {
+  "id": "a2_i_have_headache",
+  "ar": "I have a headache.",
+  "uz": "Boshim ogʻriyapti."
+ },
+ {
+  "id": "a2_my_back_hurts",
+  "ar": "My back hurts.",
+  "uz": "Belim ogʻriyapti."
+ },
+ {
+  "id": "a2_whats_wrong",
+  "ar": "What's wrong?",
+  "uz": "Nima boʻldi?"
+ },
+ {
+  "id": "a2_feel",
+  "ar": "feel",
+  "uz": "his qilmoq"
+ },
+ {
+  "id": "a2_dont_feel_well",
+  "ar": "I don't feel well.",
+  "uz": "Oʻzimni yaxshi his qilmayapman."
+ },
+ {
+  "id": "a2_how_long",
+  "ar": "How long have you been sick?",
+  "uz": "Qachondan beri kasalsiz?"
+ },
+ {
+  "id": "a2_for_two_days",
+  "ar": "For two days.",
+  "uz": "Ikki kundan beri."
+ },
+ {
+  "id": "a2_get_well",
+  "ar": "Get well soon!",
+  "uz": "Tezroq tuzalib keting!"
+ },
+ {
+  "id": "a2_should",
+  "ar": "You should rest.",
+  "uz": "Dam olishingiz kerak.",
+  "izoh": "should + feʼl — maslahat berish."
+ },
+ {
+  "id": "a2_shouldnt",
+  "ar": "You shouldn't smoke.",
+  "uz": "Chekmasligingiz kerak."
+ },
+ {
+  "id": "a2_medicine",
+  "ar": "medicine",
+  "uz": "dori"
+ },
+ {
+  "id": "a2_pharmacy",
+  "ar": "pharmacy",
+  "uz": "dorixona"
+ },
+ {
+  "id": "a2_take_medicine",
+  "ar": "Take this medicine after meals.",
+  "uz": "Bu dorini ovqatdan keyin iching."
+ },
+ {
+  "id": "a2_drink_water",
+  "ar": "You should drink more water.",
+  "uz": "Koʻproq suv ichishingiz kerak."
+ },
+ {
+  "id": "a2_see_doctor",
+  "ar": "You should see a doctor.",
+  "uz": "Shifokorga koʻrinishingiz kerak."
+ },
+ {
+  "id": "a2_healthy",
+  "ar": "healthy",
+  "uz": "sogʻlom"
+ },
+ {
+  "id": "a2_sleep",
+  "ar": "sleep",
+  "uz": "uxlamoq"
+ },
+ {
+  "id": "a2_run",
+  "ar": "run",
+  "uz": "yugurmoq"
+ },
+ {
+  "id": "a2_exercise",
+  "ar": "exercise",
+  "uz": "jismoniy mashq"
+ },
+ {
+  "id": "a2_vegetables",
+  "ar": "vegetables",
+  "uz": "sabzavotlar"
+ },
+ {
+  "id": "a2_eat_more_veg",
+  "ar": "Eat more vegetables.",
+  "uz": "Koʻproq sabzavot yeng."
+ },
+ {
+  "id": "a2_call_ambulance",
+  "ar": "Call an ambulance!",
+  "uz": "Tez yordam chaqiring!"
+ },
+ {
+  "id": "a2_menu",
+  "ar": "menu",
+  "uz": "menyu"
+ },
+ {
+  "id": "a2_waiter",
+  "ar": "waiter",
+  "uz": "ofitsiant"
+ },
+ {
+  "id": "a2_order",
+  "ar": "order",
+  "uz": "buyurtma qilmoq"
+ },
+ {
+  "id": "a2_bill",
+  "ar": "check",
+  "uz": "hisob (restoranda)",
+  "izoh": "Amerikada «check», Britaniyada «bill» deyiladi."
+ },
+ {
+  "id": "a2_table_for_two",
+  "ar": "A table for two, please.",
+  "uz": "Ikki kishilik stol, iltimos."
+ },
+ {
+  "id": "a2_can_i_see_menu",
+  "ar": "Can I see the menu?",
+  "uz": "Menyuni koʻrsam boʻladimi?"
+ },
+ {
+  "id": "a2_ready_order",
+  "ar": "Are you ready to order?",
+  "uz": "Buyurtma berishga tayyormisiz?"
+ },
+ {
+  "id": "a2_chicken",
+  "ar": "chicken",
+  "uz": "tovuq goʻshti"
+ },
+ {
+  "id": "a2_fish",
+  "ar": "fish",
+  "uz": "baliq"
+ },
+ {
+  "id": "a2_salad",
+  "ar": "salad",
+  "uz": "salat"
+ },
+ {
+  "id": "a2_potato",
+  "ar": "potato",
+  "uz": "kartoshka"
+ },
+ {
+  "id": "a2_cheese",
+  "ar": "cheese",
+  "uz": "pishloq"
+ },
+ {
+  "id": "a2_id_like_fish",
+  "ar": "I'd like the fish, please.",
+  "uz": "Menga baliq bering, iltimos.",
+  "izoh": "I'd like — «I want»dan muloyimroq."
+ },
+ {
+  "id": "a2_ill_have_salad",
+  "ar": "I'll have a salad.",
+  "uz": "Men salat olaman."
+ },
+ {
+  "id": "a2_some",
+  "ar": "some",
+  "uz": "bir oz, bir nechta"
+ },
+ {
+  "id": "a2_any",
+  "ar": "any",
+  "uz": "biror, hech (soʻroq va inkorda)"
+ },
+ {
+  "id": "a2_some_bread",
+  "ar": "We have some bread.",
+  "uz": "Bizda bir oz non bor."
+ },
+ {
+  "id": "a2_any_milk",
+  "ar": "Do you have any milk?",
+  "uz": "Sutingiz bormi?"
+ },
+ {
+  "id": "a2_no_sugar",
+  "ar": "There isn't any sugar.",
+  "uz": "Shakar umuman yoʻq."
+ },
+ {
+  "id": "a2_much_time",
+  "ar": "How much water do you need?",
+  "uz": "Sizga qancha suv kerak?"
+ },
+ {
+  "id": "a2_how_many_eggs",
+  "ar": "How many eggs do you need?",
+  "uz": "Sizga nechta tuxum kerak?"
+ },
+ {
+  "id": "a2_glass",
+  "ar": "glass",
+  "uz": "stakan"
+ },
+ {
+  "id": "a2_bottle",
+  "ar": "bottle",
+  "uz": "shisha idish"
+ },
+ {
+  "id": "a2_plate",
+  "ar": "plate",
+  "uz": "likop"
+ },
+ {
+  "id": "a2_spoon",
+  "ar": "spoon",
+  "uz": "qoshiq"
+ },
+ {
+  "id": "a2_fork",
+  "ar": "fork",
+  "uz": "sanchqi"
+ },
+ {
+  "id": "a2_knife",
+  "ar": "knife",
+  "uz": "pichoq"
+ },
+ {
+  "id": "a2_glass_of_water",
+  "ar": "a glass of water",
+  "uz": "bir stakan suv"
+ },
+ {
+  "id": "a2_sweet",
+  "ar": "sweet",
+  "uz": "shirin"
+ },
+ {
+  "id": "a2_spicy",
+  "ar": "spicy",
+  "uz": "achchiq"
+ },
+ {
+  "id": "a2_fresh",
+  "ar": "fresh",
+  "uz": "yangi (taom)"
+ },
+ {
+  "id": "a2_is_it_spicy",
+  "ar": "Is it spicy?",
+  "uz": "Bu achchiqmi?"
+ },
+ {
+  "id": "a2_without_meat",
+  "ar": "Do you have anything without meat?",
+  "uz": "Goʻshtsiz biror narsa bormi?"
+ },
+ {
+  "id": "a2_check_please",
+  "ar": "Can I have the check, please?",
+  "uz": "Hisobni bera olasizmi?"
+ },
+ {
+  "id": "a2_was_great",
+  "ar": "Everything was great, thank you.",
+  "uz": "Hammasi ajoyib edi, rahmat."
+ },
+ {
+  "id": "a2_job",
+  "ar": "job",
+  "uz": "ish, kasb"
+ },
+ {
+  "id": "a2_office",
+  "ar": "office",
+  "uz": "idora"
+ },
+ {
+  "id": "a2_boss",
+  "ar": "boss",
+  "uz": "boshliq"
+ },
+ {
+  "id": "a2_meeting",
+  "ar": "meeting",
+  "uz": "yigʻilish"
+ },
+ {
+  "id": "a2_what_job",
+  "ar": "What do you do?",
+  "uz": "Nima ish qilasiz?"
+ },
+ {
+  "id": "a2_work_in_office",
+  "ar": "I work in an office.",
+  "uz": "Men idorada ishlayman."
+ },
+ {
+  "id": "a2_i_sell_phones",
+  "ar": "I sell phones.",
+  "uz": "Men telefon sotaman."
+ },
+ {
+  "id": "a2_can",
+  "ar": "can",
+  "uz": "qila olmoq"
+ },
+ {
+  "id": "a2_speak",
+  "ar": "speak",
+  "uz": "gapirmoq"
+ },
+ {
+  "id": "a2_can_speak_english",
+  "ar": "I can speak English a little.",
+  "uz": "Ingliz tilida bir oz gapira olaman."
+ },
+ {
+  "id": "a2_cant_swim",
+  "ar": "I can't swim.",
+  "uz": "Men suza olmayman."
+ },
+ {
+  "id": "a2_can_you_drive",
+  "ar": "Can you drive?",
+  "uz": "Mashina hayday olasizmi?"
+ },
+ {
+  "id": "a2_computer",
+  "ar": "computer",
+  "uz": "kompyuter"
+ },
+ {
+  "id": "a2_use",
+  "ar": "use",
+  "uz": "foydalanmoq"
+ },
+ {
+  "id": "a2_have_to",
+  "ar": "have to",
+  "uz": "majbur boʻlmoq"
+ },
+ {
+  "id": "a2_have_to_go",
+  "ar": "I have to go now.",
+  "uz": "Endi ketishim kerak."
+ },
+ {
+  "id": "a2_has_to_work",
+  "ar": "She has to work on Saturday.",
+  "uz": "U shanba kuni ishlashi kerak."
+ },
+ {
+  "id": "a2_dont_have_to",
+  "ar": "You don't have to pay.",
+  "uz": "Toʻlashingiz shart emas."
+ },
+ {
+  "id": "a2_mustnt",
+  "ar": "You mustn't be late.",
+  "uz": "Kechikish mumkin emas.",
+  "izoh": "don't have to — «shart emas», mustn't — «mumkin emas»."
+ },
+ {
+  "id": "a2_rule",
+  "ar": "rule",
+  "uz": "qoida"
+ },
+ {
+  "id": "a2_lesson",
+  "ar": "lesson",
+  "uz": "dars"
+ },
+ {
+  "id": "a2_exam",
+  "ar": "exam",
+  "uz": "imtihon"
+ },
+ {
+  "id": "a2_question",
+  "ar": "question",
+  "uz": "savol"
+ },
+ {
+  "id": "a2_answer",
+  "ar": "answer",
+  "uz": "javob"
+ },
+ {
+  "id": "a2_dont_understand",
+  "ar": "I don't understand.",
+  "uz": "Tushunmayapman."
+ },
+ {
+  "id": "a2_repeat_please",
+  "ar": "Can you repeat that, please?",
+  "uz": "Takrorlay olasizmi?"
+ },
+ {
+  "id": "a2_what_mean",
+  "ar": "What does this word mean?",
+  "uz": "Bu soʻz nimani anglatadi?"
+ },
+ {
+  "id": "a2_easy",
+  "ar": "easy",
+  "uz": "oson"
+ },
+ {
+  "id": "a2_difficult",
+  "ar": "difficult",
+  "uz": "qiyin"
+ },
+ {
+  "id": "a2_important",
+  "ar": "important",
+  "uz": "muhim"
+ },
+ {
+  "id": "a2_study",
+  "ar": "study",
+  "uz": "oʻqimoq, dars qilmoq"
+ },
+ {
+  "id": "a2_because",
+  "ar": "because",
+  "uz": "chunki"
+ },
+ {
+  "id": "a2_study_because",
+  "ar": "I study English because it is important.",
+  "uz": "Ingliz tilini oʻqiyman, chunki u muhim."
+ },
+ {
+  "id": "a2_good_luck",
+  "ar": "Good luck!",
+  "uz": "Omad!"
+ },
+ {
+  "id": "a2_passport",
+  "ar": "passport",
+  "uz": "pasport"
+ },
+ {
+  "id": "a2_suitcase",
+  "ar": "suitcase",
+  "uz": "chamadon"
+ },
+ {
+  "id": "a2_flight",
+  "ar": "flight",
+  "uz": "reys, parvoz"
+ },
+ {
+  "id": "a2_gate",
+  "ar": "gate",
+  "uz": "chiqish darvozasi"
+ },
+ {
+  "id": "a2_seat",
+  "ar": "seat",
+  "uz": "oʻrindiq"
+ },
+ {
+  "id": "a2_passport_please",
+  "ar": "Your passport, please.",
+  "uz": "Pasportingiz, iltimos."
+ },
+ {
+  "id": "a2_window_seat",
+  "ar": "A window seat, please.",
+  "uz": "Deraza yonidagi joy, iltimos."
+ },
+ {
+  "id": "a2_arrive",
+  "ar": "arrive",
+  "uz": "yetib kelmoq"
+ },
+ {
+  "id": "a2_depart",
+  "ar": "leave",
+  "uz": "joʻnamoq"
+ },
+ {
+  "id": "a2_when_leave",
+  "ar": "When does the train leave?",
+  "uz": "Poyezd qachon joʻnaydi?"
+ },
+ {
+  "id": "a2_flight_late",
+  "ar": "My flight is late.",
+  "uz": "Reysim kechikyapti."
+ },
+ {
+  "id": "a2_which_platform",
+  "ar": "Which platform is it?",
+  "uz": "Qaysi platforma?"
+ },
+ {
+  "id": "a2_return_ticket",
+  "ar": "a round-trip ticket",
+  "uz": "borib-kelish chiptasi"
+ },
+ {
+  "id": "a2_reservation",
+  "ar": "reservation",
+  "uz": "bron"
+ },
+ {
+  "id": "a2_have_reservation",
+  "ar": "I have a reservation.",
+  "uz": "Menda bron bor."
+ },
+ {
+  "id": "a2_single_room",
+  "ar": "a single room",
+  "uz": "bir kishilik xona"
+ },
+ {
+  "id": "a2_double_room",
+  "ar": "a double room",
+  "uz": "ikki kishilik xona"
+ },
+ {
+  "id": "a2_for_three_nights",
+  "ar": "for three nights",
+  "uz": "uch kechaga"
+ },
+ {
+  "id": "a2_is_breakfast",
+  "ar": "Is breakfast included?",
+  "uz": "Nonushta narxga kiradimi?"
+ },
+ {
+  "id": "a2_wifi_password",
+  "ar": "What is the Wi-Fi password?",
+  "uz": "Wi-Fi paroli nima?"
+ },
+ {
+  "id": "a2_problem",
+  "ar": "problem",
+  "uz": "muammo"
+ },
+ {
+  "id": "a2_help",
+  "ar": "Help!",
+  "uz": "Yordam bering!"
+ },
+ {
+  "id": "a2_lost_passport",
+  "ar": "I lost my passport.",
+  "uz": "Pasportimni yoʻqotib qoʻydim."
+ },
+ {
+  "id": "a2_doesnt_work",
+  "ar": "The shower doesn't work.",
+  "uz": "Dush ishlamayapti."
+ },
+ {
+  "id": "a2_could_you_help",
+  "ar": "Could you help me, please?",
+  "uz": "Menga yordam bera olasizmi?"
+ },
+ {
+  "id": "a2_police",
+  "ar": "police",
+  "uz": "politsiya"
+ },
+ {
+  "id": "a2_of_course",
+  "ar": "Of course!",
+  "uz": "Albatta!"
+ },
+ {
+  "id": "a2_speak_slowly",
+  "ar": "Could you speak more slowly?",
+  "uz": "Sekinroq gapira olasizmi?"
+ },
+ {
+  "id": "a2_how_far",
+  "ar": "How far is the airport?",
+  "uz": "Aeroport qancha uzoqda?"
+ },
+ {
+  "id": "a2_take_me",
+  "ar": "Take me to this address, please.",
+  "uz": "Meni shu manzilga olib boring, iltimos."
+ },
+ {
+  "id": "a2_address",
+  "ar": "address",
+  "uz": "manzil"
+ },
+ {
+  "id": "a2_been_to",
+  "ar": "Have you ever been to London?",
+  "uz": "Londonda boʻlganmisiz?"
+ },
+ {
+  "id": "a2_never_been",
+  "ar": "No, I have never been there.",
+  "uz": "Yoʻq, u yerda hech qachon boʻlmaganman."
+ },
+ {
+  "id": "a2_have_good_trip",
+  "ar": "Have a good trip!",
+  "uz": "Oq yoʻl!"
+ }
+]

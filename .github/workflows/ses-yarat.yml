@@ -1,12 +1,7 @@
 name: Ses yarat (ElevenLabs)
+# Faqat qoʻlda ishga tushadi: ElevenLabs krediti sarflanadi, avval egasidan ruxsat soʻrang
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - app/src/main/assets/web/data.js
-      - app/src/main/assets/web/suhbat.js
-      - tools/ses_eleven.py
 permissions:
   contents: write
   actions: write

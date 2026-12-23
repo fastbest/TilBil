@@ -1,11 +1,7 @@
 name: Ses yarat (English)
+# Faqat qoʻlda ishga tushadi: ElevenLabs krediti sarflanadi, avval egasidan ruxsat soʻrang
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - app/src/main/assets/web/en/data.js
-      - tools/eng/ovozlar.json
 permissions:
   contents: write
   actions: write
