@@ -1,0 +1,451 @@
+# B2 / B2+ (en, tr, ru, ko uchun umumiy). Usul: docs/metod-notlari.md, 4-daraja qolipi. Gaplar oʻzimizniki.
+# @s n | cefr | ikon | uz | tr | ru | en | ko
+# L lugʻat; a/s/m/z suhbat; M uzun matn; T+ / T- toʻgʻri-notoʻgʻri; S munozara savoli; Y yozma topshiriq
+
+@s 1 | B2 | graduation-cap | Masofaviy taʼlim | Uzaktan eğitim | Дистанционное обучение | Online learning | 온라인 교육
+L | taʼlim | eğitim | образование | education | 교육
+L | masofaviy | uzaktan | дистанционный | remote | 원격
+L | muloqot | iletişim | общение | communication | 소통
+L | intizom | disiplin | дисциплина | discipline | 규율
+L | samarali | verimli | эффективный | effective | 효과적인
+L | moslashuvchan | esnek | гибкий | flexible | 유연한
+L | diqqatni jamlash | odaklanmak | сосредоточиться | to concentrate | 집중하다
+L | bilim | bilgi | знание | knowledge | 지식
+L | qatnashmoq | katılmak (derse) | участвовать | to take part | 참여하다
+L | natija | sonuç | результат | result | 결과
+L | sharoit | koşul | условие | condition | 조건
+L | almashtirmoq (oʻrnini bosmoq) | yerini almak | заменить | to replace | 대신하다
+a | Masofaviy taʼlim haqida nima deb oʻylaysiz? | Uzaktan eğitim hakkında ne düşünüyorsun? | Что ты думаешь о дистанционном обучении? | What do you think about online learning? | 온라인 교육에 대해 어떻게 생각해요?
+s | Menimcha, u uzoq qishloqda yashaydiganlar uchun katta imkoniyat. | Bence uzak köylerde yaşayanlar için büyük bir fırsat. | По-моему, это большая возможность для тех, кто живёт в далёких сёлах. | I think it's a great opportunity for people who live in remote villages. | 먼 시골에 사는 사람들에게 큰 기회라고 생각해요.
+a | Bu toʻgʻri, lekin jonli muloqotning oʻrnini hech narsa bosa olmaydi. | Doğru ama yüz yüze iletişimin yerini hiçbir şey alamaz. | Это так, но живое общение ничто не заменит. | That's true, but nothing can replace face-to-face communication. | 맞아요. 하지만 직접 만나는 소통을 대신할 수는 없어요.
+s | Qoʻshilaman. Shunday boʻlsa ham, yozib olingan darsni qayta koʻrish mumkin. | Katılıyorum. Yine de kaydedilen dersi tekrar izlemek mümkün. | Согласен. И всё же записанный урок можно посмотреть ещё раз. | I agree. Still, you can watch a recorded lesson again. | 동의해요. 그래도 녹화된 수업은 다시 볼 수 있잖아요.
+a | Mening ukam esa uyda diqqatini jamlay olmaydi. | Benim kardeşim ise evde odaklanamıyor. | А мой брат дома не может сосредоточиться. | My brother, though, can't concentrate at home. | 제 동생은 집에서 집중을 못 해요.
+s | Demak, muammo texnikada emas, intizomda. | Demek ki sorun teknolojide değil, disiplinde. | Значит, дело не в технике, а в дисциплине. | So the problem isn't technology but discipline. | 그러니까 문제는 기술이 아니라 규율이네요.
+a | Balki eng yaxshi yoʻl ikkalasini birlashtirishdir. | Belki en iyi yol ikisini birleştirmektir. | Может быть, лучший путь — совместить оба способа. | Maybe the best way is to combine the two. | 아마 두 가지를 합치는 게 가장 좋을 거예요.
+s | Toʻgʻri aytasiz: haftada ikki kun sinfda, qolgani uyda. | Haklısın: haftada iki gün sınıfta, gerisi evde. | Верно: два дня в неделю в классе, остальное дома. | You're right: two days a week in class, the rest at home. | 맞아요. 일주일에 이틀은 교실에서, 나머지는 집에서요.
+M | Soʻnggi yillarda masofaviy taʼlim butun dunyoda keng tarqaldi. | Son yıllarda uzaktan eğitim tüm dünyada yaygınlaştı. | В последние годы дистанционное обучение распространилось по всему миру. | In recent years, online learning has spread all over the world. | 최근 몇 년 동안 온라인 교육이 전 세계에 널리 퍼졌습니다.
+M | Uning asosiy afzalligi shundaki, talaba istalgan joyda va qulay vaqtda oʻqiy oladi. | Başlıca avantajı, öğrencinin istediği yerde ve uygun zamanda çalışabilmesidir. | Его главное преимущество в том, что учиться можно где угодно и в удобное время. | Its main advantage is that students can study anywhere and at a convenient time. | 가장 큰 장점은 학생이 어디서나 편한 시간에 공부할 수 있다는 것입니다.
+M | Shu bilan birga, bu usul kuchli intizom talab qiladi. | Bununla birlikte bu yöntem güçlü bir disiplin ister. | Вместе с тем этот способ требует строгой дисциплины. | At the same time, this method requires strong discipline. | 그러나 이 방법에는 강한 규율이 필요합니다.
+M | Oʻqituvchi yonida boʻlmagani uchun baʼzi talabalar darsni oxirigacha yetkazmaydi. | Öğretmen yanlarında olmadığı için bazı öğrenciler dersi tamamlamıyor. | Поскольку учителя нет рядом, некоторые студенты бросают курс на полпути. | Because there is no teacher beside them, some students do not finish the course. | 선생님이 옆에 없기 때문에 과정을 끝내지 못하는 학생도 있습니다.
+M | Shuning uchun koʻp maktablar ikki usulni birga qoʻllamoqda. | Bu nedenle birçok okul iki yöntemi birlikte kullanıyor. | Поэтому многие школы сочетают оба способа. | For this reason, many schools combine both methods. | 그래서 많은 학교가 두 방법을 함께 사용하고 있습니다.
+T+ | Masofaviy taʼlimda vaqtni tanlash osonroq. | Uzaktan eğitimde zaman seçmek daha kolaydır. | При дистанционном обучении легче выбрать время. | It is easier to choose your time with online learning. | 온라인 교육은 시간을 고르기가 더 쉽습니다.
+T- | Barcha talabalar kursni oxirigacha tugatadi. | Bütün öğrenciler kursu tamamlıyor. | Все студенты заканчивают курс. | All students finish the course. | 모든 학생이 과정을 끝냅니다.
+T+ | Koʻp maktablar ikkala usuldan foydalanadi. | Birçok okul iki yöntemi de kullanıyor. | Многие школы используют оба способа. | Many schools use both methods. | 많은 학교가 두 방법을 모두 사용합니다.
+S | Siz uchun qaysi usul qulayroq va nega? | Sizin için hangi yöntem daha uygun ve neden? | Какой способ удобнее для вас и почему? | Which method suits you better, and why? | 어느 방법이 더 편해요? 왜요?
+Y | Masofaviy taʼlimning ikkita afzalligi va bitta kamchiligini yozing. | Uzaktan eğitimin iki avantajını ve bir dezavantajını yazın. | Напишите два преимущества и один недостаток дистанционного обучения. | Write two advantages and one disadvantage of online learning. | 온라인 교육의 장점 두 가지와 단점 한 가지를 쓰세요.
+
+@s 2 | B2 | sprout | Yoshlar | Gençlik | Молодёжь | Young people | 청년
+L | yoshlar (oʻspirin va yigit-qizlar) | gençlik, gençler | молодёжь | young people | 청년
+L | ota-onalar | ebeveynler | родители (вместе) | parents (both) | 부모
+L | mustaqil | bağımsız | самостоятельный | independent | 독립적인
+L | bosim | baskı | давление | pressure | 압박
+L | orzu | hayal | мечта | dream | 꿈
+L | avlod | kuşak | поколение | generation | 세대
+L | qoʻllab-quvvatlamoq | desteklemek | поддерживать | to support | 지지하다
+L | tanlov | seçim | выбор | choice | 선택
+L | muvaffaqiyat | başarı | успех | success | 성공
+L | muvaffaqiyatsizlik | başarısızlık | неудача | failure | 실패
+L | qobiliyat | yetenek | способность | ability | 능력
+L | tavakkal qilmoq (xavfga bormoq) | risk almak | рисковать | to take a risk | 위험을 감수하다
+m | Singlim universitetni tashlab, oʻz ishini ochmoqchi. | Kız kardeşim üniversiteyi bırakıp kendi işini kurmak istiyor. | Моя сестра хочет бросить университет и открыть своё дело. | My sister wants to leave university and start her own business. | 제 여동생이 대학을 그만두고 사업을 하고 싶어 해요.
+z | Ota-onangiz bunga nima deyishyapti? | Anne baban buna ne diyor? | А что на это говорят ваши родители? | What do your parents say about it? | 부모님은 뭐라고 하세요?
+m | Onam qattiq qarshi, otam esa oʻylanib qoldi. | Annem kesinlikle karşı, babam ise düşünüyor. | Мама категорически против, а папа задумался. | My mother is strongly against it, and my father is thinking it over. | 어머니는 강하게 반대하시고 아버지는 고민 중이세요.
+z | Har bir avlod oldingisiga oʻxshamaydi. Rejasi bormi? | Her kuşak bir öncekine benzemez. Planı var mı? | Каждое поколение не похоже на предыдущее. А план у неё есть? | Every generation is different from the last. Does she have a plan? | 세대마다 생각이 다르죠. 계획은 있대요?
+m | Bor. U allaqachon internetda qoʻl ishlarini sotyapti. | Var. Şimdiden internette el işlerini satıyor. | Есть. Она уже продаёт в интернете свои изделия. | She does. She already sells her handmade things online. | 네. 벌써 인터넷에서 직접 만든 물건을 팔고 있어요.
+z | Unda oʻqishni tashlamasdan sinab koʻrsa boʻlmaydimi? | O zaman okulu bırakmadan denese olmaz mı? | Тогда почему бы не попробовать, не бросая учёбу? | Then couldn't she try it without leaving university? | 그럼 학교를 그만두지 않고 해 보면 안 돼요?
+m | Men ham shuni taklif qildim: bir yil ikkalasini birga olib borsin. | Ben de bunu önerdim: Bir yıl ikisini birlikte yürütsün. | Я тоже это предложила: пусть год совмещает. | That's what I suggested: do both for a year. | 저도 그렇게 제안했어요. 일 년 동안 둘 다 해 보라고요.
+z | Dono maslahat. Eng muhimi — u oʻzini yolgʻiz his qilmasin. | Akıllıca bir öneri. En önemlisi, kendini yalnız hissetmesin. | Мудрый совет. Главное, чтобы она не чувствовала себя одинокой. | Wise advice. The main thing is that she doesn't feel alone. | 현명한 조언이에요. 중요한 건 혼자라고 느끼지 않게 하는 거예요.
+M | Yoshlik — inson hayotidagi eng muhim qarorlar davri. | Gençlik, insan hayatında en önemli kararların dönemidir. | Молодость — время самых важных решений в жизни человека. | Youth is the time of the most important decisions in a person's life. | 청년기는 인생에서 가장 중요한 결정을 내리는 시기입니다.
+M | Kasb, turar joy va oila haqidagi savollar deyarli bir vaqtda paydo boʻladi. | Meslek, ev ve aile soruları neredeyse aynı anda ortaya çıkar. | Вопросы о профессии, жилье и семье возникают почти одновременно. | Questions about career, housing and family come up almost at the same time. | 직업, 집, 가정에 대한 문제가 거의 동시에 생깁니다.
+M | Baʼzi yoshlar bu bosimdan qiynaladi va oʻzini boshqalar bilan qiyoslaydi. | Bazı gençler bu baskıdan zorlanır ve kendini başkalarıyla kıyaslar. | Некоторым тяжело от этого давления, и они сравнивают себя с другими. | Some young people struggle with this pressure and compare themselves with others. | 어떤 청년들은 이 압박 때문에 힘들어하며 자신을 남과 비교합니다.
+M | Holbuki, har kimning yoʻli va tezligi boshqacha. | Oysa herkesin yolu ve hızı farklıdır. | Между тем у каждого свой путь и своя скорость. | Yet everyone has their own path and pace. | 그러나 사람마다 길과 속도가 다릅니다.
+M | Jamiyat ularga xato qilish va qayta boshlash imkonini berishi kerak. | Toplum onlara hata yapma ve yeniden başlama fırsatı vermelidir. | Общество должно дать им возможность ошибаться и начинать заново. | Society should give them the chance to make mistakes and start again. | 사회는 그들에게 실수하고 다시 시작할 기회를 주어야 합니다.
+T- | Yoshlikda muhim qarorlar kam boʻladi. | Gençlikte önemli karar az olur. | В молодости мало важных решений. | There are few important decisions in youth. | 청년기에는 중요한 결정이 적습니다.
+T+ | Baʼzi yoshlar oʻzini boshqalar bilan qiyoslaydi. | Bazı gençler kendini başkalarıyla kıyaslar. | Некоторые молодые люди сравнивают себя с другими. | Some young people compare themselves with others. | 자신을 남과 비교하는 청년도 있습니다.
+T+ | Har kimning tezligi har xil. | Herkesin hızı farklıdır. | У каждого своя скорость. | Everyone moves at a different pace. | 사람마다 속도가 다릅니다.
+S | Yigirma yoshingizga qaytsangiz, nimani boshqacha qilardingiz? | Yirmi yaşınıza dönseniz neyi farklı yapardınız? | Что бы вы сделали иначе, если бы вам снова было двадцать лет? | If you were twenty again, what would you do differently? | 다시 스무 살이 된다면 무엇을 다르게 하고 싶어요?
+Y | Universitetni tashlamoqchi boʻlgan doʻstingizga besh gapli maslahat yozing. | Üniversiteyi bırakmak isteyen arkadaşınıza beş cümlelik bir öğüt yazın. | Напишите совет из пяти предложений другу, который хочет бросить университет. | Write five sentences of advice to a friend who wants to leave university. | 대학을 그만두려는 친구에게 다섯 문장으로 조언을 쓰세요.
+
+@s 3 | B2 | landmark | Dunyo moʻjizalari | Dünya harikaları | Чудеса света | Wonders of the world | 세계의 불가사의
+L | moʻjiza (ajoyib obida) | harika (yapı) | чудо (памятник) | wonder | 불가사의
+L | qadimiy | antik, çok eski | древний | ancient | 고대의
+L | devor | duvar, sur | стена | wall | 벽
+L | qurilish | inşaat | строительство | construction | 건설
+L | meros | miras | наследие | heritage | 유산
+L | sayyoh | turist | турист | tourist | 관광객
+L | asr | yüzyıl | век, столетие | century | 세기
+L | saqlanib qolmoq | korunup kalmak | сохраниться | to survive | 보존되다
+L | sivilizatsiya | uygarlık | цивилизация | civilization | 문명
+L | muhandis | mühendis | инженер | engineer | 기술자
+L | tosh | taş | камень | stone | 돌
+L | balandlik | yükseklik | высота | height | 높이
+s | Bu suratni qayerda oldingiz? Juda ulugʻvor koʻrinadi! | Bu fotoğrafı nerede çektin? Çok görkemli görünüyor! | Где ты сделал это фото? Выглядит величественно! | Where did you take this photo? It looks magnificent! | 이 사진 어디에서 찍었어요? 정말 웅장해 보여요!
+a | Buyuk Xitoy devorida. Oʻtgan kuzda bordik. | Çin Seddi'nde. Geçen sonbahar gittik. | На Великой Китайской стене. Мы ездили прошлой осенью. | On the Great Wall of China. We went last autumn. | 만리장성에서요. 작년 가을에 갔어요.
+s | Uni kosmosdan koʻrish mumkin deyishadi, shu rostmi? | Uzaydan görülebildiğini söylüyorlar, doğru mu? | Говорят, её видно из космоса. Это правда? | They say you can see it from space. Is that true? | 우주에서도 보인다고 하던데, 정말이에요?
+a | Yoʻq, bu keng tarqalgan xato fikr. U uzun, lekin juda tor. | Hayır, bu yaygın bir yanlış. Uzun ama çok dar. | Нет, это распространённое заблуждение. Она длинная, но очень узкая. | No, that's a common myth. It's long but very narrow. | 아니요, 흔한 오해예요. 길지만 아주 좁거든요.
+s | Uni qancha vaqtda qurishgan? | Ne kadar sürede yapılmış? | За сколько времени её построили? | How long did it take to build? | 짓는 데 얼마나 걸렸어요?
+a | Bir necha asr davomida, turli sulolalar davrida. | Birkaç yüzyıl boyunca, farklı hanedanlar döneminde. | В течение нескольких веков, при разных династиях. | Several centuries, under different dynasties. | 여러 왕조에 걸쳐 수백 년이 걸렸어요.
+s | Zamonaviy texnikasiz buni tasavvur qilish qiyin. | Modern makineler olmadan bunu hayal etmek zor. | Без современной техники это трудно представить. | It's hard to imagine that without modern machines. | 현대 기계 없이 그랬다니 상상하기 어렵네요.
+a | Ha. U yerda turib, inson mehnatining kuchini his qilasan. | Evet. Orada durunca insan emeğinin gücünü hissediyorsun. | Да. Стоишь там и чувствуешь силу человеческого труда. | Yes. Standing there, you feel the power of human effort. | 맞아요. 거기 서 있으면 인간 노력의 힘이 느껴져요.
+M | Qadimgi yunon sayyohlari koʻrishga arziydigan yetti inshoot roʻyxatini tuzganlar. | Eski Yunan gezginleri görülmeye değer yedi yapının listesini hazırlamış. | Древнегреческие путешественники составили список семи сооружений, которые стоит увидеть. | Ancient Greek travellers made a list of seven structures worth seeing. | 고대 그리스 여행자들은 볼 만한 건축물 일곱 개의 목록을 만들었습니다.
+M | Ulardan bugungacha faqat Gizadagi katta ehrom saqlanib qolgan. | Bunlardan bugüne yalnızca Gize'deki Büyük Piramit kalmış. | Из них до наших дней сохранилась только Большая пирамида в Гизе. | Of these, only the Great Pyramid of Giza has survived to this day. | 그중 오늘날까지 남아 있는 것은 기자의 대피라미드뿐입니다.
+M | Qolganlari zilzila, yongʻin yoki urush tufayli yoʻq boʻlgan. | Diğerleri deprem, yangın ya da savaş yüzünden yok olmuş. | Остальные исчезли из-за землетрясений, пожаров или войн. | The others disappeared because of earthquakes, fires or wars. | 나머지는 지진이나 화재, 전쟁 때문에 사라졌습니다.
+M | 2007-yilda oʻtkazilgan ovoz berishda yangi yetti moʻjiza tanlandi. | 2007'de yapılan oylamada yeni yedi harika seçildi. | В 2007 году в ходе голосования выбрали новые семь чудес. | In 2007, seven new wonders were chosen by a vote. | 2007년에는 투표로 새로운 세계 7대 불가사의가 선정되었습니다.
+M | Bunday yodgorliklar bir xalqniki emas, butun insoniyatniki hisoblanadi. | Böyle eserler tek bir halkın değil, bütün insanlığın sayılır. | Такие памятники принадлежат не одному народу, а всему человечеству. | Monuments like these belong not to one nation but to all humanity. | 이러한 유적은 한 민족이 아니라 온 인류의 것으로 여겨집니다.
+T+ | Gizadagi katta ehrom hozir ham turibdi. | Gize'deki Büyük Piramit hâlâ ayakta. | Большая пирамида в Гизе стоит до сих пор. | The Great Pyramid of Giza is still standing. | 기자의 대피라미드는 지금도 남아 있습니다.
+T- | Birinchi roʻyxatda oʻnta inshoot bor edi. | İlk listede on yapı vardı. | В первом списке было десять сооружений. | There were ten structures on the first list. | 첫 목록에는 건축물이 열 개 있었습니다.
+T+ | Yangi moʻjizalar ovoz berish yoʻli bilan tanlangan. | Yeni harikalar oylamayla seçildi. | Новые чудеса выбрали голосованием. | The new wonders were chosen by a vote. | 새로운 불가사의는 투표로 뽑혔습니다.
+S | Yurtingizdagi qaysi yodgorlikni bu roʻyxatga qoʻshardingiz? | Ülkenizdeki hangi eseri bu listeye eklerdiniz? | Какой памятник вашей страны вы бы добавили в этот список? | Which monument in your country would you add to this list? | 여러분 나라의 어떤 유적을 이 목록에 넣고 싶어요?
+Y | Siz borgan tarixiy joyni besh gapda tasvirlang. | Gittiğiniz tarihî bir yeri beş cümleyle anlatın. | Опишите в пяти предложениях историческое место, где вы были. | Describe a historical place you have visited in five sentences. | 가 본 역사적인 장소를 다섯 문장으로 설명하세요.
+
+@s 4 | B2 | heart-pulse | Sogʻlom turmush | Sağlıklı yaşam | Здоровый образ жизни | A healthy lifestyle | 건강한 생활
+L | turmush tarzi | yaşam tarzı | образ жизни | lifestyle | 생활 방식
+L | ovqatlanish | beslenme | питание | nutrition | 영양
+L | odatni tashlash | alışkanlığı bırakmak | бросить привычку | to break a habit | 습관을 버리다
+L | muvozanat | denge | баланс | balance | 균형
+L | zararli | zararlı | вредный | harmful | 해로운
+L | foydali | yararlı | полезный | beneficial | 유익한
+L | uyqusizlik | uykusuzluk | бессонница | insomnia | 불면증
+L | jismoniy | fiziksel | физический | physical | 신체의
+L | ruhiy | ruhsal | душевный | mental | 정신의
+L | oldini olmoq | önlemek | предотвращать | to prevent | 예방하다
+L | kuch-quvvat | enerji | энергия, силы | energy | 기운
+L | asta-sekin | yavaş yavaş | постепенно | gradually | 점차
+z | Madina, yuzingizdan nur yogʻilyapti! Siringiz nima? | Madina, ışıl ışıl görünüyorsun! Sırrın ne? | Мадина, ты прямо сияешь! В чём твой секрет? | Madina, you look radiant! What's your secret? | 마디나 씨, 얼굴이 정말 좋아 보여요! 비결이 뭐예요?
+m | Hech qanday sir yoʻq. Uch oydan beri erta yotaman. | Sır falan yok. Üç aydır erken yatıyorum. | Никакого секрета. Я уже три месяца рано ложусь. | There's no secret. I've been going to bed early for three months. | 비결은 없어요. 석 달째 일찍 자고 있어요.
+z | Men ham urinib koʻrdim, lekin telefonni qoʻydan qoʻya olmadim. | Ben de denedim ama telefonu elimden bırakamadım. | Я тоже пробовала, но не могла оторваться от телефона. | I tried too, but I couldn't put my phone down. | 저도 해 봤는데 휴대폰을 놓을 수가 없었어요.
+m | Uni boshqa xonada qoldiring. Menga shu yordam berdi. | Onu başka odada bırak. Bana bu yardımcı oldu. | Оставляй его в другой комнате. Мне это помогло. | Leave it in another room. That's what helped me. | 다른 방에 두세요. 저는 그게 도움이 됐어요.
+z | Ovqatni ham oʻzgartirdingizmi? | Beslenmeni de değiştirdin mi? | А питание ты тоже изменила? | Did you change what you eat too? | 먹는 것도 바꿨어요?
+m | Hech narsani butunlay taqiqlamadim, faqat shirinlikni kamaytirdim. | Hiçbir şeyi tamamen yasaklamadım, sadece tatlıyı azalttım. | Я ничего себе полностью не запрещала, просто стала есть меньше сладкого. | I didn't ban anything completely. I just eat fewer sweets. | 완전히 끊은 건 없고 단것만 줄였어요.
+z | Sport zaliga vaqt topa olmasam-chi? | Peki spor salonuna vakit bulamazsam? | А если у меня нет времени на спортзал? | And what if I don't have time for the gym? | 헬스장에 갈 시간이 없으면요?
+m | Lift oʻrniga zinadan chiqing. Kichik qadamdan boshlash kifoya. | Asansör yerine merdiveni kullan. Küçük bir adımla başlamak yeter. | Ходи по лестнице вместо лифта. Достаточно начать с малого. | Take the stairs instead of the lift. Starting small is enough. | 엘리베이터 대신 계단을 이용하세요. 작은 것부터 시작하면 돼요.
+M | Sogʻliq deganda faqat kasal boʻlmaslik tushunilmaydi. | Sağlık denince yalnızca hasta olmamak anlaşılmaz. | Здоровье — это не только отсутствие болезней. | Health does not only mean not being ill. | 건강이란 단지 병이 없는 것만을 뜻하지 않습니다.
+M | U tana, ruh va insoniy munosabatlar oʻrtasidagi muvozanatdir. | Beden, ruh ve insan ilişkileri arasındaki dengedir. | Это равновесие между телом, душой и отношениями с людьми. | It is a balance between body, mind and human relationships. | 건강은 몸과 마음, 인간관계 사이의 균형입니다.
+M | Mutaxassislar yetarli uyqu va kundalik harakatni eng muhim asos deb biladi. | Uzmanlar yeterli uykuyu ve günlük hareketi en önemli temel sayıyor. | Специалисты считают важнейшей основой достаточный сон и ежедневное движение. | Experts see enough sleep and daily movement as the most important basis. | 전문가들은 충분한 수면과 매일의 움직임을 가장 중요한 기본으로 봅니다.
+M | Keskin oʻzgarishlar uzoq davom etmaydi, kichik odatlar esa qoladi. | Ani değişiklikler uzun sürmez, küçük alışkanlıklar ise kalır. | Резкие перемены недолговечны, а маленькие привычки остаются. | Sudden changes do not last, but small habits stay. | 갑작스러운 변화는 오래가지 않지만 작은 습관은 남습니다.
+M | Shu sababli bir vaqtda faqat bitta odatni oʻzgartirgan maʼqul. | Bu yüzden aynı anda yalnızca bir alışkanlığı değiştirmek daha iyidir. | Поэтому лучше менять только одну привычку за раз. | That is why it is better to change only one habit at a time. | 그래서 한 번에 한 가지 습관만 바꾸는 것이 좋습니다.
+T- | Sogʻliq faqat tanaga bogʻliq. | Sağlık yalnızca bedene bağlıdır. | Здоровье зависит только от тела. | Health depends only on the body. | 건강은 몸에만 달려 있습니다.
+T+ | Yetarli uxlash muhim. | Yeterince uyumak önemlidir. | Важно достаточно спать. | It is important to get enough sleep. | 충분히 자는 것이 중요합니다.
+T- | Hamma odatni birdaniga oʻzgartirish kerak. | Bütün alışkanlıkları aynı anda değiştirmek gerekir. | Нужно менять все привычки сразу. | You should change all your habits at once. | 모든 습관을 한꺼번에 바꿔야 합니다.
+S | Qaysi odatingizni oʻzgartirmoqchisiz? | Hangi alışkanlığınızı değiştirmek istersiniz? | Какую свою привычку вы хотели бы изменить? | Which of your habits would you like to change? | 어떤 습관을 바꾸고 싶어요?
+Y | Oʻzingiz uchun bir haftalik oddiy odatlar rejasini yozing. | Kendiniz için bir haftalık basit bir alışkanlık planı yazın. | Составьте для себя простой план привычек на неделю. | Write yourself a simple plan of habits for one week. | 일주일 동안 실천할 간단한 습관 계획을 쓰세요.
+
+@s 5 | B2 | thermometer-sun | Iqlim oʻzgarishi | İklim değişikliği | Изменение климата | Climate change | 기후 변화
+L | iqlim | iklim | климат | climate | 기후
+L | harorat | sıcaklık | температура воздуха | temperature | 기온
+L | qurgʻoqchilik | kuraklık | засуха | drought | 가뭄
+L | ifloslanish | kirlilik | загрязнение | pollution | 오염
+L | chiqindi | atık | отходы | waste | 쓰레기
+L | quyosh energiyasi | güneş enerjisi | солнечная энергия | solar energy | 태양 에너지
+L | tejamoq | tasarruf etmek | экономить | to save (resources) | 절약하다
+L | muzlik | buzul | ледник | glacier | 빙하
+L | sabab boʻlmoq | yol açmak | вызывать, приводить к | to cause | 일으키다
+L | oqibat | sonuç (kötü) | последствие | consequence | 영향
+L | hosil | hasat, ürün | урожай | harvest | 수확
+L | hukumat | hükümet | правительство | government | 정부
+a | Bu yozgi issiq esingizdami? Bunaqasini hech koʻrmaganman. | Bu yazki sıcağı hatırlıyor musun? Böylesini hiç görmedim. | Помнишь жару этим летом? Такой я ещё не видел. | Remember the heat this summer? I've never seen anything like it. | 이번 여름 더위 기억나요? 그런 더위는 처음이었어요.
+z | Ha. Amakimning dalasida hosil yarmiga kamaydi. | Evet. Amcamın tarlasında ürün yarı yarıya azaldı. | Да. У моего дяди на поле урожай уменьшился вдвое. | Yes. My uncle's harvest fell by half. | 네. 삼촌 밭에서는 수확이 절반으로 줄었어요.
+a | Bu shunchaki issiq yil edimi yoki iqlim oʻzgaryaptimi? | Bu sadece sıcak bir yıl mıydı, yoksa iklim mi değişiyor? | Это был просто жаркий год или меняется климат? | Was it just a hot year, or is the climate changing? | 그냥 더운 해였을까요, 아니면 기후가 변하고 있는 걸까요?
+z | Bitta yil hech narsani isbotlamaydi, lekin oʻn yilliklar buni aniq koʻrsatyapti. | Tek bir yıl bir şey kanıtlamaz ama on yıllar bunu açıkça gösteriyor. | Один год ничего не доказывает, но десятилетия ясно это показывают. | One year proves nothing, but the decades show it clearly. | 한 해만으로는 알 수 없지만, 수십 년의 자료가 분명히 보여 주고 있어요.
+a | Unda nega davlatlar tezroq harakat qilmayapti? | O zaman devletler neden daha hızlı davranmıyor? | Тогда почему страны не действуют быстрее? | Then why aren't countries acting faster? | 그럼 왜 나라들이 더 빨리 움직이지 않을까요?
+z | Chunki oʻzgarish qimmat, foydasi esa darhol koʻrinmaydi. | Çünkü değişim pahalı, yararı ise hemen görünmüyor. | Потому что перемены стоят дорого, а польза видна не сразу. | Because change is expensive and the benefits aren't immediate. | 변화에는 돈이 많이 들고 효과는 바로 보이지 않으니까요.
+a | Qoʻshnim tomiga quyosh paneli oʻrnatdi. Tok puli ancha kamayibdi. | Komşum çatısına güneş paneli taktı. Elektrik faturası epey düşmüş. | Мой сосед поставил на крышу солнечные панели. Говорит, счёт за свет сильно уменьшился. | My neighbour put solar panels on his roof. He says his bill has gone down a lot. | 이웃이 지붕에 태양광 패널을 달았는데 전기 요금이 많이 줄었대요.
+z | Mana, foyda ham, tabiatga yordam ham! | İşte hem kazanç hem doğaya yardım! | Вот вам и выгода, и помощь природе! | There you go: good for the wallet and for nature! | 돈도 아끼고 자연도 돕고, 좋네요!
+M | Olimlarning aytishicha, Yer yuzidagi oʻrtacha harorat asta-sekin koʻtarilmoqda. | Bilim insanlarına göre dünyanın ortalama sıcaklığı yavaş yavaş yükseliyor. | По словам учёных, средняя температура на Земле постепенно растёт. | According to scientists, the average temperature on Earth is gradually rising. | 과학자들에 따르면 지구의 평균 기온이 점차 오르고 있습니다.
+M | Buning asosiy sababi — neft, gaz va koʻmir yoqilganda chiqadigan gazlar. | Bunun başlıca nedeni petrol, gaz ve kömür yakılınca çıkan gazlardır. | Главная причина — газы, которые выделяются при сжигании нефти, газа и угля. | The main cause is the gases released when oil, gas and coal are burned. | 주된 원인은 석유와 가스, 석탄을 태울 때 나오는 기체입니다.
+M | Natijada muzliklar erimoqda, qurgʻoqchilik va suv toshqinlari koʻpaymoqda. | Sonuçta buzullar eriyor, kuraklık ve seller artıyor. | В результате тают ледники, учащаются засухи и наводнения. | As a result, glaciers are melting, and droughts and floods are becoming more frequent. | 그 결과 빙하가 녹고 가뭄과 홍수가 늘고 있습니다.
+M | Oʻzgarishni butunlay toʻxtatish qiyin, lekin uni sekinlashtirish mumkin. | Değişimi tamamen durdurmak zor ama yavaşlatmak mümkün. | Полностью остановить изменения трудно, но замедлить их можно. | It is hard to stop the change completely, but it can be slowed down. | 변화를 완전히 멈추기는 어렵지만 늦출 수는 있습니다.
+M | Buning uchun hukumatlar ham, oddiy odamlar ham masʼuliyatni boʻlishishi kerak. | Bunun için hem hükümetler hem de sıradan insanlar sorumluluğu paylaşmalıdır. | Для этого ответственность должны разделить и правительства, и обычные люди. | For this, both governments and ordinary people must share the responsibility. | 이를 위해 정부와 시민이 함께 책임을 나누어야 합니다.
+T+ | Muzliklar erimoqda. | Buzullar eriyor. | Ледники тают. | Glaciers are melting. | 빙하가 녹고 있습니다.
+T- | Iqlim oʻzgarishini sekinlashtirib boʻlmaydi. | İklim değişikliğini yavaşlatmak imkânsızdır. | Изменение климата нельзя замедлить. | Climate change cannot be slowed down. | 기후 변화는 늦출 수 없습니다.
+T- | Faqat hukumatlar masʼul. | Yalnızca hükümetler sorumludur. | Ответственны только правительства. | Only governments are responsible. | 정부만 책임이 있습니다.
+S | Shahringizda ob-havo qanday oʻzgardi? | Şehrinizde hava nasıl değişti? | Как изменилась погода в вашем городе? | How has the weather changed in your city? | 여러분의 도시는 날씨가 어떻게 변했어요?
+Y | Uyda energiya tejashning uchta yoʻlini yozing. | Evde enerji tasarrufunun üç yolunu yazın. | Напишите три способа экономить энергию дома. | Write down three ways to save energy at home. | 집에서 에너지를 절약하는 방법 세 가지를 쓰세요.
+
+@s 6 | B2 | triangle-alert | Tabiiy ofatlar | Doğal afetler | Стихийные бедствия | Natural disasters | 자연재해
+L | zilzila | deprem | землетрясение | earthquake | 지진
+L | suv toshqini | sel | наводнение | flood | 홍수
+L | yongʻin | yangın | пожар | fire (disaster) | 화재
+L | boʻron | fırtına | буря | storm | 폭풍
+L | xavf | tehlike | опасность | danger | 위험
+L | qutqaruvchi | kurtarma görevlisi | спасатель | rescuer | 구조대원
+L | boshpana | barınak | укрытие, приют | shelter | 대피소
+L | zarar koʻrmoq | zarar görmek | пострадать | to suffer damage | 피해를 입다
+L | ogohlantirish | uyarı | предупреждение | warning | 경고
+L | vahima | panik | паника | panic | 공황
+L | koʻngilli | gönüllü | доброволец | volunteer | 자원봉사자
+L | yer silkinishi | sarsıntı | подземный толчок | tremor | 진동
+m | Kecha tunda yer qimirlaganini sezdingizmi? | Dün gece sarsıntıyı hissettin mi? | Ты почувствовал ночью толчок? | Did you feel the tremor last night? | 어젯밤에 땅이 흔들린 거 느꼈어요?
+s | Ha, chiroqlar tebranib ketdi. Bolalar juda qoʻrqdi. | Evet, lambalar sallandı. Çocuklar çok korktu. | Да, лампы закачались. Дети очень испугались. | Yes, the lamps were swinging. The children were terrified. | 네, 전등이 흔들렸어요. 아이들이 많이 놀랐어요.
+m | Siz nima qildingiz? | Siz ne yaptınız? | И что вы сделали? | What did you do? | 어떻게 했어요?
+s | Stol ostiga kirib, boshimizni yopdik va silkinish toʻxtashini kutdik. | Masanın altına girip başımızı koruduk ve sarsıntının bitmesini bekledik. | Залезли под стол, закрыли голову и ждали, пока толчки прекратятся. | We got under the table, covered our heads and waited for it to stop. | 책상 밑에 들어가 머리를 감싸고 진동이 멈출 때까지 기다렸어요.
+m | Juda toʻgʻri! Men esa vahimaga tushib, liftga yugurdim. | Çok doğru! Ben ise paniğe kapılıp asansöre koştum. | Очень правильно! А я запаниковала и побежала к лифту. | Exactly right! I panicked and ran to the lift. | 잘했어요! 저는 당황해서 엘리베이터로 뛰어갔어요.
+s | Liftga kirish xavfli: tok oʻchsa, qamalib qolasiz. | Asansöre binmek tehlikeli: Elektrik kesilirse mahsur kalırsın. | В лифт заходить опасно: если отключат свет, застрянешь. | The lift is dangerous: if the power goes out, you'll be trapped. | 엘리베이터는 위험해요. 정전되면 갇혀요.
+m | Endi bilaman. Favqulodda sumka ham tayyorlab qoʻydim. | Artık biliyorum. Bir acil durum çantası da hazırladım. | Теперь я знаю. Я и тревожную сумку собрала. | Now I know. I've packed an emergency bag too. | 이제 알아요. 비상 가방도 준비해 뒀어요.
+s | Barakalla. Suv, hujjat, dori va fonar esdan chiqmasin. | Aferin. Su, belge, ilaç ve feneri unutma. | Молодец. Не забудь воду, документы, лекарства и фонарик. | Well done. Don't forget water, documents, medicine and a torch. | 잘했어요. 물, 서류, 약, 손전등을 잊지 마세요.
+M | Tabiiy ofatlarni toʻxtata olmaymiz, ammo ularga tayyorlana olamiz. | Doğal afetleri durduramayız ama onlara hazırlanabiliriz. | Мы не можем остановить стихию, но можем к ней подготовиться. | We cannot stop natural disasters, but we can prepare for them. | 자연재해를 막을 수는 없지만 대비할 수는 있습니다.
+M | Mustahkam bino va erta ogohlantirish minglab odamning hayotini saqlaydi. | Sağlam binalar ve erken uyarı binlerce insanın hayatını kurtarır. | Прочные здания и раннее предупреждение спасают тысячи жизней. | Strong buildings and early warnings save thousands of lives. | 튼튼한 건물과 빠른 경보가 수천 명의 목숨을 구합니다.
+M | Har bir oila uchrashish joyini va muhim raqamlarni oldindan kelishib olishi lozim. | Her aile buluşma yerini ve önemli numaraları önceden belirlemelidir. | Каждой семье следует заранее договориться о месте встречи и важных номерах. | Every family should agree in advance on a meeting place and important numbers. | 가족마다 만날 장소와 중요한 전화번호를 미리 정해야 합니다.
+M | Ofatdan keyin eng koʻp yordamni koʻpincha qoʻshnilar beradi. | Afetten sonra en büyük yardımı çoğu zaman komşular yapar. | После бедствия чаще всего больше всех помогают соседи. | After a disaster, it is often the neighbours who help the most. | 재해가 난 뒤에는 이웃이 가장 큰 도움을 줄 때가 많습니다.
+M | Shuning uchun ahil mahalla — eng yaxshi himoya. | Bu yüzden dayanışma içindeki bir mahalle en iyi korumadır. | Поэтому дружный квартал — лучшая защита. | That is why a close community is the best protection. | 그래서 사이좋은 동네가 가장 좋은 보호막입니다.
+T- | Zilzila paytida liftga kirish kerak. | Deprem sırasında asansöre binmek gerekir. | Во время землетрясения нужно зайти в лифт. | You should get into a lift during an earthquake. | 지진이 나면 엘리베이터를 타야 합니다.
+T+ | Oila uchrashish joyini oldindan bilishi kerak. | Aile buluşma yerini önceden bilmelidir. | Семья должна заранее знать место встречи. | A family should know its meeting place in advance. | 가족은 만날 장소를 미리 알아야 합니다.
+T+ | Qoʻshnilar koʻpincha katta yordam beradi. | Komşular çoğu zaman çok yardım eder. | Соседи часто очень помогают. | Neighbours often help a great deal. | 이웃이 큰 도움을 줄 때가 많습니다.
+S | Oilangiz favqulodda holatga tayyormi? | Aileniz acil duruma hazır mı? | Ваша семья готова к чрезвычайной ситуации? | Is your family ready for an emergency? | 여러분의 가족은 비상 상황에 준비되어 있어요?
+Y | Favqulodda sumkaga nimalar solinishini va sababini yozing. | Acil durum çantasına neler koyacağınızı ve nedenini yazın. | Напишите, что вы положите в тревожную сумку и почему. | Write what you would put in an emergency bag and why. | 비상 가방에 무엇을 넣을지, 그 이유는 무엇인지 쓰세요.
+
+@s 7 | B2 | smartphone | Telefon zararlari | Telefonun zararları | Вред телефона | The harm phones can do | 휴대폰의 해로움
+L | qaramlik | bağımlılık | зависимость | addiction | 중독
+L | bildirishnoma | bildirim | уведомление | notification | 알림
+L | eʼtibor | dikkat | внимание | attention | 주의
+L | koʻrish qobiliyati | görme yetisi | зрение | eyesight | 시력
+L | cheklamoq | sınırlamak | ограничивать | to limit | 제한하다
+L | behuda | boşuna | напрасно | in vain | 헛되이
+L | yuzma-yuz | yüz yüze | лицом к лицу | face to face | 얼굴을 맞대고
+L | nazorat qilmoq | denetlemek | контролировать | to control | 통제하다
+L | isbotlamoq | kanıtlamak | доказывать | to prove | 증명하다
+L | charchoq | yorgunluk | усталость | tiredness | 피로
+L | kechiktirmoq | ertelemek | откладывать | to put off | 미루다
+L | boʻsh vaqt mashgʻuloti | boş zaman etkinliği | досуг | leisure activity | 여가 활동
+s | Aziz, dasturxon atrofida ham telefonga qarab oʻtiribsiz. | Aziz, sofrada bile telefona bakıyorsun. | Азиз, ты даже за столом смотришь в телефон. | Aziz, you're looking at your phone even at the table. | 아지즈 씨, 밥 먹을 때도 휴대폰을 보네요.
+a | Kechirasiz, ishdan muhim xabar kutyapman. | Affedersin, işten önemli bir mesaj bekliyorum. | Извини, жду важное сообщение с работы. | Sorry, I'm waiting for an important message from work. | 미안해요. 회사에서 올 중요한 메시지를 기다리고 있어요.
+s | Kecha ham shunday degandingiz. Kuniga necha soat ishlatasiz? | Dün de öyle demiştin. Günde kaç saat kullanıyorsun? | Ты и вчера так говорил. Сколько часов в день ты им пользуешься? | You said that yesterday too. How many hours a day do you use it? | 어제도 그랬잖아요. 하루에 몇 시간이나 써요?
+a | Koʻrib chiqay... Oʻ, olti soat ekan! Ishonmayman. | Bakayım... Aa, altı saatmiş! İnanamıyorum. | Сейчас посмотрю... Ого, шесть часов! Не верится. | Let me check... Oh, six hours! I can't believe it. | 잠깐 볼게요... 어, 여섯 시간이네요! 믿을 수가 없어요.
+s | Koʻpchilik shunday. Men ham bildirishnomalarni oʻchirib qutuldim. | Çoğu insan öyle. Ben de bildirimleri kapatarak kurtuldum. | У большинства так. Меня спасло то, что я отключил уведомления. | Most people are like that. Turning off notifications is what saved me. | 다들 그래요. 저는 알림을 꺼서 벗어났어요.
+a | Muhim narsani oʻtkazib yuborishdan qoʻrqmaysizmi? | Önemli bir şeyi kaçırmaktan korkmuyor musun? | А ты не боишься пропустить что-то важное? | Aren't you afraid of missing something important? | 중요한 걸 놓칠까 봐 걱정 안 돼요?
+s | Haqiqatan muhim boʻlsa, qoʻngʻiroq qilishadi. | Gerçekten önemliyse ararlar. | Если действительно важно, позвонят. | If it's really important, they'll call. | 정말 중요하면 전화하겠죠.
+a | Mantiqan toʻgʻri. Bugun kechqurun telefonsiz oʻtiraman. | Mantıklı. Bu akşam telefonsuz oturacağım. | Логично. Сегодня вечером посижу без телефона. | That makes sense. I'll spend this evening without my phone. | 맞는 말이에요. 오늘 저녁은 휴대폰 없이 지내 볼게요.
+M | Telefon hayotimizni yengillashtirdi, buni inkor etib boʻlmaydi. | Telefon hayatımızı kolaylaştırdı, bu inkâr edilemez. | Телефон облегчил нашу жизнь, этого нельзя отрицать. | Phones have made our lives easier; that cannot be denied. | 휴대폰이 생활을 편하게 해 준 것은 부정할 수 없습니다.
+M | Biroq meʼyoridan ortiq ishlatilsa, u uyqu, koʻz va diqqatga zarar yetkazadi. | Ancak aşırı kullanılırsa uykuya, göze ve dikkate zarar verir. | Однако при чрезмерном использовании он вредит сну, глазам и вниманию. | However, if used too much, they harm sleep, eyes and attention. | 그러나 지나치게 쓰면 수면과 눈, 집중력에 해롭습니다.
+M | Bolalar uchun xavf yanada katta, chunki ularda odatlar endi shakllanmoqda. | Çocuklar için tehlike daha büyük, çünkü alışkanlıkları yeni oluşuyor. | Для детей опасность ещё больше, ведь их привычки только формируются. | The danger is even greater for children, because their habits are still forming. | 아이들은 습관이 아직 만들어지는 중이라 위험이 더 큽니다.
+M | Taqiqlashdan koʻra, oila uchun umumiy qoida kiritish foydaliroq. | Yasaklamaktansa aile için ortak kural koymak daha yararlıdır. | Полезнее не запрещать, а ввести общее правило для семьи. | Setting a shared family rule works better than banning phones. | 금지하는 것보다 가족이 함께 지킬 규칙을 만드는 것이 더 낫습니다.
+M | Kattalar oʻzi amal qilmagan qoidaga bolalar ham amal qilmaydi. | Büyüklerin uymadığı kurala çocuklar da uymaz. | Правило, которое не соблюдают взрослые, не будут соблюдать и дети. | Children will not follow a rule that adults do not follow themselves. | 어른이 지키지 않는 규칙은 아이도 지키지 않습니다.
+T- | Matnga koʻra, telefonning hech foydasi yoʻq. | Metne göre telefonun hiç yararı yoktur. | По тексту, от телефона нет никакой пользы. | According to the text, phones have no benefits. | 글에 따르면 휴대폰은 좋은 점이 없습니다.
+T+ | Umumiy qoida taqiqdan foydaliroq. | Ortak kural yasaktan daha yararlıdır. | Общее правило полезнее запрета. | A shared rule works better than a ban. | 함께 만든 규칙이 금지보다 낫습니다.
+T+ | Bolalar kattalardan namuna oladi. | Çocuklar büyükleri örnek alır. | Дети берут пример со взрослых. | Children follow the example of adults. | 아이들은 어른을 본받습니다.
+S | Telefonsiz bir kun yashay olasizmi? | Bir gün telefonsuz yaşayabilir misiniz? | Могли бы вы прожить день без телефона? | Could you live without your phone for a day? | 하루 동안 휴대폰 없이 살 수 있어요?
+Y | Oilangiz uchun telefondan foydalanishning uchta qoidasini yozing. | Aileniz için telefon kullanımıyla ilgili üç kural yazın. | Напишите для семьи три правила пользования телефоном. | Write three rules for phone use in your family. | 가족을 위한 휴대폰 사용 규칙 세 가지를 쓰세요.
+
+@s 8 | B2 | messages-square | Tarmoqda odob | Sosyal medya adabı | Этикет в соцсетях | Manners online | 온라인 예절
+L | obunachi | takipçi | подписчик | follower | 구독자
+L | haqorat | hakaret | оскорбление | insult | 모욕
+L | shaxsiy hayot | özel hayat | личная жизнь | private life | 사생활
+L | mish-mish | dedikodu, söylenti | слух | rumour | 소문
+L | ruxsat | izin | разрешение | permission | 허락
+L | xushmuomala | nazik | вежливый | polite | 예의 바른
+L | qoʻpol | kaba | грубый | rude | 무례한
+L | javobgarlik | mesuliyet | ответственность за поступок | accountability | 책임
+L | tanqid | eleştiri | критика | criticism | 비판
+L | eʼtibor bermaslik | görmezden gelmek | игнорировать | to ignore | 무시하다
+L | bloklamoq | engellemek | блокировать | to block | 차단하다
+L | tarqatmoq | yaymak | распространять | to spread | 퍼뜨리다
+z | Kimdir mening suratimni soʻramasdan joylabdi. | Biri fotoğrafımı sormadan paylaşmış. | Кто-то выложил мою фотографию без спроса. | Someone posted my photo without asking. | 누가 제 사진을 묻지도 않고 올렸어요.
+m | Rostdanmi? Uni taniysizmi? | Gerçekten mi? Onu tanıyor musun? | Правда? Ты его знаешь? | Really? Do you know them? | 정말요? 아는 사람이에요?
+z | Ha, hamkasbim. Yomon niyati yoʻq edi, lekin menga yoqmadi. | Evet, iş arkadaşım. Niyeti kötü değildi ama hoşuma gitmedi. | Да, это коллега. Он не хотел ничего плохого, но мне неприятно. | Yes, a colleague. He meant no harm, but I didn't like it. | 네, 회사 동료예요. 나쁜 뜻은 없었지만 기분이 안 좋았어요.
+m | Izohda yozmang, shaxsiy xabarda ayting. Shunda uyalib qolmaydi. | Yoruma yazma, özel mesajla söyle. Böylece mahcup olmaz. | Не пиши в комментариях, скажи в личном сообщении. Так ему не будет неловко. | Don't write it in the comments. Send a private message so he isn't embarrassed. | 댓글에 쓰지 말고 개인 메시지로 말하세요. 그래야 민망하지 않죠.
+z | Toʻgʻri. Omma oldida tanqid qilish odobdan emas. | Doğru. Herkesin önünde eleştirmek nezaketsizliktir. | Верно. Критиковать при всех невежливо. | True. It isn't polite to criticise someone in public. | 맞아요. 모두 앞에서 비판하는 건 예의가 아니죠.
+m | Menga esa bir notanish odam haqorat yozdi. | Bana ise tanımadığım biri hakaret yazdı. | А мне незнакомый человек написал оскорбление. | A stranger sent me an insult. | 저한테는 모르는 사람이 욕을 썼어요.
+z | Javob berdingizmi? | Cevap verdin mi? | Ты ответила? | Did you answer? | 답장했어요?
+m | Yoʻq, blokladim. Baʼzan jim turish eng yaxshi javob. | Hayır, engelledim. Bazen en iyi cevap susmaktır. | Нет, заблокировала. Иногда молчание — лучший ответ. | No, I blocked them. Sometimes silence is the best answer. | 아니요, 차단했어요. 때로는 침묵이 가장 좋은 대답이에요.
+M | Biz yozayotgan har bir ekran ortida haqiqiy inson turadi. | Yazdığımız her ekranın arkasında gerçek bir insan vardır. | За каждым экраном, которому мы пишем, стоит настоящий человек. | Behind every screen we write to there is a real person. | 우리가 글을 쓰는 화면 뒤에는 진짜 사람이 있습니다.
+M | Yuziga ayta olmaydigan gapni unga yozmagan maʼqul. | Yüzüne söyleyemeyeceğimiz bir şeyi ona yazmamak gerekir. | То, что нельзя сказать в лицо, лучше и не писать. | If you couldn't say it to someone's face, it is better not to write it. | 얼굴을 보고 못 할 말은 쓰지 않는 것이 좋습니다.
+M | Xabarni ulashishdan oldin uning manbasini tekshirish lozim. | Bir haberi paylaşmadan önce kaynağını kontrol etmek gerekir. | Прежде чем делиться новостью, следует проверить её источник. | Before sharing a piece of news, you should check its source. | 소식을 공유하기 전에 출처를 확인해야 합니다.
+M | Oʻchirilgan yozuv ham kimningdir telefonida saqlanib qolishi mumkin. | Silinen bir yazı bile birinin telefonunda kalabilir. | Даже удалённая запись может сохраниться в чьём-то телефоне. | Even a deleted post may stay on someone's phone. | 지운 글도 누군가의 휴대폰에 남아 있을 수 있습니다.
+M | Odob — ekran ortida ham odob. | Nezaket ekran arkasında da nezakettir. | Вежливость остаётся вежливостью и по ту сторону экрана. | Good manners are still good manners behind a screen. | 화면 뒤에서도 예의는 예의입니다.
+T+ | Xabar manbasini tekshirish kerak. | Haberin kaynağını kontrol etmek gerekir. | Источник новости нужно проверять. | You should check the source of the news. | 소식의 출처를 확인해야 합니다.
+T- | Oʻchirilgan yozuv butunlay yoʻqoladi. | Silinen yazı tamamen yok olur. | Удалённая запись исчезает полностью. | A deleted post disappears completely. | 지운 글은 완전히 사라집니다.
+T- | Internetda qoʻpollik qilish mumkin. | İnternette kaba olmak serbesttir. | В интернете можно грубить. | It is fine to be rude online. | 인터넷에서는 무례해도 됩니다.
+S | Haqoratli izohga qanday javob berardingiz? | Hakaret içeren bir yoruma nasıl cevap verirdiniz? | Как бы вы ответили на оскорбительный комментарий? | How would you respond to an insulting comment? | 모욕적인 댓글에 어떻게 대답하겠어요?
+Y | Suratingizni oʻchirishni soʻrab muloyim xabar yozing. | Fotoğrafınızın silinmesini isteyen kibar bir mesaj yazın. | Напишите вежливое сообщение с просьбой удалить вашу фотографию. | Write a polite message asking someone to delete your photo. | 사진을 지워 달라고 부탁하는 공손한 메시지를 쓰세요.
+
+@s 9 | B2+ | cpu | Sunʼiy intellekt | Yapay zekâ | Искусственный интеллект | Artificial intelligence | 인공지능
+L | sunʼiy intellekt (SI) | yapay zekâ | искусственный интеллект | artificial intelligence | 인공지능
+L | vazifa (bajariladigan) | görev | задача | task | 과제
+L | ish oʻrni | iş imkânı | рабочее место | job, workplace | 일자리
+L | almashinuv (almashtirish jarayoni) | değişim süreci | процесс замены | replacement | 대체
+L | ijodkorlik | yaratıcılık | творчество | creativity | 창의력
+L | maʼlumotlar | veri | данные | data | 데이터
+L | ishonchli | güvenilir | надёжный | reliable | 믿을 만한
+L | tahlil | analiz | анализ | analysis | 분석
+L | oldindan aytmoq | öngörmek | предсказывать | to predict | 예측하다
+L | maxfiylik | gizlilik | конфиденциальность | privacy | 개인정보 보호
+L | qarorga taʼsir qilmoq | kararı etkilemek | влиять на решение | to influence a decision | 결정에 영향을 주다
+L | rivojlanish | gelişme | развитие | development | 발전
+a | Hisobotingizni sunʼiy intellekt yozdimi? Juda silliq chiqibdi. | Raporunu yapay zekâ mı yazdı? Çok akıcı olmuş. | Твой отчёт написал искусственный интеллект? Очень уж гладко. | Did AI write your report? It reads very smoothly. | 보고서를 인공지능이 썼어요? 아주 매끄럽네요.
+m | Rejasini oʻzim tuzdim, u faqat uslubini tuzatdi. | Planını ben yaptım, o yalnızca üslubu düzeltti. | План составила я сама, он только поправил стиль. | I made the plan myself. It only improved the style. | 계획은 제가 세웠고 인공지능은 문체만 고쳤어요.
+a | Undagi raqamlarni tekshirdingizmi? U baʼzan ishonch bilan yanglishadi. | İçindeki rakamları kontrol ettin mi? Bazen kendinden emin yanılıyor. | А цифры ты проверила? Он иногда уверенно ошибается. | Did you check the numbers? Sometimes it's confidently wrong. | 숫자는 확인했어요? 가끔 자신 있게 틀리거든요.
+m | Albatta. Uchta xatosini topdim. | Tabii. Üç hatasını buldum. | Конечно. Нашла три ошибки. | Of course. I found three mistakes. | 그럼요. 오류를 세 개 찾았어요.
+a | Baribir, menda bitta savol bor: u bizning ishimizni olib qoʻymaydimi? | Yine de bir sorum var: İşimizi elimizden almaz mı? | И всё же у меня вопрос: не отнимет ли он у нас работу? | Still, I have one question: won't it take our jobs? | 그래도 궁금해요. 우리 일자리를 빼앗지는 않을까요?
+m | Baʼzi vazifalarni oladi, lekin yangi kasblar ham paydo boʻladi. | Bazı görevleri alacak ama yeni meslekler de doğacak. | Какие-то задачи заберёт, но появятся и новые профессии. | It will take over some tasks, but new jobs will appear too. | 몇몇 일은 가져가겠지만 새로운 직업도 생길 거예요.
+a | Demak, undan foydalanishni bilgan odam yutadi. | Demek ki onu kullanmayı bilen kazanacak. | Значит, выиграет тот, кто умеет им пользоваться. | So the person who knows how to use it will win. | 그러니까 잘 쓸 줄 아는 사람이 유리하겠네요.
+m | Ha, sharti shuki, oxirgi qaror insonda qolsin. | Evet, yeter ki son karar insanda kalsın. | Да, при условии, что последнее слово остаётся за человеком. | Yes, provided the final decision stays with people. | 네, 마지막 결정은 사람이 내린다는 조건으로요.
+M | Sunʼiy intellekt odatda inson aqlini talab qiladigan vazifalarni bajaradi. | Yapay zekâ, normalde insan aklı gerektiren görevleri yerine getirir. | Искусственный интеллект выполняет задачи, для которых обычно нужен человеческий ум. | Artificial intelligence performs tasks that normally require human intelligence. | 인공지능은 보통 사람의 지능이 필요한 일을 합니다.
+M | U tibbiyotda kasallikni erta aniqlashga, sanoatda esa xarajatni kamaytirishga yordam bermoqda. | Tıpta hastalığın erken teşhisine, sanayide maliyetin düşmesine yardımcı oluyor. | В медицине он помогает рано выявлять болезни, а в промышленности — снижать расходы. | In medicine it helps detect diseases early, and in industry it helps cut costs. | 의학에서는 병을 일찍 찾아내고 산업에서는 비용을 줄이는 데 도움이 됩니다.
+M | Ammo u oʻrgangan maʼlumotlar notoʻgʻri boʻlsa, xulosasi ham notoʻgʻri chiqadi. | Ancak öğrendiği veriler yanlışsa vardığı sonuç da yanlış olur. | Но если данные, на которых он учился, неверны, неверным будет и вывод. | But if the data it learned from is wrong, its conclusions will be wrong too. | 그러나 학습한 데이터가 잘못되었다면 결론도 잘못됩니다.
+M | Bundan tashqari, xato uchun kim javob beradi, degan savol ochiq qolmoqda. | Ayrıca hatadan kimin sorumlu olacağı sorusu hâlâ açık. | Кроме того, остаётся открытым вопрос, кто отвечает за ошибку. | Moreover, the question of who is responsible for mistakes remains open. | 게다가 오류의 책임이 누구에게 있는지는 아직 정해지지 않았습니다.
+M | Texnologiya qanchalik kuchaysa, insonning masʼuliyati shunchalik ortadi. | Teknoloji ne kadar güçlenirse insanın sorumluluğu o kadar artar. | Чем сильнее технология, тем больше ответственность человека. | The more powerful technology becomes, the greater human responsibility grows. | 기술이 강해질수록 사람의 책임도 커집니다.
+T+ | Notoʻgʻri maʼlumot notoʻgʻri xulosa beradi. | Yanlış veri yanlış sonuç verir. | Неверные данные дают неверный вывод. | Wrong data leads to wrong conclusions. | 잘못된 데이터는 잘못된 결론을 냅니다.
+T- | Xato uchun kim javobgarligi aniq hal qilingan. | Hatadan kimin sorumlu olduğu kesinleşmiştir. | Вопрос об ответственности за ошибки уже решён. | It has been settled who is responsible for mistakes. | 오류의 책임이 누구에게 있는지 이미 정해졌습니다.
+T+ | Sunʼiy intellekt tibbiyotda qoʻllanmoqda. | Yapay zekâ tıpta kullanılıyor. | Искусственный интеллект применяют в медицине. | Artificial intelligence is used in medicine. | 인공지능은 의학에서 쓰이고 있습니다.
+S | Qaysi qarorni hech qachon mashinaga topshirmagan boʻlardingiz? | Hangi kararı asla bir makineye bırakmazdınız? | Какое решение вы никогда не доверили бы машине? | Which decision would you never leave to a machine? | 절대로 기계에 맡기지 않을 결정은 무엇이에요?
+Y | Sunʼiy intellekt ishingizni qanday oʻzgartirishi mumkinligini yozing. | Yapay zekânın işinizi nasıl değiştirebileceğini yazın. | Напишите, как искусственный интеллект может изменить вашу работу. | Write about how AI could change your work. | 인공지능이 여러분의 일을 어떻게 바꿀 수 있을지 쓰세요.
+
+@s 10 | B2+ | book-open | Kitob oʻqish | Kitap okumak | Чтение книг | Reading books | 독서
+L | mutolaa | okuma alışkanlığı | чтение (занятие) | reading (hobby) | 독서
+L | yozuvchi | yazar | писатель | writer | 작가
+L | qahramon (asardagi) | kahraman (eserde) | герой (книги) | character | 주인공
+L | tasavvur | hayal gücü | воображение | imagination | 상상력
+L | asar | eser | произведение | work (of literature) | 작품
+L | taʼsirli | etkileyici | впечатляющий | impressive | 인상적인
+L | mazmun | içerik | содержание | content | 내용
+L | bob | bölüm (kitapta) | глава | chapter | 장
+L | kutubxona | kütüphane | библиотека | library | 도서관
+L | dunyoqarash | dünya görüşü | мировоззрение | worldview | 세계관
+L | sabr qilmoq | sabretmek | терпеть | to be patient | 인내하다
+L | tavsiya etmoq | önermek | советовать | to recommend | 추천하다
+z | Oxirgi marta qachon qogʻoz kitob oʻqigansiz? | En son ne zaman basılı kitap okudun? | Когда ты в последний раз читал бумажную книгу? | When did you last read a paper book? | 종이책을 마지막으로 읽은 게 언제예요?
+s | Rostini aytsam, eslolmayman. Menga video koʻrish osonroq. | Doğrusunu istersen hatırlamıyorum. Video izlemek bana daha kolay geliyor. | Честно говоря, не помню. Мне проще смотреть видео. | To be honest, I can't remember. Watching videos is easier for me. | 솔직히 기억이 안 나요. 영상을 보는 게 더 편해서요.
+z | Video tayyor tasvirni beradi, kitobda esa uni oʻzingiz yaratasiz. | Video hazır görüntü verir, kitapta ise görüntüyü sen yaratırsın. | Видео даёт готовую картинку, а в книге ты создаёшь её сам. | A video gives you a ready picture. In a book you create it yourself. | 영상은 장면을 보여 주지만, 책은 스스로 그려야 하죠.
+s | Chiroyli gap, lekin men uchinchi sahifada uxlab qolaman. | Güzel söz ama ben üçüncü sayfada uyuyakalıyorum. | Красиво сказано, но я засыпаю на третьей странице. | Nicely put, but I fall asleep on page three. | 좋은 말이지만 저는 세 쪽만 읽어도 잠들어요.
+z | Balki kitobni notoʻgʻri tanlayotgandirsiz. Nimalar qiziqtiradi? | Belki kitabı yanlış seçiyorsundur. Neler ilgini çeker? | Может, ты не те книги выбираешь. Что тебе интересно? | Maybe you're choosing the wrong books. What are you interested in? | 책을 잘못 고른 걸지도 몰라요. 뭐에 관심이 있어요?
+s | Sayohat va tarix. | Seyahat ve tarih. | Путешествия и история. | Travel and history. | 여행하고 역사요.
+z | Unda sayyohning kundaligidan boshlang. Boblari qisqa, oʻzi hayajonli. | O zaman bir gezginin günlüğüyle başla. Bölümleri kısa, kendisi sürükleyici. | Тогда начни с дневника путешественника. Главы короткие, а читается увлекательно. | Then start with a traveller's diary. The chapters are short, and it's exciting. | 그럼 여행자의 일기부터 읽어 보세요. 장이 짧고 재미있어요.
+s | Mayli, kuniga oʻn sahifaga vaʼda beraman. | Peki, günde on sayfaya söz veriyorum. | Ладно, обещаю десять страниц в день. | All right, I promise ten pages a day. | 좋아요. 하루에 열 쪽씩 읽겠다고 약속할게요.
+M | Kitob oʻqigan odam bir umrda bir necha hayot kechiradi. | Kitap okuyan insan bir ömürde birkaç hayat yaşar. | Человек, который читает, проживает за одну жизнь несколько. | A person who reads lives several lives in one. | 책을 읽는 사람은 한 번의 생에서 여러 삶을 삽니다.
+M | U oʻzga davr va oʻzga yurt odamlarining koʻzi bilan dunyoga qaraydi. | Dünyaya başka çağların ve başka ülkelerin insanlarının gözüyle bakar. | Он смотрит на мир глазами людей других эпох и стран. | They see the world through the eyes of people from other times and countries. | 다른 시대, 다른 나라 사람들의 눈으로 세상을 봅니다.
+M | Shuning uchun mutolaa nafaqat bilimni, balki hamdardlikni ham oshiradi. | Bu yüzden okumak yalnızca bilgiyi değil, empatiyi de artırır. | Поэтому чтение развивает не только знания, но и сочувствие. | That is why reading increases not only knowledge but also empathy. | 그래서 독서는 지식뿐만 아니라 공감 능력도 키워 줍니다.
+M | Vaqt yoʻqligi koʻpincha bahona: oʻn besh daqiqa hammada topiladi. | Vakitsizlik çoğu zaman bahanedir: On beş dakika herkeste bulunur. | Нехватка времени часто лишь отговорка: пятнадцать минут найдутся у каждого. | Lack of time is often an excuse: everyone can find fifteen minutes. | 시간이 없다는 말은 흔히 핑계입니다. 십오 분은 누구나 낼 수 있습니다.
+M | Muhimi nechta kitob oʻqiganingiz emas, ulardan nima olganingizdir. | Önemli olan kaç kitap okuduğunuz değil, onlardan ne aldığınızdır. | Важно не сколько книг вы прочли, а что вы из них взяли. | What matters is not how many books you have read but what you took from them. | 중요한 것은 몇 권을 읽었는지가 아니라 거기서 무엇을 얻었는지입니다.
+T+ | Mutolaa hamdardlikni oshiradi. | Okumak empatiyi artırır. | Чтение развивает сочувствие. | Reading increases empathy. | 독서는 공감 능력을 키웁니다.
+T- | Eng muhimi — kitoblar soni. | En önemlisi kitap sayısıdır. | Важнее всего количество книг. | The number of books is what matters most. | 가장 중요한 것은 책의 수입니다.
+T+ | Har kim kuniga oʻn besh daqiqa topa oladi. | Herkes günde on beş dakika bulabilir. | Каждый может найти пятнадцать минут в день. | Everyone can find fifteen minutes a day. | 누구나 하루에 십오 분은 낼 수 있습니다.
+S | Qaysi kitob fikringizni oʻzgartirgan? | Hangi kitap düşüncenizi değiştirdi? | Какая книга изменила ваши взгляды? | Which book changed the way you think? | 어떤 책이 여러분의 생각을 바꾸었어요?
+Y | Sevimli kitobingiz haqida qisqa taqriz yozing. | Sevdiğiniz bir kitap hakkında kısa bir tanıtım yazısı yazın. | Напишите короткий отзыв о любимой книге. | Write a short review of your favourite book. | 좋아하는 책에 대해 짧은 서평을 쓰세요.
+
+@s 11 | B2+ | scale | Ish va oila | İş ve aile | Работа и семья | Work and family | 일과 가정
+L | uy yumushlari | ev işleri | домашние дела | housework | 집안일
+L | mehnat | emek | труд | labour | 노동
+L | taqsimlamoq | paylaştırmak | распределять | to divide up | 나누다
+L | adolatli | adil | справедливый | fair | 공정한
+L | qurbon qilmoq (voz kechmoq) | feda etmek | жертвовать | to sacrifice | 희생하다
+L | ustuvor vazifa | öncelik | приоритет | priority | 우선순위
+L | taʼtil (mehnat taʼtili) | yıllık izin | отпуск | leave, holiday | 휴가
+L | qoʻshimcha ish vaqti | fazla mesai | сверхурочная работа | overtime | 초과 근무
+L | munosabat | ilişki | отношение, отношения | relationship | 관계
+L | tarbiya | terbiye | воспитание | upbringing | 양육
+L | kelishuv | uzlaşma | компромисс | compromise | 타협
+L | pushaymon boʻlmoq | pişman olmak | сожалеть | to regret | 후회하다
+s | Menga yuqori lavozim taklif qilishdi. | Bana daha yüksek bir pozisyon teklif ettiler. | Мне предложили более высокую должность. | I've been offered a higher position. | 더 높은 자리를 제안받았어요.
+z | Tabriklayman! Nega xursand emassiz? | Tebrikler! Neden sevinmiyorsun? | Поздравляю! А почему ты не рад? | Congratulations! Why aren't you happy? | 축하해요! 그런데 왜 기뻐하지 않아요?
+s | Chunki haftada uch kun boshqa shaharda boʻlishim kerak. | Çünkü haftada üç gün başka şehirde olmam gerekiyor. | Потому что три дня в неделю придётся быть в другом городе. | Because I'd have to be in another city three days a week. | 일주일에 사흘은 다른 도시에 있어야 하거든요.
+z | Farzandlaringiz hali kichkina, shundaymi? | Çocukların daha küçük, değil mi? | У тебя ведь ещё маленькие дети? | Your children are still small, aren't they? | 아이들이 아직 어리죠?
+s | Ha. Maosh ikki baravar koʻp, lekin ularning bolaligi qaytmaydi. | Evet. Maaş iki katı ama çocuklukları geri gelmez. | Да. Зарплата вдвое больше, но их детство не вернётся. | Yes. The salary is twice as much, but their childhood won't come back. | 네. 월급은 두 배지만 아이들의 어린 시절은 다시 오지 않잖아요.
+z | Xotiningiz bilan maslahatlashdingizmi? | Eşinle konuştun mu? | Ты советовался с женой? | Have you talked it over with your wife? | 아내하고 의논했어요?
+s | U qarorni oʻzimga qoldirdi, ammo koʻzlarida xavotirni koʻrdim. | Kararı bana bıraktı ama gözlerinde endişeyi gördüm. | Она оставила решение за мной, но в её глазах я увидел тревогу. | She left the decision to me, but I saw worry in her eyes. | 결정은 저한테 맡겼는데 눈빛에서 걱정이 보였어요.
+z | Rahbaringizdan qisman masofadan ishlashni soʻrab koʻring. | Müdüründen kısmen uzaktan çalışmayı iste. | Попроси начальника разрешить частично работать удалённо. | Ask your manager if you can work partly from home. | 상사에게 일부는 재택근무로 할 수 있는지 물어보세요.
+M | Ish va oila oʻrtasida mukammal muvozanat deyarli uchramaydi. | İş ile aile arasında kusursuz bir denge neredeyse yoktur. | Идеального баланса между работой и семьёй почти не бывает. | A perfect balance between work and family hardly ever exists. | 일과 가정 사이의 완벽한 균형은 거의 없습니다.
+M | Baʼzi haftalarda ish, baʼzilarida esa oila koʻproq eʼtibor talab qiladi. | Bazı haftalar iş, bazı haftalar aile daha çok ilgi ister. | В одни недели больше внимания требует работа, в другие — семья. | Some weeks work needs more attention, and other weeks the family does. | 어떤 주에는 일이, 어떤 주에는 가정이 더 많은 관심을 요구합니다.
+M | Muammo bir tomon doim yutqazganda boshlanadi. | Sorun, bir taraf sürekli kaybedince başlar. | Проблема начинается тогда, когда одна сторона всё время проигрывает. | The problem begins when one side always loses. | 문제는 한쪽이 늘 손해를 볼 때 시작됩니다.
+M | Uy yumushlarini adolatli taqsimlagan oilalarda janjal kamroq boʻladi. | Ev işlerini adil paylaşan ailelerde kavga daha az olur. | В семьях, где домашние дела распределены справедливо, меньше ссор. | Families that divide housework fairly have fewer arguments. | 집안일을 공정하게 나누는 가정은 다툼이 적습니다.
+M | Yillar oʻtib, odamlar koʻpincha ortiqcha ishlaganiga pushaymon boʻladi, oilasi bilan oʻtirganiga emas. | Yıllar sonra insanlar çoğunlukla fazla çalıştıklarına pişman olur, aileleriyle oturduklarına değil. | Спустя годы люди обычно жалеют о том, что слишком много работали, а не о времени с семьёй. | Years later, people usually regret working too much, not the time spent with family. | 세월이 지나면 사람들은 가족과 보낸 시간이 아니라 일을 너무 많이 한 것을 후회하곤 합니다.
+T- | Mukammal muvozanatga erishish oson. | Kusursuz dengeye ulaşmak kolaydır. | Идеального баланса легко добиться. | A perfect balance is easy to reach. | 완벽한 균형을 이루기는 쉽습니다.
+T+ | Yumushlar adolatli taqsimlansa, janjal kamayadi. | İşler adil paylaşılırsa kavga azalır. | Если дела распределены справедливо, ссор меньше. | When housework is divided fairly, there are fewer arguments. | 집안일을 공정하게 나누면 다툼이 줄어듭니다.
+T- | Odamlar koʻproq oilasi bilan oʻtkazgan vaqtiga pushaymon boʻladi. | İnsanlar daha çok aileleriyle geçirdikleri vakte pişman olur. | Люди чаще жалеют о времени, проведённом с семьёй. | People mostly regret the time they spent with their family. | 사람들은 주로 가족과 보낸 시간을 후회합니다.
+S | Sardorning oʻrnida boʻlsangiz, qanday qaror qilardingiz? | Sardor'un yerinde olsanız nasıl karar verirdiniz? | Что бы вы решили на месте Сардора? | What would you decide if you were Sardor? | 여러분이 사르도르 씨라면 어떻게 결정하겠어요?
+Y | Rahbaringizga masofadan ishlashni soʻrab rasmiy xat yozing. | Müdürünüze uzaktan çalışma isteğinizi belirten resmî bir yazı yazın. | Напишите начальнику официальное письмо с просьбой о работе из дома. | Write a formal letter asking your manager to let you work from home. | 상사에게 재택근무를 요청하는 공식적인 글을 쓰세요.
+
+@s 12 | B2+ | luggage | Turizm | Turizm | Туризм | Tourism | 관광
+L | sayyohlik | turizm sektörü | туристическая отрасль | tourism industry | 관광업
+L | daromad | gelir | доход | income | 수입
+L | mahalliy aholi | yerel halk | местные жители | local people | 현지 주민
+L | qadriyat | değer (kültürel) | ценность | value (cultural) | 가치
+L | hunarmandchilik | el sanatları | ремесло | handicraft | 수공예
+L | gavjum | kalabalık (yer) | многолюдный | crowded | 붐비는
+L | asl | özgün | подлинный | authentic | 진짜의
+L | esdalik | hatıra eşyası | сувенир | souvenir | 기념품
+L | manzara | manzara | пейзаж, вид | scenery | 풍경
+L | yoʻriqnoma | rehber (kitap) | путеводитель | guidebook | 안내서
+L | jalb qilmoq | çekmek (ilgi, turist) | привлекать | to attract | 끌다
+L | tajriba orttirmoq | deneyim edinmek | набираться опыта | to gain experience | 경험을 쌓다
+m | Xorijlik doʻstim Samarqandga kelyapti. Nimalarni koʻrsatay? | Yabancı bir arkadaşım Semerkant'a geliyor. Neler göstereyim? | Моя подруга из-за границы едет в Самарканд. Что ей показать? | A friend of mine from abroad is coming to Samarkand. What should I show her? | 외국인 친구가 사마르칸트에 와요. 뭘 보여 줄까요?
+a | Registonni hamma koʻrsatadi. Siz uni qogʻoz ustaxonasiga olib boring. | Registan'ı herkes gösterir. Sen onu kâğıt atölyesine götür. | Регистан показывают все. А ты отведи её в мастерскую бумаги. | Everyone shows the Registan. Take her to the paper workshop. | 레기스탄은 누구나 보여 줘요. 종이 공방에 데려가 보세요.
+m | Qogʻoz ustaxonasi? U yerda nima qiziq? | Kâğıt atölyesi mi? Orada ilginç ne var? | В мастерскую бумаги? А что там интересного? | The paper workshop? What's interesting there? | 종이 공방요? 거기에 뭐가 재미있어요?
+a | Tut daraxtidan qadimiy usulda qogʻoz tayyorlashadi, oʻzi ham qilib koʻradi. | Dut ağacından eski yöntemle kâğıt yapıyorlar, kendisi de deneyebilir. | Там делают бумагу из тутового дерева по старинному способу, и она сама сможет попробовать. | They make paper from mulberry trees the old way, and she can try it herself. | 뽕나무로 옛날 방식대로 종이를 만드는데 직접 해 볼 수도 있어요.
+m | Ajoyib! Tushlik uchun-chi? | Harika! Peki öğle yemeği için? | Замечательно! А на обед? | Wonderful! And for lunch? | 멋지네요! 점심은요?
+a | Restoranga emas, uyingizga taklif qiling. Bu unutilmas boʻladi. | Restorana değil, evine davet et. Bu unutulmaz olur. | Пригласи её не в ресторан, а домой. Это будет незабываемо. | Invite her to your home, not a restaurant. That will be unforgettable. | 식당 말고 집으로 초대하세요. 잊지 못할 거예요.
+m | Toʻgʻri, odamlar joyni emas, u yerdagi mehrni eslab qoladi. | Doğru, insanlar yeri değil, oradaki sıcaklığı hatırlar. | Верно, люди запоминают не место, а теплоту, с которой их встретили. | True. People remember not the place but the warmth they found there. | 맞아요. 사람들은 장소보다 거기서 받은 정을 기억하죠.
+a | Aynan shunday. Esdalikka esa oʻzi yasagan qogʻozni olib ketadi! | Aynen öyle. Hatıra olarak da kendi yaptığı kâğıdı götürür! | Вот именно. А на память увезёт бумагу, которую сделала сама! | Exactly. And she'll take home the paper she made as a souvenir! | 그렇죠. 기념품으로는 직접 만든 종이를 가져가면 되겠네요!
+M | Turizm koʻplab shaharlar uchun asosiy daromad manbai hisoblanadi. | Turizm birçok şehir için başlıca gelir kaynağıdır. | Туризм — главный источник дохода для многих городов. | Tourism is the main source of income for many cities. | 관광은 많은 도시의 주요 수입원입니다.
+M | U ish oʻrinlari yaratadi va unutilayotgan hunarlarni qayta tiriltiradi. | İstihdam yaratır ve unutulan zanaatları yeniden canlandırır. | Он создаёт рабочие места и возрождает забытые ремёсла. | It creates jobs and brings forgotten crafts back to life. | 일자리를 만들고 잊혀 가는 공예를 되살립니다.
+M | Lekin sayyohlar haddan ziyod koʻpaysa, narxlar oshadi va mahalliy aholi qiynaladi. | Ancak turistler aşırı artarsa fiyatlar yükselir ve yerel halk zorlanır. | Но если туристов слишком много, цены растут и местным жителям приходится трудно. | But if there are too many tourists, prices rise and local people suffer. | 그러나 관광객이 너무 많아지면 물가가 오르고 현지 주민이 힘들어집니다.
+M | Shu bois baʼzi shaharlar kunlik mehmonlar sonini cheklay boshladi. | Bu nedenle bazı şehirler günlük ziyaretçi sayısını sınırlamaya başladı. | Поэтому некоторые города начали ограничивать число посетителей в день. | For this reason, some cities have started to limit the number of daily visitors. | 그래서 하루 방문객 수를 제한하기 시작한 도시도 있습니다.
+M | Yaxshi sayyoh joydan surat olib ketadi, axlat qoldirmaydi. | İyi turist bir yerden fotoğraf götürür, çöp bırakmaz. | Хороший турист увозит фотографии и не оставляет мусора. | A good tourist takes photos away and leaves no litter behind. | 좋은 관광객은 사진만 가져가고 쓰레기는 남기지 않습니다.
+T+ | Turizm ish oʻrinlari yaratadi. | Turizm istihdam yaratır. | Туризм создаёт рабочие места. | Tourism creates jobs. | 관광은 일자리를 만듭니다.
+T- | Sayyohlar koʻpaysa, narxlar doim tushadi. | Turistler artınca fiyatlar hep düşer. | Когда туристов больше, цены всегда падают. | When there are more tourists, prices always fall. | 관광객이 늘면 물가는 항상 내려갑니다.
+T+ | Baʼzi shaharlar mehmonlar sonini cheklaydi. | Bazı şehirler ziyaretçi sayısını sınırlar. | Некоторые города ограничивают число посетителей. | Some cities limit the number of visitors. | 방문객 수를 제한하는 도시도 있습니다.
+S | Shahringizga kelgan mehmonga nimani koʻrsatardingiz? | Şehrinize gelen misafire neyi gösterirdiniz? | Что бы вы показали гостю вашего города? | What would you show a visitor to your city? | 여러분의 도시에 온 손님에게 무엇을 보여 주고 싶어요?
+Y | Shahringiz haqida sayyohlar uchun qisqa maʼlumot yozing. | Şehriniz hakkında turistler için kısa bir tanıtım yazın. | Напишите короткий рассказ о своём городе для туристов. | Write a short introduction to your city for tourists. | 관광객을 위해 여러분의 도시를 짧게 소개하세요.
+
+@s 13 | B2+ | store | Oʻz ishini ochish | Kendi işini kurmak | Своё дело | Starting a business | 창업
+L | sarmoya | sermaye | капитал, вложение | capital | 자본
+L | foyda (daromaddan qolgan) | kâr | прибыль | profit | 이익
+L | zarar (savdoda) | zarar (ticarette) | убыток | loss | 손실
+L | raqobat | rekabet | конкуренция | competition | 경쟁
+L | xarajat | gider | расход | expense | 비용
+L | talab | talep | спрос | demand | 수요
+L | taklif (bozorda) | arz | предложение (на рынке) | supply | 공급
+L | qarz | borç | долг | debt | 빚
+L | soliq | vergi | налог | tax | 세금
+L | ishonch | güven | доверие | trust | 신뢰
+L | kengaytirmoq | genişletmek | расширять | to expand | 확장하다
+L | sifatni oshirmoq | kaliteyi artırmak | повышать качество | to improve quality | 품질을 높이다
+a | Bolalar poyabzali doʻkonini ochmoqchiman. Fikringiz qanday? | Çocuk ayakkabısı dükkânı açmak istiyorum. Ne dersin? | Хочу открыть магазин детской обуви. Что скажешь? | I want to open a children's shoe shop. What do you think? | 아동 신발 가게를 열고 싶어요. 어떻게 생각해요?
+s | Gʻoya yaxshi. Bozorni oʻrgandingizmi? | Fikir güzel. Piyasayı araştırdın mı? | Идея хорошая. Ты изучил рынок? | It's a good idea. Have you studied the market? | 좋은 생각이에요. 시장 조사는 했어요?
+a | Mahallamizda ikkita shunday doʻkon bor, lekin sifati past. | Mahallemizde böyle iki dükkân var ama kaliteleri düşük. | В нашем районе два таких магазина, но качество там низкое. | There are two shops like that in our area, but the quality is poor. | 우리 동네에 그런 가게가 두 곳 있는데 품질이 낮아요.
+s | Demak, sifat bilan ajralib turishingiz mumkin. Sarmoya-chi? | O zaman kaliteyle öne çıkabilirsin. Peki sermaye? | Значит, можешь выделиться качеством. А капитал? | Then you can stand out through quality. What about capital? | 그럼 품질로 차별화하면 되겠네요. 자본은요?
+a | Yarmi bor, qolganini qarzga olsammi deyapman. | Yarısı var, kalanını borç alsam mı diyorum. | Половина есть, думаю взять остальное в долг. | I have half. I'm thinking of borrowing the rest. | 절반은 있고 나머지는 빌릴까 해요.
+s | Avval kichikroq boshlang. Qarz foydani yeb qoʻyadi. | Önce küçük başla. Borç kârı yer bitirir. | Начни сначала с малого. Долг съест всю прибыль. | Start smaller first. Debt will eat up your profit. | 처음에는 작게 시작하세요. 빚이 이익을 다 가져가요.
+a | Balki dastlab internet orqali sotganim maʼquldir? | Belki başta internetten satmam daha iyidir? | Может, сначала лучше продавать через интернет? | Maybe it's better to sell online at first? | 처음에는 인터넷으로 파는 게 나을까요?
+s | Juda toʻgʻri: ijara haqi yoʻq, xatoning narxi ham arzon. | Çok doğru: Kira yok, hatanın bedeli de düşük. | Совершенно верно: нет аренды, и ошибки обходятся дешевле. | Exactly: there's no rent, and mistakes cost less. | 바로 그거예요. 임대료도 없고 실수해도 손해가 적어요.
+M | Hurmatli yosh tadbirkor, bu maktub senga oʻn yillik tajribadan yozilgan. | Sevgili genç girişimci, bu mektup sana on yıllık bir deneyimden yazıldı. | Дорогой молодой предприниматель, это письмо написано из десятилетнего опыта. | Dear young entrepreneur, this letter comes from ten years of experience. | 젊은 사업가에게, 이 편지는 십 년의 경험에서 쓴 것입니다.
+M | Birinchi doʻkonim yopilganda, hayotim tugadi deb oʻylagan edim. | İlk dükkânım kapandığında hayatımın bittiğini sanmıştım. | Когда закрылся мой первый магазин, я думал, что жизнь кончена. | When my first shop closed, I thought my life was over. | 첫 가게가 문을 닫았을 때 인생이 끝난 줄 알았습니다.
+M | Aslida oʻsha muvaffaqiyatsizlik menga mijozni tinglashni oʻrgatdi. | Aslında o başarısızlık bana müşteriyi dinlemeyi öğretti. | На самом деле та неудача научила меня слушать клиента. | In fact, that failure taught me to listen to customers. | 사실 그 실패가 고객의 말을 듣는 법을 가르쳐 주었습니다.
+M | Bir marta aldangan xaridor qaytmaydi, mamnun xaridor esa doʻstini ham olib keladi. | Bir kere aldanan müşteri dönmez, memnun müşteri ise arkadaşını da getirir. | Обманутый однажды покупатель не вернётся, а довольный приведёт друга. | A customer cheated once never returns; a satisfied one brings a friend. | 한 번 속은 손님은 돌아오지 않지만 만족한 손님은 친구를 데려옵니다.
+M | Shoshilma, hisob-kitobni aniq yurit va soʻzingda tur. | Acele etme, hesabını düzgün tut ve sözünde dur. | Не спеши, веди точный учёт и держи слово. | Do not hurry, keep accurate accounts and keep your word. | 서두르지 말고, 계산을 정확히 하고, 약속을 지키세요.
+T+ | Muallifning birinchi doʻkoni yopilgan. | Yazarın ilk dükkânı kapanmış. | Первый магазин автора закрылся. | The writer's first shop closed. | 글쓴이의 첫 가게는 문을 닫았습니다.
+T- | Aldangan xaridor koʻpincha qaytib keladi. | Aldanan müşteri çoğu zaman geri gelir. | Обманутый покупатель часто возвращается. | A cheated customer often comes back. | 속은 손님은 자주 다시 옵니다.
+T+ | Muvaffaqiyatsizlik muallifga foydali saboq bergan. | Başarısızlık yazara yararlı bir ders vermiş. | Неудача дала автору полезный урок. | Failure taught the writer a useful lesson. | 실패는 글쓴이에게 좋은 교훈이 되었습니다.
+S | Yangi ish boshlashda eng katta xato nima? | Yeni bir iş kurarken en büyük hata nedir? | Какая самая большая ошибка при открытии своего дела? | What is the biggest mistake when starting a business? | 창업할 때 가장 큰 실수는 뭐예요?
+Y | Oʻz biznes gʻoyangizni olti gapda tushuntiring. | Kendi iş fikrinizi altı cümleyle anlatın. | Объясните свою бизнес-идею в шести предложениях. | Explain your own business idea in six sentences. | 여러분의 사업 아이디어를 여섯 문장으로 설명하세요.
+
+@s 14 | B2+ | hourglass | Vaqt va hayot | Zaman ve hayat | Время и жизнь | Time and life | 시간과 인생
+L | qadrlamoq | değer vermek | ценить | to value | 소중히 여기다
+L | shoshqaloqlik | telaş | спешка | rush | 서두름
+L | bugungi kun, hozir | içinde bulunduğumuz an | настоящий момент | the present moment | 현재
+L | oʻtmish | geçmiş | прошлое | the past | 과거
+L | kelajak | gelecek | будущее | the future | 미래
+L | baxt | mutluluk | счастье | happiness | 행복
+L | xotirjamlik | huzur | спокойствие | peace of mind | 평온
+L | erishmoq | ulaşmak (hedefe) | достигать | to achieve | 이루다
+L | qanoat | kanaat | довольство малым | contentment | 만족
+L | minnatdorlik | minnettarlık | благодарность | gratitude | 감사
+L | maʼno | anlam | смысл | meaning | 의미
+L | imkonni boy bermoq | fırsatı kaçırmak | упустить возможность | to miss a chance | 기회를 놓치다
+z | Shuncha roʻyxat tuzaman, lekin kun oxirida yarmi qolib ketadi. | O kadar liste yapıyorum ama gün sonunda yarısı kalıyor. | Составляю такие списки, а к концу дня половина не сделана. | I make all these lists, but at the end of the day half is still left. | 목록을 그렇게 만들어도 하루가 끝나면 절반이 남아요.
+m | Roʻyxatingizda nechta ish bor? | Listende kaç iş var? | Сколько дел в твоём списке? | How many things are on your list? | 목록에 할 일이 몇 개예요?
+z | Bugun yigirmata edi. | Bugün yirmi taneydi. | Сегодня было двадцать. | There were twenty today. | 오늘은 스무 개였어요.
+m | Yigirmata ish — bu reja emas, orzu. Men uchtasini tanlayman. | Yirmi iş plan değil, hayaldir. Ben üçünü seçiyorum. | Двадцать дел — это не план, а мечта. Я выбираю три. | Twenty things isn't a plan, it's a dream. I choose three. | 스무 개는 계획이 아니라 꿈이에요. 저는 세 개만 골라요.
+z | Qolganlari-chi? | Ya kalanlar? | А остальные? | And the rest? | 나머지는요?
+m | Muhim boʻlsa, ertaga kiradi. Muhim boʻlmasa, oʻzi yoʻqoladi. | Önemliyse yarına kalır. Değilse kendiliğinden kaybolur. | Если важно, перейдёт на завтра. Если нет, исчезнет само. | If it matters, it goes to tomorrow. If not, it disappears by itself. | 중요하면 내일로 가고, 안 중요하면 저절로 없어져요.
+z | Aytish oson. Men esa doim ulgurmayotgandekman. | Söylemesi kolay. Ben hep geç kalıyormuşum gibi hissediyorum. | Легко сказать. А мне всё кажется, что я ничего не успеваю. | Easy to say. I always feel as if I'm falling behind. | 말은 쉽죠. 저는 늘 시간에 쫓기는 것 같아요.
+m | Vaqtni boshqarish koʻproq ishlash emas, keraksizidan voz kechishdir. | Zaman yönetimi daha çok çalışmak değil, gereksizden vazgeçmektir. | Управлять временем — значит не больше работать, а отказываться от лишнего. | Managing time doesn't mean doing more. It means letting go of what you don't need. | 시간 관리는 더 많이 하는 게 아니라 필요 없는 걸 버리는 거예요.
+M | Aziz oʻquvchi, sen shu darsgacha yetib kelding. | Sevgili öğrenci, bu derse kadar geldin. | Дорогой ученик, ты дошёл до этого урока. | Dear learner, you have made it all the way to this lesson. | 학습자 여러분, 드디어 이 과까지 왔습니다.
+M | Bir paytlar oddiy salomni ham qiynalib aytganingni esla. | Bir zamanlar basit bir selamı bile zorlanarak söylediğini hatırla. | Вспомни, как когда-то тебе трудно было сказать простое «здравствуйте». | Remember when even a simple hello was hard for you. | 간단한 인사말도 어려웠던 때를 떠올려 보세요.
+M | Bugun esa butun bir maktubni tushunib oʻqiyapsan. | Bugün ise koca bir mektubu anlayarak okuyorsun. | А сегодня ты читаешь и понимаешь целое письмо. | Today you are reading and understanding a whole letter. | 오늘은 편지 한 통을 이해하며 읽고 있습니다.
+M | Baxt ham til kabi: u bir kunda emas, har kuni oz-ozdan oʻrganiladi. | Mutluluk da dil gibidir: Bir günde değil, her gün azar azar öğrenilir. | Счастье похоже на язык: его учат не за день, а понемногу каждый день. | Happiness is like a language: you learn it not in a day but a little every day. | 행복도 언어와 같아서 하루 만이 아니라 날마다 조금씩 배우는 것입니다.
+M | Oʻrganganingni ishlat, yaqinlaringni qadrla va yoʻlingda davom et. | Öğrendiğini kullan, sevdiklerinin değerini bil ve yoluna devam et. | Пользуйся тем, что выучил, цени близких и продолжай свой путь. | Use what you have learned, value the people close to you, and keep going. | 배운 것을 쓰고, 가까운 사람을 소중히 여기며, 계속 나아가세요.
+T+ | Muallif baxtni tilga oʻxshatadi. | Yazar mutluluğu dile benzetir. | Автор сравнивает счастье с языком. | The writer compares happiness to a language. | 글쓴이는 행복을 언어에 비유합니다.
+T- | Baxt bir kunda oʻrganiladi. | Mutluluk bir günde öğrenilir. | Счастью учатся за один день. | Happiness is learned in a day. | 행복은 하루 만에 배웁니다.
+T+ | Maktub oʻquvchini davom etishga chaqiradi. | Mektup öğrenciyi devam etmeye çağırır. | Письмо призывает ученика продолжать. | The letter encourages the learner to keep going. | 편지는 학습자에게 계속하라고 격려합니다.
+S | Bugun sizni nima xursand qildi? | Bugün sizi ne mutlu etti? | Что порадовало вас сегодня? | What made you happy today? | 오늘 무엇이 여러분을 기쁘게 했어요?
+Y | Besh yildan keyingi oʻzingizga maktub yozing. | Beş yıl sonraki kendinize bir mektup yazın. | Напишите письмо самому себе через пять лет. | Write a letter to yourself five years from now. | 오 년 뒤의 자신에게 편지를 쓰세요.

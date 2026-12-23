@@ -116,3 +116,8 @@ TilBil uchun qilingan qaydlar. Kitobdagi gaplar koʻchirilmaydi; TilBil dialogla
 - Faqat jonsiz narsalar: buyumlar, binolar, transport, meva-sabzavot, oʻsimlik, tabiat, ranglar, shakllar.
 - Odam bildiruvchi soʻzlar (ota, oʻqituvchi, shifokor) — kasb buyumi yoki joy belgisi (stetoskop, doska) yoki faqat yozuv.
 - Hayvon soʻzlari — rasm oʻrniga yozuv + ovoz.
+
+## B2 / B2+ boʻlimlari (en, tr, ru, ko) — 23.12.2026
+- `tools/kurs/b2.txt` 4-daraja qolipi boʻyicha: lugʻat → suhbat → qolip (qoida) → uzun matn → toʻgʻri/notoʻgʻri → munozara → yozma topshiriq.
+- 13–14-boʻlimlarda matn maktub shaklida. Hamma gap oʻzimizniki, kitobdan olinmagan; diniy mavzu yoʻq.
+- Til qoidalari: `b2_qoida_<til>.txt`. Yigʻish: `python3 tools/kurs/b2_qurish.py`. Ovozi yoʻq, ilovaga hali kirmaydi.

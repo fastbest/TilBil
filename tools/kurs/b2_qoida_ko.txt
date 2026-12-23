@@ -1,0 +1,85 @@
+# Koreys tili B2 / B2+ qoidalari: @g n | uz | ru | tr ; Q ; G misol | uz | ru | tr
+@g 1 | Harakat nomi: -는 것 | Имя действия: -는 것 | İsim-fiil: -는 것
+Q | Feʼl oʻzagi + -는 것 = «...ish»: 배우는 것 — oʻrganish. Ogʻzaki nutqda 거. | Основа + -는 것 — «то, что делают»: 배우는 것 — учёба. В разговоре 거. | Kök + -는 것 = «...me»: 배우는 것 öğrenme. Konuşmada 거.
+G | 집에서 공부하는 것이 편해요. | Uyda oʻqish qulay. | Учиться дома удобно. | Evde ders çalışmak rahat.
+G | 매일 연습하는 것이 중요해요. | Har kuni mashq qilish muhim. | Важно заниматься каждый день. | Her gün alıştırma yapmak önemli.
+G | 온라인으로 배우는 사람이 많아요. | Onlayn oʻrganadiganlar koʻp. | Многие учатся онлайн. | Çevrim içi öğrenen çok kişi var.
+G | 수업을 다시 볼 수 있어서 좋아요. | Darsni qayta koʻrish mumkinligi yaxshi. | Хорошо, что урок можно посмотреть снова. | Dersi tekrar izleyebilmek güzel.
+@g 2 | Niyat: -(으)려고, -기로 했어요 | Намерение: -(으)려고, -기로 했어요 | Niyet: -(으)려고, -기로 했어요
+Q | -(으)려고 — «...moqchi boʻlib», -기로 했어요 — «...ishga qaror qildim». | -(으)려고 — «чтобы, собираясь», -기로 했어요 — «решил сделать». | -(으)려고 «...mek üzere, ...mek için», -기로 했어요 «...meye karar verdim».
+G | 사업을 하려고 돈을 모으고 있어요. | Biznes qilmoqchi boʻlib pul yigʻyapman. | Я коплю деньги, чтобы открыть дело. | İş kurmak için para biriktiriyorum.
+G | 대학에 계속 다니기로 했어요. | Universitetda oʻqishni davom ettirishga qaror qildim. | Я решил продолжить учёбу в университете. | Üniversiteye devam etmeye karar verdim.
+G | 실패하더라도 해 보고 싶어요. | Muvaffaqiyatsiz boʻlsam ham, urinib koʻrmoqchiman. | Даже если не получится, я хочу попробовать. | Başarısız olsam bile denemek istiyorum.
+G | 부모님께 말씀드려야겠어요. | Ota-onamga aytishim kerak ekan. | Пожалуй, нужно сказать родителям. | Aileme söylesem iyi olacak.
+@g 3 | Majhul nisbat: -아/어지다, 되다 | Пассив: -아/어지다, 되다 | Edilgen: -아/어지다, 되다
+Q | 짓다 → 지어지다 (qurilmoq), 건설하다 → 건설되다. Rasmiy matnda 되다 koʻp. | 짓다 → 지어지다 (строиться), 건설하다 → 건설되다. В официальном тексте часто 되다. | 짓다 → 지어지다 (yapılmak), 건설하다 → 건설되다. Resmî metinde 되다 yaygın.
+G | 이 다리는 백 년 전에 지어졌어요. | Bu koʻprik yuz yil oldin qurilgan. | Этот мост построен сто лет назад. | Bu köprü yüz yıl önce yapıldı.
+G | 유적이 잘 보존되어 있어요. | Yodgorlik yaxshi saqlangan. | Памятник хорошо сохранился. | Eser iyi korunmuş.
+G | 세계 유산으로 지정되었습니다. | Jahon merosi deb eʼlon qilingan. | Объявлен всемирным наследием. | Dünya mirası ilan edildi.
+G | 돌로 만들어진 벽이에요. | Toshdan qilingan devor. | Это стена, сделанная из камня. | Taştan yapılmış bir duvar.
+@g 4 | Maslahat: -는 게 좋다, -도록 | Совет: -는 게 좋다, -도록 | Tavsiye: -는 게 좋다, -도록
+Q | -는 게 좋아요 — «...gan maʼqul», -도록 하세요 — rasmiyroq maslahat. | -는 게 좋아요 — «лучше бы», -도록 하세요 — более официальный совет. | -는 게 좋아요 «...mek iyi olur», -도록 하세요 daha resmî tavsiye.
+G | 일찍 자는 게 좋아요. | Erta yotgan maʼqul. | Лучше ложиться рано. | Erken yatmak iyi olur.
+G | 물을 많이 마시도록 하세요. | Koʻp suv ichishga harakat qiling. | Старайтесь пить больше воды. | Çok su içmeye çalışın.
+G | 단것을 줄이는 중이에요. | Shirinlikni kamaytiryapman. | Я сокращаю сладкое. | Tatlıyı azaltıyorum.
+G | 무리하지 않는 편이 나아요. | Oʻzini zoʻriqtirmagan yaxshiroq. | Лучше не перенапрягаться. | Kendini zorlamamak daha iyi.
+@g 5 | Oʻzgarish: -아/어지다, -(으)ㄹ수록 | Изменение: -아/어지다, -(으)ㄹ수록 | Değişim: -아/어지다, -(으)ㄹ수록
+Q | Sifat + -아/어지다 — «...lashmoq», -(으)ㄹ수록 — «...gan sari». | Прилагательное + -아/어지다 — «становиться», -(으)ㄹ수록 — «чем ..., тем». | Sıfat + -아/어지다 «...leşmek», -(으)ㄹ수록 «...dikçe».
+G | 날씨가 점점 더워지고 있어요. | Havo tobora isib boryapti. | Погода становится всё жарче. | Hava gittikçe ısınıyor.
+G | 시간이 지날수록 심해져요. | Vaqt oʻtgan sari kuchayadi. | Со временем становится хуже. | Zaman geçtikçe kötüleşiyor.
+G | 가뭄으로 인해 수확이 줄었어요. | Qurgʻoqchilik tufayli hosil kamaydi. | Из-за засухи урожай сократился. | Kuraklık nedeniyle ürün azaldı.
+G | 물이 부족해질지도 몰라요. | Suv yetishmay qolishi mumkin. | Возможно, воды станет не хватать. | Su yetmeyebilir.
+@g 6 | Taxmin: -(으)ㄴ 모양이다, -(으)ㄹ 뻔했다 | Догадка: -(으)ㄴ 모양이다, -(으)ㄹ 뻔했다 | Tahmin: -(으)ㄴ 모양이다, -(으)ㄹ 뻔했다
+Q | -(으)ㄴ 모양이에요 — «...ganga oʻxshaydi», -(으)ㄹ 뻔했어요 — «sal qoldi». | -(으)ㄴ 모양이에요 — «похоже, что», -(으)ㄹ 뻔했어요 — «чуть не». | -(으)ㄴ 모양이에요 «galiba ...miş», -(으)ㄹ 뻔했어요 «az kalsın».
+G | 다들 나간 모양이에요. | Hamma chiqib ketganga oʻxshaydi. | Похоже, все ушли. | Galiba herkes çıkmış.
+G | 넘어질 뻔했어요. | Yiqilib tushishimga sal qoldi. | Я чуть не упал. | Az kalsın düşüyordum.
+G | 경고를 못 들었나 봐요. | Ogohlantirishni eshitmaganga oʻxshaydi. | Видимо, он не слышал предупреждения. | Galiba uyarıyı duymamış.
+G | 불이 나자마자 밖으로 나갔어요. | Yongʻin chiqishi bilan tashqariga chiqdim. | Как только начался пожар, я вышел на улицу. | Yangın çıkar çıkmaz dışarı çıktım.
+@g 7 | Qaramay: -(으)ㄴ데도, -기는 하지만 | Уступка: -(으)ㄴ데도, -기는 하지만 | Karşıtlık: -(으)ㄴ데도, -기는 하지만
+Q | -(으)ㄴ데도 / -는데도 — «...ga qaramay», -기는 하지만 — «...ku-ya, lekin». | -(으)ㄴ데도 / -는데도 — «хотя», -기는 하지만 — «это так, но». | -(으)ㄴ데도 / -는데도 «...diği hâlde», -기는 하지만 «...mesine ... ama».
+G | 피곤한데도 휴대폰을 봐요. | Charchaganiga qaramay, telefon koʻradi. | Хотя устал, смотрит в телефон. | Yorgun olduğu hâlde telefona bakıyor.
+G | 편리하기는 하지만 눈에 안 좋아요. | Qulay-ku, lekin koʻzga zarar. | Удобно, конечно, но вредно для глаз. | Kullanışlı olmasına kullanışlı ama göze zararlı.
+G | 휴대폰을 보느라고 못 들었어요. | Telefonga qarab oʻtirib, eshitmabman. | Я смотрел в телефон и не услышал. | Telefona bakmaktan duymamışım.
+G | 이제 알림 없이 사는 데 익숙해졌어요. | Endi bildirishnomasiz yashashga koʻnikdim. | Теперь я привык жить без уведомлений. | Artık bildirimsiz yaşamaya alıştım.
+@g 8 | Bilvosita nutq: -냐고, -자고 | Косвенная речь: -냐고, -자고 | Dolaylı anlatım: -냐고, -자고
+Q | Savol -냐고, taklif -자고, buyruq -(으)라고, xabar -다고. | Вопрос -냐고, предложение -자고, приказ -(으)라고, сообщение -다고. | Soru -냐고, teklif -자고, emir -(으)라고, haber -다고.
+G | 그 사람을 아냐고 물었어요. | U odamni taniysizmi, deb soʻradi. | Он спросил, знаю ли я этого человека. | O kişiyi tanıyıp tanımadığımı sordu.
+G | 같이 신고하자고 했어요. | Birga xabar beraylik, dedi. | Он предложил вместе пожаловаться. | Birlikte şikâyet edelim dedi.
+G | 사진을 지우라고 했어요. | Suratni oʻchir, dedi. | Он сказал удалить фото. | Fotoğrafı silmemi söyledi.
+G | 미안하다고 사과했어요. | Kechirasiz deb uzr soʻradi. | Он извинился. | Üzgün olduğunu söyleyip özür diledi.
+@g 9 | Rasmiy yozma uslub: -(ㄴ/는)다 | Письменный стиль: -(ㄴ/는)다 | Yazı dili: -(ㄴ/는)다
+Q | Gazeta va ilmiy matnda gap -다 bilan tugaydi: 한다, 이다. Bunda ohang betaraf boʻladi. | В газетах и научных текстах фразы кончаются на -다: 한다, 이다. Тон нейтральный. | Gazete ve bilimsel metinde cümle -다 ile biter: 한다, 이다. Ton tarafsızdır.
+G | 기술은 빠르게 발전한다. | Texnologiya tez rivojlanadi. | Технологии быстро развиваются. | Teknoloji hızla gelişir.
+G | 인간의 판단은 여전히 중요하다. | Insonning hukmi hali ham muhim. | Суждение человека по-прежнему важно. | İnsan yargısı hâlâ önemlidir.
+G | 데이터에 따라 결과가 달라진다. | Maʼlumotga qarab natija oʻzgaradi. | Результат меняется в зависимости от данных. | Sonuç verilere göre değişir.
+G | 이것은 새로운 문제이다. | Bu — yangi muammo. | Это новая проблема. | Bu yeni bir sorundur.
+@g 10 | Nafaqat: -(으)ㄹ 뿐만 아니라 | Не только: -(으)ㄹ 뿐만 아니라 | Yalnızca değil: -(으)ㄹ 뿐만 아니라
+Q | A뿐만 아니라 B도 — «nafaqat A, balki B ham», -(으)면서 — «...ayotib». | A뿐만 아니라 B도 — «не только A, но и B», -(으)면서 — «одновременно». | A뿐만 아니라 B도 «yalnızca A değil, B de», -(으)면서 «...erken».
+G | 재미있을 뿐만 아니라 유익해요. | Nafaqat qiziqarli, balki foydali. | Не только интересно, но и полезно. | Yalnızca eğlenceli değil, yararlı da.
+G | 음악을 들으면서 책을 읽어요. | Musiqa tinglab kitob oʻqiyman. | Читаю книгу под музыку. | Müzik dinleyerek kitap okurum.
+G | 너무 재미있어서 하루 만에 다 읽었어요. | Shunchalik qiziq ediki, bir kunda oʻqib tugatdim. | Так интересно, что я прочёл за день. | O kadar güzeldi ki bir günde bitirdim.
+G | 읽으면 읽을수록 빠져들어요. | Oʻqigan sari berilib ketasan. | Чем больше читаешь, тем сильнее увлекает. | Okudukça insanı içine çekiyor.
+@g 11 | Afsus: -(으)ㄹ걸 그랬다, -았/었더라면 | Сожаление: -(으)ㄹ걸 그랬다, -았/었더라면 | Pişmanlık: -(으)ㄹ걸 그랬다, -았/었더라면
+Q | -(으)ㄹ걸 그랬어요 — «...sam boʻlarkan», -았/었더라면 — «...ganida edi». | -(으)ㄹ걸 그랬어요 — «надо было», -았/었더라면 — «если бы тогда». | -(으)ㄹ걸 그랬어요 «keşke ...seydim», -았/었더라면 «...miş olsaydı».
+G | 아이들과 더 놀아 줄걸 그랬어요. | Bolalar bilan koʻproq oʻynasam boʻlarkan. | Надо было больше играть с детьми. | Keşke çocuklarla daha çok oynasaydım.
+G | 그때 말했더라면 좋았을 텐데요. | Oʻshanda aytganimda yaxshi boʻlardi. | Хорошо бы я тогда сказал. | O zaman söyleseydim iyi olurdu.
+G | 제안을 거절한 것을 후회해요. | Taklifni rad etganimga pushaymonman. | Я жалею, что отказался от предложения. | Teklifi reddettiğime pişmanım.
+G | 일하는 대신 집에서 쉬었어요. | Ishlash oʻrniga uyda dam oldim. | Вместо работы я отдохнул дома. | Çalışmak yerine evde dinlendim.
+@g 12 | Kuzatuv: -더라고요, -(으)ㄹ 만하다 | Впечатление: -더라고요, -(으)ㄹ 만하다 | İzlenim: -더라고요, -(으)ㄹ 만하다
+Q | -더라고요 — oʻzim koʻrib bildim, -(으)ㄹ 만해요 — «...ishga arziydi». | -더라고요 — «я сам увидел», -(으)ㄹ 만해요 — «стоит сделать». | -더라고요 «kendim gördüm», -(으)ㄹ 만해요 «...meye değer».
+G | 그 도시는 정말 아름답더라고요. | U shahar chindan ham chiroyli ekan. | Тот город оказался очень красивым. | O şehir gerçekten güzelmiş, gördüm.
+G | 한번 가 볼 만해요. | Bir borib koʻrishga arziydi. | Туда стоит съездить. | Bir kere gitmeye değer.
+G | 가기 전에 미리 예약하세요. | Borishdan oldin bron qiling. | Забронируйте заранее, перед поездкой. | Gitmeden önce rezervasyon yapın.
+G | 박물관을 구경한 후에 차를 마셨어요. | Muzeyni tomosha qilgandan keyin choy ichdik. | Осмотрев музей, мы выпили чаю. | Müzeyi gezdikten sonra çay içtik.
+@g 13 | Shart: -아/어야, -는 한 | Условие: -아/어야, -는 한 | Şart: -아/어야, -는 한
+Q | -아/어야 — «faqat ...gandagina», -는 한 — «...ar ekan», 그렇지 않으면 — «aks holda». | -아/어야 — «только если», -는 한 — «пока», 그렇지 않으면 — «иначе». | -아/어야 «ancak ...se», -는 한 «...dikçe», 그렇지 않으면 «yoksa».
+G | 품질이 좋아야 손님이 다시 와요. | Sifat yaxshi boʻlgandagina mijoz qaytib keladi. | Клиент вернётся, только если качество хорошее. | Müşteri ancak kalite iyiyse geri gelir.
+G | 포기하지 않는 한 기회는 있어요. | Taslim boʻlmas ekansiz, imkoniyat bor. | Пока не сдаёшься, шанс есть. | Pes etmedikçe fırsat vardır.
+G | 계산을 잘하세요. 그렇지 않으면 손해를 봐요. | Hisobni yaxshi yuriting. Aks holda zarar koʻrasiz. | Хорошо считайте. Иначе будете в убытке. | Hesabı iyi yapın. Yoksa zarar edersiniz.
+G | 친구가 아니었으면 포기했을 거예요. | Doʻstim boʻlmaganida, taslim boʻlgan boʻlardim. | Если бы не друг, я бы сдался. | Arkadaşım olmasaydı pes ederdim.
+@g 14 | Taʼkid: 바로, -(이)야말로 | Выделение: 바로, -(이)야말로 | Vurgu: 바로, -(이)야말로
+Q | 바로 — «aynan», -(이)야말로 — «...ning oʻzginasi», -는 것 같다 — «...ayotgandek». | 바로 — «именно», -(이)야말로 — «вот уж действительно», -는 것 같다 — «кажется, будто». | 바로 «tam da», -(이)야말로 «işte asıl», -는 것 같다 «...iyor gibi».
+G | 지금이야말로 시작할 때예요. | Boshlash vaqti aynan hozir. | Именно сейчас пора начинать. | İşte asıl şimdi başlama zamanı.
+G | 중요한 것은 바로 꾸준함이에요. | Muhim narsa — aynan izchillik. | Самое важное — именно постоянство. | Önemli olan tam da istikrardır.
+G | 시간이 날아가는 것 같아요. | Vaqt uchib ketayotgandek. | Кажется, будто время летит. | Zaman uçup gidiyor gibi.
+G | 여기까지 온 자신을 칭찬해 주세요. | Shu yergacha kelgan oʻzingizni maqtang. | Похвалите себя за то, что дошли до этого места. | Buraya kadar geldiğiniz için kendinizi tebrik edin.

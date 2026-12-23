@@ -1,0 +1,85 @@
+# Turk tili B2 / B2+ qoidalari: @g n | uz | ru | en ; Q ; G misol | uz | ru | en
+@g 1 | Harakat nomi: -ma / -mak | Имя действия: -ma / -mak | Verbal nouns: -ma / -mak
+Q | -mak umumiy nom, -ma egalik qoʻshimchasini oladi: gelmek — kelish, gelmesi — uning kelishi. | -mak — общее название, -ma принимает аффикс лица: gelmesi — его приход. | -mak is the general name, -ma takes a personal ending: gelmesi, his coming.
+G | Evde çalışmayı seviyorum. | Uyda ishlashni yaxshi koʻraman. | Я люблю работать дома. | I like working at home.
+G | Derse katılmanız önemli. | Darsga qatnashishingiz muhim. | Важно, чтобы вы участвовали в уроке. | It is important that you attend the lesson.
+G | Soru sormaktan çekinmeyin. | Savol berishdan tortinmang. | Не стесняйтесь задавать вопросы. | Don't hesitate to ask questions.
+G | Öğretmen beklememizi istedi. | Oʻqituvchi kutishimizni soʻradi. | Учитель попросил нас подождать. | The teacher asked us to wait.
+@g 2 | Aniqlovchi: -an / -dığı | Причастия: -an / -dığı | Participles: -an / -dığı
+Q | Ega bajarsa -an: gelen kişi. Boshqa odam bajarsa -dığı: aldığım kitap. | Если действует сам предмет — -an, если другой — -dığı: aldığım kitap. | -an when the noun acts, -dığı when someone else does: aldığım kitap.
+G | Risk alan gençler çok şey öğrenir. | Tavakkal qiladigan yoshlar koʻp narsa oʻrganadi. | Молодёжь, которая рискует, многому учится. | Young people who take risks learn a lot.
+G | Verdiği karar doğruydu. | U qabul qilgan qaror toʻgʻri edi. | Решение, которое он принял, было верным. | The decision he made was right.
+G | Hayalini kurduğum iş bu. | Men orzu qilgan ish shu. | Это работа, о которой я мечтал. | This is the job I dreamed of.
+G | Söyleyecek sözüm var. | Aytadigan gapim bor. | Мне есть что сказать. | I have something to say.
+@g 3 | Majhul nisbat va tarix | Пассив и история | The passive in history
+Q | -ılmıştır, -ıldığı söylenir — rasmiy va tarixiy matn shakllari. | -ılmıştır, -ıldığı söylenir — формы официальных и исторических текстов. | -ılmıştır and -ıldığı söylenir are used in formal and historical texts.
+G | Bu köprü on altıncı yüzyılda yapılmıştır. | Bu koʻprik oʻn oltinchi asrda qurilgan. | Этот мост построен в шестнадцатом веке. | This bridge was built in the sixteenth century.
+G | Duvarın uzaydan görüldüğü söylenir. | Devor kosmosdan koʻrinadi, deyishadi. | Говорят, что стену видно из космоса. | It is said that the wall is visible from space.
+G | Eser dünya mirası sayılıyor. | Yodgorlik jahon merosi hisoblanadi. | Памятник считается мировым наследием. | The monument is considered world heritage.
+G | Kule yeniden onarılacak. | Minora qayta taʼmirlanadi. | Башню снова отреставрируют. | The tower will be restored again.
+@g 4 | Maslahat va foyda | Советы и польза | Advice and benefit
+Q | -makta fayda var, -sanız iyi olur — yumshoq maslahat, -maktansa — «...gandan koʻra». | -makta fayda var, -sanız iyi olur — мягкий совет, -maktansa — «чем ..., лучше». | -makta fayda var and -sanız iyi olur give soft advice; -maktansa means «rather than».
+G | Erken yatmakta fayda var. | Erta yotgan foydali. | Полезно ложиться рано. | It's good to go to bed early.
+G | Biraz dinlenseniz iyi olur. | Biroz dam olsangiz yaxshi boʻladi. | Вам бы немного отдохнуть. | You had better rest a little.
+G | Asansöre binmektense yürürüm. | Liftga chiqqandan koʻra piyoda yuraman. | Чем ехать на лифте, лучше пройдусь. | I'd rather walk than take the lift.
+G | Şekeri azaltmaya çalışıyorum. | Shakarni kamaytirishga harakat qilyapman. | Стараюсь есть меньше сахара. | I'm trying to cut down on sugar.
+@g 5 | Sabab va oqibat bogʻlovchilari | Союзы причины и следствия | Cause and effect
+Q | -dığından dolayı, nedeniyle — «tufayli», sonucunda — «natijasida». | -dığından dolayı, nedeniyle — «из-за», sonucunda — «в результате». | -dığından dolayı and nedeniyle mean «because of», sonucunda «as a result of».
+G | Kuraklık nedeniyle ürün azaldı. | Qurgʻoqchilik tufayli hosil kamaydi. | Из-за засухи урожай сократился. | The harvest fell because of the drought.
+G | Buzullar eridiğinden dolayı deniz yükseliyor. | Muzliklar erigani uchun dengiz koʻtarilyapti. | Море поднимается, потому что тают ледники. | The sea is rising because the glaciers are melting.
+G | Araştırma sonucunda yeni bir çözüm bulundu. | Tadqiqot natijasida yangi yechim topildi. | В результате исследования нашли новое решение. | A new solution was found as a result of the research.
+G | Hava kirlendikçe hastalıklar artıyor. | Havo ifloslangani sari kasalliklar koʻpaymoqda. | Чем грязнее воздух, тем больше болезней. | The more polluted the air, the more illness there is.
+@g 6 | Taxmin: -mış olmalı, -mış olabilir | Предположение: -mış olmalı, -mış olabilir | Deduction: -mış olmalı, -mış olabilir
+Q | -mış olmalı — «...gan boʻlsa kerak», -mış olabilir — «...gan boʻlishi mumkin». | -mış olmalı — «должно быть», -mış olabilir — «возможно». | -mış olmalı means «must have», -mış olabilir «may have».
+G | Işıklar kapalı, gitmiş olmalılar. | Chiroqlar oʻchiq, ketishgan boʻlsa kerak. | Свет не горит, они, должно быть, ушли. | The lights are off; they must have left.
+G | Uyarıyı duymamış olabilir. | Ogohlantirishni eshitmagan boʻlishi mumkin. | Возможно, он не слышал предупреждения. | He may not have heard the warning.
+G | Tam çıkacaktım ki deprem oldu. | Endi chiqmoqchi edim, zilzila boʻldi. | Я как раз собирался выйти, и началось землетрясение. | I was just about to leave when the earthquake struck.
+G | Merdivenden inmeliydin. | Zinadan tushishing kerak edi. | Тебе надо было спускаться по лестнице. | You should have taken the stairs.
+@g 7 | Zidlik: -dığı hâlde, -a rağmen | Уступка: -dığı hâlde, -a rağmen | Contrast: -dığı hâlde, -a rağmen
+Q | -dığı hâlde va -masına rağmen — «...ganiga qaramay». | -dığı hâlde и -masına rağmen — «несмотря на то, что». | -dığı hâlde and -masına rağmen mean «although».
+G | Yorgun olduğu hâlde telefona bakıyor. | Charchaganiga qaramay, telefonga qarayapti. | Хотя он устал, он смотрит в телефон. | Although he is tired, he is looking at his phone.
+G | Söz vermesine rağmen gelmedi. | Vaʼda berganiga qaramay, kelmadi. | Хотя он обещал, он не пришёл. | He didn't come although he had promised.
+G | Bildirimleri kapatmazsam çalışamam. | Bildirishnomalarni oʻchirmasam, ishlay olmayman. | Если не отключу уведомления, не смогу работать. | I can't work unless I turn off notifications.
+G | Telefonsuz yaşamaya alıştım. | Telefonsiz yashashga koʻnikdim. | Я привык жить без телефона. | I've got used to living without a phone.
+@g 8 | Bilvosita gap: buyruq va savol | Косвенная речь: приказ и вопрос | Reported commands and questions
+Q | Buyruq: -masını söyledi. Ha-yoʻq savol: -ıp -madığını sordu. | Приказ: -masını söyledi. Вопрос «да-нет»: -ıp -madığını sordu. | Command: -masını söyledi. Yes-no question: -ıp -madığını sordu.
+G | Yorumu silmemi istedi. | Izohni oʻchirishimni soʻradi. | Он попросил меня удалить комментарий. | He asked me to delete the comment.
+G | Onu tanıyıp tanımadığımı sordu. | Uni tanish-tanimasligimni soʻradi. | Он спросил, знаю ли я его. | He asked whether I knew him.
+G | Haberin doğru olmadığını açıkladılar. | Xabar notoʻgʻriligini bildirishdi. | Они сообщили, что новость неверна. | They announced that the news was not true.
+G | Bir daha yapmayacağına söz verdi. | Boshqa qilmaslikka vaʼda berdi. | Он обещал, что больше так не будет. | He promised not to do it again.
+@g 9 | Qancha ... shuncha: ne kadar ... o kadar | Чем ..., тем ...: ne kadar ... o kadar | The more ..., the more ...
+Q | ne kadar + -sa, o kadar: «qancha ...sa, shuncha». | ne kadar + -sa, o kadar: «чем ..., тем». | ne kadar + -sa, o kadar means «the more ..., the more».
+G | Ne kadar çok okursan o kadar iyi yazarsın. | Qancha koʻp oʻqisang, shuncha yaxshi yozasan. | Чем больше читаешь, тем лучше пишешь. | The more you read, the better you write.
+G | O zamana kadar raporu bitirmiş olacağım. | Oʻsha paytgacha hisobotni tugatgan boʻlaman. | К тому времени я закончу отчёт. | I will have finished the report by then.
+G | Makine hesaplar, insan ise karar verir. | Mashina hisoblaydi, inson esa qaror qiladi. | Машина считает, а человек решает. | The machine calculates, while people decide.
+G | Kullanmayı bilmedikçe bir işe yaramaz. | Foydalanishni bilmaguncha, u foyda bermaydi. | Пока не умеешь пользоваться, толку нет. | It is no use unless you know how to use it.
+@g 10 | Kuchaytirish: hem ... hem, ne ... ne | Парные союзы: hem ... hem, ne ... ne | Paired conjunctions
+Q | hem ... hem — ham ... ham, ne ... ne — na ... na (feʼl boʻlishli shaklda), yalnızca ... değil — nafaqat. | hem ... hem — и ... и, ne ... ne — ни ... ни (глагол без отрицания), yalnızca ... değil — не только. | hem ... hem: both ... and; ne ... ne: neither ... nor (positive verb); yalnızca ... değil: not only.
+G | Hem yazar hem öğretmendi. | U ham yozuvchi, ham oʻqituvchi edi. | Он был и писателем, и учителем. | He was both a writer and a teacher.
+G | Ne kitabı okudu ne filmi izledi. | Na kitobni oʻqidi, na filmni koʻrdi. | Он ни книгу не прочёл, ни фильм не посмотрел. | He neither read the book nor watched the film.
+G | Yalnızca okumadı, notlar da aldı. | Nafaqat oʻqidi, balki qaydlar ham oldi. | Он не только читал, но и делал заметки. | He not only read but also took notes.
+G | Kitap o kadar güzeldi ki bir günde bitirdim. | Kitob shunchalik yaxshi ediki, bir kunda tugatdim. | Книга была такой хорошей, что я прочёл её за день. | The book was so good that I finished it in a day.
+@g 11 | Afsus: keşke va pişman olmak | Сожаление: keşke и pişman olmak | Regret: keşke and pişman olmak
+Q | keşke ... -saydım — «qani edi ...gan boʻlsam», -dığına pişman olmak — «...ganiga pushaymon». | keşke ... -saydım — «жаль, что не ...», -dığına pişman olmak — «жалеть, что». | keşke ... -saydım means «I wish I had», -dığına pişman olmak «to regret doing».
+G | Keşke daha çok vakit ayırsaydım. | Qani edi, koʻproq vaqt ajratgan boʻlsam. | Жаль, что я не уделял больше времени. | I wish I had made more time.
+G | Teklifi reddettiğine pişman oldu. | Taklifni rad etganiga pushaymon boʻldi. | Он пожалел, что отказался от предложения. | He regretted refusing the offer.
+G | Sorsaydın söylerdim. | Soʻraganingda, aytardim. | Если бы ты спросил, я бы сказал. | If you had asked, I would have told you.
+G | İşi değiştirmek yerine izin istedi. | Ishini oʻzgartirish oʻrniga taʼtil soʻradi. | Вместо того чтобы менять работу, он попросил отпуск. | Instead of changing jobs, he asked for leave.
+@g 12 | Payt: -dıktan sonra, -madan önce, -r -mez | Время: -dıktan sonra, -madan önce, -r -mez | Time clauses
+Q | -r -mez — «...ishi bilan», -dıktan sonra — «...gandan keyin», -madan önce — «...ishdan oldin». | -r -mez — «как только», -dıktan sonra — «после того как», -madan önce — «до того как». | -r -mez: as soon as; -dıktan sonra: after; -madan önce: before.
+G | Varır varmaz seni ararım. | Yetib borishim bilan qoʻngʻiroq qilaman. | Позвоню, как только приеду. | I'll call you as soon as I arrive.
+G | Müzeyi gezdikten sonra çay içtik. | Muzeyni aylangandan keyin choy ichdik. | Осмотрев музей, мы выпили чаю. | After visiting the museum, we had tea.
+G | Gelmeden önce haber verin. | Kelishdan oldin xabar bering. | Сообщите, прежде чем приехать. | Let us know before you come.
+G | Şehirde dolaşırken bir ustayla tanıştık. | Shaharda aylanib yurib, bir usta bilan tanishdik. | Гуляя по городу, мы познакомились с мастером. | While walking around the city, we met a craftsman.
+@g 13 | Shart: -mak şartıyla, -dığı sürece | Условие: -mak şartıyla, -dığı sürece | Conditions: -mak şartıyla, -dığı sürece
+Q | -mak şartıyla — «sharti bilan», -dığı sürece — «...gan ekan», aksi hâlde — «aks holda». | -mak şartıyla — «при условии», -dığı sürece — «пока», aksi hâlde — «иначе». | -mak şartıyla: on condition that; -dığı sürece: as long as; aksi hâlde: otherwise.
+G | Geri vermek şartıyla borç alabilirsin. | Qaytarish sharti bilan qarz olishing mumkin. | Можешь взять в долг при условии, что вернёшь. | You can borrow it on condition that you pay it back.
+G | Kaliteyi koruduğun sürece müşteri gelir. | Sifatni saqlasang, mijoz kelaveradi. | Пока держишь качество, клиенты будут. | Customers will come as long as you keep up the quality.
+G | Hesabını tut, aksi hâlde zarar edersin. | Hisobini yurit, aks holda zarar koʻrasan. | Веди учёт, иначе будешь в убытке. | Keep accounts, otherwise you'll make a loss.
+G | Satışlar düşerse diye para ayırdık. | Savdo tushib ketsa deb, pul ajratib qoʻydik. | Мы отложили деньги на случай падения продаж. | We put money aside in case sales fell.
+@g 14 | Taʼkid: asıl, ta ki, -an şey | Выделение: asıl, ta ki, -an şey | Emphasis
+Q | Asıl önemli olan ... — «eng muhimi ...»; -mış gibi — «goʻyo ...gandek». | Asıl önemli olan ... — «главное ...»; -mış gibi — «как будто». | Asıl önemli olan ...: what really matters is; -mış gibi: as if.
+G | Asıl önemli olan devam etmektir. | Eng muhimi — davom etish. | Главное — продолжать. | What really matters is to keep going.
+G | Zaman durmuş gibi hissettim. | Goʻyo vaqt toʻxtagandek his qildim. | Мне показалось, будто время остановилось. | I felt as if time had stopped.
+G | Bugünü yarına feda etme. | Bugunni ertaga qurbon qilma. | Не жертвуй сегодняшним днём ради завтрашнего. | Don't sacrifice today for tomorrow.
+G | Beni mutlu eden şey küçük anlar. | Meni baxtli qiladigan narsa — kichik lahzalar. | Счастливым меня делают маленькие моменты. | What makes me happy is small moments.

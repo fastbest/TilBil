@@ -1,0 +1,85 @@
+# Rus tili B2 / B2+ qoidalari: @g n | uz | tr | en ; Q ; G misol | uz | tr | en
+@g 1 | Чтобы: maqsad va istak | Чтобы: amaç ve istek | Чтобы: purpose and wishes
+Q | Bir odam — чтобы + infinitiv, ikki odam — чтобы + oʻtgan zamon: я хочу, чтобы ты пришёл. | Özne aynıysa чтобы + mastar, farklıysa чтобы + geçmiş zaman: я хочу, чтобы ты пришёл. | Same subject: чтобы + infinitive; different subjects: чтобы + past tense: я хочу, чтобы ты пришёл.
+G | Я учусь, чтобы найти хорошую работу. | Yaxshi ish topish uchun oʻqiyapman. | İyi bir iş bulmak için okuyorum. | I study in order to find a good job.
+G | Учитель хочет, чтобы мы участвовали. | Oʻqituvchi qatnashishimizni xohlaydi. | Öğretmen katılmamızı istiyor. | The teacher wants us to take part.
+G | Важно, чтобы урок был интересным. | Dars qiziqarli boʻlishi muhim. | Dersin ilginç olması önemli. | It is important that the lesson is interesting.
+G | Включите камеру, чтобы я вас видел. | Sizni koʻrishim uchun kamerani yoqing. | Sizi görmem için kamerayı açın. | Turn on the camera so that I can see you.
+@g 2 | Который: kelishiklarda | Который: hâllerde | Который in all cases
+Q | Который jins va sonni oldingi otdan, kelishikni oʻz gapidan oladi: дом, в котором я живу. | Который cinsiyet ve sayıyı önceki isimden, hâli kendi cümlesinden alır: дом, в котором я живу. | Который takes gender and number from the noun before it and case from its own clause.
+G | Это друг, которому я доверяю. | Bu — men ishonadigan doʻst. | Bu, güvendiğim arkadaş. | This is the friend I trust.
+G | Вот книга, о которой я говорил. | Mana, men aytgan kitob. | İşte bahsettiğim kitap. | Here is the book I was talking about.
+G | Девушка, с которой вы говорили, моя сестра. | Siz gaplashgan qiz — mening singlim. | Konuştuğunuz kız benim kardeşim. | The girl you were talking to is my sister.
+G | Город, в котором я вырос, изменился. | Men oʻsgan shahar oʻzgarib ketdi. | Büyüdüğüm şehir değişti. | The city I grew up in has changed.
+@g 3 | Majhul sifatdosh: построен | Edilgen ortaç: построен | Short passive participles: построен
+Q | построен, построена, построено, построены — natija: qurilgan. Kim tomonidan — vosita kelishigi. | построен, построена, построено, построены sonucu bildirir: yapılmış. Yapan, araç hâlinde olur. | построен, построена, построено, построены show the result; the doer is in the instrumental.
+G | Мост построен в прошлом веке. | Koʻprik oʻtgan asrda qurilgan. | Köprü geçen yüzyılda yapılmış. | The bridge was built last century.
+G | Стена была разрушена временем. | Devorni vaqt yemirgan. | Duvar zamanla yıkılmış. | The wall was destroyed by time.
+G | Музей закрыт на ремонт. | Muzey taʼmir uchun yopilgan. | Müze onarım için kapalı. | The museum is closed for repairs.
+G | Здание будет восстановлено. | Bino qayta tiklanadi. | Bina yeniden yapılacak. | The building will be restored.
+@g 4 | Maslahat va buyruqda feʼl turi | Tavsiye ve emirde fiil görünüşü | Aspect in advice and commands
+Q | Taqiq — davomiy feʼl: не ешьте. Bir martalik iltimos — tugal feʼl: съешьте. | Yasaklarda süren fiil: не ешьте. Tek seferlik ricada tamamlanmış fiil: съешьте. | Prohibitions use the imperfective: не ешьте; a single request uses the perfective: съешьте.
+G | Не ешьте перед сном. | Uyqudan oldin ovqat yemang. | Uyumadan önce yemeyin. | Don't eat before bed.
+G | Съешьте хотя бы яблоко. | Hech boʻlmasa bitta olma yeng. | En azından bir elma yiyin. | Eat at least an apple.
+G | Вам не стоит так много работать. | Bunchalik koʻp ishlamasangiz yaxshi. | Bu kadar çok çalışmasanız iyi olur. | You shouldn't work so much.
+G | Старайтесь больше ходить пешком. | Koʻproq piyoda yurishga harakat qiling. | Daha çok yürümeye çalışın. | Try to walk more.
+@g 5 | Sabab: из-за, благодаря, поскольку | Sebep: из-за, благодаря, поскольку | Cause: из-за, благодаря, поскольку
+Q | из-за + qaratqich — yomon sabab, благодаря + joʻnalish — yaxshi sabab, поскольку — kitobiy «chunki». | из-за + ilgi hâli kötü sebep, благодаря + yönelme hâli iyi sebep, поскольку resmî «çünkü». | из-за + genitive for bad causes, благодаря + dative for good ones, поскольку is a formal «because».
+G | Из-за засухи урожай погиб. | Qurgʻoqchilik tufayli hosil nobud boʻldi. | Kuraklık yüzünden ürün yok oldu. | The harvest was lost because of the drought.
+G | Благодаря солнечным панелям мы экономим. | Quyosh panellari sayesida tejayapmiz. | Güneş panelleri sayesinde tasarruf ediyoruz. | Thanks to solar panels we save money.
+G | Поскольку климат меняется, ледники тают. | Iqlim oʻzgarayotgani sababli muzliklar erimoqda. | İklim değiştiği için buzullar eriyor. | Since the climate is changing, glaciers are melting.
+G | Чем теплее становится, тем меньше снега. | Qancha isisa, qor shuncha kamayadi. | Hava ne kadar ısınırsa kar o kadar azalır. | The warmer it gets, the less snow there is.
+@g 6 | Ravishdosh: сидя, услышав | Zarf-fiil: сидя, услышав | Verbal adverbs: сидя, услышав
+Q | -я — bir vaqtda: читая — oʻqiyotib. -в — oldin: прочитав — oʻqib boʻlib. Ega bitta boʻlishi shart. | -я aynı anda: читая okurken. -в önce: прочитав okuduktan sonra. Özne aynı olmalı. | -я for simultaneous action: читая; -в for an earlier one: прочитав. The subject must be the same.
+G | Услышав сигнал, все вышли на улицу. | Signalni eshitib, hamma koʻchaga chiqdi. | Sinyali duyunca herkes sokağa çıktı. | Having heard the signal, everyone went outside.
+G | Он ждал помощи, сидя под столом. | U stol ostida oʻtirib yordam kutdi. | Masanın altında oturarak yardım bekledi. | He waited for help sitting under the table.
+G | Не зная дороги, мы заблудились. | Yoʻlni bilmay, adashib qoldik. | Yolu bilmediğimiz için kaybolduk. | Not knowing the way, we got lost.
+G | Собрав вещи, она позвонила сыну. | Narsalarini yigʻib, u oʻgʻliga qoʻngʻiroq qildi. | Eşyalarını toplayıp oğlunu aradı. | Having packed her things, she called her son.
+@g 7 | Zidlik: несмотря на то, что | Karşıtlık: несмотря на то, что | Contrast: несмотря на то, что
+Q | несмотря на + tushum kelishigi yoki несмотря на то, что + gap: «...ga qaramay». | несмотря на + belirtme hâli ya da несмотря на то, что + cümle: «...e rağmen». | несмотря на + accusative or несмотря на то, что + clause: «despite».
+G | Несмотря на усталость, он смотрит в телефон. | Charchoqqa qaramay, u telefonga qarayapti. | Yorgunluğuna rağmen telefona bakıyor. | Despite being tired, he is looking at his phone.
+G | Она не ответила, несмотря на то, что видела сообщение. | Xabarni koʻrganiga qaramay, u javob bermadi. | Mesajı gördüğü hâlde cevap vermedi. | She didn't answer although she had seen the message.
+G | Я привык обходиться без интернета. | Internetsiz yashashga koʻnikdim. | İnternetsiz yaşamaya alıştım. | I'm used to managing without the internet.
+G | Как бы я ни старался, не получается. | Qancha urinmay, boʻlmayapti. | Ne kadar uğraşsam da olmuyor. | However hard I try, it doesn't work.
+@g 8 | Bilvosita savol va buyruq | Dolaylı soru ve emir | Indirect questions and commands
+Q | Savolda ли: спросил, знаю ли я. Buyruqda чтобы: сказал, чтобы я удалил. | Soruda ли: спросил, знаю ли я. Emirde чтобы: сказал, чтобы я удалил. | Questions use ли: спросил, знаю ли я. Commands use чтобы: сказал, чтобы я удалил.
+G | Он спросил, знаю ли я этого человека. | U bu odamni tanish-tanimasligimni soʻradi. | Bu kişiyi tanıyıp tanımadığımı sordu. | He asked whether I knew this person.
+G | Она сказала, чтобы я удалил фото. | U suratni oʻchirishimni aytdi. | Fotoğrafı silmemi söyledi. | She told me to delete the photo.
+G | Он извинился за грубые слова. | U qoʻpol soʻzlari uchun uzr soʻradi. | Kaba sözleri için özür diledi. | He apologised for his rude words.
+G | Меня предупредили, что ссылка опасная. | Meni havola xavfli deb ogohlantirishdi. | Bağlantının tehlikeli olduğu konusunda uyardılar. | I was warned that the link was dangerous.
+@g 9 | Faol sifatdosh: работающий | Etken ortaç: работающий | Active participles: работающий
+Q | -ущий / -ящий — hozir qilayotgan, -вший — qilgan: который oʻrnida, kitobiy uslub. | -ущий / -ящий yapmakta olan, -вший yapmış olan: который yerine, resmî üslup. | -ущий / -ящий for present, -вший for past; a formal replacement for который.
+G | Люди, работающие с данными, нужны везде. | Maʼlumotlar bilan ishlaydigan odamlar hamma joyda kerak. | Verilerle çalışan insanlar her yerde gerekli. | People who work with data are needed everywhere.
+G | Программа, написавшая текст, ошиблась. | Matnni yozgan dastur yanglishdi. | Metni yazan program yanıldı. | The program that wrote the text made a mistake.
+G | Быстро развивающаяся технология пугает многих. | Tez rivojlanayotgan texnologiya koʻpchilikni choʻchitadi. | Hızla gelişen teknoloji birçok kişiyi korkutuyor. | Fast-developing technology frightens many people.
+G | К вечеру отчёт будет готов. | Kechgacha hisobot tayyor boʻladi. | Rapor akşama hazır olacak. | The report will be ready by evening.
+@g 10 | Juft bogʻlovchilar | İkili bağlaçlar | Paired conjunctions
+Q | не только ..., но и ... — nafaqat, balki; ни ... ни ... — na, na; как ..., так и ... — ham, ham. | не только ..., но и ... yalnızca değil, aynı zamanda; ни ... ни ... ne ne; как ..., так и ... hem hem. | не только ..., но и ...: not only but also; ни ... ни ...: neither nor; как ..., так и ...: both and.
+G | Книга не только учит, но и утешает. | Kitob nafaqat oʻrgatadi, balki taskin ham beradi. | Kitap yalnızca öğretmez, teselli de eder. | A book not only teaches but also comforts.
+G | Ни дождь, ни холод не помешали ему. | Na yomgʻir, na sovuq unga xalaqit berdi. | Ne yağmur ne soğuk ona engel oldu. | Neither rain nor cold stopped him.
+G | Роман нравится как детям, так и взрослым. | Roman bolalarga ham, kattalarga ham yoqadi. | Romanı hem çocuklar hem yetişkinler seviyor. | Both children and adults like the novel.
+G | Едва я начал читать, как погас свет. | Endi oʻqiy boshlagan edim, chiroq oʻchdi. | Tam okumaya başlamıştım ki ışık söndü. | I had hardly started reading when the lights went out.
+@g 11 | Harakat feʼllari old qoʻshimchalar bilan | Ön ekli hareket fiilleri | Motion verbs with prefixes
+Q | у- ketib qolish, при- kelish, вы- chiqish, пере- koʻchish, за- yoʻl-yoʻlakay kirish. | у- gitmek, при- gelmek, вы- çıkmak, пере- taşınmak, за- uğramak. | у- leaving, при- arriving, вы- going out, пере- moving over, за- dropping in.
+G | Он переехал в другой город. | U boshqa shaharga koʻchib ketdi. | Başka bir şehre taşındı. | He moved to another city.
+G | Я зайду к вам после работы. | Ishdan keyin sizga kirib oʻtaman. | İşten sonra size uğrarım. | I'll drop in after work.
+G | Папа уже ушёл на работу. | Dadam allaqachon ishga ketdi. | Babam çoktan işe gitti. | Dad has already left for work.
+G | Выходите из дома пораньше. | Uydan ertaroq chiqing. | Evden biraz erken çıkın. | Leave the house a little earlier.
+@g 12 | Payt gaplari: как только, пока не | Zaman cümleleri: как только, пока не | Time clauses: как только, пока не
+Q | как только — «...ishi bilan», пока не — «...maguncha», прежде чем — «...ishdan oldin». | как только «...ir ...mez», пока не «...ene kadar», прежде чем «...meden önce». | как только: as soon as; пока не: until; прежде чем: before.
+G | Как только приеду, я вам напишу. | Yetib borishim bilan sizga yozaman. | Varır varmaz size yazarım. | As soon as I arrive, I'll write to you.
+G | Подождите, пока не откроется музей. | Muzey ochilguncha kutib turing. | Müze açılana kadar bekleyin. | Wait until the museum opens.
+G | Прежде чем покупать, сравните цены. | Sotib olishdan oldin narxlarni solishtiring. | Satın almadan önce fiyatları karşılaştırın. | Compare prices before you buy.
+G | После того как мы погуляли, мы пошли в кафе. | Sayr qilganimizdan keyin kafega bordik. | Gezdikten sonra kafeye gittik. | After our walk we went to a café.
+@g 13 | Shart: при условии, в случае | Şart: при условии, в случае | Conditions: при условии, в случае
+Q | при условии, что — «sharti bilan», в случае + qaratqich — «...gan taqdirda», иначе — «aks holda». | при условии, что «şartıyla», в случае + ilgi hâli «durumunda», иначе «yoksa». | при условии, что: provided that; в случае + genitive: in case of; иначе: otherwise.
+G | Мы дадим скидку при условии, что вы закажете больше. | Koʻproq buyurtma berishingiz sharti bilan chegirma qilamiz. | Daha çok sipariş vermeniz şartıyla indirim yaparız. | We'll give you a discount provided that you order more.
+G | В случае убытков мы закроем магазин. | Zarar koʻrsak, doʻkonni yopamiz. | Zarar edersek dükkânı kapatırız. | In case of losses, we will close the shop.
+G | Ведите учёт, иначе потеряете деньги. | Hisob yuriting, aks holda pul yoʻqotasiz. | Hesap tutun, yoksa para kaybedersiniz. | Keep accounts, otherwise you'll lose money.
+G | Если бы не друзья, я бы сдался. | Doʻstlarim boʻlmaganida, taslim boʻlardim. | Arkadaşlarım olmasaydı pes ederdim. | If it weren't for my friends, I would have given up.
+@g 14 | Taʼkid: именно, то, что | Vurgu: именно, то, что | Emphasis: именно, то, что
+Q | Именно — «aynan», главное — то, что ... — «eng muhimi shuki ...». | Именно «tam da», главное — то, что ... «önemli olan şu ki ...». | Именно means «precisely»; главное — то, что ... means «the main thing is that».
+G | Именно сегодня лучший день, чтобы начать. | Boshlash uchun eng yaxshi kun aynan bugun. | Başlamak için en iyi gün tam da bugün. | Today is exactly the best day to start.
+G | Главное — то, что вы не сдались. | Eng muhimi — taslim boʻlmaganingiz. | Önemli olan pes etmemeniz. | The main thing is that you didn't give up.
+G | Мне кажется, будто время летит. | Menga vaqt uchib ketayotgandek tuyuladi. | Bana zaman uçup gidiyormuş gibi geliyor. | It seems to me as if time is flying.
+G | Цените то, что у вас есть. | Boringizni qadrlang. | Elinizdekilerin değerini bilin. | Value what you have.

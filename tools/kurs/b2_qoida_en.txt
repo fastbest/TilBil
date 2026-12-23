@@ -1,0 +1,85 @@
+# Ingliz tili B2 / B2+ qoidalari: @g n | uz | ru | tr ; Q izoh ; G misol | uz | ru | tr
+@g 1 | Gerund va infinitive | Герундий и инфинитив | Gerund ve infinitive
+Q | Enjoy, avoid, suggest dan keyin -ing, want, decide, manage dan keyin to + feʼl keladi. | После enjoy, avoid, suggest — -ing, после want, decide, manage — to + глагол. | enjoy, avoid, suggest'ten sonra -ing, want, decide, manage'den sonra to + fiil gelir.
+G | I enjoy studying at home. | Uyda oʻqishni yoqtiraman. | Мне нравится учиться дома. | Evde ders çalışmayı seviyorum.
+G | She decided to take an online course. | U onlayn kursga yozilishga qaror qildi. | Она решила пойти на онлайн-курс. | Çevrim içi bir kursa katılmaya karar verdi.
+G | He suggested meeting twice a week. | U haftada ikki marta uchrashishni taklif qildi. | Он предложил встречаться два раза в неделю. | Haftada iki kere buluşmayı önerdi.
+G | I managed to finish the lesson. | Darsni tugatishga ulgurdim. | Мне удалось закончить урок. | Dersi bitirmeyi başardım.
+@g 2 | Third conditional | Третий тип условных | Üçüncü tip şart
+Q | If + had + 3-shakl, would have + 3-shakl: oʻtib ketgan ish haqida xayol. | If + had + 3-я форма, would have + 3-я форма: сожаление о прошлом. | If + had + 3. hâl, would have + 3. hâl: geçmişte olmayan bir şey.
+G | If I had studied more, I would have passed. | Koʻproq oʻqiganimda, imtihondan oʻtgan boʻlardim. | Если бы я больше занимался, я бы сдал. | Daha çok çalışsaydım geçerdim.
+G | If she had had a plan, she wouldn't have failed. | Rejasi boʻlganida, u magʻlub boʻlmasdi. | Будь у неё план, она бы не потерпела неудачу. | Planı olsaydı başarısız olmazdı.
+G | I would have helped you if you had asked. | Soʻraganingizda, yordam bergan boʻlardim. | Я бы помог, если бы вы попросили. | İsteseydiniz yardım ederdim.
+G | What would you have done in my place? | Mening oʻrnimda nima qilgan boʻlardingiz? | Что бы вы сделали на моём месте? | Benim yerimde olsaydınız ne yapardınız?
+@g 3 | Majhul nisbat: murakkab shakllar | Пассив: сложные формы | Edilgen: ileri biçimler
+Q | It is said that ..., it has been built, it can be seen: rasmiy matnlarda juda koʻp uchraydi. | It is said that ..., it has been built, it can be seen: очень частые формы в официальных текстах. | It is said that ..., it has been built, it can be seen: resmî metinlerde çok geçer.
+G | It is said that the wall can be seen from space. | Devorni kosmosdan koʻrish mumkin, deyishadi. | Говорят, что стену видно из космоса. | Duvarın uzaydan görülebildiği söylenir.
+G | The tower has been restored twice. | Minora ikki marta taʼmirlangan. | Башню реставрировали дважды. | Kule iki kere onarıldı.
+G | The old city is being rebuilt. | Eski shahar qayta qurilmoqda. | Старый город восстанавливают. | Eski şehir yeniden inşa ediliyor.
+G | These walls must be protected. | Bu devorlarni asrash shart. | Эти стены нужно беречь. | Bu duvarlar korunmalıdır.
+@g 4 | Phrasal verbs: odatlar | Фразовые глаголы: привычки | Phrasal verbs: alışkanlıklar
+Q | give up — tashlamoq, take up — boshlamoq, cut down on — kamaytirmoq, keep up — davom ettirmoq. | give up — бросить, take up — начать, cut down on — сократить, keep up — продолжать. | give up bırakmak, take up başlamak, cut down on azaltmak, keep up sürdürmek.
+G | He gave up smoking last year. | U oʻtgan yili chekishni tashladi. | Он бросил курить в прошлом году. | Geçen yıl sigarayı bıraktı.
+G | I've taken up swimming. | Suzishni boshladim. | Я начал заниматься плаванием. | Yüzmeye başladım.
+G | Try to cut down on sugar. | Shakarni kamaytirishga harakat qiling. | Постарайтесь есть меньше сахара. | Şekeri azaltmaya çalışın.
+G | Keep up the good work! | Shunday davom eting! | Так держать! | Böyle devam edin!
+@g 5 | Sabab va oqibat | Причина и следствие | Sebep ve sonuç
+Q | lead to, result in, due to, as a result: due to dan keyin ot keladi. | lead to, result in, due to, as a result: после due to — существительное. | lead to, result in, due to, as a result: due to'dan sonra isim gelir.
+G | Burning coal leads to air pollution. | Koʻmir yoqish havo ifloslanishiga olib keladi. | Сжигание угля ведёт к загрязнению воздуха. | Kömür yakmak hava kirliliğine yol açar.
+G | Due to the drought, food prices rose. | Qurgʻoqchilik tufayli oziq-ovqat narxi oshdi. | Из-за засухи цены на еду выросли. | Kuraklık yüzünden gıda fiyatları arttı.
+G | The ice is melting; as a result, sea levels are rising. | Muz erimoqda, natijada dengiz sathi koʻtarilmoqda. | Лёд тает, в результате уровень моря растёт. | Buz eriyor, sonuç olarak deniz seviyesi yükseliyor.
+G | This is why we need to act now. | Shuning uchun hozir harakat qilishimiz kerak. | Вот почему нужно действовать сейчас. | Bu yüzden şimdi harekete geçmeliyiz.
+@g 6 | Taxmin: must have, might have | Предположение: must have, might have | Tahmin: must have, might have
+Q | must have + 3-shakl — aniq shunday boʻlgan, might have — ehtimol, can't have — boʻlishi mumkin emas. | must have + 3-я форма — наверняка было, might have — возможно, can't have — не может быть. | must have + 3. hâl kesin olmuştur, might have belki, can't have olamaz.
+G | The lights are off. They must have left. | Chiroqlar oʻchiq. Ular ketib boʻlgan boʻlsa kerak. | Свет не горит. Они, должно быть, ушли. | Işıklar kapalı. Gitmiş olmalılar.
+G | She might have missed the warning. | U ogohlantirishni eshitmay qolgan boʻlishi mumkin. | Возможно, она пропустила предупреждение. | Uyarıyı kaçırmış olabilir.
+G | He can't have known about the flood. | U toshqindan xabardor boʻlishi mumkin emas. | Он не мог знать о наводнении. | Selden haberi olmuş olamaz.
+G | You should have taken the stairs. | Zinadan tushishingiz kerak edi. | Вам следовало спускаться по лестнице. | Merdivenden inmeliydiniz.
+@g 7 | Be used to va get used to | Be used to и get used to | Be used to ve get used to
+Q | be used to + -ing — koʻnikkan boʻlish, get used to — koʻnikish. Used to + feʼl esa ilgarigi odat. | be used to + -ing — быть привычным, get used to — привыкать. А used to + глагол — прежняя привычка. | be used to + -ing alışkın olmak, get used to alışmak. used to + fiil ise eski alışkanlık.
+G | I'm used to working without my phone. | Telefonsiz ishlashga koʻnikkanman. | Я привык работать без телефона. | Telefonsuz çalışmaya alışkınım.
+G | You'll get used to it. | Bunga koʻnikib ketasiz. | Вы к этому привыкнете. | Buna alışırsınız.
+G | It's no use checking it every minute. | Uni har daqiqada tekshirishdan foyda yoʻq. | Нет смысла проверять его каждую минуту. | Her dakika bakmanın yararı yok.
+G | I'd rather call than text. | Yozgandan koʻra qoʻngʻiroq qilganim yaxshi. | Я лучше позвоню, чем напишу. | Yazmaktansa aramayı tercih ederim.
+@g 8 | Gapni yetkazuvchi feʼllar | Глаголы косвенной речи | Aktarma fiilleri
+Q | say oʻrniga aniqroq feʼl: apologize for, accuse of, promise to, warn not to. | Вместо say — точнее: apologize for, accuse of, promise to, warn not to. | say yerine daha kesin fiiller: apologize for, accuse of, promise to, warn not to.
+G | He apologized for posting the photo. | U suratni joylagani uchun uzr soʻradi. | Он извинился за то, что выложил фото. | Fotoğrafı paylaştığı için özür diledi.
+G | They accused him of spreading rumours. | Uni mish-mish tarqatishda aybladilar. | Его обвинили в распространении слухов. | Onu dedikodu yaymakla suçladılar.
+G | She promised to delete the comment. | U izohni oʻchirishga vaʼda berdi. | Она пообещала удалить комментарий. | Yorumu silmeye söz verdi.
+G | I warned him not to click the link. | Uni havolani bosmaslikka ogohlantirdim. | Я предупредил его не открывать ссылку. | Bağlantıya tıklamaması için onu uyardım.
+@g 9 | Future perfect va future continuous | Future perfect и future continuous | Future perfect ve future continuous
+Q | will be + -ing — oʻsha payt davom etadi, will have + 3-shakl — oʻsha paytgacha tugaydi. | will be + -ing — будет идти в тот момент, will have + 3-я форма — завершится к сроку. | will be + -ing o anda sürüyor olacak, will have + 3. hâl o zamana kadar bitmiş olacak.
+G | By 2040, many jobs will have changed. | 2040-yilgacha koʻp kasblar oʻzgargan boʻladi. | К 2040 году многие профессии изменятся. | 2040'a kadar birçok meslek değişmiş olacak.
+G | This time tomorrow I'll be flying home. | Ertaga shu paytda uyga uchib ketayotgan boʻlaman. | Завтра в это время я буду лететь домой. | Yarın bu saatte eve uçuyor olacağım.
+G | The more data it has, the better it works. | Maʼlumoti qancha koʻp boʻlsa, shuncha yaxshi ishlaydi. | Чем больше у него данных, тем лучше он работает. | Ne kadar çok verisi olursa o kadar iyi çalışır.
+G | I'll have finished the report by noon. | Tushgacha hisobotni tugatgan boʻlaman. | К полудню я закончу отчёт. | Öğleye kadar raporu bitirmiş olacağım.
+@g 10 | Inversiya: rasmiy uslub | Инверсия: книжный стиль | Devrik yapı: resmî üslup
+Q | Never, rarely, not only gap boshida kelsa, soʻz tartibi savolnikidek boʻladi. | Если never, rarely, not only стоят в начале, порядок слов как в вопросе. | never, rarely, not only başa gelirse söz dizimi soru gibi olur.
+G | Never have I read such a moving book. | Bunchalik taʼsirli kitobni hech oʻqimaganman. | Никогда я не читал такой трогательной книги. | Bu kadar etkileyici bir kitap hiç okumadım.
+G | Rarely do we see such courage. | Bunday jasoratni kamdan-kam koʻramiz. | Редко встретишь такую смелость. | Böyle bir cesareti nadiren görürüz.
+G | Not only did he write novels, but he also painted. | U nafaqat roman yozgan, balki rasm ham chizgan. | Он не только писал романы, но и рисовал. | Yalnızca roman yazmakla kalmadı, resim de yaptı.
+G | Hardly had I started when the phone rang. | Endi boshlagan edimki, telefon jiringladi. | Едва я начал, как зазвонил телефон. | Daha yeni başlamıştım ki telefon çaldı.
+@g 11 | Wish va regret | Wish и regret | Wish ve regret
+Q | wish + had + 3-shakl — oʻtgan ishga afsus, regret + -ing — pushaymon. | wish + had + 3-я форма — сожаление о прошлом, regret + -ing — сожалеть о сделанном. | wish + had + 3. hâl geçmişe üzülme, regret + -ing pişman olma.
+G | I wish I had spent more time with my children. | Qani edi, farzandlarim bilan koʻproq vaqt oʻtkazgan boʻlsam. | Жаль, что я мало времени проводил с детьми. | Keşke çocuklarımla daha çok vakit geçirseydim.
+G | He regrets refusing the offer. | U taklifni rad etganiga pushaymon. | Он жалеет, что отказался от предложения. | Teklifi reddettiğine pişman.
+G | If only we lived closer to work! | Qaniydi, ishga yaqinroq yashasak! | Если бы только мы жили ближе к работе! | Keşke işe daha yakın otursaydık!
+G | It's time we shared the housework. | Uy yumushlarini boʻlishadigan vaqt keldi. | Нам пора делить домашние дела. | Ev işlerini paylaşmamızın zamanı geldi.
+@g 12 | Qisqargan aniqlovchi gaplar | Причастные обороты | Kısaltılmış sıfat cümlecikleri
+Q | who is, which was tushib qoladi: people living here, bread made at home. | who is, which was опускаются: people living here, bread made at home. | who is, which was düşer: people living here, bread made at home.
+G | People living in the old town are friendly. | Eski shaharda yashovchi odamlar mehribon. | Люди, живущие в старом городе, приветливы. | Eski şehirde yaşayan insanlar cana yakındır.
+G | The paper made here lasts for centuries. | Bu yerda tayyorlangan qogʻoz asrlarga yetadi. | Бумага, сделанная здесь, хранится веками. | Burada yapılan kâğıt yüzyıllarca dayanır.
+G | Walking through the bazaar, we met a potter. | Bozorda aylanib yurib, bir kulolni uchratdik. | Гуляя по базару, мы встретили гончара. | Çarşıda dolaşırken bir çömlekçiyle tanıştık.
+G | Having visited once, they always return. | Bir marta kelgach, ular doim qaytib kelishadi. | Побывав однажды, они всегда возвращаются. | Bir kere geldikten sonra hep geri dönerler.
+@g 13 | Aralash shart va muqobillar | Смешанные условия и замены if | Karışık şart ve if yerine geçenler
+Q | as long as, provided that — sharti bilan, unless — agar ...masa, in case — ehtiyot uchun. | as long as, provided that — при условии, unless — если не, in case — на случай. | as long as, provided that şartıyla, unless ...mezse, in case ihtimaline karşı.
+G | You can succeed as long as you listen to customers. | Mijozlarni tinglasangiz, muvaffaqiyatga erishasiz. | Вы добьётесь успеха, если будете слушать клиентов. | Müşterileri dinlediğiniz sürece başarabilirsiniz.
+G | We'll lend you the money, provided that you have a plan. | Rejangiz boʻlishi sharti bilan pul beramiz. | Мы одолжим деньги при условии, что у вас есть план. | Planınız olması şartıyla size borç veririz.
+G | Keep some cash in case sales fall. | Savdo tushib ketsa deb, naqd pul saqlab qoʻying. | Держите наличные на случай падения продаж. | Satışlar düşerse diye biraz nakit bulundurun.
+G | If I had saved money, I would own a shop now. | Pul yiqqanimda, hozir doʻkonim boʻlardi. | Если бы я копил деньги, сейчас у меня был бы магазин. | Para biriktirseydim şimdi bir dükkânım olurdu.
+@g 14 | Taʼkidlash: cleft gaplar | Выделение: cleft-предложения | Vurgulama: cleft cümleler
+Q | What I need is ..., It is ... that ...: gapning eng muhim boʻlagini ajratib koʻrsatadi. | What I need is ..., It is ... that ... выделяют самое важное в предложении. | What I need is ..., It is ... that ...: cümlenin en önemli kısmını öne çıkarır.
+G | What I need is more time. | Menga kerak narsa — koʻproq vaqt. | Что мне нужно, так это больше времени. | İhtiyacım olan şey daha çok vakit.
+G | It is practice that makes the difference. | Farqni aynan mashq yaratadi. | Именно практика всё меняет. | Farkı yaratan şey pratiktir.
+G | It was my teacher who believed in me. | Menga aynan ustozim ishongan edi. | Именно мой учитель верил в меня. | Bana inanan kişi öğretmenimdi.
+G | All you have to do is start. | Qilishingiz kerak boʻlgan yagona ish — boshlash. | Всё, что нужно сделать, — это начать. | Yapmanız gereken tek şey başlamak.

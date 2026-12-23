@@ -2,3 +2,4 @@ build/
 .gradle/
 ses-kesh/
 local.properties
+__pycache__/
