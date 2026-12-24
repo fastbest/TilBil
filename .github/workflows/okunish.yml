@@ -1,0 +1,20 @@
+name: Okunish
+on:
+  push:
+    branches: [okunish]
+permissions:
+  contents: write
+jobs:
+  okunish:
+    if: "!contains(github.event.head_commit.message, '[okunish]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          pip install -q pypinyin jieba fugashi unidic-lite cutlet
+          python tools/kurs/yangi/okunish_yasa.py
+          git config user.name fastbest; git config user.email fastbest@users.noreply.github.com
+          git add tools/kurs/yangi/okunish.json; git commit -m "Oʻqilishlar [okunish]"; git push
