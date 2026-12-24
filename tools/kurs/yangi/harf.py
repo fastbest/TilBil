@@ -30,7 +30,7 @@ def ovoz4(r):
     for a, b in RU: ru = ru.replace(a, b)
     return {"uz": r, "tr": r.replace("sh", "ş").replace("ch", "ç").replace("j", "c"), "ru": ru, "en": r}
 def yozuv(til, xato):
-    f = os.path.join(D, "harf_%s.txt" % til); U = []; n = 0
+    f = os.path.join(D, "harf_%s.txt" % til); U = []; n = q = 0
     if not os.path.exists(f): return []
     bol = lambda s: [a.strip() for a in s.split("|")]
     for l in open(f, encoding="utf-8"):
@@ -43,8 +43,9 @@ def yozuv(til, xato):
         if l.startswith("=qoida"): p = bol(l)[1:]; assert len(p) == 4 and all(p), l; u["qoida"] = dict(zip(T4, p)); continue
         if l == "--": u["darslar"].append([]); continue
         if l[0] == "!":
+            q += 1
             for h in l[1:].split():
-                n += 1; r = romaji(h); u["darslar"][-1].append({"id": "%s_%d" % (u["id"], n), "matn": h, "ovoz": kata(h) if h != "を" and h != "ヲ" else "オ", "kana": h, "oq": r, **ovoz4(r), "harf": True})
+                n += 1; r = romaji(h); u["darslar"][-1].append({"id": "%s_%d" % (u["id"], n), "matn": h, "ovoz": kata(h) if h != "を" and h != "ヲ" else "オ", "kana": h, "oq": r, **ovoz4(r), "harf": True, "qator": q})
             continue
         if l[0] == "*":
             p = bol(l[1:]); g = [g for g in u["darslar"][-1] if g["matn"] == p[0]]; assert len(g) == 1 and len(p) == 5, l; g[0]["izoh"] = dict(zip(T4, p[1:])); continue

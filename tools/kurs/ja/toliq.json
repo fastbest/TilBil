@@ -15928,7 +15928,8 @@
       "tr": "a",
       "ru": "а",
       "en": "a",
-      "harf": true
+      "harf": true,
+      "qator": 1
      },
      {
       "id": "ja_y1_2",
@@ -15940,7 +15941,8 @@
       "tr": "i",
       "ru": "и",
       "en": "i",
-      "harf": true
+      "harf": true,
+      "qator": 1
      },
      {
       "id": "ja_y1_3",
@@ -15953,6 +15955,7 @@
       "ru": "у",
       "en": "u",
       "harf": true,
+      "qator": 1,
       "izoh": {
        "uz": "Lablar yumaloqlanmaydi, choʻzilmaydi.",
        "tr": "Dudaklar yuvarlanmaz.",
@@ -15970,7 +15973,8 @@
       "tr": "e",
       "ru": "э",
       "en": "e",
-      "harf": true
+      "harf": true,
+      "qator": 1
      },
      {
       "id": "ja_y1_5",
@@ -15982,7 +15986,8 @@
       "tr": "o",
       "ru": "о",
       "en": "o",
-      "harf": true
+      "harf": true,
+      "qator": 1
      },
      {
       "id": "ja_y1_6",
@@ -15994,7 +15999,8 @@
       "tr": "ka",
       "ru": "ка",
       "en": "ka",
-      "harf": true
+      "harf": true,
+      "qator": 2
      },
      {
       "id": "ja_y1_7",
@@ -16006,7 +16012,8 @@
       "tr": "ki",
       "ru": "ки",
       "en": "ki",
-      "harf": true
+      "harf": true,
+      "qator": 2
      },
      {
       "id": "ja_y1_8",
@@ -16018,7 +16025,8 @@
       "tr": "ku",
       "ru": "ку",
       "en": "ku",
-      "harf": true
+      "harf": true,
+      "qator": 2
      },
      {
       "id": "ja_y1_9",
@@ -16030,7 +16038,8 @@
       "tr": "ke",
       "ru": "кэ",
       "en": "ke",
-      "harf": true
+      "harf": true,
+      "qator": 2
      },
      {
       "id": "ja_y1_10",
@@ -16042,7 +16051,8 @@
       "tr": "ko",
       "ru": "ко",
       "en": "ko",
-      "harf": true
+      "harf": true,
+      "qator": 2
      },
      {
       "id": "ja_y1_11",
@@ -16054,7 +16064,8 @@
       "tr": "sa",
       "ru": "са",
       "en": "sa",
-      "harf": true
+      "harf": true,
+      "qator": 3
      },
      {
       "id": "ja_y1_12",
@@ -16067,6 +16078,7 @@
       "ru": "щи",
       "en": "shi",
       "harf": true,
+      "qator": 3,
       "izoh": {
        "uz": "«si» emas, «shi» deb oʻqiladi.",
        "tr": "«si» değil, «şi» okunur.",
@@ -16085,6 +16097,7 @@
       "ru": "су",
       "en": "su",
       "harf": true,
+      "qator": 3,
       "izoh": {
        "uz": "Gap oxirida «u» deyarli eshitilmaydi.",
        "tr": "Cümle sonunda «u» neredeyse duyulmaz.",
@@ -16102,7 +16115,8 @@
       "tr": "se",
       "ru": "сэ",
       "en": "se",
-      "harf": true
+      "harf": true,
+      "qator": 3
      },
      {
       "id": "ja_y1_15",
@@ -16114,7 +16128,8 @@
       "tr": "so",
       "ru": "со",
       "en": "so",
-      "harf": true
+      "harf": true,
+      "qator": 3
      }
     ],
     [
@@ -16287,7 +16302,8 @@
       "tr": "ta",
       "ru": "та",
       "en": "ta",
-      "harf": true
+      "harf": true,
+      "qator": 4
      },
      {
       "id": "ja_y2_2",
@@ -16300,6 +16316,7 @@
       "ru": "чи",
       "en": "chi",
       "harf": true,
+      "qator": 4,
       "izoh": {
        "uz": "«ti» emas, «chi» deb oʻqiladi.",
        "tr": "«ti» değil, «çi» okunur.",
@@ -16318,6 +16335,7 @@
       "ru": "цу",
       "en": "tsu",
       "harf": true,
+      "qator": 4,
       "izoh": {
        "uz": "«ts» bir tovush: tsu.",
        "tr": "«ts» tek ses: tsu.",
@@ -16335,7 +16353,8 @@
       "tr": "te",
       "ru": "тэ",
       "en": "te",
-      "harf": true
+      "harf": true,
+      "qator": 4
      },
      {
       "id": "ja_y2_5",
@@ -16347,7 +16366,8 @@
       "tr": "to",
       "ru": "то",
       "en": "to",
-      "harf": true
+      "harf": true,
+      "qator": 4
      },
      {
       "id": "ja_y2_6",
@@ -16359,7 +16379,8 @@
       "tr": "na",
       "ru": "на",
       "en": "na",
-      "harf": true
+      "harf": true,
+      "qator": 5
      },
      {
       "id": "ja_y2_7",
@@ -16371,7 +16392,8 @@
       "tr": "ni",
       "ru": "ни",
       "en": "ni",
-      "harf": true
+      "harf": true,
+      "qator": 5
      },
      {
       "id": "ja_y2_8",
@@ -16383,7 +16405,8 @@
       "tr": "nu",
       "ru": "ну",
       "en": "nu",
-      "harf": true
+      "harf": true,
+      "qator": 5
      },
      {
       "id": "ja_y2_9",
@@ -16395,7 +16418,8 @@
       "tr": "ne",
       "ru": "нэ",
       "en": "ne",
-      "harf": true
+      "harf": true,
+      "qator": 5
      },
      {
       "id": "ja_y2_10",
@@ -16407,7 +16431,8 @@
       "tr": "no",
       "ru": "но",
       "en": "no",
-      "harf": true
+      "harf": true,
+      "qator": 5
      },
      {
       "id": "ja_y2_11",
@@ -16419,7 +16444,8 @@
       "tr": "ha",
       "ru": "ха",
       "en": "ha",
-      "harf": true
+      "harf": true,
+      "qator": 6
      },
      {
       "id": "ja_y2_12",
@@ -16431,7 +16457,8 @@
       "tr": "hi",
       "ru": "хи",
       "en": "hi",
-      "harf": true
+      "harf": true,
+      "qator": 6
      },
      {
       "id": "ja_y2_13",
@@ -16444,6 +16471,7 @@
       "ru": "фу",
       "en": "fu",
       "harf": true,
+      "qator": 6,
       "izoh": {
        "uz": "Lablar tegmaydi: «f» bilan «h» orasidagi tovush.",
        "tr": "Dudaklar değmez: «f» ile «h» arası bir ses.",
@@ -16461,7 +16489,8 @@
       "tr": "he",
       "ru": "хэ",
       "en": "he",
-      "harf": true
+      "harf": true,
+      "qator": 6
      },
      {
       "id": "ja_y2_15",
@@ -16473,7 +16502,8 @@
       "tr": "ho",
       "ru": "хо",
       "en": "ho",
-      "harf": true
+      "harf": true,
+      "qator": 6
      }
     ],
     [
@@ -16646,7 +16676,8 @@
       "tr": "ma",
       "ru": "ма",
       "en": "ma",
-      "harf": true
+      "harf": true,
+      "qator": 7
      },
      {
       "id": "ja_y3_2",
@@ -16658,7 +16689,8 @@
       "tr": "mi",
       "ru": "ми",
       "en": "mi",
-      "harf": true
+      "harf": true,
+      "qator": 7
      },
      {
       "id": "ja_y3_3",
@@ -16670,7 +16702,8 @@
       "tr": "mu",
       "ru": "му",
       "en": "mu",
-      "harf": true
+      "harf": true,
+      "qator": 7
      },
      {
       "id": "ja_y3_4",
@@ -16682,7 +16715,8 @@
       "tr": "me",
       "ru": "мэ",
       "en": "me",
-      "harf": true
+      "harf": true,
+      "qator": 7
      },
      {
       "id": "ja_y3_5",
@@ -16694,7 +16728,8 @@
       "tr": "mo",
       "ru": "мо",
       "en": "mo",
-      "harf": true
+      "harf": true,
+      "qator": 7
      },
      {
       "id": "ja_y3_6",
@@ -16706,7 +16741,8 @@
       "tr": "ya",
       "ru": "я",
       "en": "ya",
-      "harf": true
+      "harf": true,
+      "qator": 8
      },
      {
       "id": "ja_y3_7",
@@ -16718,7 +16754,8 @@
       "tr": "yu",
       "ru": "ю",
       "en": "yu",
-      "harf": true
+      "harf": true,
+      "qator": 8
      },
      {
       "id": "ja_y3_8",
@@ -16730,7 +16767,8 @@
       "tr": "yo",
       "ru": "ё",
       "en": "yo",
-      "harf": true
+      "harf": true,
+      "qator": 8
      },
      {
       "id": "ja_y3_9",
@@ -16743,6 +16781,7 @@
       "ru": "ра",
       "en": "ra",
       "harf": true,
+      "qator": 9,
       "izoh": {
        "uz": "«r» yumshoq: til tanglayga bir marta tegadi, «l»ga oʻxshab ketadi.",
        "tr": "«r» yumuşaktır: dil damağa bir kez değer, «l»ye yakındır.",
@@ -16760,7 +16799,8 @@
       "tr": "ri",
       "ru": "ри",
       "en": "ri",
-      "harf": true
+      "harf": true,
+      "qator": 9
      },
      {
       "id": "ja_y3_11",
@@ -16772,7 +16812,8 @@
       "tr": "ru",
       "ru": "ру",
       "en": "ru",
-      "harf": true
+      "harf": true,
+      "qator": 9
      },
      {
       "id": "ja_y3_12",
@@ -16784,7 +16825,8 @@
       "tr": "re",
       "ru": "рэ",
       "en": "re",
-      "harf": true
+      "harf": true,
+      "qator": 9
      },
      {
       "id": "ja_y3_13",
@@ -16796,7 +16838,8 @@
       "tr": "ro",
       "ru": "ро",
       "en": "ro",
-      "harf": true
+      "harf": true,
+      "qator": 9
      },
      {
       "id": "ja_y3_14",
@@ -16808,7 +16851,8 @@
       "tr": "wa",
       "ru": "ва",
       "en": "wa",
-      "harf": true
+      "harf": true,
+      "qator": 10
      },
      {
       "id": "ja_y3_15",
@@ -16821,6 +16865,7 @@
       "ru": "о",
       "en": "o",
       "harf": true,
+      "qator": 10,
       "izoh": {
        "uz": "«o» deb oʻqiladi, faqat yuklama sifatida ishlatiladi.",
        "tr": "«o» okunur, yalnızca ek olarak kullanılır.",
@@ -16839,6 +16884,7 @@
       "ru": "н",
       "en": "n",
       "harf": true,
+      "qator": 10,
       "izoh": {
        "uz": "Boʻgʻin oxiridagi «n». «b, p, m» oldida «m»ga yaqin.",
        "tr": "Hece sonundaki «n». «b, p, m» önünde «m»ye yakın.",
@@ -17042,7 +17088,8 @@
       "tr": "ga",
       "ru": "га",
       "en": "ga",
-      "harf": true
+      "harf": true,
+      "qator": 11
      },
      {
       "id": "ja_y4_2",
@@ -17054,7 +17101,8 @@
       "tr": "gi",
       "ru": "ги",
       "en": "gi",
-      "harf": true
+      "harf": true,
+      "qator": 11
      },
      {
       "id": "ja_y4_3",
@@ -17066,7 +17114,8 @@
       "tr": "gu",
       "ru": "гу",
       "en": "gu",
-      "harf": true
+      "harf": true,
+      "qator": 11
      },
      {
       "id": "ja_y4_4",
@@ -17078,7 +17127,8 @@
       "tr": "ge",
       "ru": "гэ",
       "en": "ge",
-      "harf": true
+      "harf": true,
+      "qator": 11
      },
      {
       "id": "ja_y4_5",
@@ -17090,7 +17140,8 @@
       "tr": "go",
       "ru": "го",
       "en": "go",
-      "harf": true
+      "harf": true,
+      "qator": 11
      },
      {
       "id": "ja_y4_6",
@@ -17102,7 +17153,8 @@
       "tr": "za",
       "ru": "дза",
       "en": "za",
-      "harf": true
+      "harf": true,
+      "qator": 12
      },
      {
       "id": "ja_y4_7",
@@ -17114,7 +17166,8 @@
       "tr": "ci",
       "ru": "дзи",
       "en": "ji",
-      "harf": true
+      "harf": true,
+      "qator": 12
      },
      {
       "id": "ja_y4_8",
@@ -17126,7 +17179,8 @@
       "tr": "zu",
       "ru": "дзу",
       "en": "zu",
-      "harf": true
+      "harf": true,
+      "qator": 12
      },
      {
       "id": "ja_y4_9",
@@ -17138,7 +17192,8 @@
       "tr": "ze",
       "ru": "дзэ",
       "en": "ze",
-      "harf": true
+      "harf": true,
+      "qator": 12
      },
      {
       "id": "ja_y4_10",
@@ -17150,7 +17205,8 @@
       "tr": "zo",
       "ru": "дзо",
       "en": "zo",
-      "harf": true
+      "harf": true,
+      "qator": 12
      },
      {
       "id": "ja_y4_11",
@@ -17162,7 +17218,8 @@
       "tr": "da",
       "ru": "да",
       "en": "da",
-      "harf": true
+      "harf": true,
+      "qator": 13
      },
      {
       "id": "ja_y4_12",
@@ -17175,6 +17232,7 @@
       "ru": "дзи",
       "en": "ji",
       "harf": true,
+      "qator": 13,
       "izoh": {
        "uz": "じ bilan bir xil oʻqiladi, kam uchraydi.",
        "tr": "じ ile aynı okunur, az kullanılır.",
@@ -17193,6 +17251,7 @@
       "ru": "дзу",
       "en": "zu",
       "harf": true,
+      "qator": 13,
       "izoh": {
        "uz": "ず bilan bir xil oʻqiladi, kam uchraydi.",
        "tr": "ず ile aynı okunur, az kullanılır.",
@@ -17210,7 +17269,8 @@
       "tr": "de",
       "ru": "дэ",
       "en": "de",
-      "harf": true
+      "harf": true,
+      "qator": 13
      },
      {
       "id": "ja_y4_15",
@@ -17222,7 +17282,8 @@
       "tr": "do",
       "ru": "до",
       "en": "do",
-      "harf": true
+      "harf": true,
+      "qator": 13
      },
      {
       "id": "ja_y4_16",
@@ -17234,7 +17295,8 @@
       "tr": "ba",
       "ru": "ба",
       "en": "ba",
-      "harf": true
+      "harf": true,
+      "qator": 14
      },
      {
       "id": "ja_y4_17",
@@ -17246,7 +17308,8 @@
       "tr": "bi",
       "ru": "би",
       "en": "bi",
-      "harf": true
+      "harf": true,
+      "qator": 14
      },
      {
       "id": "ja_y4_18",
@@ -17258,7 +17321,8 @@
       "tr": "bu",
       "ru": "бу",
       "en": "bu",
-      "harf": true
+      "harf": true,
+      "qator": 14
      },
      {
       "id": "ja_y4_19",
@@ -17270,7 +17334,8 @@
       "tr": "be",
       "ru": "бэ",
       "en": "be",
-      "harf": true
+      "harf": true,
+      "qator": 14
      },
      {
       "id": "ja_y4_20",
@@ -17282,7 +17347,8 @@
       "tr": "bo",
       "ru": "бо",
       "en": "bo",
-      "harf": true
+      "harf": true,
+      "qator": 14
      },
      {
       "id": "ja_y4_21",
@@ -17294,7 +17360,8 @@
       "tr": "pa",
       "ru": "па",
       "en": "pa",
-      "harf": true
+      "harf": true,
+      "qator": 15
      },
      {
       "id": "ja_y4_22",
@@ -17306,7 +17373,8 @@
       "tr": "pi",
       "ru": "пи",
       "en": "pi",
-      "harf": true
+      "harf": true,
+      "qator": 15
      },
      {
       "id": "ja_y4_23",
@@ -17318,7 +17386,8 @@
       "tr": "pu",
       "ru": "пу",
       "en": "pu",
-      "harf": true
+      "harf": true,
+      "qator": 15
      },
      {
       "id": "ja_y4_24",
@@ -17330,7 +17399,8 @@
       "tr": "pe",
       "ru": "пэ",
       "en": "pe",
-      "harf": true
+      "harf": true,
+      "qator": 15
      },
      {
       "id": "ja_y4_25",
@@ -17342,7 +17412,8 @@
       "tr": "po",
       "ru": "по",
       "en": "po",
-      "harf": true
+      "harf": true,
+      "qator": 15
      }
     ],
     [
@@ -17458,7 +17529,8 @@
       "tr": "kya",
       "ru": "кя",
       "en": "kya",
-      "harf": true
+      "harf": true,
+      "qator": 16
      },
      {
       "id": "ja_y5_2",
@@ -17470,7 +17542,8 @@
       "tr": "kyu",
       "ru": "кю",
       "en": "kyu",
-      "harf": true
+      "harf": true,
+      "qator": 16
      },
      {
       "id": "ja_y5_3",
@@ -17482,7 +17555,8 @@
       "tr": "kyo",
       "ru": "кё",
       "en": "kyo",
-      "harf": true
+      "harf": true,
+      "qator": 16
      },
      {
       "id": "ja_y5_4",
@@ -17494,7 +17568,8 @@
       "tr": "şa",
       "ru": "ща",
       "en": "sha",
-      "harf": true
+      "harf": true,
+      "qator": 17
      },
      {
       "id": "ja_y5_5",
@@ -17506,7 +17581,8 @@
       "tr": "şu",
       "ru": "щу",
       "en": "shu",
-      "harf": true
+      "harf": true,
+      "qator": 17
      },
      {
       "id": "ja_y5_6",
@@ -17518,7 +17594,8 @@
       "tr": "şo",
       "ru": "що",
       "en": "sho",
-      "harf": true
+      "harf": true,
+      "qator": 17
      },
      {
       "id": "ja_y5_7",
@@ -17530,7 +17607,8 @@
       "tr": "ça",
       "ru": "ча",
       "en": "cha",
-      "harf": true
+      "harf": true,
+      "qator": 18
      },
      {
       "id": "ja_y5_8",
@@ -17542,7 +17620,8 @@
       "tr": "çu",
       "ru": "чу",
       "en": "chu",
-      "harf": true
+      "harf": true,
+      "qator": 18
      },
      {
       "id": "ja_y5_9",
@@ -17554,7 +17633,8 @@
       "tr": "ço",
       "ru": "чо",
       "en": "cho",
-      "harf": true
+      "harf": true,
+      "qator": 18
      },
      {
       "id": "ja_y5_10",
@@ -17566,7 +17646,8 @@
       "tr": "nya",
       "ru": "ня",
       "en": "nya",
-      "harf": true
+      "harf": true,
+      "qator": 19
      },
      {
       "id": "ja_y5_11",
@@ -17578,7 +17659,8 @@
       "tr": "nyu",
       "ru": "ню",
       "en": "nyu",
-      "harf": true
+      "harf": true,
+      "qator": 19
      },
      {
       "id": "ja_y5_12",
@@ -17590,7 +17672,8 @@
       "tr": "nyo",
       "ru": "нё",
       "en": "nyo",
-      "harf": true
+      "harf": true,
+      "qator": 19
      },
      {
       "id": "ja_y5_13",
@@ -17602,7 +17685,8 @@
       "tr": "hya",
       "ru": "хя",
       "en": "hya",
-      "harf": true
+      "harf": true,
+      "qator": 20
      },
      {
       "id": "ja_y5_14",
@@ -17614,7 +17698,8 @@
       "tr": "hyu",
       "ru": "хю",
       "en": "hyu",
-      "harf": true
+      "harf": true,
+      "qator": 20
      },
      {
       "id": "ja_y5_15",
@@ -17626,7 +17711,8 @@
       "tr": "hyo",
       "ru": "хё",
       "en": "hyo",
-      "harf": true
+      "harf": true,
+      "qator": 20
      },
      {
       "id": "ja_y5_16",
@@ -17638,7 +17724,8 @@
       "tr": "mya",
       "ru": "мя",
       "en": "mya",
-      "harf": true
+      "harf": true,
+      "qator": 21
      },
      {
       "id": "ja_y5_17",
@@ -17650,7 +17737,8 @@
       "tr": "myu",
       "ru": "мю",
       "en": "myu",
-      "harf": true
+      "harf": true,
+      "qator": 21
      },
      {
       "id": "ja_y5_18",
@@ -17662,7 +17750,8 @@
       "tr": "myo",
       "ru": "мё",
       "en": "myo",
-      "harf": true
+      "harf": true,
+      "qator": 21
      },
      {
       "id": "ja_y5_19",
@@ -17674,7 +17763,8 @@
       "tr": "rya",
       "ru": "ря",
       "en": "rya",
-      "harf": true
+      "harf": true,
+      "qator": 22
      },
      {
       "id": "ja_y5_20",
@@ -17686,7 +17776,8 @@
       "tr": "ryu",
       "ru": "рю",
       "en": "ryu",
-      "harf": true
+      "harf": true,
+      "qator": 22
      },
      {
       "id": "ja_y5_21",
@@ -17698,7 +17789,8 @@
       "tr": "ryo",
       "ru": "рё",
       "en": "ryo",
-      "harf": true
+      "harf": true,
+      "qator": 22
      },
      {
       "id": "ja_y5_22",
@@ -17710,7 +17802,8 @@
       "tr": "gya",
       "ru": "гя",
       "en": "gya",
-      "harf": true
+      "harf": true,
+      "qator": 23
      },
      {
       "id": "ja_y5_23",
@@ -17722,7 +17815,8 @@
       "tr": "gyu",
       "ru": "гю",
       "en": "gyu",
-      "harf": true
+      "harf": true,
+      "qator": 23
      },
      {
       "id": "ja_y5_24",
@@ -17734,7 +17828,8 @@
       "tr": "gyo",
       "ru": "гё",
       "en": "gyo",
-      "harf": true
+      "harf": true,
+      "qator": 23
      },
      {
       "id": "ja_y5_25",
@@ -17746,7 +17841,8 @@
       "tr": "ca",
       "ru": "дзя",
       "en": "ja",
-      "harf": true
+      "harf": true,
+      "qator": 24
      },
      {
       "id": "ja_y5_26",
@@ -17758,7 +17854,8 @@
       "tr": "cu",
       "ru": "дзю",
       "en": "ju",
-      "harf": true
+      "harf": true,
+      "qator": 24
      },
      {
       "id": "ja_y5_27",
@@ -17770,7 +17867,8 @@
       "tr": "co",
       "ru": "дзё",
       "en": "jo",
-      "harf": true
+      "harf": true,
+      "qator": 24
      },
      {
       "id": "ja_y5_28",
@@ -17782,7 +17880,8 @@
       "tr": "bya",
       "ru": "бя",
       "en": "bya",
-      "harf": true
+      "harf": true,
+      "qator": 25
      },
      {
       "id": "ja_y5_29",
@@ -17794,7 +17893,8 @@
       "tr": "byu",
       "ru": "бю",
       "en": "byu",
-      "harf": true
+      "harf": true,
+      "qator": 25
      },
      {
       "id": "ja_y5_30",
@@ -17806,7 +17906,8 @@
       "tr": "byo",
       "ru": "бё",
       "en": "byo",
-      "harf": true
+      "harf": true,
+      "qator": 25
      },
      {
       "id": "ja_y5_31",
@@ -17818,7 +17919,8 @@
       "tr": "pya",
       "ru": "пя",
       "en": "pya",
-      "harf": true
+      "harf": true,
+      "qator": 26
      },
      {
       "id": "ja_y5_32",
@@ -17830,7 +17932,8 @@
       "tr": "pyu",
       "ru": "пю",
       "en": "pyu",
-      "harf": true
+      "harf": true,
+      "qator": 26
      },
      {
       "id": "ja_y5_33",
@@ -17842,7 +17945,8 @@
       "tr": "pyo",
       "ru": "пё",
       "en": "pyo",
-      "harf": true
+      "harf": true,
+      "qator": 26
      }
     ],
     [
@@ -18052,7 +18156,8 @@
       "tr": "a",
       "ru": "а",
       "en": "a",
-      "harf": true
+      "harf": true,
+      "qator": 27
      },
      {
       "id": "ja_y6_2",
@@ -18064,7 +18169,8 @@
       "tr": "i",
       "ru": "и",
       "en": "i",
-      "harf": true
+      "harf": true,
+      "qator": 27
      },
      {
       "id": "ja_y6_3",
@@ -18076,7 +18182,8 @@
       "tr": "u",
       "ru": "у",
       "en": "u",
-      "harf": true
+      "harf": true,
+      "qator": 27
      },
      {
       "id": "ja_y6_4",
@@ -18088,7 +18195,8 @@
       "tr": "e",
       "ru": "э",
       "en": "e",
-      "harf": true
+      "harf": true,
+      "qator": 27
      },
      {
       "id": "ja_y6_5",
@@ -18100,7 +18208,8 @@
       "tr": "o",
       "ru": "о",
       "en": "o",
-      "harf": true
+      "harf": true,
+      "qator": 27
      },
      {
       "id": "ja_y6_6",
@@ -18112,7 +18221,8 @@
       "tr": "ka",
       "ru": "ка",
       "en": "ka",
-      "harf": true
+      "harf": true,
+      "qator": 28
      },
      {
       "id": "ja_y6_7",
@@ -18124,7 +18234,8 @@
       "tr": "ki",
       "ru": "ки",
       "en": "ki",
-      "harf": true
+      "harf": true,
+      "qator": 28
      },
      {
       "id": "ja_y6_8",
@@ -18136,7 +18247,8 @@
       "tr": "ku",
       "ru": "ку",
       "en": "ku",
-      "harf": true
+      "harf": true,
+      "qator": 28
      },
      {
       "id": "ja_y6_9",
@@ -18148,7 +18260,8 @@
       "tr": "ke",
       "ru": "кэ",
       "en": "ke",
-      "harf": true
+      "harf": true,
+      "qator": 28
      },
      {
       "id": "ja_y6_10",
@@ -18160,7 +18273,8 @@
       "tr": "ko",
       "ru": "ко",
       "en": "ko",
-      "harf": true
+      "harf": true,
+      "qator": 28
      },
      {
       "id": "ja_y6_11",
@@ -18172,7 +18286,8 @@
       "tr": "sa",
       "ru": "са",
       "en": "sa",
-      "harf": true
+      "harf": true,
+      "qator": 29
      },
      {
       "id": "ja_y6_12",
@@ -18185,6 +18300,7 @@
       "ru": "щи",
       "en": "shi",
       "harf": true,
+      "qator": 29,
       "izoh": {
        "uz": "Uchta chiziq chapdan boshlanadi. ツ bilan adashtirmang.",
        "tr": "Çizgiler soldan başlar. ツ ile karıştırmayın.",
@@ -18202,7 +18318,8 @@
       "tr": "su",
       "ru": "су",
       "en": "su",
-      "harf": true
+      "harf": true,
+      "qator": 29
      },
      {
       "id": "ja_y6_14",
@@ -18214,7 +18331,8 @@
       "tr": "se",
       "ru": "сэ",
       "en": "se",
-      "harf": true
+      "harf": true,
+      "qator": 29
      },
      {
       "id": "ja_y6_15",
@@ -18226,7 +18344,8 @@
       "tr": "so",
       "ru": "со",
       "en": "so",
-      "harf": true
+      "harf": true,
+      "qator": 29
      }
     ],
     [
@@ -18323,7 +18442,8 @@
       "tr": "ta",
       "ru": "та",
       "en": "ta",
-      "harf": true
+      "harf": true,
+      "qator": 30
      },
      {
       "id": "ja_y7_2",
@@ -18335,7 +18455,8 @@
       "tr": "çi",
       "ru": "чи",
       "en": "chi",
-      "harf": true
+      "harf": true,
+      "qator": 30
      },
      {
       "id": "ja_y7_3",
@@ -18348,6 +18469,7 @@
       "ru": "цу",
       "en": "tsu",
       "harf": true,
+      "qator": 30,
       "izoh": {
        "uz": "Chiziqlar yuqoridan boshlanadi. シ bilan adashtirmang.",
        "tr": "Çizgiler yukarıdan başlar. シ ile karıştırmayın.",
@@ -18365,7 +18487,8 @@
       "tr": "te",
       "ru": "тэ",
       "en": "te",
-      "harf": true
+      "harf": true,
+      "qator": 30
      },
      {
       "id": "ja_y7_5",
@@ -18377,7 +18500,8 @@
       "tr": "to",
       "ru": "то",
       "en": "to",
-      "harf": true
+      "harf": true,
+      "qator": 30
      },
      {
       "id": "ja_y7_6",
@@ -18389,7 +18513,8 @@
       "tr": "na",
       "ru": "на",
       "en": "na",
-      "harf": true
+      "harf": true,
+      "qator": 31
      },
      {
       "id": "ja_y7_7",
@@ -18401,7 +18526,8 @@
       "tr": "ni",
       "ru": "ни",
       "en": "ni",
-      "harf": true
+      "harf": true,
+      "qator": 31
      },
      {
       "id": "ja_y7_8",
@@ -18413,7 +18539,8 @@
       "tr": "nu",
       "ru": "ну",
       "en": "nu",
-      "harf": true
+      "harf": true,
+      "qator": 31
      },
      {
       "id": "ja_y7_9",
@@ -18425,7 +18552,8 @@
       "tr": "ne",
       "ru": "нэ",
       "en": "ne",
-      "harf": true
+      "harf": true,
+      "qator": 31
      },
      {
       "id": "ja_y7_10",
@@ -18437,7 +18565,8 @@
       "tr": "no",
       "ru": "но",
       "en": "no",
-      "harf": true
+      "harf": true,
+      "qator": 31
      },
      {
       "id": "ja_y7_11",
@@ -18449,7 +18578,8 @@
       "tr": "ha",
       "ru": "ха",
       "en": "ha",
-      "harf": true
+      "harf": true,
+      "qator": 32
      },
      {
       "id": "ja_y7_12",
@@ -18461,7 +18591,8 @@
       "tr": "hi",
       "ru": "хи",
       "en": "hi",
-      "harf": true
+      "harf": true,
+      "qator": 32
      },
      {
       "id": "ja_y7_13",
@@ -18473,7 +18604,8 @@
       "tr": "fu",
       "ru": "фу",
       "en": "fu",
-      "harf": true
+      "harf": true,
+      "qator": 32
      },
      {
       "id": "ja_y7_14",
@@ -18485,7 +18617,8 @@
       "tr": "he",
       "ru": "хэ",
       "en": "he",
-      "harf": true
+      "harf": true,
+      "qator": 32
      },
      {
       "id": "ja_y7_15",
@@ -18497,7 +18630,8 @@
       "tr": "ho",
       "ru": "хо",
       "en": "ho",
-      "harf": true
+      "harf": true,
+      "qator": 32
      }
     ],
     [
@@ -18608,7 +18742,8 @@
       "tr": "ma",
       "ru": "ма",
       "en": "ma",
-      "harf": true
+      "harf": true,
+      "qator": 33
      },
      {
       "id": "ja_y8_2",
@@ -18620,7 +18755,8 @@
       "tr": "mi",
       "ru": "ми",
       "en": "mi",
-      "harf": true
+      "harf": true,
+      "qator": 33
      },
      {
       "id": "ja_y8_3",
@@ -18632,7 +18768,8 @@
       "tr": "mu",
       "ru": "му",
       "en": "mu",
-      "harf": true
+      "harf": true,
+      "qator": 33
      },
      {
       "id": "ja_y8_4",
@@ -18644,7 +18781,8 @@
       "tr": "me",
       "ru": "мэ",
       "en": "me",
-      "harf": true
+      "harf": true,
+      "qator": 33
      },
      {
       "id": "ja_y8_5",
@@ -18656,7 +18794,8 @@
       "tr": "mo",
       "ru": "мо",
       "en": "mo",
-      "harf": true
+      "harf": true,
+      "qator": 33
      },
      {
       "id": "ja_y8_6",
@@ -18668,7 +18807,8 @@
       "tr": "ya",
       "ru": "я",
       "en": "ya",
-      "harf": true
+      "harf": true,
+      "qator": 34
      },
      {
       "id": "ja_y8_7",
@@ -18680,7 +18820,8 @@
       "tr": "yu",
       "ru": "ю",
       "en": "yu",
-      "harf": true
+      "harf": true,
+      "qator": 34
      },
      {
       "id": "ja_y8_8",
@@ -18692,7 +18833,8 @@
       "tr": "yo",
       "ru": "ё",
       "en": "yo",
-      "harf": true
+      "harf": true,
+      "qator": 34
      },
      {
       "id": "ja_y8_9",
@@ -18704,7 +18846,8 @@
       "tr": "ra",
       "ru": "ра",
       "en": "ra",
-      "harf": true
+      "harf": true,
+      "qator": 35
      },
      {
       "id": "ja_y8_10",
@@ -18716,7 +18859,8 @@
       "tr": "ri",
       "ru": "ри",
       "en": "ri",
-      "harf": true
+      "harf": true,
+      "qator": 35
      },
      {
       "id": "ja_y8_11",
@@ -18728,7 +18872,8 @@
       "tr": "ru",
       "ru": "ру",
       "en": "ru",
-      "harf": true
+      "harf": true,
+      "qator": 35
      },
      {
       "id": "ja_y8_12",
@@ -18740,7 +18885,8 @@
       "tr": "re",
       "ru": "рэ",
       "en": "re",
-      "harf": true
+      "harf": true,
+      "qator": 35
      },
      {
       "id": "ja_y8_13",
@@ -18752,7 +18898,8 @@
       "tr": "ro",
       "ru": "ро",
       "en": "ro",
-      "harf": true
+      "harf": true,
+      "qator": 35
      },
      {
       "id": "ja_y8_14",
@@ -18764,7 +18911,8 @@
       "tr": "wa",
       "ru": "ва",
       "en": "wa",
-      "harf": true
+      "harf": true,
+      "qator": 36
      },
      {
       "id": "ja_y8_15",
@@ -18777,6 +18925,7 @@
       "ru": "о",
       "en": "o",
       "harf": true,
+      "qator": 36,
       "izoh": {
        "uz": "Zamonaviy yozuvda deyarli uchramaydi.",
        "tr": "Günümüz yazısında neredeyse hiç görülmez.",
@@ -18795,6 +18944,7 @@
       "ru": "н",
       "en": "n",
       "harf": true,
+      "qator": 36,
       "izoh": {
        "uz": "ソ bilan adashtirmang: ンda uzun chiziq pastdan yuqoriga yoziladi.",
        "tr": "ソ ile karıştırmayın: ンda uzun çizgi aşağıdan yukarı yazılır.",
@@ -18931,7 +19081,8 @@
       "tr": "ga",
       "ru": "га",
       "en": "ga",
-      "harf": true
+      "harf": true,
+      "qator": 37
      },
      {
       "id": "ja_y9_2",
@@ -18943,7 +19094,8 @@
       "tr": "gi",
       "ru": "ги",
       "en": "gi",
-      "harf": true
+      "harf": true,
+      "qator": 37
      },
      {
       "id": "ja_y9_3",
@@ -18955,7 +19107,8 @@
       "tr": "gu",
       "ru": "гу",
       "en": "gu",
-      "harf": true
+      "harf": true,
+      "qator": 37
      },
      {
       "id": "ja_y9_4",
@@ -18967,7 +19120,8 @@
       "tr": "ge",
       "ru": "гэ",
       "en": "ge",
-      "harf": true
+      "harf": true,
+      "qator": 37
      },
      {
       "id": "ja_y9_5",
@@ -18979,7 +19133,8 @@
       "tr": "go",
       "ru": "го",
       "en": "go",
-      "harf": true
+      "harf": true,
+      "qator": 37
      },
      {
       "id": "ja_y9_6",
@@ -18991,7 +19146,8 @@
       "tr": "za",
       "ru": "дза",
       "en": "za",
-      "harf": true
+      "harf": true,
+      "qator": 38
      },
      {
       "id": "ja_y9_7",
@@ -19003,7 +19159,8 @@
       "tr": "ci",
       "ru": "дзи",
       "en": "ji",
-      "harf": true
+      "harf": true,
+      "qator": 38
      },
      {
       "id": "ja_y9_8",
@@ -19015,7 +19172,8 @@
       "tr": "zu",
       "ru": "дзу",
       "en": "zu",
-      "harf": true
+      "harf": true,
+      "qator": 38
      },
      {
       "id": "ja_y9_9",
@@ -19027,7 +19185,8 @@
       "tr": "ze",
       "ru": "дзэ",
       "en": "ze",
-      "harf": true
+      "harf": true,
+      "qator": 38
      },
      {
       "id": "ja_y9_10",
@@ -19039,7 +19198,8 @@
       "tr": "zo",
       "ru": "дзо",
       "en": "zo",
-      "harf": true
+      "harf": true,
+      "qator": 38
      },
      {
       "id": "ja_y9_11",
@@ -19051,7 +19211,8 @@
       "tr": "da",
       "ru": "да",
       "en": "da",
-      "harf": true
+      "harf": true,
+      "qator": 39
      },
      {
       "id": "ja_y9_12",
@@ -19063,7 +19224,8 @@
       "tr": "ci",
       "ru": "дзи",
       "en": "ji",
-      "harf": true
+      "harf": true,
+      "qator": 39
      },
      {
       "id": "ja_y9_13",
@@ -19075,7 +19237,8 @@
       "tr": "zu",
       "ru": "дзу",
       "en": "zu",
-      "harf": true
+      "harf": true,
+      "qator": 39
      },
      {
       "id": "ja_y9_14",
@@ -19087,7 +19250,8 @@
       "tr": "de",
       "ru": "дэ",
       "en": "de",
-      "harf": true
+      "harf": true,
+      "qator": 39
      },
      {
       "id": "ja_y9_15",
@@ -19099,7 +19263,8 @@
       "tr": "do",
       "ru": "до",
       "en": "do",
-      "harf": true
+      "harf": true,
+      "qator": 39
      },
      {
       "id": "ja_y9_16",
@@ -19111,7 +19276,8 @@
       "tr": "ba",
       "ru": "ба",
       "en": "ba",
-      "harf": true
+      "harf": true,
+      "qator": 40
      },
      {
       "id": "ja_y9_17",
@@ -19123,7 +19289,8 @@
       "tr": "bi",
       "ru": "би",
       "en": "bi",
-      "harf": true
+      "harf": true,
+      "qator": 40
      },
      {
       "id": "ja_y9_18",
@@ -19135,7 +19302,8 @@
       "tr": "bu",
       "ru": "бу",
       "en": "bu",
-      "harf": true
+      "harf": true,
+      "qator": 40
      },
      {
       "id": "ja_y9_19",
@@ -19147,7 +19315,8 @@
       "tr": "be",
       "ru": "бэ",
       "en": "be",
-      "harf": true
+      "harf": true,
+      "qator": 40
      },
      {
       "id": "ja_y9_20",
@@ -19159,7 +19328,8 @@
       "tr": "bo",
       "ru": "бо",
       "en": "bo",
-      "harf": true
+      "harf": true,
+      "qator": 40
      },
      {
       "id": "ja_y9_21",
@@ -19171,7 +19341,8 @@
       "tr": "pa",
       "ru": "па",
       "en": "pa",
-      "harf": true
+      "harf": true,
+      "qator": 41
      },
      {
       "id": "ja_y9_22",
@@ -19183,7 +19354,8 @@
       "tr": "pi",
       "ru": "пи",
       "en": "pi",
-      "harf": true
+      "harf": true,
+      "qator": 41
      },
      {
       "id": "ja_y9_23",
@@ -19195,7 +19367,8 @@
       "tr": "pu",
       "ru": "пу",
       "en": "pu",
-      "harf": true
+      "harf": true,
+      "qator": 41
      },
      {
       "id": "ja_y9_24",
@@ -19207,7 +19380,8 @@
       "tr": "pe",
       "ru": "пэ",
       "en": "pe",
-      "harf": true
+      "harf": true,
+      "qator": 41
      },
      {
       "id": "ja_y9_25",
@@ -19219,7 +19393,8 @@
       "tr": "po",
       "ru": "по",
       "en": "po",
-      "harf": true
+      "harf": true,
+      "qator": 41
      }
     ],
     [
@@ -19345,7 +19520,8 @@
       "tr": "kya",
       "ru": "кя",
       "en": "kya",
-      "harf": true
+      "harf": true,
+      "qator": 42
      },
      {
       "id": "ja_y10_2",
@@ -19357,7 +19533,8 @@
       "tr": "kyu",
       "ru": "кю",
       "en": "kyu",
-      "harf": true
+      "harf": true,
+      "qator": 42
      },
      {
       "id": "ja_y10_3",
@@ -19369,7 +19546,8 @@
       "tr": "kyo",
       "ru": "кё",
       "en": "kyo",
-      "harf": true
+      "harf": true,
+      "qator": 42
      },
      {
       "id": "ja_y10_4",
@@ -19381,7 +19559,8 @@
       "tr": "şa",
       "ru": "ща",
       "en": "sha",
-      "harf": true
+      "harf": true,
+      "qator": 42
      },
      {
       "id": "ja_y10_5",
@@ -19393,7 +19572,8 @@
       "tr": "şu",
       "ru": "щу",
       "en": "shu",
-      "harf": true
+      "harf": true,
+      "qator": 42
      },
      {
       "id": "ja_y10_6",
@@ -19405,7 +19585,8 @@
       "tr": "şo",
       "ru": "що",
       "en": "sho",
-      "harf": true
+      "harf": true,
+      "qator": 42
      },
      {
       "id": "ja_y10_7",
@@ -19417,7 +19598,8 @@
       "tr": "ça",
       "ru": "ча",
       "en": "cha",
-      "harf": true
+      "harf": true,
+      "qator": 42
      },
      {
       "id": "ja_y10_8",
@@ -19429,7 +19611,8 @@
       "tr": "çu",
       "ru": "чу",
       "en": "chu",
-      "harf": true
+      "harf": true,
+      "qator": 42
      },
      {
       "id": "ja_y10_9",
@@ -19441,7 +19624,8 @@
       "tr": "ço",
       "ru": "чо",
       "en": "cho",
-      "harf": true
+      "harf": true,
+      "qator": 42
      },
      {
       "id": "ja_y10_10",
@@ -19453,7 +19637,8 @@
       "tr": "ca",
       "ru": "дзя",
       "en": "ja",
-      "harf": true
+      "harf": true,
+      "qator": 42
      },
      {
       "id": "ja_y10_11",
@@ -19465,7 +19650,8 @@
       "tr": "cu",
       "ru": "дзю",
       "en": "ju",
-      "harf": true
+      "harf": true,
+      "qator": 42
      },
      {
       "id": "ja_y10_12",
@@ -19477,7 +19663,8 @@
       "tr": "co",
       "ru": "дзё",
       "en": "jo",
-      "harf": true
+      "harf": true,
+      "qator": 42
      },
      {
       "id": "ja_y10_13",
@@ -19489,7 +19676,8 @@
       "tr": "fa",
       "ru": "фа",
       "en": "fa",
-      "harf": true
+      "harf": true,
+      "qator": 43
      },
      {
       "id": "ja_y10_14",
@@ -19501,7 +19689,8 @@
       "tr": "fi",
       "ru": "фи",
       "en": "fi",
-      "harf": true
+      "harf": true,
+      "qator": 43
      },
      {
       "id": "ja_y10_15",
@@ -19513,7 +19702,8 @@
       "tr": "fe",
       "ru": "фэ",
       "en": "fe",
-      "harf": true
+      "harf": true,
+      "qator": 43
      },
      {
       "id": "ja_y10_16",
@@ -19525,7 +19715,8 @@
       "tr": "fo",
       "ru": "фо",
       "en": "fo",
-      "harf": true
+      "harf": true,
+      "qator": 43
      },
      {
       "id": "ja_y10_17",
@@ -19537,7 +19728,8 @@
       "tr": "ti",
       "ru": "ти",
       "en": "ti",
-      "harf": true
+      "harf": true,
+      "qator": 43
      },
      {
       "id": "ja_y10_18",
@@ -19549,7 +19741,8 @@
       "tr": "di",
       "ru": "ди",
       "en": "di",
-      "harf": true
+      "harf": true,
+      "qator": 43
      },
      {
       "id": "ja_y10_19",
@@ -19561,7 +19754,8 @@
       "tr": "wi",
       "ru": "ви",
       "en": "wi",
-      "harf": true
+      "harf": true,
+      "qator": 43
      },
      {
       "id": "ja_y10_20",
@@ -19573,7 +19767,8 @@
       "tr": "we",
       "ru": "вэ",
       "en": "we",
-      "harf": true
+      "harf": true,
+      "qator": 43
      },
      {
       "id": "ja_y10_21",
@@ -19585,7 +19780,8 @@
       "tr": "çe",
       "ru": "че",
       "en": "che",
-      "harf": true
+      "harf": true,
+      "qator": 43
      },
      {
       "id": "ja_y10_22",
@@ -19597,7 +19793,8 @@
       "tr": "ce",
       "ru": "дзе",
       "en": "je",
-      "harf": true
+      "harf": true,
+      "qator": 43
      },
      {
       "id": "ja_y10_23",
@@ -19609,7 +19806,8 @@
       "tr": "şe",
       "ru": "ще",
       "en": "she",
-      "harf": true
+      "harf": true,
+      "qator": 43
      }
     ],
     [

@@ -63,9 +63,9 @@ Metinler A1'den B2+'ya kadar yazıldı. Dili iyi bilen biri henüz okumadı.
 | İspanyolca | 3.043 | 34.576 |
 | İtalyanca | 2.914 | 34.688 |
 | Portekizce | 2.957 | 34.000 |
-| Çince | 869 | 10.118 |
-| Japonca | 1.436 | 15.911 |
-| **Toplam** | **23.725** | **319.989** |
+| Çince | 999 | 10.239 |
+| Japonca | 2.051 | 16.460 |
+| **Toplam** | **24.470** | **320.659** |
 
 Sayılar `TilBil-ses-metinleri.xlsx` dosyasından alındı. Arapça ve İngilizce A1'in sesi hazır, burada sayılmadı.
 
@@ -102,7 +102,7 @@ Ses: yaklaşık 5.400 karakter.
 
 Metinler hazır. Her dilin önce metni okutulur, sonra sesi seçilir, sonra açılır. Sıralama bir öneridir; kullanıcı isteğine göre değişebilir.
 
-Ses: yaklaşık 17.700 karakter.
+Ses: yaklaşık 18.400 karakter.
 
 ### Aşama 4: Üst seviyeler
 - [ ] A2, B1, B2, B2+ sırayla
@@ -119,8 +119,8 @@ Ses: yaklaşık 17.700 karakter.
 Diyaloglar ve B2 metinleri ortaktır: yeni bir dil için baştan yazılmaz, o dile çevrilir.
 
 **Dile özel ek işler**
-- **Çince:** pinyin okunuşu hazır; ton ve karakter dersleri yazılacak
-- **Japonca:** Latin harfli okunuş hazır; hiragana ve katakana dersleri yazılacak
+- **Çince:** pinyin, ton, çizgi ve ilk karakter dersleri hazır (10 bölüm)
+- **Japonca:** hiragana, katakana ve ilk kanji dersleri hazır (16 bölüm)
 - **Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce:** isimler artikeliyle birlikte öğretilir
 
 ## 6. Bir kursu açmadan önce

@@ -43,21 +43,20 @@ ja_y2_12	erkak	A1	yozuv	ヒ	ひ	hi
 ja_y2_13	erkak	A1	yozuv	フ	ふ	fu
 ja_y2_14	erkak	A1	yozuv	ヘ	へ	he
 ja_y2_15	erkak	A1	yozuv	ホ	ほ	ho
-ja_y2_16	erkak	A1	yozuv	て	て	qoʻl
-ja_y2_17	erkak	A1	yozuv	つくえ	つくえ	yozuv stoli
-ja_y2_18	erkak	A1	yozuv	なつ	なつ	yoz
-ja_y2_19	erkak	A1	yozuv	なに	なに	nima
-ja_y2_20	erkak	A1	yozuv	ひと	ひと	odam, kishi
-ja_y2_21	erkak	A1	yozuv	はな	はな	gul
-ja_y2_22	erkak	A1	yozuv	ほし	ほし	yulduz
-ja_y2_23	erkak	A1	yozuv	はこ	はこ	quti
-ja_y2_24	erkak	A1	yozuv	いぬ	いぬ	it
-ja_y2_25	erkak	A1	yozuv	ねこ	ねこ	mushuk
-ja_y2_26	erkak	A1	yozuv	ふね	ふね	kema
-ja_y2_27	erkak	A1	yozuv	おかね	おかね	pul
-ja_y2_28	erkak	A1	yozuv	にく	にく	goʻsht
-ja_y2_29	erkak	A1	yozuv	くち	くち	ogʻiz
-ja_y2_30	erkak	A1	yozuv	たかい	たかい	baland; qimmat
+ja_y2_16	erkak	A1	yozuv	つくえ	つくえ	yozuv stoli
+ja_y2_17	erkak	A1	yozuv	なつ	なつ	yoz
+ja_y2_18	erkak	A1	yozuv	なに	なに	nima
+ja_y2_19	erkak	A1	yozuv	ひと	ひと	odam, kishi
+ja_y2_20	erkak	A1	yozuv	はな	はな	gul
+ja_y2_21	erkak	A1	yozuv	ほし	ほし	yulduz
+ja_y2_22	erkak	A1	yozuv	はこ	はこ	quti
+ja_y2_23	erkak	A1	yozuv	いぬ	いぬ	it
+ja_y2_24	erkak	A1	yozuv	ねこ	ねこ	mushuk
+ja_y2_25	erkak	A1	yozuv	ふね	ふね	kema
+ja_y2_26	erkak	A1	yozuv	おかね	おかね	pul
+ja_y2_27	erkak	A1	yozuv	にく	にく	goʻsht
+ja_y2_28	erkak	A1	yozuv	くち	くち	ogʻiz
+ja_y2_29	erkak	A1	yozuv	たかい	たかい	baland; qimmat
 ja_y3_1	erkak	A1	yozuv	マ	ま	ma
 ja_y3_2	erkak	A1	yozuv	ミ	み	mi
 ja_y3_3	erkak	A1	yozuv	ム	む	mu
@@ -280,6 +279,7 @@ ja_y13_15	erkak	A1	yozuv	はは	はは	onam
 ja_y13_16	erkak	A1	yozuv	友だち	ともだち	doʻst
 ja_y13_17	erkak	A1	yozuv	なまえ	なまえ	ism
 ja_y13_19	erkak	A1	yozuv	め	め	koʻz
+ja_y13_21	erkak	A1	yozuv	て	て	qoʻl
 ja_y13_22	erkak	A1	yozuv	あし	あし	oyoq
 ja_y14_2	erkak	A1	yozuv	した	した	past, ost
 ja_y14_3	erkak	A1	yozuv	なか	なか	ichi
