@@ -49,6 +49,12 @@ for til, ona in ONA.items():
             if til == "ko": m["oq"] = oqilish(p[1])
             cur["misollar"].append(m)
         else: x(til, n, "FORMAT", l[:80])
+    if til == "ko":  # inglizcha matnlar alohida faylda
+        for l in open(os.path.join(D, "b2_qoida_ko_en.txt"), encoding="utf-8"):
+            if l[0] == "#": continue
+            p = [v.strip() for v in l.split(" | ")]; c = R[int(p[0]) - 1]["qoida"]["ko"]; assert len(p) == 7, l[:60]
+            c["sarlavha"]["en"], c["izoh"]["en"] = p[1], p[2]
+            for m, v in zip(c["misollar"], p[3:]): m["en"] = v
     for u in R:
         if len(u["qoida"].get(til, {}).get("misollar", [])) < 4: x(til, u["id"], "qoida misoli kam")
 json.dump(R, open(os.path.join(D, "b2.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

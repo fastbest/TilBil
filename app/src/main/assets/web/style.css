@@ -1222,3 +1222,4 @@ body.qora .k2-ona button{background:#1F2A30;border-color:#37464F;color:#ddd}body
 .kurs-en .m-variant.ar-v,.kurs-en .qator .ar,.kurs-en .oqish-matn .ar,.kurs-en .fikr-panel .ar{text-align:left}
 .kurs-en .qator .ar{font-size:17px;line-height:1.45}.kurs-en .oqish-matn .ar{font-size:17px;line-height:1.55}.kurs-en .m-variant .ar{font-size:17px;line-height:1.4}.kurs-en .matn-iqtibos .ar{font-size:18px;line-height:1.5}
 .oq3{opacity:.75;font-weight:600}
+.mavzu-bosh{gap:7px;padding:10px}.mavzu-bosh>div{min-width:0;overflow-wrap:anywhere}.mavzu-bosh .tarjima-tugma{padding-left:8px;padding-right:8px;flex:none}.mavzu-bosh .ar{font-size:16px;line-height:1.35}

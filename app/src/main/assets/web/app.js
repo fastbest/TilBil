@@ -154,12 +154,20 @@
     if (S.til === "ru") return rusOq(s || "");
     if (S.til === "tr") return turkOq(s || "");
     if (S.til === "en") return s || "";
+    if (S.til === "kk" || S.til === "ky" || S.til === "tg") return ortaOq(s || "", S.til);
     return t(s || "");
   }
   // oʻqilishi turkcha harflar bilan: sh→ş, j→c, gʻ→ğ, x→ḫ, q→ḳ
   function turkOq(s) {
     return String(s).replace(/sh/g, "ş").replace(/Sh/g, "Ş").replace(/gʻ/g, "ğ").replace(/Gʻ/g, "Ğ").replace(/j/g, "c").replace(/J/g, "C")
       .replace(/x/g, "ḫ").replace(/X/g, "Ḫ").replace(/q/g, "ḳ").replace(/Q/g, "Ḳ");
+  }
+  // qozoq, qirgʻiz, tojik harflari bilan
+  function ortaOq(s, til) {
+    var H = { kk: { "gʻ": "ғ", q: "қ", h: "һ", j: "ж" }, ky: { "gʻ": "г", q: "к", h: "h", j: "ж" }, tg: { "gʻ": "ғ", q: "қ", h: "ҳ", j: "ҷ" } }[til];
+    s = String(s).replace(/sh/g, "ш").replace(/Sh/g, "Ш");
+    for (var k in H) s = s.split(k).join(H[k]).split(k.charAt(0).toUpperCase() + k.slice(1)).join(H[k].toUpperCase());
+    return rusOq(s).replace(/h/g, "h");
   }
   function rusOq(s) {
     s = String(s).replace(/(^|[\s-])al-/g, "$1аль-").replace(/gʻ/g, "г").replace(/sh/g, "ш").replace(/ya/g, "я").replace(/yu/g, "ю").replace(/yaa/g, "яа");
@@ -790,7 +798,7 @@
     fa: ["پ", "Fors tili", "Персидский", "Farsça", "Persian", "Парсы тілі", "Фарс тили", "Форсӣ"], hi: ["अ", "Hind tili", "Хинди", "Hintçe", "Hindi", "Хинди тілі", "Хинди тили", "Ҳиндӣ"] };
   function onaIdx(til) { for (var k = 0; k < ONA.length; k++) if (ONA[k][0] === til) return k; return 0; }
   function kursNomi(k, til) { var i = [0, 1, 2, 3, 4, 5, 6][onaIdx(til || "uz")]; var n = TILLAR[k][1 + i]; return (til || "uz") === "uz" ? (S.alifbo === "kirill" ? kirill(n) : n) : n; }
-  function kursBor(k, til) { return window.TILBIL_OCHIQ.indexOf(k) >= 0 && k !== til && !(k === "ar" && onaIdx(til) > 3); } // arab kursi hali qozoq, qirgʻiz, tojik tillariga tarjima qilinmagan
+  function kursBor(k, til) { return window.TILBIL_OCHIQ.indexOf(k) >= 0 && k !== til; }
   var tanOna = null; // tanlash oynasida vaqtincha belgilangan ona tili
   function kursKartalar() {
     var til = tanOna || S.til || "uz", o = ONA[onaIdx(til)];
@@ -2154,7 +2162,7 @@
         qator(t("Dam olish rejimi"), havola("tatil-s", tatilFaol() ? t("Yoqiq") : t("Oʻchiq")))) +
       guruh(t("Til"),
         qator(t("Kurs"), havola("kurs-s", esc(kursNomi(KURS, S.til)))) +
-        (EN ? "" : qator(t("Ilova tili"), '<div class="almash til-almash">' + [["uz", "UZ"], ["en", "EN"], ["ru", "RU"], ["tr", "TR"]].map(function (x) {
+        (EN ? "" : qator(t("Ilova tili"), '<div class="almash til-almash">' + [["uz", "UZ"], ["en", "EN"], ["ru", "RU"], ["tr", "TR"]].concat(["kk", "ky", "tg"].indexOf(S.til) >= 0 ? [[S.til, S.til.toUpperCase()]] : []).map(function (x) {
           return '<button data-til="' + x[0] + '" class="' + ((S.til || "uz") === x[0] ? "on" : "") + '">' + x[1] + '</button>'; }).join("") + '</div>')) +
         (S.til && S.til !== "uz" ? "" : qator(t("Alifbo"), '<div class="almash"><button data-a="lotin" class="' + (S.alifbo === "lotin" ? "on" : "") +
           '">Lotin</button><button data-a="kirill" class="' + (S.alifbo === "kirill" ? "on" : "") + '">Кирилл</button></div>'))) +

@@ -239,3 +239,4 @@ for til, joy in (("en", EN_JOY), ("tr", SUHBAT_JOY), ("ru", SUHBAT_JOY), ("ko", 
     T, a, b = oz_kurs(til, joy); T3, a3, b3 = umumiy_kurs(til, "umum.js"); T.update({t: T3[t] for t in ONA3}); tarjima_yoz(til, T); print(til, a, b, "| umumiy", a3, b3)
 for k, v in kam.items(): print("KAM", k, len(v), v[:4])
 hajm = sum(os.path.getsize(os.path.join(r, f)) for r, _, F in os.walk(OUT) for f in F); print("hajm %.1f MB" % (hajm / 1e6))
+import runpy; runpy.run_path(os.path.join(D, "ona", "arab_yasa.py"))   # kurs/ar/<kk|ky|tg>.js
