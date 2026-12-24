@@ -11,14 +11,20 @@
 <div id="modal-root"></div>
 <script src="ikonlar.js"></script>
 <script>
-/* Kurs: «ar» (arab tili) yoki «en» (ingliz tili). Har bir kursning oʻz maʼlumoti, ovozlari va holati bor. */
+/* Kurs: «ar» (arab tili) yoki kurs/ papkasidagi til. Har bir kursning oʻz maʼlumoti, ovozlari va holati bor. */
 (function () {
+  window.TILBIL_OCHIQ = ["ar", "en", "tr", "ru", "ko", "de", "fr", "es", "it", "pt", "zh", "ja", "uz", "pl", "fa", "hi"]; // sinov versiyasi: hamma kurs ochiq
   var k = "ar"; try { k = localStorage.getItem("tilbil_kurs") || "ar"; } catch (e) {}
-  // Ochiq kurslar. Ingliz tili kursi vaqtincha yopiq: qayta ochish uchun roʻyxatga "en" qoʻshing (taraqqiyot saqlanib turadi)
-  window.TILBIL_OCHIQ = ["ar"];
   if (window.TILBIL_OCHIQ.indexOf(k) < 0) k = "ar";
   window.TILBIL_KURS = k;
-  var f = k === "en" ? ["en/data.js", "en/qollanma.js", "tarjima.js", "en/tarjima.js"] : ["data.js", "suhbat.js", "qollanma.js", "tarjima.js", "variantlar.js"];
+  var til = "uz", f;
+  try { til = (JSON.parse(localStorage.getItem(k === "ar" ? "tilbil_v1" : "tilbil_" + k + "_v1") || "{}") || {}).til || "uz"; } catch (e) {}
+  if (k !== "ar") {
+    if (til === k) til = k === "uz" ? "ru" : "uz";
+    window.TILBIL_TIL = til;
+    var qosh = ["kk", "ky", "tg"].indexOf(til) >= 0 && ["en", "tr", "ru", "ko"].indexOf(k) >= 0; // bu tillar uchun umumiy darslar
+    f = ["kurs/" + k + "/" + (qosh ? "umum" : "data") + ".js", "kurs/t/" + til + ".js", "kurs/" + k + "/" + til + ".js", "kurs/almashtir.js", "tarjima.js", "ui.js"];
+  } else f = ["data.js", "suhbat.js", "qollanma.js", "tarjima.js", "variantlar.js", "ui.js"];
   document.write(f.map(function (x) { return '<script src="' + x + '"><\/script>'; }).join(""));
 })();
 </script>

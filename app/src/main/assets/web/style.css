@@ -1200,3 +1200,25 @@ body.kurs-en .lugat-qator .ar{font-size:18px;text-align:right}
 body.qora .kurs-tez{border-color:#4A5B64;color:#ddd}
 .mq-ikon img{width:100%;height:100%;border-radius:inherit;display:block}
 .mq-karta[data-m="sapan"] .mq-ikon,.mq-karta[data-m="harf"] .mq-ikon{width:60px;height:60px}
+/* ===== Koʻp tilli kurslar ===== */
+.k2-sarl{font-weight:900;font-size:15px;color:#777;margin:6px 2px 0;text-align:left}
+.k2-ona{display:flex;flex-wrap:wrap;gap:6px}
+.k2-ona button{border:2px solid var(--kul);background:#fff;border-radius:12px;padding:8px 12px;min-height:44px;font-family:inherit;font-weight:800;font-size:14px;color:#4B4B4B}
+.k2-ona button.on{border-color:#1CB0F6;background:#DDF4FF;color:#1482B8}
+.k2-til{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.k2-til .kurs-karta{padding:8px 9px;gap:9px;min-width:0}
+.k2-til .kurs-karta b{font-size:14px;line-height:1.2;overflow-wrap:anywhere;text-align:left}
+.k2-til .kurs-kod{width:36px;height:36px;font-size:15px}
+.kurslar-oyna{max-height:88vh;overflow-y:auto}.kurslar-oyna .kurs-tanlov{padding:0}
+body.qora .k2-ona button{background:#1F2A30;border-color:#37464F;color:#ddd}body.qora .k2-ona button.on{background:#12313F;border-color:#1CB0F6;color:#8AD6FF}
+.jim .karnay,.jim .sekin-tugma,.jim .mik-qator{display:none!important}
+.ovozsiz .tinglash:not(.rol),.ovozsiz .lugat-qator .karnay,.ovozsiz .kim .ik,body:not(.k-ar) #qayta.karnay{display:none!important}
+[hidden]{display:none!important}
+.oq2{font-size:13px;color:#8a8a8a;line-height:1.4;margin:1px 0 2px}body.qora .oq2{color:#8fa1ab}
+.mt-gap{padding:7px 0;border-bottom:1px dashed var(--kul)}.mt-gap:last-child{border-bottom:0}.mt-savol .ar{font-weight:800}
+.k-ja .ar{-webkit-locale:"ja"}.k-zh .ar{-webkit-locale:"zh-Hans"}.k-ko .ar{-webkit-locale:"ko"}.k-fa .ar{-webkit-locale:"fa"}.k-hi .ar{-webkit-locale:"hi"}
+.k-zh .karta .ar,.k-ja .karta .ar,.k-hi .karta .ar{font-size:32px}
+.k-fa .kurs-kod{direction:rtl}
+.kurs-en .m-variant.ar-v,.kurs-en .qator .ar,.kurs-en .oqish-matn .ar,.kurs-en .fikr-panel .ar{text-align:left}
+.kurs-en .qator .ar{font-size:17px;line-height:1.45}.kurs-en .oqish-matn .ar{font-size:17px;line-height:1.55}.kurs-en .m-variant .ar{font-size:17px;line-height:1.4}.kurs-en .matn-iqtibos .ar{font-size:18px;line-height:1.5}
+.oq3{opacity:.75;font-weight:600}

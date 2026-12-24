@@ -126,7 +126,7 @@ canvas{display:block;border-radius:18px;touch-action:none}
 <script>
 var C={};try{C=JSON.parse(window.name||"{}")}catch(e){}
 // C: {soz:{id:[matn,maʼno]}, hovuz:[id], navbat:[id], chalg:{id:[id]}, harf:bool, kurs, til, raund, mini, ovoz, effekt, titroq, qora, tort}
-var SOZ=C.soz||{},HARF=(C.hovuz||[]).map(function(w){return[w,SOZ[w][0]]}),HM=!!C.harf,AR=C.kurs!=="en",JAMI=C.raund||10,birinchi=0;
+var SOZ=C.soz||{},HARF=(C.hovuz||[]).map(function(w){return[w,SOZ[w][0]]}),HM=!!C.harf,AR=!C.kurs||C.kurs==="ar"||C.kurs==="fa",JAMI=C.raund||10,birinchi=0;
 var SHRIFT=AR?'"Noto Naskh Arabic","Amiri","Scheherazade New",serif':'Nunito,system-ui,sans-serif',QALIN=AR?"":"800 ";
 var RANGLAR=["kun","sepiya","tun"],rang=C.qora?2:0;try{var rs=RANGLAR.indexOf(localStorage.getItem("harf_rang"));if(rs>=0)rang=rs}catch(e){}
 document.documentElement.dataset.rang=RANGLAR[rang];

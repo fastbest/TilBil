@@ -13,21 +13,21 @@ import java.util.Random;
 public class EslatmaReceiver extends BroadcastReceiver {
     private static final String[] MATNLAR_UZ = {
         "Bugungi 5 daqiqangiz sizni kutyapti. Bitta dars — va seriya davom etadi!",
-        "Arab tilida bugun bitta yangi soʻz oʻrganamizmi?",
+        "Bugun bitta yangi soʻz oʻrganamizmi?",
         "Kichik qadam — katta natija. Darsni boshlaymizmi?",
         "Suhbatdoshlaringiz sizni kutyapti: bugungi suhbatni tinglang.",
         "Bugungi maqsadingizga oz qoldi. Davom etamiz!"
     };
     private static final String[] MATNLAR_EN = {
         "Your 5 minutes for today are waiting. One lesson — and your streak goes on!",
-        "Shall we learn one new Arabic word today?",
+        "Shall we learn one new word today?",
         "Small step, big result. Ready for a lesson?",
         "Your conversation partners are waiting: listen to today's dialogue.",
         "You're close to today's goal. Let's keep going!"
     };
     private static final String[] MATNLAR_RU = {
         "Твои 5 минут на сегодня ждут. Один урок — и серия продолжается!",
-        "Выучим сегодня одно новое арабское слово?",
+        "Выучим сегодня одно новое слово?",
         "Маленький шаг — большой результат. Начнём урок?",
         "Собеседники ждут: послушай сегодняшний диалог.",
         "До цели на сегодня совсем немного. Продолжаем!"

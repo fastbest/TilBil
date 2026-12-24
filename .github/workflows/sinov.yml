@@ -1,0 +1,44 @@
+name: Sinov APK
+on:
+  push:
+    branches: [sinov]
+    paths-ignore:
+      - docs/**
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # --- APK ---
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.7"
+      - name: APK derle
+        run: gradle assembleDebug --no-daemon
+      - name: APK adini ayarla
+        run: cp app/build/outputs/apk/debug/app-debug.apk TilBil-Sinov.apk && ls -la TilBil-Sinov.apk
+      - name: APK tekshiruvi (imzo va manifest)
+        run: |
+          BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
+          $BT/apksigner verify --verbose --print-certs TilBil-Sinov.apk | head -20
+          $BT/aapt2 dump badging TilBil-Sinov.apk | head -15
+          $BT/aapt2 dump xmltree TilBil-Sinov.apk --file AndroidManifest.xml | grep -iE "testOnly|debuggable|exported|minSdk|target" || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TilBil-Sinov-apk
+          path: TilBil-Sinov.apk
+      - name: Surum yayinla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete sinov --yes --cleanup-tag || true
+          sleep 3
+          gh release create sinov TilBil-Sinov.apk --target sinov --prerelease --title "TilBil Sinov" --notes "Hamma kurslar ochiq sinov versiyasi (ovozsiz)"
