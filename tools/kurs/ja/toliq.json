@@ -3422,9 +3422,9 @@
       "ru": "Вы ошиблись номером.",
       "en": "Wrong number.",
       "id": "ja_12_13",
-      "matn": "番号をお間違えです。",
-      "kana": "ばんごうをおまちがえです。",
-      "oq": "Bangou o omachigae desu."
+      "matn": "番号が違います。",
+      "kana": "ばんごうがちがいます。",
+      "oq": "Bangou ga chigaimasu."
      },
      {
       "uz": "Liniya band.",
@@ -7515,10 +7515,10 @@
      "ru": "Наша семья большая.",
      "en": "Our family is big.",
      "id": "ja_u2_m1",
-     "matn": "私たちの家族は多いです。",
+     "matn": "私たちの家族は大家族です。",
      "k": "M",
-     "kana": "わたしたちのかぞくはおおいです。",
-     "oq": "Watashitachi no kazoku wa ooi desu."
+     "kana": "わたしたちのかぞくはだいかぞくです。",
+     "oq": "Watashitachi no kazoku wa daikazoku desu."
     },
     {
      "uz": "Otam shifokor, onam uy bekasi.",
@@ -10779,10 +10779,10 @@
      "ru": "Не стоило беспокоиться! Садитесь, чай готов.",
      "en": "You shouldn't have! Sit down, the tea is ready.",
      "id": "ja_u24_3",
-     "matn": "気を使わなくてもよかったのに！座ってください、お茶ができています。",
+     "matn": "気を使わなくてもよかったのに！どうぞ座ってください、お茶が入りました。",
      "k": "m",
-     "kana": "きをつかわなくてもよかったのに！すわってください、おちゃができています。",
-     "oq": "Ki o tsukawanakute mo yokatta no ni! Suwatte kudasai, ocha ga dekite imasu."
+     "kana": "きをつかわなくてもよかったのに！どうぞすわってください、おちゃがはいりました。",
+     "oq": "Ki o tsukawanakute mo yokatta noni! Douzo suwatte kudasai, ocha ga hairimashita."
     },
     {
      "uz": "Dasturxon juda chiroyli! Hammasini oʻzingiz pishirdingizmi?",
@@ -11741,10 +11741,10 @@
      "ru": "Нет, это распространённое заблуждение. Она длинная, но очень узкая.",
      "en": "No, that's a common myth. It's long but very narrow.",
      "id": "ja_b2_3_s4",
-     "matn": "いいえ、それはよくある誤解です。長いですが、とても狭いんです。",
+     "matn": "いいえ、それはよくある誤解です。長いですが、幅はとても狭いんです。",
      "k": "a",
-     "kana": "いいえ、それはよくあるごかいです。ながいですが、とてもせまいんです。",
-     "oq": "Iie, sore wa yoku aru gokai desu. Nagai desu ga, totemo semai n desu."
+     "kana": "いいえ、それはよくあるごかいです。ながいですが、はばはとてもせまいんです。",
+     "oq": "Iie, sore wa yoku aru gokai desu. Nagai desu ga, haba wa totemo semai n desu."
     },
     {
      "uz": "Uni qancha vaqtda qurishgan?",
@@ -13383,10 +13383,10 @@
      "ru": "Кто-то выложил мою фотографию без спроса.",
      "en": "Someone posted my photo without asking.",
      "id": "ja_b2_8_s1",
-     "matn": "誰かが私の写真を聞かずに載せました。",
+     "matn": "誰かが許可なく私の写真を載せました。",
      "k": "z",
-     "kana": "だれかがわたしのしゃしんをきかずにのせました。",
-     "oq": "Dare ka ga watashi no shashin o kikazu ni nosemashita."
+     "kana": "だれかがきょかなくわたしのしゃしんをのせました。",
+     "oq": "Dareka ga kyoka naku watashi no shashin o nosemashita."
     },
     {
      "uz": "Rostdanmi? Uni taniysizmi?",
@@ -13468,14 +13468,14 @@
    ],
    "matn": [
     {
-     "uz": "Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.",
-     "tr": "Yazdığımız her ekranın arkasında gerçek bir insan vardır.",
-     "ru": "За каждым экраном, которому мы пишем, стоит настоящий человек.",
-     "en": "Behind every screen we write to there is a real person.",
+     "uz": "Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.",
+     "tr": "Her ekranın arkasında yazdıklarımızı okuyan gerçek bir insan vardır.",
+     "ru": "По ту сторону каждого экрана нас читает настоящий человек.",
+     "en": "Behind every screen there is a real person reading our words.",
      "id": "ja_b2_8_m1",
-     "matn": "私たちが書き込む画面の向こうには、本物の人間がいます。",
-     "kana": "わたしたちがかきこむがめんのむこうには、ほんもののにんげんがいます。",
-     "oq": "Watashitachi ga kakikomu gamen no mukou ni wa, honmono no ningen ga imasu."
+     "matn": "画面の向こうには、私たちの言葉を読む本物の人間がいます。",
+     "kana": "がめんのむこうには、わたしたちのことばをよむほんもののにんげんがいます。",
+     "oq": "Gamen no mukou ni wa, watashitachi no kotoba o yomu honmono no ningen ga imasu."
     },
     {
      "uz": "Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.",
@@ -14059,7 +14059,7 @@
      "oq": "Saigo ni kami no hon o yonda no wa itsu desu ka?"
     },
     {
-     "uz": "Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.",
+     "uz": "Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.",
      "tr": "Doğrusunu istersen hatırlamıyorum. Video izlemek bana daha kolay geliyor.",
      "ru": "Честно говоря, не помню. Мне проще смотреть видео.",
      "en": "To be honest, I can't remember. Watching videos is easier for me.",

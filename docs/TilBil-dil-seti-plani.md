@@ -4,24 +4,23 @@
 
 **Hedef:** Duolingo'nun ana dil setini TilBil'de de sunmak ve Orta Asya dillerini eklemek. Farkımız: Özbekçe, Kazakça, Kırgızca ve Tacikçe konuşanlar.
 
-**Kapsam:** 7 konuşulan dil, 16 öğrenilen dil, 105 kurs.
+**Kapsam:** 7 konuşulan dil, 16 öğrenilen dil, 108 kurs.
 
 | Durum | Kurs sayısı |
 |---|---|
-| Açık | 4 |
-| Metni hazır, uygulamada kapalı | 101 |
-| **Toplam** | **105** |
+| Ana uygulamada açık | 4 |
+| Yalnızca deneme uygulamasında (TilBil Sinov), sessiz | 104 |
+| **Toplam** | **108** |
 
 ## 1. Kurs tablosu
 
-- ✅ Uygulamada açık
-- 📝 Metni hazır, uygulamada kapalı
-- ⬜ Yazılmadı
+- ✅ Ana uygulamada açık
+- 📝 Deneme uygulamasında, yeni dersler sessiz
 - — Kendi dili
 
 | Öğrenilen dil | Özbekçeden | Türkçeden | Rusçadan | İngilizceden | Kazakçadan | Kırgızcadan | Tacikçeden |
 |---|---|---|---|---|---|---|---|
-| Arapça | ✅ | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
+| Arapça | ✅ | ✅ | ✅ | ✅ | 📝 | 📝 | 📝 |
 | İngilizce | 📝 | 📝 | 📝 | — | 📝 | 📝 | 📝 |
 | Türkçe | 📝 | — | 📝 | 📝 | 📝 | 📝 | 📝 |
 | Rusça | 📝 | 📝 | — | 📝 | 📝 | 📝 | 📝 |
@@ -40,9 +39,7 @@
 
 Metinler A1'den B2+'ya kadar yazıldı. Dili iyi bilen biri henüz okumadı.
 
-**Kazakça, Kırgızca ve Tacikçe kurslarda eksik olanlar**
-- Dil bilgisi notları ve harf dersi açıklamaları bu dillere çevrilmedi. Şimdilik Rusçası gösterilebilir.
-- Arapça kursun çevirisi yok: Arapça ayrı bir ders listesi kullanıyor.
+Kazakça, Kırgızca ve Tacikçede dil bilgisi notları, harf dersi açıklamaları ve Arapça kursun çevirisi tamamlandı.
 
 ## 2. Duolingo ile karşılaştırma
 
@@ -57,7 +54,7 @@ Metinler A1'den B2+'ya kadar yazıldı. Dili iyi bilen biri henüz okumadı.
 
 ## 3. Maliyetin kuralı
 
-**Ses, öğrenilen dile bağlıdır; konuşulan dile bağlı değildir.** Almanca sesler bir kez üretilir, Özbekçe, Türkçe, Rusça ve İngilizce konuşanların dördü de aynı sesi dinler. Yani 105 kurs için 105 değil, 16 ses seti gerekir.
+**Ses, öğrenilen dile bağlıdır; konuşulan dile bağlı değildir.** Almanca sesler bir kez üretilir, Özbekçe, Türkçe, Rusça ve İngilizce konuşanların dördü de aynı sesi dinler. Yani 108 kurs için 108 değil, 16 ses seti gerekir.
 
 ### Seslendirilecek karakterler
 

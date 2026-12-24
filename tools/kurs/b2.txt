@@ -227,7 +227,7 @@ S | Telefonsiz bir kun yashay olasizmi? | Bir gün telefonsuz yaşayabilir misin
 Y | Oilangiz uchun telefondan foydalanishning uchta qoidasini yozing. | Aileniz için telefon kullanımıyla ilgili üç kural yazın. | Напишите для семьи три правила пользования телефоном. | Write three rules for phone use in your family. | 가족을 위한 휴대폰 사용 규칙 세 가지를 쓰세요.
 
 @s 8 | B2 | messages-square | Tarmoqda odob | Sosyal medya adabı | Этикет в соцсетях | Manners online | 온라인 예절
-L | obunachi | takipçi | подписчик | follower | 구독자
+L | obunachi | takipçi | подписчик | follower | 팔로워
 L | haqorat | hakaret | оскорбление | insult | 모욕
 L | shaxsiy hayot | özel hayat | личная жизнь | private life | 사생활
 L | mish-mish | dedikodu, söylenti | слух | rumour | 소문
@@ -247,7 +247,7 @@ z | Toʻgʻri. Omma oldida tanqid qilish odobdan emas. | Doğru. Herkesin önün
 m | Menga esa bir notanish odam haqorat yozdi. | Bana ise tanımadığım biri hakaret yazdı. | А мне незнакомый человек написал оскорбление. | A stranger sent me an insult. | 저한테는 모르는 사람이 욕을 썼어요.
 z | Javob berdingizmi? | Cevap verdin mi? | Ты ответила? | Did you answer? | 답장했어요?
 m | Yoʻq, blokladim. Baʼzan jim turish eng yaxshi javob. | Hayır, engelledim. Bazen en iyi cevap susmaktır. | Нет, заблокировала. Иногда молчание — лучший ответ. | No, I blocked them. Sometimes silence is the best answer. | 아니요, 차단했어요. 때로는 침묵이 가장 좋은 대답이에요.
-M | Biz yozayotgan har bir ekran ortida haqiqiy inson turadi. | Yazdığımız her ekranın arkasında gerçek bir insan vardır. | За каждым экраном, которому мы пишем, стоит настоящий человек. | Behind every screen we write to there is a real person. | 우리가 글을 쓰는 화면 뒤에는 진짜 사람이 있습니다.
+M | Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor. | Her ekranın arkasında yazdıklarımızı okuyan gerçek bir insan vardır. | По ту сторону каждого экрана нас читает настоящий человек. | Behind every screen there is a real person reading our words. | 모든 화면 뒤에는 우리 글을 읽는 진짜 사람이 있습니다.
 M | Yuziga ayta olmaydigan gapni unga yozmagan maʼqul. | Yüzüne söyleyemeyeceğimiz bir şeyi ona yazmamak gerekir. | То, что нельзя сказать в лицо, лучше и не писать. | If you couldn't say it to someone's face, it is better not to write it. | 얼굴을 보고 못 할 말은 쓰지 않는 것이 좋습니다.
 M | Xabarni ulashishdan oldin uning manbasini tekshirish lozim. | Bir haberi paylaşmadan önce kaynağını kontrol etmek gerekir. | Прежде чем делиться новостью, следует проверить её источник. | Before sharing a piece of news, you should check its source. | 소식을 공유하기 전에 출처를 확인해야 합니다.
 M | Oʻchirilgan yozuv ham kimningdir telefonida saqlanib qolishi mumkin. | Silinen bir yazı bile birinin telefonunda kalabilir. | Даже удалённая запись может сохраниться в чьём-то телефоне. | Even a deleted post may stay on someone's phone. | 지운 글도 누군가의 휴대폰에 남아 있을 수 있습니다.
@@ -304,7 +304,7 @@ L | dunyoqarash | dünya görüşü | мировоззрение | worldview | �
 L | sabr qilmoq | sabretmek | терпеть | to be patient | 인내하다
 L | tavsiya etmoq | önermek | советовать | to recommend | 추천하다
 z | Oxirgi marta qachon qogʻoz kitob oʻqigansiz? | En son ne zaman basılı kitap okudun? | Когда ты в последний раз читал бумажную книгу? | When did you last read a paper book? | 종이책을 마지막으로 읽은 게 언제예요?
-s | Rostini aytsam, eslolmayman. Menga video koʻrish osonroq. | Doğrusunu istersen hatırlamıyorum. Video izlemek bana daha kolay geliyor. | Честно говоря, не помню. Мне проще смотреть видео. | To be honest, I can't remember. Watching videos is easier for me. | 솔직히 기억이 안 나요. 영상을 보는 게 더 편해서요.
+s | Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq. | Doğrusunu istersen hatırlamıyorum. Video izlemek bana daha kolay geliyor. | Честно говоря, не помню. Мне проще смотреть видео. | To be honest, I can't remember. Watching videos is easier for me. | 솔직히 기억이 안 나요. 영상을 보는 게 더 편해서요.
 z | Video tayyor tasvirni beradi, kitobda esa uni oʻzingiz yaratasiz. | Video hazır görüntü verir, kitapta ise görüntüyü sen yaratırsın. | Видео даёт готовую картинку, а в книге ты создаёшь её сам. | A video gives you a ready picture. In a book you create it yourself. | 영상은 장면을 보여 주지만, 책은 스스로 그려야 하죠.
 s | Chiroyli gap, lekin men uchinchi sahifada uxlab qolaman. | Güzel söz ama ben üçüncü sayfada uyuyakalıyorum. | Красиво сказано, но я засыпаю на третьей странице. | Nicely put, but I fall asleep on page three. | 좋은 말이지만 저는 세 쪽만 읽어도 잠들어요.
 z | Balki kitobni notoʻgʻri tanlayotgandirsiz. Nimalar qiziqtiradi? | Belki kitabı yanlış seçiyorsundur. Neler ilgini çeker? | Может, ты не те книги выбираешь. Что тебе интересно? | Maybe you're choosing the wrong books. What are you interested in? | 책을 잘못 고른 걸지도 몰라요. 뭐에 관심이 있어요?

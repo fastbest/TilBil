@@ -653,7 +653,7 @@ de_u13_4	ayol	A2	suhbat	Gibt es einen Aufzug? Mein Koffer ist schwer.		Lift borm
 de_u13_5	erkak	A2	suhbat	Ja, links. Frühstück gibt es von sieben bis zehn.		Ha, chap tomonda. Nonushta yettidan oʻngacha.
 de_u13_6	ayol	A2	suhbat	Wie ist das Passwort fürs WLAN?		Internet paroli nima?
 de_u13_7	erkak	A2	suhbat	Es steht auf dem Zettel neben dem Schlüssel.		Kalit yonidagi qogʻozda yozilgan.
-de_u13_8	ayol	A2	suhbat	Danke, gute Nacht!		Rahmat, hayrli tun!
+de_u13_8	ayol	A2	suhbat	Danke, gute Nacht!		Rahmat, xayrli tun!
 de_u14_1	erkak	A2	suhbat	Morgen hat Madina Geburtstag.		Ertaga Madinaning tugʻilgan kuni.
 de_u14_2	ayol	A2	suhbat	Wirklich? Was schenken wir ihr?		Rostdanmi? Nima sovgʻa qilamiz?
 de_u14_3	erkak	A2	suhbat	Sie mag Bücher.		U kitoblarni yaxshi koʻradi.
@@ -665,7 +665,7 @@ de_u14_8	ayol	A2	suhbat	Gut, ich sage es niemandem.		Xoʻp, hech kimga aytmayman
 de_u15_1	ayol	A2	suhbat	Sardor, wie ist deine neue Arbeit?		Sardor, yangi ishingiz qanday?
 de_u15_2	erkak	A2	suhbat	Gut, aber der Weg ist weit.		Yaxshi, lekin yoʻl uzoq.
 de_u15_3	ayol	A2	suhbat	Wie lange brauchst du?		Qancha vaqt ketadi?
-de_u15_4	erkak	A2	suhbat	Eine Stunde mit dem Bus. Die U-Bahn ist schneller, aber voll.		Avtobusda bir soat. Metro tezroq, lekin olomon.
+de_u15_4	erkak	A2	suhbat	Eine Stunde mit dem Bus. Die U-Bahn ist schneller, aber voll.		Avtobusda bir soat. Metro tezroq, lekin gavjum.
 de_u15_5	ayol	A2	suhbat	Wie sind deine Kollegen?		Hamkasblaringiz qanday?
 de_u15_6	erkak	A2	suhbat	Sehr nett. Sie helfen mir viel.		Juda ochiqkoʻngil. Menga koʻp yordam berishadi.
 de_u15_7	ayol	A2	suhbat	Das ist das Wichtigste!		Bu eng muhimi!
@@ -684,7 +684,7 @@ de_u9_m3	erkak	A2	matn	In den Bergen lag Schnee.		Togʻda qor bor edi.
 de_u9_m4	erkak	A2	matn	Wir haben heißen Tee getrunken und viele Fotos gemacht.		Issiq choy ichdik va koʻp suratga tushdik.
 de_u9_m5	erkak	A2	matn	Wir waren sehr müde, aber glücklich.		Juda charchadik, lekin xursand edik.
 de_u10_m1	erkak	A2	matn	Gesundheit ist sehr wichtig.		Sogʻliq juda muhim.
-de_u10_m2	erkak	A2	matn	Man sollte jeden Tag mindestens eine halbe Stunde gehen.		Har kuni kamida yarim soat yurish kerak.
+de_u10_m2	erkak	A2	matn	Man sollte jeden Tag mindestens eine halbe Stunde zu Fuß gehen.		Har kuni kamida yarim soat yurish kerak.
 de_u10_m3	erkak	A2	matn	Essen Sie mehr Obst und Gemüse.		Koʻproq meva va sabzavot yeng.
 de_u10_m4	erkak	A2	matn	Gehen Sie früh ins Bett und schlafen Sie gut.		Erta yoting va yaxshi uxlang.
 de_u11_m1	erkak	A2	matn	Gestern waren wir in einem neuen Restaurant.		Kecha yangi restoranga bordik.
@@ -1157,7 +1157,7 @@ de_b2_7_m2	erkak	B2	matn	Wer es aber zu viel benutzt, schadet Schlaf, Augen und 
 de_b2_7_m3	erkak	B2	matn	Für Kinder ist die Gefahr noch größer, weil sich ihre Gewohnheiten erst bilden.		Bolalar uchun xavf yanada katta, chunki ularda odatlar endi shakllanmoqda.
 de_b2_7_m4	erkak	B2	matn	Besser als ein Verbot ist eine gemeinsame Regel für die Familie.		Taqiqlashdan koʻra, oila uchun umumiy qoida kiritish foydaliroq.
 de_b2_7_m5	erkak	B2	matn	An eine Regel, die Erwachsene nicht einhalten, halten sich auch Kinder nicht.		Kattalar oʻzi amal qilmagan qoidaga bolalar ham amal qilmaydi.
-de_b2_8_m1	erkak	B2	matn	Hinter jedem Bildschirm, an den wir schreiben, sitzt ein echter Mensch.		Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.
+de_b2_8_m1	erkak	B2	matn	Hinter jedem Bildschirm sitzt ein echter Mensch, der unsere Worte liest.		Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.
 de_b2_8_m2	erkak	B2	matn	Was man jemandem nicht ins Gesicht sagen kann, sollte man ihm auch nicht schreiben.		Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.
 de_b2_8_m3	erkak	B2	matn	Bevor man eine Nachricht teilt, sollte man ihre Quelle prüfen.		Xabarni ulashishdan oldin uning manbasini tekshirish lozim.
 de_b2_8_m4	erkak	B2	matn	Selbst ein gelöschter Beitrag kann auf einem fremden Handy bleiben.		Oʻchirilgan yozuv ham kimningdir telefonida saqlanib qolishi mumkin.
@@ -1275,7 +1275,7 @@ de_b2_9_s6	ayol	B2+	suhbat	Manche Aufgaben übernimmt sie, aber es entstehen auc
 de_b2_9_s7	erkak	B2+	suhbat	Also gewinnt, wer damit umgehen kann.		Demak, undan foydalanishni bilgan odam yutadi.
 de_b2_9_s8	ayol	B2+	suhbat	Ja, vorausgesetzt, die letzte Entscheidung bleibt beim Menschen.		Ha, sharti shuki, oxirgi qaror insonda qolsin.
 de_b2_10_s1	ayol	B2+	suhbat	Wann hast du zuletzt ein gedrucktes Buch gelesen?		Oxirgi marta qachon qogʻoz kitob oʻqigansiz?
-de_b2_10_s2	erkak	B2+	suhbat	Ehrlich gesagt erinnere ich mich nicht. Videos sind für mich einfacher.		Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.
+de_b2_10_s2	erkak	B2+	suhbat	Ehrlich gesagt erinnere ich mich nicht. Videos sind für mich einfacher.		Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.
 de_b2_10_s3	ayol	B2+	suhbat	Ein Video zeigt dir fertige Bilder, im Buch schaffst du sie selbst.		Video tayyor tasvirni beradi, kitobda esa uni oʻzingiz yaratasiz.
 de_b2_10_s4	erkak	B2+	suhbat	Schön gesagt, aber ich schlafe auf der dritten Seite ein.		Chiroyli gap, lekin men uchinchi sahifada uxlab qolaman.
 de_b2_10_s5	ayol	B2+	suhbat	Vielleicht wählst du die falschen Bücher. Was interessiert dich?		Balki kitobni notoʻgʻri tanlayotgandirsiz. Nimalar qiziqtiradi?

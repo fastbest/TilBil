@@ -33,7 +33,7 @@ pl_2_11	erkak	A1	ibora	Miło mi pana poznać.		Tanishganimdan xursandman.
 pl_2_12	erkak	A1	ibora	Mnie też jest miło.		Men ham xursandman.
 pl_2_13	erkak	A1	ibora	Skąd pan jest?		Qayerliksiz?
 pl_2_14	erkak	A1	ibora	Jestem z Uzbekistanu.		Oʻzbekistonlikman.
-pl_2_15	erkak	A1	ibora	Uzbek		oʻzbek
+pl_2_15	erkak	A1	ibora	uzbecki		oʻzbek
 pl_2_16	erkak	A1	ibora	kraj		mamlakat
 pl_2_17	erkak	A1	ibora	miasto		shahar
 pl_2_18	erkak	A1	ibora	student		oʻquvchi, talaba
@@ -233,13 +233,13 @@ pl_9_12	erkak	A1	ibora	sukienka		koʻylak (ayollar)
 pl_9_13	erkak	A1	ibora	spodnie		shim
 pl_9_14	erkak	A1	ibora	kurtka		kurtka, pidjak
 pl_9_15	erkak	A1	ibora	rozmiar		oʻlcham (kiyim)
-pl_9_16	erkak	A1	ibora	numer buta		oyoq kiyim oʻlchami
+pl_9_16	erkak	A1	ibora	rozmiar buta		oyoq kiyim oʻlchami
 pl_9_17	erkak	A1	ibora	Czy mogę pomóc?		Yordam bera olamanmi?
 pl_9_18	erkak	A1	ibora	Tylko oglądam.		Shunchaki qarayapman.
 pl_9_19	erkak	A1	ibora	Czy mogę przymierzyć?		Kiyib koʻrsam boʻladimi?
 pl_9_20	erkak	A1	ibora	Wezmę to.		Buni olaman.
 pl_9_21	erkak	A1	ibora	Czy jest inny kolor?		Boshqa rangi bormi?
-pl_9_22	erkak	A1	ibora	Czy jest numer czterdzieści dwa?		Qirq ikkinchi oʻlcham bormi?
+pl_9_22	erkak	A1	ibora	Czy jest rozmiar czterdzieści dwa?		Qirq ikkinchi oʻlcham bormi?
 pl_9_23	erkak	A1	ibora	gotówka		naqd pul
 pl_9_24	erkak	A1	ibora	karta		karta
 pl_9_25	erkak	A1	ibora	Gotówką czy kartą?		Naqdmi yoki karta?
@@ -643,13 +643,13 @@ pl_u12_6	erkak	A2	suhbat	Okno, proszę. Czy samolot jest o czasie?		Deraza yoni,
 pl_u12_7	ayol	A2	suhbat	Nie, jest opóźniony o pół godziny.		Yoʻq, yarim soat kechikyapti.
 pl_u12_8	erkak	A2	suhbat	Rozumiem. Dziękuję.		Tushunarli. Rahmat.
 pl_u13_1	erkak	A2	suhbat	Witamy! Czy ma pani rezerwację?		Xush kelibsiz! Broningiz bormi?
-pl_u13_2	ayol	A2	suhbat	Tak, na nazwisko Zarina. Na dwie noce.		Ha, Zarina nomiga. Ikki kechaga.
+pl_u13_2	ayol	A2	suhbat	Tak, na imię Zarina. Na dwie noce.		Ha, Zarina nomiga. Ikki kechaga.
 pl_u13_3	erkak	A2	suhbat	Oto klucz. Trzecie piętro.		Mana kalitingiz, uchinchi qavat.
 pl_u13_4	ayol	A2	suhbat	Czy jest winda? Moja walizka jest ciężka.		Lift bormi? Chamadonim ogʻir.
 pl_u13_5	erkak	A2	suhbat	Tak, po lewej. Śniadanie jest od siódmej do dziesiątej.		Ha, chap tomonda. Nonushta yettidan oʻngacha.
 pl_u13_6	ayol	A2	suhbat	Jakie jest hasło do internetu?		Internet paroli nima?
 pl_u13_7	erkak	A2	suhbat	Jest na kartce obok klucza.		Kalit yonidagi qogʻozda yozilgan.
-pl_u13_8	ayol	A2	suhbat	Dziękuję, dobranoc!		Rahmat, hayrli tun!
+pl_u13_8	ayol	A2	suhbat	Dziękuję, dobranoc!		Rahmat, xayrli tun!
 pl_u14_1	erkak	A2	suhbat	Jutro są urodziny Madiny.		Ertaga Madinaning tugʻilgan kuni.
 pl_u14_2	ayol	A2	suhbat	Naprawdę? Co jej damy?		Rostdanmi? Nima sovgʻa qilamiz?
 pl_u14_3	erkak	A2	suhbat	Ona lubi książki.		U kitoblarni yaxshi koʻradi.
@@ -661,7 +661,7 @@ pl_u14_8	ayol	A2	suhbat	Dobrze, nikomu nie powiem.		Xoʻp, hech kimga aytmayman.
 pl_u15_1	ayol	A2	suhbat	Sardor, jak twoja nowa praca?		Sardor, yangi ishingiz qanday?
 pl_u15_2	erkak	A2	suhbat	Dobra, ale daleko.		Yaxshi, lekin yoʻl uzoq.
 pl_u15_3	ayol	A2	suhbat	Ile trwa droga?		Qancha vaqt ketadi?
-pl_u15_4	erkak	A2	suhbat	Godzinę autobusem. Metro jest szybsze, ale zatłoczone.		Avtobusda bir soat. Metro tezroq, lekin olomon.
+pl_u15_4	erkak	A2	suhbat	Godzinę autobusem. Metro jest szybsze, ale zatłoczone.		Avtobusda bir soat. Metro tezroq, lekin gavjum.
 pl_u15_5	ayol	A2	suhbat	Jacy są twoi koledzy?		Hamkasblaringiz qanday?
 pl_u15_6	erkak	A2	suhbat	Bardzo mili. Dużo mi pomagają.		Juda ochiqkoʻngil. Menga koʻp yordam berishadi.
 pl_u15_7	ayol	A2	suhbat	To jest najważniejsze!		Bu eng muhimi!
@@ -960,7 +960,7 @@ pl_u24_m4	erkak	B1	matn	Gość nie przychodzi z pustymi rękami.		Mehmon quruq q
 pl_u24_m5	erkak	B1	matn	Rozmowa często trwa do północy.		Suhbat koʻpincha yarim tungacha davom etadi.
 pl_b2_1_l1	erkak	B2	ibora	edukacja		taʼlim
 pl_b2_1_l2	erkak	B2	ibora	zdalny		masofaviy
-pl_b2_1_l3	erkak	B2	ibora	kontakt		muloqot
+pl_b2_1_l3	erkak	B2	ibora	komunikacja		muloqot
 pl_b2_1_l4	erkak	B2	ibora	dyscyplina		intizom
 pl_b2_1_l5	erkak	B2	ibora	skuteczny		samarali
 pl_b2_1_l6	erkak	B2	ibora	elastyczny		moslashuvchan
@@ -1152,9 +1152,9 @@ pl_b2_7_m2	erkak	B2	matn	Jednak używane zbyt często szkodzą snu, oczom i uwad
 pl_b2_7_m3	erkak	B2	matn	Dla dzieci zagrożenie jest jeszcze większe, bo ich nawyki dopiero się kształtują.		Bolalar uchun xavf yanada katta, chunki ularda odatlar endi shakllanmoqda.
 pl_b2_7_m4	erkak	B2	matn	Wspólna zasada w rodzinie działa lepiej niż zakaz.		Taqiqlashdan koʻra, oila uchun umumiy qoida kiritish foydaliroq.
 pl_b2_7_m5	erkak	B2	matn	Zasady, której nie przestrzegają dorośli, nie będą przestrzegać też dzieci.		Kattalar oʻzi amal qilmagan qoidaga bolalar ham amal qilmaydi.
-pl_b2_8_m1	erkak	B2	matn	Za każdym ekranem, do którego piszemy, jest prawdziwy człowiek.		Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.
+pl_b2_8_m1	erkak	B2	matn	Za każdym ekranem jest prawdziwy człowiek, który nas czyta.		Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.
 pl_b2_8_m2	erkak	B2	matn	Jeśli czegoś nie powiedziałbyś komuś w twarz, lepiej tego nie pisz.		Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.
-pl_b2_8_m3	erkak	B2	matn	Zanim udostępnisz wiadomość, trzeba sprawdzić jej źródło.		Xabarni ulashishdan oldin uning manbasini tekshirish lozim.
+pl_b2_8_m3	erkak	B2	matn	Zanim udostępnisz wiadomość, sprawdź jej źródło.		Xabarni ulashishdan oldin uning manbasini tekshirish lozim.
 pl_b2_8_m4	erkak	B2	matn	Nawet usunięty wpis może zostać w czyimś telefonie.		Oʻchirilgan yozuv ham kimningdir telefonida saqlanib qolishi mumkin.
 pl_b2_8_m5	erkak	B2	matn	Kultura osobista pozostaje kulturą także za ekranem.		Odob — ekran ortida ham odob.
 pl_b2_1_t1	erkak	B2	mashq	W nauce przez internet łatwiej wybrać czas.		Masofaviy taʼlimda vaqtni tanlash osonroq.
@@ -1172,7 +1172,7 @@ pl_b2_3_d1	erkak	B2	mashq	Jaki zabytek ze swojego kraju dodałbyś do tej listy?
 pl_b2_4_t1	erkak	B2	mashq	Zdrowie zależy tylko od ciała.		Sogʻliq faqat tanaga bogʻliq.
 pl_b2_4_t2	erkak	B2	mashq	Ważne jest, żeby spać wystarczająco długo.		Yetarli uxlash muhim.
 pl_b2_4_t3	erkak	B2	mashq	Trzeba zmienić wszystkie nawyki naraz.		Hamma odatni birdaniga oʻzgartirish kerak.
-pl_b2_4_d1	erkak	B2	mashq	Który swój nawyk chciałbyś zmienić?		Qaysi odatingizni oʻzgartirmoqchisiz?
+pl_b2_4_d1	erkak	B2	mashq	Jaki nawyk chciałbyś zmienić?		Qaysi odatingizni oʻzgartirmoqchisiz?
 pl_b2_5_t1	erkak	B2	mashq	Lodowce topnieją.		Muzliklar erimoqda.
 pl_b2_5_t2	erkak	B2	mashq	Zmiany klimatu nie można spowolnić.		Iqlim oʻzgarishini sekinlashtirib boʻlmaydi.
 pl_b2_5_t3	erkak	B2	mashq	Odpowiedzialne są tylko rządy.		Faqat hukumatlar masʼul.
@@ -1201,12 +1201,12 @@ pl_b2_9_l9	erkak	B2+	ibora	przewidywać		oldindan aytmoq
 pl_b2_9_l10	erkak	B2+	ibora	prywatność		maxfiylik
 pl_b2_9_l11	erkak	B2+	ibora	wpływać na decyzję		qarorga taʼsir qilmoq
 pl_b2_9_l12	erkak	B2+	ibora	rozwój		rivojlanish
-pl_b2_10_l1	erkak	B2+	ibora	czytelnictwo		mutolaa
+pl_b2_10_l1	erkak	B2+	ibora	czytanie		mutolaa
 pl_b2_10_l2	erkak	B2+	ibora	pisarz		yozuvchi
 pl_b2_10_l3	erkak	B2+	ibora	bohater		qahramon (asardagi)
 pl_b2_10_l4	erkak	B2+	ibora	wyobraźnia		tasavvur
 pl_b2_10_l5	erkak	B2+	ibora	dzieło		asar
-pl_b2_10_l6	erkak	B2+	ibora	robiący wrażenie		taʼsirli
+pl_b2_10_l6	erkak	B2+	ibora	imponujący		taʼsirli
 pl_b2_10_l7	erkak	B2+	ibora	treść		mazmun
 pl_b2_10_l8	erkak	B2+	ibora	rozdział		bob
 pl_b2_10_l9	erkak	B2+	ibora	biblioteka		kutubxona
@@ -1270,7 +1270,7 @@ pl_b2_9_s6	ayol	B2+	suhbat	Przejmie część zadań, ale pojawią się też nowe
 pl_b2_9_s7	erkak	B2+	suhbat	Czyli wygra ten, kto umie z niej korzystać.		Demak, undan foydalanishni bilgan odam yutadi.
 pl_b2_9_s8	ayol	B2+	suhbat	Tak, pod warunkiem że ostateczna decyzja należy do człowieka.		Ha, sharti shuki, oxirgi qaror insonda qolsin.
 pl_b2_10_s1	ayol	B2+	suhbat	Kiedy ostatnio czytałeś papierową książkę?		Oxirgi marta qachon qogʻoz kitob oʻqigansiz?
-pl_b2_10_s2	erkak	B2+	suhbat	Prawdę mówiąc, nie pamiętam. Łatwiej mi oglądać filmy.		Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.
+pl_b2_10_s2	erkak	B2+	suhbat	Prawdę mówiąc, nie pamiętam. Łatwiej mi oglądać filmy.		Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.
 pl_b2_10_s3	ayol	B2+	suhbat	Film daje gotowy obraz. W książce tworzysz go sam.		Video tayyor tasvirni beradi, kitobda esa uni oʻzingiz yaratasiz.
 pl_b2_10_s4	erkak	B2+	suhbat	Ładnie powiedziane, ale ja zasypiam na trzeciej stronie.		Chiroyli gap, lekin men uchinchi sahifada uxlab qolaman.
 pl_b2_10_s5	ayol	B2+	suhbat	Może wybierasz nieodpowiednie książki. Czym się interesujesz?		Balki kitobni notoʻgʻri tanlayotgandirsiz. Nimalar qiziqtiradi?
@@ -1297,7 +1297,7 @@ pl_b2_13_s1	erkak	B2+	suhbat	Chcę otworzyć sklep z butami dziecięcymi. Co o t
 pl_b2_13_s2	erkak	B2+	suhbat	Dobry pomysł. Zbadałeś rynek?		Gʻoya yaxshi. Bozorni oʻrgandingizmi?
 pl_b2_13_s3	erkak	B2+	suhbat	W okolicy są dwa takie sklepy, ale jakość jest słaba.		Mahallamizda ikkita shunday doʻkon bor, lekin sifati past.
 pl_b2_13_s4	erkak	B2+	suhbat	Możesz więc wyróżnić się jakością. A kapitał?		Demak, sifat bilan ajralib turishingiz mumkin. Sarmoya-chi?
-pl_b2_13_s5	erkak	B2+	suhbat	Połowę mam. Resztę myślę pożyczyć.		Yarmi bor, qolganini qarzga olsammi deyapman.
+pl_b2_13_s5	erkak	B2+	suhbat	Połowę mam. Resztę zamierzam pożyczyć.		Yarmi bor, qolganini qarzga olsammi deyapman.
 pl_b2_13_s6	erkak	B2+	suhbat	Najpierw zacznij od małego. Dług zje twój zysk.		Avval kichikroq boshlang. Qarz foydani yeb qoʻyadi.
 pl_b2_13_s7	erkak	B2+	suhbat	Może na początek lepiej sprzedawać przez internet?		Balki dastlab internet orqali sotganim maʼquldir?
 pl_b2_13_s8	erkak	B2+	suhbat	Właśnie: nie ma czynszu, a błąd kosztuje mniej.		Juda toʻgʻri: ijara haqi yoʻq, xatoning narxi ham arzon.
@@ -1352,7 +1352,7 @@ pl_b2_11_t2	erkak	B2+	mashq	Gdy prace domowe są sprawiedliwie podzielone, kłó
 pl_b2_11_t3	erkak	B2+	mashq	Ludzie najczęściej żałują czasu spędzonego z rodziną.		Odamlar koʻproq oilasi bilan oʻtkazgan vaqtiga pushaymon boʻladi.
 pl_b2_11_d1	erkak	B2+	mashq	Co postanowiłbyś na miejscu Sardora?		Sardorning oʻrnida boʻlsangiz, qanday qaror qilardingiz?
 pl_b2_12_t1	erkak	B2+	mashq	Turystyka tworzy miejsca pracy.		Turizm ish oʻrinlari yaratadi.
-pl_b2_12_t2	erkak	B2+	mashq	Im więcej turystów, tym zawsze niższe ceny.		Sayyohlar koʻpaysa, narxlar doim tushadi.
+pl_b2_12_t2	erkak	B2+	mashq	Gdy przybywa turystów, ceny zawsze spadają.		Sayyohlar koʻpaysa, narxlar doim tushadi.
 pl_b2_12_t3	erkak	B2+	mashq	Niektóre miasta ograniczają liczbę odwiedzających.		Baʼzi shaharlar mehmonlar sonini cheklaydi.
 pl_b2_12_d1	erkak	B2+	mashq	Co pokazałbyś gościowi w swoim mieście?		Shahringizga kelgan mehmonga nimani koʻrsatardingiz?
 pl_b2_13_t1	erkak	B2+	mashq	Pierwszy sklep autora listu został zamknięty.		Muallifning birinchi doʻkoni yopilgan.

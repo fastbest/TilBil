@@ -163,7 +163,7 @@ zh_1_7	erkak	A1	ibora	谢谢您。	Xièxie nín.	Rahmat.
 zh_1_8	erkak	A1	ibora	谢谢！	Xièxie!	Rahmat! (norasmiy)
 zh_1_9	erkak	A1	ibora	不客气。	Bú kèqi.	Arzimaydi.
 zh_1_11	erkak	A1	ibora	对不起。	Duìbuqǐ.	Kechirasiz. (uzr)
-zh_1_12	erkak	A1	ibora	请问。	Qǐngwèn.	Kechirasiz. (eʼtibor tortish)
+zh_1_12	erkak	A1	ibora	不好意思。	Bù hǎoyìsi.	Kechirasiz. (eʼtibor tortish)
 zh_1_15	erkak	A1	ibora	好的	hǎo de	xoʻp, boʻldi
 zh_1_16	erkak	A1	ibora	您好吗？	Nínhǎo ma?	Qalaysiz?
 zh_1_17	erkak	A1	ibora	你好吗？	Nǐhǎo ma?	Qalaysan?
@@ -757,7 +757,7 @@ zh_u13_4	ayol	A2	suhbat	有电梯吗？我的行李箱很重。	Yǒu diàntī ma
 zh_u13_5	erkak	A2	suhbat	有，在左边。早餐从七点到十点。	Yǒu, zài zuǒbiān. Zǎocān cóng qīdiǎn dào shídiǎn.	Ha, chap tomonda. Nonushta yettidan oʻngacha.
 zh_u13_6	ayol	A2	suhbat	无线网密码是什么？	Wúxiànwǎng mìmǎ shì shénme?	Internet paroli nima?
 zh_u13_7	erkak	A2	suhbat	写在钥匙旁边的纸上。	Xiě zài yàoshi pángbiān de zhǐ shàng.	Kalit yonidagi qogʻozda yozilgan.
-zh_u13_8	ayol	A2	suhbat	谢谢，晚安！	Xièxie, wǎn'ān!	Rahmat, hayrli tun!
+zh_u13_8	ayol	A2	suhbat	谢谢，晚安！	Xièxie, wǎn'ān!	Rahmat, xayrli tun!
 zh_u14_1	erkak	A2	suhbat	明天是玛迪娜的生日。	Míngtiān shì Mǎdínà de shēngrì.	Ertaga Madinaning tugʻilgan kuni.
 zh_u14_2	ayol	A2	suhbat	真的吗？我们送她什么？	Zhēnde ma? Wǒmen sòng tā shénme?	Rostdanmi? Nima sovgʻa qilamiz?
 zh_u14_3	erkak	A2	suhbat	她喜欢书。	Tā xǐhuan shū.	U kitoblarni yaxshi koʻradi.
@@ -769,7 +769,7 @@ zh_u14_8	ayol	A2	suhbat	好，我谁也不告诉。	Hǎo, wǒ shuí yě bù gào
 zh_u15_1	ayol	A2	suhbat	萨尔多尔，你的新工作怎么样？	Sà'ěrduō'ěr, nǐ de xīn gōngzuò zěnmeyàng?	Sardor, yangi ishingiz qanday?
 zh_u15_2	erkak	A2	suhbat	不错，就是有点远。	Bùcuò, jiùshì yǒudiǎn yuǎn.	Yaxshi, lekin yoʻl uzoq.
 zh_u15_3	ayol	A2	suhbat	路上要多长时间？	Lùshàng yào duō cháng shíjiān?	Qancha vaqt ketadi?
-zh_u15_4	erkak	A2	suhbat	坐公交车一个小时。地铁更快，但是很挤。	Zuò gōngjiāochē yīgè xiǎoshí. Dìtiě gèngkuài, dànshì hěnjǐ.	Avtobusda bir soat. Metro tezroq, lekin olomon.
+zh_u15_4	erkak	A2	suhbat	坐公交车一个小时。地铁更快，但是很挤。	Zuò gōngjiāochē yīgè xiǎoshí. Dìtiě gèngkuài, dànshì hěnjǐ.	Avtobusda bir soat. Metro tezroq, lekin gavjum.
 zh_u15_5	ayol	A2	suhbat	同事们怎么样？	Tóngshì men zěnmeyàng?	Hamkasblaringiz qanday?
 zh_u15_6	erkak	A2	suhbat	非常热情。他们常常帮我。	Fēicháng rèqíng. Tāmen chángcháng bāng wǒ.	Juda ochiqkoʻngil. Menga koʻp yordam berishadi.
 zh_u15_7	ayol	A2	suhbat	这才是最重要的！	Zhè cái shì zuì zhòngyào de!	Bu eng muhimi!
@@ -1261,7 +1261,7 @@ zh_b2_7_m2	erkak	B2	matn	但是用得太多，会影响睡眠、眼睛和注意�
 zh_b2_7_m3	erkak	B2	matn	对孩子来说危险更大，因为他们的习惯还在形成。	Duì háizi láishuō wēixiǎn gèng dà, yīnwèi tāmen de xíguàn hái zài xíngchéng.	Bolalar uchun xavf yanada katta, chunki ularda odatlar endi shakllanmoqda.
 zh_b2_7_m4	erkak	B2	matn	与其禁止，不如全家一起定一个规则。	Yǔqí jìnzhǐ, bùrú quánjiā yīqǐ dìng yīgè guīzé.	Taqiqlashdan koʻra, oila uchun umumiy qoida kiritish foydaliroq.
 zh_b2_7_m5	erkak	B2	matn	大人不遵守的规则，孩子也不会遵守。	Dàrén bù zūnshǒu de guīzé, háizi yě bùhuì zūnshǒu.	Kattalar oʻzi amal qilmagan qoidaga bolalar ham amal qilmaydi.
-zh_b2_8_m1	erkak	B2	matn	我们写字的每一个屏幕后面，都有一个真实的人。	Wǒmen xiězì de měi yīgè píngmù hòumiàn, dōu yǒu yīgè zhēnshí de rén.	Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.
+zh_b2_8_m1	erkak	B2	matn	每个屏幕后面，都有一个真实的人在读我们写的话。	Měi gè píngmù hòumiàn, dōu yǒu yīgè zhēnshí de rén zài dú wǒmen xiě de huà.	Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.
 zh_b2_8_m2	erkak	B2	matn	当面说不出口的话，最好也不要写。	Dāngmiàn shuōbùchūkǒu de huà, zuìhǎo yě bùyào xiě.	Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.
 zh_b2_8_m3	erkak	B2	matn	分享消息之前，应该先查一查来源。	Fēnxiǎng xiāoxi zhīqián, yīnggāi xiānchá yī chá láiyuán.	Xabarni ulashishdan oldin uning manbasini tekshirish lozim.
 zh_b2_8_m4	erkak	B2	matn	就算删除了，也可能还留在别人的手机里。	Jiùsuàn shānchú le, yě kěnéng hái liúzài biérén de shǒujī lǐ.	Oʻchirilgan yozuv ham kimningdir telefonida saqlanib qolishi mumkin.
@@ -1379,7 +1379,7 @@ zh_b2_9_s6	ayol	B2+	suhbat	它会做一部分工作，但是也会出现新的�
 zh_b2_9_s7	erkak	B2+	suhbat	所以，会用它的人就有优势。	Suǒyǐ, huì yòng tā de rén jiù yǒu yōushì.	Demak, undan foydalanishni bilgan odam yutadi.
 zh_b2_9_s8	ayol	B2+	suhbat	对，前提是最后的决定由人来做。	Duì, qiántí shì zuìhòu de juédìng yóu rén lái zuò.	Ha, sharti shuki, oxirgi qaror insonda qolsin.
 zh_b2_10_s1	ayol	B2+	suhbat	你上次看纸质书是什么时候？	Nǐ shàngcì kàn zhǐzhì shū shì shénme shíhou?	Oxirgi marta qachon qogʻoz kitob oʻqigansiz?
-zh_b2_10_s2	erkak	B2+	suhbat	说实话，我不记得了。对我来说看视频更轻松。	Shuōshíhuà, wǒ bù jìde le. Duì wǒ láishuō kàn shìpín gèng qīngsōng.	Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.
+zh_b2_10_s2	erkak	B2+	suhbat	说实话，我不记得了。对我来说看视频更轻松。	Shuōshíhuà, wǒ bù jìde le. Duì wǒ láishuō kàn shìpín gèng qīngsōng.	Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.
 zh_b2_10_s3	ayol	B2+	suhbat	视频给你现成的画面，看书的时候画面要自己想象。	Shìpín gěi nǐ xiànchéng de huàmiàn, kànshū de shíhou huàmiàn yào zìjǐ xiǎngxiàng.	Video tayyor tasvirni beradi, kitobda esa uni oʻzingiz yaratasiz.
 zh_b2_10_s4	erkak	B2+	suhbat	说得真好，可是我看到第三页就睡着了。	Shuō de zhēnhǎo, kěshì wǒ kàndào dìsānyè jiù shuìzháo le.	Chiroyli gap, lekin men uchinchi sahifada uxlab qolaman.
 zh_b2_10_s5	ayol	B2+	suhbat	可能是书选得不对。你对什么感兴趣？	Kěnéng shì shū xuǎndé bùduì. Nǐ duì shénme gǎnxìngqù?	Balki kitobni notoʻgʻri tanlayotgandirsiz. Nimalar qiziqtiradi?

@@ -605,7 +605,7 @@ ja_u1_m2	erkak	A1	matn	二十五歳です。	にじゅうごさいです。	Men 
 ja_u1_m3	erkak	A1	matn	アンディジャンに住んでいます。	アンディジャンにすんでいます。	Men Andijonda yashayman.
 ja_u1_m4	erkak	A1	matn	学校で働いています。	がっこうではたらいています。	Men maktabda ishlayman.
 ja_u1_m5	erkak	A1	matn	自分の仕事が大好きです。	じぶんのしごとがだいすきです。	Ishimni yaxshi koʻraman.
-ja_u2_m1	erkak	A1	matn	私たちの家族は多いです。	わたしたちのかぞくはおおいです。	Bizning oilamiz katta.
+ja_u2_m1	erkak	A1	matn	私たちの家族は大家族です。	わたしたちのかぞくはだいかぞくです。	Bizning oilamiz katta.
 ja_u2_m2	erkak	A1	matn	父は医者で、母は主婦です。	ちちはいしゃで、はははしゅふです。	Otam shifokor, onam uy bekasi.
 ja_u2_m3	erkak	A1	matn	兄が二人と妹が一人います。	あにがふたりといもうとがひとりいます。	Mening ikkita akam va bitta singlim bor.
 ja_u2_m4	erkak	A1	matn	夜はみんなで一緒にお茶を飲みます。	よるはみんなでいっしょにおちゃをのみます。	Kechqurun hammamiz birga choy ichamiz.
@@ -666,7 +666,7 @@ ja_12_7	erkak	A2	ibora	電話する	でんわする	qoʻngʻiroq qilmoq
 ja_12_10	erkak	A2	ibora	もしもし、どちらさまですか？	もしもし、どちらさまですか？	Alo, kimsiz?
 ja_12_11	erkak	A2	ibora	アリさんはいらっしゃいますか？	アリさんはいらっしゃいますか？	Ali aka oʻsha yerdami?
 ja_12_12	erkak	A2	ibora	あとで電話します。	あとででんわします。	Keyinroq qoʻngʻiroq qilaman.
-ja_12_13	erkak	A2	ibora	番号をお間違えです。	ばんごうをおまちがえです。	Raqam notoʻgʻri.
+ja_12_13	erkak	A2	ibora	番号が違います。	ばんごうがちがいます。	Raqam notoʻgʻri.
 ja_12_14	erkak	A2	ibora	話し中です。	はなしちゅうです。	Liniya band.
 ja_12_15	erkak	A2	ibora	少々お待ちください。	しょうしょうおまちください。	Bir daqiqa, iltimos.
 ja_12_16	erkak	A2	ibora	充電が切れそうです。	じゅうでんがきれそうです。	Quvvatim tugayapti.
@@ -1150,7 +1150,7 @@ ja_u23_7	erkak	B1	suhbat	春に公園で一緒に木を植えませんか？	は
 ja_u23_8	ayol	B1	suhbat	喜んで！友だちも誘いましょう。	よろこんで！ともだちもさそいましょう。	Jonim bilan! Doʻstlarni ham chaqiramiz.
 ja_u24_1	ayol	B1	suhbat	どうぞ、お入りください！お待ちしていました。	どうぞ、おはいりください！おまちしていました。	Kiring, kiring! Kutib turgan edik.
 ja_u24_2	erkak	B1	suhbat	お招きありがとうございます。これ、ほんの気持ちです。	おまねきありがとうございます。これ、ほんのきもちです。	Taklif uchun rahmat. Mana, sizga kichik sovgʻa.
-ja_u24_3	ayol	B1	suhbat	気を使わなくてもよかったのに！座ってください、お茶ができています。	きをつかわなくてもよかったのに！すわってください、おちゃができています。	Ovora boʻlibsiz! Oʻtiring, choy tayyor.
+ja_u24_3	ayol	B1	suhbat	気を使わなくてもよかったのに！どうぞ座ってください、お茶が入りました。	きをつかわなくてもよかったのに！どうぞすわってください、おちゃがはいりました。	Ovora boʻlibsiz! Oʻtiring, choy tayyor.
 ja_u24_4	erkak	B1	suhbat	すばらしい料理ですね！全部ご自分で作ったのですか？	すばらしいりょうりですね！ぜんぶごじぶんでつくったのですか？	Dasturxon juda chiroyli! Hammasini oʻzingiz pishirdingizmi?
 ja_u24_5	ayol	B1	suhbat	プロフは夫が作って、サムサは私が作りました。	プロフはおっとがつくって、サムサはわたしがつくりました。	Palovni erim pishirdi, somsani esa men.
 ja_u24_6	erkak	B1	suhbat	とてもおいしいです！作り方を書いてもらえますか？	とてもおいしいです！つくりかたをかいてもらえますか？	Juda mazali! Retseptini yozib berasizmi?
@@ -1308,7 +1308,7 @@ ja_b2_2_s8	ayol	B2	suhbat	賢い助言ですね。大切なのは、一人だと
 ja_b2_3_s1	erkak	B2	suhbat	この写真はどこで撮りましたか？すばらしいですね！	このしゃしんはどこでとりましたか？すばらしいですね！	Bu suratni qayerda oldingiz? Juda ulugʻvor koʻrinadi!
 ja_b2_3_s2	erkak	B2	suhbat	万里の長城です。去年の秋に行きました。	ばんりのちょうじょうです。きょねんのあきにいきました。	Buyuk Xitoy devorida. Oʻtgan kuzda bordik.
 ja_b2_3_s3	erkak	B2	suhbat	宇宙からも見えると聞きましたが、本当ですか？	うちゅうからもみえるとききましたが、ほんとうですか？	Uni kosmosdan koʻrish mumkin deyishadi, shu rostmi?
-ja_b2_3_s4	erkak	B2	suhbat	いいえ、それはよくある誤解です。長いですが、とても狭いんです。	いいえ、それはよくあるごかいです。ながいですが、とてもせまいんです。	Yoʻq, bu keng tarqalgan xato fikr. U uzun, lekin juda tor.
+ja_b2_3_s4	erkak	B2	suhbat	いいえ、それはよくある誤解です。長いですが、幅はとても狭いんです。	いいえ、それはよくあるごかいです。ながいですが、はばはとてもせまいんです。	Yoʻq, bu keng tarqalgan xato fikr. U uzun, lekin juda tor.
 ja_b2_3_s5	erkak	B2	suhbat	造るのにどのくらいかかりましたか？	つくるのにどのくらいかかりましたか？	Uni qancha vaqtda qurishgan?
 ja_b2_3_s6	erkak	B2	suhbat	いくつもの王朝にわたって、何百年もかかりました。	いくつものおうちょうにわたって、なんびゃくねんもかかりました。	Bir necha asr davomida, turli sulolalar davrida.
 ja_b2_3_s7	erkak	B2	suhbat	現代の機械なしでとは、想像しにくいですね。	げんだいのきかいなしでとは、そうぞうしにくいですね。	Zamonaviy texnikasiz buni tasavvur qilish qiyin.
@@ -1345,7 +1345,7 @@ ja_b2_7_s5	erkak	B2	suhbat	たいていの人はそうですよ。私は通知�
 ja_b2_7_s6	erkak	B2	suhbat	大事なことを見逃すのが心配ではありませんか？	だいじなことをみのがすのがしんぱいではありませんか？	Muhim narsani oʻtkazib yuborishdan qoʻrqmaysizmi?
 ja_b2_7_s7	erkak	B2	suhbat	本当に大事なら、電話が来ますよ。	ほんとうにだいじなら、でんわがきますよ。	Haqiqatan muhim boʻlsa, qoʻngʻiroq qilishadi.
 ja_b2_7_s8	erkak	B2	suhbat	なるほど。今夜は携帯なしで過ごします。	なるほど。こんやはけいたいなしですごします。	Mantiqan toʻgʻri. Bugun kechqurun telefonsiz oʻtiraman.
-ja_b2_8_s1	ayol	B2	suhbat	誰かが私の写真を聞かずに載せました。	だれかがわたしのしゃしんをきかずにのせました。	Kimdir mening suratimni soʻramasdan joylabdi.
+ja_b2_8_s1	ayol	B2	suhbat	誰かが許可なく私の写真を載せました。	だれかがきょかなくわたしのしゃしんをのせました。	Kimdir mening suratimni soʻramasdan joylabdi.
 ja_b2_8_s2	ayol	B2	suhbat	本当ですか？その人を知っていますか？	ほんとうですか？そのひとをしっていますか？	Rostdanmi? Uni taniysizmi?
 ja_b2_8_s3	ayol	B2	suhbat	はい、同僚です。悪気はなかったのですが、いやでした。	はい、どうりょうです。わるぎはなかったのですが、いやでした。	Ha, hamkasbim. Yomon niyati yoʻq edi, lekin menga yoqmadi.
 ja_b2_8_s4	ayol	B2	suhbat	コメントには書かないで、個人メッセージで言ってください。そうすれば恥をかかせません。	コメントにはかかないで、こじんメッセージでいってください。そうすればはじをかかせません。	Izohda yozmang, shaxsiy xabarda ayting. Shunda uyalib qolmaydi.
@@ -1388,7 +1388,7 @@ ja_b2_7_m2	erkak	B2	matn	しかし、使いすぎると、睡眠や目、集中�
 ja_b2_7_m3	erkak	B2	matn	子どもは習慣がまだ作られている途中なので、危険はさらに大きいです。	こどもはしゅうかんがまだつくられているとちゅうなので、きけんはさらにおおきいです。	Bolalar uchun xavf yanada katta, chunki ularda odatlar endi shakllanmoqda.
 ja_b2_7_m4	erkak	B2	matn	禁止するよりも、家族共通のルールを作るほうが役に立ちます。	きんしするよりも、かぞくきょうつうのルールをつくるほうがやくにたちます。	Taqiqlashdan koʻra, oila uchun umumiy qoida kiritish foydaliroq.
 ja_b2_7_m5	erkak	B2	matn	大人が守らないルールは、子どもも守りません。	おとながまもらないルールは、こどももまもりません。	Kattalar oʻzi amal qilmagan qoidaga bolalar ham amal qilmaydi.
-ja_b2_8_m1	erkak	B2	matn	私たちが書き込む画面の向こうには、本物の人間がいます。	わたしたちがかきこむがめんのむこうには、ほんもののにんげんがいます。	Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.
+ja_b2_8_m1	erkak	B2	matn	画面の向こうには、私たちの言葉を読む本物の人間がいます。	がめんのむこうには、わたしたちのことばをよむほんもののにんげんがいます。	Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.
 ja_b2_8_m2	erkak	B2	matn	面と向かって言えないことは、書かないほうがいいです。	めんとむかっていえないことは、かかないほうがいいです。	Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.
 ja_b2_8_m3	erkak	B2	matn	情報を広める前に、出どころを確かめる必要があります。	じょうほうをひろめるまえに、でどころをたしかめるひつようがあります。	Xabarni ulashishdan oldin uning manbasini tekshirish lozim.
 ja_b2_8_m4	erkak	B2	matn	消した投稿でも、誰かの携帯に残っているかもしれません。	けしたとうこうでも、だれかのけいたいにのこっているかもしれません。	Oʻchirilgan yozuv ham kimningdir telefonida saqlanib qolishi mumkin.
@@ -1505,7 +1505,7 @@ ja_b2_9_s6	ayol	B2+	suhbat	一部の作業は奪うでしょうが、新しい�
 ja_b2_9_s7	erkak	B2+	suhbat	つまり、使い方を知っている人が有利になるのですね。	つまり、つかいかたをしっているひとがゆうりになるのですね。	Demak, undan foydalanishni bilgan odam yutadi.
 ja_b2_9_s8	ayol	B2+	suhbat	はい、最後の決定を人間がするという条件で。	はい、さいごのけっていをにんげんがするというじょうけんで。	Ha, sharti shuki, oxirgi qaror insonda qolsin.
 ja_b2_10_s1	ayol	B2+	suhbat	最後に紙の本を読んだのはいつですか？	さいごにかみのほんをよんだのはいつですか？	Oxirgi marta qachon qogʻoz kitob oʻqigansiz?
-ja_b2_10_s2	erkak	B2+	suhbat	正直に言うと、覚えていません。動画を見るほうが楽なので。	しょうじきにいうと、おぼえていません。どうがをみるほうがらくなので。	Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.
+ja_b2_10_s2	erkak	B2+	suhbat	正直に言うと、覚えていません。動画を見るほうが楽なので。	しょうじきにいうと、おぼえていません。どうがをみるほうがらくなので。	Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.
 ja_b2_10_s3	ayol	B2+	suhbat	動画は完成した映像をくれますが、本では自分で作り出すのです。	どうがはかんせいしたえいぞうをくれますが、ほんではじぶんでつくりだすのです。	Video tayyor tasvirni beradi, kitobda esa uni oʻzingiz yaratasiz.
 ja_b2_10_s4	erkak	B2+	suhbat	いい言葉ですが、私は三ページ目で寝てしまいます。	いいことばですが、わたしはさんページめでねてしまいます。	Chiroyli gap, lekin men uchinchi sahifada uxlab qolaman.
 ja_b2_10_s5	ayol	B2+	suhbat	本の選び方が合っていないのかもしれません。何に興味がありますか？	ほんのえらびかたがあっていないのかもしれません。なににきょうみがありますか？	Balki kitobni notoʻgʻri tanlayotgandirsiz. Nimalar qiziqtiradi?

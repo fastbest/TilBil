@@ -125,8 +125,8 @@
       "ru": "Простите. (обращение)",
       "en": "Excuse me.",
       "id": "zh_1_12",
-      "matn": "请问。",
-      "oq": "Qǐngwèn."
+      "matn": "不好意思。",
+      "oq": "Bù hǎoyìsi."
      }
     ],
     [
@@ -8327,7 +8327,7 @@
      "oq": "Xiě zài yàoshi pángbiān de zhǐ shàng."
     },
     {
-     "uz": "Rahmat, hayrli tun!",
+     "uz": "Rahmat, xayrli tun!",
      "tr": "Teşekkürler, iyi geceler!",
      "ru": "Спасибо, спокойной ночи!",
      "en": "Thank you, good night!",
@@ -8557,7 +8557,7 @@
      "oq": "Lùshàng yào duō cháng shíjiān?"
     },
     {
-     "uz": "Avtobusda bir soat. Metro tezroq, lekin olomon.",
+     "uz": "Avtobusda bir soat. Metro tezroq, lekin gavjum.",
      "tr": "Otobüsle bir saat. Metro daha hızlı ama kalabalık.",
      "ru": "На автобусе час. На метро быстрее, но там много людей.",
      "en": "An hour by bus. The subway is faster but crowded.",
@@ -12274,13 +12274,13 @@
    ],
    "matn": [
     {
-     "uz": "Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.",
-     "tr": "Yazdığımız her ekranın arkasında gerçek bir insan vardır.",
-     "ru": "За каждым экраном, которому мы пишем, стоит настоящий человек.",
-     "en": "Behind every screen we write to there is a real person.",
+     "uz": "Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.",
+     "tr": "Her ekranın arkasında yazdıklarımızı okuyan gerçek bir insan vardır.",
+     "ru": "По ту сторону каждого экрана нас читает настоящий человек.",
+     "en": "Behind every screen there is a real person reading our words.",
      "id": "zh_b2_8_m1",
-     "matn": "我们写字的每一个屏幕后面，都有一个真实的人。",
-     "oq": "Wǒmen xiězì de měi yīgè píngmù hòumiàn, dōu yǒu yīgè zhēnshí de rén."
+     "matn": "每个屏幕后面，都有一个真实的人在读我们写的话。",
+     "oq": "Měi gè píngmù hòumiàn, dōu yǒu yīgè zhēnshí de rén zài dú wǒmen xiě de huà."
     },
     {
      "uz": "Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.",
@@ -12812,7 +12812,7 @@
      "oq": "Nǐ shàngcì kàn zhǐzhì shū shì shénme shíhou?"
     },
     {
-     "uz": "Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.",
+     "uz": "Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.",
      "tr": "Doğrusunu istersen hatırlamıyorum. Video izlemek bana daha kolay geliyor.",
      "ru": "Честно говоря, не помню. Мне проще смотреть видео.",
      "en": "To be honest, I can't remember. Watching videos is easier for me.",

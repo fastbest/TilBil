@@ -3463,8 +3463,8 @@
     "tr": "takipçi",
     "ru": "подписчик",
     "en": "follower",
-    "ko": "구독자",
-    "oq": "gudokja",
+    "ko": "팔로워",
+    "oq": "pallowo",
     "id": "b2_8_l1"
    },
    {
@@ -3651,12 +3651,12 @@
   ],
   "matn": [
    {
-    "uz": "Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.",
-    "tr": "Yazdığımız her ekranın arkasında gerçek bir insan vardır.",
-    "ru": "За каждым экраном, которому мы пишем, стоит настоящий человек.",
-    "en": "Behind every screen we write to there is a real person.",
-    "ko": "우리가 글을 쓰는 화면 뒤에는 진짜 사람이 있습니다.",
-    "oq": "uriga geureul sseuneun hwamyeon dwieneun jinjja sarami itseumnida.",
+    "uz": "Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.",
+    "tr": "Her ekranın arkasında yazdıklarımızı okuyan gerçek bir insan vardır.",
+    "ru": "По ту сторону каждого экрана нас читает настоящий человек.",
+    "en": "Behind every screen there is a real person reading our words.",
+    "ko": "모든 화면 뒤에는 우리 글을 읽는 진짜 사람이 있습니다.",
+    "oq": "modeun hwamyeon dwieneun uri geureul ingneun jinjja sarami itseumnida.",
     "id": "b2_8_m1"
    },
    {
@@ -4517,7 +4517,7 @@
     "k": "z"
    },
    {
-    "uz": "Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.",
+    "uz": "Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.",
     "tr": "Doğrusunu istersen hatırlamıyorum. Video izlemek bana daha kolay geliyor.",
     "ru": "Честно говоря, не помню. Мне проще смотреть видео.",
     "en": "To be honest, I can't remember. Watching videos is easier for me.",

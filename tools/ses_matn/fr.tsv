@@ -651,7 +651,7 @@ fr_u13_4	ayol	A2	suhbat	Y a-t-il un ascenseur ? Ma valise est lourde.		Lift borm
 fr_u13_5	erkak	A2	suhbat	Oui, à gauche. Le petit-déjeuner est de sept à dix heures.		Ha, chap tomonda. Nonushta yettidan oʻngacha.
 fr_u13_6	ayol	A2	suhbat	Quel est le mot de passe du wifi ?		Internet paroli nima?
 fr_u13_7	erkak	A2	suhbat	Il est écrit sur le papier à côté de la clé.		Kalit yonidagi qogʻozda yozilgan.
-fr_u13_8	ayol	A2	suhbat	Merci, bonne nuit !		Rahmat, hayrli tun!
+fr_u13_8	ayol	A2	suhbat	Merci, bonne nuit !		Rahmat, xayrli tun!
 fr_u14_1	erkak	A2	suhbat	Demain, c'est l'anniversaire de Madina.		Ertaga Madinaning tugʻilgan kuni.
 fr_u14_2	ayol	A2	suhbat	C'est vrai ? Qu'est-ce qu'on lui offre ?		Rostdanmi? Nima sovgʻa qilamiz?
 fr_u14_3	erkak	A2	suhbat	Elle aime les livres.		U kitoblarni yaxshi koʻradi.
@@ -663,7 +663,7 @@ fr_u14_8	ayol	A2	suhbat	D'accord, je ne le dirai à personne.		Xoʻp, hech kimga
 fr_u15_1	ayol	A2	suhbat	Sardor, comment est ton nouveau travail ?		Sardor, yangi ishingiz qanday?
 fr_u15_2	erkak	A2	suhbat	Bien, mais c'est loin.		Yaxshi, lekin yoʻl uzoq.
 fr_u15_3	ayol	A2	suhbat	Combien de temps mets-tu ?		Qancha vaqt ketadi?
-fr_u15_4	erkak	A2	suhbat	Une heure en bus. Le métro est plus rapide, mais bondé.		Avtobusda bir soat. Metro tezroq, lekin olomon.
+fr_u15_4	erkak	A2	suhbat	Une heure en bus. Le métro est plus rapide, mais bondé.		Avtobusda bir soat. Metro tezroq, lekin gavjum.
 fr_u15_5	ayol	A2	suhbat	Comment sont tes collègues ?		Hamkasblaringiz qanday?
 fr_u15_6	erkak	A2	suhbat	Très sympathiques. Ils m'aident beaucoup.		Juda ochiqkoʻngil. Menga koʻp yordam berishadi.
 fr_u15_7	ayol	A2	suhbat	C'est le plus important !		Bu eng muhimi!
@@ -863,7 +863,7 @@ fr_u17_2	erkak	B1	suhbat	Je travaille dans la vente depuis cinq ans.		Men besh y
 fr_u17_3	ayol	B1	suhbat	Pourquoi voulez-vous changer de travail ?		Nega ishingizni oʻzgartirmoqchisiz?
 fr_u17_4	erkak	B1	suhbat	Je veux acquérir une nouvelle expérience et votre entreprise me plaît.		Yangi tajriba orttirmoqchiman va kompaniyangiz menga yoqadi.
 fr_u17_5	ayol	B1	suhbat	Quelles langues parlez-vous ?		Qaysi tillarda gaplashasiz?
-fr_u17_6	erkak	B1	suhbat	L'ouzbek, le russe et un peu l'anglais.		Oʻzbekcha, ruscha va biroz inglizcha.
+fr_u17_6	erkak	B1	suhbat	L'ouzbek, le russe et un peu d'anglais.		Oʻzbekcha, ruscha va biroz inglizcha.
 fr_u17_7	ayol	B1	suhbat	Si nous vous embauchons, quand pouvez-vous commencer ?		Agar ishga olsak, qachon boshlay olasiz?
 fr_u17_8	erkak	B1	suhbat	À partir du début du mois prochain.		Kelasi oyning boshidan.
 fr_u18_1	ayol	B1	suhbat	Mon téléphone ne s'allume pas. Pouvez-vous regarder ?		Telefonim yonmayapti. Koʻrib bera olasizmi?
@@ -1141,7 +1141,7 @@ fr_b2_4_m3	erkak	B2	matn	Pour les spécialistes, un sommeil suffisant et le mouv
 fr_b2_4_m4	erkak	B2	matn	Les changements brusques ne durent pas, mais les petites habitudes restent.		Keskin oʻzgarishlar uzoq davom etmaydi, kichik odatlar esa qoladi.
 fr_b2_4_m5	erkak	B2	matn	C'est pourquoi il vaut mieux changer une seule habitude à la fois.		Shu sababli bir vaqtda faqat bitta odatni oʻzgartirgan maʼqul.
 fr_b2_5_m1	erkak	B2	matn	Selon les scientifiques, la température moyenne de la Terre augmente peu à peu.		Olimlarning aytishicha, Yer yuzidagi oʻrtacha harorat asta-sekin koʻtarilmoqda.
-fr_b2_5_m2	erkak	B2	matn	La cause principale est le gaz produit quand on brûle du pétrole, du gaz et du charbon.		Buning asosiy sababi — neft, gaz va koʻmir yoqilganda chiqadigan gazlar.
+fr_b2_5_m2	erkak	B2	matn	La cause principale, ce sont les gaz produits quand on brûle du pétrole, du gaz et du charbon.		Buning asosiy sababi — neft, gaz va koʻmir yoqilganda chiqadigan gazlar.
 fr_b2_5_m3	erkak	B2	matn	Par conséquent, les glaciers fondent et les sécheresses et inondations se multiplient.		Natijada muzliklar erimoqda, qurgʻoqchilik va suv toshqinlari koʻpaymoqda.
 fr_b2_5_m4	erkak	B2	matn	Il est difficile d'arrêter complètement ce changement, mais on peut le ralentir.		Oʻzgarishni butunlay toʻxtatish qiyin, lekin uni sekinlashtirish mumkin.
 fr_b2_5_m5	erkak	B2	matn	Pour cela, les gouvernements et les citoyens doivent partager la responsabilité.		Buning uchun hukumatlar ham, oddiy odamlar ham masʼuliyatni boʻlishishi kerak.
@@ -1155,7 +1155,7 @@ fr_b2_7_m2	erkak	B2	matn	Mais si on l'utilise trop, il nuit au sommeil, aux yeux
 fr_b2_7_m3	erkak	B2	matn	Pour les enfants, le danger est plus grand, car leurs habitudes se forment encore.		Bolalar uchun xavf yanada katta, chunki ularda odatlar endi shakllanmoqda.
 fr_b2_7_m4	erkak	B2	matn	Plutôt que d'interdire, il vaut mieux fixer une règle commune pour la famille.		Taqiqlashdan koʻra, oila uchun umumiy qoida kiritish foydaliroq.
 fr_b2_7_m5	erkak	B2	matn	Les enfants ne suivent pas une règle que les adultes ne respectent pas.		Kattalar oʻzi amal qilmagan qoidaga bolalar ham amal qilmaydi.
-fr_b2_8_m1	erkak	B2	matn	Derrière chaque écran à qui nous écrivons, il y a une vraie personne.		Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.
+fr_b2_8_m1	erkak	B2	matn	Derrière chaque écran, il y a une vraie personne qui nous lit.		Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.
 fr_b2_8_m2	erkak	B2	matn	Ce qu'on ne peut pas dire en face, il vaut mieux ne pas l'écrire.		Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.
 fr_b2_8_m3	erkak	B2	matn	Avant de partager une nouvelle, il faut vérifier sa source.		Xabarni ulashishdan oldin uning manbasini tekshirish lozim.
 fr_b2_8_m4	erkak	B2	matn	Même un message supprimé peut rester dans le téléphone de quelqu'un.		Oʻchirilgan yozuv ham kimningdir telefonida saqlanib qolishi mumkin.
@@ -1273,7 +1273,7 @@ fr_b2_9_s6	ayol	B2+	suhbat	Elle prendra certaines tâches, mais de nouveaux mét
 fr_b2_9_s7	erkak	B2+	suhbat	Donc celui qui sait s'en servir gagnera.		Demak, undan foydalanishni bilgan odam yutadi.
 fr_b2_9_s8	ayol	B2+	suhbat	Oui, à condition que la décision finale revienne à l'être humain.		Ha, sharti shuki, oxirgi qaror insonda qolsin.
 fr_b2_10_s1	ayol	B2+	suhbat	Quand as-tu lu un livre papier pour la dernière fois ?		Oxirgi marta qachon qogʻoz kitob oʻqigansiz?
-fr_b2_10_s2	erkak	B2+	suhbat	Pour être honnête, je ne m'en souviens pas. Les vidéos, c'est plus facile pour moi.		Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.
+fr_b2_10_s2	erkak	B2+	suhbat	Pour être honnête, je ne m'en souviens pas. Les vidéos, c'est plus facile pour moi.		Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.
 fr_b2_10_s3	ayol	B2+	suhbat	Une vidéo te donne une image toute faite ; dans un livre, tu la crées toi-même.		Video tayyor tasvirni beradi, kitobda esa uni oʻzingiz yaratasiz.
 fr_b2_10_s4	erkak	B2+	suhbat	C'est bien dit, mais je m'endors à la troisième page.		Chiroyli gap, lekin men uchinchi sahifada uxlab qolaman.
 fr_b2_10_s5	ayol	B2+	suhbat	Tu choisis peut-être mal tes livres. Qu'est-ce qui t'intéresse ?		Balki kitobni notoʻgʻri tanlayotgandirsiz. Nimalar qiziqtiradi?

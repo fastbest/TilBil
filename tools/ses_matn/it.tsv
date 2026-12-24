@@ -653,7 +653,7 @@ it_u13_4	ayol	A2	suhbat	C'è l'ascensore? La mia valigia è pesante.		Lift bormi
 it_u13_5	erkak	A2	suhbat	Sì, a sinistra. La colazione è dalle sette alle dieci.		Ha, chap tomonda. Nonushta yettidan oʻngacha.
 it_u13_6	ayol	A2	suhbat	Qual è la password del wifi?		Internet paroli nima?
 it_u13_7	erkak	A2	suhbat	È scritta sul foglio accanto alla chiave.		Kalit yonidagi qogʻozda yozilgan.
-it_u13_8	ayol	A2	suhbat	Grazie, buonanotte!		Rahmat, hayrli tun!
+it_u13_8	ayol	A2	suhbat	Grazie, buonanotte!		Rahmat, xayrli tun!
 it_u14_1	erkak	A2	suhbat	Domani è il compleanno di Madina.		Ertaga Madinaning tugʻilgan kuni.
 it_u14_2	ayol	A2	suhbat	Davvero? Che cosa le regaliamo?		Rostdanmi? Nima sovgʻa qilamiz?
 it_u14_3	erkak	A2	suhbat	Le piacciono i libri.		U kitoblarni yaxshi koʻradi.
@@ -665,7 +665,7 @@ it_u14_8	ayol	A2	suhbat	Va bene, non lo dico a nessuno.		Xoʻp, hech kimga aytma
 it_u15_1	ayol	A2	suhbat	Sardor, com'è il tuo nuovo lavoro?		Sardor, yangi ishingiz qanday?
 it_u15_2	erkak	A2	suhbat	Bello, ma è lontano.		Yaxshi, lekin yoʻl uzoq.
 it_u15_3	ayol	A2	suhbat	Quanto tempo ci metti?		Qancha vaqt ketadi?
-it_u15_4	erkak	A2	suhbat	Un'ora in autobus. La metropolitana è più veloce, ma affollata.		Avtobusda bir soat. Metro tezroq, lekin olomon.
+it_u15_4	erkak	A2	suhbat	Un'ora in autobus. La metropolitana è più veloce, ma affollata.		Avtobusda bir soat. Metro tezroq, lekin gavjum.
 it_u15_5	ayol	A2	suhbat	Come sono i tuoi colleghi?		Hamkasblaringiz qanday?
 it_u15_6	erkak	A2	suhbat	Molto simpatici. Mi aiutano tanto.		Juda ochiqkoʻngil. Menga koʻp yordam berishadi.
 it_u15_7	ayol	A2	suhbat	È la cosa più importante!		Bu eng muhimi!
@@ -942,7 +942,7 @@ it_u20_m1	erkak	B1	matn	Imparare una nuova lingua è aprire una nuova porta.		Ya
 it_u20_m2	erkak	B1	matn	Prima impari le parole più utili.		Avval eng kerakli soʻzlarni yodlang.
 it_u20_m3	erkak	B1	matn	Poi le usi nelle frasi.		Keyin ularni gaplarda ishlating.
 it_u20_m4	erkak	B1	matn	Ascolti molto, perché anche l'orecchio impara.		Koʻp tinglang, chunki quloq ham oʻrganadi.
-it_u20_m5	erkak	B1	matn	La cosa più importante è la pazienza e la pratica.		Eng muhimi — sabr va mashq.
+it_u20_m5	erkak	B1	matn	Le cose più importanti sono la pazienza e la pratica.		Eng muhimi — sabr va mashq.
 it_u21_m1	erkak	B1	matn	Molte persone si trasferiscono in città per trovare lavoro.		Koʻp odamlar ish topish uchun shaharga koʻchadi.
 it_u21_m2	erkak	B1	matn	In città ci sono molte possibilità, ma la vita è cara.		Shaharda imkoniyat koʻp, lekin hayot qimmat.
 it_u21_m3	erkak	B1	matn	In campagna l'aria è pulita e la vita è più tranquilla.		Qishloqda havo toza va hayot tinchroq.
@@ -1157,7 +1157,7 @@ it_b2_7_m2	erkak	B2	matn	Ma se si usa troppo, danneggia il sonno, gli occhi e l'
 it_b2_7_m3	erkak	B2	matn	Per i bambini il pericolo è ancora maggiore, perché le loro abitudini si stanno formando.		Bolalar uchun xavf yanada katta, chunki ularda odatlar endi shakllanmoqda.
 it_b2_7_m4	erkak	B2	matn	Più che vietare, è utile stabilire una regola comune per la famiglia.		Taqiqlashdan koʻra, oila uchun umumiy qoida kiritish foydaliroq.
 it_b2_7_m5	erkak	B2	matn	I bambini non rispettano una regola che gli adulti non seguono.		Kattalar oʻzi amal qilmagan qoidaga bolalar ham amal qilmaydi.
-it_b2_8_m1	erkak	B2	matn	Dietro ogni schermo a cui scriviamo c'è una persona vera.		Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.
+it_b2_8_m1	erkak	B2	matn	Dietro ogni schermo c'è una persona vera che ci legge.		Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.
 it_b2_8_m2	erkak	B2	matn	Quello che non si può dire in faccia è meglio non scriverlo.		Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.
 it_b2_8_m3	erkak	B2	matn	Prima di condividere una notizia bisogna controllarne la fonte.		Xabarni ulashishdan oldin uning manbasini tekshirish lozim.
 it_b2_8_m4	erkak	B2	matn	Anche un messaggio cancellato può restare nel telefono di qualcuno.		Oʻchirilgan yozuv ham kimningdir telefonida saqlanib qolishi mumkin.
@@ -1275,7 +1275,7 @@ it_b2_9_s6	ayol	B2+	suhbat	Prenderà alcuni compiti, ma nasceranno anche nuovi m
 it_b2_9_s7	erkak	B2+	suhbat	Quindi vincerà chi sa usarla.		Demak, undan foydalanishni bilgan odam yutadi.
 it_b2_9_s8	ayol	B2+	suhbat	Sì, a patto che l'ultima decisione resti alle persone.		Ha, sharti shuki, oxirgi qaror insonda qolsin.
 it_b2_10_s1	ayol	B2+	suhbat	Quando hai letto l'ultima volta un libro di carta?		Oxirgi marta qachon qogʻoz kitob oʻqigansiz?
-it_b2_10_s2	erkak	B2+	suhbat	Sinceramente non me lo ricordo. Per me è più facile guardare i video.		Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.
+it_b2_10_s2	erkak	B2+	suhbat	Sinceramente non me lo ricordo. Per me è più facile guardare i video.		Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.
 it_b2_10_s3	ayol	B2+	suhbat	Il video ti dà un'immagine già pronta, nel libro la crei tu.		Video tayyor tasvirni beradi, kitobda esa uni oʻzingiz yaratasiz.
 it_b2_10_s4	erkak	B2+	suhbat	Belle parole, ma io mi addormento alla terza pagina.		Chiroyli gap, lekin men uchinchi sahifada uxlab qolaman.
 it_b2_10_s5	ayol	B2+	suhbat	Forse scegli i libri sbagliati. Che cosa ti interessa?		Balki kitobni notoʻgʻri tanlayotgandirsiz. Nimalar qiziqtiradi?

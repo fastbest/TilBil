@@ -9401,9 +9401,9 @@
      "ru": "Верно, но в городе грязный воздух и много шума.",
      "en": "True, but the air is dirty and it's noisy.",
      "id": "fa_u21_3",
-     "matn": "درست است، اما هوای شهر آلوده و پرسروصداست.",
+     "matn": "درست است، اما در شهر هوا آلوده و سروصدا زیاد است.",
      "k": "a",
-     "oq": "Dorost ast, ammâ havâ-ye shahr âlude va por-sar-o-sedâst."
+     "oq": "Dorost ast, ammâ dar shahr havâ âlude va sar-o-sedâ ziyâd ast."
     },
     {
      "uz": "Bunga qoʻshilaman. Ammo kasalxona va maktablar yaqin.",
@@ -12140,12 +12140,13 @@
    ],
    "matn": [
     {
-     "uz": "Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.",
-     "tr": "Yazdığımız her ekranın arkasında gerçek bir insan vardır.",
-     "ru": "За каждым экраном, которому мы пишем, стоит настоящий человек.",
-     "en": "Behind every screen we write to there is a real person.",
+     "uz": "Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.",
+     "tr": "Her ekranın arkasında yazdıklarımızı okuyan gerçek bir insan vardır.",
+     "ru": "По ту сторону каждого экрана нас читает настоящий человек.",
+     "en": "Behind every screen there is a real person reading our words.",
      "id": "fa_b2_8_m1",
-     "matn": "پشت هر صفحه‌ای که به آن می‌نویسیم، یک انسان واقعی هست."
+     "matn": "پشت هر صفحه یک انسان واقعی هست که نوشته ما را می‌خواند.",
+     "oq": "Posht-e har safhe yek ensân-e vâqe'i hast ke neveshte-ye mâ râ mikhânad."
     },
     {
      "uz": "Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.",
@@ -12649,7 +12650,7 @@
      "k": "z"
     },
     {
-     "uz": "Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.",
+     "uz": "Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.",
      "tr": "Doğrusunu istersen hatırlamıyorum. Video izlemek bana daha kolay geliyor.",
      "ru": "Честно говоря, не помню. Мне проще смотреть видео.",
      "en": "To be honest, I can't remember. Watching videos is easier for me.",

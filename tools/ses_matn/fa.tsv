@@ -904,7 +904,7 @@ fa_u20_7	ayol	B1	suhbat	حق با شماست. از امروز شروع می‌ک
 fa_u20_8	ayol	B1	suhbat	اگر بخواهید، با هم مکالمه تمرین می‌کنیم.	Agar bekhâhid, bâ ham mokâleme tamrin mikonim.	Istasangiz, birga gaplashib mashq qilamiz.
 fa_u21_1	erkak	B1	suhbat	به نظر شما زندگی کجا بهتر است: شهر یا روستا؟	Be nazar-e shomâ zendegi kojâ behtar ast: shahr yâ rustâ?	Sizningcha, qayerda yashash yaxshiroq: shahardami yoki qishloqda?
 fa_u21_2	ayol	B1	suhbat	به نظر من شهر، چون کار بیشتر است.	Be nazar-e man shahr, chon kâr bishtar ast.	Menimcha, shaharda, chunki ish koʻproq.
-fa_u21_3	erkak	B1	suhbat	درست است، اما هوای شهر آلوده و پرسروصداست.	Dorost ast, ammâ havâ-ye shahr âlude va por-sar-o-sedâst.	Toʻgʻri, lekin shaharda havo iflos va shovqin koʻp.
+fa_u21_3	erkak	B1	suhbat	درست است، اما در شهر هوا آلوده و سروصدا زیاد است.	Dorost ast, ammâ dar shahr havâ âlude va sar-o-sedâ ziyâd ast.	Toʻgʻri, lekin shaharda havo iflos va shovqin koʻp.
 fa_u21_4	ayol	B1	suhbat	موافقم. ولی بیمارستان و مدرسه نزدیک است.	Movâfegham. Vali bimârestân va madrese nazdik ast.	Bunga qoʻshilaman. Ammo kasalxona va maktablar yaqin.
 fa_u21_5	erkak	B1	suhbat	در روستا اما مردم همدیگر را می‌شناسند.	Dar rustâ ammâ mardom hamdigar râ mishenâsand.	Qishloqda esa odamlar bir-birini taniydi.
 fa_u21_6	ayol	B1	suhbat	بله، این مزیت بزرگی است.	Bale, in maziyat-e bozorgi ast.	Ha, bu katta afzallik.
@@ -1167,7 +1167,7 @@ fa_b2_7_m2	erkak	B2	matn	با این حال، استفاده بیش از اند�
 fa_b2_7_m3	erkak	B2	matn	خطر برای کودکان بیشتر است، زیرا عادت‌هایشان تازه شکل می‌گیرد.		Bolalar uchun xavf yanada katta, chunki ularda odatlar endi shakllanmoqda.
 fa_b2_7_m4	erkak	B2	matn	گذاشتن یک قانون مشترک در خانواده بهتر از ممنوع کردن است.		Taqiqlashdan koʻra, oila uchun umumiy qoida kiritish foydaliroq.
 fa_b2_7_m5	erkak	B2	matn	قانونی را که بزرگ‌ترها رعایت نکنند، بچه‌ها هم رعایت نمی‌کنند.		Kattalar oʻzi amal qilmagan qoidaga bolalar ham amal qilmaydi.
-fa_b2_8_m1	erkak	B2	matn	پشت هر صفحه‌ای که به آن می‌نویسیم، یک انسان واقعی هست.		Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.
+fa_b2_8_m1	erkak	B2	matn	پشت هر صفحه یک انسان واقعی هست که نوشته ما را می‌خواند.	Posht-e har safhe yek ensân-e vâqe'i hast ke neveshte-ye mâ râ mikhânad.	Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.
 fa_b2_8_m2	erkak	B2	matn	حرفی را که نمی‌توانی رودررو بگویی، بهتر است ننویسی.		Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.
 fa_b2_8_m3	erkak	B2	matn	پیش از پخش کردن خبر باید منبع آن را بررسی کرد.		Xabarni ulashishdan oldin uning manbasini tekshirish lozim.
 fa_b2_8_m4	erkak	B2	matn	حتی نوشته پاک‌شده هم ممکن است در تلفن کسی بماند.		Oʻchirilgan yozuv ham kimningdir telefonida saqlanib qolishi mumkin.
@@ -1285,7 +1285,7 @@ fa_b2_9_s6	ayol	B2+	suhbat	بعضی از وظایف را بر عهده می‌گ
 fa_b2_9_s7	erkak	B2+	suhbat	پس کسی برنده است که بلد باشد از آن استفاده کند.		Demak, undan foydalanishni bilgan odam yutadi.
 fa_b2_9_s8	ayol	B2+	suhbat	بله، به شرطی که تصمیم نهایی با انسان باشد.		Ha, sharti shuki, oxirgi qaror insonda qolsin.
 fa_b2_10_s1	ayol	B2+	suhbat	آخرین بار کی کتاب کاغذی خواندی؟		Oxirgi marta qachon qogʻoz kitob oʻqigansiz?
-fa_b2_10_s2	erkak	B2+	suhbat	راستش یادم نیست. تماشای ویدئو برایم آسان‌تر است.		Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.
+fa_b2_10_s2	erkak	B2+	suhbat	راستش یادم نیست. تماشای ویدئو برایم آسان‌تر است.		Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.
 fa_b2_10_s3	ayol	B2+	suhbat	ویدئو تصویر آماده به تو می‌دهد. در کتاب خودت آن را می‌سازی.		Video tayyor tasvirni beradi, kitobda esa uni oʻzingiz yaratasiz.
 fa_b2_10_s4	erkak	B2+	suhbat	قشنگ گفتی، اما من در صفحه سوم خوابم می‌برد.		Chiroyli gap, lekin men uchinchi sahifada uxlab qolaman.
 fa_b2_10_s5	ayol	B2+	suhbat	شاید کتاب اشتباهی انتخاب می‌کنی. به چه چیزی علاقه داری؟		Balki kitobni notoʻgʻri tanlayotgandirsiz. Nimalar qiziqtiradi?

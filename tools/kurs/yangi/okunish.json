@@ -1420,7 +1420,9 @@
 "前台": "qiántái",
 "经理": "jīnglǐ",
 "师傅": "shīfù",
-"供货商": "gōnghuòshāng"
+"供货商": "gōnghuòshāng",
+"每个屏幕后面，都有一个真实的人在读我们写的话。": "Měi gè píngmù hòumiàn, dōu yǒu yīgè zhēnshí de rén zài dú wǒmen xiě de huà.",
+"不好意思。": "Bù hǎoyìsi."
 },
 "ja": {
 "こんにちは！": [
@@ -7078,6 +7080,30 @@
 "仕入れ先の人": [
 "しいれさきのひと",
 "shiiresaki no hito"
+],
+"画面の向こうには、私たちの言葉を読む本物の人間がいます。": [
+"がめんのむこうには、わたしたちのことばをよむほんもののにんげんがいます。",
+"Gamen no mukou ni wa, watashitachi no kotoba o yomu honmono no ningen ga imasu."
+],
+"誰かが許可なく私の写真を載せました。": [
+"だれかがきょかなくわたしのしゃしんをのせました。",
+"Dareka ga kyoka naku watashi no shashin o nosemashita."
+],
+"いいえ、それはよくある誤解です。長いですが、幅はとても狭いんです。": [
+"いいえ、それはよくあるごかいです。ながいですが、はばはとてもせまいんです。",
+"Iie, sore wa yoku aru gokai desu. Nagai desu ga, haba wa totemo semai n desu."
+],
+"私たちの家族は大家族です。": [
+"わたしたちのかぞくはだいかぞくです。",
+"Watashitachi no kazoku wa daikazoku desu."
+],
+"番号が違います。": [
+"ばんごうがちがいます。",
+"Bangou ga chigaimasu."
+],
+"気を使わなくてもよかったのに！どうぞ座ってください、お茶が入りました。": [
+"きをつかわなくてもよかったのに！どうぞすわってください、おちゃがはいりました。",
+"Ki o tsukawanakute mo yokatta noni! Douzo suwatte kudasai, ocha ga hairimashita."
 ]
 }
 }
