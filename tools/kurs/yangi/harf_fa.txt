@@ -1,0 +1,36 @@
+# Fors yozuvi. Harf ovozi — harfning nomi
+@ Harflar 1 | Harfler 1 | Буквы 1 | Letters 1
+=qoida | Fors alifbosi — arab harflari va toʻrtta qoʻshimcha harf: پ چ ژ گ. Oʻngdan chapga yoziladi, harf shakli soʻzdagi oʻrniga qarab oʻzgaradi. | Fars alfabesi Arap harfleri ile dört ek harften oluşur: پ چ ژ گ. Sağdan sola yazılır, harfin şekli kelimedeki yerine göre değişir. | Персидский алфавит — арабские буквы и четыре дополнительные: پ چ ژ گ. Пишут справа налево, форма буквы зависит от места в слове. | The Persian alphabet is the Arabic one plus four letters: پ چ ژ گ. It is written right to left, and a letter changes shape with its place in the word.
+آب | âb | suv | su | вода | water || آ — choʻziq, ochiq «o». | آ uzun ve kalın bir «a»dır. | آ — долгое «о», близкое к «а». | آ is a long “aw” sound.
+بابا | bâbâ | dada | baba | папа | dad || ب — b, ا — â. | ب b, ا â. | ب — б, ا — â. | ب is b, ا is â.
+پا | pâ | oyoq | ayak | нога | foot || پ — p. Arab alifbosida yoʻq. | پ p. Arap alfabesinde yoktur. | پ — п. В арабском её нет. | پ is p. It is not in the Arabic alphabet.
+توت | tut | tut | dut | тутовая ягода | mulberry || ت — t, و — u. | ت t, و u. | ت — т, و — у. | ت is t, و is u.
+نان | nân | non | ekmek | хлеб | bread || ن — n. | ن n. | ن — н. | ن is n.
+--
+جا | jâ | joy | yer | место | place || ج — j. | ج, «c» okunur. | ج — «дж». | ج is j.
+چای | chây | choy | çay | чай | tea || چ — ch, ی — y yoki i. | چ «ç», ی «y» veya «i». | چ — «ч», ی — «й» или «и». | چ is ch, ی is y or i.
+خوب | khub | yaxshi | iyi | хороший | good || خ — x. | خ hırıltılı «h». | خ — русское «х». | خ is “kh”, as in “loch”.
+حال | hâl | ahvol | hâl | состояние | condition || ح — h. | ح h. | ح — «h». | ح is h.
+دود | dud | tutun | duman | дым | smoke || د — d. | د d. | د — д. | د is d.
+در | dar | eshik; -da | kapı; -de | дверь; в | door; in || ر — r. Qisqa «a» yozilmaydi. | ر r. Kısa «a» yazılmaz. | ر — р. Краткое «а» не пишется. | ر is r. The short “a” is not written.
+روز | ruz | kun | gün | день | day || ز — z. | ز z. | ز — з. | ز is z.
+ژاله | zhâle | shabnam | çiy | роса | dew || ژ — «jurnal»dagi j. | ژ, «jale»deki j. | ژ — ж. | ژ is like the “s” in “pleasure”.
+
+@ Harflar 2 | Harfler 2 | Буквы 2 | Letters 2
+سیب | sib | olma | elma | яблоко | apple || س — s. | س s. | س — с. | س is s.
+شب | shab | tun | gece | ночь | night || ش — sh. | ش «ş». | ش — ш. | ش is sh.
+صبح | sobh | ertalab | sabah | утро | morning || ص ham s deb oʻqiladi. | ص da «s» okunur. | ص тоже читается «с». | ص is also read s.
+ضرر | zarar | zarar | zarar | вред | harm || ض ham z deb oʻqiladi. | ض da «z» okunur. | ض тоже читается «з». | ض is also read z.
+طلا | talâ | oltin | altın | золото | gold || ط ham t deb oʻqiladi. | ط da «t» okunur. | ط тоже читается «т». | ط is also read t.
+ظهر | zohr | peshin payti | öğle | полдень | noon || ظ ham z deb oʻqiladi. | ظ da «z» okunur. | ظ тоже читается «з». | ظ is also read z.
+عدد | adad | son | sayı | число | number || ع soʻz boshida eshitilmaydi, oʻrtada qisqa toʻxtash. | ع başta duyulmaz, ortada kısa bir duraklamadır. | ع в начале не слышна, в середине — короткая остановка. | ع is silent at the start and a short stop in the middle.
+غذا | ghazâ | ovqat | yemek | еда | food || غ va ق bir xil: chuqur gʻ/q. | غ ve ق aynı okunur: gırtlaktan «g». | غ и ق звучат одинаково: глубокое «г». | غ and ق sound the same: a deep throaty “g”.
+--
+فردا | fardâ | ertaga | yarın | завтра | tomorrow || ف — f. | ف f. | ف — ф. | ف is f.
+قند | ghand | qand | kesme şeker | кусковой сахар | sugar cube || ق — gh. | ق gh. | ق — gh. | ق is gh.
+کتاب | ketâb | kitob | kitap | книга | book || ک — k. | ک k. | ک — к. | ک is k.
+گل | gol | gul | çiçek | цветок | flower || گ — g. | گ g. | گ — г. | گ is g.
+لب | lab | lab | dudak | губа | lip || ل — l. | ل l. | ل — л. | ل is l.
+ماه | mâh | oy | ay | луна; месяц | moon; month || م — m, ه — h. | م m, ه h. | م — м, ه — h. | م is m, ه is h.
+خانه | khâne | uy | ev | дом | house || Soʻz oxiridagi ه koʻpincha «e» deb oʻqiladi. | Sondaki ه çoğunlukla «e» okunur. | ه в конце слова обычно читается «э». | A final ه is usually read “e”.
+می‌خواهم | mikhâham | xohlayman | istiyorum | хочу | I want || خوا — «xo»: و bu yerda oʻqilmaydi. | خوا, «hâ» okunur: buradaki و söylenmez. | خوا читается «хâ»: و здесь не произносится. | خوا is read “khâ”: the و is silent here.

@@ -1,0 +1,1365 @@
+fayl	ovoz	daraja	tur	matn	oqilish	uz
+pl_1_1	erkak	A1	ibora	Dzień dobry!		Salom!
+pl_1_2	erkak	A1	ibora	Cześć!		Salom! (norasmiy)
+pl_1_5	erkak	A1	ibora	Dobry wieczór!		Xayrli kech!
+pl_1_6	erkak	A1	ibora	Dobranoc!		Xayrli tun!
+pl_1_7	erkak	A1	ibora	Dziękuję.		Rahmat.
+pl_1_8	erkak	A1	ibora	Dzięki!		Rahmat! (norasmiy)
+pl_1_9	erkak	A1	ibora	Nie ma za co.		Arzimaydi.
+pl_1_10	erkak	A1	ibora	proszę		iltimos
+pl_1_11	erkak	A1	ibora	Przykro mi.		Kechirasiz. (uzr)
+pl_1_12	erkak	A1	ibora	Przepraszam.		Kechirasiz. (eʼtibor tortish)
+pl_1_13	erkak	A1	ibora	tak		ha
+pl_1_14	erkak	A1	ibora	nie		yoʻq
+pl_1_15	erkak	A1	ibora	dobrze		xoʻp, boʻldi
+pl_1_16	erkak	A1	ibora	Jak się pan ma?		Qalaysiz?
+pl_1_17	erkak	A1	ibora	Jak się masz?		Qalaysan?
+pl_1_18	erkak	A1	ibora	Mam się dobrze.		Yaxshiman.
+pl_1_19	erkak	A1	ibora	Witamy!		Xush kelibsiz!
+pl_1_20	erkak	A1	ibora	Do widzenia!		Xayr!
+pl_1_21	erkak	A1	ibora	Pa!		Xayr! (norasmiy)
+pl_1_22	erkak	A1	ibora	Do zobaczenia!		Koʻrishguncha!
+pl_2_1	erkak	A1	ibora	ja		men
+pl_2_2	erkak	A1	ibora	ty		sen
+pl_2_3	erkak	A1	ibora	pan, pani		siz
+pl_2_4	erkak	A1	ibora	on, ona, ono		u
+pl_2_5	erkak	A1	ibora	my		biz
+pl_2_6	erkak	A1	ibora	oni, one		ular
+pl_2_7	erkak	A1	ibora	imię		ism
+pl_2_8	erkak	A1	ibora	Jak masz na imię?		Ismingiz nima?
+pl_2_9	erkak	A1	ibora	Mam na imię Ali.		Mening ismim Ali.
+pl_2_10	erkak	A1	ibora	Jestem Ayşe.		Men Oyshaman.
+pl_2_11	erkak	A1	ibora	Miło mi pana poznać.		Tanishganimdan xursandman.
+pl_2_12	erkak	A1	ibora	Mnie też jest miło.		Men ham xursandman.
+pl_2_13	erkak	A1	ibora	Skąd pan jest?		Qayerliksiz?
+pl_2_14	erkak	A1	ibora	Jestem z Uzbekistanu.		Oʻzbekistonlikman.
+pl_2_15	erkak	A1	ibora	Uzbek		oʻzbek
+pl_2_16	erkak	A1	ibora	kraj		mamlakat
+pl_2_17	erkak	A1	ibora	miasto		shahar
+pl_2_18	erkak	A1	ibora	student		oʻquvchi, talaba
+pl_2_19	erkak	A1	ibora	nauczyciel		oʻqituvchi
+pl_2_20	erkak	A1	ibora	lekarz		shifokor
+pl_2_21	erkak	A1	ibora	sklepikarz		savdogar, doʻkondor
+pl_2_22	erkak	A1	ibora	Jestem studentem.		Men talabaman.
+pl_2_23	erkak	A1	ibora	Czy pan jest lekarzem?		Shifokormisiz?
+pl_2_24	erkak	A1	ibora	Nie, nie jestem lekarzem.		Yoʻq, shifokor emasman.
+pl_3_1	erkak	A1	ibora	rodzina		oila
+pl_3_2	erkak	A1	ibora	matka		ona
+pl_3_3	erkak	A1	ibora	ojciec		ota
+pl_3_4	erkak	A1	ibora	starszy brat		aka
+pl_3_5	erkak	A1	ibora	starsza siostra		opa
+pl_3_6	erkak	A1	ibora	dziadek		bobo
+pl_3_7	erkak	A1	ibora	babcia		buvi
+pl_3_8	erkak	A1	ibora	dziecko		bola
+pl_3_9	erkak	A1	ibora	syn		oʻgʻil
+pl_3_10	erkak	A1	ibora	córka, dziewczynka		qiz
+pl_3_11	erkak	A1	ibora	mąż, żona		turmush oʻrtogʻi
+pl_3_12	erkak	A1	ibora	mieć		bor
+pl_3_13	erkak	A1	ibora	nie mieć		yoʻq (mavjud emas)
+pl_3_14	erkak	A1	ibora	Mam starszego brata.		Bitta akam bor.
+pl_3_15	erkak	A1	ibora	Nie mam siostry.		Singlim yoʻq.
+pl_3_16	erkak	A1	ibora	Czy ma pan dzieci?		Bolangiz bormi?
+pl_3_17	erkak	A1	ibora	Tak, mam dwoje dzieci.		Ha, ikkita bolam bor.
+pl_3_18	erkak	A1	ibora	mój, moja, moje		mening
+pl_3_19	erkak	A1	ibora	twój, twoja, twoje		sening
+pl_3_20	erkak	A1	ibora	To jest moja matka.		Bu mening onam.
+pl_3_21	erkak	A1	ibora	Kto to jest?		Bu kim?
+pl_3_22	erkak	A1	ibora	żonaty, zamężna		uylangan, turmushga chiqqan
+pl_3_23	erkak	A1	ibora	przyjaciel		doʻst, oʻrtoq
+pl_3_24	erkak	A1	ibora	Moja rodzina jest duża.		Oilam katta.
+pl_4_1	erkak	A1	ibora	jeden		bir
+pl_4_2	erkak	A1	ibora	dwa		ikki
+pl_4_3	erkak	A1	ibora	trzy		uch
+pl_4_4	erkak	A1	ibora	cztery		toʻrt
+pl_4_5	erkak	A1	ibora	pięć		besh
+pl_4_6	erkak	A1	ibora	sześć		olti
+pl_4_7	erkak	A1	ibora	siedem		yetti
+pl_4_8	erkak	A1	ibora	osiem		sakkiz
+pl_4_9	erkak	A1	ibora	dziewięć		toʻqqiz
+pl_4_10	erkak	A1	ibora	dziesięć		oʻn
+pl_4_11	erkak	A1	ibora	zero		nol
+pl_4_12	erkak	A1	ibora	liczba		son
+pl_4_13	erkak	A1	ibora	dwadzieścia		yigirma
+pl_4_14	erkak	A1	ibora	trzydzieści		oʻttiz
+pl_4_15	erkak	A1	ibora	czterdzieści		qirq
+pl_4_16	erkak	A1	ibora	pięćdziesiąt		ellik
+pl_4_17	erkak	A1	ibora	sześćdziesiąt		oltmish
+pl_4_18	erkak	A1	ibora	siedemdziesiąt		yetmish
+pl_4_19	erkak	A1	ibora	osiemdziesiąt		sakson
+pl_4_20	erkak	A1	ibora	dziewięćdziesiąt		toʻqson
+pl_4_21	erkak	A1	ibora	sto		yuz
+pl_4_22	erkak	A1	ibora	tysiąc		ming
+pl_4_23	erkak	A1	ibora	jedenaście		oʻn bir
+pl_4_24	erkak	A1	ibora	dwadzieścia pięć		yigirma besh
+pl_4_25	erkak	A1	ibora	ile		nechta, necha
+pl_4_26	erkak	A1	ibora	wiek		yosh
+pl_4_27	erkak	A1	ibora	Ile masz lat?		Necha yoshdasiz?
+pl_4_28	erkak	A1	ibora	Mam trzydzieści lat.		Oʻttiz yoshdaman.
+pl_4_29	erkak	A1	ibora	numer telefonu		telefon raqami
+pl_4_30	erkak	A1	ibora	Jaki jest pana numer telefonu?		Telefon raqamingiz necha?
+pl_5_1	erkak	A1	ibora	woda		suv
+pl_5_2	erkak	A1	ibora	herbata		choy
+pl_5_3	erkak	A1	ibora	kawa		qahva
+pl_5_4	erkak	A1	ibora	mleko		sut
+pl_5_5	erkak	A1	ibora	chleb		non
+pl_5_6	erkak	A1	ibora	mięso		goʻsht
+pl_5_7	erkak	A1	ibora	jabłko		olma
+pl_5_8	erkak	A1	ibora	jajko		tuxum
+pl_5_9	erkak	A1	ibora	ser		pishloq
+pl_5_10	erkak	A1	ibora	ryż		guruch
+pl_5_11	erkak	A1	ibora	zupa		shoʻrva
+pl_5_12	erkak	A1	ibora	sól		tuz
+pl_5_13	erkak	A1	ibora	chcę		xohlayman
+pl_5_14	erkak	A1	ibora	Chcę herbatę.		Choy xohlayman.
+pl_5_15	erkak	A1	ibora	Poproszę jedną wodę.		Bitta suv, iltimos.
+pl_5_16	erkak	A1	ibora	Co pan sobie życzy?		Nima xohlaysiz?
+pl_5_17	erkak	A1	ibora	Bez cukru, proszę.		Shakarsiz boʻlsin.
+pl_5_18	erkak	A1	ibora	Proszę bardzo.		Marhamat.
+pl_5_19	erkak	A1	ibora	lubię, kocham		yaxshi koʻraman
+pl_5_20	erkak	A1	ibora	Lubię kawę.		Qahvani yaxshi koʻraman.
+pl_5_21	erkak	A1	ibora	nie lubię		yaxshi koʻrmayman
+pl_5_22	erkak	A1	ibora	głodny		och
+pl_5_23	erkak	A1	ibora	Jestem głodny.		Qornim och.
+pl_5_24	erkak	A1	ibora	Chce mi się pić.		Chanqadim.
+pl_5_25	erkak	A1	ibora	śniadanie		nonushta
+pl_5_26	erkak	A1	ibora	obiad		tushlik
+pl_5_27	erkak	A1	ibora	kolacja		kechki ovqat
+pl_5_28	erkak	A1	ibora	pyszny		mazali
+pl_5_29	erkak	A1	ibora	Smacznego!		Yoqimli ishtaha!
+pl_5_30	erkak	A1	ibora	Poproszę rachunek.		Hisobni bering, iltimos.
+pl_6_1	erkak	A1	ibora	czerwony		qizil
+pl_6_2	erkak	A1	ibora	niebieski		koʻk
+pl_6_3	erkak	A1	ibora	zielony		yashil
+pl_6_4	erkak	A1	ibora	żółty		sariq
+pl_6_5	erkak	A1	ibora	biały		oq
+pl_6_6	erkak	A1	ibora	czarny		qora
+pl_6_7	erkak	A1	ibora	książka		kitob
+pl_6_8	erkak	A1	ibora	długopis		qalam, ruchka
+pl_6_9	erkak	A1	ibora	torba		sumka
+pl_6_10	erkak	A1	ibora	telefon		telefon
+pl_6_11	erkak	A1	ibora	klucz		kalit
+pl_6_12	erkak	A1	ibora	buty		poyabzal
+pl_6_13	erkak	A1	ibora	ten, ta, to		bu
+pl_6_14	erkak	A1	ibora	tamten, tamta, tamto		shu, anavi
+pl_6_15	erkak	A1	ibora	Co to jest?		Bu nima?
+pl_6_16	erkak	A1	ibora	To jest książka.		Bu kitob.
+pl_6_17	erkak	A1	ibora	To nie jest książka.		Bu kitob emas.
+pl_6_18	erkak	A1	ibora	Jakiego to jest koloru?		Bu qanaqa rangda?
+pl_6_19	erkak	A1	ibora	duży		katta
+pl_6_20	erkak	A1	ibora	mały		kichik
+pl_6_21	erkak	A1	ibora	nowy		yangi
+pl_6_22	erkak	A1	ibora	stary		eski
+pl_6_23	erkak	A1	ibora	ładny		chiroyli, yaxshi
+pl_6_24	erkak	A1	ibora	zły		yomon
+pl_6_25	erkak	A1	ibora	Mój telefon jest nowy.		Telefonim yangi.
+pl_6_26	erkak	A1	ibora	czarny samochód		qora mashina
+pl_6_27	erkak	A1	ibora	samochód		mashina
+pl_6_28	erkak	A1	ibora	stół		stol
+pl_6_29	erkak	A1	ibora	krzesło		stul
+pl_6_30	erkak	A1	ibora	bardzo ładny		juda chiroyli
+pl_7_1	erkak	A1	ibora	dzisiaj		bugun
+pl_7_2	erkak	A1	ibora	jutro		ertaga
+pl_7_3	erkak	A1	ibora	wczoraj		kecha
+pl_7_4	erkak	A1	ibora	teraz		hozir
+pl_7_5	erkak	A1	ibora	dzień		kun
+pl_7_6	erkak	A1	ibora	tydzień		hafta
+pl_7_7	erkak	A1	ibora	poniedziałek		dushanba
+pl_7_8	erkak	A1	ibora	wtorek		seshanba
+pl_7_9	erkak	A1	ibora	środa		chorshanba
+pl_7_10	erkak	A1	ibora	czwartek		payshanba
+pl_7_11	erkak	A1	ibora	piątek		juma
+pl_7_12	erkak	A1	ibora	sobota		shanba
+pl_7_13	erkak	A1	ibora	niedziela		yakshanba
+pl_7_14	erkak	A1	ibora	ranek		ertalab
+pl_7_15	erkak	A1	ibora	południe		tush payti
+pl_7_16	erkak	A1	ibora	wieczór		kechqurun
+pl_7_17	erkak	A1	ibora	noc		tun
+pl_7_18	erkak	A1	ibora	miesiąc		oy (yilning)
+pl_7_19	erkak	A1	ibora	rok		yil
+pl_7_20	erkak	A1	ibora	Która jest godzina?		Soat necha?
+pl_7_21	erkak	A1	ibora	Jest trzecia.		Soat uch.
+pl_7_22	erkak	A1	ibora	Jest wpół do ósmej.		Soat yetti yarim.
+pl_7_23	erkak	A1	ibora	O której godzinie?		Soat nechada?
+pl_7_24	erkak	A1	ibora	O ósmej.		Soat sakkizda.
+pl_7_25	erkak	A1	ibora	minuta		daqiqa
+pl_7_26	erkak	A1	ibora	Jaki jest dzisiaj dzień?		Bugun haftaning qaysi kuni?
+pl_7_27	erkak	A1	ibora	Dzisiaj jest poniedziałek.		Bugun dushanba.
+pl_7_28	erkak	A1	ibora	wcześnie		erta
+pl_7_29	erkak	A1	ibora	późno		kech
+pl_7_30	erkak	A1	ibora	codziennie		har kuni
+pl_7_31	erkak	A1	ibora	Do jutra.		Ertaga koʻrishamiz.
+pl_8_1	erkak	A1	ibora	dom		uy
+pl_8_2	erkak	A1	ibora	pokój		xona
+pl_8_3	erkak	A1	ibora	kuchnia		oshxona
+pl_8_4	erkak	A1	ibora	łazienka		hammom, vannaxona
+pl_8_5	erkak	A1	ibora	drzwi		eshik
+pl_8_6	erkak	A1	ibora	okno		deraza
+pl_8_7	erkak	A1	ibora	łóżko		karavot, oʻrin
+pl_8_8	erkak	A1	ibora	szafa		shkaf
+pl_8_9	erkak	A1	ibora	lodówka		muzlatkich
+pl_8_10	erkak	A1	ibora	dywan		gilam
+pl_8_11	erkak	A1	ibora	lampa		chiroq
+pl_8_12	erkak	A1	ibora	ogród		hovli, bogʻ
+pl_8_13	erkak	A1	ibora	gdzie		qayerda
+pl_8_14	erkak	A1	ibora	tutaj		bu yerda
+pl_8_15	erkak	A1	ibora	tam		u yerda
+pl_8_16	erkak	A1	ibora	Gdzie jest kuchnia?		Oshxona qayerda?
+pl_8_17	erkak	A1	ibora	Książka jest na stole.		Kitob stolda.
+pl_8_18	erkak	A1	ibora	Kto jest w domu?		Uyda kim bor?
+pl_8_19	erkak	A1	ibora	na		ustida
+pl_8_20	erkak	A1	ibora	pod		ostida
+pl_8_21	erkak	A1	ibora	obok		yonida
+pl_8_22	erkak	A1	ibora	w środku		ichida
+pl_8_23	erkak	A1	ibora	Torba jest pod stołem.		Sumka stolning ostida.
+pl_8_24	erkak	A1	ibora	Klucz jest w torbie.		Kalit sumkaning ichida.
+pl_8_25	erkak	A1	ibora	mieszkam		yashayman
+pl_8_26	erkak	A1	ibora	Gdzie mieszkasz?		Qayerda yashaysiz?
+pl_8_27	erkak	A1	ibora	Mieszkam w Taszkencie.		Toshkentda yashayman.
+pl_8_28	erkak	A1	ibora	piętro		qavat
+pl_8_29	erkak	A1	ibora	Moje mieszkanie jest na trzecim piętrze.		Uyim uchinchi qavatda.
+pl_8_30	erkak	A1	ibora	Proszę wejść.		Marhamat, ichkariga kiring.
+pl_9_1	erkak	A1	ibora	sklep		doʻkon
+pl_9_2	erkak	A1	ibora	bazar		bozor, rasta
+pl_9_3	erkak	A1	ibora	pieniądze		pul
+pl_9_4	erkak	A1	ibora	cena		narx
+pl_9_5	erkak	A1	ibora	tani		arzon
+pl_9_6	erkak	A1	ibora	drogi		qimmat
+pl_9_7	erkak	A1	ibora	Ile to kosztuje?		Bu necha pul?
+pl_9_8	erkak	A1	ibora	To jest bardzo drogie.		Juda qimmat.
+pl_9_9	erkak	A1	ibora	Czy jest zniżka?		Chegirma bormi?
+pl_9_10	erkak	A1	ibora	Czy może być trochę taniej?		Biroz arzonroq boʻladimi?
+pl_9_11	erkak	A1	ibora	koszula		koʻylak (erkaklar)
+pl_9_12	erkak	A1	ibora	sukienka		koʻylak (ayollar)
+pl_9_13	erkak	A1	ibora	spodnie		shim
+pl_9_14	erkak	A1	ibora	kurtka		kurtka, pidjak
+pl_9_15	erkak	A1	ibora	rozmiar		oʻlcham (kiyim)
+pl_9_16	erkak	A1	ibora	numer buta		oyoq kiyim oʻlchami
+pl_9_17	erkak	A1	ibora	Czy mogę pomóc?		Yordam bera olamanmi?
+pl_9_18	erkak	A1	ibora	Tylko oglądam.		Shunchaki qarayapman.
+pl_9_19	erkak	A1	ibora	Czy mogę przymierzyć?		Kiyib koʻrsam boʻladimi?
+pl_9_20	erkak	A1	ibora	Wezmę to.		Buni olaman.
+pl_9_21	erkak	A1	ibora	Czy jest inny kolor?		Boshqa rangi bormi?
+pl_9_22	erkak	A1	ibora	Czy jest numer czterdzieści dwa?		Qirq ikkinchi oʻlcham bormi?
+pl_9_23	erkak	A1	ibora	gotówka		naqd pul
+pl_9_24	erkak	A1	ibora	karta		karta
+pl_9_25	erkak	A1	ibora	Gotówką czy kartą?		Naqdmi yoki karta?
+pl_9_26	erkak	A1	ibora	paragon		chek
+pl_9_27	erkak	A1	ibora	otwarte		ochiq
+pl_9_28	erkak	A1	ibora	zamknięte		yopiq
+pl_10_1	erkak	A1	ibora	ulica		koʻcha
+pl_10_2	erkak	A1	ibora	szkoła		maktab
+pl_10_3	erkak	A1	ibora	szpital		kasalxona
+pl_10_4	erkak	A1	ibora	apteka		dorixona
+pl_10_5	erkak	A1	ibora	hotel		mehmonxona
+pl_10_6	erkak	A1	ibora	meczet		masjid
+pl_10_7	erkak	A1	ibora	autobus		avtobus
+pl_10_8	erkak	A1	ibora	taksówka		taksi
+pl_10_9	erkak	A1	ibora	pociąg		poyezd
+pl_10_10	erkak	A1	ibora	samolot		samolyot
+pl_10_11	erkak	A1	ibora	przystanek		bekat
+pl_10_12	erkak	A1	ibora	lotnisko		aeroport
+pl_10_13	erkak	A1	ibora	w prawo		oʻng
+pl_10_14	erkak	A1	ibora	w lewo		chap
+pl_10_15	erkak	A1	ibora	prosto		toʻgʻri
+pl_10_16	erkak	A1	ibora	blisko		yaqin
+pl_10_17	erkak	A1	ibora	daleko		uzoq
+pl_10_18	erkak	A1	ibora	róg		burchak, muyulish
+pl_10_19	erkak	A1	ibora	Przepraszam, gdzie jest hotel?		Kechirasiz, mehmonxona qayerda?
+pl_10_20	erkak	A1	ibora	Proszę iść prosto.		Toʻgʻriga yuring.
+pl_10_21	erkak	A1	ibora	Proszę skręcić w prawo.		Oʻngga buriling.
+pl_10_22	erkak	A1	ibora	Proszę skręcić w lewo.		Chapga buriling.
+pl_10_23	erkak	A1	ibora	Czy to daleko?		Uzoqmi?
+pl_10_24	erkak	A1	ibora	Nie, to bardzo blisko.		Yoʻq, juda yaqin.
+pl_10_25	erkak	A1	ibora	idę		ketyapman, boryapman
+pl_10_26	erkak	A1	ibora	Idę do szkoły.		Maktabga ketyapman.
+pl_10_27	erkak	A1	ibora	Dokąd idziesz?		Qayerga ketyapsiz?
+pl_10_28	erkak	A1	ibora	Na lotnisko, proszę.		Aeroportga, iltimos.
+pl_10_29	erkak	A1	ibora	bilet		chipta
+pl_10_30	erkak	A1	ibora	Poproszę dwa bilety.		Ikkita chipta, iltimos.
+pl_10_31	erkak	A1	ibora	Zgubiłem się.		Adashib qoldim.
+pl_u1_1	erkak	A1	suhbat	Dzień dobry! Jestem Aziz. Jak ma pani na imię?		Salom! Men Azizman. Ismingiz nima?
+pl_u1_2	ayol	A1	suhbat	Mam na imię Madina. Miło mi pana poznać.		Mening ismim Madina. Xursandman.
+pl_u1_3	erkak	A1	suhbat	Mnie też jest miło. Skąd pani jest?		Men ham. Qayerliksiz?
+pl_u1_4	ayol	A1	suhbat	Jestem z Uzbekistanu. A pan?		Men Oʻzbekistondanman. Siz-chi?
+pl_u1_5	erkak	A1	suhbat	Ja też. Czy pani jest studentką?		Men ham. Talabamisiz?
+pl_u1_6	ayol	A1	suhbat	Nie, jestem nauczycielką.		Yoʻq, men oʻqituvchiman.
+pl_u1_7	erkak	A1	suhbat	Świetnie! Do zobaczenia.		Juda yaxshi! Koʻrishguncha.
+pl_u1_8	ayol	A1	suhbat	Do widzenia, Aziz!		Xayr, Aziz!
+pl_u2_1	erkak	A1	suhbat	Kto to jest, Zarina?		Bu kim, Zarina?
+pl_u2_2	ayol	A1	suhbat	To mój starszy brat. Ma na imię Dżasur.		Bu mening akam. Uning ismi Jasur.
+pl_u2_3	erkak	A1	suhbat	A ta kobieta?		Bu ayol-chi?
+pl_u2_4	ayol	A1	suhbat	To moja mama.		Bu mening onam.
+pl_u2_5	erkak	A1	suhbat	Masz dużą rodzinę!		Oilangiz katta ekan!
+pl_u2_6	ayol	A1	suhbat	Tak, jest nas sześcioro. Masz starszą siostrę?		Ha, biz olti kishimiz. Sizning opangiz bormi?
+pl_u2_7	erkak	A1	suhbat	Nie, ale mam młodszego brata.		Yoʻq, lekin bitta ukam bor.
+pl_u2_8	ayol	A1	suhbat	Ile on ma lat?		U necha yoshda?
+pl_u2_9	erkak	A1	suhbat	Ma dwanaście lat.		Oʻn ikki yoshda.
+pl_u3_1	ayol	A1	suhbat	Dzień dobry! Co podać?		Xush kelibsiz! Nima olasiz?
+pl_u3_2	erkak	A1	suhbat	Poproszę jedną kawę.		Bitta qahva, iltimos.
+pl_u3_3	ayol	A1	suhbat	Z mlekiem?		Sutlimi?
+pl_u3_4	erkak	A1	suhbat	Nie, bez mleka. Czy jest cukier?		Yoʻq, sutsiz. Qand bormi?
+pl_u3_5	ayol	A1	suhbat	Tak. Czy coś jeszcze?		Bor. Yana biror narsa xohlaysizmi?
+pl_u3_6	erkak	A1	suhbat	Jeszcze kawałek ciasta. Ile płacę za wszystko?		Bitta tort ham bering. Hammasi qancha?
+pl_u3_7	ayol	A1	suhbat	Pięć dolarów.		Besh dollar.
+pl_u3_8	erkak	A1	suhbat	Proszę. Dziękuję!		Marhamat. Rahmat!
+pl_u4_1	ayol	A1	suhbat	Przepraszam, która jest godzina?		Kechirasiz, soat necha boʻldi?
+pl_u4_3	ayol	A1	suhbat	Dziękuję. O której zaczyna się lekcja?		Rahmat. Dars soat nechada boshlanadi?
+pl_u4_4	erkak	A1	suhbat	O czwartej.		Soat toʻrtda.
+pl_u4_5	ayol	A1	suhbat	Jaki jest dzisiaj dzień?		Bugun qaysi kun?
+pl_u4_6	erkak	A1	suhbat	Dzisiaj jest środa.		Bugun chorshanba.
+pl_u4_7	ayol	A1	suhbat	To znaczy, że jutro nie ma lekcji!		Demak, ertaga dars yoʻq!
+pl_u4_8	erkak	A1	suhbat	Tak, jutro odpoczywamy.		Ha, ertaga dam olamiz.
+pl_u5_1	ayol	A1	suhbat	Czy mogę w czymś pomóc?		Yordam beraymi?
+pl_u5_2	erkak	A1	suhbat	Tak, szukam białej koszuli.		Ha, oq koʻylak qidiryapman.
+pl_u5_3	ayol	A1	suhbat	Jaki rozmiar?		Qaysi oʻlcham?
+pl_u5_4	erkak	A1	suhbat	Duży. Czy mogę przymierzyć?		Katta. Kiyib koʻrsam boʻladimi?
+pl_u5_5	ayol	A1	suhbat	Oczywiście. Przymierzalnia jest po prawej.		Albatta. Kabina oʻng tomonda.
+pl_u5_6	erkak	A1	suhbat	Pasuje. Ile kosztuje?		Yaxshi keldi. Narxi qancha?
+pl_u5_7	ayol	A1	suhbat	Dwadzieścia dolarów.		Yigirma dollar.
+pl_u5_8	erkak	A1	suhbat	Dobrze, biorę ją.		Yaxshi, olaman.
+pl_u6_1	ayol	A1	suhbat	Przepraszam, gdzie jest metro?		Kechirasiz, metro qayerda?
+pl_u6_2	erkak	A1	suhbat	Proszę iść prosto, potem skręcić w lewo.		Toʻgʻriga yuring, keyin chapga buriling.
+pl_u6_3	ayol	A1	suhbat	Czy to daleko?		Uzoqmi?
+pl_u6_4	erkak	A1	suhbat	Nie, pięć minut pieszo.		Yoʻq, piyoda besh daqiqa.
+pl_u6_5	ayol	A1	suhbat	Czy w pobliżu jest też apteka?		Yaqin orada dorixona ham bormi?
+pl_u6_6	erkak	A1	suhbat	Tak, obok banku.		Ha, bankning yonida.
+pl_u6_7	ayol	A1	suhbat	Bardzo dziękuję!		Katta rahmat!
+pl_u7_1	erkak	A1	suhbat	Zarina, o której wstajesz?		Zarina, soat nechada turasiz?
+pl_u7_2	ayol	A1	suhbat	Wstaję o szóstej. A ty?		Soat oltida turaman. Siz-chi?
+pl_u7_3	erkak	A1	suhbat	O ósmej. Co robisz rano?		Men sakkizda. Ertalab nima qilasiz?
+pl_u7_4	ayol	A1	suhbat	Biegam, a potem jem śniadanie.		Yuguraman, keyin nonushta qilaman.
+pl_u7_5	erkak	A1	suhbat	Biegasz codziennie?		Har kuni yugurasizmi?
+pl_u7_6	ayol	A1	suhbat	Nie, trzy razy w tygodniu.		Yoʻq, haftada uch marta.
+pl_u7_7	erkak	A1	suhbat	A wieczorem?		Kechqurun-chi?
+pl_u7_8	ayol	A1	suhbat	Czytam książkę i wcześnie idę spać.		Kitob oʻqiyman va erta uxlayman.
+pl_u8_1	erkak	A1	suhbat	Halo, czy jest Madina?		Allo, Madina bormi?
+pl_u8_2	ayol	A1	suhbat	Nie, nie ma jej teraz w domu. Kto mówi?		Yoʻq, u hozir uyda emas. Kim bu?
+pl_u8_3	erkak	A1	suhbat	Mówi Sardor, jej kolega z pracy.		Men Sardorman, uning hamkasbiman.
+pl_u8_4	ayol	A1	suhbat	Wróci o piątej.		U soat beshda keladi.
+pl_u8_5	erkak	A1	suhbat	Dobrze, zadzwonię później.		Yaxshi, keyinroq qoʻngʻiroq qilaman.
+pl_u8_6	ayol	A1	suhbat	Czy mam coś przekazać?		Biror gap aytib qoʻyaymi?
+pl_u8_7	erkak	A1	suhbat	Tak, proszę powiedzieć, że jutro nie ma spotkania.		Ha, ertaga yigʻilish yoʻq, deb ayting.
+pl_u8_8	ayol	A1	suhbat	Dobrze, powiem. Do widzenia!		Yaxshi, aytaman. Xayr!
+pl_u1_m1	erkak	A1	matn	Mam na imię Madina.		Mening ismim Madina.
+pl_u1_m2	erkak	A1	matn	Mam dwadzieścia pięć lat.		Men yigirma besh yoshdaman.
+pl_u1_m3	erkak	A1	matn	Mieszkam w Andiżanie.		Men Andijonda yashayman.
+pl_u1_m4	erkak	A1	matn	Pracuję w szkole.		Men maktabda ishlayman.
+pl_u1_m5	erkak	A1	matn	Kocham swoją pracę.		Ishimni yaxshi koʻraman.
+pl_u2_m1	erkak	A1	matn	Nasza rodzina jest duża.		Bizning oilamiz katta.
+pl_u2_m2	erkak	A1	matn	Tata jest lekarzem, a mama gospodynią domową.		Otam shifokor, onam uy bekasi.
+pl_u2_m3	erkak	A1	matn	Mam dwóch starszych braci i młodszą siostrę.		Mening ikkita akam va bitta singlim bor.
+pl_u2_m4	erkak	A1	matn	Wieczorem wszyscy razem pijemy herbatę.		Kechqurun hammamiz birga choy ichamiz.
+pl_u3_m1	erkak	A1	matn	To jest mała kawiarnia.		Bu kichkina qahvaxona.
+pl_u3_m2	erkak	A1	matn	Kawa jest smaczna i tania.		Qahva mazali va arzon.
+pl_u3_m3	erkak	A1	matn	Przychodzę tu codziennie.		Men har kuni bu yerga kelaman.
+pl_u3_m4	erkak	A1	matn	Czytam książkę i piję herbatę.		Kitob oʻqiyman va choy ichaman.
+pl_u4_m1	erkak	A1	matn	W poniedziałek i piątek mam lekcję języka.		Dushanba va juma kunlari til darsi bor.
+pl_u4_m2	erkak	A1	matn	Lekcja zaczyna się o czwartej.		Dars soat toʻrtda boshlanadi.
+pl_u4_m3	erkak	A1	matn	W sobotę spotykam się z przyjaciółmi.		Shanba kuni doʻstlarim bilan uchrashaman.
+pl_u4_m4	erkak	A1	matn	W niedzielę odpoczywam w domu.		Yakshanba kuni uyda dam olaman.
+pl_u5_m1	erkak	A1	matn	W tym sklepie jest dużo ubrań.		Bu doʻkonda koʻp kiyim bor.
+pl_u5_m2	erkak	A1	matn	Koszule są ładne, ale trochę drogie.		Koʻylaklar chiroyli, lekin biroz qimmat.
+pl_u5_m3	erkak	A1	matn	Dzisiaj jest zniżka.		Bugun chegirma bor.
+pl_u5_m4	erkak	A1	matn	Kupiłem dwie koszule i parę butów.		Men ikkita koʻylak va bitta poyabzal oldim.
+pl_u6_m1	erkak	A1	matn	Mój dom jest w centrum miasta.		Mening uyim shahar markazida.
+pl_u6_m2	erkak	A1	matn	Obok jest duży park.		Uyning yonida katta bogʻ bor.
+pl_u6_m3	erkak	A1	matn	Naprzeciwko parku są bank i apteka.		Bogʻning qarshisida bank va dorixona bor.
+pl_u6_m4	erkak	A1	matn	Stacja metra jest bardzo blisko.		Metro bekati juda yaqin.
+pl_u7_m1	erkak	A1	matn	Codziennie wstaję o siódmej.		Men har kuni soat yettida turaman.
+pl_u7_m2	erkak	A1	matn	Jem śniadanie i jadę do pracy.		Nonushta qilaman va ishga boraman.
+pl_u7_m3	erkak	A1	matn	O szóstej wracam do domu.		Soat oltida uyga qaytaman.
+pl_u7_m4	erkak	A1	matn	Wieczorem jem kolację z rodziną.		Kechqurun oilam bilan ovqatlanaman.
+pl_u8_m1	erkak	A1	matn	Cześć, Madina!		Madina, salom!
+pl_u8_m2	erkak	A1	matn	Dzwonił do ciebie kolega z pracy.		Sizga hamkasbingiz qoʻngʻiroq qildi.
+pl_u8_m3	erkak	A1	matn	Jutro nie ma spotkania.		Ertaga yigʻilish yoʻq.
+pl_u8_m4	erkak	A1	matn	Później zadzwoni jeszcze raz.		U keyinroq yana qoʻngʻiroq qiladi.
+pl_11_1	erkak	A2	ibora	budzić się		uygʻonmoq
+pl_11_2	erkak	A2	ibora	wstawać		turmoq
+pl_11_3	erkak	A2	ibora	ubierać się		kiyinmoq
+pl_11_4	erkak	A2	ibora	myć się		yuvinmoq
+pl_11_5	erkak	A2	ibora	pracować		ishlamoq
+pl_11_6	erkak	A2	ibora	spać		uxlamoq
+pl_11_7	erkak	A2	ibora	Wstaję o siódmej rano.		Ertalab yettida turaman.
+pl_11_8	erkak	A2	ibora	Jem śniadanie.		Nonushta qilaman.
+pl_11_9	erkak	A2	ibora	Jadę do pracy autobusem.		Ishga avtobusda boraman.
+pl_11_10	erkak	A2	ibora	Wieczorem wracam do domu.		Kechqurun uyga qaytaman.
+pl_11_11	erkak	A2	ibora	Późno chodzę spać.		Kech yotaman.
+pl_11_12	erkak	A2	ibora	Rano piję herbatę.		Ertalablari choy ichaman.
+pl_11_13	erkak	A2	ibora	zawsze		har doim
+pl_11_14	erkak	A2	ibora	zwykle		odatda
+pl_11_15	erkak	A2	ibora	czasami		baʼzan
+pl_11_16	erkak	A2	ibora	często		tez-tez
+pl_11_17	erkak	A2	ibora	nigdy		hech, umuman
+pl_11_18	erkak	A2	ibora	rzadko		kamdan-kam
+pl_11_19	erkak	A2	ibora	Nie piję kawy.		Qahva ichmayman.
+pl_11_20	erkak	A2	ibora	Nigdy się nie spóźniam.		Hech qachon kechikmayman.
+pl_11_21	erkak	A2	ibora	Czy uprawiasz sport?		Sport bilan shugʻullanasanmi?
+pl_11_22	erkak	A2	ibora	Co robisz w wolnym czasie?		Boʻsh vaqtingda nima qilasan?
+pl_11_23	erkak	A2	ibora	Czytam książki.		Kitob oʻqiyman.
+pl_11_24	erkak	A2	ibora	Słucham muzyki.		Musiqa tinglayman.
+pl_12_1	erkak	A2	ibora	Co robisz?		Nima qilyapsan?
+pl_12_2	erkak	A2	ibora	Pracuję.		Ishlayapman.
+pl_12_3	erkak	A2	ibora	Jem.		Ovqat yeyapman.
+pl_12_4	erkak	A2	ibora	Oglądam telewizję.		Televizor koʻryapman.
+pl_12_5	erkak	A2	ibora	Dzieci śpią.		Bolalar uxlayapti.
+pl_12_6	erkak	A2	ibora	Czekamy na ciebie.		Seni kutyapmiz.
+pl_12_7	erkak	A2	ibora	dzwonić		qoʻngʻiroq qilmoq
+pl_12_8	erkak	A2	ibora	rozmawiać		gaplashmoq, gapirmoq
+pl_12_9	erkak	A2	ibora	czekać		kutmoq
+pl_12_10	erkak	A2	ibora	Halo, kto mówi?		Alo, kimsiz?
+pl_12_11	erkak	A2	ibora	Czy jest pan Ali?		Ali aka oʻsha yerdami?
+pl_12_12	erkak	A2	ibora	Zadzwonię później.		Keyinroq qoʻngʻiroq qilaman.
+pl_12_13	erkak	A2	ibora	Pomyłka.		Raqam notoʻgʻri.
+pl_12_14	erkak	A2	ibora	Linia jest zajęta.		Liniya band.
+pl_12_15	erkak	A2	ibora	Chwileczkę, proszę.		Bir daqiqa, iltimos.
+pl_12_16	erkak	A2	ibora	Rozładowuje mi się telefon.		Quvvatim tugayapti.
+pl_12_17	erkak	A2	ibora	Wyślę wiadomość.		Xabar yozaman.
+pl_12_18	erkak	A2	ibora	Nie słyszę cię.		Ovozing eshitilmayapti.
+pl_12_19	erkak	A2	ibora	Szukam mojego klucza.		Kalitimni qidiryapman.
+pl_12_20	erkak	A2	ibora	Uczę się polskiego.		Polyak tilini oʻrganyapman.
+pl_12_21	erkak	A2	ibora	Jestem teraz zajęty.		Hozir bandman.
+pl_12_22	erkak	A2	ibora	Dokąd jedziesz?		Qayerga ketyapsan?
+pl_12_23	erkak	A2	ibora	Pada deszcz.		Yomgʻir yogʻyapti.
+pl_12_24	erkak	A2	ibora	Nie rozumiem cię.		Seni tushunmayapman.
+pl_13_1	erkak	A2	ibora	przyszedłem		keldim
+pl_13_2	erkak	A2	ibora	poszedłem		bordim, ketdim
+pl_13_3	erkak	A2	ibora	zobaczyłem		koʻrdim
+pl_13_4	erkak	A2	ibora	wziąłem, kupiłem		oldim
+pl_13_5	erkak	A2	ibora	zrobiłem		qildim
+pl_13_6	erkak	A2	ibora	powiedziałem		aytdim
+pl_13_7	erkak	A2	ibora	Co robiłeś wczoraj?		Kecha nima qilding?
+pl_13_8	erkak	A2	ibora	Zostałem w domu.		Uyda qoldim.
+pl_13_9	erkak	A2	ibora	Obejrzałem film.		Kino koʻrdim.
+pl_13_10	erkak	A2	ibora	Spotkałem się z przyjacielem.		Doʻstim bilan uchrashdim.
+pl_13_11	erkak	A2	ibora	Bardzo się zmęczyłem.		Juda charchadim.
+pl_13_12	erkak	A2	ibora	Wcześnie poszedłem spać.		Erta yotdim.
+pl_13_13	erkak	A2	ibora	w zeszłym tygodniu		oʻtgan hafta
+pl_13_14	erkak	A2	ibora	w zeszłym roku		oʻtgan yil
+pl_13_15	erkak	A2	ibora	dwa dni temu		ikki kun oldin
+pl_13_16	erkak	A2	ibora	W zeszłym tygodniu pojechaliśmy do Stambułu.		Oʻtgan hafta Istanbulga bordik.
+pl_13_17	erkak	A2	ibora	Podobało ci się?		Yoqdimi?
+pl_13_18	erkak	A2	ibora	Bardzo mi się podobało.		Juda yoqdi.
+pl_13_19	erkak	A2	ibora	On nie przyszedł.		Kelmadi.
+pl_13_20	erkak	A2	ibora	Nie zrozumiałem.		Tushunmadim.
+pl_13_21	erkak	A2	ibora	Zapomniałem.		Unutdim.
+pl_13_22	erkak	A2	ibora	Dlaczego nie przyszedłeś?		Nega kelmading?
+pl_13_23	erkak	A2	ibora	Byłem chory.		Kasal edim.
+pl_13_24	erkak	A2	ibora	Pogoda była ładna.		Havo yaxshi edi.
+pl_14_1	erkak	A2	ibora	pójdę		boraman (kelasida)
+pl_14_2	erkak	A2	ibora	przyjdę		kelaman (kelasida)
+pl_14_3	erkak	A2	ibora	Co będziesz robić jutro?		Ertaga nima qilasan?
+pl_14_4	erkak	A2	ibora	Jutro będę pracować.		Ertaga ishlayman.
+pl_14_5	erkak	A2	ibora	Na wakacje pojedziemy nad morze.		Taʼtilda dengizga boramiz.
+pl_14_6	erkak	A2	ibora	On nie przyjdzie.		Kelmaydi. (kelasida)
+pl_14_7	erkak	A2	ibora	w przyszłym tygodniu		kelasi hafta
+pl_14_8	erkak	A2	ibora	wkrótce		tez orada
+pl_14_9	erkak	A2	ibora	może		balki, ehtimol
+pl_14_10	erkak	A2	ibora	na pewno		albatta, aniq
+pl_14_11	erkak	A2	ibora	przygotować		tayyorlamoq
+pl_14_12	erkak	A2	ibora	zdecydować		qaror qilmoq
+pl_14_13	erkak	A2	ibora	Pójdziesz ze mną?		Men bilan borasanmi?
+pl_14_14	erkak	A2	ibora	Chodźmy!		Qani, ketdik!
+pl_14_15	erkak	A2	ibora	Spotkajmy się o szóstej.		Soat oltida uchrashaylik.
+pl_14_16	erkak	A2	ibora	Z przyjemnością.		Juda xohlayman.
+pl_14_17	erkak	A2	ibora	Niestety nie mogę przyjść.		Afsuski, bora olmayman.
+pl_14_18	erkak	A2	ibora	Innym razem.		Boshqa payt.
+pl_14_19	erkak	A2	ibora	urodziny		tugʻilgan kun
+pl_14_20	erkak	A2	ibora	ślub, wesele		toʻy
+pl_14_21	erkak	A2	ibora	gość		mehmon
+pl_14_22	erkak	A2	ibora	prezent		sovgʻa
+pl_14_23	erkak	A2	ibora	Wszystkiego najlepszego!		Tugʻilgan kuning muborak!
+pl_14_24	erkak	A2	ibora	Gratulacje!		Tabriklayman!
+pl_15_1	erkak	A2	ibora	pogoda		ob-havo
+pl_15_2	erkak	A2	ibora	gorący		issiq
+pl_15_3	erkak	A2	ibora	zimny		sovuq
+pl_15_4	erkak	A2	ibora	słońce		quyosh
+pl_15_5	erkak	A2	ibora	deszcz		yomgʻir
+pl_15_6	erkak	A2	ibora	śnieg		qor
+pl_15_7	erkak	A2	ibora	wiosna		bahor
+pl_15_8	erkak	A2	ibora	lato		yoz
+pl_15_9	erkak	A2	ibora	jesień		kuz
+pl_15_10	erkak	A2	ibora	zima		qish
+pl_15_11	erkak	A2	ibora	Jaka jest pogoda?		Havo qanday?
+pl_15_12	erkak	A2	ibora	Dzisiaj jest bardzo zimno.		Bugun havo juda sovuq.
+pl_15_13	erkak	A2	ibora	bardziej		yana, koʻproq (qiyoslashda)
+pl_15_14	erkak	A2	ibora	najbardziej		eng
+pl_15_15	erkak	A2	ibora	większy		kattaroq
+pl_15_16	erkak	A2	ibora	najładniejszy		eng chiroyli
+pl_15_17	erkak	A2	ibora	Pociąg jest szybszy niż autobus.		Poyezd avtobusdan tezroq.
+pl_15_18	erkak	A2	ibora	To jest tańsze.		Bu arzonroq.
+pl_15_19	erkak	A2	ibora	góra		togʻ
+pl_15_20	erkak	A2	ibora	morze		dengiz
+pl_15_21	erkak	A2	ibora	rzeka		daryo
+pl_15_22	erkak	A2	ibora	jezioro		koʻl
+pl_15_23	erkak	A2	ibora	Największe miasto w Turcji to Stambuł.		Turkiyaning eng katta shahri Istanbul.
+pl_15_24	erkak	A2	ibora	Który jest lepszy?		Qaysi biri yaxshiroq?
+pl_16_1	erkak	A2	ibora	głowa		bosh
+pl_16_2	erkak	A2	ibora	oko		koʻz
+pl_16_3	erkak	A2	ibora	ząb		tish
+pl_16_4	erkak	A2	ibora	brzuch		qorin
+pl_16_5	erkak	A2	ibora	ręka		qoʻl
+pl_16_6	erkak	A2	ibora	noga		oyoq
+pl_16_7	erkak	A2	ibora	chory		kasal, bemor
+pl_16_8	erkak	A2	ibora	ból		ogʻriq
+pl_16_9	erkak	A2	ibora	gorączka		isitma
+pl_16_10	erkak	A2	ibora	lekarstwo		dori
+pl_16_11	erkak	A2	ibora	grypa		gripp
+pl_16_12	erkak	A2	ibora	kaszel		yoʻtal
+pl_16_13	erkak	A2	ibora	Co panu dolega?		Nimangiz ogʻriyapti?
+pl_16_14	erkak	A2	ibora	Boli mnie głowa.		Boshim ogʻriyapti.
+pl_16_15	erkak	A2	ibora	Mam gorączkę.		Isitmam bor.
+pl_16_16	erkak	A2	ibora	Źle się czuję.		Oʻzimni yaxshi his qilmayapman.
+pl_16_17	erkak	A2	ibora	Powinien pan iść do lekarza.		Shifokorga borishing kerak.
+pl_16_18	erkak	A2	ibora	Szybkiego powrotu do zdrowia!		Tuzalib keting!
+pl_16_19	erkak	A2	ibora	Proszę brać to lekarstwo dwa razy dziennie.		Bu dorini kuniga ikki marta iching.
+pl_16_20	erkak	A2	ibora	Po posiłku.		Ovqatdan keyin.
+pl_16_21	erkak	A2	ibora	Proszę pić dużo wody.		Koʻp suv iching.
+pl_16_22	erkak	A2	ibora	Musi pan odpocząć.		Dam olishingiz kerak.
+pl_16_23	erkak	A2	ibora	zdrowy		sogʻlom
+pl_16_24	erkak	A2	ibora	Proszę wezwać karetkę!		Tez yordam chaqiring!
+pl_17_1	erkak	A2	ibora	restauracja		oshxona (ovqatlanish joyi)
+pl_17_2	erkak	A2	ibora	kelner		ofitsiant
+pl_17_3	erkak	A2	ibora	zamówienie		buyurtma
+pl_17_4	erkak	A2	ibora	szklanka		stakan
+pl_17_5	erkak	A2	ibora	talerz		likop
+pl_17_6	erkak	A2	ibora	łyżka		qoshiq
+pl_17_7	erkak	A2	ibora	Czy jest wolny stolik?		Boʻsh stol bormi?
+pl_17_8	erkak	A2	ibora	Czy mogę prosić o menu?		Menyuni olsam boʻladimi?
+pl_17_9	erkak	A2	ibora	Co pan poleca?		Nimani tavsiya qilasiz?
+pl_17_10	erkak	A2	ibora	Poproszę zupę z soczewicy.		Men yasmiq shoʻrvasi olay.
+pl_17_11	erkak	A2	ibora	Dla mnie to samo.		Menga ham xuddi shundan.
+pl_17_12	erkak	A2	ibora	Co podać do picia?		Ichimlikka nima olasiz?
+pl_17_13	erkak	A2	ibora	słodki		shirin
+pl_17_14	erkak	A2	ibora	ostry		achchiq
+pl_17_15	erkak	A2	ibora	słony		shoʻr
+pl_17_16	erkak	A2	ibora	świeży		yangi, barra
+pl_17_17	erkak	A2	ibora	Czy jest coś bez mięsa?		Goʻshtsiz biror narsa bormi?
+pl_17_18	erkak	A2	ibora	Nie na ostro, proszę.		Achchiqsiz boʻlsin, iltimos.
+pl_17_19	erkak	A2	ibora	Zupa wystygła.		Shoʻrva sovib qolibdi.
+pl_17_20	erkak	A2	ibora	Tego nie zamawiałem.		Men buni soʻramagan edim.
+pl_17_21	erkak	A2	ibora	Czy możemy prosić o rachunek?		Hisobni olsak boʻladimi?
+pl_17_22	erkak	A2	ibora	W rachunku jest błąd.		Hisobda xato bor.
+pl_17_23	erkak	A2	ibora	Reszty nie trzeba.		Qaytimi kerak emas.
+pl_17_24	erkak	A2	ibora	Wszystko było bardzo dobre.		Hammasi juda yaxshi edi.
+pl_18_1	erkak	A2	ibora	praca		ish
+pl_18_2	erkak	A2	ibora	miejsce pracy		ish joyi
+pl_18_3	erkak	A2	ibora	szef		xoʻjayin, boshliq
+pl_18_4	erkak	A2	ibora	klient		mijoz
+pl_18_5	erkak	A2	ibora	spotkanie		yigʻilish
+pl_18_6	erkak	A2	ibora	pensja		maosh
+pl_18_7	erkak	A2	ibora	Czym się pan zajmuje?		Nima ish qilasiz?
+pl_18_8	erkak	A2	ibora	Mam własny sklep.		Oʻz doʻkonim bor.
+pl_18_9	erkak	A2	ibora	Pracuję w fabryce.		Zavodda ishlayman.
+pl_18_10	erkak	A2	ibora	Naprawiam telefony.		Telefon tuzataman.
+pl_18_11	erkak	A2	ibora	Szukam pracy.		Ish qidiryapman.
+pl_18_12	erkak	A2	ibora	Mam dzisiaj wolne.		Bugun dam olish kunim.
+pl_18_13	erkak	A2	ibora	Umiem to zrobić.		qila olaman
+pl_18_14	erkak	A2	ibora	Nie umiem tego zrobić.		qila olmayman
+pl_18_15	erkak	A2	ibora	Umiem mówić po polsku.		Polyakcha gapira olaman.
+pl_18_16	erkak	A2	ibora	Czy umiesz prowadzić samochód?		Mashina hayday olasanmi?
+pl_18_17	erkak	A2	ibora	Muszę iść.		Ketishim kerak.
+pl_18_18	erkak	A2	ibora	Muszę to skończyć.		Buni tugatishim kerak.
+pl_18_19	erkak	A2	ibora	lekcja		dars
+pl_18_20	erkak	A2	ibora	egzamin		imtihon
+pl_18_21	erkak	A2	ibora	pytanie		savol
+pl_18_22	erkak	A2	ibora	odpowiedź		javob
+pl_18_23	erkak	A2	ibora	Co to znaczy?		Bu nima degani?
+pl_18_24	erkak	A2	ibora	Czy może pan powtórzyć?		Takrorlay olasizmi?
+pl_19_1	erkak	A2	ibora	paszport		pasport
+pl_19_2	erkak	A2	ibora	walizka		chamadon
+pl_19_3	erkak	A2	ibora	lot		parvoz
+pl_19_4	erkak	A2	ibora	odlot		joʻnash
+pl_19_5	erkak	A2	ibora	przylot		yetib kelish
+pl_19_6	erkak	A2	ibora	tam i z powrotem		borish-kelish
+pl_19_7	erkak	A2	ibora	O której odlatuje samolot?		Samolyot soat nechada uchadi?
+pl_19_8	erkak	A2	ibora	Mój lot jest opóźniony.		Samolyotim kechikdi.
+pl_19_9	erkak	A2	ibora	Moja walizka zaginęła.		Chamadonim yoʻqoldi.
+pl_19_10	erkak	A2	ibora	Poproszę miejsce przy oknie.		Deraza yoni boʻlsin.
+pl_19_11	erkak	A2	ibora	Jaki jest numer bramki?		Chiqish darvozasi qaysi?
+pl_19_12	erkak	A2	ibora	Szczęśliwej podróży!		Oq yoʻl!
+pl_19_13	erkak	A2	ibora	Mam rezerwację.		Menda bron bor.
+pl_19_14	erkak	A2	ibora	Poproszę pokój dwuosobowy.		Ikki kishilik xona kerak.
+pl_19_15	erkak	A2	ibora	Zostanę na trzy noce.		Uch kecha qolaman.
+pl_19_16	erkak	A2	ibora	Czy śniadanie jest wliczone?		Nonushta kiradimi?
+pl_19_17	erkak	A2	ibora	Jakie jest hasło do internetu?		Internet paroli nima?
+pl_19_18	erkak	A2	ibora	Czy mogę zobaczyć pokój?		Xonani koʻrsam boʻladimi?
+pl_19_19	erkak	A2	ibora	Czy może mi pan pomóc?		Menga yordam bera olasizmi?
+pl_19_20	erkak	A2	ibora	Zgubiłem paszport.		Pasportimni yoʻqotdim.
+pl_19_21	erkak	A2	ibora	Klimatyzacja nie działa.		Konditsioner ishlamayapti.
+pl_19_22	erkak	A2	ibora	Proszę wezwać policję!		Politsiyaga qoʻngʻiroq qiling!
+pl_19_23	erkak	A2	ibora	Słabo mówię po polsku.		Polyak tilim yaxshi emas.
+pl_19_24	erkak	A2	ibora	Czy może pan mówić wolniej?		Sekinroq gapira olasizmi?
+pl_20_1	erkak	A2	ibora	hurt		ulgurji
+pl_20_2	erkak	A2	ibora	detal		chakana
+pl_20_3	erkak	A2	ibora	towar		tovar, mol
+pl_20_4	erkak	A2	ibora	sztuka		dona
+pl_20_5	erkak	A2	ibora	przesyłka, paczka		yuk, joʻnatma
+pl_20_6	erkak	A2	ibora	jakość		sifat (tovar)
+pl_20_7	erkak	A2	ibora	Jaka jest cena hurtowa?		Ulgurji narxi qancha?
+pl_20_8	erkak	A2	ibora	Jaka jest minimalna ilość?		Eng kamida necha dona?
+pl_20_9	erkak	A2	ibora	Chcę sto sztuk.		Yuz dona kerak.
+pl_20_10	erkak	A2	ibora	Jakie są kolory?		Qaysi ranglari bor?
+pl_20_11	erkak	A2	ibora	Czy może pan wysłać próbkę?		Namuna yubora olasizmi?
+pl_20_12	erkak	A2	ibora	Jaka jest jakość?		Sifati qanday?
+pl_20_13	erkak	A2	ibora	Kiedy będzie gotowe?		Qachon tayyor boʻladi?
+pl_20_14	erkak	A2	ibora	Ile trwa dostawa?		Yetkazib berish qancha vaqt oladi?
+pl_20_15	erkak	A2	ibora	Czy wysyłacie do Uzbekistanu?		Oʻzbekistonga joʻnatasizmi?
+pl_20_16	erkak	A2	ibora	Jak mam przesłać pieniądze?		Pulni qanday yuboray?
+pl_20_17	erkak	A2	ibora	Połowa teraz, połowa później.		Yarmi hozir, yarmi keyin.
+pl_20_18	erkak	A2	ibora	Czy może pan wystawić fakturę?		Hisob-faktura yozib berasizmi?
+pl_20_19	erkak	A2	ibora	Ten towar okazał się wadliwy.		Bu tovar buzuq chiqdi.
+pl_20_20	erkak	A2	ibora	Czy możemy to wymienić?		Almashtirsak boʻladimi?
+pl_20_21	erkak	A2	ibora	Jaka jest pana najlepsza cena?		Oxirgi narxi qancha?
+pl_20_22	erkak	A2	ibora	Umowa stoi!		Kelishdik!
+pl_u9_1	ayol	A2	suhbat	Aziz, co robiłeś w weekend?		Aziz, dam olish kunlari nima qildingiz?
+pl_u9_2	erkak	A2	suhbat	Pojechałem z przyjaciółmi w góry.		Doʻstlarim bilan toqqa bordim.
+pl_u9_3	ayol	A2	suhbat	Świetnie! Jaka była pogoda?		Zoʻr! Havo qanday edi?
+pl_u9_4	erkak	A2	suhbat	Było zimno, ale słonecznie. A ty?		Sovuq, lekin quyoshli edi. Siz-chi?
+pl_u9_5	ayol	A2	suhbat	Zostałam w domu. Byłam trochę chora.		Men uyda qoldim, biroz kasal edim.
+pl_u9_6	erkak	A2	suhbat	Ojej! Już ci lepiej?		Attang! Hozir yaxshimisiz?
+pl_u9_7	ayol	A2	suhbat	Tak, dużo lepiej. Następnym razem też pojadę.		Ha, ancha yaxshiman. Keyingi safar men ham boraman.
+pl_u9_8	erkak	A2	suhbat	Oczywiście, pojedziemy razem!		Albatta, birga boramiz!
+pl_u10_1	erkak	A2	suhbat	Dzień dobry. Co pani dolega?		Xush kelibsiz. Nimangiz ogʻriyapti?
+pl_u10_2	ayol	A2	suhbat	Boli mnie gardło i mam kaszel.		Tomogʻim ogʻriyapti va yoʻtalyapman.
+pl_u10_3	erkak	A2	suhbat	Od kiedy?		Qachondan beri?
+pl_u10_4	ayol	A2	suhbat	Od trzech dni.		Uch kundan beri.
+pl_u10_5	erkak	A2	suhbat	Czy ma pani gorączkę?		Isitmangiz bormi?
+pl_u10_6	ayol	A2	suhbat	Wczoraj miałam, dzisiaj nie.		Kecha bor edi, bugun yoʻq.
+pl_u10_7	erkak	A2	suhbat	To przeziębienie. Proszę odpoczywać i pić dużo wody.		Bu shamollash. Dam oling va koʻp suv iching.
+pl_u10_8	ayol	A2	suhbat	Dziękuję, panie doktorze.		Rahmat, doktor.
+pl_u11_1	erkak	A2	suhbat	Dzień dobry. Ile osób?		Xush kelibsiz. Necha kishisiz?
+pl_u11_2	erkak	A2	suhbat	Dwie. Czy jest stolik przy oknie?		Ikki kishimiz. Deraza yonida joy bormi?
+pl_u11_3	erkak	A2	suhbat	Tak, tędy proszę. Oto menu.		Ha, marhamat. Mana menyu.
+pl_u11_4	ayol	A2	suhbat	Czy w tym daniu jest mięso?		Bu taomda goʻsht bormi?
+pl_u11_5	erkak	A2	suhbat	Nie, tylko warzywa. Jest bardzo smaczne.		Yoʻq, faqat sabzavot. Juda mazali.
+pl_u11_6	ayol	A2	suhbat	W takim razie poproszę to. Nie na ostro.		Unda men shuni olaman. Achchiq boʻlmasin.
+pl_u11_7	erkak	A2	suhbat	Dla mnie ryba i sałatka.		Menga baliq va salat bering.
+pl_u11_8	erkak	A2	suhbat	Oczywiście. Będzie gotowe za piętnaście minut.		Albatta. Oʻn besh daqiqada tayyor boʻladi.
+pl_u12_1	ayol	A2	suhbat	Paszport proszę.		Pasportingiz, iltimos.
+pl_u12_3	ayol	A2	suhbat	Ile ma pan walizek?		Nechta chamadoningiz bor?
+pl_u12_4	erkak	A2	suhbat	Jedną. Czy mogę zabrać tę torbę ze sobą?		Bitta. Bu sumkani oʻzim bilan olsam boʻladimi?
+pl_u12_5	ayol	A2	suhbat	Tak, można. Okno czy przejście?		Ha, boʻladi. Deraza yonimi yoki yoʻlak yonimi?
+pl_u12_6	erkak	A2	suhbat	Okno, proszę. Czy samolot jest o czasie?		Deraza yoni, iltimos. Samolyot vaqtida uchadimi?
+pl_u12_7	ayol	A2	suhbat	Nie, jest opóźniony o pół godziny.		Yoʻq, yarim soat kechikyapti.
+pl_u12_8	erkak	A2	suhbat	Rozumiem. Dziękuję.		Tushunarli. Rahmat.
+pl_u13_1	erkak	A2	suhbat	Witamy! Czy ma pani rezerwację?		Xush kelibsiz! Broningiz bormi?
+pl_u13_2	ayol	A2	suhbat	Tak, na nazwisko Zarina. Na dwie noce.		Ha, Zarina nomiga. Ikki kechaga.
+pl_u13_3	erkak	A2	suhbat	Oto klucz. Trzecie piętro.		Mana kalitingiz, uchinchi qavat.
+pl_u13_4	ayol	A2	suhbat	Czy jest winda? Moja walizka jest ciężka.		Lift bormi? Chamadonim ogʻir.
+pl_u13_5	erkak	A2	suhbat	Tak, po lewej. Śniadanie jest od siódmej do dziesiątej.		Ha, chap tomonda. Nonushta yettidan oʻngacha.
+pl_u13_6	ayol	A2	suhbat	Jakie jest hasło do internetu?		Internet paroli nima?
+pl_u13_7	erkak	A2	suhbat	Jest na kartce obok klucza.		Kalit yonidagi qogʻozda yozilgan.
+pl_u13_8	ayol	A2	suhbat	Dziękuję, dobranoc!		Rahmat, hayrli tun!
+pl_u14_1	erkak	A2	suhbat	Jutro są urodziny Madiny.		Ertaga Madinaning tugʻilgan kuni.
+pl_u14_2	ayol	A2	suhbat	Naprawdę? Co jej damy?		Rostdanmi? Nima sovgʻa qilamiz?
+pl_u14_3	erkak	A2	suhbat	Ona lubi książki.		U kitoblarni yaxshi koʻradi.
+pl_u14_4	ayol	A2	suhbat	Dobry pomysł. Ja upiekę ciasto.		Yaxshi fikr. Tortni men pishiraman.
+pl_u14_5	erkak	A2	suhbat	Ja kupię kwiaty i balony.		Men gul va shar olaman.
+pl_u14_6	ayol	A2	suhbat	O której się spotkamy?		Soat nechada yigʻilamiz?
+pl_u14_7	erkak	A2	suhbat	O szóstej. Nie mów jej, to niespodzianka!		Oltida. Unga aytmang, bu syurpriz!
+pl_u14_8	ayol	A2	suhbat	Dobrze, nikomu nie powiem.		Xoʻp, hech kimga aytmayman.
+pl_u15_1	ayol	A2	suhbat	Sardor, jak twoja nowa praca?		Sardor, yangi ishingiz qanday?
+pl_u15_2	erkak	A2	suhbat	Dobra, ale daleko.		Yaxshi, lekin yoʻl uzoq.
+pl_u15_3	ayol	A2	suhbat	Ile trwa droga?		Qancha vaqt ketadi?
+pl_u15_4	erkak	A2	suhbat	Godzinę autobusem. Metro jest szybsze, ale zatłoczone.		Avtobusda bir soat. Metro tezroq, lekin olomon.
+pl_u15_5	ayol	A2	suhbat	Jacy są twoi koledzy?		Hamkasblaringiz qanday?
+pl_u15_6	erkak	A2	suhbat	Bardzo mili. Dużo mi pomagają.		Juda ochiqkoʻngil. Menga koʻp yordam berishadi.
+pl_u15_7	ayol	A2	suhbat	To jest najważniejsze!		Bu eng muhimi!
+pl_u15_8	erkak	A2	suhbat	To prawda. Pracy też szybko się uczę.		Toʻgʻri. Ishni ham tez oʻrganyapman.
+pl_u16_1	ayol	A2	suhbat	Co robisz jutro, Aziz?		Ertaga nima qilasiz, Aziz?
+pl_u16_2	erkak	A2	suhbat	Chcę pograć w piłkę w parku.		Bogʻda futbol oʻynamoqchiman.
+pl_u16_3	ayol	A2	suhbat	Ale jutro będzie padać!		Ertaga yomgʻir yogʻadi-ku!
+pl_u16_4	erkak	A2	suhbat	Naprawdę? To może pójdziemy do kina?		Rostdanmi? Unda kinoga boramizmi?
+pl_u16_5	ayol	A2	suhbat	Dobrze! Na jaki film?		Boʻladi! Qaysi film?
+pl_u16_6	erkak	A2	suhbat	Jest nowa komedia. Podobno bardzo śmieszna.		Yangi komediya chiqdi. Juda kulgili, deyishyapti.
+pl_u16_7	ayol	A2	suhbat	Świetnie. O trzeciej przed kinem.		Zoʻr. Soat uchda kinoteatr oldida.
+pl_u16_8	erkak	A2	suhbat	Umowa stoi! Nie zapomnij parasola.		Kelishdik! Soyabonni unutmang.
+pl_u9_m1	erkak	A2	matn	W zeszłą sobotę pojechaliśmy w góry.		Oʻtgan shanba kuni biz toqqa bordik.
+pl_u9_m2	erkak	A2	matn	Wcześnie rano wsiedliśmy do autobusu.		Erta tongda avtobusga chiqdik.
+pl_u9_m3	erkak	A2	matn	W górach był śnieg.		Togʻda qor bor edi.
+pl_u9_m4	erkak	A2	matn	Piliśmy gorącą herbatę i zrobiliśmy dużo zdjęć.		Issiq choy ichdik va koʻp suratga tushdik.
+pl_u9_m5	erkak	A2	matn	Byliśmy bardzo zmęczeni, ale szczęśliwi.		Juda charchadik, lekin xursand edik.
+pl_u10_m1	erkak	A2	matn	Zdrowie jest bardzo ważne.		Sogʻliq juda muhim.
+pl_u10_m2	erkak	A2	matn	Codziennie trzeba spacerować co najmniej pół godziny.		Har kuni kamida yarim soat yurish kerak.
+pl_u10_m3	erkak	A2	matn	Jedz więcej owoców i warzyw.		Koʻproq meva va sabzavot yeng.
+pl_u10_m4	erkak	A2	matn	Wcześnie chodź spać i dobrze się wysypiaj.		Erta yoting va yaxshi uxlang.
+pl_u11_m1	erkak	A2	matn	Wczoraj poszliśmy do nowej restauracji.		Kecha yangi restoranga bordik.
+pl_u11_m2	erkak	A2	matn	Było dużo ludzi, więc trochę czekaliśmy.		Odam koʻp edi va biroz kutdik.
+pl_u11_m3	erkak	A2	matn	Jedzenie było smaczne, ale porcja mała.		Ovqat mazali, lekin porsiya kichkina edi.
+pl_u11_m4	erkak	A2	matn	Najlepszy był deser.		Shirinlik esa eng zoʻri edi.
+pl_u12_m1	erkak	A2	matn	W przyszłym miesiącu pojadę do Stambułu.		Kelasi oy Istanbulga boraman.
+pl_u12_m2	erkak	A2	matn	Bilet kupiłem przez internet.		Chiptani internetdan sotib oldim.
+pl_u12_m3	erkak	A2	matn	Zatrzymam się w hotelu na trzy dni.		Uch kun mehmonxonada qolaman.
+pl_u12_m4	erkak	A2	matn	Chcę zobaczyć morze i stare ulice.		Dengizni va eski koʻchalarni koʻrmoqchiman.
+pl_u13_m1	erkak	A2	matn	Hotel jest blisko morza.		Mehmonxona dengiz yaqinida joylashgan.
+pl_u13_m2	erkak	A2	matn	Pokój jest czysty i jasny.		Xona toza va yorugʻ.
+pl_u13_m3	erkak	A2	matn	Pracownicy są bardzo mili.		Xodimlar juda mehribon.
+pl_u13_m4	erkak	A2	matn	Tylko ulica w nocy jest trochę głośna.		Faqat kechasi koʻcha biroz shovqinli.
+pl_u14_m1	erkak	A2	matn	Droga Madino, wszystkiego najlepszego!		Aziz Madina, tugʻilgan kuningiz bilan!
+pl_u14_m2	erkak	A2	matn	Życzymy ci zdrowia i szczęścia.		Sizga sogʻliq va baxt tilaymiz.
+pl_u14_m3	erkak	A2	matn	Jesteś bardzo dobrą przyjaciółką.		Siz juda yaxshi doʻstsiz.
+pl_u14_m4	erkak	A2	matn	Zawsze się uśmiechaj!		Doim shunday kulib yuring!
+pl_u15_m1	erkak	A2	matn	Miesiąc temu zacząłem nową pracę.		Men bir oy oldin yangi ish boshladim.
+pl_u15_m2	erkak	A2	matn	Praca zaczyna się o dziewiątej, a kończy o szóstej.		Ish toʻqqizda boshlanadi va oltida tugaydi.
+pl_u15_m3	erkak	A2	matn	Na początku było trudno, ale teraz jest łatwiej.		Avvaliga qiyin edi, hozir osonroq.
+pl_u15_m4	erkak	A2	matn	Codziennie uczę się czegoś nowego.		Har kuni yangi narsa oʻrganaman.
+pl_u16_m1	erkak	A2	matn	W naszym mieście są cztery pory roku.		Bizning shaharda toʻrt fasl bor.
+pl_u16_m2	erkak	A2	matn	Lato jest bardzo gorące, a zima zimna.		Yoz juda issiq, qish esa sovuq.
+pl_u16_m3	erkak	A2	matn	Najbardziej lubię wiosnę.		Men eng koʻp bahorni yaxshi koʻraman.
+pl_u16_m4	erkak	A2	matn	Wiosną kwitną drzewa.		Bahorda daraxtlar gullaydi.
+pl_21_1	erkak	B1	ibora	Czy byłeś kiedyś w Polsce?		Hech Polshaga borganmisan?
+pl_21_2	erkak	B1	ibora	Byłem tam dwa razy.		Ikki marta borganman.
+pl_21_3	erkak	B1	ibora	Nigdy w życiu nie widziałem morza.		Umrimda dengiz koʻrmaganman.
+pl_21_4	erkak	B1	ibora	W dzieciństwie mieszkałem na wsi.		Bolaligimda qishloqda yashardim.
+pl_21_5	erkak	B1	ibora	Każdego lata jeździliśmy do dziadka.		Ilgari har yoz bobomnikiga borardik.
+pl_21_6	erkak	B1	ibora	Nigdy nie zapomnę tego dnia.		Oʻsha kunni hech unutmayman.
+pl_21_7	erkak	B1	ibora	najpierw		avval
+pl_21_8	erkak	B1	ibora	potem		keyin
+pl_21_9	erkak	B1	ibora	w tym momencie		oʻsha payt
+pl_21_10	erkak	B1	ibora	nagle		birdan
+pl_21_11	erkak	B1	ibora	w końcu		oxirida, nihoyat
+pl_21_12	erkak	B1	ibora	pamiętać, przypominać sobie		eslamoq
+pl_21_13	erkak	B1	ibora	Kiedy przyszedłem, oni już wyszli.		Men kelganimda ular ketib boʻlgan edi.
+pl_21_14	erkak	B1	ibora	Widziałem go, idąc drogą.		Yoʻlda ketayotib uni koʻrdim.
+pl_21_15	erkak	B1	ibora	Otworzyłem drzwi i zdziwiłem się.		Eshikni ochdim va hayron qoldim.
+pl_21_16	erkak	B1	ibora	Okazało się, że wszyscy na mnie czekali.		Aslida hammasi meni kutayotgan ekan.
+pl_21_17	erkak	B1	ibora	Dużo się śmialiśmy.		Juda kuldik.
+pl_21_18	erkak	B1	ibora	Szkoda, że cię tam nie było.		Qani edi, sen ham oʻsha yerda boʻlsang.
+pl_22_1	erkak	B1	ibora	moim zdaniem		menimcha
+pl_22_2	erkak	B1	ibora	twoim zdaniem		seningcha
+pl_22_3	erkak	B1	ibora	masz rację		haqsan
+pl_22_4	erkak	B1	ibora	zgadzam się		qoʻshilaman
+pl_22_5	erkak	B1	ibora	nie zgadzam się		qoʻshilmayman
+pl_22_6	erkak	B1	ibora	nie jestem pewien		ishonchim komil emas
+pl_22_7	erkak	B1	ibora	Myślę, że to dobry pomysł.		Menimcha, bu yaxshi fikr.
+pl_22_8	erkak	B1	ibora	Zgadzam się z tobą, ale jest jeden problem.		Senga qoʻshilaman, lekin bitta muammo bor.
+pl_22_9	erkak	B1	ibora	Dla mnie to za drogo.		Menga qolsa, juda qimmat.
+pl_22_10	erkak	B1	ibora	Co o tym myślisz?		Nima deb oʻylaysan?
+pl_22_11	erkak	B1	ibora	Możesz mieć rację.		Haq boʻlishing mumkin.
+pl_22_12	erkak	B1	ibora	Nigdy o tym nie pomyślałem.		Bu haqda umuman oʻylamagan ekanman.
+pl_22_13	erkak	B1	ibora	ponieważ		chunki
+pl_22_14	erkak	B1	ibora	dlatego		shuning uchun
+pl_22_15	erkak	B1	ibora	ale		lekin
+pl_22_16	erkak	B1	ibora	mimo to		shunga qaramay
+pl_22_17	erkak	B1	ibora	na przykład		masalan
+pl_22_18	erkak	B1	ibora	poza tym		buning ustiga
+pl_22_19	erkak	B1	ibora	Drogie, ale dobrej jakości.		Qimmat, lekin sifatli.
+pl_22_20	erkak	B1	ibora	Nie mogliśmy przyjść, bo padał deszcz.		Yomgʻir yoqqani uchun kela olmadik.
+pl_22_21	erkak	B1	ibora	Spóźniłem się, więc przepraszam.		Kechikdim, shuning uchun uzr soʻrayman.
+pl_22_22	erkak	B1	ibora	Nawet jeśli będzie trudno, nie poddam się.		Qiyin boʻlsa ham voz kechmayman.
+pl_22_23	erkak	B1	ibora	Ja widzę to inaczej.		Bu borada boshqacha fikrdaman.
+pl_22_24	erkak	B1	ibora	Nie zmieniajmy tematu.		Mavzuni oʻzgartirmaylik.
+pl_23_1	erkak	B1	ibora	jeśli		agar
+pl_23_2	erkak	B1	ibora	Jeśli będę miał czas, przyjdę.		Vaqtim boʻlsa, kelaman.
+pl_23_3	erkak	B1	ibora	Jeśli będzie padać, zostaniemy w domu.		Yomgʻir yogʻsa, uyda qolamiz.
+pl_23_4	erkak	B1	ibora	Zadzwoń do mnie, jeśli będziesz potrzebować pomocy.		Yordam kerak boʻlsa, qoʻngʻiroq qil.
+pl_23_5	erkak	B1	ibora	Gdybym miał pieniądze, kupiłbym dom.		Pulim boʻlsa, uy olardim.
+pl_23_6	erkak	B1	ibora	Na twoim miejscu zgodziłbym się.		Oʻrningda boʻlsam, rozi boʻlardim.
+pl_23_7	erkak	B1	ibora	rada		tavsiya
+pl_23_8	erkak	B1	ibora	próbować		sinab koʻrmoq
+pl_23_9	erkak	B1	ibora	uważać		eʼtibor bermoq
+pl_23_10	erkak	B1	ibora	rezygnować		voz kechmoq
+pl_23_11	erkak	B1	ibora	odnieść sukces		uddalamoq
+pl_23_12	erkak	B1	ibora	spieszyć się		shoshilmoq
+pl_23_13	erkak	B1	ibora	Lepiej zapytaj specjalistę.		Mutaxassis bilan maslahatlashsang yaxshi boʻladi.
+pl_23_14	erkak	B1	ibora	Nie spiesz się, dobrze się zastanów.		Shoshilma, yaxshilab oʻyla.
+pl_23_15	erkak	B1	ibora	Nie powinieneś tego robić.		Buni qilmasliging kerak.
+pl_23_16	erkak	B1	ibora	Nie dowiesz się, jeśli nie spróbujesz.		Sinab koʻrmasdan bila olmaysan.
+pl_23_17	erkak	B1	ibora	Dbaj o siebie.		Oʻzingni ehtiyot qil.
+pl_23_18	erkak	B1	ibora	Nie martw się, wszystko będzie dobrze.		Xavotir olma, hammasi yaxshi boʻladi.
+pl_24_1	erkak	B1	ibora	szczęśliwy		baxtli
+pl_24_2	erkak	B1	ibora	smutny		xafa
+pl_24_3	erkak	B1	ibora	zdenerwowany, zły		jahli chiqqan
+pl_24_4	erkak	B1	ibora	podekscytowany		hayajonli
+pl_24_5	erkak	B1	ibora	spięty		asabiy, tarang
+pl_24_6	erkak	B1	ibora	dumny		magʻrur, faxrlangan
+pl_24_7	erkak	B1	ibora	Dlaczego jesteś smutny?		Nega xafasan?
+pl_24_8	erkak	B1	ibora	Jesteś na mnie zły?		Mendan jahling chiqdimi?
+pl_24_9	erkak	B1	ibora	Jestem z ciebie dumny.		Sen bilan faxrlanaman.
+pl_24_10	erkak	B1	ibora	Jestem bardzo podekscytowany.		Juda hayajondaman.
+pl_24_11	erkak	B1	ibora	Tęsknię za tobą.		Seni sogʻindim.
+pl_24_12	erkak	B1	ibora	Bardzo się z tego cieszę.		Bundan juda xursand boʻldim.
+pl_24_13	erkak	B1	ibora	Przepraszam, nie wiedziałem.		Aybga buyurma, bilmagan edim.
+pl_24_14	erkak	B1	ibora	Nie chciałem cię zranić.		Seni ranjitmoqchi emas edim.
+pl_24_15	erkak	B1	ibora	Nic się nie stało.		Hechqisi yoʻq.
+pl_24_16	erkak	B1	ibora	Zawsze możesz na mnie liczyć.		Doim yoningdaman.
+pl_24_17	erkak	B1	ibora	Nie smuć się, to minie.		Xafa boʻlma, oʻtib ketadi.
+pl_24_18	erkak	B1	ibora	Moje kondolencje.		Taʼziya bildiraman.
+pl_25_1	erkak	B1	ibora	wiadomości		yangilik, xabar
+pl_25_2	erkak	B1	ibora	gazeta		gazeta
+pl_25_3	erkak	B1	ibora	źródło		manba
+pl_25_4	erkak	B1	ibora	prawda		haqiqat, haqiqiy
+pl_25_5	erkak	B1	ibora	kłamstwo		yolgʻon
+pl_25_6	erkak	B1	ibora	udostępniać, dzielić się		ulashmoq
+pl_25_7	erkak	B1	ibora	Słyszałeś tę wiadomość?		Xabarni eshitdingmi?
+pl_25_8	erkak	B1	ibora	Powiedział, że przyjdzie jutro.		Ertaga kelishini aytdi.
+pl_25_9	erkak	B1	ibora	Powiedział, żebym poczekał.		Menga kutishimni aytdi.
+pl_25_10	erkak	B1	ibora	Nie wiem, gdzie on mieszka.		Qayerda yashashini bilmayman.
+pl_25_11	erkak	B1	ibora	Mówią, że ceny wzrosną.		Narxlar oshar emish.
+pl_25_12	erkak	B1	ibora	Nie sądzę, żeby to była prawda.		Buni toʻgʻri deb oʻylamayman.
+pl_25_13	erkak	B1	ibora	audycja, program		efir, koʻrsatuv
+pl_25_14	erkak	B1	ibora	media społecznościowe		ijtimoiy tarmoq
+pl_25_15	erkak	B1	ibora	obserwować		kuzatib bormoq
+pl_25_16	erkak	B1	ibora	komentować		izoh yozmoq
+pl_25_17	erkak	B1	ibora	Nie wierz we wszystko, co czytasz w internecie.		Internetda oʻqigan hamma narsangga ishonma.
+pl_25_18	erkak	B1	ibora	Sprawdziłeś źródło?		Manbasini tekshirdingmi?
+pl_26_1	erkak	B1	ibora	życiorys		rezyume
+pl_26_2	erkak	B1	ibora	doświadczenie		tajriba
+pl_26_3	erkak	B1	ibora	ubiegać się		ariza bermoq
+pl_26_4	erkak	B1	ibora	odpowiedzialność		masʼuliyat
+pl_26_5	erkak	B1	ibora	cel		maqsad
+pl_26_6	erkak	B1	ibora	ukończyć studia		bitirmoq (oʻqishni)
+pl_26_7	erkak	B1	ibora	Czy może pan opowiedzieć o sobie?		Oʻzingiz haqingizda biroz gapirib berasizmi?
+pl_26_8	erkak	B1	ibora	Od pięciu lat zajmuję się handlem.		Besh yildan beri savdo qilaman.
+pl_26_9	erkak	B1	ibora	Wcześniej pracowałem w sklepie.		Ilgari doʻkonda ishlaganman.
+pl_26_10	erkak	B1	ibora	Dlaczego chce pan tę pracę?		Nega bu ishni xohlaysiz?
+pl_26_11	erkak	B1	ibora	Chcę uczyć się nowych rzeczy.		Yangi narsalar oʻrganmoqchiman.
+pl_26_12	erkak	B1	ibora	Kiedy może pan zacząć?		Qachon boshlay olasiz?
+pl_26_13	erkak	B1	ibora	umowa		shartnoma
+pl_26_14	erkak	B1	ibora	podpis		imzo
+pl_26_15	erkak	B1	ibora	pełny etat		toʻliq stavka
+pl_26_16	erkak	B1	ibora	godziny pracy		ish vaqti
+pl_26_17	erkak	B1	ibora	Jaka będzie pensja?		Maosh qancha boʻladi?
+pl_26_18	erkak	B1	ibora	Damy panu znać.		Sizga xabar beramiz.
+pl_27_1	erkak	B1	ibora	ekran		ekran
+pl_27_2	erkak	B1	ibora	aplikacja		ilova
+pl_27_3	erkak	B1	ibora	hasło		parol
+pl_27_4	erkak	B1	ibora	połączenie, link		ulanish, havola
+pl_27_5	erkak	B1	ibora	wgrywać, instalować		yuklamoq
+pl_27_6	erkak	B1	ibora	usuwać		oʻchirib tashlamoq
+pl_27_7	erkak	B1	ibora	Pękł mi ekran telefonu.		Telefonimning ekrani sindi.
+pl_27_8	erkak	B1	ibora	Internet jest bardzo wolny.		Internet juda sekin.
+pl_27_9	erkak	B1	ibora	Zapomniałem hasła.		Parolimni unutdim.
+pl_27_10	erkak	B1	ibora	Czy próbował pan wyłączyć i włączyć?		Oʻchirib yoqib koʻrdingizmi?
+pl_27_11	erkak	B1	ibora	Ile kosztuje naprawa?		Taʼmiri qancha turadi?
+pl_27_12	erkak	B1	ibora	Będzie gotowe do jutra.		Ertagacha tayyor boʻladi.
+pl_27_13	erkak	B1	ibora	gwarancja		kafolat
+pl_27_14	erkak	B1	ibora	bateria		batareya
+pl_27_15	erkak	B1	ibora	robić kopię zapasową		zaxira nusxa olmoq
+pl_27_16	erkak	B1	ibora	aktualizować		yangilamoq
+pl_27_17	erkak	B1	ibora	Nie chcę stracić moich zdjęć.		Suratlarim oʻchib ketmasin.
+pl_27_18	erkak	B1	ibora	Trzeba wymienić tę część.		Bu qism almashtirilishi kerak.
+pl_28_1	erkak	B1	ibora	tradycja		anʼana
+pl_28_2	erkak	B1	ibora	święto		bayram
+pl_28_3	erkak	B1	ibora	sąsiad		qoʻshni
+pl_28_4	erkak	B1	ibora	szacunek		hurmat
+pl_28_5	erkak	B1	ibora	częstować		mehmon qilmoq, tortmoq
+pl_28_6	erkak	B1	ibora	lokalny		mahalliy, oʻsha joyga xos
+pl_28_7	erkak	B1	ibora	Wesołych świąt!		Bayramingiz muborak!
+pl_28_8	erkak	B1	ibora	Gości częstuje się herbatą.		Mehmonga choy tortiladi.
+pl_28_9	erkak	B1	ibora	Wchodząc do domu, zdejmuje się buty.		Uyga kirishda oyoq kiyim yechiladi.
+pl_28_10	erkak	B1	ibora	Proszę nas jeszcze odwiedzić.		Yana kutib qolamiz.
+pl_28_11	erkak	B1	ibora	Do następnego spotkania.		Koʻrishguncha.
+pl_28_12	erkak	B1	ibora	Ziarnko do ziarnka, a zbierze się miarka.		Tomchilab koʻl boʻladi.
+pl_28_13	erkak	B1	ibora	Co masz zrobić jutro, zrób dziś.		Bugungi ishni ertaga qoldirma.
+pl_28_14	erkak	B1	ibora	Co dwie głowy, to nie jedna.		Yolgʻiz otning changi chiqmas.
+pl_28_15	erkak	B1	ibora	Prawdziwych przyjaciół poznaje się w biedzie.		Doʻst ogʻir kunda bilinadi.
+pl_28_16	erkak	B1	ibora	Zachowaj to, jeszcze się przyda.		Saqlab qoʻygan narsang bir kun kerak boʻladi.
+pl_28_17	erkak	B1	ibora	Dobre słowo otwiera każde serce.		Shirin soʻz ilonni inidan chiqaradi.
+pl_u17_1	ayol	B1	suhbat	Czy może pan krótko opowiedzieć o sobie?		Oʻzingiz haqingizda biroz gapirib bering.
+pl_u17_2	erkak	B1	suhbat	Od pięciu lat pracuję w sprzedaży.		Men besh yildan beri savdo sohasida ishlayman.
+pl_u17_3	ayol	B1	suhbat	Dlaczego chce pan zmienić pracę?		Nega ishingizni oʻzgartirmoqchisiz?
+pl_u17_4	erkak	B1	suhbat	Chcę zdobyć nowe doświadczenie i podoba mi się państwa firma.		Yangi tajriba orttirmoqchiman va kompaniyangiz menga yoqadi.
+pl_u17_5	ayol	B1	suhbat	Jakie zna pan języki?		Qaysi tillarda gaplashasiz?
+pl_u17_6	erkak	B1	suhbat	Uzbecki, rosyjski i trochę angielski.		Oʻzbekcha, ruscha va biroz inglizcha.
+pl_u17_7	ayol	B1	suhbat	Jeśli pana zatrudnimy, kiedy może pan zacząć?		Agar ishga olsak, qachon boshlay olasiz?
+pl_u17_8	erkak	B1	suhbat	Od początku przyszłego miesiąca.		Kelasi oyning boshidan.
+pl_u18_1	ayol	B1	suhbat	Mój telefon się nie włącza. Czy może pan zobaczyć?		Telefonim yonmayapti. Koʻrib bera olasizmi?
+pl_u18_2	erkak	B1	suhbat	Oczywiście. Czy wpadł do wody?		Albatta. Suvga tushmaganmi?
+pl_u18_3	ayol	B1	suhbat	Nie, ale wczoraj upadł na podłogę.		Yoʻq, lekin kecha yerga tushib ketdi.
+pl_u18_4	erkak	B1	suhbat	Ekran jest w porządku, więc to może być bateria.		Ekran sogʻlom, demak, muammo batareyada boʻlishi mumkin.
+pl_u18_5	ayol	B1	suhbat	Nie stracę zdjęć, prawda?		Suratlarim oʻchib ketmaydimi?
+pl_u18_6	erkak	B1	suhbat	Proszę się nie martwić, dane będą bezpieczne.		Xavotir olmang, maʼlumotlaringiz saqlanadi.
+pl_u18_7	ayol	B1	suhbat	Ile to będzie kosztować i kiedy będzie gotowe?		Qancha turadi va qachon tayyor boʻladi?
+pl_u18_8	erkak	B1	suhbat	Trzydzieści dolarów. Można odebrać jutro po południu.		Oʻttiz dollar. Ertaga tushdan keyin olib ketsangiz boʻladi.
+pl_u19_1	erkak	B1	suhbat	Jaka jest cena hurtowa butów dziecięcych?		Bolalar poyabzalining ulgurji narxi qancha?
+pl_u19_2	ayol	B1	suhbat	Osiem dolarów za parę, minimum pięćdziesiąt par.		Bir jufti sakkiz dollar, eng kami ellik juft.
+pl_u19_3	erkak	B1	suhbat	Jeśli weźmiemy dwieście par, da nam pani zniżkę?		Ikki yuz juft olsak, chegirma qilasizmi?
+pl_u19_4	ayol	B1	suhbat	Wtedy może być siedem dolarów za parę.		Unda yetti dollardan beramiz.
+pl_u19_5	erkak	B1	suhbat	Czy mogę dostać próbkę, żeby sprawdzić jakość?		Sifatiga ishonch hosil qilish uchun namuna olsam boʻladimi?
+pl_u19_6	ayol	B1	suhbat	Oczywiście, wyślemy jutro.		Albatta, ertaga joʻnatamiz.
+pl_u19_7	erkak	B1	suhbat	Jak płacimy?		Toʻlov qanday boʻladi?
+pl_u19_8	ayol	B1	suhbat	Połowa z góry, reszta przy dostawie.		Yarmi oldindan, qolgani yetkazib berilganda.
+pl_u20_1	ayol	B1	suhbat	Zarina, jak tak szybko nauczyłaś się języka?		Zarina, tilni qanday qilib bunchalik tez oʻrgandingiz?
+pl_u20_2	ayol	B1	suhbat	Codziennie ćwiczyłam przez dwadzieścia minut.		Har kuni yigirma daqiqa mashq qildim.
+pl_u20_3	ayol	B1	suhbat	Tylko dwadzieścia minut?		Faqat yigirma daqiqami?
+pl_u20_4	ayol	B1	suhbat	Tak, najważniejsze to nie opuszczać dni.		Ha, muhimi — uzilish qilmaslik.
+pl_u20_5	ayol	B1	suhbat	Wstydzę się robić błędy.		Men xato qilishdan uyalaman.
+pl_u20_6	ayol	B1	suhbat	Bez błędów nie można się nauczyć. Ja też robiłam ich dużo.		Xato qilmasdan oʻrganib boʻlmaydi. Men ham koʻp adashganman.
+pl_u20_7	ayol	B1	suhbat	Masz rację. Zacznę od dzisiaj!		Haqsiz. Bugundan boshlayman!
+pl_u20_8	ayol	B1	suhbat	Jeśli chcesz, możemy razem ćwiczyć mówienie.		Istasangiz, birga gaplashib mashq qilamiz.
+pl_u21_1	erkak	B1	suhbat	Jak myślisz, gdzie lepiej się mieszka: w mieście czy na wsi?		Sizningcha, qayerda yashash yaxshiroq: shahardami yoki qishloqda?
+pl_u21_2	ayol	B1	suhbat	Moim zdaniem w mieście, bo jest więcej pracy.		Menimcha, shaharda, chunki ish koʻproq.
+pl_u21_3	erkak	B1	suhbat	To prawda, ale powietrze jest brudne i jest głośno.		Toʻgʻri, lekin shaharda havo iflos va shovqin koʻp.
+pl_u21_4	ayol	B1	suhbat	Zgadzam się. Ale szpitale i szkoły są blisko.		Bunga qoʻshilaman. Ammo kasalxona va maktablar yaqin.
+pl_u21_5	erkak	B1	suhbat	Za to na wsi ludzie się znają.		Qishloqda esa odamlar bir-birini taniydi.
+pl_u21_6	ayol	B1	suhbat	Tak, to duża zaleta.		Ha, bu katta afzallik.
+pl_u21_7	erkak	B1	suhbat	Może najlepsza jest wieś blisko miasta.		Balki shahar yaqinidagi qishloq eng yaxshisidir.
+pl_u21_8	ayol	B1	suhbat	Ten pomysł mi się podoba!		Mana shu fikr menga yoqdi!
+pl_u22_1	ayol	B1	suhbat	Sardor, dlaczego jesteś taki smutny?		Sardor, nega bunchalik xafasiz?
+pl_u22_2	erkak	B1	suhbat	Wczoraj zostawiłem torbę w pociągu.		Kecha poyezdda sumkamni qoldirib ketibman.
+pl_u22_3	ayol	B1	suhbat	Ojej! Co w niej było?		Voy! Ichida nima bor edi?
+pl_u22_4	erkak	B1	suhbat	Moje dokumenty i laptop.		Hujjatlarim va noutbukim.
+pl_u22_5	ayol	B1	suhbat	Próbowałeś dzwonić na dworzec?		Vokzalga qoʻngʻiroq qilib koʻrdingizmi?
+pl_u22_6	erkak	B1	suhbat	Tak, powiedzieli, że dadzą znać, jeśli się znajdzie.		Ha, topilsa, xabar berishar ekan.
+pl_u22_7	ayol	B1	suhbat	Nie martw się. Moja torba też się kiedyś znalazła.		Xavotir olmang. Mening sumkam ham bir marta topilgan.
+pl_u22_8	erkak	B1	suhbat	O, telefon dzwoni. To dworzec!		Oʻ, telefonim jiringlayapti. Bu vokzaldan!
+pl_u23_1	erkak	B1	suhbat	Dlaczego bierzesz na bazar własną torbę?		Nega bozorga oʻz sumkangiz bilan borasiz?
+pl_u23_2	ayol	B1	suhbat	Żeby zużywać mniej plastikowych torebek.		Plastik paketni kamroq ishlatish uchun.
+pl_u23_3	erkak	B1	suhbat	Co może zmienić jeden człowiek?		Bitta odam nimani oʻzgartira oladi?
+pl_u23_4	ayol	B1	suhbat	Jeśli każdy tak powie, nic się nie zmieni.		Agar hamma shunday desa, hech narsa oʻzgarmaydi.
+pl_u23_5	erkak	B1	suhbat	Masz rację. Co jeszcze możemy zrobić?		Haqsiz. Yana nima qilish mumkin?
+pl_u23_6	ayol	B1	suhbat	Oszczędzać wodę i prąd, sadzić drzewa.		Suv va chiroqni tejash, daraxt ekish.
+pl_u23_7	erkak	B1	suhbat	Posadzimy wiosną razem drzewa w parku?		Bahorda bogʻda birga daraxt ekamizmi?
+pl_u23_8	ayol	B1	suhbat	Z przyjemnością! Zaprośmy też przyjaciół.		Jonim bilan! Doʻstlarni ham chaqiramiz.
+pl_u24_1	ayol	B1	suhbat	Proszę, proszę! Czekaliśmy na was.		Kiring, kiring! Kutib turgan edik.
+pl_u24_2	erkak	B1	suhbat	Dziękujemy za zaproszenie. To mały prezent.		Taklif uchun rahmat. Mana, sizga kichik sovgʻa.
+pl_u24_3	ayol	B1	suhbat	Nie trzeba było! Siadajcie, herbata gotowa.		Ovora boʻlibsiz! Oʻtiring, choy tayyor.
+pl_u24_4	erkak	B1	suhbat	Jaki piękny stół! Wszystko sama ugotowałaś?		Dasturxon juda chiroyli! Hammasini oʻzingiz pishirdingizmi?
+pl_u24_5	ayol	B1	suhbat	Pilaw zrobił mąż, a samsę ja.		Palovni erim pishirdi, somsani esa men.
+pl_u24_6	erkak	B1	suhbat	Bardzo smaczne! Napiszesz mi przepis?		Juda mazali! Retseptini yozib berasizmi?
+pl_u24_7	ayol	B1	suhbat	Oczywiście. Weź jeszcze, nie krępuj się.		Albatta. Yana oling, tortinmang.
+pl_u24_8	erkak	B1	suhbat	Dziękuję, najadłem się. Następnym razem przyjdźcie do nas!		Rahmat, toʻydim. Keyingi safar biznikiga keling!
+pl_u17_m1	erkak	B1	matn	Do rozmowy o pracę trzeba się dobrze przygotować.		Ish suhbatiga yaxshi tayyorlanish kerak.
+pl_u17_m2	erkak	B1	matn	Najpierw dowiedz się czegoś o firmie.		Avval kompaniya haqida maʼlumot toʻplang.
+pl_u17_m3	erkak	B1	matn	Odpowiadaj na pytania krótko i jasno.		Savollarga qisqa va aniq javob bering.
+pl_u17_m4	erkak	B1	matn	Jeśli czegoś nie wiesz, powiedz to szczerze.		Bilmasangiz, rostini ayting.
+pl_u17_m5	erkak	B1	matn	Na koniec nie zapomnij zadać pytań.		Oxirida savol berishni ham unutmang.
+pl_u18_m1	erkak	B1	matn	Chcesz, żeby twój telefon długo działał?		Telefoningiz uzoq xizmat qilishini xohlaysizmi?
+pl_u18_m2	erkak	B1	matn	Nie zostawiaj go w bardzo gorącym miejscu.		Uni juda issiq joyda qoldirmang.
+pl_u18_m3	erkak	B1	matn	Aktualizuj aplikacje na czas.		Ilovalarni vaqtida yangilab turing.
+pl_u18_m4	erkak	B1	matn	Rób kopie ważnych zdjęć.		Muhim suratlardan zaxira nusxa oling.
+pl_u18_m5	erkak	B1	matn	Nikomu nie podawaj hasła.		Parolingizni hech kimga aytmang.
+pl_u19_m1	erkak	B1	matn	Szanowny kliencie, pana zamówienie zostało przyjęte.		Hurmatli mijoz, buyurtmangiz qabul qilindi.
+pl_u19_m2	erkak	B1	matn	Towar będzie gotowy za trzy dni robocze.		Tovar uch ish kunida tayyor boʻladi.
+pl_u19_m3	erkak	B1	matn	Po wysyłce prześlemy numer przesyłki.		Joʻnatilgandan keyin sizga kuzatuv raqamini yuboramiz.
+pl_u19_m4	erkak	B1	matn	Jeśli ma pan pytania, proszę do nas napisać.		Savollaringiz boʻlsa, bizga yozing.
+pl_u20_m1	erkak	B1	matn	Nauka nowego języka jest jak otwieranie nowych drzwi.		Yangi til oʻrganish — yangi eshik ochishdir.
+pl_u20_m2	erkak	B1	matn	Najpierw naucz się najbardziej przydatnych słów.		Avval eng kerakli soʻzlarni yodlang.
+pl_u20_m3	erkak	B1	matn	Potem używaj ich w zdaniach.		Keyin ularni gaplarda ishlating.
+pl_u20_m4	erkak	B1	matn	Dużo słuchaj, bo uszy też się uczą.		Koʻp tinglang, chunki quloq ham oʻrganadi.
+pl_u20_m5	erkak	B1	matn	Najważniejsze są cierpliwość i ćwiczenie.		Eng muhimi — sabr va mashq.
+pl_u21_m1	erkak	B1	matn	Wielu ludzi przeprowadza się do miasta, żeby znaleźć pracę.		Koʻp odamlar ish topish uchun shaharga koʻchadi.
+pl_u21_m2	erkak	B1	matn	W mieście jest dużo możliwości, ale życie jest drogie.		Shaharda imkoniyat koʻp, lekin hayot qimmat.
+pl_u21_m3	erkak	B1	matn	Na wsi powietrze jest czyste, a życie spokojniejsze.		Qishloqda havo toza va hayot tinchroq.
+pl_u21_m4	erkak	B1	matn	Każde miejsce ma dobre i złe strony.		Har birining yaxshi va yomon tomoni bor.
+pl_u22_m1	erkak	B1	matn	Pewnego dnia zgubiłem portfel w autobusie.		Bir kuni men avtobusda hamyonimni yoʻqotdim.
+pl_u22_m2	erkak	B1	matn	Myślałem, że nigdy go nie znajdę.		Uni topolmayman deb oʻylagan edim.
+pl_u22_m3	erkak	B1	matn	Ale wieczorem zadzwonił do mnie nieznajomy.		Ammo kechqurun notanish odam qoʻngʻiroq qildi.
+pl_u22_m4	erkak	B1	matn	Znalazł portfel i zobaczył w nim mój numer.		U hamyonni topib, ichidan raqamimni koʻribdi.
+pl_u22_m5	erkak	B1	matn	Na świecie naprawdę jest wielu dobrych ludzi.		Dunyoda yaxshi odamlar koʻp ekan.
+pl_u23_m1	erkak	B1	matn	Ziemia jest naszym wspólnym domem.		Yer — bizning umumiy uyimiz.
+pl_u23_m2	erkak	B1	matn	Co roku tony plastiku trafiają do morza.		Har yili tonnalab plastik dengizga tushadi.
+pl_u23_m3	erkak	B1	matn	Ale nawet małe nawyki pomagają.		Lekin kichik odatlar ham foyda beradi.
+pl_u23_m4	erkak	B1	matn	Gaś światło i nie marnuj wody.		Chiroqni oʻchiring, suvni behuda oqizmang.
+pl_u23_m5	erkak	B1	matn	Drzewo posadzone dzisiaj da cień jutro.		Bugun ekilgan daraxt ertaga soya beradi.
+pl_u24_m1	erkak	B1	matn	W Uzbekistanie gości traktuje się z wielkim szacunkiem.		Oʻzbekistonda mehmon juda hurmat qilinadi.
+pl_u24_m2	erkak	B1	matn	Najpierw podaje się gościowi chleb i herbatę.		Mehmonga avval non va choy tortiladi.
+pl_u24_m3	erkak	B1	matn	Potem jest pilaw albo inne gorące danie.		Keyin palov yoki boshqa issiq taom keladi.
+pl_u24_m4	erkak	B1	matn	Gość nie przychodzi z pustymi rękami.		Mehmon quruq qoʻl bilan kelmaydi.
+pl_u24_m5	erkak	B1	matn	Rozmowa często trwa do północy.		Suhbat koʻpincha yarim tungacha davom etadi.
+pl_b2_1_l1	erkak	B2	ibora	edukacja		taʼlim
+pl_b2_1_l2	erkak	B2	ibora	zdalny		masofaviy
+pl_b2_1_l3	erkak	B2	ibora	kontakt		muloqot
+pl_b2_1_l4	erkak	B2	ibora	dyscyplina		intizom
+pl_b2_1_l5	erkak	B2	ibora	skuteczny		samarali
+pl_b2_1_l6	erkak	B2	ibora	elastyczny		moslashuvchan
+pl_b2_1_l7	erkak	B2	ibora	skupić się		diqqatni jamlash
+pl_b2_1_l8	erkak	B2	ibora	wiedza		bilim
+pl_b2_1_l9	erkak	B2	ibora	uczestniczyć		qatnashmoq
+pl_b2_1_l10	erkak	B2	ibora	wynik		natija
+pl_b2_1_l11	erkak	B2	ibora	warunek		sharoit
+pl_b2_1_l12	erkak	B2	ibora	zastąpić		almashtirmoq (oʻrnini bosmoq)
+pl_b2_2_l1	erkak	B2	ibora	młodzież		yoshlar (oʻspirin va yigit-qizlar)
+pl_b2_2_l2	erkak	B2	ibora	rodzice		ota-onalar
+pl_b2_2_l3	erkak	B2	ibora	niezależny		mustaqil
+pl_b2_2_l4	erkak	B2	ibora	presja		bosim
+pl_b2_2_l5	erkak	B2	ibora	marzenie		orzu
+pl_b2_2_l6	erkak	B2	ibora	pokolenie		avlod
+pl_b2_2_l7	erkak	B2	ibora	wspierać		qoʻllab-quvvatlamoq
+pl_b2_2_l8	erkak	B2	ibora	wybór		tanlov
+pl_b2_2_l9	erkak	B2	ibora	sukces		muvaffaqiyat
+pl_b2_2_l10	erkak	B2	ibora	porażka		muvaffaqiyatsizlik
+pl_b2_2_l11	erkak	B2	ibora	zdolność		qobiliyat
+pl_b2_2_l12	erkak	B2	ibora	ryzykować		tavakkal qilmoq (xavfga bormoq)
+pl_b2_3_l1	erkak	B2	ibora	cud		moʻjiza (ajoyib obida)
+pl_b2_3_l2	erkak	B2	ibora	starożytny		qadimiy
+pl_b2_3_l3	erkak	B2	ibora	mur, ściana		devor
+pl_b2_3_l4	erkak	B2	ibora	budowla		qurilish
+pl_b2_3_l5	erkak	B2	ibora	dziedzictwo		meros
+pl_b2_3_l6	erkak	B2	ibora	turysta		sayyoh
+pl_b2_3_l7	erkak	B2	ibora	wiek, stulecie		asr
+pl_b2_3_l8	erkak	B2	ibora	przetrwać		saqlanib qolmoq
+pl_b2_3_l9	erkak	B2	ibora	cywilizacja		sivilizatsiya
+pl_b2_3_l10	erkak	B2	ibora	inżynier		muhandis
+pl_b2_3_l11	erkak	B2	ibora	kamień		tosh
+pl_b2_3_l12	erkak	B2	ibora	wysokość		balandlik
+pl_b2_4_l1	erkak	B2	ibora	styl życia		turmush tarzi
+pl_b2_4_l2	erkak	B2	ibora	odżywianie		ovqatlanish
+pl_b2_4_l3	erkak	B2	ibora	pozbyć się nawyku		odatni tashlash
+pl_b2_4_l4	erkak	B2	ibora	równowaga		muvozanat
+pl_b2_4_l5	erkak	B2	ibora	szkodliwy		zararli
+pl_b2_4_l6	erkak	B2	ibora	korzystny		foydali
+pl_b2_4_l7	erkak	B2	ibora	bezsenność		uyqusizlik
+pl_b2_4_l8	erkak	B2	ibora	fizyczny		jismoniy
+pl_b2_4_l9	erkak	B2	ibora	psychiczny		ruhiy
+pl_b2_4_l10	erkak	B2	ibora	zapobiegać		oldini olmoq
+pl_b2_4_l11	erkak	B2	ibora	energia		kuch-quvvat
+pl_b2_4_l12	erkak	B2	ibora	stopniowo		asta-sekin
+pl_b2_5_l1	erkak	B2	ibora	klimat		iqlim
+pl_b2_5_l2	erkak	B2	ibora	temperatura		harorat
+pl_b2_5_l3	erkak	B2	ibora	susza		qurgʻoqchilik
+pl_b2_5_l4	erkak	B2	ibora	zanieczyszczenie		ifloslanish
+pl_b2_5_l5	erkak	B2	ibora	odpady		chiqindi
+pl_b2_5_l6	erkak	B2	ibora	energia słoneczna		quyosh energiyasi
+pl_b2_5_l7	erkak	B2	ibora	oszczędzać		tejamoq
+pl_b2_5_l8	erkak	B2	ibora	lodowiec		muzlik
+pl_b2_5_l9	erkak	B2	ibora	powodować		sabab boʻlmoq
+pl_b2_5_l10	erkak	B2	ibora	skutek		oqibat
+pl_b2_5_l11	erkak	B2	ibora	plony		hosil
+pl_b2_5_l12	erkak	B2	ibora	rząd		hukumat
+pl_b2_6_l1	erkak	B2	ibora	trzęsienie ziemi		zilzila
+pl_b2_6_l2	erkak	B2	ibora	powódź		suv toshqini
+pl_b2_6_l3	erkak	B2	ibora	pożar		yongʻin
+pl_b2_6_l4	erkak	B2	ibora	burza		boʻron
+pl_b2_6_l5	erkak	B2	ibora	niebezpieczeństwo		xavf
+pl_b2_6_l6	erkak	B2	ibora	ratownik		qutqaruvchi
+pl_b2_6_l7	erkak	B2	ibora	schronienie		boshpana
+pl_b2_6_l8	erkak	B2	ibora	ucierpieć		zarar koʻrmoq
+pl_b2_6_l9	erkak	B2	ibora	ostrzeżenie		ogohlantirish
+pl_b2_6_l10	erkak	B2	ibora	panika		vahima
+pl_b2_6_l11	erkak	B2	ibora	wolontariusz		koʻngilli
+pl_b2_6_l12	erkak	B2	ibora	wstrząs		yer silkinishi
+pl_b2_7_l1	erkak	B2	ibora	uzależnienie		qaramlik
+pl_b2_7_l2	erkak	B2	ibora	powiadomienie		bildirishnoma
+pl_b2_7_l3	erkak	B2	ibora	uwaga		eʼtibor
+pl_b2_7_l4	erkak	B2	ibora	wzrok		koʻrish qobiliyati
+pl_b2_7_l5	erkak	B2	ibora	ograniczać		cheklamoq
+pl_b2_7_l6	erkak	B2	ibora	na próżno		behuda
+pl_b2_7_l7	erkak	B2	ibora	twarzą w twarz		yuzma-yuz
+pl_b2_7_l8	erkak	B2	ibora	kontrolować		nazorat qilmoq
+pl_b2_7_l9	erkak	B2	ibora	udowodnić		isbotlamoq
+pl_b2_7_l10	erkak	B2	ibora	zmęczenie		charchoq
+pl_b2_7_l11	erkak	B2	ibora	odkładać		kechiktirmoq
+pl_b2_7_l12	erkak	B2	ibora	rozrywka		boʻsh vaqt mashgʻuloti
+pl_b2_8_l1	erkak	B2	ibora	obserwujący		obunachi
+pl_b2_8_l2	erkak	B2	ibora	obelga		haqorat
+pl_b2_8_l3	erkak	B2	ibora	życie prywatne		shaxsiy hayot
+pl_b2_8_l4	erkak	B2	ibora	plotka		mish-mish
+pl_b2_8_l5	erkak	B2	ibora	pozwolenie		ruxsat
+pl_b2_8_l6	erkak	B2	ibora	uprzejmy		xushmuomala
+pl_b2_8_l7	erkak	B2	ibora	niegrzeczny		qoʻpol
+pl_b2_8_l9	erkak	B2	ibora	krytyka		tanqid
+pl_b2_8_l10	erkak	B2	ibora	ignorować		eʼtibor bermaslik
+pl_b2_8_l11	erkak	B2	ibora	zablokować		bloklamoq
+pl_b2_8_l12	erkak	B2	ibora	rozpowszechniać		tarqatmoq
+pl_b2_1_s1	erkak	B2	suhbat	Co myślisz o nauce przez internet?		Masofaviy taʼlim haqida nima deb oʻylaysiz?
+pl_b2_1_s2	erkak	B2	suhbat	Uważam, że to świetna szansa dla ludzi z odległych wsi.		Menimcha, u uzoq qishloqda yashaydiganlar uchun katta imkoniyat.
+pl_b2_1_s3	erkak	B2	suhbat	To prawda, ale nic nie zastąpi rozmowy na żywo.		Bu toʻgʻri, lekin jonli muloqotning oʻrnini hech narsa bosa olmaydi.
+pl_b2_1_s4	erkak	B2	suhbat	Zgadzam się. Za to nagraną lekcję można obejrzeć jeszcze raz.		Qoʻshilaman. Shunday boʻlsa ham, yozib olingan darsni qayta koʻrish mumkin.
+pl_b2_1_s5	erkak	B2	suhbat	A mój brat nie potrafi skupić się w domu.		Mening ukam esa uyda diqqatini jamlay olmaydi.
+pl_b2_1_s6	erkak	B2	suhbat	Czyli problemem nie jest technologia, tylko dyscyplina.		Demak, muammo texnikada emas, intizomda.
+pl_b2_1_s7	erkak	B2	suhbat	Może najlepiej połączyć obie metody.		Balki eng yaxshi yoʻl ikkalasini birlashtirishdir.
+pl_b2_1_s8	erkak	B2	suhbat	Masz rację: dwa dni w tygodniu w klasie, reszta w domu.		Toʻgʻri aytasiz: haftada ikki kun sinfda, qolgani uyda.
+pl_b2_2_s1	ayol	B2	suhbat	Moja siostra chce rzucić studia i założyć własną firmę.		Singlim universitetni tashlab, oʻz ishini ochmoqchi.
+pl_b2_2_s2	ayol	B2	suhbat	Co na to wasi rodzice?		Ota-onangiz bunga nima deyishyapti?
+pl_b2_2_s3	ayol	B2	suhbat	Mama jest zdecydowanie przeciwna, a tata się zastanawia.		Onam qattiq qarshi, otam esa oʻylanib qoldi.
+pl_b2_2_s4	ayol	B2	suhbat	Każde pokolenie różni się od poprzedniego. Czy ona ma plan?		Har bir avlod oldingisiga oʻxshamaydi. Rejasi bormi?
+pl_b2_2_s5	ayol	B2	suhbat	Ma. Już sprzedaje w internecie swoje rękodzieło.		Bor. U allaqachon internetda qoʻl ishlarini sotyapti.
+pl_b2_2_s6	ayol	B2	suhbat	To nie może spróbować bez rzucania studiów?		Unda oʻqishni tashlamasdan sinab koʻrsa boʻlmaydimi?
+pl_b2_2_s7	ayol	B2	suhbat	Właśnie to zaproponowałam: przez rok robić jedno i drugie.		Men ham shuni taklif qildim: bir yil ikkalasini birga olib borsin.
+pl_b2_2_s8	ayol	B2	suhbat	Mądra rada. Najważniejsze, żeby nie czuła się sama.		Dono maslahat. Eng muhimi — u oʻzini yolgʻiz his qilmasin.
+pl_b2_3_s1	erkak	B2	suhbat	Gdzie zrobiłeś to zdjęcie? Wygląda wspaniale!		Bu suratni qayerda oldingiz? Juda ulugʻvor koʻrinadi!
+pl_b2_3_s2	erkak	B2	suhbat	Na Wielkim Murze Chińskim. Pojechaliśmy tam zeszłej jesieni.		Buyuk Xitoy devorida. Oʻtgan kuzda bordik.
+pl_b2_3_s3	erkak	B2	suhbat	Mówią, że widać go z kosmosu. Czy to prawda?		Uni kosmosdan koʻrish mumkin deyishadi, shu rostmi?
+pl_b2_3_s4	erkak	B2	suhbat	Nie, to popularny mit. Jest długi, ale bardzo wąski.		Yoʻq, bu keng tarqalgan xato fikr. U uzun, lekin juda tor.
+pl_b2_3_s5	erkak	B2	suhbat	Ile czasu trwała budowa?		Uni qancha vaqtda qurishgan?
+pl_b2_3_s6	erkak	B2	suhbat	Kilka wieków, za różnych dynastii.		Bir necha asr davomida, turli sulolalar davrida.
+pl_b2_3_s7	erkak	B2	suhbat	Trudno to sobie wyobrazić bez dzisiejszych maszyn.		Zamonaviy texnikasiz buni tasavvur qilish qiyin.
+pl_b2_3_s8	erkak	B2	suhbat	Tak. Kiedy tam stoisz, czujesz siłę ludzkiej pracy.		Ha. U yerda turib, inson mehnatining kuchini his qilasan.
+pl_b2_4_s1	ayol	B2	suhbat	Madina, promieniejesz! Jaki jest twój sekret?		Madina, yuzingizdan nur yogʻilyapti! Siringiz nima?
+pl_b2_4_s2	ayol	B2	suhbat	Nie ma sekretu. Od trzech miesięcy wcześnie chodzę spać.		Hech qanday sir yoʻq. Uch oydan beri erta yotaman.
+pl_b2_4_s3	ayol	B2	suhbat	Ja też próbowałam, ale nie potrafię odłożyć telefonu.		Men ham urinib koʻrdim, lekin telefonni qoʻydan qoʻya olmadim.
+pl_b2_4_s4	ayol	B2	suhbat	Zostaw go w innym pokoju. Mnie właśnie to pomogło.		Uni boshqa xonada qoldiring. Menga shu yordam berdi.
+pl_b2_4_s5	ayol	B2	suhbat	Czy zmieniłaś też sposób odżywiania?		Ovqatni ham oʻzgartirdingizmi?
+pl_b2_4_s6	ayol	B2	suhbat	Niczego sobie całkiem nie zabroniłam. Po prostu jem mniej słodyczy.		Hech narsani butunlay taqiqlamadim, faqat shirinlikni kamaytirdim.
+pl_b2_4_s7	ayol	B2	suhbat	A jeśli nie mam czasu na siłownię?		Sport zaliga vaqt topa olmasam-chi?
+pl_b2_4_s8	ayol	B2	suhbat	Zamiast windy wybierz schody. Wystarczy zacząć od małych rzeczy.		Lift oʻrniga zinadan chiqing. Kichik qadamdan boshlash kifoya.
+pl_b2_5_s1	erkak	B2	suhbat	Pamiętasz tegoroczne upały? Nigdy czegoś takiego nie widziałam.		Bu yozgi issiq esingizdami? Bunaqasini hech koʻrmaganman.
+pl_b2_5_s2	ayol	B2	suhbat	Tak. Plony mojego wujka spadły o połowę.		Ha. Amakimning dalasida hosil yarmiga kamaydi.
+pl_b2_5_s3	erkak	B2	suhbat	Czy to był po prostu gorący rok, czy klimat się zmienia?		Bu shunchaki issiq yil edimi yoki iqlim oʻzgaryaptimi?
+pl_b2_5_s4	ayol	B2	suhbat	Jeden rok niczego nie dowodzi, ale dziesięciolecia pokazują to wyraźnie.		Bitta yil hech narsani isbotlamaydi, lekin oʻn yilliklar buni aniq koʻrsatyapti.
+pl_b2_5_s5	erkak	B2	suhbat	To dlaczego państwa nie działają szybciej?		Unda nega davlatlar tezroq harakat qilmayapti?
+pl_b2_5_s6	ayol	B2	suhbat	Bo zmiana kosztuje, a korzyści nie widać od razu.		Chunki oʻzgarish qimmat, foydasi esa darhol koʻrinmaydi.
+pl_b2_5_s7	erkak	B2	suhbat	Mój sąsiad założył na dachu panele słoneczne. Mówi, że rachunek bardzo spadł.		Qoʻshnim tomiga quyosh paneli oʻrnatdi. Tok puli ancha kamayibdi.
+pl_b2_5_s8	ayol	B2	suhbat	No widzisz: korzyść dla portfela i dla przyrody!		Mana, foyda ham, tabiatga yordam ham!
+pl_b2_6_s1	ayol	B2	suhbat	Czułeś wczoraj w nocy wstrząsy?		Kecha tunda yer qimirlaganini sezdingizmi?
+pl_b2_6_s2	erkak	B2	suhbat	Tak, lampy się kołysały. Dzieci bardzo się przestraszyły.		Ha, chiroqlar tebranib ketdi. Bolalar juda qoʻrqdi.
+pl_b2_6_s3	ayol	B2	suhbat	Co zrobiliście?		Siz nima qildingiz?
+pl_b2_6_s4	erkak	B2	suhbat	Weszliśmy pod stół, osłoniliśmy głowy i czekaliśmy, aż przestanie.		Stol ostiga kirib, boshimizni yopdik va silkinish toʻxtashini kutdik.
+pl_b2_6_s5	ayol	B2	suhbat	Bardzo dobrze! A ja wpadłam w panikę i pobiegłam do windy.		Juda toʻgʻri! Men esa vahimaga tushib, liftga yugurdim.
+pl_b2_6_s6	erkak	B2	suhbat	Winda jest niebezpieczna: jeśli zabraknie prądu, zostaniesz w środku.		Liftga kirish xavfli: tok oʻchsa, qamalib qolasiz.
+pl_b2_6_s7	ayol	B2	suhbat	Teraz już wiem. Przygotowałam też torbę awaryjną.		Endi bilaman. Favqulodda sumka ham tayyorlab qoʻydim.
+pl_b2_6_s8	erkak	B2	suhbat	Brawo. Nie zapomnij o wodzie, dokumentach, lekach i latarce.		Barakalla. Suv, hujjat, dori va fonar esdan chiqmasin.
+pl_b2_7_s1	erkak	B2	suhbat	Aziz, nawet przy stole patrzysz w telefon.		Aziz, dasturxon atrofida ham telefonga qarab oʻtiribsiz.
+pl_b2_7_s2	erkak	B2	suhbat	Przepraszam, czekam na ważną wiadomość z pracy.		Kechirasiz, ishdan muhim xabar kutyapman.
+pl_b2_7_s3	erkak	B2	suhbat	Wczoraj też tak mówiłeś. Ile godzin dziennie go używasz?		Kecha ham shunday degandingiz. Kuniga necha soat ishlatasiz?
+pl_b2_7_s4	erkak	B2	suhbat	Zaraz sprawdzę... O, sześć godzin! Sam w to nie wierzę.		Koʻrib chiqay... Oʻ, olti soat ekan! Ishonmayman.
+pl_b2_7_s5	erkak	B2	suhbat	Większość ludzi tak ma. Mnie uratowało wyłączenie powiadomień.		Koʻpchilik shunday. Men ham bildirishnomalarni oʻchirib qutuldim.
+pl_b2_7_s6	erkak	B2	suhbat	Nie boisz się, że przegapisz coś ważnego?		Muhim narsani oʻtkazib yuborishdan qoʻrqmaysizmi?
+pl_b2_7_s7	erkak	B2	suhbat	Jeśli to naprawdę ważne, zadzwonią.		Haqiqatan muhim boʻlsa, qoʻngʻiroq qilishadi.
+pl_b2_7_s8	erkak	B2	suhbat	Logiczne. Ten wieczór spędzę bez telefonu.		Mantiqan toʻgʻri. Bugun kechqurun telefonsiz oʻtiraman.
+pl_b2_8_s1	ayol	B2	suhbat	Ktoś opublikował moje zdjęcie bez pytania.		Kimdir mening suratimni soʻramasdan joylabdi.
+pl_b2_8_s2	ayol	B2	suhbat	Naprawdę? Znasz tę osobę?		Rostdanmi? Uni taniysizmi?
+pl_b2_8_s3	ayol	B2	suhbat	Tak, to kolega z pracy. Nie miał złych zamiarów, ale mi się to nie podobało.		Ha, hamkasbim. Yomon niyati yoʻq edi, lekin menga yoqmadi.
+pl_b2_8_s4	ayol	B2	suhbat	Nie pisz w komentarzu. Wyślij prywatną wiadomość, żeby nie było mu wstyd.		Izohda yozmang, shaxsiy xabarda ayting. Shunda uyalib qolmaydi.
+pl_b2_8_s5	ayol	B2	suhbat	Racja. Nieładnie jest krytykować kogoś przy wszystkich.		Toʻgʻri. Omma oldida tanqid qilish odobdan emas.
+pl_b2_8_s6	ayol	B2	suhbat	A do mnie nieznajomy napisał obelgę.		Menga esa bir notanish odam haqorat yozdi.
+pl_b2_8_s7	ayol	B2	suhbat	Odpowiedziałaś?		Javob berdingizmi?
+pl_b2_8_s8	ayol	B2	suhbat	Nie, zablokowałam go. Czasem milczenie jest najlepszą odpowiedzią.		Yoʻq, blokladim. Baʼzan jim turish eng yaxshi javob.
+pl_b2_1_m1	erkak	B2	matn	W ostatnich latach nauka przez internet rozpowszechniła się na całym świecie.		Soʻnggi yillarda masofaviy taʼlim butun dunyoda keng tarqaldi.
+pl_b2_1_m2	erkak	B2	matn	Jej główną zaletą jest to, że można się uczyć w dowolnym miejscu i w dogodnym czasie.		Uning asosiy afzalligi shundaki, talaba istalgan joyda va qulay vaqtda oʻqiy oladi.
+pl_b2_1_m3	erkak	B2	matn	Jednocześnie ta metoda wymaga silnej dyscypliny.		Shu bilan birga, bu usul kuchli intizom talab qiladi.
+pl_b2_1_m4	erkak	B2	matn	Ponieważ obok nie ma nauczyciela, niektórzy uczniowie nie kończą kursu.		Oʻqituvchi yonida boʻlmagani uchun baʼzi talabalar darsni oxirigacha yetkazmaydi.
+pl_b2_1_m5	erkak	B2	matn	Dlatego wiele szkół łączy obie metody.		Shuning uchun koʻp maktablar ikki usulni birga qoʻllamoqda.
+pl_b2_2_m1	erkak	B2	matn	Młodość to czas najważniejszych decyzji w życiu człowieka.		Yoshlik — inson hayotidagi eng muhim qarorlar davri.
+pl_b2_2_m2	erkak	B2	matn	Pytania o zawód, mieszkanie i rodzinę pojawiają się prawie jednocześnie.		Kasb, turar joy va oila haqidagi savollar deyarli bir vaqtda paydo boʻladi.
+pl_b2_2_m3	erkak	B2	matn	Niektórzy młodzi ludzie źle znoszą tę presję i porównują się z innymi.		Baʼzi yoshlar bu bosimdan qiynaladi va oʻzini boshqalar bilan qiyoslaydi.
+pl_b2_2_m4	erkak	B2	matn	A przecież każdy ma własną drogę i własne tempo.		Holbuki, har kimning yoʻli va tezligi boshqacha.
+pl_b2_2_m5	erkak	B2	matn	Społeczeństwo powinno dać im szansę, by popełniali błędy i zaczynali od nowa.		Jamiyat ularga xato qilish va qayta boshlash imkonini berishi kerak.
+pl_b2_3_m1	erkak	B2	matn	Starożytni greccy podróżnicy ułożyli listę siedmiu budowli wartych zobaczenia.		Qadimgi yunon sayyohlari koʻrishga arziydigan yetti inshoot roʻyxatini tuzganlar.
+pl_b2_3_m2	erkak	B2	matn	Z nich do dziś przetrwała tylko Wielka Piramida w Gizie.		Ulardan bugungacha faqat Gizadagi katta ehrom saqlanib qolgan.
+pl_b2_3_m3	erkak	B2	matn	Pozostałe zniknęły z powodu trzęsień ziemi, pożarów lub wojen.		Qolganlari zilzila, yongʻin yoki urush tufayli yoʻq boʻlgan.
+pl_b2_3_m4	erkak	B2	matn	W dwa tysiące siódmym roku w głosowaniu wybrano siedem nowych cudów.		2007-yilda oʻtkazilgan ovoz berishda yangi yetti moʻjiza tanlandi.
+pl_b2_3_m5	erkak	B2	matn	Takie zabytki należą nie do jednego narodu, lecz do całej ludzkości.		Bunday yodgorliklar bir xalqniki emas, butun insoniyatniki hisoblanadi.
+pl_b2_4_m1	erkak	B2	matn	Zdrowie to nie tylko brak choroby.		Sogʻliq deganda faqat kasal boʻlmaslik tushunilmaydi.
+pl_b2_4_m2	erkak	B2	matn	To równowaga między ciałem, umysłem i relacjami z ludźmi.		U tana, ruh va insoniy munosabatlar oʻrtasidagi muvozanatdir.
+pl_b2_4_m3	erkak	B2	matn	Eksperci za najważniejszą podstawę uważają wystarczający sen i codzienny ruch.		Mutaxassislar yetarli uyqu va kundalik harakatni eng muhim asos deb biladi.
+pl_b2_4_m4	erkak	B2	matn	Gwałtowne zmiany nie trwają długo, a małe nawyki zostają.		Keskin oʻzgarishlar uzoq davom etmaydi, kichik odatlar esa qoladi.
+pl_b2_4_m5	erkak	B2	matn	Dlatego lepiej zmieniać tylko jeden nawyk naraz.		Shu sababli bir vaqtda faqat bitta odatni oʻzgartirgan maʼqul.
+pl_b2_5_m1	erkak	B2	matn	Według naukowców średnia temperatura na Ziemi stopniowo rośnie.		Olimlarning aytishicha, Yer yuzidagi oʻrtacha harorat asta-sekin koʻtarilmoqda.
+pl_b2_5_m2	erkak	B2	matn	Główną przyczyną są gazy, które powstają przy spalaniu ropy, gazu i węgla.		Buning asosiy sababi — neft, gaz va koʻmir yoqilganda chiqadigan gazlar.
+pl_b2_5_m3	erkak	B2	matn	W rezultacie topnieją lodowce, a susze i powodzie zdarzają się częściej.		Natijada muzliklar erimoqda, qurgʻoqchilik va suv toshqinlari koʻpaymoqda.
+pl_b2_5_m4	erkak	B2	matn	Trudno całkowicie zatrzymać te zmiany, ale można je spowolnić.		Oʻzgarishni butunlay toʻxtatish qiyin, lekin uni sekinlashtirish mumkin.
+pl_b2_5_m5	erkak	B2	matn	Dlatego odpowiedzialność muszą wziąć na siebie zarówno rządy, jak i zwykli ludzie.		Buning uchun hukumatlar ham, oddiy odamlar ham masʼuliyatni boʻlishishi kerak.
+pl_b2_6_m1	erkak	B2	matn	Nie możemy zatrzymać klęsk żywiołowych, ale możemy się do nich przygotować.		Tabiiy ofatlarni toʻxtata olmaymiz, ammo ularga tayyorlana olamiz.
+pl_b2_6_m2	erkak	B2	matn	Mocne budynki i wczesne ostrzeganie ratują życie tysiącom ludzi.		Mustahkam bino va erta ogohlantirish minglab odamning hayotini saqlaydi.
+pl_b2_6_m3	erkak	B2	matn	Każda rodzina powinna wcześniej ustalić miejsce spotkania i ważne numery.		Har bir oila uchrashish joyini va muhim raqamlarni oldindan kelishib olishi lozim.
+pl_b2_6_m4	erkak	B2	matn	Po katastrofie najwięcej pomagają często sąsiedzi.		Ofatdan keyin eng koʻp yordamni koʻpincha qoʻshnilar beradi.
+pl_b2_6_m5	erkak	B2	matn	Dlatego zżyta społeczność jest najlepszą ochroną.		Shuning uchun ahil mahalla — eng yaxshi himoya.
+pl_b2_7_m1	erkak	B2	matn	Telefony ułatwiły nam życie, temu nie można zaprzeczyć.		Telefon hayotimizni yengillashtirdi, buni inkor etib boʻlmaydi.
+pl_b2_7_m2	erkak	B2	matn	Jednak używane zbyt często szkodzą snu, oczom i uwadze.		Biroq meʼyoridan ortiq ishlatilsa, u uyqu, koʻz va diqqatga zarar yetkazadi.
+pl_b2_7_m3	erkak	B2	matn	Dla dzieci zagrożenie jest jeszcze większe, bo ich nawyki dopiero się kształtują.		Bolalar uchun xavf yanada katta, chunki ularda odatlar endi shakllanmoqda.
+pl_b2_7_m4	erkak	B2	matn	Wspólna zasada w rodzinie działa lepiej niż zakaz.		Taqiqlashdan koʻra, oila uchun umumiy qoida kiritish foydaliroq.
+pl_b2_7_m5	erkak	B2	matn	Zasady, której nie przestrzegają dorośli, nie będą przestrzegać też dzieci.		Kattalar oʻzi amal qilmagan qoidaga bolalar ham amal qilmaydi.
+pl_b2_8_m1	erkak	B2	matn	Za każdym ekranem, do którego piszemy, jest prawdziwy człowiek.		Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.
+pl_b2_8_m2	erkak	B2	matn	Jeśli czegoś nie powiedziałbyś komuś w twarz, lepiej tego nie pisz.		Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.
+pl_b2_8_m3	erkak	B2	matn	Zanim udostępnisz wiadomość, trzeba sprawdzić jej źródło.		Xabarni ulashishdan oldin uning manbasini tekshirish lozim.
+pl_b2_8_m4	erkak	B2	matn	Nawet usunięty wpis może zostać w czyimś telefonie.		Oʻchirilgan yozuv ham kimningdir telefonida saqlanib qolishi mumkin.
+pl_b2_8_m5	erkak	B2	matn	Kultura osobista pozostaje kulturą także za ekranem.		Odob — ekran ortida ham odob.
+pl_b2_1_t1	erkak	B2	mashq	W nauce przez internet łatwiej wybrać czas.		Masofaviy taʼlimda vaqtni tanlash osonroq.
+pl_b2_1_t2	erkak	B2	mashq	Wszyscy uczniowie kończą kurs.		Barcha talabalar kursni oxirigacha tugatadi.
+pl_b2_1_t3	erkak	B2	mashq	Wiele szkół stosuje obie metody.		Koʻp maktablar ikkala usuldan foydalanadi.
+pl_b2_1_d1	erkak	B2	mashq	Która metoda bardziej ci odpowiada i dlaczego?		Siz uchun qaysi usul qulayroq va nega?
+pl_b2_2_t1	erkak	B2	mashq	W młodości jest mało ważnych decyzji.		Yoshlikda muhim qarorlar kam boʻladi.
+pl_b2_2_t2	erkak	B2	mashq	Niektórzy młodzi ludzie porównują się z innymi.		Baʼzi yoshlar oʻzini boshqalar bilan qiyoslaydi.
+pl_b2_2_t3	erkak	B2	mashq	Każdy ma inne tempo.		Har kimning tezligi har xil.
+pl_b2_2_d1	erkak	B2	mashq	Gdybyś znowu miał dwadzieścia lat, co zrobiłbyś inaczej?		Yigirma yoshingizga qaytsangiz, nimani boshqacha qilardingiz?
+pl_b2_3_t1	erkak	B2	mashq	Wielka Piramida w Gizie stoi do dziś.		Gizadagi katta ehrom hozir ham turibdi.
+pl_b2_3_t2	erkak	B2	mashq	Na pierwszej liście było dziesięć budowli.		Birinchi roʻyxatda oʻnta inshoot bor edi.
+pl_b2_3_t3	erkak	B2	mashq	Nowe cuda wybrano w głosowaniu.		Yangi moʻjizalar ovoz berish yoʻli bilan tanlangan.
+pl_b2_3_d1	erkak	B2	mashq	Jaki zabytek ze swojego kraju dodałbyś do tej listy?		Yurtingizdagi qaysi yodgorlikni bu roʻyxatga qoʻshardingiz?
+pl_b2_4_t1	erkak	B2	mashq	Zdrowie zależy tylko od ciała.		Sogʻliq faqat tanaga bogʻliq.
+pl_b2_4_t2	erkak	B2	mashq	Ważne jest, żeby spać wystarczająco długo.		Yetarli uxlash muhim.
+pl_b2_4_t3	erkak	B2	mashq	Trzeba zmienić wszystkie nawyki naraz.		Hamma odatni birdaniga oʻzgartirish kerak.
+pl_b2_4_d1	erkak	B2	mashq	Który swój nawyk chciałbyś zmienić?		Qaysi odatingizni oʻzgartirmoqchisiz?
+pl_b2_5_t1	erkak	B2	mashq	Lodowce topnieją.		Muzliklar erimoqda.
+pl_b2_5_t2	erkak	B2	mashq	Zmiany klimatu nie można spowolnić.		Iqlim oʻzgarishini sekinlashtirib boʻlmaydi.
+pl_b2_5_t3	erkak	B2	mashq	Odpowiedzialne są tylko rządy.		Faqat hukumatlar masʼul.
+pl_b2_5_d1	erkak	B2	mashq	Jak zmieniła się pogoda w twoim mieście?		Shahringizda ob-havo qanday oʻzgardi?
+pl_b2_6_t1	erkak	B2	mashq	Podczas trzęsienia ziemi trzeba wsiąść do windy.		Zilzila paytida liftga kirish kerak.
+pl_b2_6_t2	erkak	B2	mashq	Rodzina powinna wcześniej znać miejsce spotkania.		Oila uchrashish joyini oldindan bilishi kerak.
+pl_b2_6_t3	erkak	B2	mashq	Sąsiedzi często bardzo pomagają.		Qoʻshnilar koʻpincha katta yordam beradi.
+pl_b2_6_d1	erkak	B2	mashq	Czy twoja rodzina jest gotowa na sytuację awaryjną?		Oilangiz favqulodda holatga tayyormi?
+pl_b2_7_t1	erkak	B2	mashq	Według tekstu telefon nie przynosi żadnych korzyści.		Matnga koʻra, telefonning hech foydasi yoʻq.
+pl_b2_7_t2	erkak	B2	mashq	Wspólna zasada jest lepsza niż zakaz.		Umumiy qoida taqiqdan foydaliroq.
+pl_b2_7_t3	erkak	B2	mashq	Dzieci biorą przykład z dorosłych.		Bolalar kattalardan namuna oladi.
+pl_b2_7_d1	erkak	B2	mashq	Czy potrafiłbyś przeżyć jeden dzień bez telefonu?		Telefonsiz bir kun yashay olasizmi?
+pl_b2_8_t1	erkak	B2	mashq	Trzeba sprawdzać źródło wiadomości.		Xabar manbasini tekshirish kerak.
+pl_b2_8_t2	erkak	B2	mashq	Usunięty wpis znika całkowicie.		Oʻchirilgan yozuv butunlay yoʻqoladi.
+pl_b2_8_t3	erkak	B2	mashq	W internecie można być niegrzecznym.		Internetda qoʻpollik qilish mumkin.
+pl_b2_8_d1	erkak	B2	mashq	Jak odpowiedziałbyś na obraźliwy komentarz?		Haqoratli izohga qanday javob berardingiz?
+pl_b2_9_l1	erkak	B2+	ibora	sztuczna inteligencja		sunʼiy intellekt (SI)
+pl_b2_9_l2	erkak	B2+	ibora	zadanie		vazifa (bajariladigan)
+pl_b2_9_l3	erkak	B2+	ibora	stanowisko pracy		ish oʻrni
+pl_b2_9_l4	erkak	B2+	ibora	zastąpienie		almashinuv (almashtirish jarayoni)
+pl_b2_9_l5	erkak	B2+	ibora	kreatywność		ijodkorlik
+pl_b2_9_l6	erkak	B2+	ibora	dane		maʼlumotlar
+pl_b2_9_l7	erkak	B2+	ibora	wiarygodny		ishonchli
+pl_b2_9_l8	erkak	B2+	ibora	analiza		tahlil
+pl_b2_9_l9	erkak	B2+	ibora	przewidywać		oldindan aytmoq
+pl_b2_9_l10	erkak	B2+	ibora	prywatność		maxfiylik
+pl_b2_9_l11	erkak	B2+	ibora	wpływać na decyzję		qarorga taʼsir qilmoq
+pl_b2_9_l12	erkak	B2+	ibora	rozwój		rivojlanish
+pl_b2_10_l1	erkak	B2+	ibora	czytelnictwo		mutolaa
+pl_b2_10_l2	erkak	B2+	ibora	pisarz		yozuvchi
+pl_b2_10_l3	erkak	B2+	ibora	bohater		qahramon (asardagi)
+pl_b2_10_l4	erkak	B2+	ibora	wyobraźnia		tasavvur
+pl_b2_10_l5	erkak	B2+	ibora	dzieło		asar
+pl_b2_10_l6	erkak	B2+	ibora	robiący wrażenie		taʼsirli
+pl_b2_10_l7	erkak	B2+	ibora	treść		mazmun
+pl_b2_10_l8	erkak	B2+	ibora	rozdział		bob
+pl_b2_10_l9	erkak	B2+	ibora	biblioteka		kutubxona
+pl_b2_10_l10	erkak	B2+	ibora	światopogląd		dunyoqarash
+pl_b2_10_l11	erkak	B2+	ibora	być cierpliwym		sabr qilmoq
+pl_b2_10_l12	erkak	B2+	ibora	polecać		tavsiya etmoq
+pl_b2_11_l1	erkak	B2+	ibora	prace domowe		uy yumushlari
+pl_b2_11_l2	erkak	B2+	ibora	trud, praca		mehnat
+pl_b2_11_l3	erkak	B2+	ibora	dzielić się		taqsimlamoq
+pl_b2_11_l4	erkak	B2+	ibora	sprawiedliwy		adolatli
+pl_b2_11_l5	erkak	B2+	ibora	poświęcać		qurbon qilmoq (voz kechmoq)
+pl_b2_11_l6	erkak	B2+	ibora	priorytet		ustuvor vazifa
+pl_b2_11_l7	erkak	B2+	ibora	urlop		taʼtil (mehnat taʼtili)
+pl_b2_11_l8	erkak	B2+	ibora	nadgodziny		qoʻshimcha ish vaqti
+pl_b2_11_l9	erkak	B2+	ibora	relacja		munosabat
+pl_b2_11_l10	erkak	B2+	ibora	wychowanie		tarbiya
+pl_b2_11_l11	erkak	B2+	ibora	kompromis		kelishuv
+pl_b2_11_l12	erkak	B2+	ibora	żałować		pushaymon boʻlmoq
+pl_b2_12_l1	erkak	B2+	ibora	branża turystyczna		sayyohlik
+pl_b2_12_l2	erkak	B2+	ibora	dochód		daromad
+pl_b2_12_l3	erkak	B2+	ibora	miejscowa ludność		mahalliy aholi
+pl_b2_12_l4	erkak	B2+	ibora	wartość		qadriyat
+pl_b2_12_l5	erkak	B2+	ibora	rzemiosło		hunarmandchilik
+pl_b2_12_l6	erkak	B2+	ibora	zatłoczony		gavjum
+pl_b2_12_l7	erkak	B2+	ibora	autentyczny		asl
+pl_b2_12_l8	erkak	B2+	ibora	pamiątka		esdalik
+pl_b2_12_l9	erkak	B2+	ibora	krajobraz		manzara
+pl_b2_12_l10	erkak	B2+	ibora	przewodnik		yoʻriqnoma
+pl_b2_12_l11	erkak	B2+	ibora	przyciągać		jalb qilmoq
+pl_b2_12_l12	erkak	B2+	ibora	zdobywać doświadczenie		tajriba orttirmoq
+pl_b2_13_l1	erkak	B2+	ibora	kapitał		sarmoya
+pl_b2_13_l2	erkak	B2+	ibora	zysk		foyda (daromaddan qolgan)
+pl_b2_13_l3	erkak	B2+	ibora	strata		zarar (savdoda)
+pl_b2_13_l4	erkak	B2+	ibora	konkurencja		raqobat
+pl_b2_13_l5	erkak	B2+	ibora	wydatek		xarajat
+pl_b2_13_l6	erkak	B2+	ibora	popyt		talab
+pl_b2_13_l7	erkak	B2+	ibora	podaż		taklif (bozorda)
+pl_b2_13_l8	erkak	B2+	ibora	dług		qarz
+pl_b2_13_l9	erkak	B2+	ibora	podatek		soliq
+pl_b2_13_l10	erkak	B2+	ibora	zaufanie		ishonch
+pl_b2_13_l11	erkak	B2+	ibora	rozszerzać		kengaytirmoq
+pl_b2_13_l12	erkak	B2+	ibora	podnosić jakość		sifatni oshirmoq
+pl_b2_14_l1	erkak	B2+	ibora	cenić		qadrlamoq
+pl_b2_14_l2	erkak	B2+	ibora	pośpiech		shoshqaloqlik
+pl_b2_14_l3	erkak	B2+	ibora	chwila obecna		bugungi kun, hozir
+pl_b2_14_l4	erkak	B2+	ibora	przeszłość		oʻtmish
+pl_b2_14_l5	erkak	B2+	ibora	przyszłość		kelajak
+pl_b2_14_l6	erkak	B2+	ibora	szczęście		baxt
+pl_b2_14_l7	erkak	B2+	ibora	spokój ducha		xotirjamlik
+pl_b2_14_l8	erkak	B2+	ibora	osiągać		erishmoq
+pl_b2_14_l9	erkak	B2+	ibora	zadowolenie		qanoat
+pl_b2_14_l10	erkak	B2+	ibora	wdzięczność		minnatdorlik
+pl_b2_14_l11	erkak	B2+	ibora	sens		maʼno
+pl_b2_14_l12	erkak	B2+	ibora	przegapić okazję		imkonni boy bermoq
+pl_b2_9_s1	erkak	B2+	suhbat	Czy raport napisała ci sztuczna inteligencja? Bardzo gładko się czyta.		Hisobotingizni sunʼiy intellekt yozdimi? Juda silliq chiqibdi.
+pl_b2_9_s2	ayol	B2+	suhbat	Plan zrobiłam sama. Ona tylko poprawiła styl.		Rejasini oʻzim tuzdim, u faqat uslubini tuzatdi.
+pl_b2_9_s3	erkak	B2+	suhbat	Sprawdziłaś liczby? Czasem myli się z wielką pewnością siebie.		Undagi raqamlarni tekshirdingizmi? U baʼzan ishonch bilan yanglishadi.
+pl_b2_9_s4	ayol	B2+	suhbat	Oczywiście. Znalazłam trzy błędy.		Albatta. Uchta xatosini topdim.
+pl_b2_9_s5	erkak	B2+	suhbat	Mimo to mam pytanie: czy nie odbierze nam pracy?		Baribir, menda bitta savol bor: u bizning ishimizni olib qoʻymaydimi?
+pl_b2_9_s6	ayol	B2+	suhbat	Przejmie część zadań, ale pojawią się też nowe zawody.		Baʼzi vazifalarni oladi, lekin yangi kasblar ham paydo boʻladi.
+pl_b2_9_s7	erkak	B2+	suhbat	Czyli wygra ten, kto umie z niej korzystać.		Demak, undan foydalanishni bilgan odam yutadi.
+pl_b2_9_s8	ayol	B2+	suhbat	Tak, pod warunkiem że ostateczna decyzja należy do człowieka.		Ha, sharti shuki, oxirgi qaror insonda qolsin.
+pl_b2_10_s1	ayol	B2+	suhbat	Kiedy ostatnio czytałeś papierową książkę?		Oxirgi marta qachon qogʻoz kitob oʻqigansiz?
+pl_b2_10_s2	erkak	B2+	suhbat	Prawdę mówiąc, nie pamiętam. Łatwiej mi oglądać filmy.		Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.
+pl_b2_10_s3	ayol	B2+	suhbat	Film daje gotowy obraz. W książce tworzysz go sam.		Video tayyor tasvirni beradi, kitobda esa uni oʻzingiz yaratasiz.
+pl_b2_10_s4	erkak	B2+	suhbat	Ładnie powiedziane, ale ja zasypiam na trzeciej stronie.		Chiroyli gap, lekin men uchinchi sahifada uxlab qolaman.
+pl_b2_10_s5	ayol	B2+	suhbat	Może wybierasz nieodpowiednie książki. Czym się interesujesz?		Balki kitobni notoʻgʻri tanlayotgandirsiz. Nimalar qiziqtiradi?
+pl_b2_10_s6	erkak	B2+	suhbat	Podróżami i historią.		Sayohat va tarix.
+pl_b2_10_s7	ayol	B2+	suhbat	To zacznij od dziennika podróżnika. Rozdziały są krótkie i ciekawe.		Unda sayyohning kundaligidan boshlang. Boblari qisqa, oʻzi hayajonli.
+pl_b2_10_s8	erkak	B2+	suhbat	Dobrze, obiecuję dziesięć stron dziennie.		Mayli, kuniga oʻn sahifaga vaʼda beraman.
+pl_b2_11_s1	erkak	B2+	suhbat	Zaproponowano mi wyższe stanowisko.		Menga yuqori lavozim taklif qilishdi.
+pl_b2_11_s2	ayol	B2+	suhbat	Gratulacje! Dlaczego się nie cieszysz?		Tabriklayman! Nega xursand emassiz?
+pl_b2_11_s3	erkak	B2+	suhbat	Bo trzy dni w tygodniu musiałbym być w innym mieście.		Chunki haftada uch kun boshqa shaharda boʻlishim kerak.
+pl_b2_11_s4	ayol	B2+	suhbat	Twoje dzieci są jeszcze małe, prawda?		Farzandlaringiz hali kichkina, shundaymi?
+pl_b2_11_s5	erkak	B2+	suhbat	Tak. Pensja jest dwa razy większa, ale ich dzieciństwo nie wróci.		Ha. Maosh ikki baravar koʻp, lekin ularning bolaligi qaytmaydi.
+pl_b2_11_s6	ayol	B2+	suhbat	Rozmawiałeś z żoną?		Xotiningiz bilan maslahatlashdingizmi?
+pl_b2_11_s7	erkak	B2+	suhbat	Zostawiła decyzję mnie, ale w jej oczach widziałem niepokój.		U qarorni oʻzimga qoldirdi, ammo koʻzlarida xavotirni koʻrdim.
+pl_b2_11_s8	ayol	B2+	suhbat	Zapytaj szefa, czy możesz częściowo pracować z domu.		Rahbaringizdan qisman masofadan ishlashni soʻrab koʻring.
+pl_b2_12_s1	ayol	B2+	suhbat	Moja przyjaciółka z zagranicy przyjeżdża do Samarkandy. Co jej pokazać?		Xorijlik doʻstim Samarqandga kelyapti. Nimalarni koʻrsatay?
+pl_b2_12_s2	erkak	B2+	suhbat	Registan pokazują wszyscy. Zabierz ją do warsztatu papieru.		Registonni hamma koʻrsatadi. Siz uni qogʻoz ustaxonasiga olib boring.
+pl_b2_12_s3	ayol	B2+	suhbat	Do warsztatu papieru? Co tam jest ciekawego?		Qogʻoz ustaxonasi? U yerda nima qiziq?
+pl_b2_12_s4	erkak	B2+	suhbat	Robią tam papier z drzewa morwowego dawnym sposobem i ona sama może spróbować.		Tut daraxtidan qadimiy usulda qogʻoz tayyorlashadi, oʻzi ham qilib koʻradi.
+pl_b2_12_s5	ayol	B2+	suhbat	Wspaniale! A na obiad?		Ajoyib! Tushlik uchun-chi?
+pl_b2_12_s6	erkak	B2+	suhbat	Zaproś ją do domu, nie do restauracji. Tego nigdy nie zapomni.		Restoranga emas, uyingizga taklif qiling. Bu unutilmas boʻladi.
+pl_b2_12_s7	ayol	B2+	suhbat	To prawda. Człowiek pamięta nie miejsce, ale serdeczność, którą tam spotkał.		Toʻgʻri, odamlar joyni emas, u yerdagi mehrni eslab qoladi.
+pl_b2_12_s8	erkak	B2+	suhbat	Właśnie. A papier, który zrobiła, zabierze na pamiątkę!		Aynan shunday. Esdalikka esa oʻzi yasagan qogʻozni olib ketadi!
+pl_b2_13_s1	erkak	B2+	suhbat	Chcę otworzyć sklep z butami dziecięcymi. Co o tym myślisz?		Bolalar poyabzali doʻkonini ochmoqchiman. Fikringiz qanday?
+pl_b2_13_s2	erkak	B2+	suhbat	Dobry pomysł. Zbadałeś rynek?		Gʻoya yaxshi. Bozorni oʻrgandingizmi?
+pl_b2_13_s3	erkak	B2+	suhbat	W okolicy są dwa takie sklepy, ale jakość jest słaba.		Mahallamizda ikkita shunday doʻkon bor, lekin sifati past.
+pl_b2_13_s4	erkak	B2+	suhbat	Możesz więc wyróżnić się jakością. A kapitał?		Demak, sifat bilan ajralib turishingiz mumkin. Sarmoya-chi?
+pl_b2_13_s5	erkak	B2+	suhbat	Połowę mam. Resztę myślę pożyczyć.		Yarmi bor, qolganini qarzga olsammi deyapman.
+pl_b2_13_s6	erkak	B2+	suhbat	Najpierw zacznij od małego. Dług zje twój zysk.		Avval kichikroq boshlang. Qarz foydani yeb qoʻyadi.
+pl_b2_13_s7	erkak	B2+	suhbat	Może na początek lepiej sprzedawać przez internet?		Balki dastlab internet orqali sotganim maʼquldir?
+pl_b2_13_s8	erkak	B2+	suhbat	Właśnie: nie ma czynszu, a błąd kosztuje mniej.		Juda toʻgʻri: ijara haqi yoʻq, xatoning narxi ham arzon.
+pl_b2_14_s1	ayol	B2+	suhbat	Tyle list robię, a pod koniec dnia połowa i tak zostaje.		Shuncha roʻyxat tuzaman, lekin kun oxirida yarmi qolib ketadi.
+pl_b2_14_s2	ayol	B2+	suhbat	Ile rzeczy jest na twojej liście?		Roʻyxatingizda nechta ish bor?
+pl_b2_14_s3	ayol	B2+	suhbat	Dzisiaj było dwadzieścia.		Bugun yigirmata edi.
+pl_b2_14_s4	ayol	B2+	suhbat	Dwadzieścia rzeczy to nie plan, to marzenie. Ja wybieram trzy.		Yigirmata ish — bu reja emas, orzu. Men uchtasini tanlayman.
+pl_b2_14_s5	ayol	B2+	suhbat	A reszta?		Qolganlari-chi?
+pl_b2_14_s6	ayol	B2+	suhbat	Jeśli jest ważna, przejdzie na jutro. Jeśli nie, sama zniknie.		Muhim boʻlsa, ertaga kiradi. Muhim boʻlmasa, oʻzi yoʻqoladi.
+pl_b2_14_s7	ayol	B2+	suhbat	Łatwo powiedzieć. Ciągle mam wrażenie, że nie nadążam.		Aytish oson. Men esa doim ulgurmayotgandekman.
+pl_b2_14_s8	ayol	B2+	suhbat	Zarządzać czasem to nie znaczy robić więcej. To znaczy rezygnować z tego, co niepotrzebne.		Vaqtni boshqarish koʻproq ishlash emas, keraksizidan voz kechishdir.
+pl_b2_9_m1	erkak	B2+	matn	Sztuczna inteligencja wykonuje zadania, które wymagają ludzkiego rozumu.		Sunʼiy intellekt odatda inson aqlini talab qiladigan vazifalarni bajaradi.
+pl_b2_9_m2	erkak	B2+	matn	W medycynie pomaga wcześnie wykrywać choroby, a w przemyśle obniżać koszty.		U tibbiyotda kasallikni erta aniqlashga, sanoatda esa xarajatni kamaytirishga yordam bermoqda.
+pl_b2_9_m3	erkak	B2+	matn	Ale jeśli dane, na których się uczyła, są błędne, jej wnioski też będą błędne.		Ammo u oʻrgangan maʼlumotlar notoʻgʻri boʻlsa, xulosasi ham notoʻgʻri chiqadi.
+pl_b2_9_m4	erkak	B2+	matn	Poza tym otwarte pozostaje pytanie, kto odpowiada za błędy.		Bundan tashqari, xato uchun kim javob beradi, degan savol ochiq qolmoqda.
+pl_b2_9_m5	erkak	B2+	matn	Im potężniejsza staje się technologia, tym większa jest odpowiedzialność człowieka.		Texnologiya qanchalik kuchaysa, insonning masʼuliyati shunchalik ortadi.
+pl_b2_10_m1	erkak	B2+	matn	Kto czyta książki, w jednym życiu przeżywa kilka.		Kitob oʻqigan odam bir umrda bir necha hayot kechiradi.
+pl_b2_10_m2	erkak	B2+	matn	Widzi świat oczami ludzi z innych czasów i krajów.		U oʻzga davr va oʻzga yurt odamlarining koʻzi bilan dunyoga qaraydi.
+pl_b2_10_m3	erkak	B2+	matn	Dlatego czytanie zwiększa nie tylko wiedzę, ale i empatię.		Shuning uchun mutolaa nafaqat bilimni, balki hamdardlikni ham oshiradi.
+pl_b2_10_m4	erkak	B2+	matn	Brak czasu to często wymówka: każdy znajdzie piętnaście minut.		Vaqt yoʻqligi koʻpincha bahona: oʻn besh daqiqa hammada topiladi.
+pl_b2_10_m5	erkak	B2+	matn	Ważne jest nie to, ile książek przeczytałeś, ale co z nich wyniosłeś.		Muhimi nechta kitob oʻqiganingiz emas, ulardan nima olganingizdir.
+pl_b2_11_m1	erkak	B2+	matn	Idealna równowaga między pracą a rodziną prawie nie istnieje.		Ish va oila oʻrtasida mukammal muvozanat deyarli uchramaydi.
+pl_b2_11_m2	erkak	B2+	matn	W jednym tygodniu więcej uwagi wymaga praca, w innym rodzina.		Baʼzi haftalarda ish, baʼzilarida esa oila koʻproq eʼtibor talab qiladi.
+pl_b2_11_m3	erkak	B2+	matn	Problem zaczyna się wtedy, gdy zawsze przegrywa jedna strona.		Muammo bir tomon doim yutqazganda boshlanadi.
+pl_b2_11_m4	erkak	B2+	matn	W rodzinach, które sprawiedliwie dzielą prace domowe, jest mniej kłótni.		Uy yumushlarini adolatli taqsimlagan oilalarda janjal kamroq boʻladi.
+pl_b2_11_m5	erkak	B2+	matn	Po latach ludzie zwykle żałują nie czasu spędzonego z rodziną, ale tego, że za dużo pracowali.		Yillar oʻtib, odamlar koʻpincha ortiqcha ishlaganiga pushaymon boʻladi, oilasi bilan oʻtirganiga emas.
+pl_b2_12_m1	erkak	B2+	matn	Dla wielu miast turystyka jest głównym źródłem dochodu.		Turizm koʻplab shaharlar uchun asosiy daromad manbai hisoblanadi.
+pl_b2_12_m2	erkak	B2+	matn	Tworzy miejsca pracy i przywraca do życia zapomniane rzemiosła.		U ish oʻrinlari yaratadi va unutilayotgan hunarlarni qayta tiriltiradi.
+pl_b2_12_m3	erkak	B2+	matn	Ale jeśli turystów jest za dużo, ceny rosną i cierpią miejscowi.		Lekin sayyohlar haddan ziyod koʻpaysa, narxlar oshadi va mahalliy aholi qiynaladi.
+pl_b2_12_m4	erkak	B2+	matn	Dlatego niektóre miasta zaczęły ograniczać dzienną liczbę odwiedzających.		Shu bois baʼzi shaharlar kunlik mehmonlar sonini cheklay boshladi.
+pl_b2_12_m5	erkak	B2+	matn	Dobry turysta zabiera ze sobą zdjęcia i nie zostawia śmieci.		Yaxshi sayyoh joydan surat olib ketadi, axlat qoldirmaydi.
+pl_b2_13_m1	erkak	B2+	matn	Drogi młody przedsiębiorco, ten list powstał z dziesięciu lat doświadczenia.		Hurmatli yosh tadbirkor, bu maktub senga oʻn yillik tajribadan yozilgan.
+pl_b2_13_m2	erkak	B2+	matn	Kiedy zamknąłem pierwszy sklep, myślałem, że moje życie się skończyło.		Birinchi doʻkonim yopilganda, hayotim tugadi deb oʻylagan edim.
+pl_b2_13_m3	erkak	B2+	matn	Tymczasem ta porażka nauczyła mnie słuchać klientów.		Aslida oʻsha muvaffaqiyatsizlik menga mijozni tinglashni oʻrgatdi.
+pl_b2_13_m4	erkak	B2+	matn	Raz oszukany klient nie wraca, a zadowolony przyprowadza przyjaciela.		Bir marta aldangan xaridor qaytmaydi, mamnun xaridor esa doʻstini ham olib keladi.
+pl_b2_13_m5	erkak	B2+	matn	Nie spiesz się, dokładnie prowadź rachunki i dotrzymuj słowa.		Shoshilma, hisob-kitobni aniq yurit va soʻzingda tur.
+pl_b2_14_m1	erkak	B2+	matn	Drogi uczniu, udało ci się dotrzeć aż do tej lekcji.		Aziz oʻquvchi, sen shu darsgacha yetib kelding.
+pl_b2_14_m2	erkak	B2+	matn	Przypomnij sobie, jak kiedyś trudne było nawet zwykłe powitanie.		Bir paytlar oddiy salomni ham qiynalib aytganingni esla.
+pl_b2_14_m3	erkak	B2+	matn	Dzisiaj czytasz i rozumiesz cały list.		Bugun esa butun bir maktubni tushunib oʻqiyapsan.
+pl_b2_14_m4	erkak	B2+	matn	Szczęście jest jak język: uczymy się go nie w jeden dzień, ale codziennie po trochu.		Baxt ham til kabi: u bir kunda emas, har kuni oz-ozdan oʻrganiladi.
+pl_b2_14_m5	erkak	B2+	matn	Korzystaj z tego, czego się nauczyłeś, ceń swoich bliskich i idź dalej.		Oʻrganganingni ishlat, yaqinlaringni qadrla va yoʻlingda davom et.
+pl_b2_9_t1	erkak	B2+	mashq	Błędne dane prowadzą do błędnych wniosków.		Notoʻgʻri maʼlumot notoʻgʻri xulosa beradi.
+pl_b2_9_t2	erkak	B2+	mashq	Ustalono już, kto odpowiada za błędy.		Xato uchun kim javobgarligi aniq hal qilingan.
+pl_b2_9_t3	erkak	B2+	mashq	Sztuczna inteligencja jest wykorzystywana w medycynie.		Sunʼiy intellekt tibbiyotda qoʻllanmoqda.
+pl_b2_9_d1	erkak	B2+	mashq	Jakiej decyzji nigdy nie powierzyłbyś maszynie?		Qaysi qarorni hech qachon mashinaga topshirmagan boʻlardingiz?
+pl_b2_10_t1	erkak	B2+	mashq	Czytanie zwiększa empatię.		Mutolaa hamdardlikni oshiradi.
+pl_b2_10_t2	erkak	B2+	mashq	Najważniejsza jest liczba książek.		Eng muhimi — kitoblar soni.
+pl_b2_10_t3	erkak	B2+	mashq	Każdy może znaleźć piętnaście minut dziennie.		Har kim kuniga oʻn besh daqiqa topa oladi.
+pl_b2_10_d1	erkak	B2+	mashq	Która książka zmieniła twoje myślenie?		Qaysi kitob fikringizni oʻzgartirgan?
+pl_b2_11_t1	erkak	B2+	mashq	Idealną równowagę łatwo osiągnąć.		Mukammal muvozanatga erishish oson.
+pl_b2_11_t2	erkak	B2+	mashq	Gdy prace domowe są sprawiedliwie podzielone, kłótni jest mniej.		Yumushlar adolatli taqsimlansa, janjal kamayadi.
+pl_b2_11_t3	erkak	B2+	mashq	Ludzie najczęściej żałują czasu spędzonego z rodziną.		Odamlar koʻproq oilasi bilan oʻtkazgan vaqtiga pushaymon boʻladi.
+pl_b2_11_d1	erkak	B2+	mashq	Co postanowiłbyś na miejscu Sardora?		Sardorning oʻrnida boʻlsangiz, qanday qaror qilardingiz?
+pl_b2_12_t1	erkak	B2+	mashq	Turystyka tworzy miejsca pracy.		Turizm ish oʻrinlari yaratadi.
+pl_b2_12_t2	erkak	B2+	mashq	Im więcej turystów, tym zawsze niższe ceny.		Sayyohlar koʻpaysa, narxlar doim tushadi.
+pl_b2_12_t3	erkak	B2+	mashq	Niektóre miasta ograniczają liczbę odwiedzających.		Baʼzi shaharlar mehmonlar sonini cheklaydi.
+pl_b2_12_d1	erkak	B2+	mashq	Co pokazałbyś gościowi w swoim mieście?		Shahringizga kelgan mehmonga nimani koʻrsatardingiz?
+pl_b2_13_t1	erkak	B2+	mashq	Pierwszy sklep autora listu został zamknięty.		Muallifning birinchi doʻkoni yopilgan.
+pl_b2_13_t2	erkak	B2+	mashq	Oszukany klient często wraca.		Aldangan xaridor koʻpincha qaytib keladi.
+pl_b2_13_t3	erkak	B2+	mashq	Porażka dała autorowi pożyteczną lekcję.		Muvaffaqiyatsizlik muallifga foydali saboq bergan.
+pl_b2_13_d1	erkak	B2+	mashq	Jaki jest największy błąd przy zakładaniu firmy?		Yangi ish boshlashda eng katta xato nima?
+pl_b2_14_t1	erkak	B2+	mashq	Autor porównuje szczęście do języka.		Muallif baxtni tilga oʻxshatadi.
+pl_b2_14_t2	erkak	B2+	mashq	Szczęścia uczymy się w jeden dzień.		Baxt bir kunda oʻrganiladi.
+pl_b2_14_t3	erkak	B2+	mashq	List zachęca ucznia do dalszej drogi.		Maktub oʻquvchini davom etishga chaqiradi.
+pl_b2_14_d1	erkak	B2+	mashq	Co cię dzisiaj uszczęśliwiło?		Bugun sizni nima xursand qildi?

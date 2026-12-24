@@ -5,16 +5,22 @@ import json, os, re, sys, collections
 from harf import yozuv
 D = os.path.dirname(os.path.abspath(__file__)); K = os.path.join(D, "..")
 NOM = {"de": ("Nemis tili", "Almanca", "Немецкий", "German"), "fr": ("Fransuz tili", "Fransızca", "Французский", "French"), "es": ("Ispan tili", "İspanyolca", "Испанский", "Spanish"),
-       "it": ("Italyan tili", "İtalyanca", "Итальянский", "Italian"), "pt": ("Portugal tili", "Portekizce", "Португальский", "Portuguese"), "zh": ("Xitoy tili", "Çince", "Китайский", "Chinese"), "ja": ("Yapon tili", "Japonca", "Японский", "Japanese")}
+       "it": ("Italyan tili", "İtalyanca", "Итальянский", "Italian"), "pt": ("Portugal tili", "Portekizce", "Португальский", "Portuguese"), "zh": ("Xitoy tili", "Çince", "Китайский", "Chinese"), "ja": ("Yapon tili", "Japonca", "Японский", "Japanese"),
+       "uz": ("Oʻzbek tili", "Özbekçe", "Узбекский", "Uzbek"), "pl": ("Polyak tili", "Lehçe", "Польский", "Polish"), "fa": ("Fors tili", "Farsça", "Персидский", "Persian"), "hi": ("Hind tili", "Hintçe", "Хинди", "Hindi")}
 # "turk tili / Turkiya" soʻzlari shu til va davlatga almashadi: (uz til, uz -cha, uz -ga), (tr til, tr -m, tr -e), (ru язык, по-, в), (en til, davlat)
-ALM = {"de": (("Nemis til", "Nemischa", "Germaniyaga"), ("Almanca", "Almancam", "Almanya'ya"), ("немецкий", "по-немецки", "в Германии"), ("German", "Germany")),
+ALM = {"uz": (("Oʻzbek til", "Oʻzbekcha", "Oʻzbekistonga"), ("Özbekçe", "Özbekçem", "Özbekistan'a"), ("узбекский", "по-узбекски", "в Узбекистане"), ("Uzbek", "Uzbekistan")),
+ "pl": (("Polyak til", "Polyakcha", "Polshaga"), ("Lehçe", "Lehçem", "Polonya'ya"), ("польский", "по-польски", "в Польше"), ("Polish", "Poland")),
+ "fa": (("Fors til", "Forscha", "Eronga"), ("Farsça", "Farsçam", "İran'a"), ("персидский", "по-персидски", "в Иране"), ("Persian", "Iran")),
+ "hi": (("Hind til", "Hindcha", "Hindistonga"), ("Hintçe", "Hintçem", "Hindistan'a"), ("хинди", "на хинди", "в Индии"), ("Hindi", "India")),
+ "de": (("Nemis til", "Nemischa", "Germaniyaga"), ("Almanca", "Almancam", "Almanya'ya"), ("немецкий", "по-немецки", "в Германии"), ("German", "Germany")),
  "fr": (("Fransuz til", "Fransuzcha", "Fransiyaga"), ("Fransızca", "Fransızcam", "Fransa'ya"), ("французский", "по-французски", "во Франции"), ("French", "France")),
  "es": (("Ispan til", "Ispancha", "Ispaniyaga"), ("İspanyolca", "İspanyolcam", "İspanya'ya"), ("испанский", "по-испански", "в Испании"), ("Spanish", "Spain")),
  "it": (("Italyan til", "Italyancha", "Italiyaga"), ("İtalyanca", "İtalyancam", "İtalya'ya"), ("итальянский", "по-итальянски", "в Италии"), ("Italian", "Italy")),
  "pt": (("Portugal til", "Portugalcha", "Braziliyaga"), ("Portekizce", "Portekizcem", "Brezilya'ya"), ("португальский", "по-португальски", "в Бразилии"), ("Portuguese", "Brazil")),
  "zh": (("Xitoy til", "Xitoycha", "Xitoyga"), ("Çince", "Çincem", "Çin'e"), ("китайский", "по-китайски", "в Китае"), ("Chinese", "China")),
  "ja": (("Yapon til", "Yaponcha", "Yaponiyaga"), ("Japonca", "Japoncam", "Japonya'ya"), ("японский", "по-японски", "в Японии"), ("Japanese", "Japan"))}
-BELGI = {"de": r"[^a-zA-ZäöüÄÖÜßéş\s.,!?;:'’0-9()–—-]", "fr": r"[^a-zA-ZàâäçéèêëîïôöùûüœæÀÂÇÉÈÊÎÔŒş\s.,!?;:'’0-9()–—«»-]", "es": r"[^a-zA-ZáéíóúüñÁÉÍÓÚÑş\s.,!?¡¿;:'0-9()–—-]",
+BELGI = {"uz": r"[^a-zA-Zʻʼ\s.,!?;:0-9—–-]", "pl": r"[^a-zA-ZąćęłńóśźżĄĆĘŁŃÓŚŹŻş\s.,!?;:'0-9()–—-]", "fa": r"[a-zA-Zа-яёʻيك٠-٩]", "hi": r"[a-zA-Zа-яё؀-ۿ]",
+ "x": "","de": r"[^a-zA-ZäöüÄÖÜßéş\s.,!?;:'’0-9()–—-]", "fr": r"[^a-zA-ZàâäçéèêëîïôöùûüœæÀÂÇÉÈÊÎÔŒş\s.,!?;:'’0-9()–—«»-]", "es": r"[^a-zA-ZáéíóúüñÁÉÍÓÚÑş\s.,!?¡¿;:'0-9()–—-]",
  "it": r"[^a-zA-ZàèéìòùÀÈÉÌÒÙş\s.,!?;:'’0-9()–—-]", "pt": r"[^a-zA-ZáâãàçéêíóôõúÁÂÃÀÇÉÊÍÓÔÕÚş\s.,!?;:'0-9()–—-]", "zh": r"[a-zàâäçéèêëîïôöùûüœßña-z.,!?ぁ-んァ-ヶ가-힣Ѐ-ӿ]", "ja": r"[a-zA-Z.,!?가-힣Ѐ-ӿ]"}
 def bir(s): return [v.strip() for v in s.strip().split(" / ")]
 def almash(til, g):
@@ -47,7 +53,11 @@ def qur(til):
     def tek(a, en, joy, sav=True):
         b = re.search(BELGI[til], a)
         if b: xato(joy, "BELGI", b[0], a)
-        if sav and a.rstrip().endswith(("?", "？")) != re.sub(r" \(.*\)$", "", en).endswith("?"): print(til, joy, "savol belgisi farqli:", a, "|", en)
+        if sav and a.rstrip().endswith(("?", "？", "؟")) != re.sub(r" \(.*\)$", "", en).endswith("?"): print(til, joy, "savol belgisi farqli:", a, "|", en)
+    OQ = {}
+    for k in S:
+        for i, a in enumerate(S[k]):
+            if "~" in a: a, r = a.split("~"); S[k][i] = a = a.strip(); OQ.setdefault(a, r.strip())
     J = {"til": til, "nom": dict(zip(T4, NOM[til])), "birliklar": [], "suhbatlar": [], "b2": [], "qoidalar": []}; hamma = set()
     for n, u in enumerate(U, 1):
         kerak = [g for d in u["d"] for g in d]; bor = S.get(str(n), [])
@@ -100,6 +110,28 @@ def qur(til):
                     else: v["kana"], v["oq"] = r
                 [qosh(a) for a in v.values()]
         qosh([J["birliklar"], J["suhbatlar"], J["b2"]])
+    if OQ:
+        def qoy(v):
+            if isinstance(v, list): [qoy(a) for a in v]
+            elif isinstance(v, dict):
+                if isinstance(v.get("matn"), str) and v["matn"] in OQ: v["oq"] = OQ[v["matn"]]
+                [qoy(a) for a in v.values()]
+        qoy([J["birliklar"], J["suhbatlar"], J["b2"]])
+        for v in J["birliklar"]:
+            for d in v["darslar"]:
+                for g in d:
+                    if "oq" not in g: xato("oʻqilishi yoʻq", g["matn"])
+        for m in J["suhbatlar"]:
+            for g in m["qatorlar"]:
+                if "oq" not in g: xato("oʻqilishi yoʻq", g["matn"])
+    if til == "hi":
+        from hi_oq import oq as hoq
+        def qoh(v):
+            if isinstance(v, list): [qoh(a) for a in v]
+            elif isinstance(v, dict):
+                if isinstance(v.get("matn"), str): v["oq"] = hoq(v["matn"])
+                [qoh(a) for a in v.values()]
+        qoh([J["birliklar"], J["suhbatlar"], J["b2"]])
     y = yozuv(til, xato)
     if y: J["yozuv"] = y
     os.makedirs(os.path.join(K, til), exist_ok=True)

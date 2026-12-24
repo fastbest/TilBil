@@ -5,7 +5,7 @@ import csv, json, os, re
 from okunish import oqilish
 D = os.path.dirname(os.path.abspath(__file__)); O = os.path.join(D, "../ses_matn"); os.makedirs(O, exist_ok=True)
 L = lambda *p: json.load(open(os.path.join(D, *p), encoding="utf-8"))
-YIL = {"en": {"2007": "two thousand and seven", "1990": "nineteen ninety", "2020": "twenty twenty", "2040": "twenty forty"}, "tr": {"2007'de": "iki bin yedide"}, "ru": {"2007 году": "две тысячи седьмом году"}, "ko": {"2007년": "이천칠 년", "7대": "칠대"},
+YIL = {"uz": {"2007-yilda": "ikki ming yettinchi yilda"}, "pl": {"2007 roku": "dwa tysiące siódmym roku"}, "fa": {"۲۰۰۷": "دو هزار و هفت"}, "hi": {"2007": "दो हज़ार सात"}, "en": {"2007": "two thousand and seven", "1990": "nineteen ninety", "2020": "twenty twenty", "2040": "twenty forty"}, "tr": {"2007'de": "iki bin yedide"}, "ru": {"2007 году": "две тысячи седьмом году"}, "ko": {"2007년": "이천칠 년", "7대": "칠대"},
        "de": {"2007": "zweitausendsieben"}, "fr": {"2007": "deux mille sept"}, "es": {"2007": "dos mil siete"}, "it": {"2007": "duemilasette"}, "pt": {"2007": "dois mil e sete"}, "zh": {"2007年": "二零零七年"}, "ja": {"2007年": "二千七年"}}
 JAMO = dict(zip("ㅏㅑㅓㅕㅗㅛㅜㅠㅡㅣㅐㅔ", "아야어여오요우유으이애에")); JAMO.update(zip("ㄱㄴㄷㄹㅁㅂㅅㅈㅊㅋㅌㅍㅎㄲㄸㅃㅆㅉ", "그느드르므브스즈츠크트프흐끄뜨쁘쓰쯔")); JAMO["ㅇ"] = "응"
 def toza(t, til, kana=None):
@@ -44,7 +44,7 @@ def kurs(til):
                 for g in m[b]: q.append((g["id"], JK[g.get("k", "M")], m["cefr"], {"lugat": "ibora", "togri": "mashq", "munozara": "mashq"}.get(b, b), g["matn"], r(g), g["uz"]))
     return q
 S = {}; TAR = ["A1", "A2", "B1", "B2", "B2+"]
-for til in ("en", "tr", "ru", "ko", "de", "fr", "es", "it", "pt", "zh", "ja"):
+for til in ("en", "tr", "ru", "ko", "de", "fr", "es", "it", "pt", "zh", "ja", "uz", "pl", "fa", "hi"):
     bor = {}; R = []; bir = []
     for i, o, d, t, m, oq, uz, *ov in kurs(til):
         s = ov and ov[0] or toza(m, til, oq); assert s and not re.search(r"\d", s), (til, i, m)

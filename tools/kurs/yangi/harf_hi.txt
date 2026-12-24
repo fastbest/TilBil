@@ -1,0 +1,55 @@
+# Devanagari: har harf bitta soʻz bilan
+@ Unlilar | Ünlüler | Гласные | Vowels
+=qoida | Unli soʻz boshida alohida harf, undoshdan keyin esa belgi (matra) bilan yoziladi: आ — ā, का — kā. Belgisiz undosh qisqa «a» bilan oʻqiladi: क — ka. | Ünlü kelime başında ayrı harftir, ünsüzden sonra işaretle (matra) yazılır: आ ā, का kā. İşaretsiz ünsüz kısa «a» ile okunur: क ka. | Гласная в начале слова — отдельная буква, после согласной — значок (матра): आ — ā, का — kā. Согласная без значка читается с кратким «а»: क — ka. | A vowel is a full letter at the start of a word and a sign (matra) after a consonant: आ is ā, का is kā. A consonant with no sign has a short “a”: क is ka.
+अब | ab | endi, hozir | şimdi | теперь | now || अ — qisqa «a». | अ kısa «a». | अ — краткое «а». | अ is a short “a”, as in “about”.
+आम | ām | mango | mango | манго | mango || आ yoki ा — choʻziq «a». | आ veya ा uzun «a». | आ или ा — долгое «а». | आ or ा is a long “aa”.
+इधर | idhar | bu yoqqa | bu tarafa | сюда | this way || इ yoki ि — qisqa «i». ि undoshdan oldin yoziladi, keyin oʻqiladi. | इ veya ि kısa «i». ि ünsüzden önce yazılır, sonra okunur. | इ или ि — краткое «и». ि пишется перед согласной, а читается после. | इ or ि is a short “i”. ि is written before the consonant but read after it.
+ईंट | ī̃ṭ | gʻisht | tuğla | кирпич | brick || ई yoki ी — choʻziq «i». | ई veya ी uzun «i». | ई или ी — долгое «и». | ई or ी is a long “ee”.
+उम्र | umr | yosh, umr | yaş, ömür | возраст | age || उ yoki ु — qisqa «u». | उ veya ु kısa «u». | उ или ु — краткое «у». | उ or ु is a short “u”.
+ऊन | ūn | jun | yün | шерсть | wool || ऊ yoki ू — choʻziq «u». | ऊ veya ू uzun «u». | ऊ или ू — долгое «у». | ऊ or ू is a long “oo”.
+एक | ek | bir | bir | один | one || ए yoki े — «e». | ए veya े «e». | ए или े — «э». | ए or े is “ay”.
+ऐनक | ainak | koʻzoynak | gözlük | очки | glasses || ऐ yoki ै — ochiq «e». | ऐ veya ै açık «e». | ऐ или ै — открытое «э». | ऐ or ै is like the “a” in “bad”.
+ओस | os | shudring | çiy | роса | dew || ओ yoki ो — «o». | ओ veya ो «o». | ओ или ो — «о». | ओ or ो is “oh”.
+और | aur | va, yana | ve | и, ещё | and || औ yoki ौ — ochiq «o». | औ veya ौ açık «o». | औ или ौ — открытое «о». | औ or ौ is like “aw”.
+हाँ | hā̃ | ha | evet | да | yes || ँ — unli burundan aytiladi. | ँ ünlüyü genizden okutur. | ँ — гласная в нос. | ँ makes the vowel nasal.
+
+@ Undoshlar 1 | Ünsüzler 1 | Согласные 1 | Consonants 1
+=qoida | Koʻp undoshlar juft boʻladi: nafassiz va nafasli. क — k, ख — kh. Nafasli tovushda ogʻizdan kuchli havo chiqadi. | Çoğu ünsüz çifttir: nefessiz ve nefesli. क k, ख kh. Nefesli seste ağızdan güçlü hava çıkar. | Многие согласные идут парами: без придыхания и с ним. क — k, ख — kh. | Many consonants come in pairs, plain and breathy: क is k, ख is kh with a puff of air.
+कल | kal | kecha; ertaga | dün; yarın | вчера; завтра | yesterday; tomorrow || क — k. | क k. | क — к. | क is k.
+खाना | khānā | ovqat | yemek | еда | food || ख — nafasli kh. | ख nefesli kh. | ख — кх. | ख is kh.
+गरम | garam | issiq | sıcak | горячий | hot || ग — g. | ग g. | ग — г. | ग is g.
+घर | ghar | uy | ev | дом | house || घ — nafasli gh. | घ nefesli gh. | घ — гх. | घ is gh.
+चाय | cāy | choy | çay | чай | tea || च — ch. | च «ç». | च — ч. | च is ch.
+छत | chat | tom, shift | çatı, tavan | крыша, потолок | roof, ceiling || छ — nafasli ch. | छ nefesli «ç». | छ — чх. | छ is a breathy ch.
+जगह | jagah | joy | yer | место | place || ज — j. | ज «c». | ज — дж. | ज is j.
+झील | jhīl | koʻl | göl | озеро | lake || झ — nafasli j. | झ nefesli «c». | झ — джх. | झ is a breathy j.
+--
+टमाटर | ṭamāṭar | pomidor | domates | помидор | tomato || ट — til uchi orqaga qayriladi. | ट dil ucu geriye kıvrılır. | ट — кончик языка загнут назад. | ट is a t with the tongue curled back.
+ठंडा | ṭhanḍā | sovuq | soğuk | холодный | cold || ठ — nafasli ṭ. | ठ nefesli ṭ. | ठ — ṭ с придыханием. | ठ is a breathy ṭ.
+डाक | ḍāk | pochta | posta | почта | mail || ड — til uchi orqaga qayrilgan d. | ड dil ucu geride «d». | ड — «д» с загнутым языком. | ड is a d with the tongue curled back.
+ढोल | ḍhol | nogʻora | davul | барабан | drum || ढ — nafasli ḍ. | ढ nefesli ḍ. | ढ — ḍ с придыханием. | ढ is a breathy ḍ.
+लड़का | laṛkā | oʻgʻil bola | oğlan | мальчик | boy || ड़ — til bir marta uriladigan r. | ड़ dilin bir kez vurduğu «r». | ड़ — «р» с одним ударом языка. | ड़ is a flapped r.
+तीन | tīn | uch | üç | три | three || त — til tishga tegadi. | त dil dişe değer. | त — язык у зубов. | त is a t made against the teeth.
+थाली | thālī | patnis, lagan | tepsi | поднос | platter || थ — nafasli t. | थ nefesli t. | थ — тх. | थ is a breathy t.
+दस | das | oʻn | on | десять | ten || द — d. | द d. | द — д. | द is d.
+धूप | dhūp | quyosh nuri | güneş ışığı | солнечный свет | sunshine || ध — nafasli d. | ध nefesli d. | ध — дх. | ध is a breathy d.
+नाम | nām | ism | isim | имя | name || न — n. | न n. | न — н. | न is n.
+
+@ Undoshlar 2 | Ünsüzler 2 | Согласные 2 | Consonants 2
+पानी | pānī | suv | su | вода | water || प — p. | प p. | प — п. | प is p.
+फल | phal | meva | meyve | фрукт | fruit || फ — nafasli p, फ़ — f. | फ nefesli p, फ़ f. | फ — пх, फ़ — ф. | फ is a breathy p, फ़ is f.
+बस | bas | avtobus; bas | otobüs; yeter | автобус; хватит | bus; enough || ब — b. | ब b. | ब — б. | ब is b.
+भाई | bhāī | aka-uka | erkek kardeş | брат | brother || भ — nafasli b. | भ nefesli b. | भ — бх. | भ is a breathy b.
+माँ | mā̃ | ona | anne | мама | mother || म — m. | म m. | म — м. | म is m.
+यह | yah | bu | bu | это | this || य — y. Soʻzlashuvda «ye» deyiladi. | य y. Konuşmada «ye» denir. | य — й. В речи звучит «йе». | य is y. In speech it sounds like “yeh”.
+रात | rāt | tun | gece | ночь | night || र — r. | र r. | र — р. | र is r.
+लाल | lāl | qizil | kırmızı | красный | red || ल — l. | ल l. | ल — л. | ल is l.
+वह | vah | u, oʻsha | o | он, она; тот | he, she; that || व — v. Soʻzlashuvda «vo» deyiladi. | व v. Konuşmada «vo» denir. | व — в. В речи звучит «во». | व is v. In speech it sounds like “voh”.
+शहर | shahar | shahar | şehir | город | city || श va ष — sh. | श ve ष «ş». | श и ष — ш. | श and ष are sh.
+साल | sāl | yil | yıl | год | year || स — s. | स s. | स — с. | स is s.
+हाथ | hāth | qoʻl | el | рука | hand || ह — h. | ह h. | ह — «h». | ह is h.
+--
+ज़मीन | zamīn | yer | yer, toprak | земля | ground || Pastdagi nuqta boshqa tovush beradi: ज — j, ज़ — z. | Alttaki nokta sesi değiştirir: ज «c», ज़ «z». | Точка внизу меняет звук: ज — дж, ज़ — з. | A dot below changes the sound: ज is j, ज़ is z.
+बच्चा | baccā | bola | çocuk | ребёнок | child || Unlisiz undosh keyingisiga ulanib yoziladi: च् + चा = च्चा. | Ünlüsüz ünsüz sonrakine bitişir: च् + चा = च्चा. | Согласная без гласной сливается со следующей: च् + चा = च्चा. | A consonant with no vowel joins the next one: च् + चा = च्चा.
+पत्र | patra | xat | mektup | письмо | letter || त् + र = त्र. | त् + र = त्र. | त् + र = त्र. | त् + र = त्र.
+गर्मी | garmī | issiq, yoz | sıcak, yaz | жара, лето | heat, summer || Undosh ustidagi belgi (र्) — undan oldin oʻqiladigan r. | Ünsüzün üstündeki işaret (र्), ondan önce okunan r harfidir. | Значок сверху (र्) — «р» перед согласной. | The hook on top (र्) is an r read before the consonant.

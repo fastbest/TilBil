@@ -188,7 +188,7 @@ z | Lift bormi? Chamadonim ogʻir. | Asansör var mı? Bavulum ağır. | Ест�
 x | Ha, chap tomonda. Nonushta yettidan oʻngacha. | Evet, solda. Kahvaltı yediden ona kadar. | Да, слева. Завтрак с семи до десяти. | Yes, on the left. Breakfast is from seven to ten. | 네, 왼쪽에 있어요. 아침 식사는 일곱 시부터 열 시까지예요.
 z | Internet paroli nima? | İnternet şifresi ne? | Какой пароль от интернета? | What is the internet password? | 인터넷 비밀번호가 뭐예요?
 x | Kalit yonidagi qogʻozda yozilgan. | Anahtarın yanındaki kâğıtta yazıyor. | Он написан на листке рядом с ключом. | It's on the paper next to your key. | 열쇠 옆 종이에 써 있어요.
-z | Rahmat, hayrli tun! | Teşekkürler, iyi geceler! | Спасибо, спокойной ночи! | Thank you, good night! | 감사합니다. 안녕히 주무세요!
+z | Rahmat, xayrli tun! | Teşekkürler, iyi geceler! | Спасибо, спокойной ночи! | Thank you, good night! | 감사합니다. 안녕히 주무세요!
 M | Mehmonxona dengiz yaqinida joylashgan. | Otel denize yakın. | Гостиница находится недалеко от моря. | The hotel is near the sea. | 호텔은 바다 근처에 있어요.
 M | Xona toza va yorugʻ. | Oda temiz ve aydınlık. | Номер чистый и светлый. | The room is clean and bright. | 방은 깨끗하고 밝아요.
 M | Xodimlar juda mehribon. | Çalışanlar çok nazik. | Персонал очень приветливый. | The staff are very kind. | 직원들이 아주 친절해요.
@@ -212,7 +212,7 @@ M | Doim shunday kulib yuring! | Hep böyle gülümse! | Всегда так у�
 m | Sardor, yangi ishingiz qanday? | Sardor, yeni işin nasıl? | Сардор, как твоя новая работа? | Sardor, how is your new job? | 사르도르 씨, 새 직장은 어때요?
 s | Yaxshi, lekin yoʻl uzoq. | İyi ama yol uzun. | Хорошо, но далеко ездить. | It's good, but it's far away. | 좋은데 좀 멀어요.
 m | Qancha vaqt ketadi? | Ne kadar sürüyor? | Сколько времени занимает дорога? | How long does it take? | 얼마나 걸려요?
-s | Avtobusda bir soat. Metro tezroq, lekin olomon. | Otobüsle bir saat. Metro daha hızlı ama kalabalık. | На автобусе час. На метро быстрее, но там много людей. | An hour by bus. The subway is faster but crowded. | 버스로 한 시간요. 지하철이 더 빠르지만 사람이 많아요.
+s | Avtobusda bir soat. Metro tezroq, lekin gavjum. | Otobüsle bir saat. Metro daha hızlı ama kalabalık. | На автобусе час. На метро быстрее, но там много людей. | An hour by bus. The subway is faster but crowded. | 버스로 한 시간요. 지하철이 더 빠르지만 사람이 많아요.
 m | Hamkasblaringiz qanday? | İş arkadaşların nasıl? | А какие у тебя коллеги? | What are your colleagues like? | 동료들은 어때요?
 s | Juda ochiqkoʻngil. Menga koʻp yordam berishadi. | Çok cana yakınlar. Bana çok yardım ediyorlar. | Очень дружелюбные. Они мне много помогают. | Very friendly. They help me a lot. | 아주 친절해요. 많이 도와줘요.
 m | Bu eng muhimi! | En önemlisi bu! | Это самое главное! | That's the most important thing! | 그게 제일 중요하죠!

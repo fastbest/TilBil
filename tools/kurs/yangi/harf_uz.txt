@@ -1,0 +1,16 @@
+# Oʻzbek alifbosi: xorijliklarga notanish tovushlar
+@ Tovushlar | Sesler | Звуки | Sounds
+=qoida | Oʻzbek lotin alifbosida soʻz qanday yozilsa, deyarli shunday oʻqiladi. Urgʻu koʻpincha oxirgi boʻgʻinda. | Özbek Latin alfabesinde kelime neredeyse yazıldığı gibi okunur. Vurgu çoğunlukla son hecededir. | В узбекской латинице слова читаются почти так, как пишутся. Ударение обычно на последнем слоге. | In the Uzbek Latin alphabet words are read almost as written. The stress is usually on the last syllable.
+oʻt | oʻt | olov; maysa | ateş; ot | огонь; трава | fire; grass || Oʻ: yumuq «o», lablar yumaloq. | Oʻ: «o» ile «u» arası kapalı bir ses. | Oʻ: закрытое «о», близко к «у». | Oʻ: like the vowel in “go”.
+ota | ota | dada | baba | отец | father || Oddiy o ochiq aytiladi. | O açıktır, «a»ya yakın okunur. | O — открытое, близко к «а». | Plain o is open, like the vowel in “hot”.
+togʻ | togʻ | baland joy | dağ | гора | mountain || Gʻ: tomoqda aytiladigan jarangli tovush. | Gʻ: boğazdan gelen, sert ve titreşimli bir «ğ». | Gʻ: звонкий гортанный звук, как украинское или южное «г». | Gʻ: a voiced throaty sound, like a French “r”.
+qor | qor | qishda yogʻadi | kar | снег | snow || Q: k ga oʻxshaydi, lekin chuqurroq, tomoqdan. | Q: gırtlaktan söylenen kalın «k». | Q: глубокое «к», произносится у язычка. | Q: a “k” made far back in the throat.
+xona | xona | uyning qismi | oda | комната | room || X: qattiq «h». | X: hırıltılı «h». | X: русское «х». | X: a rough “h”, as in “loch”.
+hafta | hafta | yetti kun | hafta | неделя | week || H: yengil nafas. | H: Türkçedeki «h». | H: лёгкий выдох. | H: as in “hat”.
+--
+shahar | shahar | katta aholi joyi | şehir | город | city || Sh — bitta tovush. | Sh, «ş» okunur. | Sh — «ш». | Sh as in “shop”.
+choy | choy | issiq ichimlik | çay | чай | tea || Ch — bitta tovush. | Ch, «ç» okunur. | Ch — «ч». | Ch as in “chair”.
+juda | juda | koʻp darajada | çok | очень | very || J — «jurnal»dagi kabi emas, «jon»dagi kabi. | J, «c» okunur. | J — «дж». | J as in “jam”.
+yangi | yangi | eski emas | yeni | новый | new || Ng — burun tovushi. | Ng genizden söylenir. | Ng — носовой звук. | Ng as in “sing”.
+non | non | undan pishiriladi | ekmek | хлеб | bread
+sanʼat | sanʼat | ijod turi | sanat | искусство | art || Belgi (ʼ) qisqa toʻxtashni bildiradi. | İşaret (ʼ) kısa bir duraklama gösterir. | Знак (ʼ) — короткая остановка. | The sign (ʼ) marks a short stop.
