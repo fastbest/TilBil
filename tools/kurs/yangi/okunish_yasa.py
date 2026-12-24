@@ -38,6 +38,10 @@ TOK = {"私": "わたし", "明日": "あした", "一日": "いちにち", "君
 IB = {"何時間": "なんじかん", "何時": "なんじ", "何を": "なに を", "何か": "なにか", "何が": "なに が", "何も": "なにも", "何になさい": "なに に なさい", "二日前": "ふつかまえ", "何個": "なんこ", "二人部屋": "ふたりべや", "三泊": "さんぱく", "お姉さん": "おねえさん", "一足": "いっそく",
       "三十分": "さんじゅっぷん", "何名": "なんめい", "一か月": "いっかげつ", "三か月": "さんかげつ", "四つ": "よっつ", "五つ": "いつつ", "六つ": "むっつ", "三つ": "みっつ", "一つ": "ひとつ", "二つ": "ふたつ", "七つ": "ななつ", "営業日": "えいぎょうび", "五十足": "ごじゅっそく", "十ページ": "じゅっページ",
       "市場は調べ": "しじょう wa しらべ", "十ありました": "とお ありました", "二十個": "にじゅっこ", "百個": "ひゃっこ", "一週間": "いっしゅうかん", "一通": "いっつう", "三階": "さんがい", "御社": "おんしゃ", "何冊": "なんさつ", "七不思議": "ななふしぎ", "二十歳": "はたち", "七ドル": "ななドル", "2007年": "にせんななねん", "日本語": "にほんご", "専門家": "せんもんか"}
+IB.update({k + "曜日": v + "ようび" for k, v in zip("月火水木金土日何", ["げつ", "か", "すい", "もく", "きん", "ど", "にち", "なん"])})
+IB.update({"持って入れ": "もって はいれ", "二日": "ふつか", "世界中": "せかいじゅう", "三日間": "みっかかん", "ザリナ": "ザリナ", "マディナ": "マディナ", "アジズ": "アジズ", "サルドル": "サルドル", "ジャスル": "ジャスル", "オンライン": "オンライン", "サマルカンド": "サマルカンド", "ウズベキスタン": "ウズベキスタン", "イスタンブール": "イスタンブール"})
+BUTUN = {"角": "かど", "月": "つき", "日": "ひ", "年": "とし", "夫、妻": "おっと、つま"}
+ISMJ = "Zarina Madina Ajizu Sarudoru Jasuru Samarukando Uzubekisutan Isutanbuuru Toruko Nihon Taiwan Registan Aishe Ari".split()
 IBR = re.compile("|".join(sorted(IB, key=len, reverse=True)))
 SOAT = {"四": "よ", "七": "しち", "九": "く"}
 RO = {}
@@ -59,27 +63,34 @@ def romaji(k):
         o += r
     return o.replace("\x01", "")
 def ja(s):
-    T = list(TG(s)); kn = []; ro = []; joy = 0; band = [(m.start(), m.end(), IB[m[0]]) for m in IBR.finditer(s) if not (m[0] in ("二十歳", "三十分") and s[m.start()-1:m.start()] in list("十百二"))]
+    if s in BUTUN: return [BUTUN[s], romaji(BUTUN[s]).replace(",", ", ")]
+    T = list(TG(s)); kn = []; G = []; joy = 0; band = [(m.start(), m.end(), IB[m[0]]) for m in IBR.finditer(s) if not (m[0] in ("二十歳", "三十分", "二日") and s[m.start()-1:m.start()] in list("十百二"))]
+    # G: [kana, romaji yoki None]; qoʻshimchalar oldingi guruhga kana holida qoʻshiladi (っ yoʻqolmasin)
     for i, w in enumerate(T):
         a0 = s.index(w.surface, joy); joy = a0 + len(w.surface); b = [x for x in band if x[0] <= a0 < x[1]]
+        f = w.feature; sf = w.surface; nx = T[i+1].surface if i + 1 < len(T) else ""; pv = T[i-1].feature.pos1 if i else ""
         if b:
-            if a0 == b[0][0] or i == 0 or not (b[0][0] <= a0 - 1): kn.append(b[0][2].replace(" wa ", "は").replace(" ", "")); ro.append(romaji(b[0][2]))
-            if joy > b[0][1]: kn.append(s[b[0][1]:joy]); ro[-1] += romaji(s[b[0][1]:joy])
+            x0, x1, v = b[0]
+            if a0 == x0:
+                kn.append(v.replace(" wa ", "は").replace(" ", ""))
+                for q in v.split(" "): G.append([q, None])
+            if joy > x1: kn.append(s[x1:joy]); G[-1][0] += s[x1:joy]
             continue
-        f = w.feature; k = getattr(f, "kana", None); sf = w.surface; nx = T[i+1].surface if i + 1 < len(T) else ""
-        kj = re.search("[一-鿿々]", sf)
-        if sf in SOAT and nx in ("時",): h = SOAT[sf]
+        k = getattr(f, "kana", None); kj = re.search("[一-鿿々]", sf)
+        if sf in SOAT and nx == "時": h = SOAT[sf]
         elif sf in TOK: h = TOK[sf]
         elif kj and k and k != "*": h = hira(k)
         else: h = sf
-        kn.append(h); r = romaji(h)
+        kn.append(h); r = None
         if f.pos1 == "助詞" and sf in ("は", "へ"): r = {"は": "wa", "へ": "e"}[sf]
-        if sf in ("こんにちは", "こんばんは"): r = r[:-2] + "wa"
-        bir = re.match("[、。？！）]", sf) or f.pos1 in ("助動詞", "接尾辞") and sf not in ("です", "でしょう", "だ") or f.pos1 == "助詞" and (f.pos2 == "接続助詞" and sf in ("て", "で", "ば", "ながら", "たり")) or f.pos1 == "動詞" and f.pos2 == "非自立可能" and i and T[i-1].feature.pos1 == "動詞" and sf in ("ます",)
-        yop = ro and ro[-1] == "("
-        if ro and (bir or yop or T[i-1].surface == "お" or T[i-1].feature.pos1 == "接頭辞"): ro[-1] += r
-        else: ro.append(r)
-    t = " ".join(ro).replace("( ", "("); t = re.sub(r"\s+", " ", t)
+        if sf in ("こんにちは", "こんばんは"): r = romaji(h)[:-2] + "wa"
+        bir = re.match("[、。？！）]", sf) or f.pos1 == "接尾辞" or f.pos1 == "助動詞" and pv in ("動詞", "形容詞", "助動詞") and sf not in ("です", "でしょう") or f.pos1 == "助詞" and f.pos2 == "接続助詞" and sf in ("て", "で", "ば", "ながら", "たり")
+        if G and (bir or G[-1][0].endswith("（") or T[i-1].surface == "お" or pv == "接頭辞"):
+            if G[-1][1] is None: G[-1][0] += h
+            else: G[-1][1] += romaji(h)
+        else: G.append([h, r])
+    t = re.sub(r"\s+", " ", " ".join(r if r else romaji(h) for h, r in G)).strip()
+    for n in ISMJ: t = re.sub(r"\b" + n.lower(), n, t)
     return ["".join(kn), re.sub(r"(^|[.?!] )(\w)", lambda m: m[1] + m[2].upper(), t) if re.search("[。？！]", s) else t]
 Z = {s: zh(s) for s in hamma("zh")}; J = {s: ja(s) for s in hamma("ja")}
 json.dump({"zh": Z, "ja": J}, open(os.path.join(D, "okunish.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
