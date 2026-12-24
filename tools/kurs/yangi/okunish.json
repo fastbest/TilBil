@@ -2,15 +2,15 @@
 "zh": {
 "您好！": "Nínhǎo!",
 "你好！": "Nǐhǎo!",
-"早上好！": "Zǎoshànghǎo!",
+"早上好！": "Zǎoshang hǎo!",
 "下午好！": "Xiàwǔ hǎo!",
-"晚上好！": "Wǎnshàng hǎo!",
+"晚上好！": "Wǎnshang hǎo!",
 "晚安！": "Wǎn'ān!",
-"谢谢您。": "Xièxiènín.",
-"谢谢！": "Xièxiè!",
-"不客气。": "Bù kèqì.",
+"谢谢您。": "Xièxie nín.",
+"谢谢！": "Xièxie!",
+"不客气。": "Bú kèqi.",
 "请": "qǐng",
-"对不起。": "Duìbùqǐ.",
+"对不起。": "Duìbuqǐ.",
 "请问。": "Qǐngwèn.",
 "是": "shì",
 "不是": "bùshì",
@@ -28,8 +28,8 @@
 "他，她，它": "tā, tā, tā",
 "我们": "wǒmen",
 "他们": "tāmen",
-"名字": "míngzì",
-"您叫什么名字？": "Nín jiào shénme míngzì?",
+"名字": "míngzi",
+"您叫什么名字？": "Nín jiào shénme míngzi?",
 "我叫阿里。": "Wǒ jiào Ālǐ.",
 "我是艾谢。": "Wǒ shì Àixiè.",
 "很高兴认识您。": "Hěn gāoxìng rènshí nín.",
@@ -47,28 +47,28 @@
 "您是医生吗？": "Nín shì yīshēng ma?",
 "不，我不是医生。": "Bù, wǒ bùshì yīshēng.",
 "家庭": "jiātíng",
-"妈妈": "māmā",
-"爸爸": "bàbà",
-"哥哥": "gēgē",
-"姐姐": "jiějiě",
-"爷爷": "yéyé",
-"奶奶": "nǎinǎi",
+"妈妈": "māma",
+"爸爸": "bàba",
+"哥哥": "gēge",
+"姐姐": "jiějie",
+"爷爷": "yéye",
+"奶奶": "nǎinai",
 "孩子": "háizi",
 "儿子": "érzi",
 "女儿": "nǚ'ér",
 "丈夫，妻子": "zhàngfū, qīzǐ",
 "有": "yǒu",
 "没有": "méiyǒu",
-"我有一个哥哥。": "Wǒ yǒu yīgè gēgē.",
+"我有一个哥哥。": "Wǒ yǒu yīgè gēge.",
 "我没有姐妹。": "Wǒ méiyǒu jiěmèi.",
 "您有孩子吗？": "Nín yǒu háizi ma?",
 "有，我有两个孩子。": "Yǒu, wǒ yǒu liǎnggè háizi.",
 "我的": "wǒ de",
 "你的": "nǐ de",
-"这是我妈妈。": "Zhè shì wǒ māmā.",
+"这是我妈妈。": "Zhè shì wǒ māma.",
 "这是谁？": "Zhè shì shuí?",
 "已婚": "yǐhūn",
-"朋友": "péngyǒu",
+"朋友": "péngyou",
 "我家人很多。": "Wǒjiā rén hěnduō.",
 "一": "yī",
 "二": "èr",
@@ -118,9 +118,9 @@
 "您想要什么？": "Nín xiǎngyào shénme?",
 "请不要放糖。": "Qǐng bùyào fàngtáng.",
 "给您。": "Gěi nín.",
-"我喜欢": "wǒ xǐhuān",
-"我喜欢咖啡。": "Wǒ xǐhuān kāfēi.",
-"我不喜欢": "wǒ bù xǐhuān",
+"我喜欢": "wǒ xǐhuan",
+"我喜欢咖啡。": "Wǒ xǐhuan kāfēi.",
+"我不喜欢": "wǒ bù xǐhuan",
 "饿": "è",
 "我饿了。": "Wǒ è le.",
 "我渴了。": "Wǒ kě le.",
@@ -129,7 +129,7 @@
 "晚饭": "wǎnfàn",
 "好吃": "hǎochī",
 "请慢用！": "Qǐng mànyòng!",
-"买单，谢谢。": "Mǎidān, xièxiè.",
+"买单，谢谢。": "Mǎidān, xièxie.",
 "红色": "hóngsè",
 "蓝色": "lánsè",
 "绿色": "lǜsè",
@@ -152,14 +152,14 @@
 "小": "xiǎo",
 "新": "xīn",
 "旧": "jiù",
-"漂亮": "piàoliàng",
+"漂亮": "piàoliang",
 "坏": "huài",
 "我的手机是新的。": "Wǒ de shǒujī shì xīn de.",
 "一辆黑色的汽车": "yīliàng hēisè de qìchē",
 "汽车": "qìchē",
 "桌子": "zhuōzi",
 "椅子": "yǐzi",
-"非常漂亮": "fēicháng piàoliàng",
+"非常漂亮": "fēicháng piàoliang",
 "今天": "jīntiān",
 "明天": "míngtiān",
 "昨天": "zuótiān",
@@ -173,7 +173,7 @@
 "星期五": "xīngqīwǔ",
 "星期六": "xīngqīliù",
 "星期日": "xīngqīrì",
-"早上": "zǎoshàng",
+"早上": "zǎoshang",
 "中午": "zhōngwǔ",
 "傍晚": "bàngwǎn",
 "夜里": "yèlǐ",
@@ -238,7 +238,7 @@
 "尺寸": "chǐcùn",
 "鞋码": "xié mǎ",
 "您需要帮忙吗？": "Nín xūyào bāngmáng ma?",
-"我只是看看。": "Wǒ zhǐshì kànkàn.",
+"我只是看看。": "Wǒ zhǐshì kànkan.",
 "我可以试试吗？": "Wǒ kěyǐ shìshì ma?",
 "我要这个。": "Wǒ yào zhège.",
 "有别的颜色吗？": "Yǒu biéde yánsè ma?",
@@ -282,19 +282,19 @@
 "我迷路了。": "Wǒ mílù le.",
 "醒来": "xǐnglái",
 "起床": "qǐchuáng",
-"穿衣服": "chuānyīfú",
+"穿衣服": "chuān yīfu",
 "洗澡": "xǐzǎo",
 "工作": "gōngzuò",
 "睡觉": "shuìjiào",
-"我早上七点起床。": "Wǒ zǎoshàng qīdiǎn qǐchuáng.",
+"我早上七点起床。": "Wǒ zǎoshang qīdiǎn qǐchuáng.",
 "我吃早饭。": "Wǒ chī zǎofàn.",
 "我坐公交车去上班。": "Wǒ zuò gōngjiāochē qù shàngbān.",
-"我晚上回家。": "Wǒ wǎnshàng huíjiā.",
-"我睡得很晚。": "Wǒ shuì dé hěnwǎn.",
-"我早上喝茶。": "Wǒ zǎoshàng hēchá.",
+"我晚上回家。": "Wǒ wǎnshang huíjiā.",
+"我睡得很晚。": "Wǒ shuì de hěnwǎn.",
+"我早上喝茶。": "Wǒ zǎoshang hēchá.",
 "总是": "zǒngshì",
 "通常": "tōngcháng",
-"有时候": "yǒushíhòu",
+"有时候": "yǒu shíhou",
 "经常": "jīngcháng",
 "从不": "cóngbù",
 "很少": "hěnshǎo",
@@ -314,11 +314,11 @@
 "说话": "shuōhuà",
 "等": "děng",
 "喂，您是哪位？": "Wèi, nín shì nǎwèi?",
-"阿里先生在吗？": "Ālǐ xiānshēng zài ma?",
+"阿里先生在吗？": "Ālǐ xiānsheng zài ma?",
 "我晚点再打。": "Wǒ wǎndiǎn zài dǎ.",
 "您打错了。": "Nín dǎcuò le.",
 "电话占线。": "Diànhuà zhàn xiàn.",
-"请等一下。": "Qǐngděngyīxià.",
+"请等一下。": "Qǐng děng yīxià.",
 "我的手机快没电了。": "Wǒ de shǒujī kuài méidiàn le.",
 "我给你发信息。": "Wǒ gěi nǐ fā xìnxī.",
 "我听不到你的声音。": "Wǒ tīng bùdào nǐ de shēngyīn.",
@@ -327,7 +327,7 @@
 "我现在很忙。": "Wǒ xiànzài hěnmáng.",
 "你要去哪里？": "Nǐ yào qù nǎlǐ?",
 "在下雨。": "Zài xiàyǔ.",
-"我听不懂你说的话。": "Wǒ tīngbùdǒng nǐ shuō dehuà.",
+"我听不懂你说的话。": "Wǒ tīngbùdǒng nǐ shuō de huà.",
 "我来了": "wǒ lái le",
 "我去了": "wǒ qù le",
 "我看见了": "wǒ kànjiàn le",
@@ -337,15 +337,15 @@
 "你昨天做了什么？": "Nǐ zuótiān zuò le shénme?",
 "我待在家里。": "Wǒ dàizàijiālǐ.",
 "我看了一部电影。": "Wǒ kàn le yībù diànyǐng.",
-"我和朋友见面了。": "Wǒ hé péngyǒu jiànmiàn le.",
+"我和朋友见面了。": "Wǒ hé péngyou jiànmiàn le.",
 "我很累。": "Wǒ hěn lèi.",
 "我早早就睡了。": "Wǒ zǎozǎo jiù shuì le.",
 "上个星期": "shànggèxīngqī",
 "去年": "qùnián",
 "两天前": "liǎngtiān qián",
 "上个星期我们去了伊斯坦布尔。": "Shànggèxīngqī wǒmen qù le Yīsītǎnbù'ěr.",
-"你喜欢吗？": "Nǐ xǐhuān ma?",
-"我非常喜欢。": "Wǒ fēicháng xǐhuān.",
+"你喜欢吗？": "Nǐ xǐhuan ma?",
+"我非常喜欢。": "Wǒ fēicháng xǐhuan.",
 "他没来。": "Tā méi lái.",
 "我没听懂。": "Wǒ méi tīngdǒng.",
 "我忘了。": "Wǒ wàng le.",
@@ -391,7 +391,7 @@
 "更": "gèng",
 "最": "zuì",
 "更大": "gèng dà",
-"最漂亮": "zuì piàoliàng",
+"最漂亮": "zuì piàoliang",
 "火车比公交车快。": "Huǒchē bǐ gōngjiāochē kuài.",
 "这个更便宜。": "Zhège gèng piányi.",
 "山": "shān",
@@ -412,10 +412,10 @@
 "药": "yào",
 "流感": "liúgǎn",
 "咳嗽": "késòu",
-"您哪里不舒服？": "Nín nǎlǐ bù shūfú?",
+"您哪里不舒服？": "Nín nǎlǐ bù shūfu?",
 "我头疼。": "Wǒ tóuténg.",
 "我发烧了。": "Wǒ fāshāo le.",
-"我觉得不舒服。": "Wǒ juéde bù shūfú.",
+"我觉得不舒服。": "Wǒ juéde bù shūfu.",
 "你应该去看医生。": "Nǐ yīnggāi qù kàn yīshēng.",
 "祝你早日康复！": "Zhù nǐ zǎorìkāngfù!",
 "这个药一天吃两次。": "Zhège yào yītiān chī liǎngcì.",
@@ -430,7 +430,7 @@
 "杯子": "bēizi",
 "盘子": "pánzi",
 "勺子": "sháozi",
-"有空桌吗？": "Yǒukòng zhuō ma?",
+"有空桌吗？": "Yǒu kòng zhuō ma?",
 "可以给我菜单吗？": "Kěyǐ gěi wǒ càidān ma?",
 "您推荐什么？": "Nín tuījiàn shénme?",
 "我要扁豆汤。": "Wǒ yào biǎndòu tāng.",
@@ -464,7 +464,7 @@
 "我不能做": "wǒ bùnéng zuò",
 "我会说中文。": "Wǒhuì shuō Zhōngwén.",
 "你会开车吗？": "Nǐ huì kāichē ma?",
-"我得走了。": "Wǒ dé zǒu le.",
+"我得走了。": "Wǒ děi zǒu le.",
 "我必须做完这个。": "Wǒ bìxū zuò wán zhège.",
 "课": "kè",
 "考试": "kǎoshì",
@@ -486,10 +486,10 @@
 "一路平安！": "Yīlùpíng'ān!",
 "我有预订。": "Wǒ yǒu yùdìng.",
 "我想要一间双人房。": "Wǒ xiǎngyào yījiān shuāngrénfáng.",
-"我住三个晚上。": "Wǒ zhù sāngè wǎnshàng.",
+"我住三个晚上。": "Wǒ zhù sāngè wǎnshang.",
 "包括早餐吗？": "Bāokuò zǎocān ma?",
 "上网密码是什么？": "Shàngwǎng mìmǎ shì shénme?",
-"我可以看看房间吗？": "Wǒ kěyǐ kànkàn fángjiān ma?",
+"我可以看看房间吗？": "Wǒ kěyǐ kànkan fángjiān ma?",
 "您能帮我吗？": "Nín néng bāng wǒ ma?",
 "我的护照丢了。": "Wǒ de hùzhào diū le.",
 "空调坏了。": "Kōngtiáo huài le.",
@@ -508,8 +508,8 @@
 "有哪些颜色？": "Yǒu nǎxiē yánsè?",
 "您能寄一个样品吗？": "Nín néng jì yīgè yàngpǐn ma?",
 "质量怎么样？": "Zhìliàng zěnmeyàng?",
-"什么时候能做好？": "Shénme shíhòu néng zuòhǎo?",
-"送货要多长时间？": "Sònghuò yào duōzhǎngshíjiān?",
+"什么时候能做好？": "Shénme shíhou néng zuòhǎo?",
+"送货要多长时间？": "Sònghuò yào duō cháng shíjiān?",
 "你们发货到乌兹别克斯坦吗？": "Nǐmen fāhuò dào Wūzībiékèsītǎn ma?",
 "我怎么汇款？": "Wǒ zěnme huìkuǎn?",
 "现在付一半，以后付一半。": "Xiànzài fù yībàn, yǐhòu fù yībàn.",
@@ -521,24 +521,24 @@
 "你去过中国吗？": "Nǐ qùguò Zhōngguó ma?",
 "我去过两次。": "Wǒ qùguò liǎngcì.",
 "我这辈子从来没见过海。": "Wǒ zhèbèizi cóngláiméi jiàn guò hǎi.",
-"我小时候住在农村。": "Wǒ xiǎoshíhòu zhù zài nóngcūn.",
-"以前每年夏天我们都去爷爷家。": "Yǐqián měinián xiàtiān wǒmen dōu qù yéyé jiā.",
+"我小时候住在农村。": "Wǒ xiǎo shíhou zhù zài nóngcūn.",
+"以前每年夏天我们都去爷爷家。": "Yǐqián měinián xiàtiān wǒmen dōu qù yéye jiā.",
 "我永远不会忘记那一天。": "Wǒ yǒngyuǎn bùhuì wàngjì nà yītiān.",
 "首先": "shǒuxiān",
 "然后": "ránhòu",
-"那时候": "nà shíhòu",
+"那时候": "nà shíhou",
 "突然": "tūrán",
 "最后": "zuìhòu",
 "记得": "jìde",
-"我到的时候，他们已经走了。": "Wǒ dào de shíhòu, tāmen yǐjīng zǒu le.",
-"我在路上走的时候看见了他。": "Wǒ zài lùshàng zǒu de shíhòu kànjiàn le tā.",
+"我到的时候，他们已经走了。": "Wǒ dào de shíhou, tāmen yǐjīng zǒu le.",
+"我在路上走的时候看见了他。": "Wǒ zài lùshàng zǒu de shíhou kànjiàn le tā.",
 "我打开门，吃了一惊。": "Wǒ dǎkāimén, chī le yī jīng.",
 "原来大家都在等我。": "Yuánlái dàjiā dōu zài děng wǒ.",
 "我们笑了很久。": "Wǒmen xiào le hěnjiǔ.",
 "要是你也在就好了。": "Yàoshì nǐ yě zài jiù hǎo le.",
 "在我看来": "zàiwǒkànlái",
 "在你看来": "zàinǐkànlái",
-"你说得对": "nǐ shuōdéduì",
+"你说得对": "nǐ shuō de duì",
 "我同意": "wǒ tóngyì",
 "我不同意": "wǒ bù tóngyì",
 "我不确定": "wǒ bù quèdìng",
@@ -590,9 +590,9 @@
 "我非常激动。": "Wǒ fēicháng jīdòng.",
 "我想你。": "Wǒ xiǎng nǐ.",
 "我为此非常高兴。": "Wǒ wèicǐ fēichánggāoxìng.",
-"对不起，我不知道。": "Duìbùqǐ, wǒ bù zhīdào.",
+"对不起，我不知道。": "Duìbuqǐ, wǒ bù zhīdào.",
 "我不是故意伤害你的。": "Wǒ bùshì gùyìshānghài nǐ de.",
-"没关系。": "Méiguānxì.",
+"没关系。": "Méi guānxi.",
 "我一直在你身边。": "Wǒ yīzhí zài nǐ shēnbiān.",
 "别难过，会过去的。": "Biénánguò, huì guòqù de.",
 "请节哀。": "Qǐng jié'āi.",
@@ -602,7 +602,7 @@
 "真的": "zhēnde",
 "谎话": "huǎnghuà",
 "分享": "fēnxiǎng",
-"你听说这个消息了吗？": "Nǐ tīngshuō zhège xiāoxī le ma?",
+"你听说这个消息了吗？": "Nǐ tīngshuō zhège xiāoxi le ma?",
 "他说他明天来。": "Tā shuō tā míngtiān lái.",
 "他让我等。": "Tā ràng wǒ děng.",
 "我不知道他住在哪里。": "Wǒ bù zhīdào tā zhù zài nǎlǐ.",
@@ -625,7 +625,7 @@
 "我以前在商店工作过。": "Wǒ yǐqián zài shāngdiàn gōngzuò guò.",
 "您为什么想要这份工作？": "Nín wèishénme xiǎngyào zhèfèn gōngzuò?",
 "我想学习新东西。": "Wǒ xiǎng xuéxí xīn dōngxī.",
-"您什么时候可以开始？": "Nín shénme shíhòu kěyǐ kāishǐ?",
+"您什么时候可以开始？": "Nín shénme shíhou kěyǐ kāishǐ?",
 "合同": "hétóng",
 "签名": "qiānmíng",
 "全职": "quánzhí",
@@ -665,9 +665,9 @@
 "今日事，今日毕。": "Jīnrì shì, jīnrìbì.",
 "人多力量大。": "Rén duō lìliàng dà.",
 "患难见真情。": "Huànnànjiànzhēnqíng.",
-"留着吧，总有一天用得上。": "Liú zhe ba, zǒngyǒuyītiān yòngdéshàng.",
+"留着吧，总有一天用得上。": "Liú zhe ba, zǒngyǒuyītiān yòng de shàng.",
 "良言一句三冬暖。": "Liángyán yījù sān dōngnuǎn.",
-"你好！我是阿齐兹。你叫什么名字？": "Nǐhǎo! Wǒ shì Āqízī. Nǐ jiào shénme míngzì?",
+"你好！我是阿齐兹。你叫什么名字？": "Nǐhǎo! Wǒ shì Āqízī. Nǐ jiào shénme míngzi?",
 "我叫玛迪娜。很高兴认识你。": "Wǒ jiào Mǎdínà. Hěn gāoxìng rènshí nǐ.",
 "我也很高兴。你是哪里人？": "Wǒ yě hěn gāoxìng. Nǐ shì nǎlǐ rén?",
 "我是乌兹别克斯坦人。你呢？": "Wǒ shì Wūzībiékèsītǎn rén. Nǐ ne?",
@@ -675,23 +675,23 @@
 "不，我是老师。": "Bù, wǒ shì lǎoshī.",
 "太好了！回头见。": "Tàihǎole! Huítóujiàn.",
 "再见，阿齐兹！": "Zàijiàn, Āqízī!",
-"我的名字叫玛迪娜。": "Wǒ de míngzì jiào Mǎdínà.",
+"我的名字叫玛迪娜。": "Wǒ de míngzi jiào Mǎdínà.",
 "我二十五岁。": "Wǒ èrshíwǔsuì.",
 "我住在安集延。": "Wǒ zhù zài Ānjíyán.",
 "我在学校工作。": "Wǒ zài xuéxiào gōngzuò.",
-"我喜欢我的工作。": "Wǒ xǐhuān wǒ de gōngzuò.",
+"我喜欢我的工作。": "Wǒ xǐhuan wǒ de gōngzuò.",
 "这是谁，扎丽娜？": "Zhè shì shuí, Zhālìnà?",
-"这是我哥哥。他叫贾苏尔。": "Zhè shì wǒ gēgē. Tā jiào Jiǎsū'ěr.",
+"这是我哥哥。他叫贾苏尔。": "Zhè shì wǒ gēge. Tā jiào Jiǎsū'ěr.",
 "这位女士呢？": "Zhèwèi nǚshì ne?",
-"你家人真多！": "Nǐjiā rén zhēn duō!",
-"对，我们家有六口人。你有姐姐吗？": "Duì, wǒmen jiā yǒu liùkǒu rén. Nǐ yǒu jiějiě ma?",
+"你家人真多！": "Nǐjiā rén zhēnduō!",
+"对，我们家有六口人。你有姐姐吗？": "Duì, wǒmen jiā yǒu liùkǒu rén. Nǐ yǒu jiějie ma?",
 "没有，但是我有一个弟弟。": "Méiyǒu, dànshì wǒ yǒu yīgè dìdi.",
 "他多大了？": "Tā duō dà le?",
 "他十二岁。": "Tā shí'èrsuì.",
 "我们家是个大家庭。": "Wǒmen jiā shì gè dàjiātíng.",
-"爸爸是医生，妈妈是家庭主妇。": "Bàbà shì yīshēng, māmā shì jiātíngzhǔfù.",
-"我有两个哥哥和一个妹妹。": "Wǒ yǒu liǎnggè gēgē hé yīgè mèimèi.",
-"晚上我们一起喝茶。": "Wǎnshàng wǒmen yīqǐ hēchá.",
+"爸爸是医生，妈妈是家庭主妇。": "Bàba shì yīshēng, māma shì jiātíngzhǔfù.",
+"我有两个哥哥和一个妹妹。": "Wǒ yǒu liǎnggè gēge hé yīgè mèimei.",
+"晚上我们一起喝茶。": "Wǎnshang wǒmen yīqǐ hēchá.",
 "欢迎光临！您要点什么？": "Huānyíngguānglín! Nín yàodiǎn shénme?",
 "请给我一杯咖啡。": "Qǐng gěi wǒ yībēi kāfēi.",
 "加牛奶吗？": "Jiā niúnǎi ma?",
@@ -699,21 +699,21 @@
 "有。您还要别的吗？": "Yǒu. Nín háiyào biéde ma?",
 "再来一块蛋糕。一共多少钱？": "Zài lái yīkuài dàngāo. Yīgòng duōshǎoqián?",
 "五美元。": "Wǔměiyuán.",
-"给您。谢谢！": "Gěi nín. Xièxiè!",
+"给您。谢谢！": "Gěi nín. Xièxie!",
 "这是一家小咖啡馆。": "Zhè shì yījiā xiǎo kāfēiguǎn.",
 "咖啡又好喝又便宜。": "Kāfēi yòu hǎohē yòu piányi.",
 "我每天都来这里。": "Wǒ měitiān dōu lái zhèlǐ.",
 "我一边看书一边喝茶。": "Wǒ yībiān kànshū yībiān hēchá.",
 "请问，现在几点？": "Qǐngwèn, xiànzài jǐdiǎn?",
 "三点。": "Sāndiǎn.",
-"谢谢。几点上课？": "Xièxiè. Jǐdiǎn shàngkè?",
+"谢谢。几点上课？": "Xièxie. Jǐdiǎn shàngkè?",
 "四点。": "Sìdiǎn.",
 "今天星期三。": "Jīntiān xīngqīsān.",
 "那明天没有课！": "Nà míngtiān méiyǒu kè!",
 "对，明天我们休息。": "Duì, míngtiān wǒmen xiūxī.",
 "星期一和星期五我有语言课。": "Xīngqīyī hé xīngqīwǔ wǒ yǒu yǔyán kè.",
 "四点上课。": "Sìdiǎn shàngkè.",
-"星期六我和朋友见面。": "Xīngqīliù wǒ hé péngyǒu jiànmiàn.",
+"星期六我和朋友见面。": "Xīngqīliù wǒ hé péngyou jiànmiàn.",
 "星期天我在家休息。": "Xīngqītiān wǒ zàijiā xiūxī.",
 "对，我在找一件白衬衫。": "Duì, wǒ zài zhǎo yījiàn báichènshān.",
 "要什么尺寸？": "Yào shénme chǐcùn?",
@@ -722,8 +722,8 @@
 "很合身。多少钱？": "Hěn héshēn. Duōshǎoqián?",
 "二十美元。": "Èrshí měiyuán.",
 "好，我买了。": "Hǎo, wǒ mǎi le.",
-"这家店有很多衣服。": "Zhèjiā diàn yǒu hěnduō yīfú.",
-"衬衫很漂亮，但是有点贵。": "Chènshān hěnpiàoliàng, dànshì yǒudiǎn guì.",
+"这家店有很多衣服。": "Zhèjiā diàn yǒu hěnduō yīfu.",
+"衬衫很漂亮，但是有点贵。": "Chènshān hěn piàoliang, dànshì yǒudiǎn guì.",
 "今天打折。": "Jīntiān dǎzhé.",
 "我买了两件衬衫和一双鞋。": "Wǒ mǎi le liǎngjiàn chènshān hé yīshuāng xié.",
 "请问，地铁站在哪里？": "Qǐngwèn, dìtiězhàn zài nǎlǐ?",
@@ -738,16 +738,16 @@
 "地铁站非常近。": "Dìtiězhàn fēicháng jìn.",
 "扎丽娜，你几点起床？": "Zhālìnà, nǐ jǐdiǎn qǐchuáng?",
 "我六点起床。你呢？": "Wǒ liùdiǎn qǐchuáng. Nǐ ne?",
-"我八点。你早上做什么？": "Wǒ bādiǎn. Nǐ zǎoshàng zuò shénme?",
+"我八点。你早上做什么？": "Wǒ bādiǎn. Nǐ zǎoshang zuò shénme?",
 "我先跑步，然后吃早饭。": "Wǒ xiān pǎobù, ránhòu chī zǎofàn.",
 "你每天都跑步吗？": "Nǐ měitiān dōu pǎobù ma?",
 "不，一个星期三次。": "Bù, yīgè xīngqīsān cì.",
-"晚上呢？": "Wǎnshàng ne?",
-"我看看书，早点睡觉。": "Wǒ kànkànshū, zǎodiǎn shuìjiào.",
+"晚上呢？": "Wǎnshang ne?",
+"我看看书，早点睡觉。": "Wǒ kànkan shū, zǎodiǎn shuìjiào.",
 "我每天七点起床。": "Wǒ měitiān qīdiǎn qǐchuáng.",
 "我吃了早饭就去上班。": "Wǒ chī le zǎofàn jiù qù shàngbān.",
 "我六点回家。": "Wǒ liùdiǎn huíjiā.",
-"晚上我和家人一起吃饭。": "Wǎnshàng wǒ hé jiārén yīqǐ chīfàn.",
+"晚上我和家人一起吃饭。": "Wǎnshang wǒ hé jiārén yīqǐ chīfàn.",
 "喂，玛迪娜在吗？": "Wèi, Mǎdínà zài ma?",
 "不在，她现在不在家。您是哪位？": "Bùzài, tā xiànzài bù zàijiā. Nín shì nǎwèi?",
 "我是萨尔多尔，她的同事。": "Wǒ shì Sà'ěrduō'ěr, tā de tóngshì.",
@@ -761,30 +761,30 @@
 "明天不开会。": "Míngtiān bù kāihuì.",
 "他晚点会再打来。": "Tā wǎndiǎn huì zài dǎ lái.",
 "阿齐兹，你周末做什么了？": "Āqízī, nǐ zhōumò zuò shénme le?",
-"我和朋友去爬山了。": "Wǒ hé péngyǒu qù páshān le.",
+"我和朋友去爬山了。": "Wǒ hé péngyou qù páshān le.",
 "真棒！天气怎么样？": "Zhēnbàng! Tiānqì zěnmeyàng?",
 "很冷，但是有太阳。你呢？": "Hěn lěng, dànshì yǒu tàiyáng. Nǐ ne?",
-"我在家，有点不舒服。": "Wǒ zàijiā, yǒudiǎn bù shūfú.",
+"我在家，有点不舒服。": "Wǒ zàijiā, yǒudiǎn bù shūfu.",
 "真可惜！现在好了吗？": "Zhēn kěxī! Xiànzài hǎolema?",
 "好多了。下次我也去。": "Hǎoduō le. Xiàcì wǒ yě qù.",
 "当然，我们一起去！": "Dāngrán, wǒmen yīqǐ qù!",
-"上个星期六我们去爬山了。": "Shàng gè xīngqīliù wǒmen qù páshān le.",
+"上个星期六我们去爬山了。": "Shànggèxīngqī liù wǒmen qù páshān le.",
 "我们一大早就坐上了公交车。": "Wǒmen yīdàzǎo jiù zuò shàng le gōngjiāochē.",
 "山上有雪。": "Shānshàng yǒu xuě.",
 "我们喝了热茶，拍了很多照片。": "Wǒmen hē le rèchá, pāi le hěnduō zhàopiān.",
 "我们很累，但是很开心。": "Wǒmen hěn lèi, dànshì hěn kāixīn.",
-"您好。您哪里不舒服？": "Nínhǎo. Nín nǎlǐ bù shūfú?",
+"您好。您哪里不舒服？": "Nínhǎo. Nín nǎlǐ bù shūfu?",
 "我嗓子疼，还咳嗽。": "Wǒ sǎngziténg, hái késòu.",
-"从什么时候开始的？": "Cóng shénme shíhòu kāishǐ de?",
+"从什么时候开始的？": "Cóng shénme shíhou kāishǐ de?",
 "三天了。": "Sāntiān le.",
 "发烧吗？": "Fāshāo ma?",
 "昨天发烧，今天不烧了。": "Zuótiān fāshāo, jīntiān bù shāo le.",
 "这是感冒。好好休息，多喝水。": "Zhè shì gǎnmào. Hǎohǎo xiūxī, duōhēshuǐ.",
-"谢谢医生。": "Xièxiè yīshēng.",
+"谢谢医生。": "Xièxie yīshēng.",
 "健康非常重要。": "Jiànkāng fēicháng zhòngyào.",
 "每天至少应该走半个小时。": "Měitiān zhìshǎo yīnggāi zǒu bàngè xiǎoshí.",
 "多吃水果和蔬菜。": "Duō chīshuǐguǒ hé shūcài.",
-"早点睡，睡个好觉。": "Zǎodiǎn shuì, shuì gè hǎo jué.",
+"早点睡，睡个好觉。": "Zǎodiǎn shuì, shuì gè hǎo jiào.",
 "欢迎光临。几位？": "Huānyíngguānglín. Jǐwèi?",
 "两位。有靠窗的位子吗？": "Liǎngwèi. Yǒu kàochuāng de wèizi ma?",
 "有，这边请。这是菜单。": "Yǒu, zhèbiān qǐng. Zhè shì càidān.",
@@ -794,35 +794,35 @@
 "请给我鱼和沙拉。": "Qǐng gěi wǒ yú hé shālā.",
 "好的。十五分钟后就好。": "Hǎo de. Shíwǔfēnzhōng hòu jiù hǎo.",
 "昨天我们去了一家新餐厅。": "Zuótiān wǒmen qù le yījiā xīn cāntīng.",
-"人很多，我们等了一会儿。": "Rén hěnduō, wǒmen děng le yīhuì'er.",
+"人很多，我们等了一会儿。": "Rén hěnduō, wǒmen děng le yīhuìr.",
 "菜很好吃，但是量很少。": "Cài hěn hǎochī, dànshì liàng hěnshǎo.",
 "甜点最好吃。": "Tiándiǎn zuì hǎochī.",
 "请出示您的护照。": "Qǐng chūshì nín de hùzhào.",
 "您有几个行李箱？": "Nín yǒu jǐgè xínglǐxiāng?",
 "一个。这个包可以随身带吗？": "Yīgè. Zhège bāo kěyǐ suíshēndài ma?",
 "可以。要靠窗还是靠过道？": "Kěyǐ. Yào kàochuāng háishì kào guòdào?",
-"靠窗，谢谢。飞机准时起飞吗？": "Kàochuāng, xièxiè. Fēijī zhǔnshí qǐfēi ma?",
+"靠窗，谢谢。飞机准时起飞吗？": "Kàochuāng, xièxie. Fēijī zhǔnshí qǐfēi ma?",
 "不，晚点半个小时。": "Bù, wǎndiǎn bàngè xiǎoshí.",
-"明白了。谢谢。": "Míngbái le. Xièxiè.",
+"明白了。谢谢。": "Míngbái le. Xièxie.",
 "下个月我要去伊斯坦布尔。": "Xiàgèyuè wǒ yào qù Yīsītǎnbù'ěr.",
 "我在网上买了机票。": "Wǒ zài wǎngshàng mǎi le jīpiào.",
 "我要在酒店住三天。": "Wǒ yào zài jiǔdiàn zhù sāntiān.",
 "我想看大海和老街。": "Wǒ xiǎng kàn dàhǎi hé lǎojiē.",
 "欢迎光临！您有预订吗？": "Huānyíngguānglín! Nín yǒu yùdìng ma?",
-"有，名字是扎丽娜。住两个晚上。": "Yǒu, míngzì shì Zhālìnà. Zhù liǎnggè wǎnshàng.",
+"有，名字是扎丽娜。住两个晚上。": "Yǒu, míngzi shì Zhālìnà. Zhù liǎnggè wǎnshang.",
 "这是您的钥匙，三楼。": "Zhè shì nín de yàoshi, sān lóu.",
-"有电梯吗？我的行李箱很重。": "Yǒu diàntī ma? Wǒ de xínglǐxiāng hěn zhòng.",
+"有电梯吗？我的行李箱很重。": "Yǒu diàntī ma? Wǒ de xínglǐxiāng hěnzhòng.",
 "有，在左边。早餐从七点到十点。": "Yǒu, zài zuǒbiān. Zǎocān cóng qīdiǎn dào shídiǎn.",
 "无线网密码是什么？": "Wúxiànwǎng mìmǎ shì shénme?",
 "写在钥匙旁边的纸上。": "Xiě zài yàoshi pángbiān de zhǐ shàng.",
-"谢谢，晚安！": "Xièxiè, wǎn'ān!",
+"谢谢，晚安！": "Xièxie, wǎn'ān!",
 "酒店离海很近。": "Jiǔdiàn líhǎi hěn jìn.",
 "房间又干净又明亮。": "Fángjiān yòu gānjìng yòu míngliàng.",
 "工作人员非常热情。": "Gōngzuòrényuán fēicháng rèqíng.",
-"只是晚上街上有点吵。": "Zhǐshì wǎnshàng jiēshàng yǒudiǎn chǎo.",
+"只是晚上街上有点吵。": "Zhǐshì wǎnshang jiēshàng yǒudiǎn chǎo.",
 "明天是玛迪娜的生日。": "Míngtiān shì Mǎdínà de shēngrì.",
 "真的吗？我们送她什么？": "Zhēnde ma? Wǒmen sòng tā shénme?",
-"她喜欢书。": "Tā xǐhuān shū.",
+"她喜欢书。": "Tā xǐhuan shū.",
 "好主意。蛋糕我来做。": "Hǎo zhǔyì. Dàngāo wǒ lái zuò.",
 "我去买花和气球。": "Wǒ qù mǎi huā hé qìqiú.",
 "我们几点集合？": "Wǒmen jǐdiǎn jíhé?",
@@ -830,19 +830,19 @@
 "好，我谁也不告诉。": "Hǎo, wǒ shuí yě bù gàosù.",
 "亲爱的玛迪娜，生日快乐！": "Qīn'ài de Mǎdínà, shēngrìkuàilè!",
 "我们祝你健康幸福。": "Wǒmen zhù nǐ jiànkāng xìngfú.",
-"你是一个非常好的朋友。": "Nǐ shì yīgè fēicháng hǎo de péngyǒu.",
+"你是一个非常好的朋友。": "Nǐ shì yīgè fēicháng hǎo de péngyou.",
 "愿你永远这样微笑！": "Yuàn nǐ yǒngyuǎn zhèyàng wēixiào!",
 "萨尔多尔，你的新工作怎么样？": "Sà'ěrduō'ěr, nǐ de xīn gōngzuò zěnmeyàng?",
 "不错，就是有点远。": "Bùcuò, jiùshì yǒudiǎn yuǎn.",
-"路上要多长时间？": "Lùshàng yào duōzhǎngshíjiān?",
-"坐公交车一个小时。地铁更快，但是很挤。": "Zuò gōngjiāochē yīgè xiǎoshí. Dìtiě gèng kuài, dànshì hěnjǐ.",
+"路上要多长时间？": "Lùshàng yào duō cháng shíjiān?",
+"坐公交车一个小时。地铁更快，但是很挤。": "Zuò gōngjiāochē yīgè xiǎoshí. Dìtiě gèngkuài, dànshì hěnjǐ.",
 "同事们怎么样？": "Tóngshì men zěnmeyàng?",
 "非常热情。他们常常帮我。": "Fēicháng rèqíng. Tāmen chángcháng bāng wǒ.",
 "这才是最重要的！": "Zhè cái shì zuì zhòngyào de!",
-"没错。工作我也学得很快。": "Méicuò. Gōngzuò wǒ yě xué dé hěnkuài.",
+"没错。工作我也学得很快。": "Méicuò. Gōngzuò wǒ yě xué de hěnkuài.",
 "一个月前我开始了新工作。": "Yīgèyuè qián wǒ kāishǐ le xīn gōngzuò.",
 "工作九点开始，六点结束。": "Gōngzuò jiǔdiǎn kāishǐ, liùdiǎn jiéshù.",
-"开始的时候很难，现在容易多了。": "Kāishǐ de shíhòu hěn nán, xiànzài róngyì duō le.",
+"开始的时候很难，现在容易多了。": "Kāishǐ de shíhou hěn nán, xiànzài róngyì duō le.",
 "我每天都学到新东西。": "Wǒ měitiān dōu xuédào xīn dōngxī.",
 "阿齐兹，你明天做什么？": "Āqízī, nǐ míngtiān zuò shénme?",
 "我想去公园踢足球。": "Wǒ xiǎng qù gōngyuán tīzúqiú.",
@@ -854,30 +854,30 @@
 "说定了！别忘了带伞。": "Shuōdìngle! Biéwàngle dài sǎn.",
 "我们的城市有四个季节。": "Wǒmen de chéngshì yǒu sìgè jìjié.",
 "夏天很热，冬天很冷。": "Xiàtiān hěn rè, dōngtiān hěn lěng.",
-"我最喜欢春天。": "Wǒ zuì xǐhuān chūntiān.",
+"我最喜欢春天。": "Wǒ zuì xǐhuan chūntiān.",
 "春天树上开满了花。": "Chūntiān shùshàng kāimǎn le huā.",
 "请您简单介绍一下自己。": "Qǐng nín jiǎndān jièshào yīxià zìjǐ.",
 "我做销售工作已经五年了。": "Wǒ zuò xiāoshòu gōngzuò yǐjīng wǔnián le.",
 "您为什么想换工作？": "Nín wèishénme xiǎng huàn gōngzuò?",
-"我想积累新的经验，而且我很喜欢贵公司。": "Wǒ xiǎng jīlěi xīn de jīngyàn, érqiě wǒ hěn xǐhuān guì gōngsī.",
+"我想积累新的经验，而且我很喜欢贵公司。": "Wǒ xiǎng jīlěi xīn de jīngyàn, érqiě wǒ hěn xǐhuan guì gōngsī.",
 "您会说哪些语言？": "Nín huì shuō nǎxiē yǔyán?",
 "乌兹别克语、俄语和一点儿英语。": "Wūzībiékè yǔ, Éyǔ hé yīdiǎn'ér Yīngyǔ.",
-"如果我们录用您，您什么时候可以开始？": "Rúguǒ wǒmen lùyòng nín, nín shénme shíhòu kěyǐ kāishǐ?",
+"如果我们录用您，您什么时候可以开始？": "Rúguǒ wǒmen lùyòng nín, nín shénme shíhou kěyǐ kāishǐ?",
 "从下个月初开始。": "Cóng xiàgèyuè chū kāishǐ.",
 "面试要好好准备。": "Miànshì yào hǎohǎo zhǔnbèi.",
 "先了解一下公司的情况。": "Xiān liǎojiě yīxià gōngsī de qíngkuàng.",
 "回答问题要简短清楚。": "Huídá wèntí yào jiǎnduǎn qīngchǔ.",
-"如果不知道，就诚实地说出来。": "Rúguǒ bù zhīdào, jiù chéngshí dì shuō chūlái.",
+"如果不知道，就诚实地说出来。": "Rúguǒ bù zhīdào, jiù chéngshí de shuō chūlái.",
 "最后别忘了提问。": "Zuìhòu biéwàngle tíwèn.",
-"我的手机开不了机。您能看看吗？": "Wǒ de shǒujī kāi bùliǎo jī. Nín néng kànkàn ma?",
+"我的手机开不了机。您能看看吗？": "Wǒ de shǒujī kāi bùliǎo jī. Nín néng kànkan ma?",
 "当然可以。掉进水里了吗？": "Dāngrán kěyǐ. Diào jìnshuǐ lǐ le ma?",
 "没有，但是昨天掉在地上了。": "Méiyǒu, dànshì zuótiān diào zài dìshàng le.",
 "屏幕没坏，所以可能是电池的问题。": "Píngmù méi huài, suǒyǐ kěnéng shì diànchí de wèntí.",
 "我的照片不会丢吧？": "Wǒ de zhàopiān bùhuì diū ba?",
 "别担心，您的数据都会保留。": "Bié dānxīn, nín de shùjù dōu huì bǎoliú.",
-"要多少钱？什么时候能修好？": "Yào duōshǎoqián? Shénme shíhòu néng xiūhǎo?",
+"要多少钱？什么时候能修好？": "Yào duōshǎoqián? Shénme shíhou néng xiūhǎo?",
 "三十美元。明天下午可以来取。": "Sānshí měiyuán. Míngtiān xiàwǔ kěyǐ lái qǔ.",
-"您想让手机用得更久吗？": "Nín xiǎng ràng shǒujī yòng dé gèng jiǔ ma?",
+"您想让手机用得更久吗？": "Nín xiǎng ràng shǒujī yòng de gèng jiǔ ma?",
 "不要把它放在太热的地方。": "Bùyào bǎ tā fàngzài tài rè de dìfāng.",
 "及时更新应用程序。": "Jíshí gēngxīn yìngyòngchéngxù.",
 "重要的照片要备份。": "Zhòngyào de zhàopiān yào bèifèn.",
@@ -894,13 +894,13 @@
 "货物三个工作日内准备好。": "Huòwù sāngè gōngzuòrìnèi zhǔnbèi hǎo.",
 "发货后，我们会把快递单号发给您。": "Fāhuò hòu, wǒmen huì bǎ kuàidì dānhào fāgěinín.",
 "如有问题，请联系我们。": "Rú yǒu wèntí, qǐng liánxì wǒmen.",
-"扎丽娜，你怎么学得这么快？": "Zhālìnà, nǐ zěnme xué dé zhème kuài?",
+"扎丽娜，你怎么学得这么快？": "Zhālìnà, nǐ zěnme xué de zhème kuài?",
 "我每天练习二十分钟。": "Wǒ měitiān liànxí èrshífēnzhōng.",
 "只有二十分钟？": "Zhǐyǒu èrshífēnzhōng?",
 "对，重要的是不要中断。": "Duì, zhòngyào de shì bùyào zhōngduàn.",
 "我怕说错，不好意思。": "Wǒ pà shuōcuò, bùhǎoyìsī.",
 "不犯错就学不会。我也错过很多次。": "Bù fàncuò jiùxué bùhuì. Wǒ yě cuòguò hěn duōcì.",
-"你说得对。我今天就开始！": "Nǐ shuōdéduì. Wǒ jīntiān jiù kāishǐ!",
+"你说得对。我今天就开始！": "Nǐ shuō de duì. Wǒ jīntiān jiù kāishǐ!",
 "如果你愿意，我们一起练习口语。": "Rúguǒ nǐ yuànyì, wǒmen yīqǐ liànxí kǒuyǔ.",
 "学一门新语言，就是打开一扇新的门。": "Xué yīmén xīn yǔyán, jiùshì dǎkāi yīshàn xīn de mén.",
 "先记住最有用的单词。": "Xiān jìzhù zuì yǒuyòng de dāncí.",
@@ -914,7 +914,7 @@
 "在农村，人们互相都认识。": "Zài nóngcūn, rénmen hùxiāng dōu rènshí.",
 "对，这是很大的优点。": "Duì, zhè shì hěndà de yōudiǎn.",
 "也许城市附近的村子最好。": "Yěxǔ chéngshì fùjìn de cūnzi zuìhǎo.",
-"这个想法我喜欢！": "Zhège xiǎngfǎ wǒ xǐhuān!",
+"这个想法我喜欢！": "Zhège xiǎngfǎ wǒ xǐhuan!",
 "很多人为了找工作搬到城市。": "Hěnduō rén wèile zhǎo gōngzuò bāndào chéngshì.",
 "城市机会多，但是生活费用高。": "Chéngshì jīhuì duō, dànshì shēnghuófèiyòng gāo.",
 "农村空气干净，生活更安静。": "Nóngcūn kōngqì gānjìng, shēnghuó gèng ānjìng.",
@@ -929,34 +929,34 @@
 "啊，我的电话响了。是火车站！": "A, wǒ de diànhuàxiǎng le. Shì huǒchēzhàn!",
 "有一天，我在公交车上丢了钱包。": "Yǒu yītiān, wǒ zài gōngjiāochē shàng diū le qiánbāo.",
 "我以为再也找不到了。": "Wǒ yǐwéi zàiyě zhǎo bùdào le.",
-"可是晚上一个陌生人给我打了电话。": "Kěshì wǎnshàng yīgè mòshēngrén gěi wǒ dǎ le diànhuà.",
+"可是晚上一个陌生人给我打了电话。": "Kěshì wǎnshang yīgè mòshēngrén gěi wǒ dǎ le diànhuà.",
 "他捡到了钱包，看到了里面我的号码。": "Tā jiǎn dào le qiánbāo, kàndào le lǐmiàn wǒ de hàomǎ.",
 "世界上还是好人多。": "Shìjiè shàng háishì hǎorén duō.",
 "你为什么带自己的袋子去市场？": "Nǐ wèishénme dài zìjǐ de dàizi qù shìchǎng?",
-"为了少用塑料袋。": "Wèile shǎo yòng sùliàodài.",
+"为了少用塑料袋。": "Wèile shǎoyòng sùliàodài.",
 "一个人能改变什么？": "Yīgè rén néng gǎibiàn shénme?",
 "如果大家都这么说，什么都不会改变。": "Rúguǒ dàjiā dōu zhème shuō, shénme dōu bùhuì gǎibiàn.",
-"你说得对。还能做些什么？": "Nǐ shuōdéduì. Hái néng zuò xiē shénme?",
+"你说得对。还能做些什么？": "Nǐ shuō de duì. Hái néng zuò xiē shénme?",
 "节约水电，种树。": "Jiéyuē shuǐdiàn, zhòngshù.",
 "春天我们一起去公园种树好吗？": "Chūntiān wǒmen yīqǐ qù gōngyuán zhòngshù hǎo ma?",
-"太好了！把朋友们也叫上。": "Tàihǎole! Bǎ péngyǒu men yě jiào shàng.",
+"太好了！把朋友们也叫上。": "Tàihǎole! Bǎ péngyou men yě jiào shàng.",
 "地球是我们共同的家。": "Dìqiú shì wǒmen gòngtóng de jiā.",
 "每年有成吨的塑料流入大海。": "Měinián yǒuchéng dūn de sùliào liúrù dàhǎi.",
 "但是小小的习惯也有帮助。": "Dànshì xiǎoxiǎode xíguàn yě yǒu bāngzhù.",
 "请随手关灯，不要浪费水。": "Qǐng suíshǒuguāndēng, bùyào làngfèi shuǐ.",
-"今天种下的树，明天会带来阴凉。": "Jīntiān zhǒng xià de shù, míngtiān huì dàilái yīnliáng.",
+"今天种下的树，明天会带来阴凉。": "Jīntiān zhòngxià de shù, míngtiān huì dàilái yīnliáng.",
 "请进，请进！我们一直在等您。": "Qǐngjìn, qǐngjìn! Wǒmen yīzhí zài děng nín.",
-"谢谢您的邀请。这是一点小礼物。": "Xièxiènín de yāoqǐng. Zhè shì yīdiǎn xiǎo lǐwù.",
+"谢谢您的邀请。这是一点小礼物。": "Xièxie nín de yāoqǐng. Zhè shì yīdiǎn xiǎo lǐwù.",
 "您太客气了！请坐，茶已经好了。": "Nín tài kèqì le! Qǐng zuò, chá yǐjīng hǎo le.",
-"这桌菜真漂亮！都是您自己做的吗？": "Zhè zhuō cài zhēn piàoliàng! Dōu shì nín zìjǐ zuò de ma?",
+"这桌菜真漂亮！都是您自己做的吗？": "Zhè zhuō cài zhēn piàoliang! Dōu shì nín zìjǐ zuò de ma?",
 "抓饭是我丈夫做的，烤包子是我做的。": "Zhuāfàn shì wǒ zhàngfū zuò de, kǎo bāozi shì wǒ zuò de.",
 "太好吃了！您能把做法写给我吗？": "Tài hǎochī le! Nín néng bǎ zuòfǎ xiěgěi wǒ ma?",
 "当然。再吃一点，别客气。": "Dāngrán. Zài chī yīdiǎn, bié kèqì.",
-"谢谢，我吃饱了。下次请到我们家来！": "Xièxiè, wǒ chībǎo le. Xiàcì qǐng dào wǒmen jiā lái!",
+"谢谢，我吃饱了。下次请到我们家来！": "Xièxie, wǒ chībǎo le. Xiàcì qǐng dào wǒmen jiā lái!",
 "在乌兹别克斯坦，客人非常受尊敬。": "Zài Wūzībiékèsītǎn, kèrén fēicháng shòu zūnjìng.",
-"先给客人端上面包和茶。": "Xiān gěi kèrén duān shàng miànbāo hé chá.",
+"先给客人端上面包和茶。": "Xiān gěi kèrén duānshàng miànbāo hé chá.",
 "然后上抓饭或别的热菜。": "Ránhòu shàng zhuāfàn huò biéde rècài.",
-"客人不会空着手来。": "Kèrén bùhuì kōng zhuóshǒu lái.",
+"客人不会空着手来。": "Kèrén bùhuì kōngzhe shǒu lái.",
 "大家常常聊到半夜。": "Dàjiā chángcháng liáodào bànyè.",
 "教育": "jiàoyù",
 "远程": "yuǎnchéng",
@@ -977,7 +977,7 @@
 "可是我弟弟在家里没办法集中注意力。": "Kěshì wǒ dìdi zài jiālǐ méi bànfǎ jízhōng zhùyìlì.",
 "所以问题不在技术，而在自律。": "Suǒyǐ wèntí bùzài jìshù, ér zài zìlǜ.",
 "也许最好的办法是把两种方式结合起来。": "Yěxǔ zuìhǎo de bànfǎ shì bǎ liǎngzhǒng fāngshì jiéhé qǐlái.",
-"你说得对，每周两天在教室，其余时间在家。": "Nǐ shuōdéduì, měizhōu liǎngtiān zài jiàoshì, qíyú shíjiān zàijiā.",
+"你说得对，每周两天在教室，其余时间在家。": "Nǐ shuō de duì, měizhōu liǎngtiān zài jiàoshì, qíyú shíjiān zàijiā.",
 "近年来，远程教育在全世界普及开来。": "Jìnniánlái, yuǎnchéngjiàoyù zài quánshìjiè pǔjí kāilái.",
 "它的主要优点是可以随时随地学习。": "Tā de zhǔyào yōudiǎn shì kěyǐ suíshísuídì xuéxí.",
 "同时，这种方式需要很强的自律。": "Tóngshí, zhèzhǒng fāngshì xūyào hěn qiáng de zìlǜ.",
@@ -1000,9 +1000,9 @@
 "失败": "shībài",
 "能力": "nénglì",
 "冒险": "màoxiǎn",
-"我妹妹想退学，自己创业。": "Wǒ mèimèi xiǎng tuìxué, zìjǐ chuàngyè.",
+"我妹妹想退学，自己创业。": "Wǒ mèimei xiǎng tuìxué, zìjǐ chuàngyè.",
 "你父母怎么说？": "Nǐ fùmǔ zěnme shuō?",
-"妈妈坚决反对，爸爸还在考虑。": "Māmā jiānjué fǎnduì, bàbà hái zài kǎolǜ.",
+"妈妈坚决反对，爸爸还在考虑。": "Māma jiānjué fǎnduì, bàba hái zài kǎolǜ.",
 "每一代人都和上一代不一样。她有计划吗？": "Měi yīdàirén dōu hé shàng yīdài bù yīyàng. Tā yǒu jìhuà ma?",
 "有。她已经在网上卖自己做的手工品了。": "Yǒu. Tā yǐjīng zài wǎngshàng mài zìjǐ zuò de shǒugōng pǐn le.",
 "那她不能不退学先试试吗？": "Nà tā bùnéngbù tuìxué xiān shìshì ma?",
@@ -1017,7 +1017,7 @@
 "有些年轻人拿自己和别人比较。": "Yǒuxiē niánqīngrén ná zìjǐ hé biérén bǐjiào.",
 "每个人的速度都不一样。": "Měigè rén de sùdù dōu bù yīyàng.",
 "如果您回到二十岁，会有什么不同的做法？": "Rúguǒ nín huídào èrshísuì, huì yǒu shénme bùtóng de zuòfǎ?",
-"请给想退学的朋友写五句建议。": "Qǐng gěi xiǎng tuìxué de péngyǒu xiě wǔjù jiànyì.",
+"请给想退学的朋友写五句建议。": "Qǐng gěi xiǎng tuìxué de péngyou xiě wǔjù jiànyì.",
 "奇迹": "qíjì",
 "古老": "gǔlǎo",
 "墙": "qiáng",
@@ -1033,8 +1033,8 @@
 "这张照片是在哪里拍的？太壮观了！": "Zhè zhāng zhàopiān shì zài nǎlǐ pāi de? Tài zhuàngguān le!",
 "在长城。我们去年秋天去的。": "Zài Chángchéng. Wǒmen qùnián qiūtiān qù de.",
 "听说从太空也能看见长城，是真的吗？": "Tīngshuō cóng tàikōng yě néng kànjiàn Chángchéng, shì zhēnde ma?",
-"不是，这是很常见的误解。它很长，但是很窄。": "Bùshì, zhè shì hěn chángjiàn de wùjiě. Tā hěn zhǎng, dànshì hěnzhǎi.",
-"修建它用了多长时间？": "Xiūjiàn tā yòng le duōzhǎngshíjiān?",
+"不是，这是很常见的误解。它很长，但是很窄。": "Bùshì, zhè shì hěn chángjiàn de wùjiě. Tā hěn cháng, dànshì hěnzhǎi.",
+"修建它用了多长时间？": "Xiūjiàn tā yòng le duō cháng shíjiān?",
 "经过不同的朝代，用了好几百年。": "Jīngguò bùtóng de cháodài, yòng le hǎojǐbǎinián.",
 "没有现代机器，真难想象。": "Méiyǒu xiàndài jīqì, zhēnnán xiǎngxiàng.",
 "是啊。站在那里，你会感受到人类劳动的力量。": "Shì a. Zhàn zài nàlǐ, nǐ huì gǎnshòu dào rénlèi láodòng de lìliàng.",
@@ -1047,7 +1047,7 @@
 "第一份名单上有十座建筑。": "Dìyīfèn míngdān shàng yǒu shízuò jiànzhù.",
 "新的奇迹是投票选出来的。": "Xīn de qíjì shì tóupiào xuǎnchū lái de.",
 "您会把自己国家的哪个古迹加进这份名单？": "Nín huì bǎ zìjǐ guójiā de nǎge gǔjì jiājìn zhèfèn míngdān?",
-"请用五句话描述一个您去过的历史古迹。": "Qǐng yòng wǔjù huà miáoshù yīgè nín qùguò de lìshǐ gǔjì.",
+"请用五句话描述一个您去过的历史古迹。": "Qǐngyòng wǔjù huà miáoshù yīgè nín qùguò de lìshǐ gǔjì.",
 "生活方式": "shēnghuó fāngshì",
 "饮食": "yǐnshí",
 "改掉习惯": "gǎidiào xíguàn",
@@ -1060,7 +1060,7 @@
 "预防": "yùfáng",
 "精力": "jīnglì",
 "逐渐": "zhújiàn",
-"玛迪娜，你气色真好！有什么秘诀？": "Mǎdínà, nǐ qìsè zhēn hǎo! Yǒu shénme mìjué?",
+"玛迪娜，你气色真好！有什么秘诀？": "Mǎdínà, nǐ qìsè zhēnhǎo! Yǒu shénme mìjué?",
 "没有什么秘诀。三个月来我一直早睡。": "Méiyǒu shénme mìjué. Sāngè yuè lái wǒ yīzhí zǎoshuì.",
 "我也试过，可是放不下手机。": "Wǒ yě shìguò, kěshì fàngbùxià shǒujī.",
 "把它放在别的房间。这个办法对我很有用。": "Bǎ tā fàngzài biéde fángjiān. Zhège bànfǎ duì wǒ hěn yǒuyòng.",
@@ -1124,7 +1124,7 @@
 "感觉到了，灯都在晃。孩子们吓坏了。": "Gǎnjué dào le, dēng dōu zài huǎng. Háizi men xiàhuài le.",
 "你们怎么做的？": "Nǐmen zěnme zuò de?",
 "我们躲到桌子底下，护住头，等震动停下来。": "Wǒmen duǒ dào zhuōzi dǐxià, hùzhù tóu, děng zhèndòng tíngxiàlái.",
-"做得对！我却慌了，往电梯跑。": "Zuò dé duì! Wǒ què huāng le, wǎng diàntī pǎo.",
+"做得对！我却慌了，往电梯跑。": "Zuò de duì! Wǒ què huāng le, wǎng diàntī pǎo.",
 "坐电梯很危险，要是停电，你就会被困住。": "Zuòdiàntī hěn wēixiǎn, yàoshì tíngdiàn, nǐ jiù huì bèi kùnzhù.",
 "现在我知道了。我还准备了一个应急包。": "Xiànzài wǒ zhīdào le. Wǒ hái zhǔnbèi le yīgè yìngjí bāo.",
 "真棒。别忘了水、证件、药和手电筒。": "Zhēnbàng. Biéwàngle shuǐ, zhèngjiàn, yào hé shǒudiàntǒng.",
@@ -1143,23 +1143,23 @@
 "注意力": "zhùyìlì",
 "视力": "shìlì",
 "限制": "xiànzhì",
-"白白地": "báibáidì",
+"白白地": "báibái de",
 "面对面": "miànduìmiàn",
 "控制": "kòngzhì",
 "证明": "zhèngmíng",
 "疲劳": "píláo",
 "推迟": "tuīchí",
 "休闲活动": "xiūxiánhuódòng",
-"阿齐兹，你吃饭的时候还在看手机。": "Āqízī, nǐ chīfàn de shíhòu hái zài kàn shǒujī.",
+"阿齐兹，你吃饭的时候还在看手机。": "Āqízī, nǐ chīfàn de shíhou hái zài kàn shǒujī.",
 "不好意思，我在等一条重要的工作信息。": "Bùhǎoyìsī, wǒ zài děng yītiáo zhòngyào de gōngzuò xìnxī.",
 "你昨天也是这么说的。你一天用几个小时？": "Nǐ zuótiān yě shì zhème shuō de. Nǐ yītiān yòng jǐgè xiǎoshí?",
-"我看看……啊，六个小时！真不敢相信。": "Wǒ kànkàn.. A, liùgè xiǎoshí! Zhēn bùgǎnxiāngxìn.",
+"我看看……啊，六个小时！真不敢相信。": "Wǒ kànkan.. A, liùgè xiǎoshí! Zhēn bùgǎnxiāngxìn.",
 "大多数人都这样。我是关掉通知以后才好的。": "Dàduōshù rén dōu zhèyàng. Wǒ shì guāndiào tōngzhī yǐhòu cái hǎo de.",
 "你不怕错过重要的事吗？": "Nǐ bùpà cuòguò zhòngyào de shì ma?",
 "要是真的重要，别人会打电话。": "Yàoshì zhēnde zhòngyào, biérén huì dǎdiànhuà.",
-"有道理。今天晚上我不看手机了。": "Yǒu dàolǐ. Jīntiān wǎnshàng wǒ bù kàn shǒujī le.",
+"有道理。今天晚上我不看手机了。": "Yǒu dàolǐ. Jīntiān wǎnshang wǒ bù kàn shǒujī le.",
 "不能否认，手机让我们的生活更方便。": "Bùnéng fǒurèn, shǒujī ràng wǒmen de shēnghuó gèng fāngbiàn.",
-"但是用得太多，会影响睡眠、眼睛和注意力。": "Dànshì yòng dé tài duō, huì yǐngxiǎng shuìmián, yǎnjīng hé zhùyìlì.",
+"但是用得太多，会影响睡眠、眼睛和注意力。": "Dànshì yòng de tài duō, huì yǐngxiǎng shuìmián, yǎnjīng hé zhùyìlì.",
 "对孩子来说危险更大，因为他们的习惯还在形成。": "Duì háizi láishuō wēixiǎn gèng dà, yīnwèi tāmen de xíguàn hái zài xíngchéng.",
 "与其禁止，不如全家一起定一个规则。": "Yǔqí jìnzhǐ, bùrú quánjiā yīqǐ dìng yīgè guīzé.",
 "大人不遵守的规则，孩子也不会遵守。": "Dàrén bù zūnshǒu de guīzé, háizi yě bùhuì zūnshǒu.",
@@ -1185,15 +1185,15 @@
 "认识，是我的同事。他没有恶意，但是我不高兴。": "Rènshí, shì wǒ de tóngshì. Tā méiyǒu èyì, dànshì wǒ bù gāoxìng.",
 "别写在评论里，私下告诉他。这样他就不会尴尬。": "Bié xiě zài pínglùn lǐ, sīxià gàosù tā. Zhèyàng tā jiù bùhuì gāngà.",
 "对。当着大家的面批评别人不礼貌。": "Duì. Dāngzhe dàjiā de miàn pīpíng biérén bùlǐmào.",
-"有个陌生人给我写了骂人的话。": "Yǒu gè mòshēngrén gěi wǒ xiě le màrén dehuà.",
+"有个陌生人给我写了骂人的话。": "Yǒu gè mòshēngrén gěi wǒ xiě le màrén de huà.",
 "你回复了吗？": "Nǐ huífù le ma?",
-"没有，我把他拉黑了。有时候沉默是最好的回答。": "Méiyǒu, wǒ bǎ tā lā hēi le. Yǒushíhòu chénmò shì zuìhǎo de huídá.",
+"没有，我把他拉黑了。有时候沉默是最好的回答。": "Méiyǒu, wǒ bǎ tā lā hēi le. Yǒu shíhou chénmò shì zuìhǎo de huídá.",
 "我们写字的每一个屏幕后面，都有一个真实的人。": "Wǒmen xiězì de měi yīgè píngmù hòumiàn, dōu yǒu yīgè zhēnshí de rén.",
-"当面说不出口的话，最好也不要写。": "Dāngmiàn shuōbùchūkǒu dehuà, zuìhǎo yě bùyào xiě.",
-"分享消息之前，应该先查一查来源。": "Fēnxiǎng xiāoxī zhīqián, yīnggāi xiānchá yī chá láiyuán.",
+"当面说不出口的话，最好也不要写。": "Dāngmiàn shuōbùchūkǒu de huà, zuìhǎo yě bùyào xiě.",
+"分享消息之前，应该先查一查来源。": "Fēnxiǎng xiāoxi zhīqián, yīnggāi xiānchá yī chá láiyuán.",
 "就算删除了，也可能还留在别人的手机里。": "Jiùsuàn shānchú le, yě kěnéng hái liúzài biérén de shǒujī lǐ.",
 "隔着屏幕，礼貌还是礼貌。": "Gé zhe píngmù, lǐmào háishì lǐmào.",
-"应该检查消息的来源。": "Yīnggāi jiǎnchá xiāoxī de láiyuán.",
+"应该检查消息的来源。": "Yīnggāi jiǎnchá xiāoxi de láiyuán.",
 "删除的内容会完全消失。": "Shānchú de nèiróng huì wánquán xiāoshī.",
 "在网上可以粗鲁。": "Zài wǎngshàng kěyǐ cūlǔ.",
 "您会怎么回复侮辱人的评论？": "Nín huì zěnme huífù wǔrǔ rén de pínglùn?",
@@ -1212,7 +1212,7 @@
 "发展": "fāzhǎn",
 "你的报告是人工智能写的吗？读起来很流畅。": "Nǐ de bàogào shì réngōngzhìnéng xiě de ma? Dú qǐlái hěn liúchàng.",
 "提纲是我自己写的，它只改了文字。": "Tígāng shì wǒ zìjǐ xiě de, tā zhǐ gǎi le wénzì.",
-"你检查里面的数字了吗？它有时候错得很自信。": "Nǐ jiǎnchá lǐmiàn de shùzì le ma? Tā yǒushíhòu cuò dé hěn zìxìn.",
+"你检查里面的数字了吗？它有时候错得很自信。": "Nǐ jiǎnchá lǐmiàn de shùzì le ma? Tā yǒu shíhou cuò de hěn zìxìn.",
 "当然。我找出了三个错误。": "Dāngrán. Wǒ zhǎochū le sāngè cuòwù.",
 "不过我还是想问，它会不会抢走我们的工作？": "Bùguò wǒ háishì xiǎng wèn, tā huì bùhuì qiǎngzǒu wǒmen de gōngzuò?",
 "它会做一部分工作，但是也会出现新的职业。": "Tā huì zuò yībùfèn gōngzuò, dànshì yě huì chūxiàn xīn de zhíyè.",
@@ -1240,11 +1240,11 @@
 "世界观": "shìjièguān",
 "有耐心": "yǒu nàixīn",
 "推荐": "tuījiàn",
-"你上次看纸质书是什么时候？": "Nǐ shàngcì kàn zhǐzhì shū shì shénme shíhòu?",
+"你上次看纸质书是什么时候？": "Nǐ shàngcì kàn zhǐzhì shū shì shénme shíhou?",
 "说实话，我不记得了。对我来说看视频更轻松。": "Shuōshíhuà, wǒ bù jìde le. Duì wǒ láishuō kàn shìpín gèng qīngsōng.",
-"视频给你现成的画面，看书的时候画面要自己想象。": "Shìpín gěi nǐ xiànchéng de huàmiàn, kànshū de shíhòu huàmiàn yào zìjǐ xiǎngxiàng.",
-"说得真好，可是我看到第三页就睡着了。": "Shuō dé zhēn hǎo, kěshì wǒ kàndào dìsānyè jiù shuìzháo le.",
-"可能是书选得不对。你对什么感兴趣？": "Kěnéng shì shū xuǎn dé bùduì. Nǐ duì shénme gǎnxìngqù?",
+"视频给你现成的画面，看书的时候画面要自己想象。": "Shìpín gěi nǐ xiànchéng de huàmiàn, kànshū de shíhou huàmiàn yào zìjǐ xiǎngxiàng.",
+"说得真好，可是我看到第三页就睡着了。": "Shuō de zhēnhǎo, kěshì wǒ kàndào dìsānyè jiù shuìzháo le.",
+"可能是书选得不对。你对什么感兴趣？": "Kěnéng shì shū xuǎndé bùduì. Nǐ duì shénme gǎnxìngqù?",
 "旅行和历史。": "Lǚxíng hé lìshǐ.",
 "那就从旅行家的日记开始。每章都很短，也很精彩。": "Nà jiù cóng lǚxíngjiā de rìjì kāishǐ. Měizhāng dōu hěn duǎn, yě hěn jīngcǎi.",
 "好吧，我保证每天看十页。": "Hǎo ba, wǒ bǎozhèng měitiān kàn shíyè.",
@@ -1257,7 +1257,7 @@
 "最重要的是书的数量。": "Zuì zhòngyào de shì shū de shùliàng.",
 "每个人一天都能找出十五分钟。": "Měigè rén yītiān dōu néng zhǎochū shíwǔfēnzhōng.",
 "哪本书改变了您的想法？": "Nǎ běnshū gǎibiàn le nín de xiǎngfǎ?",
-"请为您喜欢的书写一篇短评。": "Qǐng wèi nín xǐhuān de shūxiě yīpiān duǎnpíng.",
+"请为您喜欢的书写一篇短评。": "Qǐng wèi nín xǐhuan de shūxiě yīpiān duǎnpíng.",
 "家务": "jiāwù",
 "劳动": "láodòng",
 "分配": "fēnpèi",
@@ -1300,7 +1300,7 @@
 "旅游指南": "lǚyóuzhǐnán",
 "吸引": "xīyǐn",
 "积累经验": "jīlěi jīngyàn",
-"我有个外国朋友要来撒马尔罕。我带她看什么呢？": "Wǒ yǒu gè wàiguó péngyǒu yào lái Sāmǎ'ěrhǎn. Wǒ dài tā kàn shénme ne?",
+"我有个外国朋友要来撒马尔罕。我带她看什么呢？": "Wǒ yǒu gè wàiguó péngyou yào lái Sāmǎ'ěrhǎn. Wǒ dài tā kàn shénme ne?",
 "雷吉斯坦广场谁都会带人去。你带她去造纸作坊吧。": "Léijísītǎn guǎngchǎng shuí dōu huì dài rén qù. Nǐ dài tā qù zàozhǐ zuōfang ba.",
 "造纸作坊？那里有什么意思？": "Zàozhǐ zuōfang? Nàlǐ yǒu shénme yìsi?",
 "那里用古老的方法拿桑树皮造纸，她还可以亲手试一试。": "Nàlǐ yòng gǔlǎo de fāngfǎ ná sāngshù pí zàozhǐ, tā hái kěyǐ qīnshǒu shìyīshì.",
@@ -1310,7 +1310,7 @@
 "正是这样。她还能把自己做的纸带回去当纪念品！": "Zhèngshì zhèyàng. Tā hái néng bǎ zìjǐ zuò de zhǐdài huíqù dāng jìniànpǐn!",
 "旅游业是许多城市的主要收入来源。": "Lǚyóuyè shì xǔduō chéngshì de zhǔyào shōurù láiyuán.",
 "它创造就业，也让快被遗忘的手艺重新活起来。": "Tā chuàngzào jiùyè, yě ràng kuài bèi yíwàng de shǒuyì chóngxīn huó qǐlái.",
-"但是游客太多的话，物价会上涨，当地人也会受影响。": "Dànshì yóukè tài duō dehuà, wùjià huì shàngzhǎng, dāngdìrén yě huì shòu yǐngxiǎng.",
+"但是游客太多的话，物价会上涨，当地人也会受影响。": "Dànshì yóukè tài duō de huà, wùjià huì shàngzhǎng, dāngdìrén yě huì shòu yǐngxiǎng.",
 "因此，有些城市开始限制每天的游客人数。": "Yīncǐ, yǒuxiē chéngshì kāishǐ xiànzhì měitiān de yóukè rénshù.",
 "好的游客只带走照片，不留下垃圾。": "Hǎo de yóukè zhǐ dàizǒu zhàopiān, bù liúxià lājī.",
 "旅游业创造就业。": "Lǚyóuyè chuàngzào jiùyè.",
@@ -1339,15 +1339,15 @@
 "也许一开始在网上卖更好？": "Yěxǔ yī kāishǐ zài wǎngshàng mài gènghǎo?",
 "完全正确，不用付房租，犯了错损失也小。": "Wánquánzhèngquè, bùyòng fù fángzū, fànlecuò sǔnshī yě xiǎo.",
 "亲爱的年轻创业者，这封信来自十年的经验。": "Qīn'ài de niánqīng chuàngyèzhě, zhè fēngxìn láizì shínián de jīngyàn.",
-"我的第一家店关门的时候，我以为人生就这样结束了。": "Wǒ de dìyījiā diàn guānmén de shíhòu, wǒ yǐwéi rénshēng jiù zhèyàng jiéshù le.",
-"其实，那次失败教会了我倾听顾客。": "Qíshí, nàcì shībài jiàohuì le wǒ qīngtīng gùkè.",
-"上过一次当的顾客不会再来，满意的顾客还会带朋友来。": "Shàng guò yīcì dāng de gùkè bùhuì zài lái, mǎnyì de gùkè hái huì dài péngyǒu lái.",
+"我的第一家店关门的时候，我以为人生就这样结束了。": "Wǒ de dìyījiā diàn guānmén de shíhou, wǒ yǐwéi rénshēng jiù zhèyàng jiéshù le.",
+"其实，那次失败教会了我倾听顾客。": "Qíshí, nàcì shībài jiāohuì le wǒ qīngtīng gùkè.",
+"上过一次当的顾客不会再来，满意的顾客还会带朋友来。": "Shàngguo yī cì dàng de gùkè bùhuì zài lái, mǎnyì de gùkè hái huì dài péngyou lái.",
 "不要着急，把账算清楚，说到做到。": "Bùyào zháojí, bǎ zhàng suànqīngchǔ, shuōdàozuòdào.",
 "作者的第一家店关门了。": "Zuòzhě de dìyījiā diàn guānmén le.",
-"上过当的顾客常常会再来。": "Shàng guò dāng de gùkè chángcháng huì zài lái.",
+"上过当的顾客常常会再来。": "Shàngguo dàng de gùkè chángcháng huì zài lái.",
 "失败给了作者有用的教训。": "Shībài gěi le zuòzhě yǒuyòng de jiàoxùn.",
 "创业时最大的错误是什么？": "Chuàngyè shí zuìdà de cuòwù shì shénme?",
-"请用六句话说明您的创业想法。": "Qǐng yòng liùjùhuà shuōmíng nín de chuàngyè xiǎngfǎ.",
+"请用六句话说明您的创业想法。": "Qǐngyòng liùjùhuà shuōmíng nín de chuàngyè xiǎngfǎ.",
 "珍惜": "zhēnxī",
 "匆忙": "cōngmáng",
 "当下": "dāngxià",
@@ -1365,7 +1365,7 @@
 "今天有二十件。": "Jīntiān yǒu èrshí jiàn.",
 "二十件事不是计划，是梦想。我只选三件。": "Èr shíjiànshì bùshì jìhuà, shì mèngxiǎng. Wǒ zhǐ xuǎn sānjiàn.",
 "其他的呢？": "Qítā de ne?",
-"重要的就留到明天。不重要的会自己消失。": "Zhòngyào de jiù liú dào míngtiān. Bù zhòngyào de huì zìjǐ xiāoshī.",
+"重要的就留到明天。不重要的会自己消失。": "Zhòngyào de jiù liúdào míngtiān. Bù zhòngyào de huì zìjǐ xiāoshī.",
 "说起来容易。我总觉得时间不够用。": "Shuō qǐlái róngyì. Wǒ zǒng juéde shíjiān bùgòu yòng.",
 "管理时间不是多做事，而是放下不必要的事。": "Guǎnlǐ shíjiān bùshì duō zuòshì, érshì fàngxià bùbìyào de shì.",
 "亲爱的同学，你已经学到了这一课。": "Qīn'ài de tóngxué, nǐ yǐjīng xuédào le zhè yī kè.",
@@ -1378,7 +1378,7 @@
 "这封信鼓励学习者继续努力。": "Zhè fēngxìn gǔlì xuéxízhě jìxù nǔlì.",
 "今天什么事让您开心？": "Jīntiān shénme shì ràng nín kāixīn?",
 "请给五年后的自己写一封信。": "Qǐng gěi wǔnián hòu de zìjǐ xiě yīfēngxìn.",
-"认识新朋友": "rènshí xīn péngyǒu",
+"认识新朋友": "rènshí xīn péngyou",
 "家人": "jiārén",
 "在咖啡馆": "zài kāfēiguǎn",
 "几点了？": "Jǐdiǎn le?",
@@ -1884,8 +1884,8 @@
 "Omizu o hitotsu onegai shimasu."
 ],
 "何になさいますか？": [
-"なんになさいますか？",
-"Nan ni nasaimasu ka?"
+"なにになさいますか？",
+"Nani ni nasaimasu ka?"
 ],
 "砂糖なしでお願いします。": [
 "さとうなしでおねがいします。",
@@ -2140,8 +2140,8 @@
 "nen"
 ],
 "今、何時ですか？": [
-"いま、なんどきですか？",
-"Ima, nandoki desu ka?"
+"いま、なんじですか？",
+"Ima, nanji desu ka?"
 ],
 "三時です。": [
 "さんじです。",
@@ -2153,7 +2153,7 @@
 ],
 "何時にですか？": [
 "なんじにですか？",
-"Nan ji ni desu ka?"
+"Nanji ni desu ka?"
 ],
 "八時にです。": [
 "はちじにです。",
@@ -2300,8 +2300,8 @@
 "kai"
 ],
 "私の家は三階です。": [
-"わたしのいえはさんかいです。",
-"Watashi no ie wa san kai desu."
+"わたしのいえはさんがいです。",
+"Watashi no ie wa sangai desu."
 ],
 "どうぞ、お入りください。": [
 "どうぞ、おはいりください。",
@@ -2312,8 +2312,8 @@
 "mise"
 ],
 "市場": [
-"しじょう",
-"shijou"
+"いちば",
+"ichiba"
 ],
 "お金": [
 "おかね",
@@ -2628,8 +2628,8 @@
 "Supootsu o shimasu ka?"
 ],
 "ひまなときに何をしますか？": [
-"ひまなときになんをしますか？",
-"Himana toki ni nan o shimasu ka?"
+"ひまなときになにをしますか？",
+"Himana toki ni nani o shimasu ka?"
 ],
 "本を読みます。": [
 "ほんをよみます。",
@@ -2640,8 +2640,8 @@
 "Ongaku o kikimasu."
 ],
 "何をしていますか？": [
-"なんをしていますか？",
-"Nan o shite imasu ka?"
+"なにをしていますか？",
+"Nani o shite imasu ka?"
 ],
 "仕事をしています。": [
 "しごとをしています。",
@@ -2717,7 +2717,7 @@
 ],
 "日本語を勉強しています。": [
 "にほんごをべんきょうしています。",
-"Nihon go o benkyou shite imasu."
+"Nihongo o benkyou shite imasu."
 ],
 "今、忙しいです。": [
 "いま、いそがしいです。",
@@ -2760,8 +2760,8 @@
 "iimashita"
 ],
 "昨日、何をしましたか？": [
-"きのう、なんをしましたか？",
-"Kinou, nan o shimashita ka?"
+"きのう、なにをしましたか？",
+"Kinou, nani o shimashita ka?"
 ],
 "家にいました。": [
 "いえにいました。",
@@ -2792,8 +2792,8 @@
 "kyonen"
 ],
 "二日前": [
-"ふたかまえ",
-"futaka mae"
+"ふつかまえ",
+"futsukamae"
 ],
 "先週、イスタンブールへ行きました。": [
 "せんしゅう、イスタンブールへいきました。",
@@ -2836,12 +2836,12 @@
 "iku tsumori desu"
 ],
 "来るつもりです": [
-"きたるつもりです",
-"kitaru tsumori desu"
+"くるつもりです",
+"kuru tsumori desu"
 ],
 "明日、何をしますか？": [
-"あした、なんをしますか？",
-"Ashita, nan o shimasu ka?"
+"あした、なにをしますか？",
+"Ashita, nani o shimasu ka?"
 ],
 "明日は働きます。": [
 "あしたははたらきます。",
@@ -3164,16 +3164,16 @@
 "Watashi mo onaji mono o onegai shimasu."
 ],
 "お飲み物は何になさいますか？": [
-"おのみものはなんになさいますか？",
-"Onomimono wa nan ni nasaimasu ka?"
+"おのみものはなにになさいますか？",
+"Onomimono wa nani ni nasaimasu ka?"
 ],
 "甘い": [
 "あまい",
 "amai"
 ],
 "辛い": [
-"つらい",
-"tsurai"
+"からい",
+"karai"
 ],
 "塩辛い": [
 "しおからい",
@@ -3188,8 +3188,8 @@
 "Niku nashi no ryouri wa arimasu ka?"
 ],
 "辛くしないでください。": [
-"つらくしないでください。",
-"Tsuraku shinaide kudasai."
+"からくしないでください。",
+"Karaku shinaide kudasai."
 ],
 "スープが冷めてしまいました。": [
 "スープがさめてしまいました。",
@@ -3273,7 +3273,7 @@
 ],
 "日本語が話せます。": [
 "にほんごがはなせます。",
-"Nihon go ga hanasemasu."
+"Nihongo ga hanasemasu."
 ],
 "車の運転ができますか？": [
 "くるまのうんてんができますか？",
@@ -3337,7 +3337,7 @@
 ],
 "飛行機は何時に出ますか？": [
 "ひこうきはなんじにでますか？",
-"Hikou ki wa nan ji ni demasu ka?"
+"Hikou ki wa nanji ni demasu ka?"
 ],
 "私の便が遅れました。": [
 "わたしのびんがおくれました。",
@@ -3364,12 +3364,12 @@
 "Yoyaku ga arimasu."
 ],
 "二人部屋をお願いします。": [
-"ふたりへやをおねがいします。",
-"Futari heya o onegai shimasu."
+"ふたりべやをおねがいします。",
+"Futaribeya o onegai shimasu."
 ],
 "三泊します。": [
-"さんはくします。",
-"San haku shimasu."
+"さんぱくします。",
+"Sanpaku shimasu."
 ],
 "朝食は付いていますか？": [
 "ちょうしょくはついていますか？",
@@ -3401,7 +3401,7 @@
 ],
 "日本語が上手ではありません。": [
 "にほんごがじょうずではありません。",
-"Nihon go ga jouzude wa arimasen."
+"Nihongo ga jouzude wa arimasen."
 ],
 "ゆっくり話してもらえますか？": [
 "ゆっくりはなしてもらえますか？",
@@ -3440,8 +3440,8 @@
 "Saitei nanko kara desu ka?"
 ],
 "百個ほしいです。": [
-"ひゃくこほしいです。",
-"Hyakuko hoshii desu."
+"ひゃっこほしいです。",
+"Hyakko hoshii desu."
 ],
 "どんな色がありますか？": [
 "どんないろがありますか？",
@@ -3500,8 +3500,8 @@
 "Nihon ni ita koto ga arimasu ka?"
 ],
 "二回行ったことがあります。": [
-"にかいおこなったことがあります。",
-"Ni kai okonata koto ga arimasu."
+"にかいいったことがあります。",
+"Ni kai ita koto ga arimasu."
 ],
 "生まれてから一度も海を見たことがありません。": [
 "うまれてからいちどもうみをみたことがありません。",
@@ -3712,8 +3712,8 @@
 "isogu"
 ],
 "専門家に聞いたほうがいいですよ。": [
-"せんもんいえにきいたほうがいいですよ。",
-"Senmonie ni kiita hou ga ii desu yo."
+"せんもんかにきいたほうがいいですよ。",
+"Senmonka ni kiita hou ga ii desu yo."
 ],
 "急がないで、よく考えてください。": [
 "いそがないで、よくかんがえてください。",
@@ -4164,8 +4164,8 @@
 "Daikazoku desu ne!"
 ],
 "はい、六人家族です。お姉さんはいますか？": [
-"はい、ろくにんかぞくです。おあねさんはいますか？",
-"Hai, rokunin kazoku desu. Oanesan wa imasu ka?"
+"はい、ろくにんかぞくです。おねえさんはいますか？",
+"Hai, rokunin kazoku desu. Oneesan wa imasu ka?"
 ],
 "いいえ、でも弟が一人います。": [
 "いいえ、でもおとうとがひとりいます。",
@@ -4196,8 +4196,8 @@
 "Yoru wa minna de issho ni ocha o nomimasu."
 ],
 "いらっしゃいませ！何になさいますか？": [
-"いらっしゃいませ！なんになさいますか？",
-"Irasshaimase! Nan ni nasaimasu ka?"
+"いらっしゃいませ！なにになさいますか？",
+"Irasshaimase! Nani ni nasaimasu ka?"
 ],
 "コーヒーを一つお願いします。": [
 "コーヒーをひとつおねがいします。",
@@ -4212,8 +4212,8 @@
 "Iie, miruku nashi de. Satou wa arimasu ka?"
 ],
 "はい、あります。ほかに何かいかがですか？": [
-"はい、あります。ほかになんかいかがですか？",
-"Hai, arimasu. Hoka ni nan ka ikaga desu ka?"
+"はい、あります。ほかになにかいかがですか？",
+"Hai, arimasu. Hoka ni nanika ikaga desu ka?"
 ],
 "ケーキも一つください。全部でいくらですか？": [
 "ケーキもひとつください。ぜんぶでいくらですか？",
@@ -4244,12 +4244,12 @@
 "Hon o yonde, ocha o nomimasu."
 ],
 "すみません、今何時ですか？": [
-"すみません、いまなんどきですか？",
-"Sumimasen, ima nandoki desu ka?"
+"すみません、いまなんじですか？",
+"Sumimasen, ima nanji desu ka?"
 ],
 "ありがとうございます。授業は何時に始まりますか？": [
 "ありがとうございます。じゅぎょうはなんじにはじまりますか？",
-"Arigatou gozaimasu. Jugyou wa nan ji ni hajimarimasu ka?"
+"Arigatou gozaimasu. Jugyou wa nanji ni hajimarimasu ka?"
 ],
 "四時です。": [
 "よじです。",
@@ -4324,8 +4324,8 @@
 "Kyou wa waribiki ga arimasu."
 ],
 "シャツを二枚と靴を一足買いました。": [
-"シャツをにまいとくつをひとあしかいました。",
-"Shatsu o nimai to kutsu o hitoashi kaimashita."
+"シャツをにまいとくつをいっそくかいました。",
+"Shatsu o nimai to kutsu o issoku kaimashita."
 ],
 "すみません、地下鉄の駅はどこですか？": [
 "すみません、ちかてつのえきはどこですか？",
@@ -4369,15 +4369,15 @@
 ],
 "ザリナさん、何時に起きますか？": [
 "ザリナさん、なんじにおきますか？",
-"Za rinasan, nan ji ni okimasu ka?"
+"Za rinasan, nanji ni okimasu ka?"
 ],
 "六時に起きます。アジズさんは？": [
 "ろくじにおきます。アジズさんは？",
 "Roku ji ni okimasu. Ajizusan wa?"
 ],
 "八時です。朝は何をしますか？": [
-"はちじです。あさはなんをしますか？",
-"Hachi ji desu. Asa wa nan o shimasu ka?"
+"はちじです。あさはなにをしますか？",
+"Hachi ji desu. Asa wa nani o shimasu ka?"
 ],
 "走ってから、朝ご飯を食べます。": [
 "はしってから、あさごはんをたべます。",
@@ -4436,8 +4436,8 @@
 "Wakarimashita. Ato de kake naoshimasu."
 ],
 "何か伝えましょうか？": [
-"なんかつたえましょうか？",
-"Nan ka tsutaemashou ka?"
+"なにかつたえましょうか？",
+"Nanika tsutaemashou ka?"
 ],
 "はい、明日は会議がないと伝えてください。": [
 "はい、あしたはかいぎがないとつたえてください。",
@@ -4464,8 +4464,8 @@
 "Ato de mata denwa ga arimasu."
 ],
 "アジズさん、週末は何をしましたか？": [
-"アジズさん、しゅうまつはなんをしましたか？",
-"Ajizusan, shuumatsu wa nan o shimashita ka?"
+"アジズさん、しゅうまつはなにをしましたか？",
+"Ajizusan, shuumatsu wa nani o shimashita ka?"
 ],
 "友だちと山へ行きました。": [
 "ともだちとやまへいきました。",
@@ -4552,8 +4552,8 @@
 "Kenkou wa totemo taisetsu desu."
 ],
 "毎日少なくとも三十分は歩きましょう。": [
-"まいにちすくなくともさんじゅうふんはあるきましょう。",
-"Mainichi sukunaku tomo sanjuu fun wa arukimashou."
+"まいにちすくなくともさんじゅっぷんはあるきましょう。",
+"Mainichi sukunaku tomo sanjuppun wa arukimashou."
 ],
 "果物と野菜をもっと食べましょう。": [
 "くだものとやさいをもっとたべましょう。",
@@ -4565,7 +4565,7 @@
 ],
 "いらっしゃいませ。何名さまですか？": [
 "いらっしゃいませ。なんめいさまですか？",
-"Irasshaimase. Nan meisama desu ka?"
+"Irasshaimase. Nanmeisama desu ka?"
 ],
 "二人です。窓側の席はありますか？": [
 "ふたりです。まどがわのせきはありますか？",
@@ -4584,8 +4584,8 @@
 "Iie, yasai dake desu. Totemo oishii desu yo."
 ],
 "じゃあ、それにします。辛くしないでください。": [
-"じゃあ、それにします。つらくしないでください。",
-"Jaa, sore ni shimasu. Tsuraku shinaide kudasai."
+"じゃあ、それにします。からくしないでください。",
+"Jaa, sore ni shimasu. Karaku shinaide kudasai."
 ],
 "私は魚とサラダをお願いします。": [
 "わたしはさかなとサラダをおねがいします。",
@@ -4632,8 +4632,8 @@
 "Madogawa o onegai shimasu. Hikou ki wa jikan doori ni demasu ka?"
 ],
 "いいえ、三十分遅れています。": [
-"いいえ、さんじゅうふんおくれています。",
-"Iie, sanjuu fun okurete imasu."
+"いいえ、さんじゅっぷんおくれています。",
+"Iie, sanjuppun okurete imasu."
 ],
 "わかりました。ありがとうございます。": [
 "わかりました。ありがとうございます。",
@@ -4664,8 +4664,8 @@
 "Hai, zarina to iu namae desu. Ni haku desu."
 ],
 "こちらがかぎです。三階です。": [
-"こちらがかぎです。さんかいです。",
-"Kochira ga kagi desu. San kai desu."
+"こちらがかぎです。さんがいです。",
+"Kochira ga kagi desu. Sangai desu."
 ],
 "エレベーターはありますか？スーツケースが重いんです。": [
 "エレベーターはありますか？スーツケースがおもいんです。",
@@ -4704,8 +4704,8 @@
 "Ashita wa madinasan no tanjou hi desu."
 ],
 "本当ですか？何をあげましょうか？": [
-"ほんとうですか？なんをあげましょうか？",
-"Hontou desu ka? Nan o agemashou ka?"
+"ほんとうですか？なにをあげましょうか？",
+"Hontou desu ka? Nani o agemashou ka?"
 ],
 "彼女は本が好きです。": [
 "かのじょはほんがすきです。",
@@ -4721,7 +4721,7 @@
 ],
 "何時に集まりますか？": [
 "なんじにあつまりますか？",
-"Nan ji ni atsumarimasu ka?"
+"Nanji ni atsumarimasu ka?"
 ],
 "六時です。彼女には言わないで、サプライズです！": [
 "ろくじです。かのじょにはいわないで、サプライズです！",
@@ -4780,8 +4780,8 @@
 "Sou desu ne. Shigoto mo hayaku oboete imasu."
 ],
 "一か月前に新しい仕事を始めました。": [
-"いちかげつまえにあたらしいしごとをはじめました。",
-"Ichi kagetsu mae ni atarashii shigoto o hajimemashita."
+"いっかげつまえにあたらしいしごとをはじめました。",
+"Ikkagetsu mae ni atarashii shigoto o hajimemashita."
 ],
 "仕事は九時に始まって、六時に終わります。": [
 "しごとはくじにはじまって、ろくじにおわります。",
@@ -4796,8 +4796,8 @@
 "Mainichi atarashii koto o manande imasu."
 ],
 "アジズさん、明日は何をしますか？": [
-"アジズさん、あしたはなんをしますか？",
-"Ajizusan, ashita wa nan o shimasu ka?"
+"アジズさん、あしたはなにをしますか？",
+"Ajizusan, ashita wa nani o shimasu ka?"
 ],
 "公園でサッカーをしたいです。": [
 "こうえんでサッカーをしたいです。",
@@ -4828,8 +4828,8 @@
 "Kimari desu ne! Kasa o wasurenaide kudasai."
 ],
 "私たちの町には四つの季節があります。": [
-"わたしたちのまちにはよんつのきせつがあります。",
-"Watashitachi no machi ni wa yontsu no kisetsu ga arimasu."
+"わたしたちのまちにはよっつのきせつがあります。",
+"Watashitachi no machi ni wa yottsu no kisetsu ga arimasu."
 ],
 "夏はとても暑く、冬は寒いです。": [
 "なつはとてもあつく、ふゆはさむいです。",
@@ -4856,8 +4856,8 @@
 "Naze shigoto o kaetai no desu ka?"
 ],
 "新しい経験を積みたいですし、御社に魅力を感じています。": [
-"あたらしいけいけんをつみたいですし、ごしゃにみりょくをかんじています。",
-"Atarashii keiken o tsumitai desu shi, gosha ni miryoku o kanjite imasu."
+"あたらしいけいけんをつみたいですし、おんしゃにみりょくをかんじています。",
+"Atarashii keiken o tsumitai desu shi, onsha ni miryoku o kanjite imasu."
 ],
 "どんな言葉が話せますか？": [
 "どんなことばがはなせますか？",
@@ -4952,8 +4952,8 @@
 "Kodomo kutsu no oroshine wa ikura desu ka?"
 ],
 "一足八ドルで、最低五十足からです。": [
-"いっそくはちドルで、さいていごじゅうそくからです。",
-"Issoku hachi dorude, saitei gojuu soku kara desu."
+"いっそくはちドルで、さいていごじゅっそくからです。",
+"Issoku hachi dorude, saitei gojussoku kara desu."
 ],
 "二百足買ったら、割引してもらえますか？": [
 "にひゃくそくかったら、わりびきしてもらえますか？",
@@ -4961,7 +4961,7 @@
 ],
 "それなら七ドルにします。": [
 "それならななドルにします。",
-"Sorenara nana doru ni shimasu."
+"Sorenara nanadoru ni shimasu."
 ],
 "品質を確かめたいので、見本をもらえますか？": [
 "ひんしつをたしかめたいので、みほんをもらえますか？",
@@ -4984,8 +4984,8 @@
 "Okyakusama, gochuumon o uketsukemashita."
 ],
 "商品は三営業日でご用意できます。": [
-"しょうひんはさんえいぎょうひでごよういできます。",
-"Shouhin wa san eigyou hi de goyoui dekimasu."
+"しょうひんはさんえいぎょうびでごよういできます。",
+"Shouhin wa san eigyoubi de goyoui dekimasu."
 ],
 "発送後に、追跡番号をお送りします。": [
 "はっそうごに、ついせきばんごうをおおくりします。",
@@ -5104,8 +5104,8 @@
 "Kinou, densha ni kaban o wasurete shimata n desu."
 ],
 "ええっ！中に何が入っていましたか？": [
-"ええっ！なかになんがはいっていましたか？",
-"Ee! Naka ni nan ga haite imashita ka?"
+"ええっ！なかになにがはいっていましたか？",
+"Ee! Naka ni nani ga haite imashita ka?"
 ],
 "書類とパソコンです。": [
 "しょるいとパソコンです。",
@@ -5148,24 +5148,24 @@
 "Yononaka ni wa ii hito ga takusan imasu."
 ],
 "どうして自分の袋を持って市場へ行くのですか？": [
-"どうしてじぶんのふくろをもってしじょうへいくのですか？",
-"Dou shite jibun no fukuro o mote shijou e iku no desu ka?"
+"どうしてじぶんのふくろをもっていちばへいくのですか？",
+"Dou shite jibun no fukuro o mote ichiba e iku no desu ka?"
 ],
 "ビニール袋を減らすためです。": [
 "ビニールふくろをへらすためです。",
 "Biniiru fukuro o herasu tame desu."
 ],
 "一人で何が変えられるのでしょうか？": [
-"ひとりでなんがかえられるのでしょうか？",
-"Hitori de nan ga kaerareru no deshou ka?"
+"ひとりでなにがかえられるのでしょうか？",
+"Hitori de nani ga kaerareru no deshou ka?"
 ],
 "みんながそう言ったら、何も変わりません。": [
-"みんながそういったら、なんもかわりません。",
-"Minna ga sou itara, nan mo kawarimasen."
+"みんながそういったら、なにもかわりません。",
+"Minna ga sou itara, nanimo kawarimasen."
 ],
 "そのとおりですね。ほかに何ができますか？": [
-"そのとおりですね。ほかになんができますか？",
-"Sono toori desu ne. Hoka ni nan ga dekimasu ka?"
+"そのとおりですね。ほかになにができますか？",
+"Sono toori desu ne. Hoka ni nani ga dekimasu ka?"
 ],
 "水と電気を節約したり、木を植えたりすることです。": [
 "みずとでんきをせつやくしたり、きをうえたりすることです。",
@@ -5484,8 +5484,8 @@
 "Hito ni yote hayasa wa chigaimasu."
 ],
 "もう一度二十歳になったら、何を変えたいですか？": [
-"もういちどにじゅうさいになったら、なんをかえたいですか？",
-"Mou ichi do nijuusai ni natara, nan o kaetai desu ka?"
+"もういちどはたちになったら、なにをかえたいですか？",
+"Mou ichi do hatachi ni natara, nani o kaetai desu ka?"
 ],
 "大学をやめたい友だちに、五つの文で助言を書いてください。": [
 "だいがくをやめたいともだちに、いつつのぶんでじょげんをかいてください。",
@@ -5584,8 +5584,8 @@
 "Hoka no mono wa, jishin ya kaji, sensou no tame ni ushinawaremashita."
 ],
 "2007年に、投票で新しい七不思議が選ばれました。": [
-"2007ねんに、とうひょうであたらしいななふしぎがえらばれました。",
-"2007 nen ni, touhyou de atarashii nana fushigi ga erabaremashita."
+"にせんななねんに、とうひょうであたらしいななふしぎがえらばれました。",
+"Nisennananen ni, touhyou de atarashii nanafushigi ga erabaremashita."
 ],
 "このような遺跡は、一つの民族のものではなく、人類全体のものです。": [
 "このようないせきは、ひとつのみんぞくのものではなく、じんるいぜんたいのものです。",
@@ -5596,12 +5596,12 @@
 "Giza no daipiramiddo wa ima mo tate imasu."
 ],
 "最初の一覧には建造物が十ありました。": [
-"さいしょのいちらんにはけんぞうぶつがじゅうありました。",
-"Saisho no ichiran ni wa kenzoubutsu ga juu arimashita."
+"さいしょのいちらんにはけんぞうぶつがとおありました。",
+"Saisho no ichiran ni wa kenzoubutsu ga too arimashita."
 ],
 "新しい七不思議は投票で選ばれました。": [
 "あたらしいななふしぎはとうひょうでえらばれました。",
-"Atarashii nana fushigi wa touhyou de erabaremashita."
+"Atarashii nanafushigi wa touhyou de erabaremashita."
 ],
 "あなたの国のどの遺跡をこの一覧に加えたいですか？": [
 "あなたのくにのどのいせきをこのいちらんにくわえたいですか？",
@@ -5665,7 +5665,7 @@
 ],
 "秘訣なんてありません。三か月前から早く寝ているだけです。": [
 "ひけつなんてありません。さんかげつまえからはやくねているだけです。",
-"Hiketsu nante arimasen. San kagetsu mae kara hayaku nete iru dake desu."
+"Hiketsu nante arimasen. Sankagetsu mae kara hayaku nete iru dake desu."
 ],
 "私もやってみましたが、携帯を手放せませんでした。": [
 "わたしもやってみましたが、けいたいをてばなせませんでした。",
@@ -5700,8 +5700,8 @@
 "Sore wa karada to kokoro to ningen kankei no baransu desu."
 ],
 "専門家は、十分な睡眠と毎日の運動を最も大切な基本だと考えています。": [
-"せんもんいえは、じゅうぶんなすいみんとまいにちのうんどうをもっともたいせつなきほんだとかんがえています。",
-"Senmonie wa, juubunna suimin to mainichi no undou o mottomo taisetsuna kihon da to kangaete imasu."
+"せんもんかは、じゅうぶんなすいみんとまいにちのうんどうをもっともたいせつなきほんだとかんがえています。",
+"Senmonka wa, juubunna suimin to mainichi no undou o mottomo taisetsuna kihon da to kangaete imasu."
 ],
 "急な変化は長続きしませんが、小さな習慣は残ります。": [
 "きゅうなへんかはながつづきしませんが、ちいさなしゅうかんはのこります。",
@@ -5728,8 +5728,8 @@
 "Dono shuukan o kaetai desu ka?"
 ],
 "自分のために、一週間の簡単な習慣の計画を書いてください。": [
-"じぶんのために、いちしゅうかんのかんたんなしゅうかんのけいかくをかいてください。",
-"Jibun no tame ni, ichi shuukan no kantanna shuukan no keikaku o kaite kudasai."
+"じぶんのために、いっしゅうかんのかんたんなしゅうかんのけいかくをかいてください。",
+"Jibun no tame ni, isshuukan no kantanna shuukan no keikaku o kaite kudasai."
 ],
 "気候": [
 "きこう",
@@ -5792,8 +5792,8 @@
 "Tada atsui toshidata no ka, sore to mo kikou ga kawate iru no deshou ka?"
 ],
 "一年だけでは何も証明できませんが、何十年ものデータははっきり示しています。": [
-"いちねんだけではなんもしょうめいできませんが、なんじゅうねんものデータははっきりしめしています。",
-"Ichi nen dake de wa nan mo shoumei dekimasen ga, nanjuu nen mo no deeta wa hakkiri shimeshite imasu."
+"いちねんだけではなにもしょうめいできませんが、なんじゅうねんものデータははっきりしめしています。",
+"Ichi nen dake de wa nanimo shoumei dekimasen ga, nanjuu nen mo no deeta wa hakkiri shimeshite imasu."
 ],
 "では、なぜ各国はもっと早く動かないのですか？": [
 "では、なぜかっこくはもっとはやくうごかないのですか？",
@@ -5849,7 +5849,7 @@
 ],
 "家でエネルギーを節約する方法を三つ書いてください。": [
 "いえでエネルギーをせつやくするほうほうをみっつかいてください。",
-"Ie de enerugii o setsuyaku suru houhou o mitsu kaite kudasai."
+"Ie de enerugii o setsuyaku suru houhou o mittsu kaite kudasai."
 ],
 "地震": [
 "じしん",
@@ -5964,8 +5964,8 @@
 "Anata no kazoku wa hijou ji no junbi ga dekite imasu ka?"
 ],
 "非常用のかばんに何を入れるか、その理由も書いてください。": [
-"ひじょうようのかばんになんをいれるか、そのりゆうもかいてください。",
-"Hijouyou no kaban ni nan o ireru ka, sono riyuu mo kaite kudasai."
+"ひじょうようのかばんになにをいれるか、そのりゆうもかいてください。",
+"Hijouyou no kaban ni nani o ireru ka, sono riyuu mo kaite kudasai."
 ],
 "依存症": [
 "いぞんしょう",
@@ -6025,7 +6025,7 @@
 ],
 "昨日もそう言っていましたよ。一日に何時間使いますか？": [
 "きのうもそういっていましたよ。いちにちになんじかんつかいますか？",
-"Kinou mo sou ite imashita yo. Ichinichi ni nan jikan tsukaimasu ka?"
+"Kinou mo sou ite imashita yo. Ichinichi ni nanjikan tsukaimasu ka?"
 ],
 "見てみます。えっ、六時間！信じられません。": [
 "みてみます。えっ、ろくじかん！しんじられません。",
@@ -6085,7 +6085,7 @@
 ],
 "家族のために、携帯を使うルールを三つ書いてください。": [
 "かぞくのために、けいたいをつかうルールをみっつかいてください。",
-"Kazoku no tame ni, keitai o tsukau ruuru o mitsu kaite kudasai."
+"Kazoku no tame ni, keitai o tsukau ruuru o mittsu kaite kudasai."
 ],
 "フォロワー": [
 "フォロワー",
@@ -6269,7 +6269,7 @@
 ],
 "もちろんです。間違いを三つ見つけました。": [
 "もちろんです。まちがいをみっつみつけました。",
-"Mochiron desu. Machigai o mitsu mitsukemashita."
+"Mochiron desu. Machigai o mittsu mitsukemashita."
 ],
 "それでも一つ気になります。私たちの仕事を奪わないでしょうか？": [
 "それでもひとつきになります。わたしたちのしごとをうばわないでしょうか？",
@@ -6380,8 +6380,8 @@
 "Saigo ni kami no hon o yon da no wa itsu desu ka?"
 ],
 "正直に言うと、覚えていません。動画を見るほうが楽なので。": [
-"しょうじきにゆうと、おぼえていません。どうがをみるほうがらくなので。",
-"Shoujikini yuu to, oboete imasen. Douga o miru hou ga rakuna node."
+"しょうじきにいうと、おぼえていません。どうがをみるほうがらくなので。",
+"Shoujikini iu to, oboete imasen. Douga o miru hou ga rakuna node."
 ],
 "動画は完成した映像をくれますが、本では自分で作り出すのです。": [
 "どうがはかんせいしたえいぞうをくれますが、ほんではじぶんでつくりだすのです。",
@@ -6404,8 +6404,8 @@
 "De wa, ryokousha no nikki kara hajimete kudasai. Shou ga mijikakute, wakuwaku shimasu."
 ],
 "わかりました。一日十ページ読むと約束します。": [
-"わかりました。いちにちじゅうページよむとやくそくします。",
-"Wakarimashita. Ichi nichi juu peeji yomu to yakusoku shimasu."
+"わかりました。いちにちじゅっページよむとやくそくします。",
+"Wakarimashita. Ichi nichi juppeeji yomu to yakusoku shimasu."
 ],
 "本を読む人は、一度の人生でいくつもの人生を生きます。": [
 "ほんをよむひとは、いちどのじんせいでいくつものじんせいをいきます。",
@@ -6424,8 +6424,8 @@
 "Jikan ga nai to iu no wa, taitei iiwake desu. Juu go funnara dare nide mo arimasu."
 ],
 "大切なのは何冊読んだかではなく、そこから何を得たかです。": [
-"たいせつなのはなんさつよんだかではなく、そこからなんをえたかです。",
-"Taisetsuna no wa nansatsu yon da ka de wa naku, soko kara nan o eta ka desu."
+"たいせつなのはなんさつよんだかではなく、そこからなにをえたかです。",
+"Taisetsuna no wa nansatsu yon da ka de wa naku, soko kara nani o eta ka desu."
 ],
 "読書は思いやりを育てます。": [
 "どくしょはおもいやりをそだてます。",
@@ -6616,16 +6616,16 @@
 "keiken o tsumu"
 ],
 "外国の友だちがサマルカンドに来ます。何を見せたらいいでしょうか？": [
-"がいこくのともだちがサマルカンドにきます。なんをみせたらいいでしょうか？",
-"Gaikoku no tomodachi ga samarukando ni kimasu. Nan o misetara ii deshou ka?"
+"がいこくのともだちがサマルカンドにきます。なにをみせたらいいでしょうか？",
+"Gaikoku no tomodachi ga samarukando ni kimasu. Nani o misetara ii deshou ka?"
 ],
 "レギスタン広場は誰でも見せます。紙の工房に連れて行ってください。": [
 "レギスタンひろばはだれでもみせます。かみのこうぼうにつれていってください。",
 "Regisutan hiroba wa dare de mo misemasu. Kami no koubou ni tsurete ite kudasai."
 ],
 "紙の工房ですか？そこは何がおもしろいのですか？": [
-"かみのこうぼうですか？そこはなんがおもしろいのですか？",
-"Kami no koubou desu ka? Soko wa nan ga omoshiroi no desu ka?"
+"かみのこうぼうですか？そこはなにがおもしろいのですか？",
+"Kami no koubou desu ka? Soko wa nani ga omoshiroi no desu ka?"
 ],
 "桑の木から昔のやり方で紙を作っていて、自分でも体験できます。": [
 "くわのきからむかしのやりかたでかみをつくっていて、じぶんでもたいけんできます。",
@@ -6680,8 +6680,8 @@
 "Houmonsha no kazu o seigen shite iru machi mo arimasu."
 ],
 "あなたの町に来たお客さんに何を見せたいですか？": [
-"あなたのまちにきたおきゃくさんになんをみせたいですか？",
-"Anata no machi ni kita okyakusan ni nan o misetai desu ka?"
+"あなたのまちにきたおきゃくさんになにをみせたいですか？",
+"Anata no machi ni kita okyakusan ni nani o misetai desu ka?"
 ],
 "観光客のために、あなたの町の短い紹介文を書いてください。": [
 "かんこうきゃくのために、あなたのまちのみじかいしょうかいぶんをかいてください。",
@@ -6768,8 +6768,8 @@
 "Sono toori desu. Yachin mo kakaranai shi, shippai shite mo son ga chiisai desu."
 ],
 "若い起業家の皆さん、この手紙は十年の経験から書いています。": [
-"わかいきぎょういえのみなさん、このてがみはじゅうねんのけいけんからかいています。",
-"Wakai kigyouie no minasan, kono tegami wa juu nen no keiken kara kaite imasu."
+"わかいきぎょうかのみなさん、このてがみはじゅうねんのけいけんからかいています。",
+"Wakai kigyouka no minasan, kono tegami wa juu nen no keiken kara kaite imasu."
 ],
 "最初の店が閉まったとき、人生が終わったと思いました。": [
 "さいしょのみせがしまったとき、じんせいがおわったとおもいました。",
@@ -6804,8 +6804,8 @@
 "Jigyou o hajimeru toki no ichiban ookina machigai wa nan desu ka?"
 ],
 "自分の事業のアイデアを六つの文で説明してください。": [
-"じぶんのじぎょうのアイデアをむいつのぶんでせつめいしてください。",
-"Jibun no jigyou no aidea o muitsu no bun de setsumei shite kudasai."
+"じぶんのじぎょうのアイデアをむっつのぶんでせつめいしてください。",
+"Jibun no jigyou no aidea o muttsu no bun de setsumei shite kudasai."
 ],
 "大切にする": [
 "たいせつにする",
@@ -6864,12 +6864,12 @@
 "Risuto ni wa ikutsu youji ga arimasu ka?"
 ],
 "今日は二十個でした。": [
-"きょうはにじゅうこでした。",
-"Kyou wa nijuukodeshita."
+"きょうはにじゅっこでした。",
+"Kyou wa nijukkodeshita."
 ],
 "二十個は計画ではなく、夢ですよ。私は三つだけ選びます。": [
-"にじゅうこはけいかくではなく、ゆめですよ。わたしはみっつだけえらびます。",
-"Nijuuko wa keikaku de wa naku, yume desu yo. Watashi wa mitsu dake erabimasu."
+"にじゅっこはけいかくではなく、ゆめですよ。わたしはみっつだけえらびます。",
+"Nijukko wa keikaku de wa naku, yume desu yo. Watashi wa mittsu dake erabimasu."
 ],
 "残りはどうするのですか？": [
 "のこりはどうするのですか？",
@@ -6896,8 +6896,8 @@
 "Kantanna aisatsu sae muzukashikata koro o omoidashite kudasai."
 ],
 "今日は一通の手紙を理解しながら読んでいます。": [
-"きょうはいちつうのてがみをりかいしながらよんでいます。",
-"Kyou wa ichitsuu no tegami o rikai shinagara yonde imasu."
+"きょうはいっつうのてがみをりかいしながらよんでいます。",
+"Kyou wa ittsuu no tegami o rikai shinagara yonde imasu."
 ],
 "幸せは言葉と同じです。一日ではなく、毎日少しずつ学ぶものです。": [
 "しあわせはことばとおなじです。いちにちではなく、まいにちすこしずつまなぶものです。",
@@ -6920,8 +6920,8 @@
 "Tegami wa gakushuusha ni tsuzukeru you hagemashite imasu."
 ],
 "今日、何があなたを幸せにしましたか？": [
-"きょう、なんがあなたをしあわせにしましたか？",
-"Kyou, nan ga anata o shiawaseni shimashita ka?"
+"きょう、なにがあなたをしあわせにしましたか？",
+"Kyou, nani ga anata o shiawaseni shimashita ka?"
 ],
 "五年後の自分に手紙を書いてください。": [
 "ごねんごのじぶんにてがみをかいてください。",
