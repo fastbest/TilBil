@@ -121,3 +121,9 @@ TilBil uchun qilingan qaydlar. Kitobdagi gaplar koʻchirilmaydi; TilBil dialogla
 - `tools/kurs/b2.txt` 4-daraja qolipi boʻyicha: lugʻat → suhbat → qolip (qoida) → uzun matn → toʻgʻri/notoʻgʻri → munozara → yozma topshiriq.
 - 13–14-boʻlimlarda matn maktub shaklida. Hamma gap oʻzimizniki, kitobdan olinmagan; diniy mavzu yoʻq.
 - Til qoidalari: `b2_qoida_<til>.txt`. Yigʻish: `python3 tools/kurs/b2_qurish.py`. Ovozi yoʻq, ilovaga hali kirmaydi.
+
+## 7 yangi til (de, fr, es, it, pt, zh, ja) va ovoz matnlari — 24.12.2026
+- `tools/kurs/yangi/<til>.txt` — faqat shu tildagi matn; tarjimalar `umumiy.txt` (uz|tr|ru|en), `suhbat.json`, `b2.json` dan olinadi. Yigʻish: `python3 tools/kurs/yangi/qurish.py` → `tools/kurs/<til>/toliq.json`.
+- Xitoycha pinyin, yaponcha kana/romaji: `okunish_yasa.py` (Actions, `okunish` tarmogʻi), qoʻlda tuzatish `okunish_tuzat.json`.
+- Koreys kursining inglizchasi: `yangi/ko_en.py` → `ko/en.json`.
+- Ovoz matnlari: `python3 tools/kurs/ses_matni.py` → `tools/ses_matn/<til>.tsv`; bir xil gaplar `<til>_bir_xil.json` da. Ovoz faqat foydalanuvchi namunani tasdiqlagach yaratiladi.

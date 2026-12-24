@@ -22,7 +22,7 @@ for n, l in enumerate(open(os.path.join(D, "b2.txt"), encoding="utf-8"), 1):
     for t in T:
         if re.search(TEK[t], g[t]): x(n, "YOZUV", t, g[t])
     if b != "lugat" and len({v.endswith("?") for v in g.values()}) > 1: print(n, "savol belgisi farqli:", g["uz"], "|", g["en"], "|", g["ko"])
-    g["oq"] = oqilish(g["ko"]); g["id"] = "%s_%s%d" % (u["id"], b[0], len(u[b]) + 1)
+    g["oq"] = oqilish(g["ko"]); g["id"] = "%s_%s%d" % (u["id"], {"munozara": "d"}.get(b, b[0]), len(u[b]) + 1)
     if b == "suhbat": g["k"] = p[0]
     if b == "togri": g["javob"] = p[0] == "T+"
     u[b].append(g)

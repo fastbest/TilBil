@@ -1,0 +1,1461 @@
+fayl	ovoz	daraja	tur	matn	oqilish	uz
+ru_001	erkak	A1	ibora	Здравствуйте!		Assalomu alaykum! (rasmiy)
+ru_002	erkak	A1	ibora	Привет!		Salom! (norasmiy)
+ru_003	erkak	A1	ibora	Доброе утро!		Xayrli tong!
+ru_004	erkak	A1	ibora	Добрый день!		Xayrli kun!
+ru_005	erkak	A1	ibora	Добрый вечер!		Xayrli kech!
+ru_006	erkak	A1	ibora	Спокойной ночи!		Xayrli tun!
+ru_007	erkak	A1	ibora	Спасибо.		Rahmat.
+ru_008	erkak	A1	ibora	Большое спасибо!		Katta rahmat!
+ru_009	erkak	A1	ibora	пожалуйста		iltimos; arzimaydi
+ru_010	erkak	A1	ibora	Извините.		Kechirasiz.
+ru_011	erkak	A1	ibora	Ничего страшного.		Hechqisi yoʻq.
+ru_012	erkak	A1	ibora	Можно?		Mumkinmi?
+ru_013	erkak	A1	ibora	да		ha
+ru_014	erkak	A1	ibora	нет		yoʻq
+ru_015	erkak	A1	ibora	хорошо		yaxshi, xoʻp
+ru_016	erkak	A1	ibora	Как дела?		Ishlar qalay?
+ru_017	erkak	A1	ibora	Как вы?		Qalaysiz?
+ru_018	erkak	A1	ibora	Нормально.		Yomon emas.
+ru_019	erkak	A1	ibora	Хорошо, спасибо.		Yaxshi, rahmat.
+ru_020	erkak	A1	ibora	Добро пожаловать!		Xush kelibsiz!
+ru_021	erkak	A1	ibora	До свидания!		Xayr!
+ru_022	erkak	A1	ibora	Пока!		Xayr! (norasmiy)
+ru_023	erkak	A1	ibora	До завтра!		Ertagacha!
+ru_024	erkak	A1	ibora	Удачи!		Omad!
+ru_025	erkak	A1	ibora	Всего хорошего!		Yaxshi boring!
+ru_026	erkak	A1	ibora	я		men
+ru_027	erkak	A1	ibora	ты		sen
+ru_028	erkak	A1	ibora	вы		siz
+ru_029	erkak	A1	ibora	он		u (erkak)
+ru_030	erkak	A1	ibora	она		u (ayol)
+ru_031	erkak	A1	ibora	мы		biz
+ru_032	erkak	A1	ibora	они		ular
+ru_033	erkak	A1	ibora	имя		ism
+ru_034	erkak	A1	ibora	Как вас зовут?		Ismingiz nima?
+ru_035	erkak	A1	ibora	Меня зовут Анна.		Mening ismim Anna.
+ru_036	erkak	A1	ibora	Я Тимур.		Men Temurman.
+ru_037	erkak	A1	ibora	А вас?		Sizniki-chi?
+ru_038	erkak	A1	ibora	Очень приятно.		Tanishganimdan xursandman.
+ru_039	erkak	A1	ibora	Откуда вы?		Qayerliksiz?
+ru_040	erkak	A1	ibora	Я из Узбекистана.		Men Oʻzbekistondanman.
+ru_041	erkak	A1	ibora	Я живу в Ташкенте.		Men Toshkentda yashayman.
+ru_042	erkak	A1	ibora	город		shahar
+ru_043	erkak	A1	ibora	страна		mamlakat
+ru_044	erkak	A1	ibora	из		-dan (qayerdan)
+ru_045	erkak	A1	ibora	студент		talaba (yigit)
+ru_046	erkak	A1	ibora	студентка		talaba (qiz)
+ru_047	erkak	A1	ibora	учитель		oʻqituvchi
+ru_048	erkak	A1	ibora	врач		shifokor
+ru_049	erkak	A1	ibora	продавец		sotuvchi
+ru_050	erkak	A1	ibora	Я студент.		Men talabaman.
+ru_051	erkak	A1	ibora	Вы врач?		Siz shifokormisiz?
+ru_052	erkak	A1	ibora	Нет, я не врач.		Yoʻq, men shifokor emasman.
+ru_053	erkak	A1	ibora	семья		oila
+ru_054	erkak	A1	ibora	мама		oyi
+ru_055	erkak	A1	ibora	папа		dada
+ru_056	erkak	A1	ibora	брат		aka, uka
+ru_057	erkak	A1	ibora	сестра		opa, singil
+ru_058	erkak	A1	ibora	родители		ota-ona
+ru_059	erkak	A1	ibora	муж		er
+ru_060	erkak	A1	ibora	жена		xotin
+ru_061	erkak	A1	ibora	сын		oʻgʻil
+ru_062	erkak	A1	ibora	дочь		qiz (farzand)
+ru_063	erkak	A1	ibora	дети		bolalar
+ru_064	erkak	A1	ibora	ребёнок		bola
+ru_065	erkak	A1	ibora	дедушка		bobo
+ru_066	erkak	A1	ibora	бабушка		buvi
+ru_067	erkak	A1	ibora	друг		doʻst
+ru_068	erkak	A1	ibora	мужчина		erkak
+ru_069	erkak	A1	ibora	женщина		ayol
+ru_070	erkak	A1	ibora	люди		odamlar
+ru_071	erkak	A1	ibora	мой		mening (erkak jins)
+ru_072	erkak	A1	ibora	моя		mening (ayol jins)
+ru_073	erkak	A1	ibora	Это мой брат.		Bu mening akam.
+ru_074	erkak	A1	ibora	Это моя мама.		Bu mening oyim.
+ru_075	erkak	A1	ibora	Кто это?		Bu kim?
+ru_076	erkak	A1	ibora	его		uning (erkakning)
+ru_077	erkak	A1	ibora	её		uning (ayolning)
+ru_078	erkak	A1	ibora	У меня есть		Menda ... bor
+ru_079	erkak	A1	ibora	У меня есть сестра.		Mening opam bor.
+ru_080	erkak	A1	ibora	У вас есть дети?		Bolalaringiz bormi?
+ru_081	erkak	A1	ibora	Да, двое детей.		Ha, ikkita bolam bor.
+ru_082	erkak	A1	ibora	У меня нет брата.		Mening akam yoʻq.
+ru_083	erkak	A1	ibora	У нас большая семья.		Bizning oilamiz katta.
+ru_084	erkak	A1	ibora	один		bir
+ru_085	erkak	A1	ibora	два		ikki
+ru_086	erkak	A1	ibora	три		uch
+ru_087	erkak	A1	ibora	четыре		toʻrt
+ru_088	erkak	A1	ibora	пять		besh
+ru_089	erkak	A1	ibora	шесть		olti
+ru_090	erkak	A1	ibora	семь		yetti
+ru_091	erkak	A1	ibora	восемь		sakkiz
+ru_092	erkak	A1	ibora	девять		toʻqqiz
+ru_093	erkak	A1	ibora	десять		oʻn
+ru_094	erkak	A1	ibora	ноль		nol
+ru_095	erkak	A1	ibora	число		son; sana
+ru_096	erkak	A1	ibora	одиннадцать		oʻn bir
+ru_097	erkak	A1	ibora	двенадцать		oʻn ikki
+ru_098	erkak	A1	ibora	пятнадцать		oʻn besh
+ru_099	erkak	A1	ibora	двадцать		yigirma
+ru_100	erkak	A1	ibora	тридцать		oʻttiz
+ru_101	erkak	A1	ibora	сорок		qirq
+ru_102	erkak	A1	ibora	пятьдесят		ellik
+ru_103	erkak	A1	ibora	шестьдесят		oltmish
+ru_104	erkak	A1	ibora	семьдесят		yetmish
+ru_105	erkak	A1	ibora	восемьдесят		sakson
+ru_106	erkak	A1	ibora	девяносто		toʻqson
+ru_107	erkak	A1	ibora	сто		yuz
+ru_108	erkak	A1	ibora	тысяча		ming
+ru_109	erkak	A1	ibora	сколько		qancha, nechta
+ru_110	erkak	A1	ibora	год		yil
+ru_111	erkak	A1	ibora	Сколько вам лет?		Necha yoshdasiz?
+ru_112	erkak	A1	ibora	Мне тридцать лет.		Oʻttiz yoshdaman.
+ru_113	erkak	A1	ibora	Мне двадцать один год.		Yigirma bir yoshdaman.
+ru_114	erkak	A1	ibora	номер телефона		telefon raqami
+ru_115	erkak	A1	ibora	Какой у вас номер?		Raqamingiz qanday?
+ru_116	erkak	A1	ibora	вода		suv
+ru_117	erkak	A1	ibora	чай		choy
+ru_118	erkak	A1	ibora	кофе		qahva
+ru_119	erkak	A1	ibora	молоко		sut
+ru_120	erkak	A1	ibora	хлеб		non
+ru_121	erkak	A1	ibora	мясо		goʻsht
+ru_122	erkak	A1	ibora	яблоко		olma
+ru_123	erkak	A1	ibora	яйцо		tuxum
+ru_124	erkak	A1	ibora	сыр		pishloq
+ru_125	erkak	A1	ibora	рис		guruch
+ru_126	erkak	A1	ibora	суп		shoʻrva
+ru_127	erkak	A1	ibora	рыба		baliq
+ru_128	erkak	A1	ibora	соль		tuz
+ru_129	erkak	A1	ibora	я хочу		men xohlayman
+ru_130	erkak	A1	ibora	Я хочу чай.		Choy ichgim kelyapti.
+ru_131	erkak	A1	ibora	Дайте, пожалуйста, воду.		Suv bering, iltimos.
+ru_132	erkak	A1	ibora	Без сахара.		Shakarsiz.
+ru_133	erkak	A1	ibora	Что вы хотите?		Nima xohlaysiz?
+ru_134	erkak	A1	ibora	Вот, пожалуйста.		Mana, marhamat.
+ru_135	erkak	A1	ibora	я люблю		men yaxshi koʻraman
+ru_136	erkak	A1	ibora	Я люблю кофе.		Men qahvani yaxshi koʻraman.
+ru_137	erkak	A1	ibora	Я не люблю рыбу.		Men baliqni yoqtirmayman.
+ru_138	erkak	A1	ibora	вкусно		mazali
+ru_139	erkak	A1	ibora	Очень вкусно!		Juda mazali!
+ru_140	erkak	A1	ibora	Я ем.		Men ovqatlanyapman.
+ru_141	erkak	A1	ibora	Я пью чай.		Men choy ichyapman.
+ru_142	erkak	A1	ibora	завтрак		nonushta
+ru_143	erkak	A1	ibora	обед		tushlik
+ru_144	erkak	A1	ibora	ужин		kechki ovqat
+ru_145	erkak	A1	ibora	Приятного аппетита!		Yoqimli ishtaha!
+ru_146	erkak	A1	ibora	Я голоден.		Qornim och. (erkak)
+ru_147	erkak	A1	ibora	Счёт, пожалуйста.		Hisobni bering, iltimos.
+ru_148	erkak	A1	ibora	красный		qizil
+ru_149	erkak	A1	ibora	синий		koʻk
+ru_150	erkak	A1	ibora	зелёный		yashil
+ru_151	erkak	A1	ibora	жёлтый		sariq
+ru_152	erkak	A1	ibora	белый		oq
+ru_153	erkak	A1	ibora	чёрный		qora
+ru_154	erkak	A1	ibora	книга		kitob
+ru_155	erkak	A1	ibora	ручка		ruchka
+ru_156	erkak	A1	ibora	сумка		sumka
+ru_157	erkak	A1	ibora	телефон		telefon
+ru_158	erkak	A1	ibora	ключ		kalit
+ru_159	erkak	A1	ibora	машина		mashina
+ru_160	erkak	A1	ibora	это		bu
+ru_161	erkak	A1	ibora	Что это?		Bu nima?
+ru_162	erkak	A1	ibora	Это книга.		Bu kitob.
+ru_163	erkak	A1	ibora	Это не моя сумка.		Bu mening sumkam emas.
+ru_164	erkak	A1	ibora	Чьё это?		Bu kimniki?
+ru_165	erkak	A1	ibora	вещь		buyum, narsa
+ru_166	erkak	A1	ibora	большой		katta
+ru_167	erkak	A1	ibora	маленький		kichik
+ru_168	erkak	A1	ibora	новый		yangi
+ru_169	erkak	A1	ibora	старый		eski, qari
+ru_170	erkak	A1	ibora	хороший		yaxshi (sifat)
+ru_171	erkak	A1	ibora	плохой		yomon
+ru_172	erkak	A1	ibora	красивый		chiroyli
+ru_173	erkak	A1	ibora	новый дом		yangi uy
+ru_174	erkak	A1	ibora	новая машина		yangi mashina
+ru_175	erkak	A1	ibora	новое окно		yangi deraza
+ru_176	erkak	A1	ibora	новые ключи		yangi kalitlar
+ru_177	erkak	A1	ibora	Какого цвета?		Qanaqa rangda?
+ru_178	erkak	A1	ibora	Мой телефон чёрный.		Telefonim qora.
+ru_179	erkak	A1	ibora	сегодня		bugun
+ru_180	erkak	A1	ibora	завтра		ertaga
+ru_181	erkak	A1	ibora	вчера		kecha
+ru_182	erkak	A1	ibora	сейчас		hozir
+ru_183	erkak	A1	ibora	день		kun
+ru_184	erkak	A1	ibora	неделя		hafta
+ru_185	erkak	A1	ibora	понедельник		dushanba
+ru_186	erkak	A1	ibora	вторник		seshanba
+ru_187	erkak	A1	ibora	среда		chorshanba
+ru_188	erkak	A1	ibora	четверг		payshanba
+ru_189	erkak	A1	ibora	пятница		juma
+ru_190	erkak	A1	ibora	суббота		shanba
+ru_191	erkak	A1	ibora	воскресенье		yakshanba
+ru_192	erkak	A1	ibora	утро		tong, ertalab
+ru_193	erkak	A1	ibora	вечер		kechqurun
+ru_194	erkak	A1	ibora	ночь		tun
+ru_195	erkak	A1	ibora	утром		ertalab (qachon)
+ru_196	erkak	A1	ibora	вечером		kechqurun (qachon)
+ru_197	erkak	A1	ibora	месяц		oy
+ru_198	erkak	A1	ibora	Который час?		Soat necha?
+ru_199	erkak	A1	ibora	Три часа.		Soat uch.
+ru_200	erkak	A1	ibora	Половина восьмого.		Soat yetti yarim.
+ru_201	erkak	A1	ibora	Во сколько?		Soat nechada?
+ru_202	erkak	A1	ibora	В восемь часов.		Soat sakkizda.
+ru_203	erkak	A1	ibora	минута		daqiqa
+ru_204	erkak	A1	ibora	Сегодня понедельник.		Bugun dushanba.
+ru_205	erkak	A1	ibora	в пятницу		juma kuni
+ru_206	erkak	A1	ibora	рано		erta
+ru_207	erkak	A1	ibora	поздно		kech
+ru_208	erkak	A1	ibora	каждый день		har kuni
+ru_209	erkak	A1	ibora	Я работаю каждый день.		Men har kuni ishlayman.
+ru_210	erkak	A1	ibora	дом		uy
+ru_211	erkak	A1	ibora	квартира		kvartira
+ru_212	erkak	A1	ibora	комната		xona
+ru_213	erkak	A1	ibora	кухня		oshxona
+ru_214	erkak	A1	ibora	ванная		vannaxona
+ru_215	erkak	A1	ibora	окно		deraza
+ru_216	erkak	A1	ibora	дверь		eshik
+ru_217	erkak	A1	ibora	стол		stol
+ru_218	erkak	A1	ibora	стул		stul
+ru_219	erkak	A1	ibora	кровать		karavot
+ru_220	erkak	A1	ibora	шкаф		shkaf
+ru_221	erkak	A1	ibora	холодильник		muzlatkich
+ru_222	erkak	A1	ibora	лампа		lampa, chiroq
+ru_223	erkak	A1	ibora	где		qayerda
+ru_224	erkak	A1	ibora	здесь		bu yerda
+ru_225	erkak	A1	ibora	там		u yerda
+ru_226	erkak	A1	ibora	Где кухня?		Oshxona qayerda?
+ru_227	erkak	A1	ibora	Вот она.		Mana u.
+ru_228	erkak	A1	ibora	Мама дома.		Oyim uyda.
+ru_229	erkak	A1	ibora	в		ichida, -da
+ru_230	erkak	A1	ibora	на		ustida, -da
+ru_231	erkak	A1	ibora	под		ostida
+ru_232	erkak	A1	ibora	рядом		yonida
+ru_233	erkak	A1	ibora	Книга на столе.		Kitob stol ustida.
+ru_234	erkak	A1	ibora	Сумка под столом.		Sumka stol ostida.
+ru_235	erkak	A1	ibora	Ключи в сумке.		Kalitlar sumkada.
+ru_236	erkak	A1	ibora	этаж		qavat
+ru_237	erkak	A1	ibora	сад		bogʻ
+ru_238	erkak	A1	ibora	Я живу на третьем этаже.		Men uchinchi qavatda yashayman.
+ru_239	erkak	A1	ibora	Проходите, пожалуйста.		Marhamat, oʻting.
+ru_240	erkak	A1	ibora	Садитесь.		Oʻtiring.
+ru_241	erkak	A1	ibora	У вас красивый дом.		Uyingiz chiroyli ekan.
+ru_242	erkak	A1	ibora	магазин		doʻkon
+ru_243	erkak	A1	ibora	рынок		bozor
+ru_244	erkak	A1	ibora	деньги		pul
+ru_245	erkak	A1	ibora	цена		narx
+ru_246	erkak	A1	ibora	дёшево		arzon
+ru_247	erkak	A1	ibora	дорого		qimmat
+ru_248	erkak	A1	ibora	Сколько стоит?		Necha pul?
+ru_249	erkak	A1	ibora	Это стоит сто рублей.		Bu yuz rubl turadi.
+ru_250	erkak	A1	ibora	Слишком дорого.		Juda qimmat.
+ru_251	erkak	A1	ibora	Есть скидка?		Chegirma bormi?
+ru_252	erkak	A1	ibora	Можно дешевле?		Arzonroq boʻladimi?
+ru_253	erkak	A1	ibora	Я беру.		Olaman.
+ru_254	erkak	A1	ibora	рубашка		koʻylak (erkaklar)
+ru_255	erkak	A1	ibora	платье		koʻylak (ayollar)
+ru_256	erkak	A1	ibora	брюки		shim
+ru_257	erkak	A1	ibora	куртка		kurtka
+ru_258	erkak	A1	ibora	обувь		poyabzal
+ru_259	erkak	A1	ibora	размер		oʻlcham
+ru_260	erkak	A1	ibora	Вам помочь?		Yordam beraymi?
+ru_261	erkak	A1	ibora	Я просто смотрю.		Shunchaki qarayapman.
+ru_262	erkak	A1	ibora	Можно примерить?		Kiyib koʻrsam boʻladimi?
+ru_263	erkak	A1	ibora	Есть другой цвет?		Boshqa rangi bormi?
+ru_264	erkak	A1	ibora	Покажите, пожалуйста.		Koʻrsating, iltimos.
+ru_265	erkak	A1	ibora	Мне нужны туфли.		Menga tufli kerak.
+ru_266	erkak	A1	ibora	наличные		naqd pul
+ru_267	erkak	A1	ibora	карта		karta; xarita
+ru_268	erkak	A1	ibora	чек		chek
+ru_269	erkak	A1	ibora	Карта или наличные?		Kartami yoki naqd?
+ru_270	erkak	A1	ibora	открыто		ochiq
+ru_271	erkak	A1	ibora	закрыто		yopiq
+ru_272	erkak	A1	ibora	Пакет нужен?		Paket kerakmi?
+ru_273	erkak	A1	ibora	улица		koʻcha
+ru_274	erkak	A1	ibora	школа		maktab
+ru_275	erkak	A1	ibora	больница		kasalxona
+ru_276	erkak	A1	ibora	аптека		dorixona
+ru_277	erkak	A1	ibora	гостиница		mehmonxona
+ru_278	erkak	A1	ibora	банк		bank
+ru_279	erkak	A1	ibora	автобус		avtobus
+ru_280	erkak	A1	ibora	такси		taksi
+ru_281	erkak	A1	ibora	поезд		poyezd
+ru_282	erkak	A1	ibora	самолёт		samolyot
+ru_283	erkak	A1	ibora	остановка		bekat
+ru_284	erkak	A1	ibora	вокзал		vokzal
+ru_285	erkak	A1	ibora	аэропорт		aeroport
+ru_286	erkak	A1	ibora	направо		oʻngga
+ru_287	erkak	A1	ibora	налево		chapga
+ru_288	erkak	A1	ibora	прямо		toʻgʻriga
+ru_289	erkak	A1	ibora	близко		yaqin
+ru_290	erkak	A1	ibora	далеко		uzoq
+ru_291	erkak	A1	ibora	угол		burchak
+ru_292	erkak	A1	ibora	Извините, где метро?		Kechirasiz, metro qayerda?
+ru_293	erkak	A1	ibora	Идите прямо.		Toʻgʻriga yuring.
+ru_294	erkak	A1	ibora	Поверните направо.		Oʻngga buriling.
+ru_295	erkak	A1	ibora	Это далеко?		Bu uzoqmi?
+ru_296	erkak	A1	ibora	Нет, пять минут пешком.		Yoʻq, piyoda besh daqiqa.
+ru_297	erkak	A1	ibora	Я заблудился.		Adashib qoldim. (erkak)
+ru_298	erkak	A1	ibora	Я иду в школу.		Men maktabga ketyapman. (piyoda)
+ru_299	erkak	A1	ibora	Я еду на автобусе.		Avtobusda ketyapman.
+ru_300	erkak	A1	ibora	Куда вы едете?		Qayerga ketyapsiz?
+ru_301	erkak	A1	ibora	билет		chipta
+ru_302	erkak	A1	ibora	Один билет до Москвы.		Moskvagacha bitta chipta.
+ru_303	erkak	A1	ibora	Остановите здесь, пожалуйста.		Shu yerda toʻxtating, iltimos.
+ru_304	erkak	A1	ibora	Я не понимаю.		Tushunmayapman.
+ru_305	erkak	A1	ibora	Говорите медленнее, пожалуйста.		Sekinroq gapiring, iltimos.
+ru_u1_1	erkak	A1	suhbat	Здравствуйте! Я Азиз. Как вас зовут?		Salom! Men Azizman. Ismingiz nima?
+ru_u1_2	ayol	A1	suhbat	Меня зовут Мадина. Очень приятно.		Mening ismim Madina. Xursandman.
+ru_u1_3	erkak	A1	suhbat	Мне тоже. Откуда вы?		Men ham. Qayerliksiz?
+ru_u1_4	ayol	A1	suhbat	Я из Узбекистана. А вы?		Men Oʻzbekistondanman. Siz-chi?
+ru_u1_5	erkak	A1	suhbat	Я тоже. Вы студентка?		Men ham. Talabamisiz?
+ru_u1_6	ayol	A1	suhbat	Нет, я учительница.		Yoʻq, men oʻqituvchiman.
+ru_u1_7	erkak	A1	suhbat	Отлично! До встречи.		Juda yaxshi! Koʻrishguncha.
+ru_u1_8	ayol	A1	suhbat	До свидания, Азиз!		Xayr, Aziz!
+ru_u2_1	erkak	A1	suhbat	Кто это, Зарина?		Bu kim, Zarina?
+ru_u2_2	ayol	A1	suhbat	Это мой старший брат. Его зовут Жасур.		Bu mening akam. Uning ismi Jasur.
+ru_u2_3	erkak	A1	suhbat	А эта женщина?		Bu ayol-chi?
+ru_u2_4	ayol	A1	suhbat	Это моя мама.		Bu mening onam.
+ru_u2_5	erkak	A1	suhbat	У вас большая семья!		Oilangiz katta ekan!
+ru_u2_6	ayol	A1	suhbat	Да, нас шестеро. А у вас есть старшая сестра?		Ha, biz olti kishimiz. Sizning opangiz bormi?
+ru_u2_7	erkak	A1	suhbat	Нет, но у меня есть младший брат.		Yoʻq, lekin bitta ukam bor.
+ru_u2_8	ayol	A1	suhbat	Сколько ему лет?		U necha yoshda?
+ru_u2_9	erkak	A1	suhbat	Ему двенадцать лет.		Oʻn ikki yoshda.
+ru_u3_1	ayol	A1	suhbat	Добро пожаловать! Что будете заказывать?		Xush kelibsiz! Nima olasiz?
+ru_u3_2	erkak	A1	suhbat	Один кофе, пожалуйста.		Bitta qahva, iltimos.
+ru_u3_3	ayol	A1	suhbat	С молоком?		Sutlimi?
+ru_u3_4	erkak	A1	suhbat	Нет, без молока. Сахар есть?		Yoʻq, sutsiz. Qand bormi?
+ru_u3_5	ayol	A1	suhbat	Есть. Хотите что-нибудь ещё?		Bor. Yana biror narsa xohlaysizmi?
+ru_u3_6	erkak	A1	suhbat	Ещё торт, пожалуйста. Сколько всего?		Bitta tort ham bering. Hammasi qancha?
+ru_u3_7	ayol	A1	suhbat	Пять долларов.		Besh dollar.
+ru_u3_8	erkak	A1	suhbat	Вот, пожалуйста. Спасибо!		Marhamat. Rahmat!
+ru_u4_1	ayol	A1	suhbat	Извините, который час?		Kechirasiz, soat necha boʻldi?
+ru_u4_3	ayol	A1	suhbat	Спасибо. Во сколько начинается урок?		Rahmat. Dars soat nechada boshlanadi?
+ru_u4_4	erkak	A1	suhbat	В четыре часа.		Soat toʻrtda.
+ru_u4_5	ayol	A1	suhbat	Какой сегодня день?		Bugun qaysi kun?
+ru_u4_6	erkak	A1	suhbat	Сегодня среда.		Bugun chorshanba.
+ru_u4_7	ayol	A1	suhbat	Значит, завтра уроков нет!		Demak, ertaga dars yoʻq!
+ru_u4_8	erkak	A1	suhbat	Да, завтра мы отдыхаем.		Ha, ertaga dam olamiz.
+ru_u5_1	ayol	A1	suhbat	Вам помочь?		Yordam beraymi?
+ru_u5_2	erkak	A1	suhbat	Да, я ищу белую рубашку.		Ha, oq koʻylak qidiryapman.
+ru_u5_3	ayol	A1	suhbat	Какой размер?		Qaysi oʻlcham?
+ru_u5_4	erkak	A1	suhbat	Большой. Можно примерить?		Katta. Kiyib koʻrsam boʻladimi?
+ru_u5_5	ayol	A1	suhbat	Конечно. Примерочная справа.		Albatta. Kabina oʻng tomonda.
+ru_u5_6	erkak	A1	suhbat	Подошла. Сколько стоит?		Yaxshi keldi. Narxi qancha?
+ru_u5_7	ayol	A1	suhbat	Двадцать долларов.		Yigirma dollar.
+ru_u5_8	erkak	A1	suhbat	Хорошо, беру.		Yaxshi, olaman.
+ru_u6_1	ayol	A1	suhbat	Извините, где метро?		Kechirasiz, metro qayerda?
+ru_u6_2	erkak	A1	suhbat	Идите прямо, потом поверните налево.		Toʻgʻriga yuring, keyin chapga buriling.
+ru_u6_3	ayol	A1	suhbat	Это далеко?		Uzoqmi?
+ru_u6_5	ayol	A1	suhbat	А аптека поблизости есть?		Yaqin orada dorixona ham bormi?
+ru_u6_6	erkak	A1	suhbat	Да, рядом с банком.		Ha, bankning yonida.
+ru_u6_7	ayol	A1	suhbat	Большое спасибо!		Katta rahmat!
+ru_u6_8	erkak	A1	suhbat	Не за что.		Arzimaydi.
+ru_u7_1	erkak	A1	suhbat	Зарина, во сколько ты встаёшь?		Zarina, soat nechada turasiz?
+ru_u7_2	ayol	A1	suhbat	Я встаю в шесть. А ты?		Soat oltida turaman. Siz-chi?
+ru_u7_3	erkak	A1	suhbat	Я в восемь. Что ты делаешь утром?		Men sakkizda. Ertalab nima qilasiz?
+ru_u7_4	ayol	A1	suhbat	Бегаю, потом завтракаю.		Yuguraman, keyin nonushta qilaman.
+ru_u7_5	erkak	A1	suhbat	Ты бегаешь каждый день?		Har kuni yugurasizmi?
+ru_u7_6	ayol	A1	suhbat	Нет, три раза в неделю.		Yoʻq, haftada uch marta.
+ru_u7_7	erkak	A1	suhbat	А вечером?		Kechqurun-chi?
+ru_u7_8	ayol	A1	suhbat	Читаю книгу и рано ложусь.		Kitob oʻqiyman va erta uxlayman.
+ru_u8_1	erkak	A1	suhbat	Алло, можно Мадину?		Allo, Madina bormi?
+ru_u8_2	ayol	A1	suhbat	Нет, её сейчас нет дома. А кто это?		Yoʻq, u hozir uyda emas. Kim bu?
+ru_u8_3	erkak	A1	suhbat	Это Сардор, её коллега.		Men Sardorman, uning hamkasbiman.
+ru_u8_4	ayol	A1	suhbat	Она придёт в пять.		U soat beshda keladi.
+ru_u8_5	erkak	A1	suhbat	Хорошо, я позвоню позже.		Yaxshi, keyinroq qoʻngʻiroq qilaman.
+ru_u8_6	ayol	A1	suhbat	Что-нибудь передать?		Biror gap aytib qoʻyaymi?
+ru_u8_7	erkak	A1	suhbat	Да, скажите, что завтра совещания не будет.		Ha, ertaga yigʻilish yoʻq, deb ayting.
+ru_u8_8	ayol	A1	suhbat	Хорошо, передам. До свидания!		Yaxshi, aytaman. Xayr!
+ru_u1_m1	erkak	A1	matn	Меня зовут Мадина.		Mening ismim Madina.
+ru_u1_m2	erkak	A1	matn	Мне двадцать пять лет.		Men yigirma besh yoshdaman.
+ru_u1_m3	erkak	A1	matn	Я живу в Андижане.		Men Andijonda yashayman.
+ru_u1_m4	erkak	A1	matn	Я работаю в школе.		Men maktabda ishlayman.
+ru_u1_m5	erkak	A1	matn	Я люблю свою работу.		Ishimni yaxshi koʻraman.
+ru_u2_m1	erkak	A1	matn	Наша семья большая.		Bizning oilamiz katta.
+ru_u2_m2	erkak	A1	matn	Мой отец врач, мама домохозяйка.		Otam shifokor, onam uy bekasi.
+ru_u2_m3	erkak	A1	matn	У меня два старших брата и младшая сестра.		Mening ikkita akam va bitta singlim bor.
+ru_u2_m4	erkak	A1	matn	Вечером мы все вместе пьём чай.		Kechqurun hammamiz birga choy ichamiz.
+ru_u3_m1	erkak	A1	matn	Это маленькое кафе.		Bu kichkina qahvaxona.
+ru_u3_m2	erkak	A1	matn	Кофе вкусный и недорогой.		Qahva mazali va arzon.
+ru_u3_m3	erkak	A1	matn	Я прихожу сюда каждый день.		Men har kuni bu yerga kelaman.
+ru_u3_m4	erkak	A1	matn	Я читаю книгу и пью чай.		Kitob oʻqiyman va choy ichaman.
+ru_u4_m1	erkak	A1	matn	В понедельник и пятницу у меня урок языка.		Dushanba va juma kunlari til darsi bor.
+ru_u4_m2	erkak	A1	matn	Урок начинается в четыре часа.		Dars soat toʻrtda boshlanadi.
+ru_u4_m3	erkak	A1	matn	В субботу я встречаюсь с друзьями.		Shanba kuni doʻstlarim bilan uchrashaman.
+ru_u4_m4	erkak	A1	matn	В воскресенье я отдыхаю дома.		Yakshanba kuni uyda dam olaman.
+ru_u5_m1	erkak	A1	matn	В этом магазине много одежды.		Bu doʻkonda koʻp kiyim bor.
+ru_u5_m2	erkak	A1	matn	Рубашки красивые, но немного дорогие.		Koʻylaklar chiroyli, lekin biroz qimmat.
+ru_u5_m3	erkak	A1	matn	Сегодня скидка.		Bugun chegirma bor.
+ru_u5_m4	erkak	A1	matn	Я купил две рубашки и пару обуви.		Men ikkita koʻylak va bitta poyabzal oldim.
+ru_u6_m1	erkak	A1	matn	Мой дом в центре города.		Mening uyim shahar markazida.
+ru_u6_m2	erkak	A1	matn	Рядом с домом есть большой парк.		Uyning yonida katta bogʻ bor.
+ru_u6_m3	erkak	A1	matn	Напротив парка банк и аптека.		Bogʻning qarshisida bank va dorixona bor.
+ru_u6_m4	erkak	A1	matn	Станция метро очень близко.		Metro bekati juda yaqin.
+ru_u7_m1	erkak	A1	matn	Каждый день я встаю в семь часов.		Men har kuni soat yettida turaman.
+ru_u7_m2	erkak	A1	matn	Я завтракаю и иду на работу.		Nonushta qilaman va ishga boraman.
+ru_u7_m3	erkak	A1	matn	В шесть часов я возвращаюсь домой.		Soat oltida uyga qaytaman.
+ru_u7_m4	erkak	A1	matn	Вечером я ужинаю с семьёй.		Kechqurun oilam bilan ovqatlanaman.
+ru_u8_m1	erkak	A1	matn	Привет, Мадина!		Madina, salom!
+ru_u8_m2	erkak	A1	matn	Тебе звонил коллега.		Sizga hamkasbingiz qoʻngʻiroq qildi.
+ru_u8_m3	erkak	A1	matn	Завтра совещания нет.		Ertaga yigʻilish yoʻq.
+ru_u8_m4	erkak	A1	matn	Он позвонит ещё раз позже.		U keyinroq yana qoʻngʻiroq qiladi.
+ru_306	erkak	A2	ibora	просыпаться		uygʻonmoq
+ru_307	erkak	A2	ibora	вставать		turmoq
+ru_308	erkak	A2	ibora	умываться		yuvinmoq
+ru_309	erkak	A2	ibora	одеваться		kiyinmoq
+ru_310	erkak	A2	ibora	работать		ishlamoq
+ru_311	erkak	A2	ibora	спать		uxlamoq
+ru_312	erkak	A2	ibora	Я встаю в семь часов.		Men soat yettida turaman.
+ru_313	erkak	A2	ibora	Я завтракаю дома.		Uyda nonushta qilaman.
+ru_314	erkak	A2	ibora	Он работает в магазине.		U doʻkonda ishlaydi.
+ru_315	erkak	A2	ibora	Мы обедаем в час.		Biz soat birda tushlik qilamiz.
+ru_316	erkak	A2	ibora	Вечером я отдыхаю.		Kechqurun dam olaman.
+ru_317	erkak	A2	ibora	Я ложусь спать поздно.		Men kech yotaman.
+ru_318	erkak	A2	ibora	всегда		har doim
+ru_319	erkak	A2	ibora	обычно		odatda
+ru_320	erkak	A2	ibora	часто		tez-tez
+ru_321	erkak	A2	ibora	иногда		baʼzan
+ru_322	erkak	A2	ibora	редко		kamdan-kam
+ru_323	erkak	A2	ibora	никогда		hech qachon
+ru_324	erkak	A2	ibora	Я никогда не опаздываю.		Men hech qachon kechikmayman.
+ru_325	erkak	A2	ibora	Что ты делаешь в свободное время?		Boʻsh vaqtingda nima qilasan?
+ru_326	erkak	A2	ibora	Я читаю книги.		Men kitob oʻqiyman.
+ru_327	erkak	A2	ibora	Я слушаю музыку.		Musiqa tinglayman.
+ru_328	erkak	A2	ibora	Я занимаюсь спортом.		Sport bilan shugʻullanaman.
+ru_329	erkak	A2	ibora	Я готовлю ужин.		Kechki ovqat tayyorlayapman.
+ru_330	erkak	A2	ibora	Что ты делаешь?		Nima qilyapsan?
+ru_331	erkak	A2	ibora	Я сейчас занят.		Hozir bandman. (erkak)
+ru_332	erkak	A2	ibora	Я жду автобус.		Avtobus kutyapman.
+ru_333	erkak	A2	ibora	Дети играют.		Bolalar oʻynashyapti.
+ru_334	erkak	A2	ibora	Мама готовит.		Oyim ovqat pishiryapti.
+ru_335	erkak	A2	ibora	Я ищу ключи.		Kalitlarni qidiryapman.
+ru_336	erkak	A2	ibora	звонить		qoʻngʻiroq qilmoq
+ru_337	erkak	A2	ibora	говорить		gapirmoq
+ru_338	erkak	A2	ibora	ждать		kutmoq
+ru_339	erkak	A2	ibora	писать		yozmoq
+ru_340	erkak	A2	ibora	отвечать		javob bermoq
+ru_341	erkak	A2	ibora	сообщение		xabar
+ru_342	erkak	A2	ibora	Алло, кто это?		Allo, bu kim?
+ru_343	erkak	A2	ibora	Можно Анну?		Annani chaqirib bera olasizmi?
+ru_344	erkak	A2	ibora	Её нет дома.		U uyda yoʻq.
+ru_345	erkak	A2	ibora	Подождите минуту.		Bir daqiqa kuting.
+ru_346	erkak	A2	ibora	Я перезвоню позже.		Keyinroq qayta qoʻngʻiroq qilaman.
+ru_347	erkak	A2	ibora	Вы ошиблись номером.		Raqamni adashtirdingiz.
+ru_348	erkak	A2	ibora	Плохо слышно.		Yomon eshitilyapti.
+ru_349	erkak	A2	ibora	Телефон разрядился.		Telefon quvvati tugadi.
+ru_350	erkak	A2	ibora	Напишите мне.		Menga yozing.
+ru_351	erkak	A2	ibora	Какой у вас адрес?		Manzilingiz qanday?
+ru_352	erkak	A2	ibora	Повторите, пожалуйста.		Takrorlang, iltimos.
+ru_353	erkak	A2	ibora	Я понял.		Tushundim. (erkak)
+ru_354	erkak	A2	ibora	я был		men edim (erkak)
+ru_355	ayol	A2	ibora	я была		men edim (ayol)
+ru_356	erkak	A2	ibora	мы были		biz edik
+ru_357	erkak	A2	ibora	он пришёл		u keldi (erkak)
+ru_358	erkak	A2	ibora	она пришла		u keldi (ayol)
+ru_359	erkak	A2	ibora	они ушли		ular ketishdi
+ru_360	erkak	A2	ibora	Что вы делали вчера?		Kecha nima qildingiz?
+ru_361	erkak	A2	ibora	Я был дома.		Uyda edim. (erkak)
+ru_362	erkak	A2	ibora	Я смотрел фильм.		Kino koʻrdim. (erkak)
+ru_363	erkak	A2	ibora	Она работала.		U ishladi. (ayol)
+ru_364	erkak	A2	ibora	Мы гуляли в парке.		Biz bogʻda sayr qildik.
+ru_365	erkak	A2	ibora	Они купили машину.		Ular mashina sotib olishdi.
+ru_366	erkak	A2	ibora	на прошлой неделе		oʻtgan hafta
+ru_367	erkak	A2	ibora	в прошлом году		oʻtgan yil
+ru_368	erkak	A2	ibora	два дня назад		ikki kun oldin
+ru_369	erkak	A2	ibora	недавно		yaqinda (oʻtgan)
+ru_370	erkak	A2	ibora	давно		anchadan beri
+ru_371	erkak	A2	ibora	однажды		bir kuni
+ru_372	erkak	A2	ibora	Я забыл.		Unutdim. (erkak)
+ru_373	erkak	A2	ibora	Я не знал.		Bilmagan edim. (erkak)
+ru_374	erkak	A2	ibora	Он не пришёл.		U kelmadi. (erkak)
+ru_375	erkak	A2	ibora	Почему ты не позвонил?		Nega qoʻngʻiroq qilmading?
+ru_376	erkak	A2	ibora	Вам понравилось?		Sizga yoqdimi?
+ru_377	erkak	A2	ibora	Мне очень понравилось.		Menga juda yoqdi.
+ru_378	erkak	A2	ibora	я буду работать		men ishlayman (kelasida)
+ru_379	erkak	A2	ibora	я пойду		men boraman (piyoda, kelasida)
+ru_380	erkak	A2	ibora	я поеду		men boraman (transportda, kelasida)
+ru_381	erkak	A2	ibora	я сделаю		men qilaman (kelasida)
+ru_382	erkak	A2	ibora	я куплю		men sotib olaman (kelasida)
+ru_383	erkak	A2	ibora	я помогу		men yordam beraman (kelasida)
+ru_384	erkak	A2	ibora	Что вы будете делать завтра?		Ertaga nima qilasiz?
+ru_385	erkak	A2	ibora	Завтра я буду дома.		Ertaga uyda boʻlaman.
+ru_386	erkak	A2	ibora	Летом мы поедем на море.		Yozda dengizga boramiz.
+ru_387	erkak	A2	ibora	Я скоро приду.		Tez orada kelaman.
+ru_388	erkak	A2	ibora	Он не придёт.		U kelmaydi. (kelasida)
+ru_389	erkak	A2	ibora	на следующей неделе		kelasi hafta
+ru_390	erkak	A2	ibora	Пойдём!		Ketdik!
+ru_391	erkak	A2	ibora	Пойдёшь со мной?		Men bilan borasanmi?
+ru_392	erkak	A2	ibora	Давайте встретимся в шесть.		Soat oltida uchrashaylik.
+ru_393	erkak	A2	ibora	С удовольствием!		Jonim bilan!
+ru_394	erkak	A2	ibora	К сожалению, не могу.		Afsuski, qila olmayman.
+ru_395	erkak	A2	ibora	Договорились!		Kelishdik!
+ru_396	erkak	A2	ibora	день рождения		tugʻilgan kun
+ru_397	erkak	A2	ibora	свадьба		toʻy
+ru_398	erkak	A2	ibora	подарок		sovgʻa
+ru_399	erkak	A2	ibora	гости		mehmonlar
+ru_400	erkak	A2	ibora	С днём рождения!		Tugʻilgan kuningiz bilan!
+ru_401	erkak	A2	ibora	Поздравляю вас!		Tabriklayman sizni!
+ru_402	erkak	A2	ibora	погода		ob-havo
+ru_403	erkak	A2	ibora	солнце		quyosh
+ru_404	erkak	A2	ibora	дождь		yomgʻir
+ru_405	erkak	A2	ibora	снег		qor
+ru_406	erkak	A2	ibora	ветер		shamol
+ru_407	erkak	A2	ibora	жарко		issiq (havo)
+ru_408	erkak	A2	ibora	холодно		sovuq (havo)
+ru_409	erkak	A2	ibora	весна		bahor
+ru_410	erkak	A2	ibora	лето		yoz
+ru_411	erkak	A2	ibora	осень		kuz
+ru_412	erkak	A2	ibora	зима		qish
+ru_413	erkak	A2	ibora	Какая сегодня погода?		Bugun ob-havo qanday?
+ru_414	erkak	A2	ibora	Идёт дождь.		Yomgʻir yogʻyapti.
+ru_415	erkak	A2	ibora	больше		kattaroq, koʻproq
+ru_416	erkak	A2	ibora	меньше		kichikroq, kamroq
+ru_417	erkak	A2	ibora	лучше		yaxshiroq
+ru_418	erkak	A2	ibora	быстрее		tezroq
+ru_419	erkak	A2	ibora	дешевле		arzonroq
+ru_420	erkak	A2	ibora	красивее		chiroyliroq
+ru_421	erkak	A2	ibora	самый большой		eng katta
+ru_422	erkak	A2	ibora	Поезд быстрее автобуса.		Poyezd avtobusdan tezroq.
+ru_423	erkak	A2	ibora	Это самый красивый город.		Bu eng chiroyli shahar.
+ru_424	erkak	A2	ibora	Что лучше?		Qaysi biri yaxshiroq?
+ru_425	erkak	A2	ibora	гора		togʻ
+ru_426	erkak	A2	ibora	море		dengiz
+ru_427	erkak	A2	ibora	река		daryo
+ru_428	erkak	A2	ibora	голова		bosh
+ru_429	erkak	A2	ibora	глаз		koʻz
+ru_430	erkak	A2	ibora	зуб		tish
+ru_431	erkak	A2	ibora	живот		qorin
+ru_432	erkak	A2	ibora	рука		qoʻl
+ru_433	erkak	A2	ibora	нога		oyoq
+ru_434	erkak	A2	ibora	спина		orqa, bel
+ru_435	erkak	A2	ibora	болезнь		kasallik
+ru_436	erkak	A2	ibora	температура		isitma; harorat
+ru_437	erkak	A2	ibora	кашель		yoʻtal
+ru_438	erkak	A2	ibora	насморк		tumov
+ru_439	erkak	A2	ibora	лекарство		dori
+ru_440	erkak	A2	ibora	рецепт		retsept
+ru_441	erkak	A2	ibora	Что у вас болит?		Nimangiz ogʻriyapti?
+ru_442	erkak	A2	ibora	У меня болит голова.		Boshim ogʻriyapti.
+ru_443	erkak	A2	ibora	У меня температура.		Isitmam bor.
+ru_444	erkak	A2	ibora	Мне плохо.		Ahvolim yomon.
+ru_445	erkak	A2	ibora	Мне нужен врач.		Menga shifokor kerak.
+ru_446	erkak	A2	ibora	Выздоравливайте!		Tuzalib keting!
+ru_447	erkak	A2	ibora	Принимайте два раза в день.		Kuniga ikki marta iching.
+ru_448	erkak	A2	ibora	после еды		ovqatdan keyin
+ru_449	erkak	A2	ibora	Пейте больше воды.		Koʻproq suv iching.
+ru_450	erkak	A2	ibora	Вам нужно отдохнуть.		Dam olishingiz kerak.
+ru_451	erkak	A2	ibora	Мне уже лучше.		Endi yaxshiroqman.
+ru_452	erkak	A2	ibora	Вызовите скорую!		Tez yordam chaqiring!
+ru_453	erkak	A2	ibora	меню		menyu
+ru_454	erkak	A2	ibora	официант		ofitsiant
+ru_455	erkak	A2	ibora	заказ		buyurtma
+ru_456	erkak	A2	ibora	стакан		stakan
+ru_457	erkak	A2	ibora	тарелка		likop
+ru_458	erkak	A2	ibora	ложка		qoshiq
+ru_459	erkak	A2	ibora	вилка		sanchqi
+ru_460	erkak	A2	ibora	Есть свободный столик?		Boʻsh stol bormi?
+ru_461	erkak	A2	ibora	Можно меню, пожалуйста?		Menyuni bera olasizmi?
+ru_462	erkak	A2	ibora	Что вы посоветуете?		Nimani tavsiya qilasiz?
+ru_463	erkak	A2	ibora	Я буду суп.		Men shoʻrva olaman.
+ru_464	erkak	A2	ibora	Мне то же самое.		Menga ham xuddi shundan.
+ru_465	erkak	A2	ibora	Это без мяса?		Bu goʻshtsizmi?
+ru_466	erkak	A2	ibora	сладкий		shirin
+ru_467	erkak	A2	ibora	острый		achchiq; oʻtkir
+ru_468	erkak	A2	ibora	солёный		shoʻr
+ru_469	erkak	A2	ibora	свежий		yangi, barra
+ru_470	erkak	A2	ibora	горячий		issiq (narsa)
+ru_471	erkak	A2	ibora	холодный		sovuq (narsa)
+ru_472	erkak	A2	ibora	Суп остыл.		Shoʻrva sovib qoldi.
+ru_473	erkak	A2	ibora	Я это не заказывал.		Men buni buyurmagan edim. (erkak)
+ru_474	erkak	A2	ibora	Принесите счёт, пожалуйста.		Hisobni keltiring, iltimos.
+ru_475	erkak	A2	ibora	Сдачи не надо.		Qaytimi kerak emas.
+ru_476	erkak	A2	ibora	Всё было очень вкусно.		Hammasi juda mazali edi.
+ru_477	erkak	A2	ibora	Здесь свободно?		Bu yer boʻshmi?
+ru_478	erkak	A2	ibora	работа		ish
+ru_479	erkak	A2	ibora	начальник		boshliq
+ru_480	erkak	A2	ibora	коллега		hamkasb
+ru_481	erkak	A2	ibora	клиент		mijoz
+ru_482	erkak	A2	ibora	зарплата		maosh
+ru_483	erkak	A2	ibora	выходной		dam olish kuni
+ru_484	erkak	A2	ibora	Кем вы работаете?		Kim boʻlib ishlaysiz?
+ru_485	erkak	A2	ibora	У меня свой магазин.		Oʻz doʻkonim bor.
+ru_486	erkak	A2	ibora	Я работаю на фабрике.		Zavodda ishlayman.
+ru_487	erkak	A2	ibora	Я ремонтирую телефоны.		Telefon tuzataman.
+ru_488	erkak	A2	ibora	Я ищу работу.		Ish qidiryapman.
+ru_489	erkak	A2	ibora	Сегодня у меня выходной.		Bugun dam olish kunim.
+ru_490	erkak	A2	ibora	я могу		men qila olaman
+ru_491	erkak	A2	ibora	я не могу		men qila olmayman
+ru_492	erkak	A2	ibora	надо		kerak
+ru_493	erkak	A2	ibora	должен		kerak, majbur (erkak)
+ru_494	erkak	A2	ibora	нельзя		mumkin emas
+ru_495	erkak	A2	ibora	уметь		qila bilmoq (malaka)
+ru_496	erkak	A2	ibora	Я могу вам помочь.		Sizga yordam bera olaman.
+ru_497	erkak	A2	ibora	Мне надо идти.		Ketishim kerak.
+ru_498	erkak	A2	ibora	Я должен закончить работу.		Ishni tugatishim kerak. (erkak)
+ru_499	erkak	A2	ibora	Здесь нельзя курить.		Bu yerda chekish mumkin emas.
+ru_500	erkak	A2	ibora	Я немного говорю по-русски.		Ruscha bir oz gapiraman.
+ru_501	erkak	A2	ibora	Вы умеете водить машину?		Mashina hayday olasizmi?
+ru_502	erkak	A2	ibora	урок		dars
+ru_503	erkak	A2	ibora	экзамен		imtihon
+ru_504	erkak	A2	ibora	вопрос		savol
+ru_505	erkak	A2	ibora	ответ		javob
+ru_506	erkak	A2	ibora	Что это значит?		Bu nimani anglatadi?
+ru_507	erkak	A2	ibora	Как это по-русски?		Bu ruscha qanday boʻladi?
+ru_508	erkak	A2	ibora	паспорт		pasport
+ru_509	erkak	A2	ibora	чемодан		chamadon
+ru_510	erkak	A2	ibora	рейс		reys
+ru_511	erkak	A2	ibora	отправление		joʻnash
+ru_512	erkak	A2	ibora	прибытие		yetib kelish
+ru_513	erkak	A2	ibora	туда и обратно		borish-kelish
+ru_514	erkak	A2	ibora	Когда отправляется поезд?		Poyezd qachon joʻnaydi?
+ru_515	erkak	A2	ibora	С какой платформы?		Qaysi platformadan?
+ru_516	erkak	A2	ibora	Рейс задерживается.		Reys kechikyapti.
+ru_517	erkak	A2	ibora	Мой чемодан потерялся.		Chamadonim yoʻqoldi.
+ru_518	erkak	A2	ibora	Место у окна, пожалуйста.		Deraza yonidagi joy, iltimos.
+ru_519	erkak	A2	ibora	Счастливого пути!		Oq yoʻl!
+ru_520	erkak	A2	ibora	У меня забронирован номер.		Menda xona bron qilingan.
+ru_521	erkak	A2	ibora	Мне нужен номер на двоих.		Ikki kishilik xona kerak.
+ru_522	erkak	A2	ibora	на три ночи		uch kechaga
+ru_523	erkak	A2	ibora	Завтрак включён?		Nonushta kiradimi?
+ru_524	erkak	A2	ibora	Какой пароль от вай-фая?		Wi-Fi paroli qanday?
+ru_525	erkak	A2	ibora	Можно посмотреть номер?		Xonani koʻrsam boʻladimi?
+ru_526	erkak	A2	ibora	Помогите, пожалуйста!		Yordam bering, iltimos!
+ru_527	erkak	A2	ibora	Я потерял паспорт.		Pasportimni yoʻqotdim. (erkak)
+ru_528	erkak	A2	ibora	Душ не работает.		Dush ishlamayapti.
+ru_529	erkak	A2	ibora	Вызовите полицию!		Politsiya chaqiring!
+ru_530	erkak	A2	ibora	Где посольство Узбекистана?		Oʻzbekiston elchixonasi qayerda?
+ru_531	erkak	A2	ibora	Я плохо говорю по-русски.		Ruscha yaxshi gapira olmayman.
+ru_532	erkak	A2	ibora	оптом		ulgurji
+ru_533	erkak	A2	ibora	товар		tovar, mol
+ru_534	erkak	A2	ibora	качество		sifat (tovar)
+ru_535	erkak	A2	ibora	доставка		yetkazib berish
+ru_536	erkak	A2	ibora	склад		ombor
+ru_537	erkak	A2	ibora	штука		dona
+ru_538	erkak	A2	ibora	Какая оптовая цена?		Ulgurji narxi qancha?
+ru_539	erkak	A2	ibora	Какой минимальный заказ?		Eng kam buyurtma qancha?
+ru_540	erkak	A2	ibora	Мне нужно сто штук.		Menga yuz dona kerak.
+ru_541	erkak	A2	ibora	Есть в наличии?		Hozir mavjudmi?
+ru_542	erkak	A2	ibora	Можно образец?		Namuna olsam boʻladimi?
+ru_543	erkak	A2	ibora	Когда будет готово?		Qachon tayyor boʻladi?
+ru_544	erkak	A2	ibora	Вы отправляете в Узбекистан?		Oʻzbekistonga joʻnatasizmi?
+ru_545	erkak	A2	ibora	Сколько стоит доставка?		Yetkazib berish necha pul?
+ru_546	erkak	A2	ibora	Как оплатить?		Qanday toʻlasam boʻladi?
+ru_547	erkak	A2	ibora	Это брак.		Bu brak (yaroqsiz) ekan.
+ru_548	erkak	A2	ibora	Можно обменять или вернуть?		Almashtirsam yoki qaytarsam boʻladimi?
+ru_549	erkak	A2	ibora	Сделайте скидку, пожалуйста.		Chegirma qilib bering, iltimos.
+ru_550	erkak	A2	ibora	документ		hujjat
+ru_551	erkak	A2	ibora	подпись		imzo
+ru_552	erkak	A2	ibora	дата		sana
+ru_553	erkak	A2	ibora	копия		nusxa
+ru_554	erkak	A2	ibora	Заполните анкету.		Anketani toʻldiring.
+ru_555	erkak	A2	ibora	Распишитесь здесь.		Shu yerga imzo qoʻying.
+ru_u9_1	ayol	A2	suhbat	Азиз, что ты делал на выходных?		Aziz, dam olish kunlari nima qildingiz?
+ru_u9_2	erkak	A2	suhbat	Я ездил с друзьями в горы.		Doʻstlarim bilan toqqa bordim.
+ru_u9_3	ayol	A2	suhbat	Здорово! Какая была погода?		Zoʻr! Havo qanday edi?
+ru_u9_4	erkak	A2	suhbat	Было холодно, но солнечно. А ты?		Sovuq, lekin quyoshli edi. Siz-chi?
+ru_u9_5	ayol	A2	suhbat	Я осталась дома, немного болела.		Men uyda qoldim, biroz kasal edim.
+ru_u9_6	erkak	A2	suhbat	Как жаль! Сейчас тебе лучше?		Attang! Hozir yaxshimisiz?
+ru_u9_7	ayol	A2	suhbat	Да, намного лучше. В следующий раз я тоже поеду.		Ha, ancha yaxshiman. Keyingi safar men ham boraman.
+ru_u9_8	erkak	A2	suhbat	Конечно, поедем вместе!		Albatta, birga boramiz!
+ru_u10_1	erkak	A2	suhbat	Здравствуйте. Что вас беспокоит?		Xush kelibsiz. Nimangiz ogʻriyapti?
+ru_u10_2	ayol	A2	suhbat	У меня болит горло и кашель.		Tomogʻim ogʻriyapti va yoʻtalyapman.
+ru_u10_3	erkak	A2	suhbat	С какого времени?		Qachondan beri?
+ru_u10_4	ayol	A2	suhbat	Уже три дня.		Uch kundan beri.
+ru_u10_5	erkak	A2	suhbat	Температура есть?		Isitmangiz bormi?
+ru_u10_6	ayol	A2	suhbat	Вчера была, сегодня нет.		Kecha bor edi, bugun yoʻq.
+ru_u10_7	erkak	A2	suhbat	Это простуда. Отдыхайте и пейте много воды.		Bu shamollash. Dam oling va koʻp suv iching.
+ru_u10_8	ayol	A2	suhbat	Спасибо, доктор.		Rahmat, doktor.
+ru_u11_1	erkak	A2	suhbat	Добро пожаловать. Сколько вас?		Xush kelibsiz. Necha kishisiz?
+ru_u11_2	erkak	A2	suhbat	Нас двое. Есть место у окна?		Ikki kishimiz. Deraza yonida joy bormi?
+ru_u11_3	erkak	A2	suhbat	Да, пожалуйста. Вот меню.		Ha, marhamat. Mana menyu.
+ru_u11_4	ayol	A2	suhbat	В этом блюде есть мясо?		Bu taomda goʻsht bormi?
+ru_u11_5	erkak	A2	suhbat	Нет, только овощи. Очень вкусно.		Yoʻq, faqat sabzavot. Juda mazali.
+ru_u11_6	ayol	A2	suhbat	Тогда я возьму это. Только не острое.		Unda men shuni olaman. Achchiq boʻlmasin.
+ru_u11_7	erkak	A2	suhbat	Мне рыбу и салат, пожалуйста.		Menga baliq va salat bering.
+ru_u11_8	erkak	A2	suhbat	Конечно. Будет готово через пятнадцать минут.		Albatta. Oʻn besh daqiqada tayyor boʻladi.
+ru_u12_1	ayol	A2	suhbat	Ваш паспорт, пожалуйста.		Pasportingiz, iltimos.
+ru_u12_3	ayol	A2	suhbat	Сколько у вас чемоданов?		Nechta chamadoningiz bor?
+ru_u12_4	erkak	A2	suhbat	Один. Можно взять эту сумку с собой?		Bitta. Bu sumkani oʻzim bilan olsam boʻladimi?
+ru_u12_5	ayol	A2	suhbat	Да, можно. У окна или у прохода?		Ha, boʻladi. Deraza yonimi yoki yoʻlak yonimi?
+ru_u12_6	erkak	A2	suhbat	У окна, пожалуйста. Самолёт вылетает вовремя?		Deraza yoni, iltimos. Samolyot vaqtida uchadimi?
+ru_u12_7	ayol	A2	suhbat	Нет, он задерживается на полчаса.		Yoʻq, yarim soat kechikyapti.
+ru_u12_8	erkak	A2	suhbat	Понятно. Спасибо.		Tushunarli. Rahmat.
+ru_u13_1	erkak	A2	suhbat	Добро пожаловать! У вас есть бронь?		Xush kelibsiz! Broningiz bormi?
+ru_u13_2	ayol	A2	suhbat	Да, на имя Зарина. На две ночи.		Ha, Zarina nomiga. Ikki kechaga.
+ru_u13_3	erkak	A2	suhbat	Вот ваш ключ, третий этаж.		Mana kalitingiz, uchinchi qavat.
+ru_u13_4	ayol	A2	suhbat	Есть лифт? У меня тяжёлый чемодан.		Lift bormi? Chamadonim ogʻir.
+ru_u13_5	erkak	A2	suhbat	Да, слева. Завтрак с семи до десяти.		Ha, chap tomonda. Nonushta yettidan oʻngacha.
+ru_u13_6	ayol	A2	suhbat	Какой пароль от интернета?		Internet paroli nima?
+ru_u13_7	erkak	A2	suhbat	Он написан на листке рядом с ключом.		Kalit yonidagi qogʻozda yozilgan.
+ru_u13_8	ayol	A2	suhbat	Спасибо, спокойной ночи!		Rahmat, hayrli tun!
+ru_u14_1	erkak	A2	suhbat	Завтра день рождения Мадины.		Ertaga Madinaning tugʻilgan kuni.
+ru_u14_2	ayol	A2	suhbat	Правда? Что мы ей подарим?		Rostdanmi? Nima sovgʻa qilamiz?
+ru_u14_3	erkak	A2	suhbat	Она любит книги.		U kitoblarni yaxshi koʻradi.
+ru_u14_4	ayol	A2	suhbat	Хорошая идея. Торт я испеку сама.		Yaxshi fikr. Tortni men pishiraman.
+ru_u14_5	erkak	A2	suhbat	Я куплю цветы и шары.		Men gul va shar olaman.
+ru_u14_6	ayol	A2	suhbat	Во сколько собираемся?		Soat nechada yigʻilamiz?
+ru_u14_7	erkak	A2	suhbat	В шесть. Не говори ей, это сюрприз!		Oltida. Unga aytmang, bu syurpriz!
+ru_u14_8	ayol	A2	suhbat	Хорошо, никому не скажу.		Xoʻp, hech kimga aytmayman.
+ru_u15_1	ayol	A2	suhbat	Сардор, как твоя новая работа?		Sardor, yangi ishingiz qanday?
+ru_u15_2	erkak	A2	suhbat	Хорошо, но далеко ездить.		Yaxshi, lekin yoʻl uzoq.
+ru_u15_3	ayol	A2	suhbat	Сколько времени занимает дорога?		Qancha vaqt ketadi?
+ru_u15_4	erkak	A2	suhbat	На автобусе час. На метро быстрее, но там много людей.		Avtobusda bir soat. Metro tezroq, lekin olomon.
+ru_u15_5	ayol	A2	suhbat	А какие у тебя коллеги?		Hamkasblaringiz qanday?
+ru_u15_6	erkak	A2	suhbat	Очень дружелюбные. Они мне много помогают.		Juda ochiqkoʻngil. Menga koʻp yordam berishadi.
+ru_u15_7	ayol	A2	suhbat	Это самое главное!		Bu eng muhimi!
+ru_u15_8	erkak	A2	suhbat	Верно. И работе я быстро учусь.		Toʻgʻri. Ishni ham tez oʻrganyapman.
+ru_u16_1	ayol	A2	suhbat	Что ты будешь делать завтра, Азиз?		Ertaga nima qilasiz, Aziz?
+ru_u16_2	erkak	A2	suhbat	Хочу поиграть в футбол в парке.		Bogʻda futbol oʻynamoqchiman.
+ru_u16_3	ayol	A2	suhbat	Но завтра будет дождь!		Ertaga yomgʻir yogʻadi-ku!
+ru_u16_4	erkak	A2	suhbat	Правда? Тогда пойдём в кино?		Rostdanmi? Unda kinoga boramizmi?
+ru_u16_5	ayol	A2	suhbat	Давай! На какой фильм?		Boʻladi! Qaysi film?
+ru_u16_6	erkak	A2	suhbat	Вышла новая комедия. Говорят, очень смешная.		Yangi komediya chiqdi. Juda kulgili, deyishyapti.
+ru_u16_7	ayol	A2	suhbat	Отлично. В три часа у кинотеатра.		Zoʻr. Soat uchda kinoteatr oldida.
+ru_u16_8	erkak	A2	suhbat	Договорились! Не забудь зонт.		Kelishdik! Soyabonni unutmang.
+ru_u9_m1	erkak	A2	matn	В прошлую субботу мы поехали в горы.		Oʻtgan shanba kuni biz toqqa bordik.
+ru_u9_m2	erkak	A2	matn	Рано утром мы сели на автобус.		Erta tongda avtobusga chiqdik.
+ru_u9_m3	erkak	A2	matn	В горах был снег.		Togʻda qor bor edi.
+ru_u9_m4	erkak	A2	matn	Мы пили горячий чай и много фотографировали.		Issiq choy ichdik va koʻp suratga tushdik.
+ru_u9_m5	erkak	A2	matn	Мы очень устали, но были счастливы.		Juda charchadik, lekin xursand edik.
+ru_u10_m1	erkak	A2	matn	Здоровье очень важно.		Sogʻliq juda muhim.
+ru_u10_m2	erkak	A2	matn	Каждый день нужно ходить хотя бы полчаса.		Har kuni kamida yarim soat yurish kerak.
+ru_u10_m3	erkak	A2	matn	Ешьте больше фруктов и овощей.		Koʻproq meva va sabzavot yeng.
+ru_u10_m4	erkak	A2	matn	Ложитесь рано и хорошо спите.		Erta yoting va yaxshi uxlang.
+ru_u11_m1	erkak	A2	matn	Вчера мы ходили в новый ресторан.		Kecha yangi restoranga bordik.
+ru_u11_m2	erkak	A2	matn	Было много людей, и мы немного подождали.		Odam koʻp edi va biroz kutdik.
+ru_u11_m3	erkak	A2	matn	Еда была вкусная, но порция маленькая.		Ovqat mazali, lekin porsiya kichkina edi.
+ru_u11_m4	erkak	A2	matn	А десерт был лучше всего.		Shirinlik esa eng zoʻri edi.
+ru_u12_m1	erkak	A2	matn	В следующем месяце я поеду в Стамбул.		Kelasi oy Istanbulga boraman.
+ru_u12_m2	erkak	A2	matn	Я купил билет в интернете.		Chiptani internetdan sotib oldim.
+ru_u12_m3	erkak	A2	matn	Три дня я проживу в гостинице.		Uch kun mehmonxonada qolaman.
+ru_u12_m4	erkak	A2	matn	Я хочу увидеть море и старые улицы.		Dengizni va eski koʻchalarni koʻrmoqchiman.
+ru_u13_m1	erkak	A2	matn	Гостиница находится недалеко от моря.		Mehmonxona dengiz yaqinida joylashgan.
+ru_u13_m2	erkak	A2	matn	Номер чистый и светлый.		Xona toza va yorugʻ.
+ru_u13_m3	erkak	A2	matn	Персонал очень приветливый.		Xodimlar juda mehribon.
+ru_u13_m4	erkak	A2	matn	Только ночью на улице немного шумно.		Faqat kechasi koʻcha biroz shovqinli.
+ru_u14_m1	erkak	A2	matn	Дорогая Мадина, с днём рождения!		Aziz Madina, tugʻilgan kuningiz bilan!
+ru_u14_m2	erkak	A2	matn	Желаем тебе здоровья и счастья.		Sizga sogʻliq va baxt tilaymiz.
+ru_u14_m3	erkak	A2	matn	Ты очень хороший друг.		Siz juda yaxshi doʻstsiz.
+ru_u14_m4	erkak	A2	matn	Всегда так улыбайся!		Doim shunday kulib yuring!
+ru_u15_m1	erkak	A2	matn	Месяц назад я начал новую работу.		Men bir oy oldin yangi ish boshladim.
+ru_u15_m2	erkak	A2	matn	Работа начинается в девять и заканчивается в шесть.		Ish toʻqqizda boshlanadi va oltida tugaydi.
+ru_u15_m3	erkak	A2	matn	Сначала было трудно, теперь легче.		Avvaliga qiyin edi, hozir osonroq.
+ru_u15_m4	erkak	A2	matn	Каждый день я узнаю что-то новое.		Har kuni yangi narsa oʻrganaman.
+ru_u16_m1	erkak	A2	matn	В нашем городе четыре времени года.		Bizning shaharda toʻrt fasl bor.
+ru_u16_m2	erkak	A2	matn	Лето очень жаркое, а зима холодная.		Yoz juda issiq, qish esa sovuq.
+ru_u16_m3	erkak	A2	matn	Больше всего я люблю весну.		Men eng koʻp bahorni yaxshi koʻraman.
+ru_u16_m4	erkak	A2	matn	Весной цветут деревья.		Bahorda daraxtlar gullaydi.
+ru_556	erkak	B1	ibora	Вы когда-нибудь были в Москве?		Hech Moskvada boʻlganmisiz?
+ru_557	erkak	B1	ibora	Я был там два раза.		U yerda ikki marta boʻlganman. (erkak)
+ru_558	erkak	B1	ibora	Я никогда не видел моря.		Hech qachon dengiz koʻrmaganman. (erkak)
+ru_559	erkak	B1	ibora	В детстве я жил в деревне.		Bolaligimda qishloqda yashaganman. (erkak)
+ru_560	erkak	B1	ibora	Каждое лето мы ездили к бабушке.		Har yoz buvimnikiga borardik.
+ru_561	erkak	B1	ibora	Я никогда не забуду этот день.		Bu kunni hech qachon unutmayman.
+ru_562	erkak	B1	ibora	сначала		avval
+ru_563	erkak	B1	ibora	потом		keyin
+ru_564	erkak	B1	ibora	вдруг		birdan
+ru_565	erkak	B1	ibora	наконец		nihoyat
+ru_566	erkak	B1	ibora	пока		hozircha, ...guncha
+ru_567	erkak	B1	ibora	воспоминание		xotira
+ru_568	erkak	B1	ibora	Я читал, когда он позвонил.		U qoʻngʻiroq qilganda kitob oʻqiyotgan edim. (erkak)
+ru_569	erkak	B1	ibora	Я прочитал всю книгу.		Kitobni toʻliq oʻqib chiqdim. (erkak)
+ru_570	erkak	B1	ibora	Когда я пришёл, все уже ушли.		Men kelganimda hamma ketib boʻlgan edi. (erkak)
+ru_571	erkak	B1	ibora	Оказалось, что он прав.		Maʼlum boʻldiki, u haq ekan.
+ru_572	erkak	B1	ibora	Мы долго смеялись.		Biz uzoq kuldik.
+ru_573	erkak	B1	ibora	Жаль, что тебя не было.		Afsuski, sen yoʻq eding.
+ru_574	erkak	B1	ibora	по-моему		menimcha
+ru_575	erkak	B1	ibora	я думаю, что		oʻylaymanki
+ru_576	erkak	B1	ibora	я согласен		qoʻshilaman (erkak)
+ru_577	erkak	B1	ibora	я не согласен		qoʻshilmayman (erkak)
+ru_578	erkak	B1	ibora	вы правы		haqsiz
+ru_579	erkak	B1	ibora	я не уверен		ishonchim komil emas (erkak)
+ru_580	erkak	B1	ibora	По-моему, это хорошая идея.		Menimcha, bu yaxshi fikr.
+ru_581	erkak	B1	ibora	Что вы думаете об этом?		Bu haqda nima deb oʻylaysiz?
+ru_582	erkak	B1	ibora	С одной стороны, это удобно.		Bir tomondan, bu qulay.
+ru_583	erkak	B1	ibora	С другой стороны, это дорого.		Boshqa tomondan, bu qimmat.
+ru_584	erkak	B1	ibora	Это зависит от цены.		Bu narxga bogʻliq.
+ru_585	erkak	B1	ibora	Мне всё равно.		Menga farqi yoʻq.
+ru_586	erkak	B1	ibora	потому что		chunki
+ru_587	erkak	B1	ibora	поэтому		shuning uchun
+ru_588	erkak	B1	ibora	но		lekin
+ru_589	erkak	B1	ibora	хотя		garchi, ...sa ham
+ru_590	erkak	B1	ibora	например		masalan
+ru_591	erkak	B1	ibora	кроме того		bundan tashqari
+ru_592	erkak	B1	ibora	Мы не пришли, потому что шёл дождь.		Yomgʻir yoqqani uchun kelmadik.
+ru_593	erkak	B1	ibora	Я опоздал, поэтому прошу прощения.		Kechikdim, shuning uchun uzr soʻrayman. (erkak)
+ru_594	erkak	B1	ibora	Хотя это трудно, я попробую.		Qiyin boʻlsa ham, urinib koʻraman.
+ru_595	erkak	B1	ibora	Вы меня убедили.		Meni ishontirdingiz.
+ru_596	erkak	B1	ibora	Давайте посмотрим иначе.		Keling, boshqacha qaraylik.
+ru_597	erkak	B1	ibora	Я хочу добавить.		Qoʻshimcha qilmoqchiman.
+ru_598	erkak	B1	ibora	если		agar
+ru_599	erkak	B1	ibora	бы		shart-istak yuklamasi (...ardi)
+ru_600	erkak	B1	ibora	совет		maslahat
+ru_601	erkak	B1	ibora	пробовать		sinab koʻrmoq
+ru_602	erkak	B1	ibora	стоит		arziydi; turadi (narx)
+ru_603	erkak	B1	ibora	лучше бы		...gani yaxshi edi
+ru_604	erkak	B1	ibora	Если будет время, я приду.		Vaqtim boʻlsa, kelaman.
+ru_605	erkak	B1	ibora	Если пойдёт дождь, останемся дома.		Yomgʻir yogʻsa, uyda qolamiz.
+ru_606	erkak	B1	ibora	Если нужна помощь, звоните.		Yordam kerak boʻlsa, qoʻngʻiroq qiling.
+ru_607	erkak	B1	ibora	Если бы у меня были деньги, я бы купил дом.		Pulim boʻlganda, uy sotib olardim. (erkak)
+ru_608	erkak	B1	ibora	На вашем месте я бы согласился.		Oʻrningizda boʻlsam, rozi boʻlardim. (erkak)
+ru_609	erkak	B1	ibora	Я бы хотел чай.		Choy ichmoqchi edim. (erkak)
+ru_610	erkak	B1	ibora	Посоветуйте, пожалуйста.		Maslahat bering, iltimos.
+ru_611	erkak	B1	ibora	Вам стоит отдохнуть.		Dam olganingiz maʼqul.
+ru_612	erkak	B1	ibora	Не торопитесь, подумайте.		Shoshilmang, oʻylab koʻring.
+ru_613	erkak	B1	ibora	Не волнуйтесь, всё будет хорошо.		Xavotir olmang, hammasi yaxshi boʻladi.
+ru_614	erkak	B1	ibora	Лучше спросить у врача.		Shifokordan soʻragan yaxshi.
+ru_615	erkak	B1	ibora	Берегите себя.		Oʻzingizni ehtiyot qiling.
+ru_616	erkak	B1	ibora	счастливый		baxtli
+ru_617	erkak	B1	ibora	грустный		xafa, gʻamgin
+ru_618	erkak	B1	ibora	сердитый		jahli chiqqan
+ru_619	erkak	B1	ibora	спокойный		xotirjam
+ru_620	erkak	B1	ibora	усталый		charchagan
+ru_621	erkak	B1	ibora	настроение		kayfiyat
+ru_622	erkak	B1	ibora	Почему вы грустите?		Nega xafasiz?
+ru_623	erkak	B1	ibora	Я очень рад.		Juda xursandman. (erkak)
+ru_624	erkak	B1	ibora	Я волнуюсь перед экзаменом.		Imtihon oldidan hayajonlanyapman.
+ru_625	erkak	B1	ibora	Я по вам соскучился.		Sizni sogʻindim. (erkak)
+ru_626	erkak	B1	ibora	Я вами горжусь.		Siz bilan faxrlanaman.
+ru_627	erkak	B1	ibora	Мне скучно.		Zerikyapman.
+ru_628	erkak	B1	ibora	Простите, я не хотел вас обидеть.		Kechiring, sizni ranjitmoqchi emas edim. (erkak)
+ru_629	erkak	B1	ibora	Это моя вина.		Bu mening aybim.
+ru_630	erkak	B1	ibora	Не обижайтесь.		Xafa boʻlmang.
+ru_631	erkak	B1	ibora	Я всегда рядом.		Men doim yoningizdaman.
+ru_632	erkak	B1	ibora	Не расстраивайтесь.		Koʻnglingizni choʻktirmang.
+ru_633	erkak	B1	ibora	Примите мои соболезнования.		Taʼziyamni qabul qiling.
+ru_634	erkak	B1	ibora	новость		yangilik
+ru_635	erkak	B1	ibora	газета		gazeta
+ru_636	erkak	B1	ibora	источник		manba
+ru_637	erkak	B1	ibora	правда		haqiqat, rost
+ru_638	erkak	B1	ibora	ложь		yolgʻon
+ru_639	erkak	B1	ibora	событие		voqea
+ru_640	erkak	B1	ibora	Вы слышали новость?		Xabarni eshitdingizmi?
+ru_641	erkak	B1	ibora	Он сказал, что придёт завтра.		U ertaga kelishini aytdi.
+ru_642	erkak	B1	ibora	Она попросила меня подождать.		U menga kutishimni aytdi. (ayol)
+ru_643	erkak	B1	ibora	Я не знаю, где он живёт.		Uning qayerda yashashini bilmayman.
+ru_644	erkak	B1	ibora	Говорят, цены вырастут.		Narxlar oshar emish.
+ru_645	erkak	B1	ibora	Он спросил, приду ли я.		U kelish-kelmasligimni soʻradi.
+ru_646	erkak	B1	ibora	социальные сети		ijtimoiy tarmoqlar
+ru_647	erkak	B1	ibora	подписаться		obuna boʻlmoq
+ru_648	erkak	B1	ibora	комментарий		izoh
+ru_649	erkak	B1	ibora	проверить		tekshirmoq
+ru_650	erkak	B1	ibora	Не верьте всему, что пишут.		Yozilgan hamma narsaga ishonmang.
+ru_651	erkak	B1	ibora	Вы проверили источник?		Manbasini tekshirdingizmi?
+ru_652	erkak	B1	ibora	собеседование		ish suhbati
+ru_653	erkak	B1	ibora	резюме		rezyume
+ru_654	erkak	B1	ibora	опыт		tajriba
+ru_655	erkak	B1	ibora	цель		maqsad
+ru_656	erkak	B1	ibora	обязанности		vazifalar
+ru_657	erkak	B1	ibora	договор		shartnoma
+ru_658	erkak	B1	ibora	Расскажите немного о себе.		Oʻzingiz haqingizda biroz gapirib bering.
+ru_659	erkak	B1	ibora	Я занимаюсь торговлей пять лет.		Besh yildan beri savdo qilaman.
+ru_660	erkak	B1	ibora	Раньше я работал продавцом.		Ilgari sotuvchi boʻlib ishlaganman. (erkak)
+ru_661	erkak	B1	ibora	Почему вы хотите работать у нас?		Nega bizda ishlamoqchisiz?
+ru_662	erkak	B1	ibora	Я быстро учусь.		Men tez oʻrganaman.
+ru_663	erkak	B1	ibora	Когда вы можете начать?		Qachon boshlay olasiz?
+ru_664	erkak	B1	ibora	график работы		ish jadvali
+ru_665	erkak	B1	ibora	полный день		toʻliq ish kuni
+ru_666	erkak	B1	ibora	Какая будет зарплата?		Maosh qancha boʻladi?
+ru_667	erkak	B1	ibora	Мы вам позвоним.		Sizga qoʻngʻiroq qilamiz.
+ru_668	erkak	B1	ibora	Вы нам подходите.		Siz bizga mos kelasiz.
+ru_669	erkak	B1	ibora	Спасибо за ваше время.		Vaqt ajratganingiz uchun rahmat.
+ru_670	erkak	B1	ibora	экран		ekran
+ru_671	erkak	B1	ibora	приложение		ilova
+ru_672	erkak	B1	ibora	пароль		parol
+ru_673	erkak	B1	ibora	связь		aloqa
+ru_674	erkak	B1	ibora	скачать		yuklab olmoq
+ru_675	erkak	B1	ibora	удалить		oʻchirib tashlamoq
+ru_676	erkak	B1	ibora	У меня разбился экран.		Ekranim sindi.
+ru_677	erkak	B1	ibora	Телефон не включается.		Telefon yonmayapti.
+ru_678	erkak	B1	ibora	Интернет очень медленный.		Internet juda sekin.
+ru_679	erkak	B1	ibora	Я забыл пароль.		Parolni unutdim. (erkak)
+ru_680	erkak	B1	ibora	Попробуйте перезагрузить.		Oʻchirib yoqib koʻring.
+ru_681	erkak	B1	ibora	Сколько стоит ремонт?		Taʼmiri qancha turadi?
+ru_682	erkak	B1	ibora	гарантия		kafolat
+ru_683	erkak	B1	ibora	аккумулятор		batareya
+ru_684	erkak	B1	ibora	обновить		yangilamoq
+ru_685	erkak	B1	ibora	сохранить		saqlamoq
+ru_686	erkak	B1	ibora	К завтрашнему дню будет готово.		Ertagacha tayyor boʻladi.
+ru_687	erkak	B1	ibora	Эту деталь надо заменить.		Bu qismni almashtirish kerak.
+ru_688	erkak	B1	ibora	традиция		anʼana
+ru_689	erkak	B1	ibora	праздник		bayram
+ru_690	erkak	B1	ibora	сосед		qoʻshni
+ru_691	erkak	B1	ibora	уважение		hurmat
+ru_692	erkak	B1	ibora	угощать		mehmon qilmoq, tortmoq
+ru_693	erkak	B1	ibora	обычай		odat, urf
+ru_694	erkak	B1	ibora	С праздником!		Bayram bilan!
+ru_695	erkak	B1	ibora	С Новым годом!		Yangi yil bilan!
+ru_696	erkak	B1	ibora	Угощайтесь!		Olib oʻtiring! (taomga)
+ru_697	erkak	B1	ibora	Чувствуйте себя как дома.		Oʻzingizni uydagidek his qiling.
+ru_698	erkak	B1	ibora	Входя в дом, снимают обувь.		Uyga kirishda oyoq kiyim yechiladi.
+ru_699	erkak	B1	ibora	Приходите ещё!		Yana keling!
+ru_700	erkak	B1	ibora	Друг познаётся в беде.		Doʻst ogʻir kunda bilinadi.
+ru_701	erkak	B1	ibora	Тише едешь — дальше будешь.		Sekin yurgan uzoqqa boradi.
+ru_702	erkak	B1	ibora	Век живи — век учись.		Umr boʻyi yasha, umr boʻyi oʻrgan.
+ru_703	erkak	B1	ibora	Один в поле не воин.		Yolgʻiz otning changi chiqmas.
+ru_704	erkak	B1	ibora	Без труда не вытащишь и рыбку из пруда.		Mehnatsiz rohat yoʻq.
+ru_705	erkak	B1	ibora	Семь раз отмерь, один раз отрежь.		Yetti oʻlchab, bir kes.
+ru_u17_1	ayol	B1	suhbat	Расскажите немного о себе.		Oʻzingiz haqingizda biroz gapirib bering.
+ru_u17_2	erkak	B1	suhbat	Я пять лет работаю в сфере продаж.		Men besh yildan beri savdo sohasida ishlayman.
+ru_u17_3	ayol	B1	suhbat	Почему вы хотите сменить работу?		Nega ishingizni oʻzgartirmoqchisiz?
+ru_u17_4	erkak	B1	suhbat	Хочу получить новый опыт, и мне нравится ваша компания.		Yangi tajriba orttirmoqchiman va kompaniyangiz menga yoqadi.
+ru_u17_5	ayol	B1	suhbat	На каких языках вы говорите?		Qaysi tillarda gaplashasiz?
+ru_u17_6	erkak	B1	suhbat	На узбекском, русском и немного на английском.		Oʻzbekcha, ruscha va biroz inglizcha.
+ru_u17_7	ayol	B1	suhbat	Если мы вас возьмём, когда вы сможете начать?		Agar ishga olsak, qachon boshlay olasiz?
+ru_u17_8	erkak	B1	suhbat	С начала следующего месяца.		Kelasi oyning boshidan.
+ru_u18_1	ayol	B1	suhbat	Мой телефон не включается. Можете посмотреть?		Telefonim yonmayapti. Koʻrib bera olasizmi?
+ru_u18_2	erkak	B1	suhbat	Конечно. Он не падал в воду?		Albatta. Suvga tushmaganmi?
+ru_u18_3	ayol	B1	suhbat	Нет, но вчера он упал на пол.		Yoʻq, lekin kecha yerga tushib ketdi.
+ru_u18_4	erkak	B1	suhbat	Экран целый, значит, дело может быть в аккумуляторе.		Ekran sogʻlom, demak, muammo batareyada boʻlishi mumkin.
+ru_u18_5	ayol	B1	suhbat	Мои фотографии не удалятся?		Suratlarim oʻchib ketmaydimi?
+ru_u18_6	erkak	B1	suhbat	Не волнуйтесь, данные сохранятся.		Xavotir olmang, maʼlumotlaringiz saqlanadi.
+ru_u18_7	ayol	B1	suhbat	Сколько это стоит и когда будет готово?		Qancha turadi va qachon tayyor boʻladi?
+ru_u18_8	erkak	B1	suhbat	Тридцать долларов. Можете забрать завтра после обеда.		Oʻttiz dollar. Ertaga tushdan keyin olib ketsangiz boʻladi.
+ru_u19_1	erkak	B1	suhbat	Какая оптовая цена на детскую обувь?		Bolalar poyabzalining ulgurji narxi qancha?
+ru_u19_2	ayol	B1	suhbat	Восемь долларов за пару, минимум пятьдесят пар.		Bir jufti sakkiz dollar, eng kami ellik juft.
+ru_u19_3	erkak	B1	suhbat	Если возьмём двести пар, сделаете скидку?		Ikki yuz juft olsak, chegirma qilasizmi?
+ru_u19_4	ayol	B1	suhbat	Тогда отдадим по семь долларов.		Unda yetti dollardan beramiz.
+ru_u19_5	erkak	B1	suhbat	Можно взять образец, чтобы проверить качество?		Sifatiga ishonch hosil qilish uchun namuna olsam boʻladimi?
+ru_u19_6	ayol	B1	suhbat	Конечно, отправим завтра.		Albatta, ertaga joʻnatamiz.
+ru_u19_7	erkak	B1	suhbat	Как будет проходить оплата?		Toʻlov qanday boʻladi?
+ru_u19_8	ayol	B1	suhbat	Половина заранее, остальное при доставке.		Yarmi oldindan, qolgani yetkazib berilganda.
+ru_u20_1	ayol	B1	suhbat	Зарина, как ты так быстро выучила язык?		Zarina, tilni qanday qilib bunchalik tez oʻrgandingiz?
+ru_u20_2	ayol	B1	suhbat	Я занималась каждый день по двадцать минут.		Har kuni yigirma daqiqa mashq qildim.
+ru_u20_3	ayol	B1	suhbat	Всего двадцать минут?		Faqat yigirma daqiqami?
+ru_u20_4	ayol	B1	suhbat	Да, главное — не делать перерывов.		Ha, muhimi — uzilish qilmaslik.
+ru_u20_5	ayol	B1	suhbat	А я стесняюсь делать ошибки.		Men xato qilishdan uyalaman.
+ru_u20_6	ayol	B1	suhbat	Без ошибок не научишься. Я тоже много ошибалась.		Xato qilmasdan oʻrganib boʻlmaydi. Men ham koʻp adashganman.
+ru_u20_7	ayol	B1	suhbat	Ты права. Начну сегодня же!		Haqsiz. Bugundan boshlayman!
+ru_u20_8	ayol	B1	suhbat	Если хочешь, будем вместе практиковаться в разговоре.		Istasangiz, birga gaplashib mashq qilamiz.
+ru_u21_1	erkak	B1	suhbat	Как ты думаешь, где лучше жить: в городе или в деревне?		Sizningcha, qayerda yashash yaxshiroq: shahardami yoki qishloqda?
+ru_u21_2	ayol	B1	suhbat	По-моему, в городе, потому что там больше работы.		Menimcha, shaharda, chunki ish koʻproq.
+ru_u21_3	erkak	B1	suhbat	Верно, но в городе грязный воздух и много шума.		Toʻgʻri, lekin shaharda havo iflos va shovqin koʻp.
+ru_u21_4	ayol	B1	suhbat	С этим я согласна. Но больницы и школы рядом.		Bunga qoʻshilaman. Ammo kasalxona va maktablar yaqin.
+ru_u21_5	erkak	B1	suhbat	Зато в деревне люди знают друг друга.		Qishloqda esa odamlar bir-birini taniydi.
+ru_u21_6	ayol	B1	suhbat	Да, это большое преимущество.		Ha, bu katta afzallik.
+ru_u21_7	erkak	B1	suhbat	Может быть, лучше всего деревня недалеко от города.		Balki shahar yaqinidagi qishloq eng yaxshisidir.
+ru_u21_8	ayol	B1	suhbat	Вот эта мысль мне нравится!		Mana shu fikr menga yoqdi!
+ru_u22_1	ayol	B1	suhbat	Сардор, почему ты такой грустный?		Sardor, nega bunchalik xafasiz?
+ru_u22_2	erkak	B1	suhbat	Вчера я забыл сумку в поезде.		Kecha poyezdda sumkamni qoldirib ketibman.
+ru_u22_3	ayol	B1	suhbat	Ой! А что в ней было?		Voy! Ichida nima bor edi?
+ru_u22_4	erkak	B1	suhbat	Мои документы и ноутбук.		Hujjatlarim va noutbukim.
+ru_u22_5	ayol	B1	suhbat	Ты звонил на вокзал?		Vokzalga qoʻngʻiroq qilib koʻrdingizmi?
+ru_u22_6	erkak	B1	suhbat	Да, сказали, что сообщат, если найдут.		Ha, topilsa, xabar berishar ekan.
+ru_u22_7	ayol	B1	suhbat	Не волнуйся. Мою сумку однажды тоже нашли.		Xavotir olmang. Mening sumkam ham bir marta topilgan.
+ru_u22_8	erkak	B1	suhbat	О, мой телефон звонит. Это с вокзала!		Oʻ, telefonim jiringlayapti. Bu vokzaldan!
+ru_u23_1	erkak	B1	suhbat	Почему ты ходишь на рынок со своей сумкой?		Nega bozorga oʻz sumkangiz bilan borasiz?
+ru_u23_2	ayol	B1	suhbat	Чтобы меньше пользоваться пластиковыми пакетами.		Plastik paketni kamroq ishlatish uchun.
+ru_u23_3	erkak	B1	suhbat	Что может изменить один человек?		Bitta odam nimani oʻzgartira oladi?
+ru_u23_4	ayol	B1	suhbat	Если все так скажут, ничего не изменится.		Agar hamma shunday desa, hech narsa oʻzgarmaydi.
+ru_u23_5	erkak	B1	suhbat	Ты права. А что ещё можно сделать?		Haqsiz. Yana nima qilish mumkin?
+ru_u23_6	ayol	B1	suhbat	Экономить воду и свет, сажать деревья.		Suv va chiroqni tejash, daraxt ekish.
+ru_u23_7	erkak	B1	suhbat	Давай весной вместе посадим деревья в парке?		Bahorda bogʻda birga daraxt ekamizmi?
+ru_u23_8	ayol	B1	suhbat	С удовольствием! И друзей позовём.		Jonim bilan! Doʻstlarni ham chaqiramiz.
+ru_u24_1	ayol	B1	suhbat	Заходите, заходите! Мы вас ждали.		Kiring, kiring! Kutib turgan edik.
+ru_u24_2	erkak	B1	suhbat	Спасибо за приглашение. Вот вам небольшой подарок.		Taklif uchun rahmat. Mana, sizga kichik sovgʻa.
+ru_u24_3	ayol	B1	suhbat	Не стоило беспокоиться! Садитесь, чай готов.		Ovora boʻlibsiz! Oʻtiring, choy tayyor.
+ru_u24_4	erkak	B1	suhbat	Какой красивый стол! Вы всё сами приготовили?		Dasturxon juda chiroyli! Hammasini oʻzingiz pishirdingizmi?
+ru_u24_5	ayol	B1	suhbat	Плов приготовил муж, а самсу я.		Palovni erim pishirdi, somsani esa men.
+ru_u24_6	erkak	B1	suhbat	Очень вкусно! Напишете рецепт?		Juda mazali! Retseptini yozib berasizmi?
+ru_u24_7	ayol	B1	suhbat	Конечно. Берите ещё, не стесняйтесь.		Albatta. Yana oling, tortinmang.
+ru_u24_8	erkak	B1	suhbat	Спасибо, я наелся. В следующий раз приходите к нам!		Rahmat, toʻydim. Keyingi safar biznikiga keling!
+ru_u17_m1	erkak	B1	matn	К собеседованию нужно хорошо подготовиться.		Ish suhbatiga yaxshi tayyorlanish kerak.
+ru_u17_m2	erkak	B1	matn	Сначала соберите информацию о компании.		Avval kompaniya haqida maʼlumot toʻplang.
+ru_u17_m3	erkak	B1	matn	Отвечайте на вопросы кратко и ясно.		Savollarga qisqa va aniq javob bering.
+ru_u17_m4	erkak	B1	matn	Если не знаете, честно скажите об этом.		Bilmasangiz, rostini ayting.
+ru_u17_m5	erkak	B1	matn	В конце не забудьте задать свои вопросы.		Oxirida savol berishni ham unutmang.
+ru_u18_m1	erkak	B1	matn	Хотите, чтобы телефон служил долго?		Telefoningiz uzoq xizmat qilishini xohlaysizmi?
+ru_u18_m2	erkak	B1	matn	Не оставляйте его в очень жарком месте.		Uni juda issiq joyda qoldirmang.
+ru_u18_m3	erkak	B1	matn	Вовремя обновляйте приложения.		Ilovalarni vaqtida yangilab turing.
+ru_u18_m4	erkak	B1	matn	Делайте резервные копии важных фотографий.		Muhim suratlardan zaxira nusxa oling.
+ru_u18_m5	erkak	B1	matn	Никому не говорите свой пароль.		Parolingizni hech kimga aytmang.
+ru_u19_m1	erkak	B1	matn	Уважаемый клиент, ваш заказ принят.		Hurmatli mijoz, buyurtmangiz qabul qilindi.
+ru_u19_m2	erkak	B1	matn	Товар будет готов через три рабочих дня.		Tovar uch ish kunida tayyor boʻladi.
+ru_u19_m3	erkak	B1	matn	После отправки мы пришлём вам номер для отслеживания.		Joʻnatilgandan keyin sizga kuzatuv raqamini yuboramiz.
+ru_u19_m4	erkak	B1	matn	Если у вас есть вопросы, напишите нам.		Savollaringiz boʻlsa, bizga yozing.
+ru_u20_m1	erkak	B1	matn	Учить новый язык — значит открывать новую дверь.		Yangi til oʻrganish — yangi eshik ochishdir.
+ru_u20_m2	erkak	B1	matn	Сначала выучите самые нужные слова.		Avval eng kerakli soʻzlarni yodlang.
+ru_u20_m3	erkak	B1	matn	Затем используйте их в предложениях.		Keyin ularni gaplarda ishlating.
+ru_u20_m4	erkak	B1	matn	Много слушайте, ведь слух тоже учится.		Koʻp tinglang, chunki quloq ham oʻrganadi.
+ru_u20_m5	erkak	B1	matn	Самое главное — терпение и практика.		Eng muhimi — sabr va mashq.
+ru_u21_m1	erkak	B1	matn	Многие люди переезжают в город, чтобы найти работу.		Koʻp odamlar ish topish uchun shaharga koʻchadi.
+ru_u21_m2	erkak	B1	matn	В городе много возможностей, но жизнь дорогая.		Shaharda imkoniyat koʻp, lekin hayot qimmat.
+ru_u21_m3	erkak	B1	matn	В деревне чистый воздух и жизнь спокойнее.		Qishloqda havo toza va hayot tinchroq.
+ru_u21_m4	erkak	B1	matn	У каждого места есть плюсы и минусы.		Har birining yaxshi va yomon tomoni bor.
+ru_u22_m1	erkak	B1	matn	Однажды я потерял в автобусе кошелёк.		Bir kuni men avtobusda hamyonimni yoʻqotdim.
+ru_u22_m2	erkak	B1	matn	Я думал, что уже не найду его.		Uni topolmayman deb oʻylagan edim.
+ru_u22_m3	erkak	B1	matn	Но вечером мне позвонил незнакомый человек.		Ammo kechqurun notanish odam qoʻngʻiroq qildi.
+ru_u22_m4	erkak	B1	matn	Он нашёл кошелёк и увидел внутри мой номер.		U hamyonni topib, ichidan raqamimni koʻribdi.
+ru_u22_m5	erkak	B1	matn	Оказывается, в мире много хороших людей.		Dunyoda yaxshi odamlar koʻp ekan.
+ru_u23_m1	erkak	B1	matn	Земля — наш общий дом.		Yer — bizning umumiy uyimiz.
+ru_u23_m2	erkak	B1	matn	Каждый год тонны пластика попадают в море.		Har yili tonnalab plastik dengizga tushadi.
+ru_u23_m3	erkak	B1	matn	Но даже маленькие привычки помогают.		Lekin kichik odatlar ham foyda beradi.
+ru_u23_m4	erkak	B1	matn	Выключайте свет, не лейте воду зря.		Chiroqni oʻchiring, suvni behuda oqizmang.
+ru_u23_m5	erkak	B1	matn	Дерево, посаженное сегодня, завтра даст тень.		Bugun ekilgan daraxt ertaga soya beradi.
+ru_u24_m1	erkak	B1	matn	В Узбекистане к гостям относятся с большим уважением.		Oʻzbekistonda mehmon juda hurmat qilinadi.
+ru_u24_m2	erkak	B1	matn	Гостю сначала подают хлеб и чай.		Mehmonga avval non va choy tortiladi.
+ru_u24_m3	erkak	B1	matn	Потом приносят плов или другое горячее блюдо.		Keyin palov yoki boshqa issiq taom keladi.
+ru_u24_m4	erkak	B1	matn	Гость не приходит с пустыми руками.		Mehmon quruq qoʻl bilan kelmaydi.
+ru_u24_m5	erkak	B1	matn	Беседа часто длится до полуночи.		Suhbat koʻpincha yarim tungacha davom etadi.
+ru_b2_1_l1	erkak	B2	ibora	образование		taʼlim
+ru_b2_1_l2	erkak	B2	ibora	дистанционный		masofaviy
+ru_b2_1_l3	erkak	B2	ibora	общение		muloqot
+ru_b2_1_l4	erkak	B2	ibora	дисциплина		intizom
+ru_b2_1_l5	erkak	B2	ibora	эффективный		samarali
+ru_b2_1_l6	erkak	B2	ibora	гибкий		moslashuvchan
+ru_b2_1_l7	erkak	B2	ibora	сосредоточиться		diqqatni jamlash
+ru_b2_1_l8	erkak	B2	ibora	знание		bilim
+ru_b2_1_l9	erkak	B2	ibora	участвовать		qatnashmoq
+ru_b2_1_l10	erkak	B2	ibora	результат		natija
+ru_b2_1_l11	erkak	B2	ibora	условие		sharoit
+ru_b2_1_l12	erkak	B2	ibora	заменить		almashtirmoq (oʻrnini bosmoq)
+ru_b2_2_l1	erkak	B2	ibora	молодёжь		yoshlar (oʻspirin va yigit-qizlar)
+ru_b2_2_l3	erkak	B2	ibora	самостоятельный		mustaqil
+ru_b2_2_l4	erkak	B2	ibora	давление		bosim
+ru_b2_2_l5	erkak	B2	ibora	мечта		orzu
+ru_b2_2_l6	erkak	B2	ibora	поколение		avlod
+ru_b2_2_l7	erkak	B2	ibora	поддерживать		qoʻllab-quvvatlamoq
+ru_b2_2_l8	erkak	B2	ibora	выбор		tanlov
+ru_b2_2_l9	erkak	B2	ibora	успех		muvaffaqiyat
+ru_b2_2_l10	erkak	B2	ibora	неудача		muvaffaqiyatsizlik
+ru_b2_2_l11	erkak	B2	ibora	способность		qobiliyat
+ru_b2_2_l12	erkak	B2	ibora	рисковать		tavakkal qilmoq (xavfga bormoq)
+ru_b2_3_l1	erkak	B2	ibora	чудо		moʻjiza (ajoyib obida)
+ru_b2_3_l2	erkak	B2	ibora	древний		qadimiy
+ru_b2_3_l3	erkak	B2	ibora	стена		devor
+ru_b2_3_l4	erkak	B2	ibora	строительство		qurilish
+ru_b2_3_l5	erkak	B2	ibora	наследие		meros
+ru_b2_3_l6	erkak	B2	ibora	турист		sayyoh
+ru_b2_3_l7	erkak	B2	ibora	век, столетие		asr
+ru_b2_3_l8	erkak	B2	ibora	сохраниться		saqlanib qolmoq
+ru_b2_3_l9	erkak	B2	ibora	цивилизация		sivilizatsiya
+ru_b2_3_l10	erkak	B2	ibora	инженер		muhandis
+ru_b2_3_l11	erkak	B2	ibora	камень		tosh
+ru_b2_3_l12	erkak	B2	ibora	высота		balandlik
+ru_b2_4_l1	erkak	B2	ibora	образ жизни		turmush tarzi
+ru_b2_4_l2	erkak	B2	ibora	питание		ovqatlanish
+ru_b2_4_l3	erkak	B2	ibora	бросить привычку		odatni tashlash
+ru_b2_4_l4	erkak	B2	ibora	баланс		muvozanat
+ru_b2_4_l5	erkak	B2	ibora	вредный		zararli
+ru_b2_4_l6	erkak	B2	ibora	полезный		foydali
+ru_b2_4_l7	erkak	B2	ibora	бессонница		uyqusizlik
+ru_b2_4_l8	erkak	B2	ibora	физический		jismoniy
+ru_b2_4_l9	erkak	B2	ibora	душевный		ruhiy
+ru_b2_4_l10	erkak	B2	ibora	предотвращать		oldini olmoq
+ru_b2_4_l11	erkak	B2	ibora	энергия, силы		kuch-quvvat
+ru_b2_4_l12	erkak	B2	ibora	постепенно		asta-sekin
+ru_b2_5_l1	erkak	B2	ibora	климат		iqlim
+ru_b2_5_l2	erkak	B2	ibora	температура воздуха		harorat
+ru_b2_5_l3	erkak	B2	ibora	засуха		qurgʻoqchilik
+ru_b2_5_l4	erkak	B2	ibora	загрязнение		ifloslanish
+ru_b2_5_l5	erkak	B2	ibora	отходы		chiqindi
+ru_b2_5_l6	erkak	B2	ibora	солнечная энергия		quyosh energiyasi
+ru_b2_5_l7	erkak	B2	ibora	экономить		tejamoq
+ru_b2_5_l8	erkak	B2	ibora	ледник		muzlik
+ru_b2_5_l9	erkak	B2	ibora	вызывать, приводить к		sabab boʻlmoq
+ru_b2_5_l10	erkak	B2	ibora	последствие		oqibat
+ru_b2_5_l11	erkak	B2	ibora	урожай		hosil
+ru_b2_5_l12	erkak	B2	ibora	правительство		hukumat
+ru_b2_6_l1	erkak	B2	ibora	землетрясение		zilzila
+ru_b2_6_l2	erkak	B2	ibora	наводнение		suv toshqini
+ru_b2_6_l3	erkak	B2	ibora	пожар		yongʻin
+ru_b2_6_l4	erkak	B2	ibora	буря		boʻron
+ru_b2_6_l5	erkak	B2	ibora	опасность		xavf
+ru_b2_6_l6	erkak	B2	ibora	спасатель		qutqaruvchi
+ru_b2_6_l7	erkak	B2	ibora	укрытие, приют		boshpana
+ru_b2_6_l8	erkak	B2	ibora	пострадать		zarar koʻrmoq
+ru_b2_6_l9	erkak	B2	ibora	предупреждение		ogohlantirish
+ru_b2_6_l10	erkak	B2	ibora	паника		vahima
+ru_b2_6_l11	erkak	B2	ibora	доброволец		koʻngilli
+ru_b2_6_l12	erkak	B2	ibora	подземный толчок		yer silkinishi
+ru_b2_7_l1	erkak	B2	ibora	зависимость		qaramlik
+ru_b2_7_l2	erkak	B2	ibora	уведомление		bildirishnoma
+ru_b2_7_l3	erkak	B2	ibora	внимание		eʼtibor
+ru_b2_7_l4	erkak	B2	ibora	зрение		koʻrish qobiliyati
+ru_b2_7_l5	erkak	B2	ibora	ограничивать		cheklamoq
+ru_b2_7_l6	erkak	B2	ibora	напрасно		behuda
+ru_b2_7_l7	erkak	B2	ibora	лицом к лицу		yuzma-yuz
+ru_b2_7_l8	erkak	B2	ibora	контролировать		nazorat qilmoq
+ru_b2_7_l9	erkak	B2	ibora	доказывать		isbotlamoq
+ru_b2_7_l10	erkak	B2	ibora	усталость		charchoq
+ru_b2_7_l11	erkak	B2	ibora	откладывать		kechiktirmoq
+ru_b2_7_l12	erkak	B2	ibora	досуг		boʻsh vaqt mashgʻuloti
+ru_b2_8_l1	erkak	B2	ibora	подписчик		obunachi
+ru_b2_8_l2	erkak	B2	ibora	оскорбление		haqorat
+ru_b2_8_l3	erkak	B2	ibora	личная жизнь		shaxsiy hayot
+ru_b2_8_l4	erkak	B2	ibora	слух		mish-mish
+ru_b2_8_l5	erkak	B2	ibora	разрешение		ruxsat
+ru_b2_8_l6	erkak	B2	ibora	вежливый		xushmuomala
+ru_b2_8_l7	erkak	B2	ibora	грубый		qoʻpol
+ru_b2_8_l8	erkak	B2	ibora	ответственность за поступок		javobgarlik
+ru_b2_8_l9	erkak	B2	ibora	критика		tanqid
+ru_b2_8_l10	erkak	B2	ibora	игнорировать		eʼtibor bermaslik
+ru_b2_8_l11	erkak	B2	ibora	блокировать		bloklamoq
+ru_b2_8_l12	erkak	B2	ibora	распространять		tarqatmoq
+ru_b2_1_s1	erkak	B2	suhbat	Что ты думаешь о дистанционном обучении?		Masofaviy taʼlim haqida nima deb oʻylaysiz?
+ru_b2_1_s2	erkak	B2	suhbat	По-моему, это большая возможность для тех, кто живёт в далёких сёлах.		Menimcha, u uzoq qishloqda yashaydiganlar uchun katta imkoniyat.
+ru_b2_1_s3	erkak	B2	suhbat	Это так, но живое общение ничто не заменит.		Bu toʻgʻri, lekin jonli muloqotning oʻrnini hech narsa bosa olmaydi.
+ru_b2_1_s4	erkak	B2	suhbat	Согласен. И всё же записанный урок можно посмотреть ещё раз.		Qoʻshilaman. Shunday boʻlsa ham, yozib olingan darsni qayta koʻrish mumkin.
+ru_b2_1_s5	erkak	B2	suhbat	А мой брат дома не может сосредоточиться.		Mening ukam esa uyda diqqatini jamlay olmaydi.
+ru_b2_1_s6	erkak	B2	suhbat	Значит, дело не в технике, а в дисциплине.		Demak, muammo texnikada emas, intizomda.
+ru_b2_1_s7	erkak	B2	suhbat	Может быть, лучший путь — совместить оба способа.		Balki eng yaxshi yoʻl ikkalasini birlashtirishdir.
+ru_b2_1_s8	erkak	B2	suhbat	Верно: два дня в неделю в классе, остальное дома.		Toʻgʻri aytasiz: haftada ikki kun sinfda, qolgani uyda.
+ru_b2_2_s1	ayol	B2	suhbat	Моя сестра хочет бросить университет и открыть своё дело.		Singlim universitetni tashlab, oʻz ishini ochmoqchi.
+ru_b2_2_s2	ayol	B2	suhbat	А что на это говорят ваши родители?		Ota-onangiz bunga nima deyishyapti?
+ru_b2_2_s3	ayol	B2	suhbat	Мама категорически против, а папа задумался.		Onam qattiq qarshi, otam esa oʻylanib qoldi.
+ru_b2_2_s4	ayol	B2	suhbat	Каждое поколение не похоже на предыдущее. А план у неё есть?		Har bir avlod oldingisiga oʻxshamaydi. Rejasi bormi?
+ru_b2_2_s5	ayol	B2	suhbat	Есть. Она уже продаёт в интернете свои изделия.		Bor. U allaqachon internetda qoʻl ishlarini sotyapti.
+ru_b2_2_s6	ayol	B2	suhbat	Тогда почему бы не попробовать, не бросая учёбу?		Unda oʻqishni tashlamasdan sinab koʻrsa boʻlmaydimi?
+ru_b2_2_s7	ayol	B2	suhbat	Я тоже это предложила: пусть год совмещает.		Men ham shuni taklif qildim: bir yil ikkalasini birga olib borsin.
+ru_b2_2_s8	ayol	B2	suhbat	Мудрый совет. Главное, чтобы она не чувствовала себя одинокой.		Dono maslahat. Eng muhimi — u oʻzini yolgʻiz his qilmasin.
+ru_b2_3_s1	erkak	B2	suhbat	Где ты сделал это фото? Выглядит величественно!		Bu suratni qayerda oldingiz? Juda ulugʻvor koʻrinadi!
+ru_b2_3_s2	erkak	B2	suhbat	На Великой Китайской стене. Мы ездили прошлой осенью.		Buyuk Xitoy devorida. Oʻtgan kuzda bordik.
+ru_b2_3_s3	erkak	B2	suhbat	Говорят, её видно из космоса. Это правда?		Uni kosmosdan koʻrish mumkin deyishadi, shu rostmi?
+ru_b2_3_s4	erkak	B2	suhbat	Нет, это распространённое заблуждение. Она длинная, но очень узкая.		Yoʻq, bu keng tarqalgan xato fikr. U uzun, lekin juda tor.
+ru_b2_3_s5	erkak	B2	suhbat	За сколько времени её построили?		Uni qancha vaqtda qurishgan?
+ru_b2_3_s6	erkak	B2	suhbat	В течение нескольких веков, при разных династиях.		Bir necha asr davomida, turli sulolalar davrida.
+ru_b2_3_s7	erkak	B2	suhbat	Без современной техники это трудно представить.		Zamonaviy texnikasiz buni tasavvur qilish qiyin.
+ru_b2_3_s8	erkak	B2	suhbat	Да. Стоишь там и чувствуешь силу человеческого труда.		Ha. U yerda turib, inson mehnatining kuchini his qilasan.
+ru_b2_4_s1	ayol	B2	suhbat	Мадина, ты прямо сияешь! В чём твой секрет?		Madina, yuzingizdan nur yogʻilyapti! Siringiz nima?
+ru_b2_4_s2	ayol	B2	suhbat	Никакого секрета. Я уже три месяца рано ложусь.		Hech qanday sir yoʻq. Uch oydan beri erta yotaman.
+ru_b2_4_s3	ayol	B2	suhbat	Я тоже пробовала, но не могла оторваться от телефона.		Men ham urinib koʻrdim, lekin telefonni qoʻydan qoʻya olmadim.
+ru_b2_4_s4	ayol	B2	suhbat	Оставляй его в другой комнате. Мне это помогло.		Uni boshqa xonada qoldiring. Menga shu yordam berdi.
+ru_b2_4_s5	ayol	B2	suhbat	А питание ты тоже изменила?		Ovqatni ham oʻzgartirdingizmi?
+ru_b2_4_s6	ayol	B2	suhbat	Я ничего себе полностью не запрещала, просто стала есть меньше сладкого.		Hech narsani butunlay taqiqlamadim, faqat shirinlikni kamaytirdim.
+ru_b2_4_s7	ayol	B2	suhbat	А если у меня нет времени на спортзал?		Sport zaliga vaqt topa olmasam-chi?
+ru_b2_4_s8	ayol	B2	suhbat	Ходи по лестнице вместо лифта. Достаточно начать с малого.		Lift oʻrniga zinadan chiqing. Kichik qadamdan boshlash kifoya.
+ru_b2_5_s1	erkak	B2	suhbat	Помнишь жару этим летом? Такой я ещё не видел.		Bu yozgi issiq esingizdami? Bunaqasini hech koʻrmaganman.
+ru_b2_5_s2	ayol	B2	suhbat	Да. У моего дяди на поле урожай уменьшился вдвое.		Ha. Amakimning dalasida hosil yarmiga kamaydi.
+ru_b2_5_s3	erkak	B2	suhbat	Это был просто жаркий год или меняется климат?		Bu shunchaki issiq yil edimi yoki iqlim oʻzgaryaptimi?
+ru_b2_5_s4	ayol	B2	suhbat	Один год ничего не доказывает, но десятилетия ясно это показывают.		Bitta yil hech narsani isbotlamaydi, lekin oʻn yilliklar buni aniq koʻrsatyapti.
+ru_b2_5_s5	erkak	B2	suhbat	Тогда почему страны не действуют быстрее?		Unda nega davlatlar tezroq harakat qilmayapti?
+ru_b2_5_s6	ayol	B2	suhbat	Потому что перемены стоят дорого, а польза видна не сразу.		Chunki oʻzgarish qimmat, foydasi esa darhol koʻrinmaydi.
+ru_b2_5_s7	erkak	B2	suhbat	Мой сосед поставил на крышу солнечные панели. Говорит, счёт за свет сильно уменьшился.		Qoʻshnim tomiga quyosh paneli oʻrnatdi. Tok puli ancha kamayibdi.
+ru_b2_5_s8	ayol	B2	suhbat	Вот вам и выгода, и помощь природе!		Mana, foyda ham, tabiatga yordam ham!
+ru_b2_6_s1	ayol	B2	suhbat	Ты почувствовал ночью толчок?		Kecha tunda yer qimirlaganini sezdingizmi?
+ru_b2_6_s2	erkak	B2	suhbat	Да, лампы закачались. Дети очень испугались.		Ha, chiroqlar tebranib ketdi. Bolalar juda qoʻrqdi.
+ru_b2_6_s3	ayol	B2	suhbat	И что вы сделали?		Siz nima qildingiz?
+ru_b2_6_s4	erkak	B2	suhbat	Залезли под стол, закрыли голову и ждали, пока толчки прекратятся.		Stol ostiga kirib, boshimizni yopdik va silkinish toʻxtashini kutdik.
+ru_b2_6_s5	ayol	B2	suhbat	Очень правильно! А я запаниковала и побежала к лифту.		Juda toʻgʻri! Men esa vahimaga tushib, liftga yugurdim.
+ru_b2_6_s6	erkak	B2	suhbat	В лифт заходить опасно: если отключат свет, застрянешь.		Liftga kirish xavfli: tok oʻchsa, qamalib qolasiz.
+ru_b2_6_s7	ayol	B2	suhbat	Теперь я знаю. Я и тревожную сумку собрала.		Endi bilaman. Favqulodda sumka ham tayyorlab qoʻydim.
+ru_b2_6_s8	erkak	B2	suhbat	Молодец. Не забудь воду, документы, лекарства и фонарик.		Barakalla. Suv, hujjat, dori va fonar esdan chiqmasin.
+ru_b2_7_s1	erkak	B2	suhbat	Азиз, ты даже за столом смотришь в телефон.		Aziz, dasturxon atrofida ham telefonga qarab oʻtiribsiz.
+ru_b2_7_s2	erkak	B2	suhbat	Извини, жду важное сообщение с работы.		Kechirasiz, ishdan muhim xabar kutyapman.
+ru_b2_7_s3	erkak	B2	suhbat	Ты и вчера так говорил. Сколько часов в день ты им пользуешься?		Kecha ham shunday degandingiz. Kuniga necha soat ishlatasiz?
+ru_b2_7_s4	erkak	B2	suhbat	Сейчас посмотрю... Ого, шесть часов! Не верится.		Koʻrib chiqay... Oʻ, olti soat ekan! Ishonmayman.
+ru_b2_7_s5	erkak	B2	suhbat	У большинства так. Меня спасло то, что я отключил уведомления.		Koʻpchilik shunday. Men ham bildirishnomalarni oʻchirib qutuldim.
+ru_b2_7_s6	erkak	B2	suhbat	А ты не боишься пропустить что-то важное?		Muhim narsani oʻtkazib yuborishdan qoʻrqmaysizmi?
+ru_b2_7_s7	erkak	B2	suhbat	Если действительно важно, позвонят.		Haqiqatan muhim boʻlsa, qoʻngʻiroq qilishadi.
+ru_b2_7_s8	erkak	B2	suhbat	Логично. Сегодня вечером посижу без телефона.		Mantiqan toʻgʻri. Bugun kechqurun telefonsiz oʻtiraman.
+ru_b2_8_s1	ayol	B2	suhbat	Кто-то выложил мою фотографию без спроса.		Kimdir mening suratimni soʻramasdan joylabdi.
+ru_b2_8_s2	ayol	B2	suhbat	Правда? Ты его знаешь?		Rostdanmi? Uni taniysizmi?
+ru_b2_8_s3	ayol	B2	suhbat	Да, это коллега. Он не хотел ничего плохого, но мне неприятно.		Ha, hamkasbim. Yomon niyati yoʻq edi, lekin menga yoqmadi.
+ru_b2_8_s4	ayol	B2	suhbat	Не пиши в комментариях, скажи в личном сообщении. Так ему не будет неловко.		Izohda yozmang, shaxsiy xabarda ayting. Shunda uyalib qolmaydi.
+ru_b2_8_s5	ayol	B2	suhbat	Верно. Критиковать при всех невежливо.		Toʻgʻri. Omma oldida tanqid qilish odobdan emas.
+ru_b2_8_s6	ayol	B2	suhbat	А мне незнакомый человек написал оскорбление.		Menga esa bir notanish odam haqorat yozdi.
+ru_b2_8_s7	ayol	B2	suhbat	Ты ответила?		Javob berdingizmi?
+ru_b2_8_s8	ayol	B2	suhbat	Нет, заблокировала. Иногда молчание — лучший ответ.		Yoʻq, blokladim. Baʼzan jim turish eng yaxshi javob.
+ru_b2_1_m1	erkak	B2	matn	В последние годы дистанционное обучение распространилось по всему миру.		Soʻnggi yillarda masofaviy taʼlim butun dunyoda keng tarqaldi.
+ru_b2_1_m2	erkak	B2	matn	Его главное преимущество в том, что учиться можно где угодно и в удобное время.		Uning asosiy afzalligi shundaki, talaba istalgan joyda va qulay vaqtda oʻqiy oladi.
+ru_b2_1_m3	erkak	B2	matn	Вместе с тем этот способ требует строгой дисциплины.		Shu bilan birga, bu usul kuchli intizom talab qiladi.
+ru_b2_1_m4	erkak	B2	matn	Поскольку учителя нет рядом, некоторые студенты бросают курс на полпути.		Oʻqituvchi yonida boʻlmagani uchun baʼzi talabalar darsni oxirigacha yetkazmaydi.
+ru_b2_1_m5	erkak	B2	matn	Поэтому многие школы сочетают оба способа.		Shuning uchun koʻp maktablar ikki usulni birga qoʻllamoqda.
+ru_b2_2_m1	erkak	B2	matn	Молодость — время самых важных решений в жизни человека.		Yoshlik — inson hayotidagi eng muhim qarorlar davri.
+ru_b2_2_m2	erkak	B2	matn	Вопросы о профессии, жилье и семье возникают почти одновременно.		Kasb, turar joy va oila haqidagi savollar deyarli bir vaqtda paydo boʻladi.
+ru_b2_2_m3	erkak	B2	matn	Некоторым тяжело от этого давления, и они сравнивают себя с другими.		Baʼzi yoshlar bu bosimdan qiynaladi va oʻzini boshqalar bilan qiyoslaydi.
+ru_b2_2_m4	erkak	B2	matn	Между тем у каждого свой путь и своя скорость.		Holbuki, har kimning yoʻli va tezligi boshqacha.
+ru_b2_2_m5	erkak	B2	matn	Общество должно дать им возможность ошибаться и начинать заново.		Jamiyat ularga xato qilish va qayta boshlash imkonini berishi kerak.
+ru_b2_3_m1	erkak	B2	matn	Древнегреческие путешественники составили список семи сооружений, которые стоит увидеть.		Qadimgi yunon sayyohlari koʻrishga arziydigan yetti inshoot roʻyxatini tuzganlar.
+ru_b2_3_m2	erkak	B2	matn	Из них до наших дней сохранилась только Большая пирамида в Гизе.		Ulardan bugungacha faqat Gizadagi katta ehrom saqlanib qolgan.
+ru_b2_3_m3	erkak	B2	matn	Остальные исчезли из-за землетрясений, пожаров или войн.		Qolganlari zilzila, yongʻin yoki urush tufayli yoʻq boʻlgan.
+ru_b2_3_m4	erkak	B2	matn	В две тысячи седьмом году в ходе голосования выбрали новые семь чудес.		2007-yilda oʻtkazilgan ovoz berishda yangi yetti moʻjiza tanlandi.
+ru_b2_3_m5	erkak	B2	matn	Такие памятники принадлежат не одному народу, а всему человечеству.		Bunday yodgorliklar bir xalqniki emas, butun insoniyatniki hisoblanadi.
+ru_b2_4_m1	erkak	B2	matn	Здоровье — это не только отсутствие болезней.		Sogʻliq deganda faqat kasal boʻlmaslik tushunilmaydi.
+ru_b2_4_m2	erkak	B2	matn	Это равновесие между телом, душой и отношениями с людьми.		U tana, ruh va insoniy munosabatlar oʻrtasidagi muvozanatdir.
+ru_b2_4_m3	erkak	B2	matn	Специалисты считают важнейшей основой достаточный сон и ежедневное движение.		Mutaxassislar yetarli uyqu va kundalik harakatni eng muhim asos deb biladi.
+ru_b2_4_m4	erkak	B2	matn	Резкие перемены недолговечны, а маленькие привычки остаются.		Keskin oʻzgarishlar uzoq davom etmaydi, kichik odatlar esa qoladi.
+ru_b2_4_m5	erkak	B2	matn	Поэтому лучше менять только одну привычку за раз.		Shu sababli bir vaqtda faqat bitta odatni oʻzgartirgan maʼqul.
+ru_b2_5_m1	erkak	B2	matn	По словам учёных, средняя температура на Земле постепенно растёт.		Olimlarning aytishicha, Yer yuzidagi oʻrtacha harorat asta-sekin koʻtarilmoqda.
+ru_b2_5_m2	erkak	B2	matn	Главная причина — газы, которые выделяются при сжигании нефти, газа и угля.		Buning asosiy sababi — neft, gaz va koʻmir yoqilganda chiqadigan gazlar.
+ru_b2_5_m3	erkak	B2	matn	В результате тают ледники, учащаются засухи и наводнения.		Natijada muzliklar erimoqda, qurgʻoqchilik va suv toshqinlari koʻpaymoqda.
+ru_b2_5_m4	erkak	B2	matn	Полностью остановить изменения трудно, но замедлить их можно.		Oʻzgarishni butunlay toʻxtatish qiyin, lekin uni sekinlashtirish mumkin.
+ru_b2_5_m5	erkak	B2	matn	Для этого ответственность должны разделить и правительства, и обычные люди.		Buning uchun hukumatlar ham, oddiy odamlar ham masʼuliyatni boʻlishishi kerak.
+ru_b2_6_m1	erkak	B2	matn	Мы не можем остановить стихию, но можем к ней подготовиться.		Tabiiy ofatlarni toʻxtata olmaymiz, ammo ularga tayyorlana olamiz.
+ru_b2_6_m2	erkak	B2	matn	Прочные здания и раннее предупреждение спасают тысячи жизней.		Mustahkam bino va erta ogohlantirish minglab odamning hayotini saqlaydi.
+ru_b2_6_m3	erkak	B2	matn	Каждой семье следует заранее договориться о месте встречи и важных номерах.		Har bir oila uchrashish joyini va muhim raqamlarni oldindan kelishib olishi lozim.
+ru_b2_6_m4	erkak	B2	matn	После бедствия чаще всего больше всех помогают соседи.		Ofatdan keyin eng koʻp yordamni koʻpincha qoʻshnilar beradi.
+ru_b2_6_m5	erkak	B2	matn	Поэтому дружный квартал — лучшая защита.		Shuning uchun ahil mahalla — eng yaxshi himoya.
+ru_b2_7_m1	erkak	B2	matn	Телефон облегчил нашу жизнь, этого нельзя отрицать.		Telefon hayotimizni yengillashtirdi, buni inkor etib boʻlmaydi.
+ru_b2_7_m2	erkak	B2	matn	Однако при чрезмерном использовании он вредит сну, глазам и вниманию.		Biroq meʼyoridan ortiq ishlatilsa, u uyqu, koʻz va diqqatga zarar yetkazadi.
+ru_b2_7_m3	erkak	B2	matn	Для детей опасность ещё больше, ведь их привычки только формируются.		Bolalar uchun xavf yanada katta, chunki ularda odatlar endi shakllanmoqda.
+ru_b2_7_m4	erkak	B2	matn	Полезнее не запрещать, а ввести общее правило для семьи.		Taqiqlashdan koʻra, oila uchun umumiy qoida kiritish foydaliroq.
+ru_b2_7_m5	erkak	B2	matn	Правило, которое не соблюдают взрослые, не будут соблюдать и дети.		Kattalar oʻzi amal qilmagan qoidaga bolalar ham amal qilmaydi.
+ru_b2_8_m1	erkak	B2	matn	За каждым экраном, которому мы пишем, стоит настоящий человек.		Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.
+ru_b2_8_m2	erkak	B2	matn	То, что нельзя сказать в лицо, лучше и не писать.		Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.
+ru_b2_8_m3	erkak	B2	matn	Прежде чем делиться новостью, следует проверить её источник.		Xabarni ulashishdan oldin uning manbasini tekshirish lozim.
+ru_b2_8_m4	erkak	B2	matn	Даже удалённая запись может сохраниться в чьём-то телефоне.		Oʻchirilgan yozuv ham kimningdir telefonida saqlanib qolishi mumkin.
+ru_b2_8_m5	erkak	B2	matn	Вежливость остаётся вежливостью и по ту сторону экрана.		Odob — ekran ortida ham odob.
+ru_b2_1_q1	erkak	B2	qoida	Я учусь, чтобы найти хорошую работу.		Yaxshi ish topish uchun oʻqiyapman.
+ru_b2_1_q2	erkak	B2	qoida	Учитель хочет, чтобы мы участвовали.		Oʻqituvchi qatnashishimizni xohlaydi.
+ru_b2_1_q3	erkak	B2	qoida	Важно, чтобы урок был интересным.		Dars qiziqarli boʻlishi muhim.
+ru_b2_1_q4	erkak	B2	qoida	Включите камеру, чтобы я вас видел.		Sizni koʻrishim uchun kamerani yoqing.
+ru_b2_2_q1	erkak	B2	qoida	Это друг, которому я доверяю.		Bu — men ishonadigan doʻst.
+ru_b2_2_q2	erkak	B2	qoida	Вот книга, о которой я говорил.		Mana, men aytgan kitob.
+ru_b2_2_q3	erkak	B2	qoida	Девушка, с которой вы говорили, моя сестра.		Siz gaplashgan qiz — mening singlim.
+ru_b2_2_q4	erkak	B2	qoida	Город, в котором я вырос, изменился.		Men oʻsgan shahar oʻzgarib ketdi.
+ru_b2_3_q1	erkak	B2	qoida	Мост построен в прошлом веке.		Koʻprik oʻtgan asrda qurilgan.
+ru_b2_3_q2	erkak	B2	qoida	Стена была разрушена временем.		Devorni vaqt yemirgan.
+ru_b2_3_q3	erkak	B2	qoida	Музей закрыт на ремонт.		Muzey taʼmir uchun yopilgan.
+ru_b2_3_q4	erkak	B2	qoida	Здание будет восстановлено.		Bino qayta tiklanadi.
+ru_b2_4_q1	erkak	B2	qoida	Не ешьте перед сном.		Uyqudan oldin ovqat yemang.
+ru_b2_4_q2	erkak	B2	qoida	Съешьте хотя бы яблоко.		Hech boʻlmasa bitta olma yeng.
+ru_b2_4_q3	erkak	B2	qoida	Вам не стоит так много работать.		Bunchalik koʻp ishlamasangiz yaxshi.
+ru_b2_4_q4	erkak	B2	qoida	Старайтесь больше ходить пешком.		Koʻproq piyoda yurishga harakat qiling.
+ru_b2_5_q1	erkak	B2	qoida	Из-за засухи урожай погиб.		Qurgʻoqchilik tufayli hosil nobud boʻldi.
+ru_b2_5_q2	erkak	B2	qoida	Благодаря солнечным панелям мы экономим.		Quyosh panellari sayesida tejayapmiz.
+ru_b2_5_q3	erkak	B2	qoida	Поскольку климат меняется, ледники тают.		Iqlim oʻzgarayotgani sababli muzliklar erimoqda.
+ru_b2_5_q4	erkak	B2	qoida	Чем теплее становится, тем меньше снега.		Qancha isisa, qor shuncha kamayadi.
+ru_b2_6_q1	erkak	B2	qoida	Услышав сигнал, все вышли на улицу.		Signalni eshitib, hamma koʻchaga chiqdi.
+ru_b2_6_q2	erkak	B2	qoida	Он ждал помощи, сидя под столом.		U stol ostida oʻtirib yordam kutdi.
+ru_b2_6_q3	erkak	B2	qoida	Не зная дороги, мы заблудились.		Yoʻlni bilmay, adashib qoldik.
+ru_b2_6_q4	erkak	B2	qoida	Собрав вещи, она позвонила сыну.		Narsalarini yigʻib, u oʻgʻliga qoʻngʻiroq qildi.
+ru_b2_7_q1	erkak	B2	qoida	Несмотря на усталость, он смотрит в телефон.		Charchoqqa qaramay, u telefonga qarayapti.
+ru_b2_7_q2	erkak	B2	qoida	Она не ответила, несмотря на то, что видела сообщение.		Xabarni koʻrganiga qaramay, u javob bermadi.
+ru_b2_7_q3	erkak	B2	qoida	Я привык обходиться без интернета.		Internetsiz yashashga koʻnikdim.
+ru_b2_7_q4	erkak	B2	qoida	Как бы я ни старался, не получается.		Qancha urinmay, boʻlmayapti.
+ru_b2_8_q1	erkak	B2	qoida	Он спросил, знаю ли я этого человека.		U bu odamni tanish-tanimasligimni soʻradi.
+ru_b2_8_q2	erkak	B2	qoida	Она сказала, чтобы я удалил фото.		U suratni oʻchirishimni aytdi.
+ru_b2_8_q3	erkak	B2	qoida	Он извинился за грубые слова.		U qoʻpol soʻzlari uchun uzr soʻradi.
+ru_b2_8_q4	erkak	B2	qoida	Меня предупредили, что ссылка опасная.		Meni havola xavfli deb ogohlantirishdi.
+ru_b2_1_t1	erkak	B2	mashq	При дистанционном обучении легче выбрать время.		Masofaviy taʼlimda vaqtni tanlash osonroq.
+ru_b2_1_t2	erkak	B2	mashq	Все студенты заканчивают курс.		Barcha talabalar kursni oxirigacha tugatadi.
+ru_b2_1_t3	erkak	B2	mashq	Многие школы используют оба способа.		Koʻp maktablar ikkala usuldan foydalanadi.
+ru_b2_1_d1	erkak	B2	mashq	Какой способ удобнее для вас и почему?		Siz uchun qaysi usul qulayroq va nega?
+ru_b2_2_t1	erkak	B2	mashq	В молодости мало важных решений.		Yoshlikda muhim qarorlar kam boʻladi.
+ru_b2_2_t2	erkak	B2	mashq	Некоторые молодые люди сравнивают себя с другими.		Baʼzi yoshlar oʻzini boshqalar bilan qiyoslaydi.
+ru_b2_2_t3	erkak	B2	mashq	У каждого своя скорость.		Har kimning tezligi har xil.
+ru_b2_2_d1	erkak	B2	mashq	Что бы вы сделали иначе, если бы вам снова было двадцать лет?		Yigirma yoshingizga qaytsangiz, nimani boshqacha qilardingiz?
+ru_b2_3_t1	erkak	B2	mashq	Большая пирамида в Гизе стоит до сих пор.		Gizadagi katta ehrom hozir ham turibdi.
+ru_b2_3_t2	erkak	B2	mashq	В первом списке было десять сооружений.		Birinchi roʻyxatda oʻnta inshoot bor edi.
+ru_b2_3_t3	erkak	B2	mashq	Новые чудеса выбрали голосованием.		Yangi moʻjizalar ovoz berish yoʻli bilan tanlangan.
+ru_b2_3_d1	erkak	B2	mashq	Какой памятник вашей страны вы бы добавили в этот список?		Yurtingizdagi qaysi yodgorlikni bu roʻyxatga qoʻshardingiz?
+ru_b2_4_t1	erkak	B2	mashq	Здоровье зависит только от тела.		Sogʻliq faqat tanaga bogʻliq.
+ru_b2_4_t2	erkak	B2	mashq	Важно достаточно спать.		Yetarli uxlash muhim.
+ru_b2_4_t3	erkak	B2	mashq	Нужно менять все привычки сразу.		Hamma odatni birdaniga oʻzgartirish kerak.
+ru_b2_4_d1	erkak	B2	mashq	Какую свою привычку вы хотели бы изменить?		Qaysi odatingizni oʻzgartirmoqchisiz?
+ru_b2_5_t1	erkak	B2	mashq	Ледники тают.		Muzliklar erimoqda.
+ru_b2_5_t2	erkak	B2	mashq	Изменение климата нельзя замедлить.		Iqlim oʻzgarishini sekinlashtirib boʻlmaydi.
+ru_b2_5_t3	erkak	B2	mashq	Ответственны только правительства.		Faqat hukumatlar masʼul.
+ru_b2_5_d1	erkak	B2	mashq	Как изменилась погода в вашем городе?		Shahringizda ob-havo qanday oʻzgardi?
+ru_b2_6_t1	erkak	B2	mashq	Во время землетрясения нужно зайти в лифт.		Zilzila paytida liftga kirish kerak.
+ru_b2_6_t2	erkak	B2	mashq	Семья должна заранее знать место встречи.		Oila uchrashish joyini oldindan bilishi kerak.
+ru_b2_6_t3	erkak	B2	mashq	Соседи часто очень помогают.		Qoʻshnilar koʻpincha katta yordam beradi.
+ru_b2_6_d1	erkak	B2	mashq	Ваша семья готова к чрезвычайной ситуации?		Oilangiz favqulodda holatga tayyormi?
+ru_b2_7_t1	erkak	B2	mashq	По тексту, от телефона нет никакой пользы.		Matnga koʻra, telefonning hech foydasi yoʻq.
+ru_b2_7_t2	erkak	B2	mashq	Общее правило полезнее запрета.		Umumiy qoida taqiqdan foydaliroq.
+ru_b2_7_t3	erkak	B2	mashq	Дети берут пример со взрослых.		Bolalar kattalardan namuna oladi.
+ru_b2_7_d1	erkak	B2	mashq	Могли бы вы прожить день без телефона?		Telefonsiz bir kun yashay olasizmi?
+ru_b2_8_t1	erkak	B2	mashq	Источник новости нужно проверять.		Xabar manbasini tekshirish kerak.
+ru_b2_8_t2	erkak	B2	mashq	Удалённая запись исчезает полностью.		Oʻchirilgan yozuv butunlay yoʻqoladi.
+ru_b2_8_t3	erkak	B2	mashq	В интернете можно грубить.		Internetda qoʻpollik qilish mumkin.
+ru_b2_8_d1	erkak	B2	mashq	Как бы вы ответили на оскорбительный комментарий?		Haqoratli izohga qanday javob berardingiz?
+ru_b2_9_l1	erkak	B2+	ibora	искусственный интеллект		sunʼiy intellekt (SI)
+ru_b2_9_l2	erkak	B2+	ibora	задача		vazifa (bajariladigan)
+ru_b2_9_l3	erkak	B2+	ibora	рабочее место		ish oʻrni
+ru_b2_9_l4	erkak	B2+	ibora	процесс замены		almashinuv (almashtirish jarayoni)
+ru_b2_9_l5	erkak	B2+	ibora	творчество		ijodkorlik
+ru_b2_9_l6	erkak	B2+	ibora	данные		maʼlumotlar
+ru_b2_9_l7	erkak	B2+	ibora	надёжный		ishonchli
+ru_b2_9_l8	erkak	B2+	ibora	анализ		tahlil
+ru_b2_9_l9	erkak	B2+	ibora	предсказывать		oldindan aytmoq
+ru_b2_9_l10	erkak	B2+	ibora	конфиденциальность		maxfiylik
+ru_b2_9_l11	erkak	B2+	ibora	влиять на решение		qarorga taʼsir qilmoq
+ru_b2_9_l12	erkak	B2+	ibora	развитие		rivojlanish
+ru_b2_10_l1	erkak	B2+	ibora	чтение		mutolaa
+ru_b2_10_l2	erkak	B2+	ibora	писатель		yozuvchi
+ru_b2_10_l3	erkak	B2+	ibora	герой		qahramon (asardagi)
+ru_b2_10_l4	erkak	B2+	ibora	воображение		tasavvur
+ru_b2_10_l5	erkak	B2+	ibora	произведение		asar
+ru_b2_10_l6	erkak	B2+	ibora	впечатляющий		taʼsirli
+ru_b2_10_l7	erkak	B2+	ibora	содержание		mazmun
+ru_b2_10_l8	erkak	B2+	ibora	глава		bob
+ru_b2_10_l9	erkak	B2+	ibora	библиотека		kutubxona
+ru_b2_10_l10	erkak	B2+	ibora	мировоззрение		dunyoqarash
+ru_b2_10_l11	erkak	B2+	ibora	терпеть		sabr qilmoq
+ru_b2_10_l12	erkak	B2+	ibora	советовать		tavsiya etmoq
+ru_b2_11_l1	erkak	B2+	ibora	домашние дела		uy yumushlari
+ru_b2_11_l2	erkak	B2+	ibora	труд		mehnat
+ru_b2_11_l3	erkak	B2+	ibora	распределять		taqsimlamoq
+ru_b2_11_l4	erkak	B2+	ibora	справедливый		adolatli
+ru_b2_11_l5	erkak	B2+	ibora	жертвовать		qurbon qilmoq (voz kechmoq)
+ru_b2_11_l6	erkak	B2+	ibora	приоритет		ustuvor vazifa
+ru_b2_11_l7	erkak	B2+	ibora	отпуск		taʼtil (mehnat taʼtili)
+ru_b2_11_l8	erkak	B2+	ibora	сверхурочная работа		qoʻshimcha ish vaqti
+ru_b2_11_l9	erkak	B2+	ibora	отношение, отношения		munosabat
+ru_b2_11_l10	erkak	B2+	ibora	воспитание		tarbiya
+ru_b2_11_l11	erkak	B2+	ibora	компромисс		kelishuv
+ru_b2_11_l12	erkak	B2+	ibora	сожалеть		pushaymon boʻlmoq
+ru_b2_12_l1	erkak	B2+	ibora	туристическая отрасль		sayyohlik
+ru_b2_12_l2	erkak	B2+	ibora	доход		daromad
+ru_b2_12_l3	erkak	B2+	ibora	местные жители		mahalliy aholi
+ru_b2_12_l4	erkak	B2+	ibora	ценность		qadriyat
+ru_b2_12_l5	erkak	B2+	ibora	ремесло		hunarmandchilik
+ru_b2_12_l6	erkak	B2+	ibora	многолюдный		gavjum
+ru_b2_12_l7	erkak	B2+	ibora	подлинный		asl
+ru_b2_12_l8	erkak	B2+	ibora	сувенир		esdalik
+ru_b2_12_l9	erkak	B2+	ibora	пейзаж, вид		manzara
+ru_b2_12_l10	erkak	B2+	ibora	путеводитель		yoʻriqnoma
+ru_b2_12_l11	erkak	B2+	ibora	привлекать		jalb qilmoq
+ru_b2_12_l12	erkak	B2+	ibora	набираться опыта		tajriba orttirmoq
+ru_b2_13_l1	erkak	B2+	ibora	капитал, вложение		sarmoya
+ru_b2_13_l2	erkak	B2+	ibora	прибыль		foyda (daromaddan qolgan)
+ru_b2_13_l3	erkak	B2+	ibora	убыток		zarar (savdoda)
+ru_b2_13_l4	erkak	B2+	ibora	конкуренция		raqobat
+ru_b2_13_l5	erkak	B2+	ibora	расход		xarajat
+ru_b2_13_l6	erkak	B2+	ibora	спрос		talab
+ru_b2_13_l7	erkak	B2+	ibora	предложение		taklif (bozorda)
+ru_b2_13_l8	erkak	B2+	ibora	долг		qarz
+ru_b2_13_l9	erkak	B2+	ibora	налог		soliq
+ru_b2_13_l10	erkak	B2+	ibora	доверие		ishonch
+ru_b2_13_l11	erkak	B2+	ibora	расширять		kengaytirmoq
+ru_b2_13_l12	erkak	B2+	ibora	повышать качество		sifatni oshirmoq
+ru_b2_14_l1	erkak	B2+	ibora	ценить		qadrlamoq
+ru_b2_14_l2	erkak	B2+	ibora	спешка		shoshqaloqlik
+ru_b2_14_l3	erkak	B2+	ibora	настоящий момент		bugungi kun, hozir
+ru_b2_14_l4	erkak	B2+	ibora	прошлое		oʻtmish
+ru_b2_14_l5	erkak	B2+	ibora	будущее		kelajak
+ru_b2_14_l6	erkak	B2+	ibora	счастье		baxt
+ru_b2_14_l7	erkak	B2+	ibora	спокойствие		xotirjamlik
+ru_b2_14_l8	erkak	B2+	ibora	достигать		erishmoq
+ru_b2_14_l9	erkak	B2+	ibora	довольство малым		qanoat
+ru_b2_14_l10	erkak	B2+	ibora	благодарность		minnatdorlik
+ru_b2_14_l11	erkak	B2+	ibora	смысл		maʼno
+ru_b2_14_l12	erkak	B2+	ibora	упустить возможность		imkonni boy bermoq
+ru_b2_9_s1	erkak	B2+	suhbat	Твой отчёт написал искусственный интеллект? Очень уж гладко.		Hisobotingizni sunʼiy intellekt yozdimi? Juda silliq chiqibdi.
+ru_b2_9_s2	ayol	B2+	suhbat	План составила я сама, он только поправил стиль.		Rejasini oʻzim tuzdim, u faqat uslubini tuzatdi.
+ru_b2_9_s3	erkak	B2+	suhbat	А цифры ты проверила? Он иногда уверенно ошибается.		Undagi raqamlarni tekshirdingizmi? U baʼzan ishonch bilan yanglishadi.
+ru_b2_9_s4	ayol	B2+	suhbat	Конечно. Нашла три ошибки.		Albatta. Uchta xatosini topdim.
+ru_b2_9_s5	erkak	B2+	suhbat	И всё же у меня вопрос: не отнимет ли он у нас работу?		Baribir, menda bitta savol bor: u bizning ishimizni olib qoʻymaydimi?
+ru_b2_9_s6	ayol	B2+	suhbat	Какие-то задачи заберёт, но появятся и новые профессии.		Baʼzi vazifalarni oladi, lekin yangi kasblar ham paydo boʻladi.
+ru_b2_9_s7	erkak	B2+	suhbat	Значит, выиграет тот, кто умеет им пользоваться.		Demak, undan foydalanishni bilgan odam yutadi.
+ru_b2_9_s8	ayol	B2+	suhbat	Да, при условии, что последнее слово остаётся за человеком.		Ha, sharti shuki, oxirgi qaror insonda qolsin.
+ru_b2_10_s1	ayol	B2+	suhbat	Когда ты в последний раз читал бумажную книгу?		Oxirgi marta qachon qogʻoz kitob oʻqigansiz?
+ru_b2_10_s2	erkak	B2+	suhbat	Честно говоря, не помню. Мне проще смотреть видео.		Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.
+ru_b2_10_s3	ayol	B2+	suhbat	Видео даёт готовую картинку, а в книге ты создаёшь её сам.		Video tayyor tasvirni beradi, kitobda esa uni oʻzingiz yaratasiz.
+ru_b2_10_s4	erkak	B2+	suhbat	Красиво сказано, но я засыпаю на третьей странице.		Chiroyli gap, lekin men uchinchi sahifada uxlab qolaman.
+ru_b2_10_s5	ayol	B2+	suhbat	Может, ты не те книги выбираешь. Что тебе интересно?		Balki kitobni notoʻgʻri tanlayotgandirsiz. Nimalar qiziqtiradi?
+ru_b2_10_s6	erkak	B2+	suhbat	Путешествия и история.		Sayohat va tarix.
+ru_b2_10_s7	ayol	B2+	suhbat	Тогда начни с дневника путешественника. Главы короткие, а читается увлекательно.		Unda sayyohning kundaligidan boshlang. Boblari qisqa, oʻzi hayajonli.
+ru_b2_10_s8	erkak	B2+	suhbat	Ладно, обещаю десять страниц в день.		Mayli, kuniga oʻn sahifaga vaʼda beraman.
+ru_b2_11_s1	erkak	B2+	suhbat	Мне предложили более высокую должность.		Menga yuqori lavozim taklif qilishdi.
+ru_b2_11_s2	ayol	B2+	suhbat	Поздравляю! А почему ты не рад?		Tabriklayman! Nega xursand emassiz?
+ru_b2_11_s3	erkak	B2+	suhbat	Потому что три дня в неделю придётся быть в другом городе.		Chunki haftada uch kun boshqa shaharda boʻlishim kerak.
+ru_b2_11_s4	ayol	B2+	suhbat	У тебя ведь ещё маленькие дети?		Farzandlaringiz hali kichkina, shundaymi?
+ru_b2_11_s5	erkak	B2+	suhbat	Да. Зарплата вдвое больше, но их детство не вернётся.		Ha. Maosh ikki baravar koʻp, lekin ularning bolaligi qaytmaydi.
+ru_b2_11_s6	ayol	B2+	suhbat	Ты советовался с женой?		Xotiningiz bilan maslahatlashdingizmi?
+ru_b2_11_s7	erkak	B2+	suhbat	Она оставила решение за мной, но в её глазах я увидел тревогу.		U qarorni oʻzimga qoldirdi, ammo koʻzlarida xavotirni koʻrdim.
+ru_b2_11_s8	ayol	B2+	suhbat	Попроси начальника разрешить частично работать удалённо.		Rahbaringizdan qisman masofadan ishlashni soʻrab koʻring.
+ru_b2_12_s1	ayol	B2+	suhbat	Моя подруга из-за границы едет в Самарканд. Что ей показать?		Xorijlik doʻstim Samarqandga kelyapti. Nimalarni koʻrsatay?
+ru_b2_12_s2	erkak	B2+	suhbat	Регистан показывают все. А ты отведи её в мастерскую бумаги.		Registonni hamma koʻrsatadi. Siz uni qogʻoz ustaxonasiga olib boring.
+ru_b2_12_s3	ayol	B2+	suhbat	В мастерскую бумаги? А что там интересного?		Qogʻoz ustaxonasi? U yerda nima qiziq?
+ru_b2_12_s4	erkak	B2+	suhbat	Там делают бумагу из тутового дерева по старинному способу, и она сама сможет попробовать.		Tut daraxtidan qadimiy usulda qogʻoz tayyorlashadi, oʻzi ham qilib koʻradi.
+ru_b2_12_s5	ayol	B2+	suhbat	Замечательно! А на обед?		Ajoyib! Tushlik uchun-chi?
+ru_b2_12_s6	erkak	B2+	suhbat	Пригласи её не в ресторан, а домой. Это будет незабываемо.		Restoranga emas, uyingizga taklif qiling. Bu unutilmas boʻladi.
+ru_b2_12_s7	ayol	B2+	suhbat	Верно, люди запоминают не место, а теплоту, с которой их встретили.		Toʻgʻri, odamlar joyni emas, u yerdagi mehrni eslab qoladi.
+ru_b2_12_s8	erkak	B2+	suhbat	Вот именно. А на память увезёт бумагу, которую сделала сама!		Aynan shunday. Esdalikka esa oʻzi yasagan qogʻozni olib ketadi!
+ru_b2_13_s1	erkak	B2+	suhbat	Хочу открыть магазин детской обуви. Что скажешь?		Bolalar poyabzali doʻkonini ochmoqchiman. Fikringiz qanday?
+ru_b2_13_s2	erkak	B2+	suhbat	Идея хорошая. Ты изучил рынок?		Gʻoya yaxshi. Bozorni oʻrgandingizmi?
+ru_b2_13_s3	erkak	B2+	suhbat	В нашем районе два таких магазина, но качество там низкое.		Mahallamizda ikkita shunday doʻkon bor, lekin sifati past.
+ru_b2_13_s4	erkak	B2+	suhbat	Значит, можешь выделиться качеством. А капитал?		Demak, sifat bilan ajralib turishingiz mumkin. Sarmoya-chi?
+ru_b2_13_s5	erkak	B2+	suhbat	Половина есть, думаю взять остальное в долг.		Yarmi bor, qolganini qarzga olsammi deyapman.
+ru_b2_13_s6	erkak	B2+	suhbat	Начни сначала с малого. Долг съест всю прибыль.		Avval kichikroq boshlang. Qarz foydani yeb qoʻyadi.
+ru_b2_13_s7	erkak	B2+	suhbat	Может, сначала лучше продавать через интернет?		Balki dastlab internet orqali sotganim maʼquldir?
+ru_b2_13_s8	erkak	B2+	suhbat	Совершенно верно: нет аренды, и ошибки обходятся дешевле.		Juda toʻgʻri: ijara haqi yoʻq, xatoning narxi ham arzon.
+ru_b2_14_s1	ayol	B2+	suhbat	Составляю такие списки, а к концу дня половина не сделана.		Shuncha roʻyxat tuzaman, lekin kun oxirida yarmi qolib ketadi.
+ru_b2_14_s2	ayol	B2+	suhbat	Сколько дел в твоём списке?		Roʻyxatingizda nechta ish bor?
+ru_b2_14_s3	ayol	B2+	suhbat	Сегодня было двадцать.		Bugun yigirmata edi.
+ru_b2_14_s4	ayol	B2+	suhbat	Двадцать дел — это не план, а мечта. Я выбираю три.		Yigirmata ish — bu reja emas, orzu. Men uchtasini tanlayman.
+ru_b2_14_s5	ayol	B2+	suhbat	А остальные?		Qolganlari-chi?
+ru_b2_14_s6	ayol	B2+	suhbat	Если важно, перейдёт на завтра. Если нет, исчезнет само.		Muhim boʻlsa, ertaga kiradi. Muhim boʻlmasa, oʻzi yoʻqoladi.
+ru_b2_14_s7	ayol	B2+	suhbat	Легко сказать. А мне всё кажется, что я ничего не успеваю.		Aytish oson. Men esa doim ulgurmayotgandekman.
+ru_b2_14_s8	ayol	B2+	suhbat	Управлять временем — значит не больше работать, а отказываться от лишнего.		Vaqtni boshqarish koʻproq ishlash emas, keraksizidan voz kechishdir.
+ru_b2_9_m1	erkak	B2+	matn	Искусственный интеллект выполняет задачи, для которых обычно нужен человеческий ум.		Sunʼiy intellekt odatda inson aqlini talab qiladigan vazifalarni bajaradi.
+ru_b2_9_m2	erkak	B2+	matn	В медицине он помогает рано выявлять болезни, а в промышленности — снижать расходы.		U tibbiyotda kasallikni erta aniqlashga, sanoatda esa xarajatni kamaytirishga yordam bermoqda.
+ru_b2_9_m3	erkak	B2+	matn	Но если данные, на которых он учился, неверны, неверным будет и вывод.		Ammo u oʻrgangan maʼlumotlar notoʻgʻri boʻlsa, xulosasi ham notoʻgʻri chiqadi.
+ru_b2_9_m4	erkak	B2+	matn	Кроме того, остаётся открытым вопрос, кто отвечает за ошибку.		Bundan tashqari, xato uchun kim javob beradi, degan savol ochiq qolmoqda.
+ru_b2_9_m5	erkak	B2+	matn	Чем сильнее технология, тем больше ответственность человека.		Texnologiya qanchalik kuchaysa, insonning masʼuliyati shunchalik ortadi.
+ru_b2_10_m1	erkak	B2+	matn	Человек, который читает, проживает за одну жизнь несколько.		Kitob oʻqigan odam bir umrda bir necha hayot kechiradi.
+ru_b2_10_m2	erkak	B2+	matn	Он смотрит на мир глазами людей других эпох и стран.		U oʻzga davr va oʻzga yurt odamlarining koʻzi bilan dunyoga qaraydi.
+ru_b2_10_m3	erkak	B2+	matn	Поэтому чтение развивает не только знания, но и сочувствие.		Shuning uchun mutolaa nafaqat bilimni, balki hamdardlikni ham oshiradi.
+ru_b2_10_m4	erkak	B2+	matn	Нехватка времени часто лишь отговорка: пятнадцать минут найдутся у каждого.		Vaqt yoʻqligi koʻpincha bahona: oʻn besh daqiqa hammada topiladi.
+ru_b2_10_m5	erkak	B2+	matn	Важно не сколько книг вы прочли, а что вы из них взяли.		Muhimi nechta kitob oʻqiganingiz emas, ulardan nima olganingizdir.
+ru_b2_11_m1	erkak	B2+	matn	Идеального баланса между работой и семьёй почти не бывает.		Ish va oila oʻrtasida mukammal muvozanat deyarli uchramaydi.
+ru_b2_11_m2	erkak	B2+	matn	В одни недели больше внимания требует работа, в другие — семья.		Baʼzi haftalarda ish, baʼzilarida esa oila koʻproq eʼtibor talab qiladi.
+ru_b2_11_m3	erkak	B2+	matn	Проблема начинается тогда, когда одна сторона всё время проигрывает.		Muammo bir tomon doim yutqazganda boshlanadi.
+ru_b2_11_m4	erkak	B2+	matn	В семьях, где домашние дела распределены справедливо, меньше ссор.		Uy yumushlarini adolatli taqsimlagan oilalarda janjal kamroq boʻladi.
+ru_b2_11_m5	erkak	B2+	matn	Спустя годы люди обычно жалеют о том, что слишком много работали, а не о времени с семьёй.		Yillar oʻtib, odamlar koʻpincha ortiqcha ishlaganiga pushaymon boʻladi, oilasi bilan oʻtirganiga emas.
+ru_b2_12_m1	erkak	B2+	matn	Туризм — главный источник дохода для многих городов.		Turizm koʻplab shaharlar uchun asosiy daromad manbai hisoblanadi.
+ru_b2_12_m2	erkak	B2+	matn	Он создаёт рабочие места и возрождает забытые ремёсла.		U ish oʻrinlari yaratadi va unutilayotgan hunarlarni qayta tiriltiradi.
+ru_b2_12_m3	erkak	B2+	matn	Но если туристов слишком много, цены растут и местным жителям приходится трудно.		Lekin sayyohlar haddan ziyod koʻpaysa, narxlar oshadi va mahalliy aholi qiynaladi.
+ru_b2_12_m4	erkak	B2+	matn	Поэтому некоторые города начали ограничивать число посетителей в день.		Shu bois baʼzi shaharlar kunlik mehmonlar sonini cheklay boshladi.
+ru_b2_12_m5	erkak	B2+	matn	Хороший турист увозит фотографии и не оставляет мусора.		Yaxshi sayyoh joydan surat olib ketadi, axlat qoldirmaydi.
+ru_b2_13_m1	erkak	B2+	matn	Дорогой молодой предприниматель, это письмо написано из десятилетнего опыта.		Hurmatli yosh tadbirkor, bu maktub senga oʻn yillik tajribadan yozilgan.
+ru_b2_13_m2	erkak	B2+	matn	Когда закрылся мой первый магазин, я думал, что жизнь кончена.		Birinchi doʻkonim yopilganda, hayotim tugadi deb oʻylagan edim.
+ru_b2_13_m3	erkak	B2+	matn	На самом деле та неудача научила меня слушать клиента.		Aslida oʻsha muvaffaqiyatsizlik menga mijozni tinglashni oʻrgatdi.
+ru_b2_13_m4	erkak	B2+	matn	Обманутый однажды покупатель не вернётся, а довольный приведёт друга.		Bir marta aldangan xaridor qaytmaydi, mamnun xaridor esa doʻstini ham olib keladi.
+ru_b2_13_m5	erkak	B2+	matn	Не спеши, веди точный учёт и держи слово.		Shoshilma, hisob-kitobni aniq yurit va soʻzingda tur.
+ru_b2_14_m1	erkak	B2+	matn	Дорогой ученик, ты дошёл до этого урока.		Aziz oʻquvchi, sen shu darsgacha yetib kelding.
+ru_b2_14_m2	erkak	B2+	matn	Вспомни, как когда-то тебе трудно было сказать простое здравствуйте.		Bir paytlar oddiy salomni ham qiynalib aytganingni esla.
+ru_b2_14_m3	erkak	B2+	matn	А сегодня ты читаешь и понимаешь целое письмо.		Bugun esa butun bir maktubni tushunib oʻqiyapsan.
+ru_b2_14_m4	erkak	B2+	matn	Счастье похоже на язык: его учат не за день, а понемногу каждый день.		Baxt ham til kabi: u bir kunda emas, har kuni oz-ozdan oʻrganiladi.
+ru_b2_14_m5	erkak	B2+	matn	Пользуйся тем, что выучил, цени близких и продолжай свой путь.		Oʻrganganingni ishlat, yaqinlaringni qadrla va yoʻlingda davom et.
+ru_b2_9_q1	erkak	B2+	qoida	Люди, работающие с данными, нужны везде.		Maʼlumotlar bilan ishlaydigan odamlar hamma joyda kerak.
+ru_b2_9_q2	erkak	B2+	qoida	Программа, написавшая текст, ошиблась.		Matnni yozgan dastur yanglishdi.
+ru_b2_9_q3	erkak	B2+	qoida	Быстро развивающаяся технология пугает многих.		Tez rivojlanayotgan texnologiya koʻpchilikni choʻchitadi.
+ru_b2_9_q4	erkak	B2+	qoida	К вечеру отчёт будет готов.		Kechgacha hisobot tayyor boʻladi.
+ru_b2_10_q1	erkak	B2+	qoida	Книга не только учит, но и утешает.		Kitob nafaqat oʻrgatadi, balki taskin ham beradi.
+ru_b2_10_q2	erkak	B2+	qoida	Ни дождь, ни холод не помешали ему.		Na yomgʻir, na sovuq unga xalaqit berdi.
+ru_b2_10_q3	erkak	B2+	qoida	Роман нравится как детям, так и взрослым.		Roman bolalarga ham, kattalarga ham yoqadi.
+ru_b2_10_q4	erkak	B2+	qoida	Едва я начал читать, как погас свет.		Endi oʻqiy boshlagan edim, chiroq oʻchdi.
+ru_b2_11_q1	erkak	B2+	qoida	Он переехал в другой город.		U boshqa shaharga koʻchib ketdi.
+ru_b2_11_q2	erkak	B2+	qoida	Я зайду к вам после работы.		Ishdan keyin sizga kirib oʻtaman.
+ru_b2_11_q3	erkak	B2+	qoida	Папа уже ушёл на работу.		Dadam allaqachon ishga ketdi.
+ru_b2_11_q4	erkak	B2+	qoida	Выходите из дома пораньше.		Uydan ertaroq chiqing.
+ru_b2_12_q1	erkak	B2+	qoida	Как только приеду, я вам напишу.		Yetib borishim bilan sizga yozaman.
+ru_b2_12_q2	erkak	B2+	qoida	Подождите, пока не откроется музей.		Muzey ochilguncha kutib turing.
+ru_b2_12_q3	erkak	B2+	qoida	Прежде чем покупать, сравните цены.		Sotib olishdan oldin narxlarni solishtiring.
+ru_b2_12_q4	erkak	B2+	qoida	После того как мы погуляли, мы пошли в кафе.		Sayr qilganimizdan keyin kafega bordik.
+ru_b2_13_q1	erkak	B2+	qoida	Мы дадим скидку при условии, что вы закажете больше.		Koʻproq buyurtma berishingiz sharti bilan chegirma qilamiz.
+ru_b2_13_q2	erkak	B2+	qoida	В случае убытков мы закроем магазин.		Zarar koʻrsak, doʻkonni yopamiz.
+ru_b2_13_q3	erkak	B2+	qoida	Ведите учёт, иначе потеряете деньги.		Hisob yuriting, aks holda pul yoʻqotasiz.
+ru_b2_13_q4	erkak	B2+	qoida	Если бы не друзья, я бы сдался.		Doʻstlarim boʻlmaganida, taslim boʻlardim.
+ru_b2_14_q1	erkak	B2+	qoida	Именно сегодня лучший день, чтобы начать.		Boshlash uchun eng yaxshi kun aynan bugun.
+ru_b2_14_q2	erkak	B2+	qoida	Главное — то, что вы не сдались.		Eng muhimi — taslim boʻlmaganingiz.
+ru_b2_14_q3	erkak	B2+	qoida	Мне кажется, будто время летит.		Menga vaqt uchib ketayotgandek tuyuladi.
+ru_b2_14_q4	erkak	B2+	qoida	Цените то, что у вас есть.		Boringizni qadrlang.
+ru_b2_9_t1	erkak	B2+	mashq	Неверные данные дают неверный вывод.		Notoʻgʻri maʼlumot notoʻgʻri xulosa beradi.
+ru_b2_9_t2	erkak	B2+	mashq	Вопрос об ответственности за ошибки уже решён.		Xato uchun kim javobgarligi aniq hal qilingan.
+ru_b2_9_t3	erkak	B2+	mashq	Искусственный интеллект применяют в медицине.		Sunʼiy intellekt tibbiyotda qoʻllanmoqda.
+ru_b2_9_d1	erkak	B2+	mashq	Какое решение вы никогда не доверили бы машине?		Qaysi qarorni hech qachon mashinaga topshirmagan boʻlardingiz?
+ru_b2_10_t1	erkak	B2+	mashq	Чтение развивает сочувствие.		Mutolaa hamdardlikni oshiradi.
+ru_b2_10_t2	erkak	B2+	mashq	Важнее всего количество книг.		Eng muhimi — kitoblar soni.
+ru_b2_10_t3	erkak	B2+	mashq	Каждый может найти пятнадцать минут в день.		Har kim kuniga oʻn besh daqiqa topa oladi.
+ru_b2_10_d1	erkak	B2+	mashq	Какая книга изменила ваши взгляды?		Qaysi kitob fikringizni oʻzgartirgan?
+ru_b2_11_t1	erkak	B2+	mashq	Идеального баланса легко добиться.		Mukammal muvozanatga erishish oson.
+ru_b2_11_t2	erkak	B2+	mashq	Если дела распределены справедливо, ссор меньше.		Yumushlar adolatli taqsimlansa, janjal kamayadi.
+ru_b2_11_t3	erkak	B2+	mashq	Люди чаще жалеют о времени, проведённом с семьёй.		Odamlar koʻproq oilasi bilan oʻtkazgan vaqtiga pushaymon boʻladi.
+ru_b2_11_d1	erkak	B2+	mashq	Что бы вы решили на месте Сардора?		Sardorning oʻrnida boʻlsangiz, qanday qaror qilardingiz?
+ru_b2_12_t1	erkak	B2+	mashq	Туризм создаёт рабочие места.		Turizm ish oʻrinlari yaratadi.
+ru_b2_12_t2	erkak	B2+	mashq	Когда туристов больше, цены всегда падают.		Sayyohlar koʻpaysa, narxlar doim tushadi.
+ru_b2_12_t3	erkak	B2+	mashq	Некоторые города ограничивают число посетителей.		Baʼzi shaharlar mehmonlar sonini cheklaydi.
+ru_b2_12_d1	erkak	B2+	mashq	Что бы вы показали гостю вашего города?		Shahringizga kelgan mehmonga nimani koʻrsatardingiz?
+ru_b2_13_t1	erkak	B2+	mashq	Первый магазин автора закрылся.		Muallifning birinchi doʻkoni yopilgan.
+ru_b2_13_t2	erkak	B2+	mashq	Обманутый покупатель часто возвращается.		Aldangan xaridor koʻpincha qaytib keladi.
+ru_b2_13_t3	erkak	B2+	mashq	Неудача дала автору полезный урок.		Muvaffaqiyatsizlik muallifga foydali saboq bergan.
+ru_b2_13_d1	erkak	B2+	mashq	Какая самая большая ошибка при открытии своего дела?		Yangi ish boshlashda eng katta xato nima?
+ru_b2_14_t1	erkak	B2+	mashq	Автор сравнивает счастье с языком.		Muallif baxtni tilga oʻxshatadi.
+ru_b2_14_t2	erkak	B2+	mashq	Счастью учатся за один день.		Baxt bir kunda oʻrganiladi.
+ru_b2_14_t3	erkak	B2+	mashq	Письмо призывает ученика продолжать.		Maktub oʻquvchini davom etishga chaqiradi.
+ru_b2_14_d1	erkak	B2+	mashq	Что порадовало вас сегодня?		Bugun sizni nima xursand qildi?

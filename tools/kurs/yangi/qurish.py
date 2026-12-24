@@ -86,6 +86,19 @@ def qur(til):
         for a in ms:
             if a not in hamma: xato("misol topilmadi", g[0], a)
         J["qoidalar"].append({"joy": g[0], "izoh": dict(zip(T4, g[1:5])), "misollar": ms})
+    f = os.path.join(D, "okunish.json")
+    if til in ("zh", "ja") and os.path.exists(f):  # pinyin / kana + romaji (okunish_yasa.py)
+        o = json.load(open(f, encoding="utf-8"))[til]; o.update(json.load(open(os.path.join(D, "okunish_tuzat.json"), encoding="utf-8"))[til])
+        def qosh(v):
+            if isinstance(v, list): [qosh(a) for a in v]
+            elif isinstance(v, dict):
+                if isinstance(v.get("matn"), str):
+                    r = o.get(v["matn"])
+                    if r is None: xato("oʻqilishi yoʻq", v["matn"])
+                    elif til == "zh": v["oq"] = r
+                    else: v["kana"], v["oq"] = r
+                [qosh(a) for a in v.values()]
+        qosh([J["birliklar"], J["suhbatlar"], J["b2"]])
     os.makedirs(os.path.join(K, til), exist_ok=True)
     json.dump(J, open(os.path.join(K, til, "toliq.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(til, "ibora", sum(len(d) for v in J["birliklar"] for d in v["darslar"]), "suhbat", len(J["suhbatlar"]), "b2", len(J["b2"]), "qoida", len(J["qoidalar"]), "muammo:", x[0]); return x[0]

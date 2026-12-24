@@ -40,7 +40,7 @@
       "ru": "Доброе утро!",
       "en": "Good morning!",
       "id": "fr_1_3",
-      "matn": "Bonjour, bon matin !"
+      "matn": "Bonjour ! (le matin)"
      },
      {
       "uz": "Xayrli kun!",
@@ -9230,7 +9230,7 @@
      "tr": "Sizin için hangi yöntem daha uygun ve neden?",
      "ru": "Какой способ удобнее для вас и почему?",
      "en": "Which method suits you better, and why?",
-     "id": "fr_b2_1_m1",
+     "id": "fr_b2_1_d1",
      "matn": "Quelle méthode vous convient le mieux et pourquoi ?"
     }
    ],
@@ -9505,7 +9505,7 @@
      "tr": "Yirmi yaşınıza dönseniz neyi farklı yapardınız?",
      "ru": "Что бы вы сделали иначе, если бы вам снова было двадцать лет?",
      "en": "If you were twenty again, what would you do differently?",
-     "id": "fr_b2_2_m1",
+     "id": "fr_b2_2_d1",
      "matn": "Si vous aviez de nouveau vingt ans, que feriez-vous autrement ?"
     }
    ],
@@ -9780,7 +9780,7 @@
      "tr": "Ülkenizdeki hangi eseri bu listeye eklerdiniz?",
      "ru": "Какой памятник вашей страны вы бы добавили в этот список?",
      "en": "Which monument in your country would you add to this list?",
-     "id": "fr_b2_3_m1",
+     "id": "fr_b2_3_d1",
      "matn": "Quel monument de votre pays ajouteriez-vous à cette liste ?"
     }
    ],
@@ -10055,7 +10055,7 @@
      "tr": "Hangi alışkanlığınızı değiştirmek istersiniz?",
      "ru": "Какую свою привычку вы хотели бы изменить?",
      "en": "Which of your habits would you like to change?",
-     "id": "fr_b2_4_m1",
+     "id": "fr_b2_4_d1",
      "matn": "Quelle habitude voudriez-vous changer ?"
     }
    ],
@@ -10330,7 +10330,7 @@
      "tr": "Şehrinizde hava nasıl değişti?",
      "ru": "Как изменилась погода в вашем городе?",
      "en": "How has the weather changed in your city?",
-     "id": "fr_b2_5_m1",
+     "id": "fr_b2_5_d1",
      "matn": "Comment le temps a-t-il changé dans votre ville ?"
     }
    ],
@@ -10605,7 +10605,7 @@
      "tr": "Aileniz acil duruma hazır mı?",
      "ru": "Ваша семья готова к чрезвычайной ситуации?",
      "en": "Is your family ready for an emergency?",
-     "id": "fr_b2_6_m1",
+     "id": "fr_b2_6_d1",
      "matn": "Votre famille est-elle prête pour une urgence ?"
     }
    ],
@@ -10880,7 +10880,7 @@
      "tr": "Bir gün telefonsuz yaşayabilir misiniz?",
      "ru": "Могли бы вы прожить день без телефона?",
      "en": "Could you live without your phone for a day?",
-     "id": "fr_b2_7_m1",
+     "id": "fr_b2_7_d1",
      "matn": "Pourriez-vous vivre un jour sans téléphone ?"
     }
    ],
@@ -11155,7 +11155,7 @@
      "tr": "Hakaret içeren bir yoruma nasıl cevap verirdiniz?",
      "ru": "Как бы вы ответили на оскорбительный комментарий?",
      "en": "How would you respond to an insulting comment?",
-     "id": "fr_b2_8_m1",
+     "id": "fr_b2_8_d1",
      "matn": "Comment répondriez-vous à un commentaire insultant ?"
     }
    ],
@@ -11430,7 +11430,7 @@
      "tr": "Hangi kararı asla bir makineye bırakmazdınız?",
      "ru": "Какое решение вы никогда не доверили бы машине?",
      "en": "Which decision would you never leave to a machine?",
-     "id": "fr_b2_9_m1",
+     "id": "fr_b2_9_d1",
      "matn": "Quelle décision ne confieriez-vous jamais à une machine ?"
     }
    ],
@@ -11705,7 +11705,7 @@
      "tr": "Hangi kitap düşüncenizi değiştirdi?",
      "ru": "Какая книга изменила ваши взгляды?",
      "en": "Which book changed the way you think?",
-     "id": "fr_b2_10_m1",
+     "id": "fr_b2_10_d1",
      "matn": "Quel livre a changé votre façon de penser ?"
     }
    ],
@@ -11980,7 +11980,7 @@
      "tr": "Sardor'un yerinde olsanız nasıl karar verirdiniz?",
      "ru": "Что бы вы решили на месте Сардора?",
      "en": "What would you decide if you were Sardor?",
-     "id": "fr_b2_11_m1",
+     "id": "fr_b2_11_d1",
      "matn": "Que décideriez-vous à la place de Sardor ?"
     }
    ],
@@ -12255,7 +12255,7 @@
      "tr": "Şehrinize gelen misafire neyi gösterirdiniz?",
      "ru": "Что бы вы показали гостю вашего города?",
      "en": "What would you show a visitor to your city?",
-     "id": "fr_b2_12_m1",
+     "id": "fr_b2_12_d1",
      "matn": "Que montreriez-vous à un visiteur dans votre ville ?"
     }
    ],
@@ -12530,7 +12530,7 @@
      "tr": "Yeni bir iş kurarken en büyük hata nedir?",
      "ru": "Какая самая большая ошибка при открытии своего дела?",
      "en": "What is the biggest mistake when starting a business?",
-     "id": "fr_b2_13_m1",
+     "id": "fr_b2_13_d1",
      "matn": "Quelle est la plus grande erreur quand on crée une entreprise ?"
     }
    ],
@@ -12805,7 +12805,7 @@
      "tr": "Bugün sizi ne mutlu etti?",
      "ru": "Что порадовало вас сегодня?",
      "en": "What made you happy today?",
-     "id": "fr_b2_14_m1",
+     "id": "fr_b2_14_d1",
      "matn": "Qu'est-ce qui vous a rendu heureux aujourd'hui ?"
     }
    ],

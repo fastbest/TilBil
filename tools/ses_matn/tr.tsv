@@ -1,0 +1,1434 @@
+fayl	ovoz	daraja	tur	matn	oqilish	uz
+tr_001	erkak	A1	ibora	Merhaba!		Salom!
+tr_002	erkak	A1	ibora	Selam!		Salom! (norasmiy)
+tr_003	erkak	A1	ibora	Günaydın!		Xayrli tong!
+tr_004	erkak	A1	ibora	İyi günler!		Xayrli kun!
+tr_005	erkak	A1	ibora	İyi akşamlar!		Xayrli kech!
+tr_006	erkak	A1	ibora	İyi geceler!		Xayrli tun!
+tr_007	erkak	A1	ibora	Teşekkür ederim.		Rahmat.
+tr_008	erkak	A1	ibora	Sağ ol!		Rahmat! (norasmiy)
+tr_009	erkak	A1	ibora	Rica ederim.		Arzimaydi.
+tr_010	erkak	A1	ibora	lütfen		iltimos
+tr_011	erkak	A1	ibora	Özür dilerim.		Kechirasiz. (uzr)
+tr_012	erkak	A1	ibora	Affedersiniz.		Kechirasiz. (eʼtibor tortish)
+tr_013	erkak	A1	ibora	evet		ha
+tr_014	erkak	A1	ibora	hayır		yoʻq
+tr_015	erkak	A1	ibora	tamam		xoʻp, boʻldi
+tr_016	erkak	A1	ibora	Nasılsınız?		Qalaysiz?
+tr_017	erkak	A1	ibora	Nasılsın?		Qalaysan?
+tr_018	erkak	A1	ibora	İyiyim.		Yaxshiman.
+tr_019	erkak	A1	ibora	Hoş geldiniz!		Xush kelibsiz!
+tr_020	erkak	A1	ibora	Hoş bulduk.		Xush koʻrdik. (javob)
+tr_021	erkak	A1	ibora	Hoşça kalın!		Xayr! (ketayotgan aytadi)
+tr_022	erkak	A1	ibora	Güle güle!		Yaxshi boring! (qolayotgan aytadi)
+tr_023	erkak	A1	ibora	Görüşürüz!		Koʻrishguncha!
+tr_024	erkak	A1	ibora	İyi günler, hoşça kalın!		Kuningiz yaxshi oʻtsin, xayr!
+tr_025	erkak	A1	ibora	ben		men
+tr_026	erkak	A1	ibora	sen		sen
+tr_027	erkak	A1	ibora	siz		siz
+tr_028	erkak	A1	ibora	o		u
+tr_029	erkak	A1	ibora	biz		biz
+tr_030	erkak	A1	ibora	onlar		ular
+tr_031	erkak	A1	ibora	ad		ism
+tr_032	erkak	A1	ibora	Adınız ne?		Ismingiz nima?
+tr_033	erkak	A1	ibora	Benim adım Ali.		Mening ismim Ali.
+tr_034	erkak	A1	ibora	Ben Ayşe.		Men Oyshaman.
+tr_035	erkak	A1	ibora	Memnun oldum.		Tanishganimdan xursandman.
+tr_036	erkak	A1	ibora	Ben de memnun oldum.		Men ham xursandman.
+tr_037	erkak	A1	ibora	Nerelisiniz?		Qayerliksiz?
+tr_038	erkak	A1	ibora	Özbekistanlıyım.		Oʻzbekistonlikman.
+tr_039	erkak	A1	ibora	Türk		turk
+tr_040	erkak	A1	ibora	Özbek		oʻzbek
+tr_041	erkak	A1	ibora	ülke		mamlakat
+tr_042	erkak	A1	ibora	şehir		shahar
+tr_043	erkak	A1	ibora	öğrenci		oʻquvchi, talaba
+tr_044	erkak	A1	ibora	öğretmen		oʻqituvchi
+tr_045	erkak	A1	ibora	doktor		shifokor
+tr_046	erkak	A1	ibora	esnaf		savdogar, doʻkondor
+tr_047	erkak	A1	ibora	Öğrenciyim.		Men talabaman.
+tr_048	erkak	A1	ibora	Doktor musunuz?		Shifokormisiz?
+tr_049	erkak	A1	ibora	Hayır, doktor değilim.		Yoʻq, shifokor emasman.
+tr_050	erkak	A1	ibora	aile		oila
+tr_051	erkak	A1	ibora	anne		ona
+tr_052	erkak	A1	ibora	baba		ota
+tr_053	erkak	A1	ibora	kardeş		uka, singil
+tr_054	erkak	A1	ibora	ağabey		aka
+tr_055	erkak	A1	ibora	abla		opa
+tr_056	erkak	A1	ibora	dede		bobo
+tr_057	erkak	A1	ibora	nine		buvi
+tr_058	erkak	A1	ibora	çocuk		bola
+tr_059	erkak	A1	ibora	oğul		oʻgʻil
+tr_060	erkak	A1	ibora	kız		qiz
+tr_061	erkak	A1	ibora	eş		turmush oʻrtogʻi
+tr_062	erkak	A1	ibora	var		bor
+tr_063	erkak	A1	ibora	yok		yoʻq (mavjud emas)
+tr_064	erkak	A1	ibora	Bir ağabeyim var.		Bitta akam bor.
+tr_065	erkak	A1	ibora	Kız kardeşim yok.		Singlim yoʻq.
+tr_066	erkak	A1	ibora	Çocuğunuz var mı?		Bolangiz bormi?
+tr_067	erkak	A1	ibora	Evet, iki çocuğum var.		Ha, ikkita bolam bor.
+tr_068	erkak	A1	ibora	benim		mening
+tr_069	erkak	A1	ibora	senin		sening
+tr_070	erkak	A1	ibora	Bu benim annem.		Bu mening onam.
+tr_071	erkak	A1	ibora	Bu kim?		Bu kim?
+tr_072	erkak	A1	ibora	evli		uylangan, turmushga chiqqan
+tr_073	erkak	A1	ibora	arkadaş		doʻst, oʻrtoq
+tr_074	erkak	A1	ibora	Ailem büyük.		Oilam katta.
+tr_075	erkak	A1	ibora	bir		bir
+tr_076	erkak	A1	ibora	iki		ikki
+tr_077	erkak	A1	ibora	üç		uch
+tr_078	erkak	A1	ibora	dört		toʻrt
+tr_079	erkak	A1	ibora	beş		besh
+tr_080	erkak	A1	ibora	altı		olti
+tr_081	erkak	A1	ibora	yedi		yetti
+tr_082	erkak	A1	ibora	sekiz		sakkiz
+tr_083	erkak	A1	ibora	dokuz		toʻqqiz
+tr_084	erkak	A1	ibora	on		oʻn
+tr_085	erkak	A1	ibora	sıfır		nol
+tr_086	erkak	A1	ibora	sayı		son
+tr_087	erkak	A1	ibora	yirmi		yigirma
+tr_088	erkak	A1	ibora	otuz		oʻttiz
+tr_089	erkak	A1	ibora	kırk		qirq
+tr_090	erkak	A1	ibora	elli		ellik
+tr_091	erkak	A1	ibora	altmış		oltmish
+tr_092	erkak	A1	ibora	yetmiş		yetmish
+tr_093	erkak	A1	ibora	seksen		sakson
+tr_094	erkak	A1	ibora	doksan		toʻqson
+tr_095	erkak	A1	ibora	yüz		yuz
+tr_096	erkak	A1	ibora	bin		ming
+tr_097	erkak	A1	ibora	on bir		oʻn bir
+tr_098	erkak	A1	ibora	yirmi beş		yigirma besh
+tr_099	erkak	A1	ibora	kaç		nechta, necha
+tr_100	erkak	A1	ibora	yaş		yosh
+tr_101	erkak	A1	ibora	Kaç yaşındasınız?		Necha yoshdasiz?
+tr_102	erkak	A1	ibora	Otuz yaşındayım.		Oʻttiz yoshdaman.
+tr_103	erkak	A1	ibora	telefon numarası		telefon raqami
+tr_104	erkak	A1	ibora	Telefon numaranız kaç?		Telefon raqamingiz necha?
+tr_105	erkak	A1	ibora	su		suv
+tr_106	erkak	A1	ibora	çay		choy
+tr_107	erkak	A1	ibora	kahve		qahva
+tr_108	erkak	A1	ibora	süt		sut
+tr_109	erkak	A1	ibora	ekmek		non
+tr_110	erkak	A1	ibora	et		goʻsht
+tr_111	erkak	A1	ibora	elma		olma
+tr_112	erkak	A1	ibora	yumurta		tuxum
+tr_113	erkak	A1	ibora	peynir		pishloq
+tr_114	erkak	A1	ibora	pilav		guruch taomi, palov
+tr_115	erkak	A1	ibora	çorba		shoʻrva
+tr_116	erkak	A1	ibora	tuz		tuz
+tr_117	erkak	A1	ibora	istiyorum		xohlayman
+tr_118	erkak	A1	ibora	Çay istiyorum.		Choy xohlayman.
+tr_119	erkak	A1	ibora	Bir su, lütfen.		Bitta suv, iltimos.
+tr_120	erkak	A1	ibora	Ne istiyorsunuz?		Nima xohlaysiz?
+tr_121	erkak	A1	ibora	Şekersiz olsun.		Shakarsiz boʻlsin.
+tr_122	erkak	A1	ibora	Buyurun.		Marhamat.
+tr_123	erkak	A1	ibora	seviyorum		yaxshi koʻraman
+tr_124	erkak	A1	ibora	Kahveyi seviyorum.		Qahvani yaxshi koʻraman.
+tr_125	erkak	A1	ibora	sevmiyorum		yaxshi koʻrmayman
+tr_126	erkak	A1	ibora	aç		och
+tr_127	erkak	A1	ibora	Açım.		Qornim och.
+tr_128	erkak	A1	ibora	Susadım.		Chanqadim.
+tr_129	erkak	A1	ibora	kahvaltı		nonushta
+tr_130	erkak	A1	ibora	öğle yemeği		tushlik
+tr_131	erkak	A1	ibora	akşam yemeği		kechki ovqat
+tr_132	erkak	A1	ibora	lezzetli		mazali
+tr_133	erkak	A1	ibora	Afiyet olsun!		Yoqimli ishtaha!
+tr_134	erkak	A1	ibora	Elinize sağlık!		Qoʻlingiz dard koʻrmasin!
+tr_135	erkak	A1	ibora	Hesap, lütfen.		Hisobni bering, iltimos.
+tr_136	erkak	A1	ibora	kırmızı		qizil
+tr_137	erkak	A1	ibora	mavi		koʻk
+tr_138	erkak	A1	ibora	yeşil		yashil
+tr_139	erkak	A1	ibora	sarı		sariq
+tr_140	erkak	A1	ibora	beyaz		oq
+tr_141	erkak	A1	ibora	siyah		qora
+tr_142	erkak	A1	ibora	kitap		kitob
+tr_143	erkak	A1	ibora	kalem		qalam, ruchka
+tr_144	erkak	A1	ibora	çanta		sumka
+tr_145	erkak	A1	ibora	telefon		telefon
+tr_146	erkak	A1	ibora	anahtar		kalit
+tr_147	erkak	A1	ibora	ayakkabı		poyabzal
+tr_148	erkak	A1	ibora	bu		bu
+tr_149	erkak	A1	ibora	şu		shu, anavi
+tr_150	erkak	A1	ibora	Bu ne?		Bu nima?
+tr_151	erkak	A1	ibora	Bu bir kitap.		Bu kitob.
+tr_152	erkak	A1	ibora	Bu kitap değil.		Bu kitob emas.
+tr_153	erkak	A1	ibora	Bu ne renk?		Bu qanaqa rangda?
+tr_154	erkak	A1	ibora	büyük		katta
+tr_155	erkak	A1	ibora	küçük		kichik
+tr_156	erkak	A1	ibora	yeni		yangi
+tr_157	erkak	A1	ibora	eski		eski
+tr_158	erkak	A1	ibora	güzel		chiroyli, yaxshi
+tr_159	erkak	A1	ibora	kötü		yomon
+tr_160	erkak	A1	ibora	Telefonum yeni.		Telefonim yangi.
+tr_161	erkak	A1	ibora	siyah bir araba		qora mashina
+tr_162	erkak	A1	ibora	araba		mashina
+tr_163	erkak	A1	ibora	masa		stol
+tr_164	erkak	A1	ibora	sandalye		stul
+tr_165	erkak	A1	ibora	çok güzel		juda chiroyli
+tr_166	erkak	A1	ibora	bugün		bugun
+tr_167	erkak	A1	ibora	yarın		ertaga
+tr_168	erkak	A1	ibora	dün		kecha
+tr_169	erkak	A1	ibora	şimdi		hozir
+tr_170	erkak	A1	ibora	gün		kun
+tr_171	erkak	A1	ibora	hafta		hafta
+tr_172	erkak	A1	ibora	pazartesi		dushanba
+tr_173	erkak	A1	ibora	salı		seshanba
+tr_174	erkak	A1	ibora	çarşamba		chorshanba
+tr_175	erkak	A1	ibora	perşembe		payshanba
+tr_176	erkak	A1	ibora	cuma		juma
+tr_177	erkak	A1	ibora	cumartesi		shanba
+tr_178	erkak	A1	ibora	pazar		yakshanba; bozor
+tr_179	erkak	A1	ibora	sabah		ertalab
+tr_180	erkak	A1	ibora	öğle		tush payti
+tr_181	erkak	A1	ibora	akşam		kechqurun
+tr_182	erkak	A1	ibora	gece		tun
+tr_183	erkak	A1	ibora	ay		oy
+tr_184	erkak	A1	ibora	yıl		yil
+tr_185	erkak	A1	ibora	Saat kaç?		Soat necha?
+tr_186	erkak	A1	ibora	Saat üç.		Soat uch.
+tr_187	erkak	A1	ibora	Saat yedi buçuk.		Soat yetti yarim.
+tr_188	erkak	A1	ibora	Saat kaçta?		Soat nechada?
+tr_189	erkak	A1	ibora	Saat sekizde.		Soat sakkizda.
+tr_190	erkak	A1	ibora	dakika		daqiqa
+tr_191	erkak	A1	ibora	Bugün günlerden ne?		Bugun haftaning qaysi kuni?
+tr_192	erkak	A1	ibora	Bugün pazartesi.		Bugun dushanba.
+tr_193	erkak	A1	ibora	erken		erta
+tr_194	erkak	A1	ibora	geç		kech
+tr_195	erkak	A1	ibora	her gün		har kuni
+tr_196	erkak	A1	ibora	Yarın görüşürüz.		Ertaga koʻrishamiz.
+tr_197	erkak	A1	ibora	ev		uy
+tr_198	erkak	A1	ibora	oda		xona
+tr_199	erkak	A1	ibora	mutfak		oshxona
+tr_200	erkak	A1	ibora	banyo		hammom, vannaxona
+tr_201	erkak	A1	ibora	kapı		eshik
+tr_202	erkak	A1	ibora	pencere		deraza
+tr_203	erkak	A1	ibora	yatak		karavot, oʻrin
+tr_204	erkak	A1	ibora	dolap		shkaf
+tr_205	erkak	A1	ibora	buzdolabı		muzlatkich
+tr_206	erkak	A1	ibora	halı		gilam
+tr_207	erkak	A1	ibora	lamba		chiroq
+tr_208	erkak	A1	ibora	bahçe		hovli, bogʻ
+tr_209	erkak	A1	ibora	nerede		qayerda
+tr_210	erkak	A1	ibora	burada		bu yerda
+tr_211	erkak	A1	ibora	orada		u yerda
+tr_212	erkak	A1	ibora	Mutfak nerede?		Oshxona qayerda?
+tr_213	erkak	A1	ibora	Kitap masada.		Kitob stolda.
+tr_214	erkak	A1	ibora	Evde kim var?		Uyda kim bor?
+tr_215	erkak	A1	ibora	üstünde		ustida
+tr_216	erkak	A1	ibora	altında		ostida
+tr_217	erkak	A1	ibora	yanında		yonida
+tr_218	erkak	A1	ibora	içinde		ichida
+tr_219	erkak	A1	ibora	Çanta masanın altında.		Sumka stolning ostida.
+tr_220	erkak	A1	ibora	Anahtar çantanın içinde.		Kalit sumkaning ichida.
+tr_221	erkak	A1	ibora	oturuyorum		yashayman; oʻtiribman
+tr_222	erkak	A1	ibora	Nerede oturuyorsunuz?		Qayerda yashaysiz?
+tr_223	erkak	A1	ibora	Taşkent'te oturuyorum.		Toshkentda yashayman.
+tr_224	erkak	A1	ibora	kat		qavat
+tr_225	erkak	A1	ibora	Evim üçüncü katta.		Uyim uchinchi qavatda.
+tr_226	erkak	A1	ibora	Buyurun, içeri girin.		Marhamat, ichkariga kiring.
+tr_227	erkak	A1	ibora	dükkân		doʻkon
+tr_228	erkak	A1	ibora	çarşı		bozor, rasta
+tr_229	erkak	A1	ibora	para		pul
+tr_230	erkak	A1	ibora	fiyat		narx
+tr_231	erkak	A1	ibora	ucuz		arzon
+tr_232	erkak	A1	ibora	pahalı		qimmat
+tr_233	erkak	A1	ibora	Bu ne kadar?		Bu necha pul?
+tr_234	erkak	A1	ibora	Kaç lira?		Necha lira?
+tr_235	erkak	A1	ibora	Yüz lira.		Yuz lira.
+tr_236	erkak	A1	ibora	Çok pahalı.		Juda qimmat.
+tr_237	erkak	A1	ibora	İndirim var mı?		Chegirma bormi?
+tr_238	erkak	A1	ibora	Biraz daha ucuz olur mu?		Biroz arzonroq boʻladimi?
+tr_239	erkak	A1	ibora	gömlek		koʻylak (erkaklar)
+tr_240	erkak	A1	ibora	elbise		koʻylak (ayollar)
+tr_241	erkak	A1	ibora	pantolon		shim
+tr_242	erkak	A1	ibora	ceket		kurtka, pidjak
+tr_243	erkak	A1	ibora	beden		oʻlcham (kiyim)
+tr_244	erkak	A1	ibora	numara		raqam; oyoq oʻlchami
+tr_245	erkak	A1	ibora	Yardımcı olabilir miyim?		Yordam bera olamanmi?
+tr_246	erkak	A1	ibora	Sadece bakıyorum.		Shunchaki qarayapman.
+tr_247	erkak	A1	ibora	Deneyebilir miyim?		Kiyib koʻrsam boʻladimi?
+tr_248	erkak	A1	ibora	Bunu alıyorum.		Buni olaman.
+tr_249	erkak	A1	ibora	Başka rengi var mı?		Boshqa rangi bormi?
+tr_250	erkak	A1	ibora	Kırk iki numara var mı?		Qirq ikkinchi oʻlcham bormi?
+tr_251	erkak	A1	ibora	nakit		naqd pul
+tr_252	erkak	A1	ibora	kart		karta
+tr_253	erkak	A1	ibora	Nakit mi, kart mı?		Naqdmi yoki karta?
+tr_254	erkak	A1	ibora	fiş		chek
+tr_255	erkak	A1	ibora	açık		ochiq
+tr_256	erkak	A1	ibora	kapalı		yopiq
+tr_257	erkak	A1	ibora	Kolay gelsin!		Hormang!
+tr_258	erkak	A1	ibora	sokak		koʻcha
+tr_259	erkak	A1	ibora	okul		maktab
+tr_260	erkak	A1	ibora	hastane		kasalxona
+tr_261	erkak	A1	ibora	eczane		dorixona
+tr_262	erkak	A1	ibora	otel		mehmonxona
+tr_263	erkak	A1	ibora	cami		masjid
+tr_264	erkak	A1	ibora	otobüs		avtobus
+tr_265	erkak	A1	ibora	taksi		taksi
+tr_266	erkak	A1	ibora	tren		poyezd
+tr_267	erkak	A1	ibora	uçak		samolyot
+tr_268	erkak	A1	ibora	durak		bekat
+tr_269	erkak	A1	ibora	havaalanı		aeroport
+tr_270	erkak	A1	ibora	sağ		oʻng
+tr_271	erkak	A1	ibora	sol		chap
+tr_272	erkak	A1	ibora	düz		toʻgʻri
+tr_273	erkak	A1	ibora	yakın		yaqin
+tr_274	erkak	A1	ibora	uzak		uzoq
+tr_275	erkak	A1	ibora	köşe		burchak, muyulish
+tr_276	erkak	A1	ibora	Affedersiniz, otel nerede?		Kechirasiz, mehmonxona qayerda?
+tr_277	erkak	A1	ibora	Düz gidin.		Toʻgʻriga yuring.
+tr_278	erkak	A1	ibora	Sağa dönün.		Oʻngga buriling.
+tr_279	erkak	A1	ibora	Sola dönün.		Chapga buriling.
+tr_280	erkak	A1	ibora	Uzak mı?		Uzoqmi?
+tr_281	erkak	A1	ibora	Hayır, çok yakın.		Yoʻq, juda yaqin.
+tr_282	erkak	A1	ibora	gidiyorum		ketyapman, boryapman
+tr_283	erkak	A1	ibora	Okula gidiyorum.		Maktabga ketyapman.
+tr_284	erkak	A1	ibora	Nereye gidiyorsunuz?		Qayerga ketyapsiz?
+tr_285	erkak	A1	ibora	Havaalanına, lütfen.		Aeroportga, iltimos.
+tr_286	erkak	A1	ibora	bilet		chipta
+tr_287	erkak	A1	ibora	İki bilet, lütfen.		Ikkita chipta, iltimos.
+tr_288	erkak	A1	ibora	Kayboldum.		Adashib qoldim.
+tr_u1_1	erkak	A1	suhbat	Merhaba! Ben Aziz. Adınız ne?		Salom! Men Azizman. Ismingiz nima?
+tr_u1_2	ayol	A1	suhbat	Benim adım Madina. Memnun oldum.		Mening ismim Madina. Xursandman.
+tr_u1_3	erkak	A1	suhbat	Ben de. Nerelisiniz?		Men ham. Qayerliksiz?
+tr_u1_4	ayol	A1	suhbat	Ben Özbekistanlıyım. Ya siz?		Men Oʻzbekistondanman. Siz-chi?
+tr_u1_5	erkak	A1	suhbat	Ben de. Öğrenci misiniz?		Men ham. Talabamisiz?
+tr_u1_6	ayol	A1	suhbat	Hayır, ben öğretmenim.		Yoʻq, men oʻqituvchiman.
+tr_u1_7	erkak	A1	suhbat	Çok güzel! Görüşürüz.		Juda yaxshi! Koʻrishguncha.
+tr_u1_8	ayol	A1	suhbat	Hoşça kalın, Aziz!		Xayr, Aziz!
+tr_u2_1	erkak	A1	suhbat	Bu kim, Zarina?		Bu kim, Zarina?
+tr_u2_2	ayol	A1	suhbat	Bu benim ağabeyim. Adı Jasur.		Bu mening akam. Uning ismi Jasur.
+tr_u2_3	erkak	A1	suhbat	Peki bu kadın?		Bu ayol-chi?
+tr_u2_4	ayol	A1	suhbat	Bu benim annem.		Bu mening onam.
+tr_u2_5	erkak	A1	suhbat	Aileniz büyükmüş!		Oilangiz katta ekan!
+tr_u2_6	ayol	A1	suhbat	Evet, altı kişiyiz. Sizin ablanız var mı?		Ha, biz olti kishimiz. Sizning opangiz bormi?
+tr_u2_7	erkak	A1	suhbat	Hayır ama bir erkek kardeşim var.		Yoʻq, lekin bitta ukam bor.
+tr_u2_8	ayol	A1	suhbat	Kaç yaşında?		U necha yoshda?
+tr_u2_9	erkak	A1	suhbat	On iki yaşında.		Oʻn ikki yoshda.
+tr_u3_1	ayol	A1	suhbat	Hoş geldiniz! Ne alırsınız?		Xush kelibsiz! Nima olasiz?
+tr_u3_2	erkak	A1	suhbat	Bir kahve, lütfen.		Bitta qahva, iltimos.
+tr_u3_3	ayol	A1	suhbat	Sütlü mü?		Sutlimi?
+tr_u3_4	erkak	A1	suhbat	Hayır, sütsüz. Şeker var mı?		Yoʻq, sutsiz. Qand bormi?
+tr_u3_5	ayol	A1	suhbat	Var. Başka bir şey ister misiniz?		Bor. Yana biror narsa xohlaysizmi?
+tr_u3_6	erkak	A1	suhbat	Bir de pasta verin. Hepsi ne kadar?		Bitta tort ham bering. Hammasi qancha?
+tr_u3_7	ayol	A1	suhbat	Beş dolar.		Besh dollar.
+tr_u3_8	erkak	A1	suhbat	Buyurun. Teşekkürler!		Marhamat. Rahmat!
+tr_u4_1	ayol	A1	suhbat	Affedersiniz, saat kaç?		Kechirasiz, soat necha boʻldi?
+tr_u4_3	ayol	A1	suhbat	Teşekkürler. Ders saat kaçta başlıyor?		Rahmat. Dars soat nechada boshlanadi?
+tr_u4_4	erkak	A1	suhbat	Saat dörtte.		Soat toʻrtda.
+tr_u4_5	ayol	A1	suhbat	Bugün günlerden ne?		Bugun qaysi kun?
+tr_u4_6	erkak	A1	suhbat	Bugün çarşamba.		Bugun chorshanba.
+tr_u4_7	ayol	A1	suhbat	Demek yarın ders yok!		Demak, ertaga dars yoʻq!
+tr_u4_8	erkak	A1	suhbat	Evet, yarın dinleniyoruz.		Ha, ertaga dam olamiz.
+tr_u5_1	ayol	A1	suhbat	Yardımcı olabilir miyim?		Yordam beraymi?
+tr_u5_2	erkak	A1	suhbat	Evet, beyaz bir gömlek arıyorum.		Ha, oq koʻylak qidiryapman.
+tr_u5_3	ayol	A1	suhbat	Kaç beden?		Qaysi oʻlcham?
+tr_u5_4	erkak	A1	suhbat	Büyük beden. Deneyebilir miyim?		Katta. Kiyib koʻrsam boʻladimi?
+tr_u5_5	ayol	A1	suhbat	Tabii. Kabin sağ tarafta.		Albatta. Kabina oʻng tomonda.
+tr_u5_6	erkak	A1	suhbat	Tam oldu. Fiyatı ne kadar?		Yaxshi keldi. Narxi qancha?
+tr_u5_7	ayol	A1	suhbat	Yirmi dolar.		Yigirma dollar.
+tr_u5_8	erkak	A1	suhbat	Tamam, alıyorum.		Yaxshi, olaman.
+tr_u6_1	ayol	A1	suhbat	Affedersiniz, metro nerede?		Kechirasiz, metro qayerda?
+tr_u6_2	erkak	A1	suhbat	Düz gidin, sonra sola dönün.		Toʻgʻriga yuring, keyin chapga buriling.
+tr_u6_3	ayol	A1	suhbat	Uzak mı?		Uzoqmi?
+tr_u6_4	erkak	A1	suhbat	Hayır, yürüyerek beş dakika.		Yoʻq, piyoda besh daqiqa.
+tr_u6_5	ayol	A1	suhbat	Yakınlarda eczane de var mı?		Yaqin orada dorixona ham bormi?
+tr_u6_6	erkak	A1	suhbat	Evet, bankanın yanında.		Ha, bankning yonida.
+tr_u6_7	ayol	A1	suhbat	Çok teşekkür ederim!		Katta rahmat!
+tr_u7_1	erkak	A1	suhbat	Zarina, saat kaçta kalkıyorsun?		Zarina, soat nechada turasiz?
+tr_u7_2	ayol	A1	suhbat	Saat altıda kalkıyorum. Ya sen?		Soat oltida turaman. Siz-chi?
+tr_u7_3	erkak	A1	suhbat	Ben sekizde. Sabah ne yapıyorsun?		Men sakkizda. Ertalab nima qilasiz?
+tr_u7_4	ayol	A1	suhbat	Koşuyorum, sonra kahvaltı yapıyorum.		Yuguraman, keyin nonushta qilaman.
+tr_u7_5	erkak	A1	suhbat	Her gün koşuyor musun?		Har kuni yugurasizmi?
+tr_u7_6	ayol	A1	suhbat	Hayır, haftada üç kere.		Yoʻq, haftada uch marta.
+tr_u7_7	erkak	A1	suhbat	Peki akşam?		Kechqurun-chi?
+tr_u7_8	ayol	A1	suhbat	Kitap okuyorum ve erken yatıyorum.		Kitob oʻqiyman va erta uxlayman.
+tr_u8_1	erkak	A1	suhbat	Alo, Madina orada mı?		Allo, Madina bormi?
+tr_u8_2	ayol	A1	suhbat	Hayır, şu an evde değil. Kimsiniz?		Yoʻq, u hozir uyda emas. Kim bu?
+tr_u8_3	erkak	A1	suhbat	Ben Sardor, iş arkadaşıyım.		Men Sardorman, uning hamkasbiman.
+tr_u8_4	ayol	A1	suhbat	Saat beşte gelecek.		U soat beshda keladi.
+tr_u8_5	erkak	A1	suhbat	Tamam, sonra ararım.		Yaxshi, keyinroq qoʻngʻiroq qilaman.
+tr_u8_6	ayol	A1	suhbat	Bir mesajınız var mı?		Biror gap aytib qoʻyaymi?
+tr_u8_7	erkak	A1	suhbat	Evet, yarın toplantı yok, deyin.		Ha, ertaga yigʻilish yoʻq, deb ayting.
+tr_u8_8	ayol	A1	suhbat	Peki, söylerim. Hoşça kalın!		Yaxshi, aytaman. Xayr!
+tr_u1_m1	erkak	A1	matn	Benim adım Madina.		Mening ismim Madina.
+tr_u1_m2	erkak	A1	matn	Yirmi beş yaşındayım.		Men yigirma besh yoshdaman.
+tr_u1_m3	erkak	A1	matn	Andican'da yaşıyorum.		Men Andijonda yashayman.
+tr_u1_m4	erkak	A1	matn	Okulda çalışıyorum.		Men maktabda ishlayman.
+tr_u1_m5	erkak	A1	matn	İşimi seviyorum.		Ishimni yaxshi koʻraman.
+tr_u2_m1	erkak	A1	matn	Bizim ailemiz büyük.		Bizning oilamiz katta.
+tr_u2_m2	erkak	A1	matn	Babam doktor, annem ev hanımı.		Otam shifokor, onam uy bekasi.
+tr_u2_m3	erkak	A1	matn	İki ağabeyim ve bir kız kardeşim var.		Mening ikkita akam va bitta singlim bor.
+tr_u2_m4	erkak	A1	matn	Akşam hep birlikte çay içeriz.		Kechqurun hammamiz birga choy ichamiz.
+tr_u3_m1	erkak	A1	matn	Burası küçük bir kafe.		Bu kichkina qahvaxona.
+tr_u3_m2	erkak	A1	matn	Kahve lezzetli ve ucuz.		Qahva mazali va arzon.
+tr_u3_m3	erkak	A1	matn	Her gün buraya gelirim.		Men har kuni bu yerga kelaman.
+tr_u3_m4	erkak	A1	matn	Kitap okurum ve çay içerim.		Kitob oʻqiyman va choy ichaman.
+tr_u4_m1	erkak	A1	matn	Pazartesi ve cuma günleri dil dersi var.		Dushanba va juma kunlari til darsi bor.
+tr_u4_m2	erkak	A1	matn	Ders saat dörtte başlıyor.		Dars soat toʻrtda boshlanadi.
+tr_u4_m3	erkak	A1	matn	Cumartesi günü arkadaşlarımla buluşuyorum.		Shanba kuni doʻstlarim bilan uchrashaman.
+tr_u4_m4	erkak	A1	matn	Pazar günü evde dinleniyorum.		Yakshanba kuni uyda dam olaman.
+tr_u5_m1	erkak	A1	matn	Bu mağazada çok giysi var.		Bu doʻkonda koʻp kiyim bor.
+tr_u5_m2	erkak	A1	matn	Gömlekler güzel ama biraz pahalı.		Koʻylaklar chiroyli, lekin biroz qimmat.
+tr_u5_m3	erkak	A1	matn	Bugün indirim var.		Bugun chegirma bor.
+tr_u5_m4	erkak	A1	matn	İki gömlek ve bir çift ayakkabı aldım.		Men ikkita koʻylak va bitta poyabzal oldim.
+tr_u6_m1	erkak	A1	matn	Evim şehir merkezinde.		Mening uyim shahar markazida.
+tr_u6_m2	erkak	A1	matn	Evin yanında büyük bir park var.		Uyning yonida katta bogʻ bor.
+tr_u6_m3	erkak	A1	matn	Parkın karşısında banka ve eczane var.		Bogʻning qarshisida bank va dorixona bor.
+tr_u6_m4	erkak	A1	matn	Metro istasyonu çok yakın.		Metro bekati juda yaqin.
+tr_u7_m1	erkak	A1	matn	Her gün saat yedide kalkarım.		Men har kuni soat yettida turaman.
+tr_u7_m2	erkak	A1	matn	Kahvaltı yapıp işe giderim.		Nonushta qilaman va ishga boraman.
+tr_u7_m3	erkak	A1	matn	Saat altıda eve dönerim.		Soat oltida uyga qaytaman.
+tr_u7_m4	erkak	A1	matn	Akşam ailemle yemek yerim.		Kechqurun oilam bilan ovqatlanaman.
+tr_u8_m1	erkak	A1	matn	Merhaba Madina!		Madina, salom!
+tr_u8_m2	erkak	A1	matn	Seni iş arkadaşın aradı.		Sizga hamkasbingiz qoʻngʻiroq qildi.
+tr_u8_m3	erkak	A1	matn	Yarın toplantı yok.		Ertaga yigʻilish yoʻq.
+tr_u8_m4	erkak	A1	matn	Sonra tekrar arayacak.		U keyinroq yana qoʻngʻiroq qiladi.
+tr_289	erkak	A2	ibora	uyanmak		uygʻonmoq
+tr_290	erkak	A2	ibora	kalkmak		turmoq
+tr_291	erkak	A2	ibora	giyinmek		kiyinmoq
+tr_292	erkak	A2	ibora	yıkanmak		yuvinmoq
+tr_293	erkak	A2	ibora	çalışmak		ishlamoq
+tr_294	erkak	A2	ibora	uyumak		uxlamoq
+tr_295	erkak	A2	ibora	Sabah yedide kalkarım.		Ertalab yettida turaman.
+tr_296	erkak	A2	ibora	Kahvaltı yaparım.		Nonushta qilaman.
+tr_297	erkak	A2	ibora	İşe otobüsle giderim.		Ishga avtobusda boraman.
+tr_298	erkak	A2	ibora	Akşam eve dönerim.		Kechqurun uyga qaytaman.
+tr_299	erkak	A2	ibora	Geç yatarım.		Kech yotaman.
+tr_300	erkak	A2	ibora	Sabahları çay içerim.		Ertalablari choy ichaman.
+tr_301	erkak	A2	ibora	her zaman		har doim
+tr_302	erkak	A2	ibora	genellikle		odatda
+tr_303	erkak	A2	ibora	bazen		baʼzan
+tr_304	erkak	A2	ibora	sık sık		tez-tez
+tr_305	erkak	A2	ibora	hiç		hech, umuman
+tr_306	erkak	A2	ibora	nadiren		kamdan-kam
+tr_307	erkak	A2	ibora	Kahve içmem.		Qahva ichmayman.
+tr_308	erkak	A2	ibora	Hiç geç kalmam.		Hech qachon kechikmayman.
+tr_309	erkak	A2	ibora	Spor yapar mısın?		Sport bilan shugʻullanasanmi?
+tr_310	erkak	A2	ibora	Boş zamanında ne yaparsın?		Boʻsh vaqtingda nima qilasan?
+tr_311	erkak	A2	ibora	Kitap okurum.		Kitob oʻqiyman.
+tr_312	erkak	A2	ibora	Müzik dinlerim.		Musiqa tinglayman.
+tr_313	erkak	A2	ibora	Ne yapıyorsun?		Nima qilyapsan?
+tr_314	erkak	A2	ibora	Çalışıyorum.		Ishlayapman.
+tr_315	erkak	A2	ibora	Yemek yiyorum.		Ovqat yeyapman.
+tr_316	erkak	A2	ibora	Televizyon izliyorum.		Televizor koʻryapman.
+tr_317	erkak	A2	ibora	Çocuklar uyuyor.		Bolalar uxlayapti.
+tr_318	erkak	A2	ibora	Seni bekliyoruz.		Seni kutyapmiz.
+tr_319	erkak	A2	ibora	aramak		qidirmoq; qoʻngʻiroq qilmoq
+tr_320	erkak	A2	ibora	konuşmak		gaplashmoq, gapirmoq
+tr_321	erkak	A2	ibora	beklemek		kutmoq
+tr_322	erkak	A2	ibora	Alo, kimsiniz?		Alo, kimsiz?
+tr_323	erkak	A2	ibora	Ali Bey orada mı?		Ali aka oʻsha yerdami?
+tr_324	erkak	A2	ibora	Sonra ararım.		Keyinroq qoʻngʻiroq qilaman.
+tr_325	erkak	A2	ibora	Yanlış numara.		Raqam notoʻgʻri.
+tr_326	erkak	A2	ibora	Hat meşgul.		Liniya band.
+tr_327	erkak	A2	ibora	Bir dakika, lütfen.		Bir daqiqa, iltimos.
+tr_328	erkak	A2	ibora	Şarjım bitiyor.		Quvvatim tugayapti.
+tr_329	erkak	A2	ibora	Mesaj atarım.		Xabar yozaman.
+tr_330	erkak	A2	ibora	Sesin gelmiyor.		Ovozing eshitilmayapti.
+tr_331	erkak	A2	ibora	Anahtarımı arıyorum.		Kalitimni qidiryapman.
+tr_332	erkak	A2	ibora	Türkçe öğreniyorum.		Turk tilini oʻrganyapman.
+tr_333	erkak	A2	ibora	Şu an meşgulüm.		Hozir bandman.
+tr_334	erkak	A2	ibora	Nereye gidiyorsun?		Qayerga ketyapsan?
+tr_335	erkak	A2	ibora	Yağmur yağıyor.		Yomgʻir yogʻyapti.
+tr_336	erkak	A2	ibora	Seni anlamıyorum.		Seni tushunmayapman.
+tr_337	erkak	A2	ibora	geldim		keldim
+tr_338	erkak	A2	ibora	gittim		bordim, ketdim
+tr_339	erkak	A2	ibora	gördüm		koʻrdim
+tr_340	erkak	A2	ibora	aldım		oldim
+tr_341	erkak	A2	ibora	yaptım		qildim
+tr_342	erkak	A2	ibora	söyledim		aytdim
+tr_343	erkak	A2	ibora	Dün ne yaptın?		Kecha nima qilding?
+tr_344	erkak	A2	ibora	Evde kaldım.		Uyda qoldim.
+tr_345	erkak	A2	ibora	Film izledim.		Kino koʻrdim.
+tr_346	erkak	A2	ibora	Arkadaşımla buluştum.		Doʻstim bilan uchrashdim.
+tr_347	erkak	A2	ibora	Çok yoruldum.		Juda charchadim.
+tr_348	erkak	A2	ibora	Erken yattım.		Erta yotdim.
+tr_349	erkak	A2	ibora	geçen hafta		oʻtgan hafta
+tr_350	erkak	A2	ibora	geçen yıl		oʻtgan yil
+tr_351	erkak	A2	ibora	iki gün önce		ikki kun oldin
+tr_352	erkak	A2	ibora	Geçen hafta İstanbul'a gittik.		Oʻtgan hafta Istanbulga bordik.
+tr_353	erkak	A2	ibora	Beğendin mi?		Yoqdimi?
+tr_354	erkak	A2	ibora	Çok beğendim.		Juda yoqdi.
+tr_355	erkak	A2	ibora	Gelmedi.		Kelmadi.
+tr_356	erkak	A2	ibora	Anlamadım.		Tushunmadim.
+tr_357	erkak	A2	ibora	Unuttum.		Unutdim.
+tr_358	erkak	A2	ibora	Neden gelmedin?		Nega kelmading?
+tr_359	erkak	A2	ibora	Hastaydım.		Kasal edim.
+tr_360	erkak	A2	ibora	Hava güzeldi.		Havo yaxshi edi.
+tr_361	erkak	A2	ibora	gideceğim		boraman (kelasida)
+tr_362	erkak	A2	ibora	geleceğim		kelaman (kelasida)
+tr_363	erkak	A2	ibora	Yarın ne yapacaksın?		Ertaga nima qilasan?
+tr_364	erkak	A2	ibora	Yarın çalışacağım.		Ertaga ishlayman.
+tr_365	erkak	A2	ibora	Tatilde denize gideceğiz.		Taʼtilda dengizga boramiz.
+tr_366	erkak	A2	ibora	Gelmeyecek.		Kelmaydi. (kelasida)
+tr_367	erkak	A2	ibora	gelecek hafta		kelasi hafta
+tr_368	erkak	A2	ibora	yakında		tez orada
+tr_369	erkak	A2	ibora	belki		balki, ehtimol
+tr_370	erkak	A2	ibora	kesinlikle		albatta, aniq
+tr_371	erkak	A2	ibora	hazırlamak		tayyorlamoq
+tr_372	erkak	A2	ibora	karar vermek		qaror qilmoq
+tr_373	erkak	A2	ibora	Benimle gelir misin?		Men bilan borasanmi?
+tr_374	erkak	A2	ibora	Hadi gidelim!		Qani, ketdik!
+tr_375	erkak	A2	ibora	Saat altıda buluşalım.		Soat oltida uchrashaylik.
+tr_376	erkak	A2	ibora	Çok isterim.		Juda xohlayman.
+tr_377	erkak	A2	ibora	Maalesef gelemem.		Afsuski, bora olmayman.
+tr_378	erkak	A2	ibora	Başka zaman.		Boshqa payt.
+tr_379	erkak	A2	ibora	doğum günü		tugʻilgan kun
+tr_380	erkak	A2	ibora	düğün		toʻy
+tr_381	erkak	A2	ibora	misafir		mehmon
+tr_382	erkak	A2	ibora	hediye		sovgʻa
+tr_383	erkak	A2	ibora	Doğum günün kutlu olsun!		Tugʻilgan kuning muborak!
+tr_384	erkak	A2	ibora	Tebrik ederim!		Tabriklayman!
+tr_385	erkak	A2	ibora	hava		havo, ob-havo
+tr_386	erkak	A2	ibora	sıcak		issiq
+tr_387	erkak	A2	ibora	soğuk		sovuq
+tr_388	erkak	A2	ibora	güneş		quyosh
+tr_389	erkak	A2	ibora	yağmur		yomgʻir
+tr_390	erkak	A2	ibora	kar		qor
+tr_391	erkak	A2	ibora	ilkbahar		bahor
+tr_392	erkak	A2	ibora	yaz		yoz
+tr_393	erkak	A2	ibora	sonbahar		kuz
+tr_394	erkak	A2	ibora	kış		qish
+tr_395	erkak	A2	ibora	Hava nasıl?		Havo qanday?
+tr_396	erkak	A2	ibora	Bugün hava çok soğuk.		Bugun havo juda sovuq.
+tr_397	erkak	A2	ibora	daha		yana, koʻproq (qiyoslashda)
+tr_398	erkak	A2	ibora	en		eng
+tr_399	erkak	A2	ibora	daha büyük		kattaroq
+tr_400	erkak	A2	ibora	en güzel		eng chiroyli
+tr_401	erkak	A2	ibora	Tren otobüsten daha hızlı.		Poyezd avtobusdan tezroq.
+tr_402	erkak	A2	ibora	Bu daha ucuz.		Bu arzonroq.
+tr_403	erkak	A2	ibora	dağ		togʻ
+tr_404	erkak	A2	ibora	deniz		dengiz
+tr_405	erkak	A2	ibora	nehir		daryo
+tr_406	erkak	A2	ibora	göl		koʻl
+tr_407	erkak	A2	ibora	Türkiye'nin en büyük şehri İstanbul.		Turkiyaning eng katta shahri Istanbul.
+tr_408	erkak	A2	ibora	Hangisi daha iyi?		Qaysi biri yaxshiroq?
+tr_409	erkak	A2	ibora	baş		bosh
+tr_410	erkak	A2	ibora	göz		koʻz
+tr_411	erkak	A2	ibora	diş		tish
+tr_412	erkak	A2	ibora	karın		qorin
+tr_413	erkak	A2	ibora	el		qoʻl
+tr_414	erkak	A2	ibora	ayak		oyoq
+tr_415	erkak	A2	ibora	hasta		kasal, bemor
+tr_416	erkak	A2	ibora	ağrı		ogʻriq
+tr_417	erkak	A2	ibora	ateş		isitma; olov
+tr_418	erkak	A2	ibora	ilaç		dori
+tr_419	erkak	A2	ibora	grip		gripp
+tr_420	erkak	A2	ibora	öksürük		yoʻtal
+tr_421	erkak	A2	ibora	Neyiniz var?		Nimangiz ogʻriyapti?
+tr_422	erkak	A2	ibora	Başım ağrıyor.		Boshim ogʻriyapti.
+tr_423	erkak	A2	ibora	Ateşim var.		Isitmam bor.
+tr_424	erkak	A2	ibora	Kendimi iyi hissetmiyorum.		Oʻzimni yaxshi his qilmayapman.
+tr_425	erkak	A2	ibora	Doktora gitmelisin.		Shifokorga borishing kerak.
+tr_426	erkak	A2	ibora	Geçmiş olsun!		Tuzalib keting!
+tr_427	erkak	A2	ibora	Bu ilacı günde iki kez alın.		Bu dorini kuniga ikki marta iching.
+tr_428	erkak	A2	ibora	Yemekten sonra.		Ovqatdan keyin.
+tr_429	erkak	A2	ibora	Çok su için.		Koʻp suv iching.
+tr_430	erkak	A2	ibora	Dinlenmeniz lazım.		Dam olishingiz kerak.
+tr_431	erkak	A2	ibora	sağlıklı		sogʻlom
+tr_432	erkak	A2	ibora	Ambulans çağırın!		Tez yordam chaqiring!
+tr_433	erkak	A2	ibora	lokanta		oshxona (ovqatlanish joyi)
+tr_434	erkak	A2	ibora	garson		ofitsiant
+tr_435	erkak	A2	ibora	sipariş		buyurtma
+tr_436	erkak	A2	ibora	bardak		stakan
+tr_437	erkak	A2	ibora	tabak		likop
+tr_438	erkak	A2	ibora	kaşık		qoshiq
+tr_439	erkak	A2	ibora	Boş masa var mı?		Boʻsh stol bormi?
+tr_440	erkak	A2	ibora	Menüyü alabilir miyim?		Menyuni olsam boʻladimi?
+tr_441	erkak	A2	ibora	Ne tavsiye edersiniz?		Nimani tavsiya qilasiz?
+tr_442	erkak	A2	ibora	Ben mercimek çorbası alayım.		Men yasmiq shoʻrvasi olay.
+tr_443	erkak	A2	ibora	Bana da aynısından.		Menga ham xuddi shundan.
+tr_444	erkak	A2	ibora	İçecek ne alırsınız?		Ichimlikka nima olasiz?
+tr_445	erkak	A2	ibora	tatlı		shirin; shirinlik
+tr_446	erkak	A2	ibora	acı		achchiq
+tr_447	erkak	A2	ibora	tuzlu		shoʻr
+tr_448	erkak	A2	ibora	taze		yangi, barra
+tr_449	erkak	A2	ibora	Etsiz bir şey var mı?		Goʻshtsiz biror narsa bormi?
+tr_450	erkak	A2	ibora	Acısız olsun, lütfen.		Achchiqsiz boʻlsin, iltimos.
+tr_451	erkak	A2	ibora	Çorba soğumuş.		Shoʻrva sovib qolibdi.
+tr_452	erkak	A2	ibora	Bunu ben istemedim.		Men buni soʻramagan edim.
+tr_453	erkak	A2	ibora	Hesabı alabilir miyiz?		Hisobni olsak boʻladimi?
+tr_454	erkak	A2	ibora	Hesapta bir yanlışlık var.		Hisobda xato bor.
+tr_455	erkak	A2	ibora	Üstü kalsın.		Qaytimi kerak emas.
+tr_456	erkak	A2	ibora	Her şey çok güzeldi.		Hammasi juda yaxshi edi.
+tr_457	erkak	A2	ibora	iş		ish
+tr_458	erkak	A2	ibora	iş yeri		ish joyi
+tr_459	erkak	A2	ibora	patron		xoʻjayin, boshliq
+tr_460	erkak	A2	ibora	müşteri		mijoz
+tr_461	erkak	A2	ibora	toplantı		yigʻilish
+tr_462	erkak	A2	ibora	maaş		maosh
+tr_463	erkak	A2	ibora	Ne iş yapıyorsunuz?		Nima ish qilasiz?
+tr_464	erkak	A2	ibora	Kendi dükkânım var.		Oʻz doʻkonim bor.
+tr_465	erkak	A2	ibora	Bir fabrikada çalışıyorum.		Zavodda ishlayman.
+tr_466	erkak	A2	ibora	Telefon tamir ediyorum.		Telefon tuzataman.
+tr_467	erkak	A2	ibora	İş arıyorum.		Ish qidiryapman.
+tr_468	erkak	A2	ibora	Bugün izinliyim.		Bugun dam olish kunim.
+tr_469	erkak	A2	ibora	yapabilirim		qila olaman
+tr_470	erkak	A2	ibora	yapamam		qila olmayman
+tr_471	erkak	A2	ibora	Türkçe konuşabiliyorum.		Turkcha gapira olaman.
+tr_472	erkak	A2	ibora	Araba kullanabilir misin?		Mashina hayday olasanmi?
+tr_473	erkak	A2	ibora	Gitmem lazım.		Ketishim kerak.
+tr_474	erkak	A2	ibora	Bunu bitirmeliyim.		Buni tugatishim kerak.
+tr_475	erkak	A2	ibora	ders		dars
+tr_476	erkak	A2	ibora	sınav		imtihon
+tr_477	erkak	A2	ibora	soru		savol
+tr_478	erkak	A2	ibora	cevap		javob
+tr_479	erkak	A2	ibora	Bu ne demek?		Bu nima degani?
+tr_480	erkak	A2	ibora	Tekrar eder misiniz?		Takrorlay olasizmi?
+tr_481	erkak	A2	ibora	pasaport		pasport
+tr_482	erkak	A2	ibora	bavul		chamadon
+tr_483	erkak	A2	ibora	uçuş		parvoz
+tr_484	erkak	A2	ibora	kalkış		joʻnash
+tr_485	erkak	A2	ibora	varış		yetib kelish
+tr_486	erkak	A2	ibora	gidiş dönüş		borish-kelish
+tr_487	erkak	A2	ibora	Uçak saat kaçta kalkıyor?		Samolyot soat nechada uchadi?
+tr_488	erkak	A2	ibora	Uçağım gecikti.		Samolyotim kechikdi.
+tr_489	erkak	A2	ibora	Bavulum kayboldu.		Chamadonim yoʻqoldi.
+tr_490	erkak	A2	ibora	Pencere kenarı olsun.		Deraza yoni boʻlsin.
+tr_491	erkak	A2	ibora	Kapı numarası kaç?		Chiqish darvozasi qaysi?
+tr_492	erkak	A2	ibora	İyi yolculuklar!		Oq yoʻl!
+tr_493	erkak	A2	ibora	Rezervasyonum var.		Menda bron bor.
+tr_494	erkak	A2	ibora	İki kişilik bir oda istiyorum.		Ikki kishilik xona kerak.
+tr_495	erkak	A2	ibora	Üç gece kalacağım.		Uch kecha qolaman.
+tr_496	erkak	A2	ibora	Kahvaltı dâhil mi?		Nonushta kiradimi?
+tr_497	erkak	A2	ibora	İnternet şifresi ne?		Internet paroli nima?
+tr_498	erkak	A2	ibora	Odayı görebilir miyim?		Xonani koʻrsam boʻladimi?
+tr_499	erkak	A2	ibora	Bana yardım eder misiniz?		Menga yordam bera olasizmi?
+tr_500	erkak	A2	ibora	Pasaportumu kaybettim.		Pasportimni yoʻqotdim.
+tr_501	erkak	A2	ibora	Klima çalışmıyor.		Konditsioner ishlamayapti.
+tr_502	erkak	A2	ibora	Polisi arayın!		Politsiyaga qoʻngʻiroq qiling!
+tr_503	erkak	A2	ibora	Türkçem iyi değil.		Turk tilim yaxshi emas.
+tr_504	erkak	A2	ibora	Yavaş konuşur musunuz?		Sekinroq gapira olasizmi?
+tr_505	erkak	A2	ibora	toptan		ulgurji
+tr_506	erkak	A2	ibora	perakende		chakana
+tr_507	erkak	A2	ibora	mal		tovar, mol
+tr_508	erkak	A2	ibora	adet		dona
+tr_509	erkak	A2	ibora	kargo		yuk, joʻnatma
+tr_510	erkak	A2	ibora	kalite		sifat (tovar)
+tr_511	erkak	A2	ibora	Toptan fiyatı ne kadar?		Ulgurji narxi qancha?
+tr_512	erkak	A2	ibora	En az kaç adet?		Eng kamida necha dona?
+tr_513	erkak	A2	ibora	Yüz adet istiyorum.		Yuz dona kerak.
+tr_514	erkak	A2	ibora	Hangi renkleri var?		Qaysi ranglari bor?
+tr_515	erkak	A2	ibora	Numune gönderir misiniz?		Namuna yubora olasizmi?
+tr_516	erkak	A2	ibora	Kalitesi nasıl?		Sifati qanday?
+tr_517	erkak	A2	ibora	Ne zaman hazır olur?		Qachon tayyor boʻladi?
+tr_518	erkak	A2	ibora	Kargo ne kadar sürer?		Yetkazib berish qancha vaqt oladi?
+tr_519	erkak	A2	ibora	Özbekistan'a gönderiyor musunuz?		Oʻzbekistonga joʻnatasizmi?
+tr_520	erkak	A2	ibora	Parayı nasıl göndereyim?		Pulni qanday yuboray?
+tr_521	erkak	A2	ibora	Yarısı şimdi, yarısı sonra.		Yarmi hozir, yarmi keyin.
+tr_522	erkak	A2	ibora	Fatura keser misiniz?		Hisob-faktura yozib berasizmi?
+tr_523	erkak	A2	ibora	Bu mal bozuk çıktı.		Bu tovar buzuq chiqdi.
+tr_524	erkak	A2	ibora	Değiştirebilir miyiz?		Almashtirsak boʻladimi?
+tr_525	erkak	A2	ibora	Son fiyat ne olur?		Oxirgi narxi qancha?
+tr_526	erkak	A2	ibora	Anlaştık!		Kelishdik!
+tr_527	erkak	A2	ibora	Bereket versin.		Baraka toping.
+tr_528	erkak	A2	ibora	Hayırlı işler!		Ishlaringizga omad!
+tr_u9_1	ayol	A2	suhbat	Aziz, hafta sonu ne yaptın?		Aziz, dam olish kunlari nima qildingiz?
+tr_u9_2	erkak	A2	suhbat	Arkadaşlarımla dağa gittim.		Doʻstlarim bilan toqqa bordim.
+tr_u9_3	ayol	A2	suhbat	Harika! Hava nasıldı?		Zoʻr! Havo qanday edi?
+tr_u9_4	erkak	A2	suhbat	Soğuktu ama güneşliydi. Ya sen?		Sovuq, lekin quyoshli edi. Siz-chi?
+tr_u9_5	ayol	A2	suhbat	Ben evde kaldım, biraz hastaydım.		Men uyda qoldim, biroz kasal edim.
+tr_u9_6	erkak	A2	suhbat	Tüh! Şimdi iyi misin?		Attang! Hozir yaxshimisiz?
+tr_u9_7	ayol	A2	suhbat	Evet, çok daha iyiyim. Bir dahaki sefere ben de gelirim.		Ha, ancha yaxshiman. Keyingi safar men ham boraman.
+tr_u9_8	erkak	A2	suhbat	Tabii, birlikte gideriz!		Albatta, birga boramiz!
+tr_u10_1	erkak	A2	suhbat	Hoş geldiniz. Şikâyetiniz ne?		Xush kelibsiz. Nimangiz ogʻriyapti?
+tr_u10_2	ayol	A2	suhbat	Boğazım ağrıyor ve öksürüyorum.		Tomogʻim ogʻriyapti va yoʻtalyapman.
+tr_u10_3	erkak	A2	suhbat	Ne zamandan beri?		Qachondan beri?
+tr_u10_4	ayol	A2	suhbat	Üç gündür.		Uch kundan beri.
+tr_u10_5	erkak	A2	suhbat	Ateşiniz var mı?		Isitmangiz bormi?
+tr_u10_6	ayol	A2	suhbat	Dün vardı, bugün yok.		Kecha bor edi, bugun yoʻq.
+tr_u10_7	erkak	A2	suhbat	Soğuk algınlığı. Dinlenin ve bol su için.		Bu shamollash. Dam oling va koʻp suv iching.
+tr_u10_8	ayol	A2	suhbat	Teşekkür ederim, doktor bey.		Rahmat, doktor.
+tr_u11_1	erkak	A2	suhbat	Hoş geldiniz. Kaç kişisiniz?		Xush kelibsiz. Necha kishisiz?
+tr_u11_2	erkak	A2	suhbat	İki kişiyiz. Pencere kenarında yer var mı?		Ikki kishimiz. Deraza yonida joy bormi?
+tr_u11_3	erkak	A2	suhbat	Evet, buyurun. Menü burada.		Ha, marhamat. Mana menyu.
+tr_u11_4	ayol	A2	suhbat	Bu yemekte et var mı?		Bu taomda goʻsht bormi?
+tr_u11_5	erkak	A2	suhbat	Hayır, sadece sebze. Çok lezzetli.		Yoʻq, faqat sabzavot. Juda mazali.
+tr_u11_6	ayol	A2	suhbat	O zaman ben onu alayım. Acısız olsun.		Unda men shuni olaman. Achchiq boʻlmasin.
+tr_u11_7	erkak	A2	suhbat	Bana balık ve salata lütfen.		Menga baliq va salat bering.
+tr_u11_8	erkak	A2	suhbat	Tabii. On beş dakikada hazır olur.		Albatta. Oʻn besh daqiqada tayyor boʻladi.
+tr_u12_1	ayol	A2	suhbat	Pasaportunuz, lütfen.		Pasportingiz, iltimos.
+tr_u12_3	ayol	A2	suhbat	Kaç bavulunuz var?		Nechta chamadoningiz bor?
+tr_u12_4	erkak	A2	suhbat	Bir tane. Bu çantayı yanıma alabilir miyim?		Bitta. Bu sumkani oʻzim bilan olsam boʻladimi?
+tr_u12_5	ayol	A2	suhbat	Evet, olur. Pencere mi, koridor mu?		Ha, boʻladi. Deraza yonimi yoki yoʻlak yonimi?
+tr_u12_6	erkak	A2	suhbat	Pencere, lütfen. Uçak zamanında kalkıyor mu?		Deraza yoni, iltimos. Samolyot vaqtida uchadimi?
+tr_u12_7	ayol	A2	suhbat	Hayır, yarım saat gecikmeli.		Yoʻq, yarim soat kechikyapti.
+tr_u12_8	erkak	A2	suhbat	Anladım. Teşekkürler.		Tushunarli. Rahmat.
+tr_u13_1	erkak	A2	suhbat	Hoş geldiniz! Rezervasyonunuz var mı?		Xush kelibsiz! Broningiz bormi?
+tr_u13_2	ayol	A2	suhbat	Evet, Zarina adına. İki gecelik.		Ha, Zarina nomiga. Ikki kechaga.
+tr_u13_3	erkak	A2	suhbat	Anahtarınız burada, üçüncü kat.		Mana kalitingiz, uchinchi qavat.
+tr_u13_4	ayol	A2	suhbat	Asansör var mı? Bavulum ağır.		Lift bormi? Chamadonim ogʻir.
+tr_u13_5	erkak	A2	suhbat	Evet, solda. Kahvaltı yediden ona kadar.		Ha, chap tomonda. Nonushta yettidan oʻngacha.
+tr_u13_6	ayol	A2	suhbat	İnternet şifresi ne?		Internet paroli nima?
+tr_u13_7	erkak	A2	suhbat	Anahtarın yanındaki kâğıtta yazıyor.		Kalit yonidagi qogʻozda yozilgan.
+tr_u13_8	ayol	A2	suhbat	Teşekkürler, iyi geceler!		Rahmat, hayrli tun!
+tr_u14_1	erkak	A2	suhbat	Yarın Madina'nın doğum günü.		Ertaga Madinaning tugʻilgan kuni.
+tr_u14_2	ayol	A2	suhbat	Gerçekten mi? Ne hediye alacağız?		Rostdanmi? Nima sovgʻa qilamiz?
+tr_u14_3	erkak	A2	suhbat	O kitapları sever.		U kitoblarni yaxshi koʻradi.
+tr_u14_4	ayol	A2	suhbat	İyi fikir. Pastayı ben yaparım.		Yaxshi fikr. Tortni men pishiraman.
+tr_u14_5	erkak	A2	suhbat	Ben çiçek ve balon alırım.		Men gul va shar olaman.
+tr_u14_6	ayol	A2	suhbat	Saat kaçta toplanıyoruz?		Soat nechada yigʻilamiz?
+tr_u14_7	erkak	A2	suhbat	Altıda. Ona söyleme, bu bir sürpriz!		Oltida. Unga aytmang, bu syurpriz!
+tr_u14_8	ayol	A2	suhbat	Tamam, kimseye söylemem.		Xoʻp, hech kimga aytmayman.
+tr_u15_1	ayol	A2	suhbat	Sardor, yeni işin nasıl?		Sardor, yangi ishingiz qanday?
+tr_u15_2	erkak	A2	suhbat	İyi ama yol uzun.		Yaxshi, lekin yoʻl uzoq.
+tr_u15_3	ayol	A2	suhbat	Ne kadar sürüyor?		Qancha vaqt ketadi?
+tr_u15_4	erkak	A2	suhbat	Otobüsle bir saat. Metro daha hızlı ama kalabalık.		Avtobusda bir soat. Metro tezroq, lekin olomon.
+tr_u15_5	ayol	A2	suhbat	İş arkadaşların nasıl?		Hamkasblaringiz qanday?
+tr_u15_6	erkak	A2	suhbat	Çok cana yakınlar. Bana çok yardım ediyorlar.		Juda ochiqkoʻngil. Menga koʻp yordam berishadi.
+tr_u15_7	ayol	A2	suhbat	En önemlisi bu!		Bu eng muhimi!
+tr_u15_8	erkak	A2	suhbat	Doğru. İşi de çabuk öğreniyorum.		Toʻgʻri. Ishni ham tez oʻrganyapman.
+tr_u16_1	ayol	A2	suhbat	Yarın ne yapacaksın, Aziz?		Ertaga nima qilasiz, Aziz?
+tr_u16_2	erkak	A2	suhbat	Parkta futbol oynamak istiyorum.		Bogʻda futbol oʻynamoqchiman.
+tr_u16_3	ayol	A2	suhbat	Ama yarın yağmur yağacak!		Ertaga yomgʻir yogʻadi-ku!
+tr_u16_4	erkak	A2	suhbat	Gerçekten mi? O zaman sinemaya gidelim mi?		Rostdanmi? Unda kinoga boramizmi?
+tr_u16_5	ayol	A2	suhbat	Olur! Hangi film?		Boʻladi! Qaysi film?
+tr_u16_6	erkak	A2	suhbat	Yeni bir komedi çıktı. Çok komikmiş.		Yangi komediya chiqdi. Juda kulgili, deyishyapti.
+tr_u16_7	ayol	A2	suhbat	Harika. Saat üçte sinemanın önünde.		Zoʻr. Soat uchda kinoteatr oldida.
+tr_u16_8	erkak	A2	suhbat	Anlaştık! Şemsiyeni unutma.		Kelishdik! Soyabonni unutmang.
+tr_u9_m1	erkak	A2	matn	Geçen cumartesi dağa gittik.		Oʻtgan shanba kuni biz toqqa bordik.
+tr_u9_m2	erkak	A2	matn	Sabah erkenden otobüse bindik.		Erta tongda avtobusga chiqdik.
+tr_u9_m3	erkak	A2	matn	Dağda kar vardı.		Togʻda qor bor edi.
+tr_u9_m4	erkak	A2	matn	Sıcak çay içtik ve çok fotoğraf çektik.		Issiq choy ichdik va koʻp suratga tushdik.
+tr_u9_m5	erkak	A2	matn	Çok yorulduk ama mutluyduk.		Juda charchadik, lekin xursand edik.
+tr_u10_m1	erkak	A2	matn	Sağlık çok önemlidir.		Sogʻliq juda muhim.
+tr_u10_m2	erkak	A2	matn	Her gün en az yarım saat yürümek lazım.		Har kuni kamida yarim soat yurish kerak.
+tr_u10_m3	erkak	A2	matn	Daha çok meyve ve sebze yiyin.		Koʻproq meva va sabzavot yeng.
+tr_u10_m4	erkak	A2	matn	Erken yatın ve iyi uyuyun.		Erta yoting va yaxshi uxlang.
+tr_u11_m1	erkak	A2	matn	Dün yeni bir restorana gittik.		Kecha yangi restoranga bordik.
+tr_u11_m2	erkak	A2	matn	Çok kalabalıktı, biraz bekledik.		Odam koʻp edi va biroz kutdik.
+tr_u11_m3	erkak	A2	matn	Yemek lezzetliydi ama porsiyon küçüktü.		Ovqat mazali, lekin porsiya kichkina edi.
+tr_u11_m4	erkak	A2	matn	Tatlı ise en güzeliydi.		Shirinlik esa eng zoʻri edi.
+tr_u12_m1	erkak	A2	matn	Gelecek ay İstanbul'a gideceğim.		Kelasi oy Istanbulga boraman.
+tr_u12_m2	erkak	A2	matn	Bileti internetten aldım.		Chiptani internetdan sotib oldim.
+tr_u12_m3	erkak	A2	matn	Üç gün otelde kalacağım.		Uch kun mehmonxonada qolaman.
+tr_u12_m4	erkak	A2	matn	Denizi ve eski sokakları görmek istiyorum.		Dengizni va eski koʻchalarni koʻrmoqchiman.
+tr_u13_m1	erkak	A2	matn	Otel denize yakın.		Mehmonxona dengiz yaqinida joylashgan.
+tr_u13_m2	erkak	A2	matn	Oda temiz ve aydınlık.		Xona toza va yorugʻ.
+tr_u13_m3	erkak	A2	matn	Çalışanlar çok nazik.		Xodimlar juda mehribon.
+tr_u13_m4	erkak	A2	matn	Yalnız gece sokak biraz gürültülü.		Faqat kechasi koʻcha biroz shovqinli.
+tr_u14_m1	erkak	A2	matn	Sevgili Madina, doğum günün kutlu olsun!		Aziz Madina, tugʻilgan kuningiz bilan!
+tr_u14_m2	erkak	A2	matn	Sana sağlık ve mutluluk dileriz.		Sizga sogʻliq va baxt tilaymiz.
+tr_u14_m3	erkak	A2	matn	Sen çok iyi bir arkadaşsın.		Siz juda yaxshi doʻstsiz.
+tr_u14_m4	erkak	A2	matn	Hep böyle gülümse!		Doim shunday kulib yuring!
+tr_u15_m1	erkak	A2	matn	Bir ay önce yeni bir işe başladım.		Men bir oy oldin yangi ish boshladim.
+tr_u15_m2	erkak	A2	matn	İş dokuzda başlıyor, altıda bitiyor.		Ish toʻqqizda boshlanadi va oltida tugaydi.
+tr_u15_m3	erkak	A2	matn	Başta zordu, şimdi daha kolay.		Avvaliga qiyin edi, hozir osonroq.
+tr_u15_m4	erkak	A2	matn	Her gün yeni bir şey öğreniyorum.		Har kuni yangi narsa oʻrganaman.
+tr_u16_m1	erkak	A2	matn	Bizim şehrimizde dört mevsim yaşanır.		Bizning shaharda toʻrt fasl bor.
+tr_u16_m2	erkak	A2	matn	Yaz çok sıcak, kış ise soğuk.		Yoz juda issiq, qish esa sovuq.
+tr_u16_m3	erkak	A2	matn	En çok ilkbaharı severim.		Men eng koʻp bahorni yaxshi koʻraman.
+tr_u16_m4	erkak	A2	matn	İlkbaharda ağaçlar çiçek açar.		Bahorda daraxtlar gullaydi.
+tr_529	erkak	B1	ibora	Hiç Türkiye'ye gittin mi?		Hech Turkiyaga borganmisan?
+tr_530	erkak	B1	ibora	İki kere gittim.		Ikki marta borganman.
+tr_531	erkak	B1	ibora	Hayatımda hiç deniz görmedim.		Umrimda dengiz koʻrmaganman.
+tr_532	erkak	B1	ibora	Çocukken köyde yaşıyordum.		Bolaligimda qishloqda yashardim.
+tr_533	erkak	B1	ibora	Eskiden her yaz dedeme giderdik.		Ilgari har yoz bobomnikiga borardik.
+tr_534	erkak	B1	ibora	O günü hiç unutmam.		Oʻsha kunni hech unutmayman.
+tr_535	erkak	B1	ibora	önce		avval
+tr_536	erkak	B1	ibora	sonra		keyin
+tr_537	erkak	B1	ibora	o sırada		oʻsha payt
+tr_538	erkak	B1	ibora	birden		birdan
+tr_539	erkak	B1	ibora	sonunda		oxirida, nihoyat
+tr_540	erkak	B1	ibora	hatırlamak		eslamoq
+tr_541	erkak	B1	ibora	Ben gelince onlar gitmişti.		Men kelganimda ular ketib boʻlgan edi.
+tr_542	erkak	B1	ibora	Yolda yürürken onu gördüm.		Yoʻlda ketayotib uni koʻrdim.
+tr_543	erkak	B1	ibora	Kapıyı açtım ve şaşırdım.		Eshikni ochdim va hayron qoldim.
+tr_544	erkak	B1	ibora	Meğer hepsi beni bekliyormuş.		Aslida hammasi meni kutayotgan ekan.
+tr_545	erkak	B1	ibora	Çok güldük.		Juda kuldik.
+tr_546	erkak	B1	ibora	Keşke sen de orada olsaydın.		Qani edi, sen ham oʻsha yerda boʻlsang.
+tr_547	erkak	B1	ibora	bence		menimcha
+tr_548	erkak	B1	ibora	sence		seningcha
+tr_549	erkak	B1	ibora	haklısın		haqsan
+tr_550	erkak	B1	ibora	katılıyorum		qoʻshilaman
+tr_551	erkak	B1	ibora	katılmıyorum		qoʻshilmayman
+tr_552	erkak	B1	ibora	emin değilim		ishonchim komil emas
+tr_553	erkak	B1	ibora	Bence bu iyi bir fikir.		Menimcha, bu yaxshi fikr.
+tr_554	erkak	B1	ibora	Sana katılıyorum ama bir sorun var.		Senga qoʻshilaman, lekin bitta muammo bor.
+tr_555	erkak	B1	ibora	Bana göre çok pahalı.		Menga qolsa, juda qimmat.
+tr_556	erkak	B1	ibora	Ne düşünüyorsun?		Nima deb oʻylaysan?
+tr_557	erkak	B1	ibora	Haklı olabilirsin.		Haq boʻlishing mumkin.
+tr_558	erkak	B1	ibora	Bunu hiç düşünmemiştim.		Bu haqda umuman oʻylamagan ekanman.
+tr_559	erkak	B1	ibora	çünkü		chunki
+tr_560	erkak	B1	ibora	bu yüzden		shuning uchun
+tr_561	erkak	B1	ibora	ama		lekin
+tr_562	erkak	B1	ibora	yine de		shunga qaramay
+tr_563	erkak	B1	ibora	örneğin		masalan
+tr_564	erkak	B1	ibora	üstelik		buning ustiga
+tr_565	erkak	B1	ibora	Pahalı ama kaliteli.		Qimmat, lekin sifatli.
+tr_566	erkak	B1	ibora	Yağmur yağdığı için gelemedik.		Yomgʻir yoqqani uchun kela olmadik.
+tr_567	erkak	B1	ibora	Geç kaldım, bu yüzden özür dilerim.		Kechikdim, shuning uchun uzr soʻrayman.
+tr_568	erkak	B1	ibora	Zor olsa da vazgeçmem.		Qiyin boʻlsa ham voz kechmayman.
+tr_569	erkak	B1	ibora	Bu konuda farklı düşünüyorum.		Bu borada boshqacha fikrdaman.
+tr_570	erkak	B1	ibora	Konuyu değiştirmeyelim.		Mavzuni oʻzgartirmaylik.
+tr_571	erkak	B1	ibora	eğer		agar
+tr_572	erkak	B1	ibora	Vaktim olursa gelirim.		Vaqtim boʻlsa, kelaman.
+tr_573	erkak	B1	ibora	Yağmur yağarsa evde kalırız.		Yomgʻir yogʻsa, uyda qolamiz.
+tr_574	erkak	B1	ibora	Yardım lazım olursa ara.		Yordam kerak boʻlsa, qoʻngʻiroq qil.
+tr_575	erkak	B1	ibora	Param olsa bir ev alırdım.		Pulim boʻlsa, uy olardim.
+tr_576	erkak	B1	ibora	Yerinde olsam kabul ederdim.		Oʻrningda boʻlsam, rozi boʻlardim.
+tr_577	erkak	B1	ibora	tavsiye		tavsiya
+tr_578	erkak	B1	ibora	denemek		sinab koʻrmoq
+tr_579	erkak	B1	ibora	dikkat etmek		eʼtibor bermoq
+tr_580	erkak	B1	ibora	vazgeçmek		voz kechmoq
+tr_581	erkak	B1	ibora	başarmak		uddalamoq
+tr_582	erkak	B1	ibora	acele etmek		shoshilmoq
+tr_583	erkak	B1	ibora	Bir uzmana danışsan iyi olur.		Mutaxassis bilan maslahatlashsang yaxshi boʻladi.
+tr_584	erkak	B1	ibora	Acele etme, iyice düşün.		Shoshilma, yaxshilab oʻyla.
+tr_585	erkak	B1	ibora	Bunu yapmamalısın.		Buni qilmasliging kerak.
+tr_586	erkak	B1	ibora	Denemeden bilemezsin.		Sinab koʻrmasdan bila olmaysan.
+tr_587	erkak	B1	ibora	Kendine dikkat et.		Oʻzingni ehtiyot qil.
+tr_588	erkak	B1	ibora	Merak etme, her şey düzelir.		Xavotir olma, hammasi yaxshi boʻladi.
+tr_589	erkak	B1	ibora	mutlu		baxtli
+tr_590	erkak	B1	ibora	üzgün		xafa
+tr_591	erkak	B1	ibora	kızgın		jahli chiqqan
+tr_592	erkak	B1	ibora	heyecanlı		hayajonli
+tr_593	erkak	B1	ibora	gergin		asabiy, tarang
+tr_594	erkak	B1	ibora	gururlu		magʻrur, faxrlangan
+tr_595	erkak	B1	ibora	Neden üzgünsün?		Nega xafasan?
+tr_596	erkak	B1	ibora	Bana kızdın mı?		Mendan jahling chiqdimi?
+tr_597	erkak	B1	ibora	Seninle gurur duyuyorum.		Sen bilan faxrlanaman.
+tr_598	erkak	B1	ibora	Çok heyecanlıyım.		Juda hayajondaman.
+tr_599	erkak	B1	ibora	Seni özledim.		Seni sogʻindim.
+tr_600	erkak	B1	ibora	Buna çok sevindim.		Bundan juda xursand boʻldim.
+tr_601	erkak	B1	ibora	Kusura bakma, bilmiyordum.		Aybga buyurma, bilmagan edim.
+tr_602	erkak	B1	ibora	Seni kırmak istemedim.		Seni ranjitmoqchi emas edim.
+tr_603	erkak	B1	ibora	Önemli değil.		Hechqisi yoʻq.
+tr_604	erkak	B1	ibora	Her zaman yanındayım.		Doim yoningdaman.
+tr_605	erkak	B1	ibora	Üzülme, geçer.		Xafa boʻlma, oʻtib ketadi.
+tr_606	erkak	B1	ibora	Başınız sağ olsun.		Taʼziya bildiraman.
+tr_607	erkak	B1	ibora	haber		yangilik, xabar
+tr_608	erkak	B1	ibora	gazete		gazeta
+tr_609	erkak	B1	ibora	kaynak		manba
+tr_610	erkak	B1	ibora	gerçek		haqiqat, haqiqiy
+tr_611	erkak	B1	ibora	yalan		yolgʻon
+tr_612	erkak	B1	ibora	paylaşmak		ulashmoq
+tr_613	erkak	B1	ibora	Haberi duydun mu?		Xabarni eshitdingmi?
+tr_614	erkak	B1	ibora	Yarın geleceğini söyledi.		Ertaga kelishini aytdi.
+tr_615	erkak	B1	ibora	Bana beklememi söyledi.		Menga kutishimni aytdi.
+tr_616	erkak	B1	ibora	Nerede oturduğunu bilmiyorum.		Qayerda yashashini bilmayman.
+tr_617	erkak	B1	ibora	Fiyatlar artacakmış.		Narxlar oshar emish.
+tr_618	erkak	B1	ibora	Bunun doğru olduğunu sanmıyorum.		Buni toʻgʻri deb oʻylamayman.
+tr_619	erkak	B1	ibora	yayın		efir, koʻrsatuv
+tr_620	erkak	B1	ibora	sosyal medya		ijtimoiy tarmoq
+tr_621	erkak	B1	ibora	takip etmek		kuzatib bormoq
+tr_622	erkak	B1	ibora	yorum yapmak		izoh yozmoq
+tr_623	erkak	B1	ibora	İnternette her okuduğuna inanma.		Internetda oʻqigan hamma narsangga ishonma.
+tr_624	erkak	B1	ibora	Kaynağını kontrol ettin mi?		Manbasini tekshirdingmi?
+tr_625	erkak	B1	ibora	özgeçmiş		rezyume
+tr_626	erkak	B1	ibora	deneyim		tajriba
+tr_627	erkak	B1	ibora	başvurmak		ariza bermoq
+tr_628	erkak	B1	ibora	sorumluluk		masʼuliyat
+tr_629	erkak	B1	ibora	hedef		maqsad
+tr_630	erkak	B1	ibora	mezun olmak		bitirmoq (oʻqishni)
+tr_631	erkak	B1	ibora	Bana biraz kendinizden bahseder misiniz?		Oʻzingiz haqingizda biroz gapirib berasizmi?
+tr_632	erkak	B1	ibora	Beş yıldır ticaret yapıyorum.		Besh yildan beri savdo qilaman.
+tr_633	erkak	B1	ibora	Daha önce mağazada çalıştım.		Ilgari doʻkonda ishlaganman.
+tr_634	erkak	B1	ibora	Neden bu işi istiyorsunuz?		Nega bu ishni xohlaysiz?
+tr_635	erkak	B1	ibora	Yeni şeyler öğrenmek istiyorum.		Yangi narsalar oʻrganmoqchiman.
+tr_636	erkak	B1	ibora	Ne zaman başlayabilirsiniz?		Qachon boshlay olasiz?
+tr_637	erkak	B1	ibora	sözleşme		shartnoma
+tr_638	erkak	B1	ibora	imza		imzo
+tr_639	erkak	B1	ibora	tam zamanlı		toʻliq stavka
+tr_640	erkak	B1	ibora	çalışma saatleri		ish vaqti
+tr_641	erkak	B1	ibora	Maaş ne kadar olacak?		Maosh qancha boʻladi?
+tr_642	erkak	B1	ibora	Size haber vereceğiz.		Sizga xabar beramiz.
+tr_643	erkak	B1	ibora	ekran		ekran
+tr_644	erkak	B1	ibora	uygulama		ilova
+tr_645	erkak	B1	ibora	şifre		parol
+tr_646	erkak	B1	ibora	bağlantı		ulanish, havola
+tr_647	erkak	B1	ibora	yüklemek		yuklamoq
+tr_648	erkak	B1	ibora	silmek		oʻchirib tashlamoq
+tr_649	erkak	B1	ibora	Telefonumun ekranı kırıldı.		Telefonimning ekrani sindi.
+tr_650	erkak	B1	ibora	İnternet çok yavaş.		Internet juda sekin.
+tr_651	erkak	B1	ibora	Şifremi unuttum.		Parolimni unutdim.
+tr_652	erkak	B1	ibora	Kapatıp açmayı denediniz mi?		Oʻchirib yoqib koʻrdingizmi?
+tr_653	erkak	B1	ibora	Tamiri ne kadar tutar?		Taʼmiri qancha turadi?
+tr_654	erkak	B1	ibora	Yarına kadar hazır olur.		Ertagacha tayyor boʻladi.
+tr_655	erkak	B1	ibora	garanti		kafolat
+tr_656	erkak	B1	ibora	batarya		batareya
+tr_657	erkak	B1	ibora	yedeklemek		zaxira nusxa olmoq
+tr_658	erkak	B1	ibora	güncellemek		yangilamoq
+tr_659	erkak	B1	ibora	Fotoğraflarım silinmesin.		Suratlarim oʻchib ketmasin.
+tr_660	erkak	B1	ibora	Bu parça değiştirilmeli.		Bu qism almashtirilishi kerak.
+tr_661	erkak	B1	ibora	gelenek		anʼana
+tr_662	erkak	B1	ibora	bayram		bayram
+tr_663	erkak	B1	ibora	komşu		qoʻshni
+tr_664	erkak	B1	ibora	saygı		hurmat
+tr_665	erkak	B1	ibora	ikram etmek		mehmon qilmoq, tortmoq
+tr_666	erkak	B1	ibora	yöresel		mahalliy, oʻsha joyga xos
+tr_667	erkak	B1	ibora	İyi bayramlar!		Bayramingiz muborak!
+tr_668	erkak	B1	ibora	Misafire çay ikram edilir.		Mehmonga choy tortiladi.
+tr_669	erkak	B1	ibora	Eve girerken ayakkabı çıkarılır.		Uyga kirishda oyoq kiyim yechiladi.
+tr_670	erkak	B1	ibora	Ayağınıza sağlık!		Qadamingizga hasanot!
+tr_671	erkak	B1	ibora	Yine bekleriz.		Yana kutib qolamiz.
+tr_679	erkak	B1	ibora	Görüşmek üzere.		Koʻrishguncha.
+tr_673	erkak	B1	ibora	Damlaya damlaya göl olur.		Tomchilab koʻl boʻladi.
+tr_680	erkak	B1	ibora	Bugünün işini yarına bırakma.		Bugungi ishni ertaga qoldirma.
+tr_675	erkak	B1	ibora	Bir elin nesi var, iki elin sesi var.		Yolgʻiz otning changi chiqmas.
+tr_676	erkak	B1	ibora	Dost kara günde belli olur.		Doʻst ogʻir kunda bilinadi.
+tr_677	erkak	B1	ibora	Sakla samanı, gelir zamanı.		Saqlab qoʻygan narsang bir kun kerak boʻladi.
+tr_678	erkak	B1	ibora	Tatlı dil yılanı deliğinden çıkarır.		Shirin soʻz ilonni inidan chiqaradi.
+tr_u17_1	ayol	B1	suhbat	Biraz kendinizden bahseder misiniz?		Oʻzingiz haqingizda biroz gapirib bering.
+tr_u17_2	erkak	B1	suhbat	Beş yıldır satış alanında çalışıyorum.		Men besh yildan beri savdo sohasida ishlayman.
+tr_u17_3	ayol	B1	suhbat	Neden iş değiştirmek istiyorsunuz?		Nega ishingizni oʻzgartirmoqchisiz?
+tr_u17_4	erkak	B1	suhbat	Yeni deneyim kazanmak istiyorum ve şirketinizi beğeniyorum.		Yangi tajriba orttirmoqchiman va kompaniyangiz menga yoqadi.
+tr_u17_5	ayol	B1	suhbat	Hangi dilleri konuşuyorsunuz?		Qaysi tillarda gaplashasiz?
+tr_u17_6	erkak	B1	suhbat	Özbekçe, Rusça ve biraz İngilizce.		Oʻzbekcha, ruscha va biroz inglizcha.
+tr_u17_7	ayol	B1	suhbat	Sizi işe alırsak ne zaman başlayabilirsiniz?		Agar ishga olsak, qachon boshlay olasiz?
+tr_u17_8	erkak	B1	suhbat	Gelecek ayın başından itibaren.		Kelasi oyning boshidan.
+tr_u18_1	ayol	B1	suhbat	Telefonum açılmıyor. Bakabilir misiniz?		Telefonim yonmayapti. Koʻrib bera olasizmi?
+tr_u18_2	erkak	B1	suhbat	Tabii. Suya düştü mü?		Albatta. Suvga tushmaganmi?
+tr_u18_3	ayol	B1	suhbat	Hayır ama dün yere düştü.		Yoʻq, lekin kecha yerga tushib ketdi.
+tr_u18_4	erkak	B1	suhbat	Ekran sağlam, demek ki sorun bataryada olabilir.		Ekran sogʻlom, demak, muammo batareyada boʻlishi mumkin.
+tr_u18_5	ayol	B1	suhbat	Fotoğraflarım silinmez, değil mi?		Suratlarim oʻchib ketmaydimi?
+tr_u18_6	erkak	B1	suhbat	Merak etmeyin, verileriniz korunur.		Xavotir olmang, maʼlumotlaringiz saqlanadi.
+tr_u18_7	ayol	B1	suhbat	Ne kadar tutar ve ne zaman hazır olur?		Qancha turadi va qachon tayyor boʻladi?
+tr_u18_8	erkak	B1	suhbat	Otuz dolar. Yarın öğleden sonra alabilirsiniz.		Oʻttiz dollar. Ertaga tushdan keyin olib ketsangiz boʻladi.
+tr_u19_1	erkak	B1	suhbat	Çocuk ayakkabılarının toptan fiyatı ne kadar?		Bolalar poyabzalining ulgurji narxi qancha?
+tr_u19_2	ayol	B1	suhbat	Çifti sekiz dolar, en az elli çift.		Bir jufti sakkiz dollar, eng kami ellik juft.
+tr_u19_3	erkak	B1	suhbat	İki yüz çift alırsak indirim yapar mısınız?		Ikki yuz juft olsak, chegirma qilasizmi?
+tr_u19_4	ayol	B1	suhbat	O zaman yedi dolardan veririz.		Unda yetti dollardan beramiz.
+tr_u19_5	erkak	B1	suhbat	Kaliteden emin olmak için numune alabilir miyim?		Sifatiga ishonch hosil qilish uchun namuna olsam boʻladimi?
+tr_u19_6	ayol	B1	suhbat	Elbette, yarın göndeririz.		Albatta, ertaga joʻnatamiz.
+tr_u19_7	erkak	B1	suhbat	Ödeme nasıl olacak?		Toʻlov qanday boʻladi?
+tr_u19_8	ayol	B1	suhbat	Yarısı peşin, kalanı teslimatta.		Yarmi oldindan, qolgani yetkazib berilganda.
+tr_u20_1	ayol	B1	suhbat	Zarina, dili nasıl bu kadar çabuk öğrendin?		Zarina, tilni qanday qilib bunchalik tez oʻrgandingiz?
+tr_u20_2	ayol	B1	suhbat	Her gün yirmi dakika çalıştım.		Har kuni yigirma daqiqa mashq qildim.
+tr_u20_3	ayol	B1	suhbat	Sadece yirmi dakika mı?		Faqat yigirma daqiqami?
+tr_u20_4	ayol	B1	suhbat	Evet, önemli olan ara vermemek.		Ha, muhimi — uzilish qilmaslik.
+tr_u20_5	ayol	B1	suhbat	Ben hata yapmaktan utanıyorum.		Men xato qilishdan uyalaman.
+tr_u20_6	ayol	B1	suhbat	Hata yapmadan öğrenilmez. Ben de çok hata yaptım.		Xato qilmasdan oʻrganib boʻlmaydi. Men ham koʻp adashganman.
+tr_u20_7	ayol	B1	suhbat	Haklısın. Bugün başlıyorum!		Haqsiz. Bugundan boshlayman!
+tr_u20_8	ayol	B1	suhbat	İstersen birlikte konuşarak çalışalım.		Istasangiz, birga gaplashib mashq qilamiz.
+tr_u21_1	erkak	B1	suhbat	Sence nerede yaşamak daha iyi: şehirde mi, köyde mi?		Sizningcha, qayerda yashash yaxshiroq: shahardami yoki qishloqda?
+tr_u21_2	ayol	B1	suhbat	Bence şehirde, çünkü daha çok iş var.		Menimcha, shaharda, chunki ish koʻproq.
+tr_u21_3	erkak	B1	suhbat	Doğru ama şehirde hava kirli ve gürültü çok.		Toʻgʻri, lekin shaharda havo iflos va shovqin koʻp.
+tr_u21_4	ayol	B1	suhbat	Buna katılıyorum. Ama hastane ve okullar yakın.		Bunga qoʻshilaman. Ammo kasalxona va maktablar yaqin.
+tr_u21_5	erkak	B1	suhbat	Köyde ise insanlar birbirini tanır.		Qishloqda esa odamlar bir-birini taniydi.
+tr_u21_6	ayol	B1	suhbat	Evet, bu büyük bir avantaj.		Ha, bu katta afzallik.
+tr_u21_7	erkak	B1	suhbat	Belki de en iyisi şehre yakın bir köydür.		Balki shahar yaqinidagi qishloq eng yaxshisidir.
+tr_u21_8	ayol	B1	suhbat	İşte bu fikri beğendim!		Mana shu fikr menga yoqdi!
+tr_u22_1	ayol	B1	suhbat	Sardor, neden bu kadar üzgünsün?		Sardor, nega bunchalik xafasiz?
+tr_u22_2	erkak	B1	suhbat	Dün trende çantamı unutmuşum.		Kecha poyezdda sumkamni qoldirib ketibman.
+tr_u22_3	ayol	B1	suhbat	Eyvah! İçinde ne vardı?		Voy! Ichida nima bor edi?
+tr_u22_4	erkak	B1	suhbat	Belgelerim ve dizüstü bilgisayarım.		Hujjatlarim va noutbukim.
+tr_u22_5	ayol	B1	suhbat	Garı aradın mı?		Vokzalga qoʻngʻiroq qilib koʻrdingizmi?
+tr_u22_6	erkak	B1	suhbat	Evet, bulunursa haber vereceklermiş.		Ha, topilsa, xabar berishar ekan.
+tr_u22_7	ayol	B1	suhbat	Merak etme. Benim çantam da bir kere bulunmuştu.		Xavotir olmang. Mening sumkam ham bir marta topilgan.
+tr_u22_8	erkak	B1	suhbat	Ah, telefonum çalıyor. Gardan arıyorlar!		Oʻ, telefonim jiringlayapti. Bu vokzaldan!
+tr_u23_1	erkak	B1	suhbat	Neden pazara kendi çantanla gidiyorsun?		Nega bozorga oʻz sumkangiz bilan borasiz?
+tr_u23_2	ayol	B1	suhbat	Daha az plastik poşet kullanmak için.		Plastik paketni kamroq ishlatish uchun.
+tr_u23_3	erkak	B1	suhbat	Bir kişi neyi değiştirebilir ki?		Bitta odam nimani oʻzgartira oladi?
+tr_u23_4	ayol	B1	suhbat	Herkes böyle derse hiçbir şey değişmez.		Agar hamma shunday desa, hech narsa oʻzgarmaydi.
+tr_u23_5	erkak	B1	suhbat	Haklısın. Başka ne yapılabilir?		Haqsiz. Yana nima qilish mumkin?
+tr_u23_6	ayol	B1	suhbat	Su ve elektriği tasarruflu kullanmak, ağaç dikmek.		Suv va chiroqni tejash, daraxt ekish.
+tr_u23_7	erkak	B1	suhbat	İlkbaharda parkta birlikte ağaç dikelim mi?		Bahorda bogʻda birga daraxt ekamizmi?
+tr_u23_8	ayol	B1	suhbat	Seve seve! Arkadaşları da çağırırız.		Jonim bilan! Doʻstlarni ham chaqiramiz.
+tr_u24_1	ayol	B1	suhbat	Buyurun, buyurun! Sizi bekliyorduk.		Kiring, kiring! Kutib turgan edik.
+tr_u24_2	erkak	B1	suhbat	Davetiniz için teşekkürler. Size küçük bir hediye.		Taklif uchun rahmat. Mana, sizga kichik sovgʻa.
+tr_u24_3	ayol	B1	suhbat	Zahmet etmişsiniz! Oturun, çay hazır.		Ovora boʻlibsiz! Oʻtiring, choy tayyor.
+tr_u24_4	erkak	B1	suhbat	Sofra çok güzel! Hepsini kendiniz mi yaptınız?		Dasturxon juda chiroyli! Hammasini oʻzingiz pishirdingizmi?
+tr_u24_5	ayol	B1	suhbat	Pilavı eşim yaptı, böreği ben.		Palovni erim pishirdi, somsani esa men.
+tr_u24_6	erkak	B1	suhbat	Çok lezzetli! Tarifini yazar mısınız?		Juda mazali! Retseptini yozib berasizmi?
+tr_u24_7	ayol	B1	suhbat	Tabii. Biraz daha alın, çekinmeyin.		Albatta. Yana oling, tortinmang.
+tr_u24_8	erkak	B1	suhbat	Teşekkürler, doydum. Bir dahaki sefere siz bize gelin!		Rahmat, toʻydim. Keyingi safar biznikiga keling!
+tr_u17_m1	erkak	B1	matn	İş görüşmesine iyi hazırlanmak gerekir.		Ish suhbatiga yaxshi tayyorlanish kerak.
+tr_u17_m2	erkak	B1	matn	Önce şirket hakkında bilgi toplayın.		Avval kompaniya haqida maʼlumot toʻplang.
+tr_u17_m3	erkak	B1	matn	Sorulara kısa ve net cevap verin.		Savollarga qisqa va aniq javob bering.
+tr_u17_m4	erkak	B1	matn	Bilmiyorsanız dürüstçe söyleyin.		Bilmasangiz, rostini ayting.
+tr_u17_m5	erkak	B1	matn	Sonunda soru sormayı da unutmayın.		Oxirida savol berishni ham unutmang.
+tr_u18_m1	erkak	B1	matn	Telefonunuzun uzun ömürlü olmasını ister misiniz?		Telefoningiz uzoq xizmat qilishini xohlaysizmi?
+tr_u18_m2	erkak	B1	matn	Onu çok sıcak yerde bırakmayın.		Uni juda issiq joyda qoldirmang.
+tr_u18_m3	erkak	B1	matn	Uygulamaları zamanında güncelleyin.		Ilovalarni vaqtida yangilab turing.
+tr_u18_m4	erkak	B1	matn	Önemli fotoğrafları yedekleyin.		Muhim suratlardan zaxira nusxa oling.
+tr_u18_m5	erkak	B1	matn	Şifrenizi kimseye söylemeyin.		Parolingizni hech kimga aytmang.
+tr_u19_m1	erkak	B1	matn	Sayın müşterimiz, siparişiniz alındı.		Hurmatli mijoz, buyurtmangiz qabul qilindi.
+tr_u19_m2	erkak	B1	matn	Ürünler üç iş gününde hazır olacak.		Tovar uch ish kunida tayyor boʻladi.
+tr_u19_m3	erkak	B1	matn	Gönderimden sonra size takip numarasını ileteceğiz.		Joʻnatilgandan keyin sizga kuzatuv raqamini yuboramiz.
+tr_u19_m4	erkak	B1	matn	Sorularınız olursa bize yazın.		Savollaringiz boʻlsa, bizga yozing.
+tr_u20_m1	erkak	B1	matn	Yeni bir dil öğrenmek yeni bir kapı açmaktır.		Yangi til oʻrganish — yangi eshik ochishdir.
+tr_u20_m2	erkak	B1	matn	Önce en gerekli kelimeleri ezberleyin.		Avval eng kerakli soʻzlarni yodlang.
+tr_u20_m3	erkak	B1	matn	Sonra onları cümlelerde kullanın.		Keyin ularni gaplarda ishlating.
+tr_u20_m4	erkak	B1	matn	Çok dinleyin, çünkü kulak da öğrenir.		Koʻp tinglang, chunki quloq ham oʻrganadi.
+tr_u20_m5	erkak	B1	matn	En önemlisi sabır ve pratik.		Eng muhimi — sabr va mashq.
+tr_u21_m1	erkak	B1	matn	Birçok insan iş bulmak için şehre taşınıyor.		Koʻp odamlar ish topish uchun shaharga koʻchadi.
+tr_u21_m2	erkak	B1	matn	Şehirde imkân çok ama hayat pahalı.		Shaharda imkoniyat koʻp, lekin hayot qimmat.
+tr_u21_m3	erkak	B1	matn	Köyde hava temiz ve hayat daha sakin.		Qishloqda havo toza va hayot tinchroq.
+tr_u21_m4	erkak	B1	matn	Her birinin iyi ve kötü yanı var.		Har birining yaxshi va yomon tomoni bor.
+tr_u22_m1	erkak	B1	matn	Bir gün otobüste cüzdanımı kaybettim.		Bir kuni men avtobusda hamyonimni yoʻqotdim.
+tr_u22_m2	erkak	B1	matn	Onu bulamayacağımı sanmıştım.		Uni topolmayman deb oʻylagan edim.
+tr_u22_m3	erkak	B1	matn	Ama akşam tanımadığım biri aradı.		Ammo kechqurun notanish odam qoʻngʻiroq qildi.
+tr_u22_m4	erkak	B1	matn	Cüzdanı bulmuş ve içinde numaramı görmüş.		U hamyonni topib, ichidan raqamimni koʻribdi.
+tr_u22_m5	erkak	B1	matn	Dünyada iyi insanlar çokmuş.		Dunyoda yaxshi odamlar koʻp ekan.
+tr_u23_m1	erkak	B1	matn	Dünya bizim ortak evimizdir.		Yer — bizning umumiy uyimiz.
+tr_u23_m2	erkak	B1	matn	Her yıl tonlarca plastik denize karışıyor.		Har yili tonnalab plastik dengizga tushadi.
+tr_u23_m3	erkak	B1	matn	Ama küçük alışkanlıklar da işe yarar.		Lekin kichik odatlar ham foyda beradi.
+tr_u23_m4	erkak	B1	matn	Işığı kapatın, suyu boşa akıtmayın.		Chiroqni oʻchiring, suvni behuda oqizmang.
+tr_u23_m5	erkak	B1	matn	Bugün dikilen ağaç yarın gölge verir.		Bugun ekilgan daraxt ertaga soya beradi.
+tr_u24_m1	erkak	B1	matn	Özbekistan'da misafire çok saygı gösterilir.		Oʻzbekistonda mehmon juda hurmat qilinadi.
+tr_u24_m2	erkak	B1	matn	Misafire önce ekmek ve çay ikram edilir.		Mehmonga avval non va choy tortiladi.
+tr_u24_m3	erkak	B1	matn	Sonra pilav ya da başka bir sıcak yemek gelir.		Keyin palov yoki boshqa issiq taom keladi.
+tr_u24_m4	erkak	B1	matn	Misafir eli boş gelmez.		Mehmon quruq qoʻl bilan kelmaydi.
+tr_u24_m5	erkak	B1	matn	Sohbet çoğu zaman gece yarısına kadar sürer.		Suhbat koʻpincha yarim tungacha davom etadi.
+tr_b2_1_l1	erkak	B2	ibora	eğitim		taʼlim
+tr_b2_1_l2	erkak	B2	ibora	uzaktan		masofaviy
+tr_b2_1_l3	erkak	B2	ibora	iletişim		muloqot
+tr_b2_1_l4	erkak	B2	ibora	disiplin		intizom
+tr_b2_1_l5	erkak	B2	ibora	verimli		samarali
+tr_b2_1_l6	erkak	B2	ibora	esnek		moslashuvchan
+tr_b2_1_l7	erkak	B2	ibora	odaklanmak		diqqatni jamlash
+tr_b2_1_l8	erkak	B2	ibora	bilgi		bilim
+tr_b2_1_l9	erkak	B2	ibora	katılmak		qatnashmoq
+tr_b2_1_l10	erkak	B2	ibora	sonuç		natija
+tr_b2_1_l11	erkak	B2	ibora	koşul		sharoit
+tr_b2_1_l12	erkak	B2	ibora	yerini almak		almashtirmoq (oʻrnini bosmoq)
+tr_b2_2_l1	erkak	B2	ibora	gençlik, gençler		yoshlar (oʻspirin va yigit-qizlar)
+tr_b2_2_l2	erkak	B2	ibora	ebeveynler		ota-onalar
+tr_b2_2_l3	erkak	B2	ibora	bağımsız		mustaqil
+tr_b2_2_l4	erkak	B2	ibora	baskı		bosim
+tr_b2_2_l5	erkak	B2	ibora	hayal		orzu
+tr_b2_2_l6	erkak	B2	ibora	kuşak		avlod
+tr_b2_2_l7	erkak	B2	ibora	desteklemek		qoʻllab-quvvatlamoq
+tr_b2_2_l8	erkak	B2	ibora	seçim		tanlov
+tr_b2_2_l9	erkak	B2	ibora	başarı		muvaffaqiyat
+tr_b2_2_l10	erkak	B2	ibora	başarısızlık		muvaffaqiyatsizlik
+tr_b2_2_l11	erkak	B2	ibora	yetenek		qobiliyat
+tr_b2_2_l12	erkak	B2	ibora	risk almak		tavakkal qilmoq (xavfga bormoq)
+tr_b2_3_l1	erkak	B2	ibora	harika		moʻjiza (ajoyib obida)
+tr_b2_3_l2	erkak	B2	ibora	antik, çok eski		qadimiy
+tr_b2_3_l3	erkak	B2	ibora	duvar, sur		devor
+tr_b2_3_l4	erkak	B2	ibora	inşaat		qurilish
+tr_b2_3_l5	erkak	B2	ibora	miras		meros
+tr_b2_3_l6	erkak	B2	ibora	turist		sayyoh
+tr_b2_3_l7	erkak	B2	ibora	yüzyıl		asr
+tr_b2_3_l8	erkak	B2	ibora	korunup kalmak		saqlanib qolmoq
+tr_b2_3_l9	erkak	B2	ibora	uygarlık		sivilizatsiya
+tr_b2_3_l10	erkak	B2	ibora	mühendis		muhandis
+tr_b2_3_l11	erkak	B2	ibora	taş		tosh
+tr_b2_3_l12	erkak	B2	ibora	yükseklik		balandlik
+tr_b2_4_l1	erkak	B2	ibora	yaşam tarzı		turmush tarzi
+tr_b2_4_l2	erkak	B2	ibora	beslenme		ovqatlanish
+tr_b2_4_l3	erkak	B2	ibora	alışkanlığı bırakmak		odatni tashlash
+tr_b2_4_l4	erkak	B2	ibora	denge		muvozanat
+tr_b2_4_l5	erkak	B2	ibora	zararlı		zararli
+tr_b2_4_l6	erkak	B2	ibora	yararlı		foydali
+tr_b2_4_l7	erkak	B2	ibora	uykusuzluk		uyqusizlik
+tr_b2_4_l8	erkak	B2	ibora	fiziksel		jismoniy
+tr_b2_4_l9	erkak	B2	ibora	ruhsal		ruhiy
+tr_b2_4_l10	erkak	B2	ibora	önlemek		oldini olmoq
+tr_b2_4_l11	erkak	B2	ibora	enerji		kuch-quvvat
+tr_b2_4_l12	erkak	B2	ibora	yavaş yavaş		asta-sekin
+tr_b2_5_l1	erkak	B2	ibora	iklim		iqlim
+tr_b2_5_l2	erkak	B2	ibora	sıcaklık		harorat
+tr_b2_5_l3	erkak	B2	ibora	kuraklık		qurgʻoqchilik
+tr_b2_5_l4	erkak	B2	ibora	kirlilik		ifloslanish
+tr_b2_5_l5	erkak	B2	ibora	atık		chiqindi
+tr_b2_5_l6	erkak	B2	ibora	güneş enerjisi		quyosh energiyasi
+tr_b2_5_l7	erkak	B2	ibora	tasarruf etmek		tejamoq
+tr_b2_5_l8	erkak	B2	ibora	buzul		muzlik
+tr_b2_5_l9	erkak	B2	ibora	yol açmak		sabab boʻlmoq
+tr_b2_5_l11	erkak	B2	ibora	hasat, ürün		hosil
+tr_b2_5_l12	erkak	B2	ibora	hükümet		hukumat
+tr_b2_6_l1	erkak	B2	ibora	deprem		zilzila
+tr_b2_6_l2	erkak	B2	ibora	sel		suv toshqini
+tr_b2_6_l3	erkak	B2	ibora	yangın		yongʻin
+tr_b2_6_l4	erkak	B2	ibora	fırtına		boʻron
+tr_b2_6_l5	erkak	B2	ibora	tehlike		xavf
+tr_b2_6_l6	erkak	B2	ibora	kurtarma görevlisi		qutqaruvchi
+tr_b2_6_l7	erkak	B2	ibora	barınak		boshpana
+tr_b2_6_l8	erkak	B2	ibora	zarar görmek		zarar koʻrmoq
+tr_b2_6_l9	erkak	B2	ibora	uyarı		ogohlantirish
+tr_b2_6_l10	erkak	B2	ibora	panik		vahima
+tr_b2_6_l11	erkak	B2	ibora	gönüllü		koʻngilli
+tr_b2_6_l12	erkak	B2	ibora	sarsıntı		yer silkinishi
+tr_b2_7_l1	erkak	B2	ibora	bağımlılık		qaramlik
+tr_b2_7_l2	erkak	B2	ibora	bildirim		bildirishnoma
+tr_b2_7_l3	erkak	B2	ibora	dikkat		eʼtibor
+tr_b2_7_l4	erkak	B2	ibora	görme yetisi		koʻrish qobiliyati
+tr_b2_7_l5	erkak	B2	ibora	sınırlamak		cheklamoq
+tr_b2_7_l6	erkak	B2	ibora	boşuna		behuda
+tr_b2_7_l7	erkak	B2	ibora	yüz yüze		yuzma-yuz
+tr_b2_7_l8	erkak	B2	ibora	denetlemek		nazorat qilmoq
+tr_b2_7_l9	erkak	B2	ibora	kanıtlamak		isbotlamoq
+tr_b2_7_l10	erkak	B2	ibora	yorgunluk		charchoq
+tr_b2_7_l11	erkak	B2	ibora	ertelemek		kechiktirmoq
+tr_b2_7_l12	erkak	B2	ibora	boş zaman etkinliği		boʻsh vaqt mashgʻuloti
+tr_b2_8_l1	erkak	B2	ibora	takipçi		obunachi
+tr_b2_8_l2	erkak	B2	ibora	hakaret		haqorat
+tr_b2_8_l3	erkak	B2	ibora	özel hayat		shaxsiy hayot
+tr_b2_8_l4	erkak	B2	ibora	dedikodu, söylenti		mish-mish
+tr_b2_8_l5	erkak	B2	ibora	izin		ruxsat
+tr_b2_8_l6	erkak	B2	ibora	nazik		xushmuomala
+tr_b2_8_l7	erkak	B2	ibora	kaba		qoʻpol
+tr_b2_8_l8	erkak	B2	ibora	mesuliyet		javobgarlik
+tr_b2_8_l9	erkak	B2	ibora	eleştiri		tanqid
+tr_b2_8_l10	erkak	B2	ibora	görmezden gelmek		eʼtibor bermaslik
+tr_b2_8_l11	erkak	B2	ibora	engellemek		bloklamoq
+tr_b2_8_l12	erkak	B2	ibora	yaymak		tarqatmoq
+tr_b2_1_s1	erkak	B2	suhbat	Uzaktan eğitim hakkında ne düşünüyorsun?		Masofaviy taʼlim haqida nima deb oʻylaysiz?
+tr_b2_1_s2	erkak	B2	suhbat	Bence uzak köylerde yaşayanlar için büyük bir fırsat.		Menimcha, u uzoq qishloqda yashaydiganlar uchun katta imkoniyat.
+tr_b2_1_s3	erkak	B2	suhbat	Doğru ama yüz yüze iletişimin yerini hiçbir şey alamaz.		Bu toʻgʻri, lekin jonli muloqotning oʻrnini hech narsa bosa olmaydi.
+tr_b2_1_s4	erkak	B2	suhbat	Katılıyorum. Yine de kaydedilen dersi tekrar izlemek mümkün.		Qoʻshilaman. Shunday boʻlsa ham, yozib olingan darsni qayta koʻrish mumkin.
+tr_b2_1_s5	erkak	B2	suhbat	Benim kardeşim ise evde odaklanamıyor.		Mening ukam esa uyda diqqatini jamlay olmaydi.
+tr_b2_1_s6	erkak	B2	suhbat	Demek ki sorun teknolojide değil, disiplinde.		Demak, muammo texnikada emas, intizomda.
+tr_b2_1_s7	erkak	B2	suhbat	Belki en iyi yol ikisini birleştirmektir.		Balki eng yaxshi yoʻl ikkalasini birlashtirishdir.
+tr_b2_1_s8	erkak	B2	suhbat	Haklısın: haftada iki gün sınıfta, gerisi evde.		Toʻgʻri aytasiz: haftada ikki kun sinfda, qolgani uyda.
+tr_b2_2_s1	ayol	B2	suhbat	Kız kardeşim üniversiteyi bırakıp kendi işini kurmak istiyor.		Singlim universitetni tashlab, oʻz ishini ochmoqchi.
+tr_b2_2_s2	ayol	B2	suhbat	Anne baban buna ne diyor?		Ota-onangiz bunga nima deyishyapti?
+tr_b2_2_s3	ayol	B2	suhbat	Annem kesinlikle karşı, babam ise düşünüyor.		Onam qattiq qarshi, otam esa oʻylanib qoldi.
+tr_b2_2_s4	ayol	B2	suhbat	Her kuşak bir öncekine benzemez. Planı var mı?		Har bir avlod oldingisiga oʻxshamaydi. Rejasi bormi?
+tr_b2_2_s5	ayol	B2	suhbat	Var. Şimdiden internette el işlerini satıyor.		Bor. U allaqachon internetda qoʻl ishlarini sotyapti.
+tr_b2_2_s6	ayol	B2	suhbat	O zaman okulu bırakmadan denese olmaz mı?		Unda oʻqishni tashlamasdan sinab koʻrsa boʻlmaydimi?
+tr_b2_2_s7	ayol	B2	suhbat	Ben de bunu önerdim: Bir yıl ikisini birlikte yürütsün.		Men ham shuni taklif qildim: bir yil ikkalasini birga olib borsin.
+tr_b2_2_s8	ayol	B2	suhbat	Akıllıca bir öneri. En önemlisi, kendini yalnız hissetmesin.		Dono maslahat. Eng muhimi — u oʻzini yolgʻiz his qilmasin.
+tr_b2_3_s1	erkak	B2	suhbat	Bu fotoğrafı nerede çektin? Çok görkemli görünüyor!		Bu suratni qayerda oldingiz? Juda ulugʻvor koʻrinadi!
+tr_b2_3_s2	erkak	B2	suhbat	Çin Seddi'nde. Geçen sonbahar gittik.		Buyuk Xitoy devorida. Oʻtgan kuzda bordik.
+tr_b2_3_s3	erkak	B2	suhbat	Uzaydan görülebildiğini söylüyorlar, doğru mu?		Uni kosmosdan koʻrish mumkin deyishadi, shu rostmi?
+tr_b2_3_s4	erkak	B2	suhbat	Hayır, bu yaygın bir yanlış. Uzun ama çok dar.		Yoʻq, bu keng tarqalgan xato fikr. U uzun, lekin juda tor.
+tr_b2_3_s5	erkak	B2	suhbat	Ne kadar sürede yapılmış?		Uni qancha vaqtda qurishgan?
+tr_b2_3_s6	erkak	B2	suhbat	Birkaç yüzyıl boyunca, farklı hanedanlar döneminde.		Bir necha asr davomida, turli sulolalar davrida.
+tr_b2_3_s7	erkak	B2	suhbat	Modern makineler olmadan bunu hayal etmek zor.		Zamonaviy texnikasiz buni tasavvur qilish qiyin.
+tr_b2_3_s8	erkak	B2	suhbat	Evet. Orada durunca insan emeğinin gücünü hissediyorsun.		Ha. U yerda turib, inson mehnatining kuchini his qilasan.
+tr_b2_4_s1	ayol	B2	suhbat	Madina, ışıl ışıl görünüyorsun! Sırrın ne?		Madina, yuzingizdan nur yogʻilyapti! Siringiz nima?
+tr_b2_4_s2	ayol	B2	suhbat	Sır falan yok. Üç aydır erken yatıyorum.		Hech qanday sir yoʻq. Uch oydan beri erta yotaman.
+tr_b2_4_s3	ayol	B2	suhbat	Ben de denedim ama telefonu elimden bırakamadım.		Men ham urinib koʻrdim, lekin telefonni qoʻydan qoʻya olmadim.
+tr_b2_4_s4	ayol	B2	suhbat	Onu başka odada bırak. Bana bu yardımcı oldu.		Uni boshqa xonada qoldiring. Menga shu yordam berdi.
+tr_b2_4_s5	ayol	B2	suhbat	Beslenmeni de değiştirdin mi?		Ovqatni ham oʻzgartirdingizmi?
+tr_b2_4_s6	ayol	B2	suhbat	Hiçbir şeyi tamamen yasaklamadım, sadece tatlıyı azalttım.		Hech narsani butunlay taqiqlamadim, faqat shirinlikni kamaytirdim.
+tr_b2_4_s7	ayol	B2	suhbat	Peki spor salonuna vakit bulamazsam?		Sport zaliga vaqt topa olmasam-chi?
+tr_b2_4_s8	ayol	B2	suhbat	Asansör yerine merdiveni kullan. Küçük bir adımla başlamak yeter.		Lift oʻrniga zinadan chiqing. Kichik qadamdan boshlash kifoya.
+tr_b2_5_s1	erkak	B2	suhbat	Bu yazki sıcağı hatırlıyor musun? Böylesini hiç görmedim.		Bu yozgi issiq esingizdami? Bunaqasini hech koʻrmaganman.
+tr_b2_5_s2	ayol	B2	suhbat	Evet. Amcamın tarlasında ürün yarı yarıya azaldı.		Ha. Amakimning dalasida hosil yarmiga kamaydi.
+tr_b2_5_s3	erkak	B2	suhbat	Bu sadece sıcak bir yıl mıydı, yoksa iklim mi değişiyor?		Bu shunchaki issiq yil edimi yoki iqlim oʻzgaryaptimi?
+tr_b2_5_s4	ayol	B2	suhbat	Tek bir yıl bir şey kanıtlamaz ama on yıllar bunu açıkça gösteriyor.		Bitta yil hech narsani isbotlamaydi, lekin oʻn yilliklar buni aniq koʻrsatyapti.
+tr_b2_5_s5	erkak	B2	suhbat	O zaman devletler neden daha hızlı davranmıyor?		Unda nega davlatlar tezroq harakat qilmayapti?
+tr_b2_5_s6	ayol	B2	suhbat	Çünkü değişim pahalı, yararı ise hemen görünmüyor.		Chunki oʻzgarish qimmat, foydasi esa darhol koʻrinmaydi.
+tr_b2_5_s7	erkak	B2	suhbat	Komşum çatısına güneş paneli taktı. Elektrik faturası epey düşmüş.		Qoʻshnim tomiga quyosh paneli oʻrnatdi. Tok puli ancha kamayibdi.
+tr_b2_5_s8	ayol	B2	suhbat	İşte hem kazanç hem doğaya yardım!		Mana, foyda ham, tabiatga yordam ham!
+tr_b2_6_s1	ayol	B2	suhbat	Dün gece sarsıntıyı hissettin mi?		Kecha tunda yer qimirlaganini sezdingizmi?
+tr_b2_6_s2	erkak	B2	suhbat	Evet, lambalar sallandı. Çocuklar çok korktu.		Ha, chiroqlar tebranib ketdi. Bolalar juda qoʻrqdi.
+tr_b2_6_s3	ayol	B2	suhbat	Siz ne yaptınız?		Siz nima qildingiz?
+tr_b2_6_s4	erkak	B2	suhbat	Masanın altına girip başımızı koruduk ve sarsıntının bitmesini bekledik.		Stol ostiga kirib, boshimizni yopdik va silkinish toʻxtashini kutdik.
+tr_b2_6_s5	ayol	B2	suhbat	Çok doğru! Ben ise paniğe kapılıp asansöre koştum.		Juda toʻgʻri! Men esa vahimaga tushib, liftga yugurdim.
+tr_b2_6_s6	erkak	B2	suhbat	Asansöre binmek tehlikeli: Elektrik kesilirse mahsur kalırsın.		Liftga kirish xavfli: tok oʻchsa, qamalib qolasiz.
+tr_b2_6_s7	ayol	B2	suhbat	Artık biliyorum. Bir acil durum çantası da hazırladım.		Endi bilaman. Favqulodda sumka ham tayyorlab qoʻydim.
+tr_b2_6_s8	erkak	B2	suhbat	Aferin. Su, belge, ilaç ve feneri unutma.		Barakalla. Suv, hujjat, dori va fonar esdan chiqmasin.
+tr_b2_7_s1	erkak	B2	suhbat	Aziz, sofrada bile telefona bakıyorsun.		Aziz, dasturxon atrofida ham telefonga qarab oʻtiribsiz.
+tr_b2_7_s2	erkak	B2	suhbat	Affedersin, işten önemli bir mesaj bekliyorum.		Kechirasiz, ishdan muhim xabar kutyapman.
+tr_b2_7_s3	erkak	B2	suhbat	Dün de öyle demiştin. Günde kaç saat kullanıyorsun?		Kecha ham shunday degandingiz. Kuniga necha soat ishlatasiz?
+tr_b2_7_s4	erkak	B2	suhbat	Bakayım... Aa, altı saatmiş! İnanamıyorum.		Koʻrib chiqay... Oʻ, olti soat ekan! Ishonmayman.
+tr_b2_7_s5	erkak	B2	suhbat	Çoğu insan öyle. Ben de bildirimleri kapatarak kurtuldum.		Koʻpchilik shunday. Men ham bildirishnomalarni oʻchirib qutuldim.
+tr_b2_7_s6	erkak	B2	suhbat	Önemli bir şeyi kaçırmaktan korkmuyor musun?		Muhim narsani oʻtkazib yuborishdan qoʻrqmaysizmi?
+tr_b2_7_s7	erkak	B2	suhbat	Gerçekten önemliyse ararlar.		Haqiqatan muhim boʻlsa, qoʻngʻiroq qilishadi.
+tr_b2_7_s8	erkak	B2	suhbat	Mantıklı. Bu akşam telefonsuz oturacağım.		Mantiqan toʻgʻri. Bugun kechqurun telefonsiz oʻtiraman.
+tr_b2_8_s1	ayol	B2	suhbat	Biri fotoğrafımı sormadan paylaşmış.		Kimdir mening suratimni soʻramasdan joylabdi.
+tr_b2_8_s2	ayol	B2	suhbat	Gerçekten mi? Onu tanıyor musun?		Rostdanmi? Uni taniysizmi?
+tr_b2_8_s3	ayol	B2	suhbat	Evet, iş arkadaşım. Niyeti kötü değildi ama hoşuma gitmedi.		Ha, hamkasbim. Yomon niyati yoʻq edi, lekin menga yoqmadi.
+tr_b2_8_s4	ayol	B2	suhbat	Yoruma yazma, özel mesajla söyle. Böylece mahcup olmaz.		Izohda yozmang, shaxsiy xabarda ayting. Shunda uyalib qolmaydi.
+tr_b2_8_s5	ayol	B2	suhbat	Doğru. Herkesin önünde eleştirmek nezaketsizliktir.		Toʻgʻri. Omma oldida tanqid qilish odobdan emas.
+tr_b2_8_s6	ayol	B2	suhbat	Bana ise tanımadığım biri hakaret yazdı.		Menga esa bir notanish odam haqorat yozdi.
+tr_b2_8_s7	ayol	B2	suhbat	Cevap verdin mi?		Javob berdingizmi?
+tr_b2_8_s8	ayol	B2	suhbat	Hayır, engelledim. Bazen en iyi cevap susmaktır.		Yoʻq, blokladim. Baʼzan jim turish eng yaxshi javob.
+tr_b2_1_m1	erkak	B2	matn	Son yıllarda uzaktan eğitim tüm dünyada yaygınlaştı.		Soʻnggi yillarda masofaviy taʼlim butun dunyoda keng tarqaldi.
+tr_b2_1_m2	erkak	B2	matn	Başlıca avantajı, öğrencinin istediği yerde ve uygun zamanda çalışabilmesidir.		Uning asosiy afzalligi shundaki, talaba istalgan joyda va qulay vaqtda oʻqiy oladi.
+tr_b2_1_m3	erkak	B2	matn	Bununla birlikte bu yöntem güçlü bir disiplin ister.		Shu bilan birga, bu usul kuchli intizom talab qiladi.
+tr_b2_1_m4	erkak	B2	matn	Öğretmen yanlarında olmadığı için bazı öğrenciler dersi tamamlamıyor.		Oʻqituvchi yonida boʻlmagani uchun baʼzi talabalar darsni oxirigacha yetkazmaydi.
+tr_b2_1_m5	erkak	B2	matn	Bu nedenle birçok okul iki yöntemi birlikte kullanıyor.		Shuning uchun koʻp maktablar ikki usulni birga qoʻllamoqda.
+tr_b2_2_m1	erkak	B2	matn	Gençlik, insan hayatında en önemli kararların dönemidir.		Yoshlik — inson hayotidagi eng muhim qarorlar davri.
+tr_b2_2_m2	erkak	B2	matn	Meslek, ev ve aile soruları neredeyse aynı anda ortaya çıkar.		Kasb, turar joy va oila haqidagi savollar deyarli bir vaqtda paydo boʻladi.
+tr_b2_2_m3	erkak	B2	matn	Bazı gençler bu baskıdan zorlanır ve kendini başkalarıyla kıyaslar.		Baʼzi yoshlar bu bosimdan qiynaladi va oʻzini boshqalar bilan qiyoslaydi.
+tr_b2_2_m4	erkak	B2	matn	Oysa herkesin yolu ve hızı farklıdır.		Holbuki, har kimning yoʻli va tezligi boshqacha.
+tr_b2_2_m5	erkak	B2	matn	Toplum onlara hata yapma ve yeniden başlama fırsatı vermelidir.		Jamiyat ularga xato qilish va qayta boshlash imkonini berishi kerak.
+tr_b2_3_m1	erkak	B2	matn	Eski Yunan gezginleri görülmeye değer yedi yapının listesini hazırlamış.		Qadimgi yunon sayyohlari koʻrishga arziydigan yetti inshoot roʻyxatini tuzganlar.
+tr_b2_3_m2	erkak	B2	matn	Bunlardan bugüne yalnızca Gize'deki Büyük Piramit kalmış.		Ulardan bugungacha faqat Gizadagi katta ehrom saqlanib qolgan.
+tr_b2_3_m3	erkak	B2	matn	Diğerleri deprem, yangın ya da savaş yüzünden yok olmuş.		Qolganlari zilzila, yongʻin yoki urush tufayli yoʻq boʻlgan.
+tr_b2_3_m4	erkak	B2	matn	iki bin yedide yapılan oylamada yeni yedi harika seçildi.		2007-yilda oʻtkazilgan ovoz berishda yangi yetti moʻjiza tanlandi.
+tr_b2_3_m5	erkak	B2	matn	Böyle eserler tek bir halkın değil, bütün insanlığın sayılır.		Bunday yodgorliklar bir xalqniki emas, butun insoniyatniki hisoblanadi.
+tr_b2_4_m1	erkak	B2	matn	Sağlık denince yalnızca hasta olmamak anlaşılmaz.		Sogʻliq deganda faqat kasal boʻlmaslik tushunilmaydi.
+tr_b2_4_m2	erkak	B2	matn	Beden, ruh ve insan ilişkileri arasındaki dengedir.		U tana, ruh va insoniy munosabatlar oʻrtasidagi muvozanatdir.
+tr_b2_4_m3	erkak	B2	matn	Uzmanlar yeterli uykuyu ve günlük hareketi en önemli temel sayıyor.		Mutaxassislar yetarli uyqu va kundalik harakatni eng muhim asos deb biladi.
+tr_b2_4_m4	erkak	B2	matn	Ani değişiklikler uzun sürmez, küçük alışkanlıklar ise kalır.		Keskin oʻzgarishlar uzoq davom etmaydi, kichik odatlar esa qoladi.
+tr_b2_4_m5	erkak	B2	matn	Bu yüzden aynı anda yalnızca bir alışkanlığı değiştirmek daha iyidir.		Shu sababli bir vaqtda faqat bitta odatni oʻzgartirgan maʼqul.
+tr_b2_5_m1	erkak	B2	matn	Bilim insanlarına göre dünyanın ortalama sıcaklığı yavaş yavaş yükseliyor.		Olimlarning aytishicha, Yer yuzidagi oʻrtacha harorat asta-sekin koʻtarilmoqda.
+tr_b2_5_m2	erkak	B2	matn	Bunun başlıca nedeni petrol, gaz ve kömür yakılınca çıkan gazlardır.		Buning asosiy sababi — neft, gaz va koʻmir yoqilganda chiqadigan gazlar.
+tr_b2_5_m3	erkak	B2	matn	Sonuçta buzullar eriyor, kuraklık ve seller artıyor.		Natijada muzliklar erimoqda, qurgʻoqchilik va suv toshqinlari koʻpaymoqda.
+tr_b2_5_m4	erkak	B2	matn	Değişimi tamamen durdurmak zor ama yavaşlatmak mümkün.		Oʻzgarishni butunlay toʻxtatish qiyin, lekin uni sekinlashtirish mumkin.
+tr_b2_5_m5	erkak	B2	matn	Bunun için hem hükümetler hem de sıradan insanlar sorumluluğu paylaşmalıdır.		Buning uchun hukumatlar ham, oddiy odamlar ham masʼuliyatni boʻlishishi kerak.
+tr_b2_6_m1	erkak	B2	matn	Doğal afetleri durduramayız ama onlara hazırlanabiliriz.		Tabiiy ofatlarni toʻxtata olmaymiz, ammo ularga tayyorlana olamiz.
+tr_b2_6_m2	erkak	B2	matn	Sağlam binalar ve erken uyarı binlerce insanın hayatını kurtarır.		Mustahkam bino va erta ogohlantirish minglab odamning hayotini saqlaydi.
+tr_b2_6_m3	erkak	B2	matn	Her aile buluşma yerini ve önemli numaraları önceden belirlemelidir.		Har bir oila uchrashish joyini va muhim raqamlarni oldindan kelishib olishi lozim.
+tr_b2_6_m4	erkak	B2	matn	Afetten sonra en büyük yardımı çoğu zaman komşular yapar.		Ofatdan keyin eng koʻp yordamni koʻpincha qoʻshnilar beradi.
+tr_b2_6_m5	erkak	B2	matn	Bu yüzden dayanışma içindeki bir mahalle en iyi korumadır.		Shuning uchun ahil mahalla — eng yaxshi himoya.
+tr_b2_7_m1	erkak	B2	matn	Telefon hayatımızı kolaylaştırdı, bu inkâr edilemez.		Telefon hayotimizni yengillashtirdi, buni inkor etib boʻlmaydi.
+tr_b2_7_m2	erkak	B2	matn	Ancak aşırı kullanılırsa uykuya, göze ve dikkate zarar verir.		Biroq meʼyoridan ortiq ishlatilsa, u uyqu, koʻz va diqqatga zarar yetkazadi.
+tr_b2_7_m3	erkak	B2	matn	Çocuklar için tehlike daha büyük, çünkü alışkanlıkları yeni oluşuyor.		Bolalar uchun xavf yanada katta, chunki ularda odatlar endi shakllanmoqda.
+tr_b2_7_m4	erkak	B2	matn	Yasaklamaktansa aile için ortak kural koymak daha yararlıdır.		Taqiqlashdan koʻra, oila uchun umumiy qoida kiritish foydaliroq.
+tr_b2_7_m5	erkak	B2	matn	Büyüklerin uymadığı kurala çocuklar da uymaz.		Kattalar oʻzi amal qilmagan qoidaga bolalar ham amal qilmaydi.
+tr_b2_8_m1	erkak	B2	matn	Yazdığımız her ekranın arkasında gerçek bir insan vardır.		Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.
+tr_b2_8_m2	erkak	B2	matn	Yüzüne söyleyemeyeceğimiz bir şeyi ona yazmamak gerekir.		Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.
+tr_b2_8_m3	erkak	B2	matn	Bir haberi paylaşmadan önce kaynağını kontrol etmek gerekir.		Xabarni ulashishdan oldin uning manbasini tekshirish lozim.
+tr_b2_8_m4	erkak	B2	matn	Silinen bir yazı bile birinin telefonunda kalabilir.		Oʻchirilgan yozuv ham kimningdir telefonida saqlanib qolishi mumkin.
+tr_b2_8_m5	erkak	B2	matn	Nezaket ekran arkasında da nezakettir.		Odob — ekran ortida ham odob.
+tr_b2_1_q1	erkak	B2	qoida	Evde çalışmayı seviyorum.		Uyda ishlashni yaxshi koʻraman.
+tr_b2_1_q2	erkak	B2	qoida	Derse katılmanız önemli.		Darsga qatnashishingiz muhim.
+tr_b2_1_q3	erkak	B2	qoida	Soru sormaktan çekinmeyin.		Savol berishdan tortinmang.
+tr_b2_1_q4	erkak	B2	qoida	Öğretmen beklememizi istedi.		Oʻqituvchi kutishimizni soʻradi.
+tr_b2_2_q1	erkak	B2	qoida	Risk alan gençler çok şey öğrenir.		Tavakkal qiladigan yoshlar koʻp narsa oʻrganadi.
+tr_b2_2_q2	erkak	B2	qoida	Verdiği karar doğruydu.		U qabul qilgan qaror toʻgʻri edi.
+tr_b2_2_q3	erkak	B2	qoida	Hayalini kurduğum iş bu.		Men orzu qilgan ish shu.
+tr_b2_2_q4	erkak	B2	qoida	Söyleyecek sözüm var.		Aytadigan gapim bor.
+tr_b2_3_q1	erkak	B2	qoida	Bu köprü on altıncı yüzyılda yapılmıştır.		Bu koʻprik oʻn oltinchi asrda qurilgan.
+tr_b2_3_q2	erkak	B2	qoida	Duvarın uzaydan görüldüğü söylenir.		Devor kosmosdan koʻrinadi, deyishadi.
+tr_b2_3_q3	erkak	B2	qoida	Eser dünya mirası sayılıyor.		Yodgorlik jahon merosi hisoblanadi.
+tr_b2_3_q4	erkak	B2	qoida	Kule yeniden onarılacak.		Minora qayta taʼmirlanadi.
+tr_b2_4_q1	erkak	B2	qoida	Erken yatmakta fayda var.		Erta yotgan foydali.
+tr_b2_4_q2	erkak	B2	qoida	Biraz dinlenseniz iyi olur.		Biroz dam olsangiz yaxshi boʻladi.
+tr_b2_4_q3	erkak	B2	qoida	Asansöre binmektense yürürüm.		Liftga chiqqandan koʻra piyoda yuraman.
+tr_b2_4_q4	erkak	B2	qoida	Şekeri azaltmaya çalışıyorum.		Shakarni kamaytirishga harakat qilyapman.
+tr_b2_5_q1	erkak	B2	qoida	Kuraklık nedeniyle ürün azaldı.		Qurgʻoqchilik tufayli hosil kamaydi.
+tr_b2_5_q2	erkak	B2	qoida	Buzullar eridiğinden dolayı deniz yükseliyor.		Muzliklar erigani uchun dengiz koʻtarilyapti.
+tr_b2_5_q3	erkak	B2	qoida	Araştırma sonucunda yeni bir çözüm bulundu.		Tadqiqot natijasida yangi yechim topildi.
+tr_b2_5_q4	erkak	B2	qoida	Hava kirlendikçe hastalıklar artıyor.		Havo ifloslangani sari kasalliklar koʻpaymoqda.
+tr_b2_6_q1	erkak	B2	qoida	Işıklar kapalı, gitmiş olmalılar.		Chiroqlar oʻchiq, ketishgan boʻlsa kerak.
+tr_b2_6_q2	erkak	B2	qoida	Uyarıyı duymamış olabilir.		Ogohlantirishni eshitmagan boʻlishi mumkin.
+tr_b2_6_q3	erkak	B2	qoida	Tam çıkacaktım ki deprem oldu.		Endi chiqmoqchi edim, zilzila boʻldi.
+tr_b2_6_q4	erkak	B2	qoida	Merdivenden inmeliydin.		Zinadan tushishing kerak edi.
+tr_b2_7_q1	erkak	B2	qoida	Yorgun olduğu hâlde telefona bakıyor.		Charchaganiga qaramay, telefonga qarayapti.
+tr_b2_7_q2	erkak	B2	qoida	Söz vermesine rağmen gelmedi.		Vaʼda berganiga qaramay, kelmadi.
+tr_b2_7_q3	erkak	B2	qoida	Bildirimleri kapatmazsam çalışamam.		Bildirishnomalarni oʻchirmasam, ishlay olmayman.
+tr_b2_7_q4	erkak	B2	qoida	Telefonsuz yaşamaya alıştım.		Telefonsiz yashashga koʻnikdim.
+tr_b2_8_q1	erkak	B2	qoida	Yorumu silmemi istedi.		Izohni oʻchirishimni soʻradi.
+tr_b2_8_q2	erkak	B2	qoida	Onu tanıyıp tanımadığımı sordu.		Uni tanish-tanimasligimni soʻradi.
+tr_b2_8_q3	erkak	B2	qoida	Haberin doğru olmadığını açıkladılar.		Xabar notoʻgʻriligini bildirishdi.
+tr_b2_8_q4	erkak	B2	qoida	Bir daha yapmayacağına söz verdi.		Boshqa qilmaslikka vaʼda berdi.
+tr_b2_1_t1	erkak	B2	mashq	Uzaktan eğitimde zaman seçmek daha kolaydır.		Masofaviy taʼlimda vaqtni tanlash osonroq.
+tr_b2_1_t2	erkak	B2	mashq	Bütün öğrenciler kursu tamamlıyor.		Barcha talabalar kursni oxirigacha tugatadi.
+tr_b2_1_t3	erkak	B2	mashq	Birçok okul iki yöntemi de kullanıyor.		Koʻp maktablar ikkala usuldan foydalanadi.
+tr_b2_1_d1	erkak	B2	mashq	Sizin için hangi yöntem daha uygun ve neden?		Siz uchun qaysi usul qulayroq va nega?
+tr_b2_2_t1	erkak	B2	mashq	Gençlikte önemli karar az olur.		Yoshlikda muhim qarorlar kam boʻladi.
+tr_b2_2_t2	erkak	B2	mashq	Bazı gençler kendini başkalarıyla kıyaslar.		Baʼzi yoshlar oʻzini boshqalar bilan qiyoslaydi.
+tr_b2_2_t3	erkak	B2	mashq	Herkesin hızı farklıdır.		Har kimning tezligi har xil.
+tr_b2_2_d1	erkak	B2	mashq	Yirmi yaşınıza dönseniz neyi farklı yapardınız?		Yigirma yoshingizga qaytsangiz, nimani boshqacha qilardingiz?
+tr_b2_3_t1	erkak	B2	mashq	Gize'deki Büyük Piramit hâlâ ayakta.		Gizadagi katta ehrom hozir ham turibdi.
+tr_b2_3_t2	erkak	B2	mashq	İlk listede on yapı vardı.		Birinchi roʻyxatda oʻnta inshoot bor edi.
+tr_b2_3_t3	erkak	B2	mashq	Yeni harikalar oylamayla seçildi.		Yangi moʻjizalar ovoz berish yoʻli bilan tanlangan.
+tr_b2_3_d1	erkak	B2	mashq	Ülkenizdeki hangi eseri bu listeye eklerdiniz?		Yurtingizdagi qaysi yodgorlikni bu roʻyxatga qoʻshardingiz?
+tr_b2_4_t1	erkak	B2	mashq	Sağlık yalnızca bedene bağlıdır.		Sogʻliq faqat tanaga bogʻliq.
+tr_b2_4_t2	erkak	B2	mashq	Yeterince uyumak önemlidir.		Yetarli uxlash muhim.
+tr_b2_4_t3	erkak	B2	mashq	Bütün alışkanlıkları aynı anda değiştirmek gerekir.		Hamma odatni birdaniga oʻzgartirish kerak.
+tr_b2_4_d1	erkak	B2	mashq	Hangi alışkanlığınızı değiştirmek istersiniz?		Qaysi odatingizni oʻzgartirmoqchisiz?
+tr_b2_5_t1	erkak	B2	mashq	Buzullar eriyor.		Muzliklar erimoqda.
+tr_b2_5_t2	erkak	B2	mashq	İklim değişikliğini yavaşlatmak imkânsızdır.		Iqlim oʻzgarishini sekinlashtirib boʻlmaydi.
+tr_b2_5_t3	erkak	B2	mashq	Yalnızca hükümetler sorumludur.		Faqat hukumatlar masʼul.
+tr_b2_5_d1	erkak	B2	mashq	Şehrinizde hava nasıl değişti?		Shahringizda ob-havo qanday oʻzgardi?
+tr_b2_6_t1	erkak	B2	mashq	Deprem sırasında asansöre binmek gerekir.		Zilzila paytida liftga kirish kerak.
+tr_b2_6_t2	erkak	B2	mashq	Aile buluşma yerini önceden bilmelidir.		Oila uchrashish joyini oldindan bilishi kerak.
+tr_b2_6_t3	erkak	B2	mashq	Komşular çoğu zaman çok yardım eder.		Qoʻshnilar koʻpincha katta yordam beradi.
+tr_b2_6_d1	erkak	B2	mashq	Aileniz acil duruma hazır mı?		Oilangiz favqulodda holatga tayyormi?
+tr_b2_7_t1	erkak	B2	mashq	Metne göre telefonun hiç yararı yoktur.		Matnga koʻra, telefonning hech foydasi yoʻq.
+tr_b2_7_t2	erkak	B2	mashq	Ortak kural yasaktan daha yararlıdır.		Umumiy qoida taqiqdan foydaliroq.
+tr_b2_7_t3	erkak	B2	mashq	Çocuklar büyükleri örnek alır.		Bolalar kattalardan namuna oladi.
+tr_b2_7_d1	erkak	B2	mashq	Bir gün telefonsuz yaşayabilir misiniz?		Telefonsiz bir kun yashay olasizmi?
+tr_b2_8_t1	erkak	B2	mashq	Haberin kaynağını kontrol etmek gerekir.		Xabar manbasini tekshirish kerak.
+tr_b2_8_t2	erkak	B2	mashq	Silinen yazı tamamen yok olur.		Oʻchirilgan yozuv butunlay yoʻqoladi.
+tr_b2_8_t3	erkak	B2	mashq	İnternette kaba olmak serbesttir.		Internetda qoʻpollik qilish mumkin.
+tr_b2_8_d1	erkak	B2	mashq	Hakaret içeren bir yoruma nasıl cevap verirdiniz?		Haqoratli izohga qanday javob berardingiz?
+tr_b2_9_l1	erkak	B2+	ibora	yapay zekâ		sunʼiy intellekt (SI)
+tr_b2_9_l2	erkak	B2+	ibora	görev		vazifa (bajariladigan)
+tr_b2_9_l3	erkak	B2+	ibora	iş imkânı		ish oʻrni
+tr_b2_9_l4	erkak	B2+	ibora	değişim süreci		almashinuv (almashtirish jarayoni)
+tr_b2_9_l5	erkak	B2+	ibora	yaratıcılık		ijodkorlik
+tr_b2_9_l6	erkak	B2+	ibora	veri		maʼlumotlar
+tr_b2_9_l7	erkak	B2+	ibora	güvenilir		ishonchli
+tr_b2_9_l8	erkak	B2+	ibora	analiz		tahlil
+tr_b2_9_l9	erkak	B2+	ibora	öngörmek		oldindan aytmoq
+tr_b2_9_l10	erkak	B2+	ibora	gizlilik		maxfiylik
+tr_b2_9_l11	erkak	B2+	ibora	kararı etkilemek		qarorga taʼsir qilmoq
+tr_b2_9_l12	erkak	B2+	ibora	gelişme		rivojlanish
+tr_b2_10_l1	erkak	B2+	ibora	okuma alışkanlığı		mutolaa
+tr_b2_10_l2	erkak	B2+	ibora	yazar		yozuvchi
+tr_b2_10_l3	erkak	B2+	ibora	kahraman		qahramon (asardagi)
+tr_b2_10_l4	erkak	B2+	ibora	hayal gücü		tasavvur
+tr_b2_10_l5	erkak	B2+	ibora	eser		asar
+tr_b2_10_l6	erkak	B2+	ibora	etkileyici		taʼsirli
+tr_b2_10_l7	erkak	B2+	ibora	içerik		mazmun
+tr_b2_10_l8	erkak	B2+	ibora	bölüm		bob
+tr_b2_10_l9	erkak	B2+	ibora	kütüphane		kutubxona
+tr_b2_10_l10	erkak	B2+	ibora	dünya görüşü		dunyoqarash
+tr_b2_10_l11	erkak	B2+	ibora	sabretmek		sabr qilmoq
+tr_b2_10_l12	erkak	B2+	ibora	önermek		tavsiya etmoq
+tr_b2_11_l1	erkak	B2+	ibora	ev işleri		uy yumushlari
+tr_b2_11_l2	erkak	B2+	ibora	emek		mehnat
+tr_b2_11_l3	erkak	B2+	ibora	paylaştırmak		taqsimlamoq
+tr_b2_11_l4	erkak	B2+	ibora	adil		adolatli
+tr_b2_11_l5	erkak	B2+	ibora	feda etmek		qurbon qilmoq (voz kechmoq)
+tr_b2_11_l6	erkak	B2+	ibora	öncelik		ustuvor vazifa
+tr_b2_11_l7	erkak	B2+	ibora	yıllık izin		taʼtil (mehnat taʼtili)
+tr_b2_11_l8	erkak	B2+	ibora	fazla mesai		qoʻshimcha ish vaqti
+tr_b2_11_l9	erkak	B2+	ibora	ilişki		munosabat
+tr_b2_11_l10	erkak	B2+	ibora	terbiye		tarbiya
+tr_b2_11_l11	erkak	B2+	ibora	uzlaşma		kelishuv
+tr_b2_11_l12	erkak	B2+	ibora	pişman olmak		pushaymon boʻlmoq
+tr_b2_12_l1	erkak	B2+	ibora	turizm sektörü		sayyohlik
+tr_b2_12_l2	erkak	B2+	ibora	gelir		daromad
+tr_b2_12_l3	erkak	B2+	ibora	yerel halk		mahalliy aholi
+tr_b2_12_l4	erkak	B2+	ibora	değer		qadriyat
+tr_b2_12_l5	erkak	B2+	ibora	el sanatları		hunarmandchilik
+tr_b2_12_l6	erkak	B2+	ibora	kalabalık		gavjum
+tr_b2_12_l7	erkak	B2+	ibora	özgün		asl
+tr_b2_12_l8	erkak	B2+	ibora	hatıra eşyası		esdalik
+tr_b2_12_l9	erkak	B2+	ibora	manzara		manzara
+tr_b2_12_l10	erkak	B2+	ibora	rehber		yoʻriqnoma
+tr_b2_12_l11	erkak	B2+	ibora	çekmek		jalb qilmoq
+tr_b2_12_l12	erkak	B2+	ibora	deneyim edinmek		tajriba orttirmoq
+tr_b2_13_l1	erkak	B2+	ibora	sermaye		sarmoya
+tr_b2_13_l2	erkak	B2+	ibora	kâr		foyda (daromaddan qolgan)
+tr_b2_13_l3	erkak	B2+	ibora	zarar		zarar (savdoda)
+tr_b2_13_l4	erkak	B2+	ibora	rekabet		raqobat
+tr_b2_13_l5	erkak	B2+	ibora	gider		xarajat
+tr_b2_13_l6	erkak	B2+	ibora	talep		talab
+tr_b2_13_l7	erkak	B2+	ibora	arz		taklif (bozorda)
+tr_b2_13_l8	erkak	B2+	ibora	borç		qarz
+tr_b2_13_l9	erkak	B2+	ibora	vergi		soliq
+tr_b2_13_l10	erkak	B2+	ibora	güven		ishonch
+tr_b2_13_l11	erkak	B2+	ibora	genişletmek		kengaytirmoq
+tr_b2_13_l12	erkak	B2+	ibora	kaliteyi artırmak		sifatni oshirmoq
+tr_b2_14_l1	erkak	B2+	ibora	değer vermek		qadrlamoq
+tr_b2_14_l2	erkak	B2+	ibora	telaş		shoshqaloqlik
+tr_b2_14_l3	erkak	B2+	ibora	içinde bulunduğumuz an		bugungi kun, hozir
+tr_b2_14_l4	erkak	B2+	ibora	geçmiş		oʻtmish
+tr_b2_14_l5	erkak	B2+	ibora	gelecek		kelajak
+tr_b2_14_l6	erkak	B2+	ibora	mutluluk		baxt
+tr_b2_14_l7	erkak	B2+	ibora	huzur		xotirjamlik
+tr_b2_14_l8	erkak	B2+	ibora	ulaşmak		erishmoq
+tr_b2_14_l9	erkak	B2+	ibora	kanaat		qanoat
+tr_b2_14_l10	erkak	B2+	ibora	minnettarlık		minnatdorlik
+tr_b2_14_l11	erkak	B2+	ibora	anlam		maʼno
+tr_b2_14_l12	erkak	B2+	ibora	fırsatı kaçırmak		imkonni boy bermoq
+tr_b2_9_s1	erkak	B2+	suhbat	Raporunu yapay zekâ mı yazdı? Çok akıcı olmuş.		Hisobotingizni sunʼiy intellekt yozdimi? Juda silliq chiqibdi.
+tr_b2_9_s2	ayol	B2+	suhbat	Planını ben yaptım, o yalnızca üslubu düzeltti.		Rejasini oʻzim tuzdim, u faqat uslubini tuzatdi.
+tr_b2_9_s3	erkak	B2+	suhbat	İçindeki rakamları kontrol ettin mi? Bazen kendinden emin yanılıyor.		Undagi raqamlarni tekshirdingizmi? U baʼzan ishonch bilan yanglishadi.
+tr_b2_9_s4	ayol	B2+	suhbat	Tabii. Üç hatasını buldum.		Albatta. Uchta xatosini topdim.
+tr_b2_9_s5	erkak	B2+	suhbat	Yine de bir sorum var: İşimizi elimizden almaz mı?		Baribir, menda bitta savol bor: u bizning ishimizni olib qoʻymaydimi?
+tr_b2_9_s6	ayol	B2+	suhbat	Bazı görevleri alacak ama yeni meslekler de doğacak.		Baʼzi vazifalarni oladi, lekin yangi kasblar ham paydo boʻladi.
+tr_b2_9_s7	erkak	B2+	suhbat	Demek ki onu kullanmayı bilen kazanacak.		Demak, undan foydalanishni bilgan odam yutadi.
+tr_b2_9_s8	ayol	B2+	suhbat	Evet, yeter ki son karar insanda kalsın.		Ha, sharti shuki, oxirgi qaror insonda qolsin.
+tr_b2_10_s1	ayol	B2+	suhbat	En son ne zaman basılı kitap okudun?		Oxirgi marta qachon qogʻoz kitob oʻqigansiz?
+tr_b2_10_s2	erkak	B2+	suhbat	Doğrusunu istersen hatırlamıyorum. Video izlemek bana daha kolay geliyor.		Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.
+tr_b2_10_s3	ayol	B2+	suhbat	Video hazır görüntü verir, kitapta ise görüntüyü sen yaratırsın.		Video tayyor tasvirni beradi, kitobda esa uni oʻzingiz yaratasiz.
+tr_b2_10_s4	erkak	B2+	suhbat	Güzel söz ama ben üçüncü sayfada uyuyakalıyorum.		Chiroyli gap, lekin men uchinchi sahifada uxlab qolaman.
+tr_b2_10_s5	ayol	B2+	suhbat	Belki kitabı yanlış seçiyorsundur. Neler ilgini çeker?		Balki kitobni notoʻgʻri tanlayotgandirsiz. Nimalar qiziqtiradi?
+tr_b2_10_s6	erkak	B2+	suhbat	Seyahat ve tarih.		Sayohat va tarix.
+tr_b2_10_s7	ayol	B2+	suhbat	O zaman bir gezginin günlüğüyle başla. Bölümleri kısa, kendisi sürükleyici.		Unda sayyohning kundaligidan boshlang. Boblari qisqa, oʻzi hayajonli.
+tr_b2_10_s8	erkak	B2+	suhbat	Peki, günde on sayfaya söz veriyorum.		Mayli, kuniga oʻn sahifaga vaʼda beraman.
+tr_b2_11_s1	erkak	B2+	suhbat	Bana daha yüksek bir pozisyon teklif ettiler.		Menga yuqori lavozim taklif qilishdi.
+tr_b2_11_s2	ayol	B2+	suhbat	Tebrikler! Neden sevinmiyorsun?		Tabriklayman! Nega xursand emassiz?
+tr_b2_11_s3	erkak	B2+	suhbat	Çünkü haftada üç gün başka şehirde olmam gerekiyor.		Chunki haftada uch kun boshqa shaharda boʻlishim kerak.
+tr_b2_11_s4	ayol	B2+	suhbat	Çocukların daha küçük, değil mi?		Farzandlaringiz hali kichkina, shundaymi?
+tr_b2_11_s5	erkak	B2+	suhbat	Evet. Maaş iki katı ama çocuklukları geri gelmez.		Ha. Maosh ikki baravar koʻp, lekin ularning bolaligi qaytmaydi.
+tr_b2_11_s6	ayol	B2+	suhbat	Eşinle konuştun mu?		Xotiningiz bilan maslahatlashdingizmi?
+tr_b2_11_s7	erkak	B2+	suhbat	Kararı bana bıraktı ama gözlerinde endişeyi gördüm.		U qarorni oʻzimga qoldirdi, ammo koʻzlarida xavotirni koʻrdim.
+tr_b2_11_s8	ayol	B2+	suhbat	Müdüründen kısmen uzaktan çalışmayı iste.		Rahbaringizdan qisman masofadan ishlashni soʻrab koʻring.
+tr_b2_12_s1	ayol	B2+	suhbat	Yabancı bir arkadaşım Semerkant'a geliyor. Neler göstereyim?		Xorijlik doʻstim Samarqandga kelyapti. Nimalarni koʻrsatay?
+tr_b2_12_s2	erkak	B2+	suhbat	Registan'ı herkes gösterir. Sen onu kâğıt atölyesine götür.		Registonni hamma koʻrsatadi. Siz uni qogʻoz ustaxonasiga olib boring.
+tr_b2_12_s3	ayol	B2+	suhbat	Kâğıt atölyesi mi? Orada ilginç ne var?		Qogʻoz ustaxonasi? U yerda nima qiziq?
+tr_b2_12_s4	erkak	B2+	suhbat	Dut ağacından eski yöntemle kâğıt yapıyorlar, kendisi de deneyebilir.		Tut daraxtidan qadimiy usulda qogʻoz tayyorlashadi, oʻzi ham qilib koʻradi.
+tr_b2_12_s5	ayol	B2+	suhbat	Harika! Peki öğle yemeği için?		Ajoyib! Tushlik uchun-chi?
+tr_b2_12_s6	erkak	B2+	suhbat	Restorana değil, evine davet et. Bu unutulmaz olur.		Restoranga emas, uyingizga taklif qiling. Bu unutilmas boʻladi.
+tr_b2_12_s7	ayol	B2+	suhbat	Doğru, insanlar yeri değil, oradaki sıcaklığı hatırlar.		Toʻgʻri, odamlar joyni emas, u yerdagi mehrni eslab qoladi.
+tr_b2_12_s8	erkak	B2+	suhbat	Aynen öyle. Hatıra olarak da kendi yaptığı kâğıdı götürür!		Aynan shunday. Esdalikka esa oʻzi yasagan qogʻozni olib ketadi!
+tr_b2_13_s1	erkak	B2+	suhbat	Çocuk ayakkabısı dükkânı açmak istiyorum. Ne dersin?		Bolalar poyabzali doʻkonini ochmoqchiman. Fikringiz qanday?
+tr_b2_13_s2	erkak	B2+	suhbat	Fikir güzel. Piyasayı araştırdın mı?		Gʻoya yaxshi. Bozorni oʻrgandingizmi?
+tr_b2_13_s3	erkak	B2+	suhbat	Mahallemizde böyle iki dükkân var ama kaliteleri düşük.		Mahallamizda ikkita shunday doʻkon bor, lekin sifati past.
+tr_b2_13_s4	erkak	B2+	suhbat	O zaman kaliteyle öne çıkabilirsin. Peki sermaye?		Demak, sifat bilan ajralib turishingiz mumkin. Sarmoya-chi?
+tr_b2_13_s5	erkak	B2+	suhbat	Yarısı var, kalanını borç alsam mı diyorum.		Yarmi bor, qolganini qarzga olsammi deyapman.
+tr_b2_13_s6	erkak	B2+	suhbat	Önce küçük başla. Borç kârı yer bitirir.		Avval kichikroq boshlang. Qarz foydani yeb qoʻyadi.
+tr_b2_13_s7	erkak	B2+	suhbat	Belki başta internetten satmam daha iyidir?		Balki dastlab internet orqali sotganim maʼquldir?
+tr_b2_13_s8	erkak	B2+	suhbat	Çok doğru: Kira yok, hatanın bedeli de düşük.		Juda toʻgʻri: ijara haqi yoʻq, xatoning narxi ham arzon.
+tr_b2_14_s1	ayol	B2+	suhbat	O kadar liste yapıyorum ama gün sonunda yarısı kalıyor.		Shuncha roʻyxat tuzaman, lekin kun oxirida yarmi qolib ketadi.
+tr_b2_14_s2	ayol	B2+	suhbat	Listende kaç iş var?		Roʻyxatingizda nechta ish bor?
+tr_b2_14_s3	ayol	B2+	suhbat	Bugün yirmi taneydi.		Bugun yigirmata edi.
+tr_b2_14_s4	ayol	B2+	suhbat	Yirmi iş plan değil, hayaldir. Ben üçünü seçiyorum.		Yigirmata ish — bu reja emas, orzu. Men uchtasini tanlayman.
+tr_b2_14_s5	ayol	B2+	suhbat	Ya kalanlar?		Qolganlari-chi?
+tr_b2_14_s6	ayol	B2+	suhbat	Önemliyse yarına kalır. Değilse kendiliğinden kaybolur.		Muhim boʻlsa, ertaga kiradi. Muhim boʻlmasa, oʻzi yoʻqoladi.
+tr_b2_14_s7	ayol	B2+	suhbat	Söylemesi kolay. Ben hep geç kalıyormuşum gibi hissediyorum.		Aytish oson. Men esa doim ulgurmayotgandekman.
+tr_b2_14_s8	ayol	B2+	suhbat	Zaman yönetimi daha çok çalışmak değil, gereksizden vazgeçmektir.		Vaqtni boshqarish koʻproq ishlash emas, keraksizidan voz kechishdir.
+tr_b2_9_m1	erkak	B2+	matn	Yapay zekâ, normalde insan aklı gerektiren görevleri yerine getirir.		Sunʼiy intellekt odatda inson aqlini talab qiladigan vazifalarni bajaradi.
+tr_b2_9_m2	erkak	B2+	matn	Tıpta hastalığın erken teşhisine, sanayide maliyetin düşmesine yardımcı oluyor.		U tibbiyotda kasallikni erta aniqlashga, sanoatda esa xarajatni kamaytirishga yordam bermoqda.
+tr_b2_9_m3	erkak	B2+	matn	Ancak öğrendiği veriler yanlışsa vardığı sonuç da yanlış olur.		Ammo u oʻrgangan maʼlumotlar notoʻgʻri boʻlsa, xulosasi ham notoʻgʻri chiqadi.
+tr_b2_9_m4	erkak	B2+	matn	Ayrıca hatadan kimin sorumlu olacağı sorusu hâlâ açık.		Bundan tashqari, xato uchun kim javob beradi, degan savol ochiq qolmoqda.
+tr_b2_9_m5	erkak	B2+	matn	Teknoloji ne kadar güçlenirse insanın sorumluluğu o kadar artar.		Texnologiya qanchalik kuchaysa, insonning masʼuliyati shunchalik ortadi.
+tr_b2_10_m1	erkak	B2+	matn	Kitap okuyan insan bir ömürde birkaç hayat yaşar.		Kitob oʻqigan odam bir umrda bir necha hayot kechiradi.
+tr_b2_10_m2	erkak	B2+	matn	Dünyaya başka çağların ve başka ülkelerin insanlarının gözüyle bakar.		U oʻzga davr va oʻzga yurt odamlarining koʻzi bilan dunyoga qaraydi.
+tr_b2_10_m3	erkak	B2+	matn	Bu yüzden okumak yalnızca bilgiyi değil, empatiyi de artırır.		Shuning uchun mutolaa nafaqat bilimni, balki hamdardlikni ham oshiradi.
+tr_b2_10_m4	erkak	B2+	matn	Vakitsizlik çoğu zaman bahanedir: On beş dakika herkeste bulunur.		Vaqt yoʻqligi koʻpincha bahona: oʻn besh daqiqa hammada topiladi.
+tr_b2_10_m5	erkak	B2+	matn	Önemli olan kaç kitap okuduğunuz değil, onlardan ne aldığınızdır.		Muhimi nechta kitob oʻqiganingiz emas, ulardan nima olganingizdir.
+tr_b2_11_m1	erkak	B2+	matn	İş ile aile arasında kusursuz bir denge neredeyse yoktur.		Ish va oila oʻrtasida mukammal muvozanat deyarli uchramaydi.
+tr_b2_11_m2	erkak	B2+	matn	Bazı haftalar iş, bazı haftalar aile daha çok ilgi ister.		Baʼzi haftalarda ish, baʼzilarida esa oila koʻproq eʼtibor talab qiladi.
+tr_b2_11_m3	erkak	B2+	matn	Sorun, bir taraf sürekli kaybedince başlar.		Muammo bir tomon doim yutqazganda boshlanadi.
+tr_b2_11_m4	erkak	B2+	matn	Ev işlerini adil paylaşan ailelerde kavga daha az olur.		Uy yumushlarini adolatli taqsimlagan oilalarda janjal kamroq boʻladi.
+tr_b2_11_m5	erkak	B2+	matn	Yıllar sonra insanlar çoğunlukla fazla çalıştıklarına pişman olur, aileleriyle oturduklarına değil.		Yillar oʻtib, odamlar koʻpincha ortiqcha ishlaganiga pushaymon boʻladi, oilasi bilan oʻtirganiga emas.
+tr_b2_12_m1	erkak	B2+	matn	Turizm birçok şehir için başlıca gelir kaynağıdır.		Turizm koʻplab shaharlar uchun asosiy daromad manbai hisoblanadi.
+tr_b2_12_m2	erkak	B2+	matn	İstihdam yaratır ve unutulan zanaatları yeniden canlandırır.		U ish oʻrinlari yaratadi va unutilayotgan hunarlarni qayta tiriltiradi.
+tr_b2_12_m3	erkak	B2+	matn	Ancak turistler aşırı artarsa fiyatlar yükselir ve yerel halk zorlanır.		Lekin sayyohlar haddan ziyod koʻpaysa, narxlar oshadi va mahalliy aholi qiynaladi.
+tr_b2_12_m4	erkak	B2+	matn	Bu nedenle bazı şehirler günlük ziyaretçi sayısını sınırlamaya başladı.		Shu bois baʼzi shaharlar kunlik mehmonlar sonini cheklay boshladi.
+tr_b2_12_m5	erkak	B2+	matn	İyi turist bir yerden fotoğraf götürür, çöp bırakmaz.		Yaxshi sayyoh joydan surat olib ketadi, axlat qoldirmaydi.
+tr_b2_13_m1	erkak	B2+	matn	Sevgili genç girişimci, bu mektup sana on yıllık bir deneyimden yazıldı.		Hurmatli yosh tadbirkor, bu maktub senga oʻn yillik tajribadan yozilgan.
+tr_b2_13_m2	erkak	B2+	matn	İlk dükkânım kapandığında hayatımın bittiğini sanmıştım.		Birinchi doʻkonim yopilganda, hayotim tugadi deb oʻylagan edim.
+tr_b2_13_m3	erkak	B2+	matn	Aslında o başarısızlık bana müşteriyi dinlemeyi öğretti.		Aslida oʻsha muvaffaqiyatsizlik menga mijozni tinglashni oʻrgatdi.
+tr_b2_13_m4	erkak	B2+	matn	Bir kere aldanan müşteri dönmez, memnun müşteri ise arkadaşını da getirir.		Bir marta aldangan xaridor qaytmaydi, mamnun xaridor esa doʻstini ham olib keladi.
+tr_b2_13_m5	erkak	B2+	matn	Acele etme, hesabını düzgün tut ve sözünde dur.		Shoshilma, hisob-kitobni aniq yurit va soʻzingda tur.
+tr_b2_14_m1	erkak	B2+	matn	Sevgili öğrenci, bu derse kadar geldin.		Aziz oʻquvchi, sen shu darsgacha yetib kelding.
+tr_b2_14_m2	erkak	B2+	matn	Bir zamanlar basit bir selamı bile zorlanarak söylediğini hatırla.		Bir paytlar oddiy salomni ham qiynalib aytganingni esla.
+tr_b2_14_m3	erkak	B2+	matn	Bugün ise koca bir mektubu anlayarak okuyorsun.		Bugun esa butun bir maktubni tushunib oʻqiyapsan.
+tr_b2_14_m4	erkak	B2+	matn	Mutluluk da dil gibidir: Bir günde değil, her gün azar azar öğrenilir.		Baxt ham til kabi: u bir kunda emas, har kuni oz-ozdan oʻrganiladi.
+tr_b2_14_m5	erkak	B2+	matn	Öğrendiğini kullan, sevdiklerinin değerini bil ve yoluna devam et.		Oʻrganganingni ishlat, yaqinlaringni qadrla va yoʻlingda davom et.
+tr_b2_9_q1	erkak	B2+	qoida	Ne kadar çok okursan o kadar iyi yazarsın.		Qancha koʻp oʻqisang, shuncha yaxshi yozasan.
+tr_b2_9_q2	erkak	B2+	qoida	O zamana kadar raporu bitirmiş olacağım.		Oʻsha paytgacha hisobotni tugatgan boʻlaman.
+tr_b2_9_q3	erkak	B2+	qoida	Makine hesaplar, insan ise karar verir.		Mashina hisoblaydi, inson esa qaror qiladi.
+tr_b2_9_q4	erkak	B2+	qoida	Kullanmayı bilmedikçe bir işe yaramaz.		Foydalanishni bilmaguncha, u foyda bermaydi.
+tr_b2_10_q1	erkak	B2+	qoida	Hem yazar hem öğretmendi.		U ham yozuvchi, ham oʻqituvchi edi.
+tr_b2_10_q2	erkak	B2+	qoida	Ne kitabı okudu ne filmi izledi.		Na kitobni oʻqidi, na filmni koʻrdi.
+tr_b2_10_q3	erkak	B2+	qoida	Yalnızca okumadı, notlar da aldı.		Nafaqat oʻqidi, balki qaydlar ham oldi.
+tr_b2_10_q4	erkak	B2+	qoida	Kitap o kadar güzeldi ki bir günde bitirdim.		Kitob shunchalik yaxshi ediki, bir kunda tugatdim.
+tr_b2_11_q1	erkak	B2+	qoida	Keşke daha çok vakit ayırsaydım.		Qani edi, koʻproq vaqt ajratgan boʻlsam.
+tr_b2_11_q2	erkak	B2+	qoida	Teklifi reddettiğine pişman oldu.		Taklifni rad etganiga pushaymon boʻldi.
+tr_b2_11_q3	erkak	B2+	qoida	Sorsaydın söylerdim.		Soʻraganingda, aytardim.
+tr_b2_11_q4	erkak	B2+	qoida	İşi değiştirmek yerine izin istedi.		Ishini oʻzgartirish oʻrniga taʼtil soʻradi.
+tr_b2_12_q1	erkak	B2+	qoida	Varır varmaz seni ararım.		Yetib borishim bilan qoʻngʻiroq qilaman.
+tr_b2_12_q2	erkak	B2+	qoida	Müzeyi gezdikten sonra çay içtik.		Muzeyni aylangandan keyin choy ichdik.
+tr_b2_12_q3	erkak	B2+	qoida	Gelmeden önce haber verin.		Kelishdan oldin xabar bering.
+tr_b2_12_q4	erkak	B2+	qoida	Şehirde dolaşırken bir ustayla tanıştık.		Shaharda aylanib yurib, bir usta bilan tanishdik.
+tr_b2_13_q1	erkak	B2+	qoida	Geri vermek şartıyla borç alabilirsin.		Qaytarish sharti bilan qarz olishing mumkin.
+tr_b2_13_q2	erkak	B2+	qoida	Kaliteyi koruduğun sürece müşteri gelir.		Sifatni saqlasang, mijoz kelaveradi.
+tr_b2_13_q3	erkak	B2+	qoida	Hesabını tut, aksi hâlde zarar edersin.		Hisobini yurit, aks holda zarar koʻrasan.
+tr_b2_13_q4	erkak	B2+	qoida	Satışlar düşerse diye para ayırdık.		Savdo tushib ketsa deb, pul ajratib qoʻydik.
+tr_b2_14_q1	erkak	B2+	qoida	Asıl önemli olan devam etmektir.		Eng muhimi — davom etish.
+tr_b2_14_q2	erkak	B2+	qoida	Zaman durmuş gibi hissettim.		Goʻyo vaqt toʻxtagandek his qildim.
+tr_b2_14_q3	erkak	B2+	qoida	Bugünü yarına feda etme.		Bugunni ertaga qurbon qilma.
+tr_b2_14_q4	erkak	B2+	qoida	Beni mutlu eden şey küçük anlar.		Meni baxtli qiladigan narsa — kichik lahzalar.
+tr_b2_9_t1	erkak	B2+	mashq	Yanlış veri yanlış sonuç verir.		Notoʻgʻri maʼlumot notoʻgʻri xulosa beradi.
+tr_b2_9_t2	erkak	B2+	mashq	Hatadan kimin sorumlu olduğu kesinleşmiştir.		Xato uchun kim javobgarligi aniq hal qilingan.
+tr_b2_9_t3	erkak	B2+	mashq	Yapay zekâ tıpta kullanılıyor.		Sunʼiy intellekt tibbiyotda qoʻllanmoqda.
+tr_b2_9_d1	erkak	B2+	mashq	Hangi kararı asla bir makineye bırakmazdınız?		Qaysi qarorni hech qachon mashinaga topshirmagan boʻlardingiz?
+tr_b2_10_t1	erkak	B2+	mashq	Okumak empatiyi artırır.		Mutolaa hamdardlikni oshiradi.
+tr_b2_10_t2	erkak	B2+	mashq	En önemlisi kitap sayısıdır.		Eng muhimi — kitoblar soni.
+tr_b2_10_t3	erkak	B2+	mashq	Herkes günde on beş dakika bulabilir.		Har kim kuniga oʻn besh daqiqa topa oladi.
+tr_b2_10_d1	erkak	B2+	mashq	Hangi kitap düşüncenizi değiştirdi?		Qaysi kitob fikringizni oʻzgartirgan?
+tr_b2_11_t1	erkak	B2+	mashq	Kusursuz dengeye ulaşmak kolaydır.		Mukammal muvozanatga erishish oson.
+tr_b2_11_t2	erkak	B2+	mashq	İşler adil paylaşılırsa kavga azalır.		Yumushlar adolatli taqsimlansa, janjal kamayadi.
+tr_b2_11_t3	erkak	B2+	mashq	İnsanlar daha çok aileleriyle geçirdikleri vakte pişman olur.		Odamlar koʻproq oilasi bilan oʻtkazgan vaqtiga pushaymon boʻladi.
+tr_b2_11_d1	erkak	B2+	mashq	Sardor'un yerinde olsanız nasıl karar verirdiniz?		Sardorning oʻrnida boʻlsangiz, qanday qaror qilardingiz?
+tr_b2_12_t1	erkak	B2+	mashq	Turizm istihdam yaratır.		Turizm ish oʻrinlari yaratadi.
+tr_b2_12_t2	erkak	B2+	mashq	Turistler artınca fiyatlar hep düşer.		Sayyohlar koʻpaysa, narxlar doim tushadi.
+tr_b2_12_t3	erkak	B2+	mashq	Bazı şehirler ziyaretçi sayısını sınırlar.		Baʼzi shaharlar mehmonlar sonini cheklaydi.
+tr_b2_12_d1	erkak	B2+	mashq	Şehrinize gelen misafire neyi gösterirdiniz?		Shahringizga kelgan mehmonga nimani koʻrsatardingiz?
+tr_b2_13_t1	erkak	B2+	mashq	Yazarın ilk dükkânı kapanmış.		Muallifning birinchi doʻkoni yopilgan.
+tr_b2_13_t2	erkak	B2+	mashq	Aldanan müşteri çoğu zaman geri gelir.		Aldangan xaridor koʻpincha qaytib keladi.
+tr_b2_13_t3	erkak	B2+	mashq	Başarısızlık yazara yararlı bir ders vermiş.		Muvaffaqiyatsizlik muallifga foydali saboq bergan.
+tr_b2_13_d1	erkak	B2+	mashq	Yeni bir iş kurarken en büyük hata nedir?		Yangi ish boshlashda eng katta xato nima?
+tr_b2_14_t1	erkak	B2+	mashq	Yazar mutluluğu dile benzetir.		Muallif baxtni tilga oʻxshatadi.
+tr_b2_14_t2	erkak	B2+	mashq	Mutluluk bir günde öğrenilir.		Baxt bir kunda oʻrganiladi.
+tr_b2_14_t3	erkak	B2+	mashq	Mektup öğrenciyi devam etmeye çağırır.		Maktub oʻquvchini davom etishga chaqiradi.
+tr_b2_14_d1	erkak	B2+	mashq	Bugün sizi ne mutlu etti?		Bugun sizni nima xursand qildi?
