@@ -7506,7 +7506,7 @@
      "k": "x"
     },
     {
-     "uz": "Rahmat, hayrli tun!",
+     "uz": "Rahmat, xayrli tun!",
      "tr": "Teşekkürler, iyi geceler!",
      "ru": "Спасибо, спокойной ночи!",
      "en": "Thank you, good night!",
@@ -7716,7 +7716,7 @@
      "k": "m"
     },
     {
-     "uz": "Avtobusda bir soat. Metro tezroq, lekin olomon.",
+     "uz": "Avtobusda bir soat. Metro tezroq, lekin gavjum.",
      "tr": "Otobüsle bir saat. Metro daha hızlı ama kalabalık.",
      "ru": "На автобусе час. На метро быстрее, но там много людей.",
      "en": "An hour by bus. The subway is faster but crowded.",
@@ -7988,7 +7988,7 @@
      "ru": "На узбекском, русском и немного на английском.",
      "en": "Uzbek, Russian and a little English.",
      "id": "fr_u17_6",
-     "matn": "L'ouzbek, le russe et un peu l'anglais.",
+     "matn": "L'ouzbek, le russe et un peu d'anglais.",
      "k": "s"
     },
     {
@@ -10268,7 +10268,7 @@
      "ru": "Главная причина — газы, которые выделяются при сжигании нефти, газа и угля.",
      "en": "The main cause is the gases released when oil, gas and coal are burned.",
      "id": "fr_b2_5_m2",
-     "matn": "La cause principale est le gaz produit quand on brûle du pétrole, du gaz et du charbon."
+     "matn": "La cause principale, ce sont les gaz produits quand on brûle du pétrole, du gaz et du charbon."
     },
     {
      "uz": "Natijada muzliklar erimoqda, qurgʻoqchilik va suv toshqinlari koʻpaymoqda.",
@@ -11080,12 +11080,12 @@
    ],
    "matn": [
     {
-     "uz": "Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.",
-     "tr": "Yazdığımız her ekranın arkasında gerçek bir insan vardır.",
-     "ru": "За каждым экраном, которому мы пишем, стоит настоящий человек.",
-     "en": "Behind every screen we write to there is a real person.",
+     "uz": "Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.",
+     "tr": "Her ekranın arkasında yazdıklarımızı okuyan gerçek bir insan vardır.",
+     "ru": "По ту сторону каждого экрана нас читает настоящий человек.",
+     "en": "Behind every screen there is a real person reading our words.",
      "id": "fr_b2_8_m1",
-     "matn": "Derrière chaque écran à qui nous écrivons, il y a une vraie personne."
+     "matn": "Derrière chaque écran, il y a une vraie personne qui nous lit."
     },
     {
      "uz": "Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.",
@@ -11565,7 +11565,7 @@
      "k": "z"
     },
     {
-     "uz": "Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.",
+     "uz": "Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.",
      "tr": "Doğrusunu istersen hatırlamıyorum. Video izlemek bana daha kolay geliyor.",
      "ru": "Честно говоря, не помню. Мне проще смотреть видео.",
      "en": "To be honest, I can't remember. Watching videos is easier for me.",
@@ -12816,7 +12816,7 @@
      "ru": "Напишите письмо самому себе через пять лет.",
      "en": "Write a letter to yourself five years from now.",
      "id": "fr_b2_14_y1",
-     "matn": "Écrivez une lettre à vous-même dans cinq ans."
+     "matn": "Écrivez une lettre à celui ou celle que vous serez dans cinq ans."
     }
    ]
   }

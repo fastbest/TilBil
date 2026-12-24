@@ -235,6 +235,7 @@ uz_9_8	erkak	A1	ibora	Juda qimmat.		Juda qimmat.
 uz_9_9	erkak	A1	ibora	Chegirma bormi?		Chegirma bormi?
 uz_9_10	erkak	A1	ibora	Biroz arzonroq boʻladimi?		Biroz arzonroq boʻladimi?
 uz_9_11	erkak	A1	ibora	koʻylak		koʻylak (erkaklar)
+uz_9_12	erkak	A1	ibora	ayollar koʻylagi		koʻylak (ayollar)
 uz_9_13	erkak	A1	ibora	shim		shim
 uz_9_14	erkak	A1	ibora	kurtka, pidjak		kurtka, pidjak
 uz_9_15	erkak	A1	ibora	oʻlcham		oʻlcham (kiyim)
@@ -520,6 +521,7 @@ uz_16_21	erkak	A2	ibora	Koʻp suv iching.		Koʻp suv iching.
 uz_16_22	erkak	A2	ibora	Dam olishingiz kerak.		Dam olishingiz kerak.
 uz_16_23	erkak	A2	ibora	sogʻlom		sogʻlom
 uz_16_24	erkak	A2	ibora	Tez yordam chaqiring!		Tez yordam chaqiring!
+uz_17_1	erkak	A2	ibora	restoran		oshxona (ovqatlanish joyi)
 uz_17_2	erkak	A2	ibora	ofitsiant		ofitsiant
 uz_17_3	erkak	A2	ibora	buyurtma		buyurtma
 uz_17_4	erkak	A2	ibora	stakan		stakan
@@ -1155,7 +1157,7 @@ uz_b2_7_m2	erkak	B2	matn	Biroq meʼyoridan ortiq ishlatilsa, u uyqu, koʻz va di
 uz_b2_7_m3	erkak	B2	matn	Bolalar uchun xavf yanada katta, chunki ularda odatlar endi shakllanmoqda.		Bolalar uchun xavf yanada katta, chunki ularda odatlar endi shakllanmoqda.
 uz_b2_7_m4	erkak	B2	matn	Taqiqlashdan koʻra, oila uchun umumiy qoida kiritish foydaliroq.		Taqiqlashdan koʻra, oila uchun umumiy qoida kiritish foydaliroq.
 uz_b2_7_m5	erkak	B2	matn	Kattalar oʻzi amal qilmagan qoidaga bolalar ham amal qilmaydi.		Kattalar oʻzi amal qilmagan qoidaga bolalar ham amal qilmaydi.
-uz_b2_8_m1	erkak	B2	matn	Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.		Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.
+uz_b2_8_m1	erkak	B2	matn	Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.		Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.
 uz_b2_8_m2	erkak	B2	matn	Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.		Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.
 uz_b2_8_m3	erkak	B2	matn	Xabarni ulashishdan oldin uning manbasini tekshirish lozim.		Xabarni ulashishdan oldin uning manbasini tekshirish lozim.
 uz_b2_8_m4	erkak	B2	matn	Oʻchirilgan yozuv ham kimningdir telefonida saqlanib qolishi mumkin.		Oʻchirilgan yozuv ham kimningdir telefonida saqlanib qolishi mumkin.
@@ -1273,7 +1275,7 @@ uz_b2_9_s6	ayol	B2+	suhbat	Baʼzi vazifalarni oladi, lekin yangi kasblar ham pay
 uz_b2_9_s7	erkak	B2+	suhbat	Demak, undan foydalanishni bilgan odam yutadi.		Demak, undan foydalanishni bilgan odam yutadi.
 uz_b2_9_s8	ayol	B2+	suhbat	Ha, sharti shuki, oxirgi qaror insonda qolsin.		Ha, sharti shuki, oxirgi qaror insonda qolsin.
 uz_b2_10_s1	ayol	B2+	suhbat	Oxirgi marta qachon qogʻoz kitob oʻqigansiz?		Oxirgi marta qachon qogʻoz kitob oʻqigansiz?
-uz_b2_10_s2	erkak	B2+	suhbat	Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.		Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.
+uz_b2_10_s2	erkak	B2+	suhbat	Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.		Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.
 uz_b2_10_s3	ayol	B2+	suhbat	Video tayyor tasvirni beradi, kitobda esa uni oʻzingiz yaratasiz.		Video tayyor tasvirni beradi, kitobda esa uni oʻzingiz yaratasiz.
 uz_b2_10_s4	erkak	B2+	suhbat	Chiroyli gap, lekin men uchinchi sahifada uxlab qolaman.		Chiroyli gap, lekin men uchinchi sahifada uxlab qolaman.
 uz_b2_10_s5	ayol	B2+	suhbat	Balki kitobni notoʻgʻri tanlayotgandirsiz. Nimalar qiziqtiradi?		Balki kitobni notoʻgʻri tanlayotgandirsiz. Nimalar qiziqtiradi?

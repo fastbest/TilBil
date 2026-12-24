@@ -502,7 +502,7 @@
       "id": "ja_2_24",
       "matn": "いいえ、医者ではありません。",
       "kana": "いいえ、いしゃではありません。",
-      "oq": "Iie, isha de wa Arimasen."
+      "oq": "Iie, isha de wa arimasen."
      }
     ]
    ]
@@ -1314,7 +1314,7 @@
       "id": "ja_5_21",
       "matn": "好きではありません",
       "kana": "すきではありません",
-      "oq": "suki de wa Arimasen"
+      "oq": "suki de wa arimasen"
      },
      {
       "uz": "och",
@@ -1594,7 +1594,7 @@
       "id": "ja_6_17",
       "matn": "これは本ではありません。",
       "kana": "これはほんではありません。",
-      "oq": "Kore wa hon de wa Arimasen."
+      "oq": "Kore wa hon de wa arimasen."
      },
      {
       "uz": "Bu qanaqa rangda?",
@@ -2248,7 +2248,7 @@
       "id": "ja_8_17",
       "matn": "本は机の上にあります。",
       "kana": "ほんはつくえのうえにあります。",
-      "oq": "Hon wa tsukue no ue ni Arimasu."
+      "oq": "Hon wa tsukue no ue ni arimasu."
      },
      {
       "uz": "Uyda kim bor?",
@@ -2310,7 +2310,7 @@
       "id": "ja_8_23",
       "matn": "かばんは机の下にあります。",
       "kana": "かばんはつくえのしたにあります。",
-      "oq": "Kaban wa tsukue no shita ni Arimasu."
+      "oq": "Kaban wa tsukue no shita ni arimasu."
      },
      {
       "uz": "Kalit sumkaning ichida.",
@@ -2320,7 +2320,7 @@
       "id": "ja_8_24",
       "matn": "かぎはかばんの中にあります。",
       "kana": "かぎはかばんのなかにあります。",
-      "oq": "Kagi wa kaban no naka ni Arimasu."
+      "oq": "Kagi wa kaban no naka ni arimasu."
      }
     ],
     [
@@ -2488,7 +2488,7 @@
       "id": "ja_9_9",
       "matn": "割引はありますか？",
       "kana": "わりびきはありますか？",
-      "oq": "Waribiki wa Arimasu ka?"
+      "oq": "Waribiki wa arimasu ka?"
      },
      {
       "uz": "Biroz arzonroq boʻladimi?",
@@ -2612,7 +2612,7 @@
       "id": "ja_9_21",
       "matn": "ほかの色はありますか？",
       "kana": "ほかのいろはありますか？",
-      "oq": "Hoka no iro wa Arimasu ka?"
+      "oq": "Hoka no iro wa arimasu ka?"
      },
      {
       "uz": "Qirq ikkinchi oʻlcham bormi?",
@@ -2622,7 +2622,7 @@
       "id": "ja_9_22",
       "matn": "サイズ四十二はありますか？",
       "kana": "サイズよんじゅうにはありますか？",
-      "oq": "Saizu yonjuu ni wa Arimasu ka?"
+      "oq": "Saizu yonjuu ni wa arimasu ka?"
      }
     ],
     [
@@ -3422,9 +3422,9 @@
       "ru": "Вы ошиблись номером.",
       "en": "Wrong number.",
       "id": "ja_12_13",
-      "matn": "番号をお間違えです。",
-      "kana": "ばんごうをおまちがえです。",
-      "oq": "Bangou o omachigae desu."
+      "matn": "番号が違います。",
+      "kana": "ばんごうがちがいます。",
+      "oq": "Bangou ga chigaimasu."
      },
      {
       "uz": "Liniya band.",
@@ -4484,7 +4484,7 @@
       "id": "ja_16_15",
       "matn": "熱があります。",
       "kana": "ねつがあります。",
-      "oq": "Netsu ga Arimasu."
+      "oq": "Netsu ga arimasu."
      },
      {
       "uz": "Oʻzimni yaxshi his qilmayapman.",
@@ -4662,7 +4662,7 @@
       "id": "ja_17_7",
       "matn": "空いている席はありますか？",
       "kana": "あいているせきはありますか？",
-      "oq": "Aite iru seki wa Arimasu ka?"
+      "oq": "Aite iru seki wa arimasu ka?"
      },
      {
       "uz": "Menyuni olsam boʻladimi?",
@@ -4764,7 +4764,7 @@
       "id": "ja_17_17",
       "matn": "肉なしの料理はありますか？",
       "kana": "にくなしのりょうりはありますか？",
-      "oq": "Niku nashi no ryouri wa Arimasu ka?"
+      "oq": "Niku nashi no ryouri wa arimasu ka?"
      },
      {
       "uz": "Achchiqsiz boʻlsin, iltimos.",
@@ -4932,7 +4932,7 @@
       "id": "ja_18_8",
       "matn": "自分の店があります。",
       "kana": "じぶんのみせがあります。",
-      "oq": "Jibun no mise ga Arimasu."
+      "oq": "Jibun no mise ga arimasu."
      },
      {
       "uz": "Zavodda ishlayman.",
@@ -5244,7 +5244,7 @@
       "id": "ja_19_13",
       "matn": "予約があります。",
       "kana": "よやくがあります。",
-      "oq": "Yoyaku ga Arimasu."
+      "oq": "Yoyaku ga arimasu."
      },
      {
       "uz": "Ikki kishilik xona kerak.",
@@ -5346,7 +5346,7 @@
       "id": "ja_19_23",
       "matn": "日本語が上手ではありません。",
       "kana": "にほんごがじょうずではありません。",
-      "oq": "Nihongo ga jouzu de wa Arimasen."
+      "oq": "Nihongo ga jouzu de wa arimasen."
      },
      {
       "uz": "Sekinroq gapira olasizmi?",
@@ -5472,7 +5472,7 @@
       "id": "ja_20_10",
       "matn": "どんな色がありますか？",
       "kana": "どんないろがありますか？",
-      "oq": "Donna iro ga Arimasu ka?"
+      "oq": "Donna iro ga arimasu ka?"
      },
      {
       "uz": "Namuna yubora olasizmi?",
@@ -5620,7 +5620,7 @@
       "id": "ja_21_1",
       "matn": "日本に行ったことがありますか？",
       "kana": "にほんにいったことがありますか？",
-      "oq": "Nihon ni itta koto ga Arimasu ka?"
+      "oq": "Nihon ni itta koto ga arimasu ka?"
      },
      {
       "uz": "Ikki marta borganman.",
@@ -5630,7 +5630,7 @@
       "id": "ja_21_2",
       "matn": "二回行ったことがあります。",
       "kana": "にかいいったことがあります。",
-      "oq": "Ni kai itta koto ga Arimasu."
+      "oq": "Ni kai itta koto ga arimasu."
      },
      {
       "uz": "Umrimda dengiz koʻrmaganman.",
@@ -5640,7 +5640,7 @@
       "id": "ja_21_3",
       "matn": "生まれてから一度も海を見たことがありません。",
       "kana": "うまれてからいちどもうみをみたことがありません。",
-      "oq": "Umarete kara ichi do mo umi o mita koto ga Arimasen."
+      "oq": "Umarete kara ichi do mo umi o mita koto ga arimasen."
      },
      {
       "uz": "Bolaligimda qishloqda yashardim.",
@@ -5890,7 +5890,7 @@
       "id": "ja_22_8",
       "matn": "賛成ですが、一つ問題があります。",
       "kana": "さんせいですが、ひとつもんだいがあります。",
-      "oq": "Sansei desu ga, hitotsu mondai ga Arimasu."
+      "oq": "Sansei desu ga, hitotsu mondai ga arimasu."
      },
      {
       "uz": "Menga qolsa, juda qimmat.",
@@ -5930,7 +5930,7 @@
       "id": "ja_22_12",
       "matn": "それは考えたこともありませんでした。",
       "kana": "それはかんがえたこともありませんでした。",
-      "oq": "Sore wa kangaeta koto mo Arimasendeshita."
+      "oq": "Sore wa kangaeta koto mo arimasendeshita."
      }
     ],
     [
@@ -6410,7 +6410,7 @@
       "id": "ja_24_14",
       "matn": "傷つけるつもりはありませんでした。",
       "kana": "きずつけるつもりはありませんでした。",
-      "oq": "Kizutsukeru tsumori wa Arimasendeshita."
+      "oq": "Kizutsukeru tsumori wa arimasendeshita."
      },
      {
       "uz": "Hechqisi yoʻq.",
@@ -7515,10 +7515,10 @@
      "ru": "Наша семья большая.",
      "en": "Our family is big.",
      "id": "ja_u2_m1",
-     "matn": "私たちの家族は多いです。",
+     "matn": "私たちの家族は大家族です。",
      "k": "M",
-     "kana": "わたしたちのかぞくはおおいです。",
-     "oq": "Watashitachi no kazoku wa ooi desu."
+     "kana": "わたしたちのかぞくはだいかぞくです。",
+     "oq": "Watashitachi no kazoku wa daikazoku desu."
     },
     {
      "uz": "Otam shifokor, onam uy bekasi.",
@@ -7613,7 +7613,7 @@
      "matn": "いいえ、ミルクなしで。砂糖はありますか？",
      "k": "a",
      "kana": "いいえ、ミルクなしで。さとうはありますか？",
-     "oq": "Iie, miruku nashi de. Satou wa Arimasu ka?"
+     "oq": "Iie, miruku nashi de. Satou wa arimasu ka?"
     },
     {
      "uz": "Bor. Yana biror narsa xohlaysizmi?",
@@ -7624,7 +7624,7 @@
      "matn": "はい、あります。ほかに何かいかがですか？",
      "k": "x",
      "kana": "はい、あります。ほかになにかいかがですか？",
-     "oq": "Hai, Arimasu. Hoka ni nanika ikaga desu ka?"
+     "oq": "Hai, arimasu. Hoka ni nanika ikaga desu ka?"
     },
     {
      "uz": "Bitta tort ham bering. Hammasi qancha?",
@@ -7793,7 +7793,7 @@
      "matn": "じゃあ、明日は授業がありませんね！",
      "k": "z",
      "kana": "じゃあ、あしたはじゅぎょうがありませんね！",
-     "oq": "Jaa, ashita wa jugyou ga Arimasen ne!"
+     "oq": "Jaa, ashita wa jugyou ga arimasen ne!"
     },
     {
      "uz": "Ha, ertaga dam olamiz.",
@@ -7815,7 +7815,7 @@
      "matn": "月曜日と金曜日に語学の授業があります。",
      "k": "M",
      "kana": "げつようびときんようびにごがくのじゅぎょうがあります。",
-     "oq": "Getsuyoubi to kinyoubi ni gogaku no jugyou ga Arimasu."
+     "oq": "Getsuyoubi to kinyoubi ni gogaku no jugyou ga arimasu."
     },
     {
      "uz": "Dars soat toʻrtda boshlanadi.",
@@ -7965,7 +7965,7 @@
      "matn": "この店には服がたくさんあります。",
      "k": "M",
      "kana": "このみせにはふくがたくさんあります。",
-     "oq": "Kono mise ni wa fuku ga takusan Arimasu."
+     "oq": "Kono mise ni wa fuku ga takusan arimasu."
     },
     {
      "uz": "Koʻylaklar chiroyli, lekin biroz qimmat.",
@@ -7987,7 +7987,7 @@
      "matn": "今日は割引があります。",
      "k": "M",
      "kana": "きょうはわりびきがあります。",
-     "oq": "Kyou wa waribiki ga Arimasu."
+     "oq": "Kyou wa waribiki ga arimasu."
     },
     {
      "uz": "Men ikkita koʻylak va bitta poyabzal oldim.",
@@ -8071,7 +8071,7 @@
      "matn": "近くに薬局もありますか？",
      "k": "m",
      "kana": "ちかくにやっきょくもありますか？",
-     "oq": "Chikaku ni yakkyoku mo Arimasu ka?"
+     "oq": "Chikaku ni yakkyoku mo arimasu ka?"
     },
     {
      "uz": "Ha, bankning yonida.",
@@ -8115,7 +8115,7 @@
      "matn": "私の家は町の中心にあります。",
      "k": "M",
      "kana": "わたしのいえはまちのちゅうしんにあります。",
-     "oq": "Watashi no ie wa machi no chuushin ni Arimasu."
+     "oq": "Watashi no ie wa machi no chuushin ni arimasu."
     },
     {
      "uz": "Uyning yonida katta bogʻ bor.",
@@ -8126,7 +8126,7 @@
      "matn": "家のとなりに大きな公園があります。",
      "k": "M",
      "kana": "いえのとなりにおおきなこうえんがあります。",
-     "oq": "Ie no tonari ni ookina kouen ga Arimasu."
+     "oq": "Ie no tonari ni ookina kouen ga arimasu."
     },
     {
      "uz": "Bogʻning qarshisida bank va dorixona bor.",
@@ -8137,7 +8137,7 @@
      "matn": "公園の向かいに銀行と薬局があります。",
      "k": "M",
      "kana": "こうえんのむかいにぎんこうとやっきょくがあります。",
-     "oq": "Kouen no mukai ni ginkou to yakkyoku ga Arimasu."
+     "oq": "Kouen no mukai ni ginkou to yakkyoku ga arimasu."
     },
     {
      "uz": "Metro bekati juda yaqin.",
@@ -8420,7 +8420,7 @@
      "matn": "同僚の方から電話がありました。",
      "k": "M",
      "kana": "どうりょうのほうからでんわがありました。",
-     "oq": "Douryou no hou kara denwa ga Arimashita."
+     "oq": "Douryou no hou kara denwa ga arimashita."
     },
     {
      "uz": "Ertaga yigʻilish yoʻq.",
@@ -8431,7 +8431,7 @@
      "matn": "明日は会議がありません。",
      "k": "M",
      "kana": "あしたはかいぎがありません。",
-     "oq": "Ashita wa kaigi ga Arimasen."
+     "oq": "Ashita wa kaigi ga arimasen."
     },
     {
      "uz": "U keyinroq yana qoʻngʻiroq qiladi.",
@@ -8442,7 +8442,7 @@
      "matn": "あとでまた電話があります。",
      "k": "M",
      "kana": "あとでまたでんわがあります。",
-     "oq": "Ato de mata denwa ga Arimasu."
+     "oq": "Ato de mata denwa ga arimasu."
     }
    ]
   },
@@ -8578,7 +8578,7 @@
      "matn": "山には雪がありました。",
      "k": "M",
      "kana": "やまにはゆきがありました。",
-     "oq": "Yama ni wa yuki ga Arimashita."
+     "oq": "Yama ni wa yuki ga arimashita."
     },
     {
      "uz": "Issiq choy ichdik va koʻp suratga tushdik.",
@@ -8673,7 +8673,7 @@
      "matn": "熱はありますか？",
      "k": "x",
      "kana": "ねつはありますか？",
-     "oq": "Netsu wa Arimasu ka?"
+     "oq": "Netsu wa arimasu ka?"
     },
     {
      "uz": "Kecha bor edi, bugun yoʻq.",
@@ -8684,7 +8684,7 @@
      "matn": "昨日はありましたが、今日はありません。",
      "k": "z",
      "kana": "きのうはありましたが、きょうはありません。",
-     "oq": "Kinou wa Arimashita ga, kyou wa Arimasen."
+     "oq": "Kinou wa arimashita ga, kyou wa arimasen."
     },
     {
      "uz": "Bu shamollash. Dam oling va koʻp suv iching.",
@@ -8790,7 +8790,7 @@
      "matn": "二人です。窓側の席はありますか？",
      "k": "a",
      "kana": "ふたりです。まどがわのせきはありますか？",
-     "oq": "Futari desu. Madogawa no seki wa Arimasu ka?"
+     "oq": "Futari desu. Madogawa no seki wa arimasu ka?"
     },
     {
      "uz": "Ha, marhamat. Mana menyu.",
@@ -9079,7 +9079,7 @@
      "matn": "いらっしゃいませ！ご予約はありますか？",
      "k": "x",
      "kana": "いらっしゃいませ！ごよやくはありますか？",
-     "oq": "Irasshaimase! Goyoyaku wa Arimasu ka?"
+     "oq": "Irasshaimase! Goyoyaku wa arimasu ka?"
     },
     {
      "uz": "Ha, Zarina nomiga. Ikki kechaga.",
@@ -9112,7 +9112,7 @@
      "matn": "エレベーターはありますか？スーツケースが重いんです。",
      "k": "z",
      "kana": "エレベーターはありますか？スーツケースがおもいんです。",
-     "oq": "Erebeetaa wa Arimasu ka? Suutsukeesu ga omoi n desu."
+     "oq": "Erebeetaa wa arimasu ka? Suutsukeesu ga omoi n desu."
     },
     {
      "uz": "Ha, chap tomonda. Nonushta yettidan oʻngacha.",
@@ -9123,7 +9123,7 @@
      "matn": "はい、左側にあります。朝食は七時から十時までです。",
      "k": "x",
      "kana": "はい、ひだりがわにあります。ちょうしょくはしちじからじゅうじまでです。",
-     "oq": "Hai, hidarigawa ni Arimasu. Choushoku wa shichi ji kara juu ji made desu."
+     "oq": "Hai, hidarigawa ni arimasu. Choushoku wa shichi ji kara juu ji made desu."
     },
     {
      "uz": "Internet paroli nima?",
@@ -9145,10 +9145,10 @@
      "matn": "かぎのとなりの紙に書いてあります。",
      "k": "x",
      "kana": "かぎのとなりのかみにかいてあります。",
-     "oq": "Kagi no tonari no kami ni kaite Arimasu."
+     "oq": "Kagi no tonari no kami ni kaite arimasu."
     },
     {
-     "uz": "Rahmat, hayrli tun!",
+     "uz": "Rahmat, xayrli tun!",
      "tr": "Teşekkürler, iyi geceler!",
      "ru": "Спасибо, спокойной ночи!",
      "en": "Thank you, good night!",
@@ -9167,7 +9167,7 @@
      "matn": "ホテルは海の近くにあります。",
      "k": "M",
      "kana": "ホテルはうみのちかくにあります。",
-     "oq": "Hoteru wa umi no chikaku ni Arimasu."
+     "oq": "Hoteru wa umi no chikaku ni arimasu."
     },
     {
      "uz": "Xona toza va yorugʻ.",
@@ -9398,7 +9398,7 @@
      "oq": "Dono kurai kakarimasu ka?"
     },
     {
-     "uz": "Avtobusda bir soat. Metro tezroq, lekin olomon.",
+     "uz": "Avtobusda bir soat. Metro tezroq, lekin gavjum.",
      "tr": "Otobüsle bir saat. Metro daha hızlı ama kalabalık.",
      "ru": "На автобусе час. На метро быстрее, но там много людей.",
      "en": "An hour by bus. The subway is faster but crowded.",
@@ -9608,7 +9608,7 @@
      "matn": "私たちの町には四つの季節があります。",
      "k": "M",
      "kana": "わたしたちのまちにはよっつのきせつがあります。",
-     "oq": "Watashitachi no machi ni wa yottsu no kisetsu ga Arimasu."
+     "oq": "Watashitachi no machi ni wa yottsu no kisetsu ga arimasu."
     },
     {
      "uz": "Yoz juda issiq, qish esa sovuq.",
@@ -10113,7 +10113,7 @@
      "matn": "ご質問がありましたら、ご連絡ください。",
      "k": "M",
      "kana": "ごしつもんがありましたら、ごれんらくください。",
-     "oq": "Goshitsumon ga Arimashitara, gorenraku kudasai."
+     "oq": "Goshitsumon ga arimashitara, gorenraku kudasai."
     }
    ]
   },
@@ -10418,7 +10418,7 @@
      "matn": "どちらにもいい点と悪い点があります。",
      "k": "M",
      "kana": "どちらにもいいてんとわるいてんがあります。",
-     "oq": "Dochira ni mo ii ten to warui ten ga Arimasu."
+     "oq": "Dochira ni mo ii ten to warui ten ga arimasu."
     }
    ]
   },
@@ -10510,7 +10510,7 @@
      "matn": "心配しないでください。私のかばんも一度見つかったことがあります。",
      "k": "z",
      "kana": "しんぱいしないでください。わたしのかばんもいちどみつかったことがあります。",
-     "oq": "Shinpai shinaide kudasai. Watashi no kaban mo ichi do mitsukatta koto ga Arimasu."
+     "oq": "Shinpai shinaide kudasai. Watashi no kaban mo ichi do mitsukatta koto ga arimasu."
     },
     {
      "uz": "Oʻ, telefonim jiringlayapti. Bu vokzaldan!",
@@ -10554,7 +10554,7 @@
      "matn": "しかし、夜に知らない人から電話がありました。",
      "k": "M",
      "kana": "しかし、よるにしらないひとからでんわがありました。",
-     "oq": "Shikashi, yoru ni shiranai hito kara denwa ga Arimashita."
+     "oq": "Shikashi, yoru ni shiranai hito kara denwa ga arimashita."
     },
     {
      "uz": "U hamyonni topib, ichidan raqamimni koʻribdi.",
@@ -10779,10 +10779,10 @@
      "ru": "Не стоило беспокоиться! Садитесь, чай готов.",
      "en": "You shouldn't have! Sit down, the tea is ready.",
      "id": "ja_u24_3",
-     "matn": "気を使わなくてもよかったのに！座ってください、お茶ができています。",
+     "matn": "気を使わなくてもよかったのに！どうぞ座ってください、お茶が入りました。",
      "k": "m",
-     "kana": "きをつかわなくてもよかったのに！すわってください、おちゃができています。",
-     "oq": "Ki o tsukawanakute mo yokatta no ni! Suwatte kudasai, ocha ga dekite imasu."
+     "kana": "きをつかわなくてもよかったのに！どうぞすわってください、おちゃがはいりました。",
+     "oq": "Ki o tsukawanakute mo yokatta noni! Douzo suwatte kudasai, ocha ga hairimashita."
     },
     {
      "uz": "Dasturxon juda chiroyli! Hammasini oʻzingiz pishirdingizmi?",
@@ -11495,7 +11495,7 @@
      "id": "ja_b2_2_m4",
      "matn": "しかし、人にはそれぞれの道と速さがあります。",
      "kana": "しかし、ひとにはそれぞれのみちとはやさがあります。",
-     "oq": "Shikashi, hito ni wa sorezore no michi to hayasa ga Arimasu."
+     "oq": "Shikashi, hito ni wa sorezore no michi to hayasa ga arimasu."
     },
     {
      "uz": "Jamiyat ularga xato qilish va qayta boshlash imkonini berishi kerak.",
@@ -11741,10 +11741,10 @@
      "ru": "Нет, это распространённое заблуждение. Она длинная, но очень узкая.",
      "en": "No, that's a common myth. It's long but very narrow.",
      "id": "ja_b2_3_s4",
-     "matn": "いいえ、それはよくある誤解です。長いですが、とても狭いんです。",
+     "matn": "いいえ、それはよくある誤解です。長いですが、幅はとても狭いんです。",
      "k": "a",
-     "kana": "いいえ、それはよくあるごかいです。ながいですが、とてもせまいんです。",
-     "oq": "Iie, sore wa yoku aru gokai desu. Nagai desu ga, totemo semai n desu."
+     "kana": "いいえ、それはよくあるごかいです。ながいですが、はばはとてもせまいんです。",
+     "oq": "Iie, sore wa yoku aru gokai desu. Nagai desu ga, haba wa totemo semai n desu."
     },
     {
      "uz": "Uni qancha vaqtda qurishgan?",
@@ -11864,7 +11864,7 @@
      "matn": "最初の一覧には建造物が十ありました。",
      "javob": false,
      "kana": "さいしょのいちらんにはけんぞうぶつがとおありました。",
-     "oq": "Saisho no ichiran ni wa kenzoubutsu ga too Arimashita."
+     "oq": "Saisho no ichiran ni wa kenzoubutsu ga too arimashita."
     },
     {
      "uz": "Yangi moʻjizalar ovoz berish yoʻli bilan tanlangan.",
@@ -12057,7 +12057,7 @@
      "matn": "秘訣なんてありません。三か月前から早く寝ているだけです。",
      "k": "m",
      "kana": "ひけつなんてありません。さんかげつまえからはやくねているだけです。",
-     "oq": "Hiketsu nante Arimasen. Sankagetsu mae kara hayaku nete iru dake desu."
+     "oq": "Hiketsu nante arimasen. Sankagetsu mae kara hayaku nete iru dake desu."
     },
     {
      "uz": "Men ham urinib koʻrdim, lekin telefonni qoʻydan qoʻya olmadim.",
@@ -12135,7 +12135,7 @@
      "id": "ja_b2_4_m1",
      "matn": "健康とは、病気でないということだけではありません。",
      "kana": "けんこうとは、びょうきでないということだけではありません。",
-     "oq": "Kenkou to wa, byouki de nai to iu koto dake de wa Arimasen."
+     "oq": "Kenkou to wa, byouki de nai to iu koto dake de wa arimasen."
     },
     {
      "uz": "U tana, ruh va insoniy munosabatlar oʻrtasidagi muvozanatdir.",
@@ -13106,7 +13106,7 @@
      "matn": "大事なことを見逃すのが心配ではありませんか？",
      "k": "a",
      "kana": "だいじなことをみのがすのがしんぱいではありませんか？",
-     "oq": "Daiji na koto o minogasu no ga shinpai de wa Arimasen ka?"
+     "oq": "Daiji na koto o minogasu no ga shinpai de wa arimasen ka?"
     },
     {
      "uz": "Haqiqatan muhim boʻlsa, qoʻngʻiroq qilishadi.",
@@ -13150,7 +13150,7 @@
      "id": "ja_b2_7_m2",
      "matn": "しかし、使いすぎると、睡眠や目、集中力に害があります。",
      "kana": "しかし、つかいすぎると、すいみんやめ、しゅうちゅうりょくにがいがあります。",
-     "oq": "Shikashi, tsukai sugiru to, suimin ya me, shuuchuuryoku ni gai ga Arimasu."
+     "oq": "Shikashi, tsukai sugiru to, suimin ya me, shuuchuuryoku ni gai ga arimasu."
     },
     {
      "uz": "Bolalar uchun xavf yanada katta, chunki ularda odatlar endi shakllanmoqda.",
@@ -13193,7 +13193,7 @@
      "matn": "文章によると、携帯には何の利点もありません。",
      "javob": false,
      "kana": "ぶんしょうによると、けいたいにはなんのりてんもありません。",
-     "oq": "Bunshou ni yoru to, keitai ni wa nan no riten mo Arimasen."
+     "oq": "Bunshou ni yoru to, keitai ni wa nan no riten mo arimasen."
     },
     {
      "uz": "Umumiy qoida taqiqdan foydaliroq.",
@@ -13383,10 +13383,10 @@
      "ru": "Кто-то выложил мою фотографию без спроса.",
      "en": "Someone posted my photo without asking.",
      "id": "ja_b2_8_s1",
-     "matn": "誰かが私の写真を聞かずに載せました。",
+     "matn": "誰かが許可なく私の写真を載せました。",
      "k": "z",
-     "kana": "だれかがわたしのしゃしんをきかずにのせました。",
-     "oq": "Dare ka ga watashi no shashin o kikazu ni nosemashita."
+     "kana": "だれかがきょかなくわたしのしゃしんをのせました。",
+     "oq": "Dareka ga kyoka naku watashi no shashin o nosemashita."
     },
     {
      "uz": "Rostdanmi? Uni taniysizmi?",
@@ -13463,19 +13463,19 @@
      "matn": "いいえ、ブロックしました。沈黙が一番いい答えのこともあります。",
      "k": "m",
      "kana": "いいえ、ブロックしました。ちんもくがいちばんいいこたえのこともあります。",
-     "oq": "Iie, burokku shimashita. Chinmoku ga ichiban ii kotae no koto mo Arimasu."
+     "oq": "Iie, burokku shimashita. Chinmoku ga ichiban ii kotae no koto mo arimasu."
     }
    ],
    "matn": [
     {
-     "uz": "Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.",
-     "tr": "Yazdığımız her ekranın arkasında gerçek bir insan vardır.",
-     "ru": "За каждым экраном, которому мы пишем, стоит настоящий человек.",
-     "en": "Behind every screen we write to there is a real person.",
+     "uz": "Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.",
+     "tr": "Her ekranın arkasında yazdıklarımızı okuyan gerçek bir insan vardır.",
+     "ru": "По ту сторону каждого экрана нас читает настоящий человек.",
+     "en": "Behind every screen there is a real person reading our words.",
      "id": "ja_b2_8_m1",
-     "matn": "私たちが書き込む画面の向こうには、本物の人間がいます。",
-     "kana": "わたしたちがかきこむがめんのむこうには、ほんもののにんげんがいます。",
-     "oq": "Watashitachi ga kakikomu gamen no mukou ni wa, honmono no ningen ga imasu."
+     "matn": "画面の向こうには、私たちの言葉を読む本物の人間がいます。",
+     "kana": "がめんのむこうには、わたしたちのことばをよむほんもののにんげんがいます。",
+     "oq": "Gamen no mukou ni wa, watashitachi no kotoba o yomu honmono no ningen ga imasu."
     },
     {
      "uz": "Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.",
@@ -13495,7 +13495,7 @@
      "id": "ja_b2_8_m3",
      "matn": "情報を広める前に、出どころを確かめる必要があります。",
      "kana": "じょうほうをひろめるまえに、でどころをたしかめるひつようがあります。",
-     "oq": "Jouhou o hiromeru mae ni, dedokoro o tashikameru hitsuyou ga Arimasu."
+     "oq": "Jouhou o hiromeru mae ni, dedokoro o tashikameru hitsuyou ga arimasu."
     },
     {
      "uz": "Oʻchirilgan yozuv ham kimningdir telefonida saqlanib qolishi mumkin.",
@@ -14059,7 +14059,7 @@
      "oq": "Saigo ni kami no hon o yonda no wa itsu desu ka?"
     },
     {
-     "uz": "Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.",
+     "uz": "Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.",
      "tr": "Doğrusunu istersen hatırlamıyorum. Video izlemek bana daha kolay geliyor.",
      "ru": "Честно говоря, не помню. Мне проще смотреть видео.",
      "en": "To be honest, I can't remember. Watching videos is easier for me.",
@@ -14175,7 +14175,7 @@
      "id": "ja_b2_10_m4",
      "matn": "時間がないというのは、たいてい言い訳です。十五分なら誰にでもあります。",
      "kana": "じかんがないというのは、たいていいいわけです。じゅうごふんならだれにでもあります。",
-     "oq": "Jikan ga nai to iu no wa, taitei iiwake desu. Juu go fun nara dare ni de mo Arimasu."
+     "oq": "Jikan ga nai to iu no wa, taitei iiwake desu. Juu go fun nara dare ni de mo arimasu."
     },
     {
      "uz": "Muhimi nechta kitob oʻqiganingiz emas, ulardan nima olganingizdir.",
@@ -14480,7 +14480,7 @@
      "id": "ja_b2_11_m1",
      "matn": "仕事と家庭の完璧なバランスは、ほとんどありません。",
      "kana": "しごととかていのかんぺきなバランスは、ほとんどありません。",
-     "oq": "Shigoto to katei no kanpeki na baransu wa, hotondo Arimasen."
+     "oq": "Shigoto to katei no kanpeki na baransu wa, hotondo arimasen."
     },
     {
      "uz": "Baʼzi haftalarda ish, baʼzilarida esa oila koʻproq eʼtibor talab qiladi.",
@@ -14490,7 +14490,7 @@
      "id": "ja_b2_11_m2",
      "matn": "仕事に手がかかる週もあれば、家族に手がかかる週もあります。",
      "kana": "しごとにてがかかるしゅうもあれば、かぞくにてがかかるしゅうもあります。",
-     "oq": "Shigoto ni te ga kakaru shuu mo areba, kazoku ni te ga kakaru shuu mo Arimasu."
+     "oq": "Shigoto ni te ga kakaru shuu mo areba, kazoku ni te ga kakaru shuu mo arimasu."
     },
     {
      "uz": "Muammo bir tomon doim yutqazganda boshlanadi.",
@@ -14845,7 +14845,7 @@
      "id": "ja_b2_12_m4",
      "matn": "そのため、一日の訪問者数を制限し始めた町もあります。",
      "kana": "そのため、いちにちのほうもんしゃすうをせいげんしはじめたまちもあります。",
-     "oq": "Sono tame, ichi nichi no houmonsha suu o seigen shi hajimeta machi mo Arimasu."
+     "oq": "Sono tame, ichi nichi no houmonsha suu o seigen shi hajimeta machi mo arimasu."
     },
     {
      "uz": "Yaxshi sayyoh joydan surat olib ketadi, axlat qoldirmaydi.",
@@ -14890,7 +14890,7 @@
      "matn": "訪問者の数を制限している町もあります。",
      "javob": true,
      "kana": "ほうもんしゃのかずをせいげんしているまちもあります。",
-     "oq": "Houmonsha no kazu o seigen shite iru machi mo Arimasu."
+     "oq": "Houmonsha no kazu o seigen shite iru machi mo arimasu."
     }
    ],
    "munozara": [
@@ -15083,7 +15083,7 @@
      "matn": "近所にそういう店が二つありますが、品質がよくありません。",
      "k": "a",
      "kana": "きんじょにそういうみせがふたつありますが、ひんしつがよくありません。",
-     "oq": "Kinjo ni sou iu mise ga futatsu Arimasu ga, hinshitsu ga yoku Arimasen."
+     "oq": "Kinjo ni sou iu mise ga futatsu arimasu ga, hinshitsu ga yoku arimasen."
     },
     {
      "uz": "Demak, sifat bilan ajralib turishingiz mumkin. Sarmoya-chi?",
@@ -15105,7 +15105,7 @@
      "matn": "半分はあります。残りは借りようかと思っています。",
      "k": "a",
      "kana": "はんぶんはあります。のこりはかりようかとおもっています。",
-     "oq": "Hanbun wa Arimasu. Nokori wa kariyou ka to omotte imasu."
+     "oq": "Hanbun wa arimasu. Nokori wa kariyou ka to omotte imasu."
     },
     {
      "uz": "Avval kichikroq boshlang. Qarz foydani yeb qoʻyadi.",
@@ -15407,7 +15407,7 @@
      "matn": "リストにはいくつ用事がありますか？",
      "k": "m",
      "kana": "リストにはいくつようじがありますか？",
-     "oq": "Risuto ni wa ikutsu youji ga Arimasu ka?"
+     "oq": "Risuto ni wa ikutsu youji ga arimasu ka?"
     },
     {
      "uz": "Bugun yigirmata edi.",

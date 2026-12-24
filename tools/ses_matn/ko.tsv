@@ -324,7 +324,6 @@ ko_q3_19	erkak	A1	ibora	네, 너의	ne, neoui	sening
 ko_q3_20	erkak	A1	ibora	이분은 제 어머니예요.	ibuneun je eomeoniyeyo.	Bu mening onam.
 ko_q3_21	erkak	A1	ibora	이 사람은 누구예요?	i sarameun nuguyeyo?	Bu kim?
 ko_q3_22	erkak	A1	ibora	결혼한	gyeolhonhan	uylangan, turmushga chiqqan
-ko_q3_24	erkak	A1	ibora	우리 가족은 대가족이에요.	uri gajogeun daegajogieyo.	Oilam katta.
 ko_q4_1	erkak	A1	ibora	하나, 일	hana, il	bir
 ko_q4_2	erkak	A1	ibora	둘, 이	dul, i	ikki
 ko_q4_3	erkak	A1	ibora	셋, 삼	set, sam	uch
@@ -529,7 +528,7 @@ ko_u1_m2	erkak	A1	matn	저는 스물다섯 살이에요.	jeoneun seumuldaseot sa
 ko_u1_m3	erkak	A1	matn	안디잔에 살아요.	andijane sarayo.	Men Andijonda yashayman.
 ko_u1_m4	erkak	A1	matn	학교에서 일해요.	hakgyoeseo ilhaeyo.	Men maktabda ishlayman.
 ko_u1_m5	erkak	A1	matn	제 일을 좋아해요.	je ireul joahaeyo.	Ishimni yaxshi koʻraman.
-ko_u2_m1	erkak	A1	matn	우리 가족은 많아요.	uri gajogeun manayo.	Bizning oilamiz katta.
+ko_u2_m1	erkak	A1	matn	우리 가족은 대가족이에요.	uri gajogeun daegajogieyo.	Bizning oilamiz katta.
 ko_u2_m2	erkak	A1	matn	아버지는 의사이고 어머니는 주부예요.	abeojineun uisaigo eomeonineun jubuyeyo.	Otam shifokor, onam uy bekasi.
 ko_u2_m3	erkak	A1	matn	오빠가 두 명, 여동생이 한 명 있어요.	oppaga du myeong, yeodongsaengi han myeong isseoyo.	Mening ikkita akam va bitta singlim bor.
 ko_u2_m4	erkak	A1	matn	저녁에 모두 같이 차를 마셔요.	jeonyeoge modu gachi chareul masyeoyo.	Kechqurun hammamiz birga choy ichamiz.
@@ -928,7 +927,7 @@ ko_q20_14	erkak	A2	ibora	배송은 얼마나 걸려요?	baesongeun eolmana geoll
 ko_q20_15	erkak	A2	ibora	우즈베키스탄으로 배송돼요?	ujeubekiseutaneuro baesongdwaeyo?	Oʻzbekistonga joʻnatasizmi?
 ko_q20_16	erkak	A2	ibora	돈을 어떻게 보내면 돼요?	doneul eotteoke bonaemyeon dwaeyo?	Pulni qanday yuboray?
 ko_q20_17	erkak	A2	ibora	절반은 지금, 절반은 나중에요.	jeolbaneun jigeum, jeolbaneun najungeyo.	Yarmi hozir, yarmi keyin.
-ko_q20_18	erkak	A2	ibora	영수증을 발행해 주실 수 있어요?	yeongsujeungeul balhaenghae jusil su isseoyo?	Hisob-faktura yozib berasizmi?
+ko_q20_18	erkak	A2	ibora	계산서를 발행해 주실 수 있어요?	gyesanseoreul balhaenghae jusil su isseoyo?	Hisob-faktura yozib berasizmi?
 ko_q20_19	erkak	A2	ibora	이 상품은 불량이에요.	i sangpumeun bullyangieyo.	Bu tovar buzuq chiqdi.
 ko_q20_21	erkak	A2	ibora	최저가가 얼마예요?	choejeogaga eolmayeyo?	Oxirgi narxi qancha?
 ko_q20_22	erkak	A2	ibora	좋아요, 그렇게 하죠!	joayo, geureoke hajyo!	Kelishdik!
@@ -1195,7 +1194,7 @@ ko_q22_3	erkak	B1	ibora	당신 말이 맞아요	dangsin mari majayo	haqsan
 ko_q22_4	erkak	B1	ibora	동의해요	donguihaeyo	qoʻshilaman
 ko_q22_5	erkak	B1	ibora	동의하지 않아요	donguihaji anayo	qoʻshilmayman
 ko_q22_6	erkak	B1	ibora	잘 모르겠어요	jal moreugesseoyo	ishonchim komil emas
-ko_q22_8	erkak	B1	ibora	네 말에 동의하지만 문제가 하나 있어요.	ne mare donguihajiman munjega hana isseoyo.	Senga qoʻshilaman, lekin bitta muammo bor.
+ko_q22_8	erkak	B1	ibora	동의하지만 문제가 하나 있어요.	donguihajiman munjega hana isseoyo.	Senga qoʻshilaman, lekin bitta muammo bor.
 ko_q22_9	erkak	B1	ibora	저한테는 너무 비싸요.	jeohanteneun neomu bissayo.	Menga qolsa, juda qimmat.
 ko_q22_10	erkak	B1	ibora	어떻게 생각해요?	eotteoke saenggakaeyo?	Nima deb oʻylaysan?
 ko_q22_11	erkak	B1	ibora	네 말이 맞을 수도 있어요.	ne mari majeul sudo isseoyo.	Haq boʻlishing mumkin.
@@ -1475,7 +1474,7 @@ ko_b2_7_l9	erkak	B2	ibora	증명하다	jeungmyeonghada	isbotlamoq
 ko_b2_7_l10	erkak	B2	ibora	피로	piro	charchoq
 ko_b2_7_l11	erkak	B2	ibora	미루다	miruda	kechiktirmoq
 ko_b2_7_l12	erkak	B2	ibora	여가 활동	yeoga hwaldong	boʻsh vaqt mashgʻuloti
-ko_b2_8_l1	erkak	B2	ibora	구독자	gudokja	obunachi
+ko_b2_8_l1	erkak	B2	ibora	팔로워	pallowo	obunachi
 ko_b2_8_l2	erkak	B2	ibora	모욕	moyok	haqorat
 ko_b2_8_l3	erkak	B2	ibora	사생활	sasaenghwal	shaxsiy hayot
 ko_b2_8_l4	erkak	B2	ibora	소문	somun	mish-mish
@@ -1586,7 +1585,7 @@ ko_b2_7_m2	erkak	B2	matn	그러나 지나치게 쓰면 수면과 눈, 집중력�
 ko_b2_7_m3	erkak	B2	matn	아이들은 습관이 아직 만들어지는 중이라 위험이 더 큽니다.	aideureun seupgwani ajik mandeureojineun jungira wiheomi deo keumnida.	Bolalar uchun xavf yanada katta, chunki ularda odatlar endi shakllanmoqda.
 ko_b2_7_m4	erkak	B2	matn	금지하는 것보다 가족이 함께 지킬 규칙을 만드는 것이 더 낫습니다.	geumjihaneun geotboda gajogi hamkke jikil gyuchigeul mandeuneun geosi deo natseumnida.	Taqiqlashdan koʻra, oila uchun umumiy qoida kiritish foydaliroq.
 ko_b2_7_m5	erkak	B2	matn	어른이 지키지 않는 규칙은 아이도 지키지 않습니다.	eoreuni jikiji anneun gyuchigeun aido jikiji anseumnida.	Kattalar oʻzi amal qilmagan qoidaga bolalar ham amal qilmaydi.
-ko_b2_8_m1	erkak	B2	matn	우리가 글을 쓰는 화면 뒤에는 진짜 사람이 있습니다.	uriga geureul sseuneun hwamyeon dwieneun jinjja sarami itseumnida.	Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.
+ko_b2_8_m1	erkak	B2	matn	모든 화면 뒤에는 우리 글을 읽는 진짜 사람이 있습니다.	modeun hwamyeon dwieneun uri geureul ingneun jinjja sarami itseumnida.	Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.
 ko_b2_8_m2	erkak	B2	matn	얼굴을 보고 못 할 말은 쓰지 않는 것이 좋습니다.	eolgureul bogo mot hal mareun sseuji anneun geosi joseumnida.	Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.
 ko_b2_8_m3	erkak	B2	matn	소식을 공유하기 전에 출처를 확인해야 합니다.	sosigeul gongyuhagi jeone chulcheoreul hwaginhaeya hamnida.	Xabarni ulashishdan oldin uning manbasini tekshirish lozim.
 ko_b2_8_m4	erkak	B2	matn	지운 글도 누군가의 휴대폰에 남아 있을 수 있습니다.	jiun geuldo nugungaui hyudaepone nama isseul su itseumnida.	Oʻchirilgan yozuv ham kimningdir telefonida saqlanib qolishi mumkin.
@@ -1736,7 +1735,7 @@ ko_b2_9_s6	ayol	B2+	suhbat	몇몇 일은 가져가겠지만 새로운 직업도 
 ko_b2_9_s7	erkak	B2+	suhbat	그러니까 잘 쓸 줄 아는 사람이 유리하겠네요.	geureonikka jal sseul jul aneun sarami yurihagenneyo.	Demak, undan foydalanishni bilgan odam yutadi.
 ko_b2_9_s8	ayol	B2+	suhbat	네, 마지막 결정은 사람이 내린다는 조건으로요.	ne, majimak gyeoljeongeun sarami naerindaneun jogeoneuroyo.	Ha, sharti shuki, oxirgi qaror insonda qolsin.
 ko_b2_10_s1	ayol	B2+	suhbat	종이책을 마지막으로 읽은 게 언제예요?	jongichaegeul majimageuro ilgeun ge eonjeyeyo?	Oxirgi marta qachon qogʻoz kitob oʻqigansiz?
-ko_b2_10_s2	erkak	B2+	suhbat	솔직히 기억이 안 나요. 영상을 보는 게 더 편해서요.	soljiki gieogi an nayo. yeongsangeul boneun ge deo pyeonhaeseoyo.	Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.
+ko_b2_10_s2	erkak	B2+	suhbat	솔직히 기억이 안 나요. 영상을 보는 게 더 편해서요.	soljiki gieogi an nayo. yeongsangeul boneun ge deo pyeonhaeseoyo.	Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.
 ko_b2_10_s3	ayol	B2+	suhbat	영상은 장면을 보여 주지만, 책은 스스로 그려야 하죠.	yeongsangeun jangmyeoneul boyeo jujiman, chaegeun seuseuro geuryeoya hajyo.	Video tayyor tasvirni beradi, kitobda esa uni oʻzingiz yaratasiz.
 ko_b2_10_s4	erkak	B2+	suhbat	좋은 말이지만 저는 세 쪽만 읽어도 잠들어요.	joeun marijiman jeoneun se jjongman ilgeodo jamdeureoyo.	Chiroyli gap, lekin men uchinchi sahifada uxlab qolaman.
 ko_b2_10_s5	ayol	B2+	suhbat	책을 잘못 고른 걸지도 몰라요. 뭐에 관심이 있어요?	chaegeul jalmot goreun geoljido mollayo. mwoe gwansimi isseoyo?	Balki kitobni notoʻgʻri tanlayotgandirsiz. Nimalar qiziqtiradi?

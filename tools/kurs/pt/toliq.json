@@ -7506,7 +7506,7 @@
      "k": "x"
     },
     {
-     "uz": "Rahmat, hayrli tun!",
+     "uz": "Rahmat, xayrli tun!",
      "tr": "Teşekkürler, iyi geceler!",
      "ru": "Спасибо, спокойной ночи!",
      "en": "Thank you, good night!",
@@ -7716,7 +7716,7 @@
      "k": "m"
     },
     {
-     "uz": "Avtobusda bir soat. Metro tezroq, lekin olomon.",
+     "uz": "Avtobusda bir soat. Metro tezroq, lekin gavjum.",
      "tr": "Otobüsle bir saat. Metro daha hızlı ama kalabalık.",
      "ru": "На автобусе час. На метро быстрее, но там много людей.",
      "en": "An hour by bus. The subway is faster but crowded.",
@@ -8168,7 +8168,7 @@
      "ru": "Вовремя обновляйте приложения.",
      "en": "Update your apps on time.",
      "id": "pt_u18_m3",
-     "matn": "Atualize os aplicativos em dia.",
+     "matn": "Mantenha os aplicativos atualizados.",
      "k": "M"
     },
     {
@@ -11056,7 +11056,7 @@
      "ru": "А мне незнакомый человек написал оскорбление.",
      "en": "A stranger sent me an insult.",
      "id": "pt_b2_8_s6",
-     "matn": "Já a mim um desconhecido escreveu um insulto.",
+     "matn": "Eu recebi um insulto de um desconhecido.",
      "k": "m"
     },
     {
@@ -11080,12 +11080,12 @@
    ],
    "matn": [
     {
-     "uz": "Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.",
-     "tr": "Yazdığımız her ekranın arkasında gerçek bir insan vardır.",
-     "ru": "За каждым экраном, которому мы пишем, стоит настоящий человек.",
-     "en": "Behind every screen we write to there is a real person.",
+     "uz": "Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.",
+     "tr": "Her ekranın arkasında yazdıklarımızı okuyan gerçek bir insan vardır.",
+     "ru": "По ту сторону каждого экрана нас читает настоящий человек.",
+     "en": "Behind every screen there is a real person reading our words.",
      "id": "pt_b2_8_m1",
-     "matn": "Atrás de cada tela para a qual escrevemos há uma pessoa de verdade."
+     "matn": "Atrás de cada tela há uma pessoa de verdade que nos lê."
     },
     {
      "uz": "Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.",
@@ -11565,7 +11565,7 @@
      "k": "z"
     },
     {
-     "uz": "Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.",
+     "uz": "Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.",
      "tr": "Doğrusunu istersen hatırlamıyorum. Video izlemek bana daha kolay geliyor.",
      "ru": "Честно говоря, не помню. Мне проще смотреть видео.",
      "en": "To be honest, I can't remember. Watching videos is easier for me.",
@@ -12816,7 +12816,7 @@
      "ru": "Напишите письмо самому себе через пять лет.",
      "en": "Write a letter to yourself five years from now.",
      "id": "pt_b2_14_y1",
-     "matn": "Escreva uma carta para você mesmo daqui a cinco anos."
+     "matn": "Escreva uma carta para a pessoa que você será daqui a cinco anos."
     }
    ]
   }

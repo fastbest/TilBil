@@ -652,7 +652,7 @@ pt_u13_4	ayol	A2	suhbat	Tem elevador? Minha mala é pesada.		Lift bormi? Chamado
 pt_u13_5	erkak	A2	suhbat	Sim, à esquerda. O café da manhã é das sete às dez.		Ha, chap tomonda. Nonushta yettidan oʻngacha.
 pt_u13_6	ayol	A2	suhbat	Qual é a senha do wi-fi?		Internet paroli nima?
 pt_u13_7	erkak	A2	suhbat	Está escrita no papel ao lado da chave.		Kalit yonidagi qogʻozda yozilgan.
-pt_u13_8	ayol	A2	suhbat	Obrigada, boa noite!		Rahmat, hayrli tun!
+pt_u13_8	ayol	A2	suhbat	Obrigada, boa noite!		Rahmat, xayrli tun!
 pt_u14_1	erkak	A2	suhbat	Amanhã é o aniversário da Madina.		Ertaga Madinaning tugʻilgan kuni.
 pt_u14_2	ayol	A2	suhbat	Sério? O que vamos dar para ela?		Rostdanmi? Nima sovgʻa qilamiz?
 pt_u14_3	erkak	A2	suhbat	Ela gosta de livros.		U kitoblarni yaxshi koʻradi.
@@ -664,7 +664,7 @@ pt_u14_8	ayol	A2	suhbat	Está bem, não vou contar para ninguém.		Xoʻp, hech k
 pt_u15_1	ayol	A2	suhbat	Sardor, como é o seu novo emprego?		Sardor, yangi ishingiz qanday?
 pt_u15_2	erkak	A2	suhbat	É bom, mas fica longe.		Yaxshi, lekin yoʻl uzoq.
 pt_u15_3	ayol	A2	suhbat	Quanto tempo você leva?		Qancha vaqt ketadi?
-pt_u15_4	erkak	A2	suhbat	Uma hora de ônibus. O metrô é mais rápido, mas é cheio.		Avtobusda bir soat. Metro tezroq, lekin olomon.
+pt_u15_4	erkak	A2	suhbat	Uma hora de ônibus. O metrô é mais rápido, mas é cheio.		Avtobusda bir soat. Metro tezroq, lekin gavjum.
 pt_u15_5	ayol	A2	suhbat	Como são seus colegas?		Hamkasblaringiz qanday?
 pt_u15_6	erkak	A2	suhbat	Muito simpáticos. Eles me ajudam bastante.		Juda ochiqkoʻngil. Menga koʻp yordam berishadi.
 pt_u15_7	ayol	A2	suhbat	Isso é o mais importante!		Bu eng muhimi!
@@ -930,7 +930,7 @@ pt_u17_m4	erkak	B1	matn	Se não souber algo, diga com sinceridade.		Bilmasangiz,
 pt_u17_m5	erkak	B1	matn	No final, não se esqueça de fazer perguntas.		Oxirida savol berishni ham unutmang.
 pt_u18_m1	erkak	B1	matn	Quer que o seu telefone dure muito tempo?		Telefoningiz uzoq xizmat qilishini xohlaysizmi?
 pt_u18_m2	erkak	B1	matn	Não o deixe em um lugar muito quente.		Uni juda issiq joyda qoldirmang.
-pt_u18_m3	erkak	B1	matn	Atualize os aplicativos em dia.		Ilovalarni vaqtida yangilab turing.
+pt_u18_m3	erkak	B1	matn	Mantenha os aplicativos atualizados.		Ilovalarni vaqtida yangilab turing.
 pt_u18_m4	erkak	B1	matn	Faça uma cópia das fotos importantes.		Muhim suratlardan zaxira nusxa oling.
 pt_u18_m5	erkak	B1	matn	Não diga sua senha a ninguém.		Parolingizni hech kimga aytmang.
 pt_u19_m1	erkak	B1	matn	Prezado cliente, seu pedido foi recebido.		Hurmatli mijoz, buyurtmangiz qabul qilindi.
@@ -1118,7 +1118,7 @@ pt_b2_8_s2	ayol	B2	suhbat	Sério? Você conhece a pessoa?		Rostdanmi? Uni taniys
 pt_b2_8_s3	ayol	B2	suhbat	Sim, é um colega. Ele não teve má intenção, mas eu não gostei.		Ha, hamkasbim. Yomon niyati yoʻq edi, lekin menga yoqmadi.
 pt_b2_8_s4	ayol	B2	suhbat	Não escreva nos comentários, fale em mensagem privada. Assim ele não fica constrangido.		Izohda yozmang, shaxsiy xabarda ayting. Shunda uyalib qolmaydi.
 pt_b2_8_s5	ayol	B2	suhbat	É verdade. Criticar na frente de todos é falta de educação.		Toʻgʻri. Omma oldida tanqid qilish odobdan emas.
-pt_b2_8_s6	ayol	B2	suhbat	Já a mim um desconhecido escreveu um insulto.		Menga esa bir notanish odam haqorat yozdi.
+pt_b2_8_s6	ayol	B2	suhbat	Eu recebi um insulto de um desconhecido.		Menga esa bir notanish odam haqorat yozdi.
 pt_b2_8_s7	ayol	B2	suhbat	Você respondeu?		Javob berdingizmi?
 pt_b2_8_s8	ayol	B2	suhbat	Não, bloqueei. Às vezes o silêncio é a melhor resposta.		Yoʻq, blokladim. Baʼzan jim turish eng yaxshi javob.
 pt_b2_1_m1	erkak	B2	matn	Nos últimos anos, o ensino a distância se espalhou pelo mundo inteiro.		Soʻnggi yillarda masofaviy taʼlim butun dunyoda keng tarqaldi.
@@ -1156,7 +1156,7 @@ pt_b2_7_m2	erkak	B2	matn	Mas, usado em excesso, ele prejudica o sono, os olhos e
 pt_b2_7_m3	erkak	B2	matn	Para as crianças o perigo é ainda maior, porque seus hábitos ainda estão se formando.		Bolalar uchun xavf yanada katta, chunki ularda odatlar endi shakllanmoqda.
 pt_b2_7_m4	erkak	B2	matn	Em vez de proibir, é mais útil criar uma regra comum para a família.		Taqiqlashdan koʻra, oila uchun umumiy qoida kiritish foydaliroq.
 pt_b2_7_m5	erkak	B2	matn	As crianças não cumprem uma regra que os adultos não seguem.		Kattalar oʻzi amal qilmagan qoidaga bolalar ham amal qilmaydi.
-pt_b2_8_m1	erkak	B2	matn	Atrás de cada tela para a qual escrevemos há uma pessoa de verdade.		Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.
+pt_b2_8_m1	erkak	B2	matn	Atrás de cada tela há uma pessoa de verdade que nos lê.		Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.
 pt_b2_8_m2	erkak	B2	matn	O que não se pode dizer na cara é melhor não escrever.		Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.
 pt_b2_8_m3	erkak	B2	matn	Antes de compartilhar uma notícia, é preciso verificar a fonte.		Xabarni ulashishdan oldin uning manbasini tekshirish lozim.
 pt_b2_8_m4	erkak	B2	matn	Até uma mensagem apagada pode ficar no telefone de alguém.		Oʻchirilgan yozuv ham kimningdir telefonida saqlanib qolishi mumkin.
@@ -1274,7 +1274,7 @@ pt_b2_9_s6	ayol	B2+	suhbat	Vai assumir algumas tarefas, mas também vão surgir 
 pt_b2_9_s7	erkak	B2+	suhbat	Então quem souber usá-la vai ganhar.		Demak, undan foydalanishni bilgan odam yutadi.
 pt_b2_9_s8	ayol	B2+	suhbat	Sim, desde que a última decisão fique com as pessoas.		Ha, sharti shuki, oxirgi qaror insonda qolsin.
 pt_b2_10_s1	ayol	B2+	suhbat	Quando foi a última vez que você leu um livro de papel?		Oxirgi marta qachon qogʻoz kitob oʻqigansiz?
-pt_b2_10_s2	erkak	B2+	suhbat	Para ser sincero, não me lembro. Para mim é mais fácil ver vídeos.		Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.
+pt_b2_10_s2	erkak	B2+	suhbat	Para ser sincero, não me lembro. Para mim é mais fácil ver vídeos.		Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.
 pt_b2_10_s3	ayol	B2+	suhbat	O vídeo dá a imagem pronta; no livro é você que a cria.		Video tayyor tasvirni beradi, kitobda esa uni oʻzingiz yaratasiz.
 pt_b2_10_s4	erkak	B2+	suhbat	Bonito isso, mas eu durmo na terceira página.		Chiroyli gap, lekin men uchinchi sahifada uxlab qolaman.
 pt_b2_10_s5	ayol	B2+	suhbat	Talvez você escolha os livros errados. O que interessa a você?		Balki kitobni notoʻgʻri tanlayotgandirsiz. Nimalar qiziqtiradi?

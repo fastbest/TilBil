@@ -336,7 +336,7 @@
       "ru": "узбек",
       "en": "Uzbek",
       "id": "pl_2_15",
-      "matn": "Uzbek"
+      "matn": "uzbecki"
      },
      {
       "uz": "mamlakat",
@@ -2086,7 +2086,7 @@
       "ru": "размер обуви",
       "en": "shoe size",
       "id": "pl_9_16",
-      "matn": "numer buta"
+      "matn": "rozmiar buta"
      }
     ],
     [
@@ -2136,7 +2136,7 @@
       "ru": "Есть сорок второй размер?",
       "en": "Do you have size forty-two?",
       "id": "pl_9_22",
-      "matn": "Czy jest numer czterdzieści dwa?"
+      "matn": "Czy jest rozmiar czterdzieści dwa?"
      }
     ],
     [
@@ -7457,7 +7457,7 @@
      "ru": "Да, на имя Зарина. На две ночи.",
      "en": "Yes, under the name Zarina. For two nights.",
      "id": "pl_u13_2",
-     "matn": "Tak, na nazwisko Zarina. Na dwie noce.",
+     "matn": "Tak, na imię Zarina. Na dwie noce.",
      "k": "z"
     },
     {
@@ -7506,7 +7506,7 @@
      "k": "x"
     },
     {
-     "uz": "Rahmat, hayrli tun!",
+     "uz": "Rahmat, xayrli tun!",
      "tr": "Teşekkürler, iyi geceler!",
      "ru": "Спасибо, спокойной ночи!",
      "en": "Thank you, good night!",
@@ -7716,7 +7716,7 @@
      "k": "m"
     },
     {
-     "uz": "Avtobusda bir soat. Metro tezroq, lekin olomon.",
+     "uz": "Avtobusda bir soat. Metro tezroq, lekin gavjum.",
      "tr": "Otobüsle bir saat. Metro daha hızlı ama kalabalık.",
      "ru": "На автобусе час. На метро быстрее, но там много людей.",
      "en": "An hour by bus. The subway is faster but crowded.",
@@ -9004,7 +9004,7 @@
      "ru": "общение",
      "en": "communication",
      "id": "pl_b2_1_l3",
-     "matn": "kontakt"
+     "matn": "komunikacja"
     },
     {
      "uz": "intizom",
@@ -10056,7 +10056,7 @@
      "ru": "Какую свою привычку вы хотели бы изменить?",
      "en": "Which of your habits would you like to change?",
      "id": "pl_b2_4_d1",
-     "matn": "Który swój nawyk chciałbyś zmienić?"
+     "matn": "Jaki nawyk chciałbyś zmienić?"
     }
    ],
    "yozma": [
@@ -11080,12 +11080,12 @@
    ],
    "matn": [
     {
-     "uz": "Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.",
-     "tr": "Yazdığımız her ekranın arkasında gerçek bir insan vardır.",
-     "ru": "За каждым экраном, которому мы пишем, стоит настоящий человек.",
-     "en": "Behind every screen we write to there is a real person.",
+     "uz": "Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.",
+     "tr": "Her ekranın arkasında yazdıklarımızı okuyan gerçek bir insan vardır.",
+     "ru": "По ту сторону каждого экрана нас читает настоящий человек.",
+     "en": "Behind every screen there is a real person reading our words.",
      "id": "pl_b2_8_m1",
-     "matn": "Za każdym ekranem, do którego piszemy, jest prawdziwy człowiek."
+     "matn": "Za każdym ekranem jest prawdziwy człowiek, który nas czyta."
     },
     {
      "uz": "Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.",
@@ -11101,7 +11101,7 @@
      "ru": "Прежде чем делиться новостью, следует проверить её источник.",
      "en": "Before sharing a piece of news, you should check its source.",
      "id": "pl_b2_8_m3",
-     "matn": "Zanim udostępnisz wiadomość, trzeba sprawdzić jej źródło."
+     "matn": "Zanim udostępnisz wiadomość, sprawdź jej źródło."
     },
     {
      "uz": "Oʻchirilgan yozuv ham kimningdir telefonida saqlanib qolishi mumkin.",
@@ -11463,7 +11463,7 @@
      "ru": "чтение (занятие)",
      "en": "reading (hobby)",
      "id": "pl_b2_10_l1",
-     "matn": "czytelnictwo"
+     "matn": "czytanie"
     },
     {
      "uz": "yozuvchi",
@@ -11503,7 +11503,7 @@
      "ru": "впечатляющий",
      "en": "impressive",
      "id": "pl_b2_10_l6",
-     "matn": "robiący wrażenie"
+     "matn": "imponujący"
     },
     {
      "uz": "mazmun",
@@ -11565,7 +11565,7 @@
      "k": "z"
     },
     {
-     "uz": "Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.",
+     "uz": "Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.",
      "tr": "Doğrusunu istersen hatırlamıyorum. Video izlemek bana daha kolay geliyor.",
      "ru": "Честно говоря, не помню. Мне проще смотреть видео.",
      "en": "To be honest, I can't remember. Watching videos is easier for me.",
@@ -12236,7 +12236,7 @@
      "ru": "Когда туристов больше, цены всегда падают.",
      "en": "When there are more tourists, prices always fall.",
      "id": "pl_b2_12_t2",
-     "matn": "Im więcej turystów, tym zawsze niższe ceny.",
+     "matn": "Gdy przybywa turystów, ceny zawsze spadają.",
      "javob": false
     },
     {
@@ -12422,7 +12422,7 @@
      "ru": "Половина есть, думаю взять остальное в долг.",
      "en": "I have half. I'm thinking of borrowing the rest.",
      "id": "pl_b2_13_s5",
-     "matn": "Połowę mam. Resztę myślę pożyczyć.",
+     "matn": "Połowę mam. Resztę zamierzam pożyczyć.",
      "k": "a"
     },
     {

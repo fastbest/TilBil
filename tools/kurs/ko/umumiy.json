@@ -2052,8 +2052,8 @@
 "oq": "jeolbaneun jigeum, jeolbaneun najungeyo."
 },
 "20_18": {
-"matn": "영수증을 발행해 주실 수 있어요?",
-"oq": "yeongsujeungeul balhaenghae jusil su isseoyo?"
+"matn": "계산서를 발행해 주실 수 있어요?",
+"oq": "gyesanseoreul balhaenghae jusil su isseoyo?"
 },
 "20_19": {
 "matn": "이 상품은 불량이에요.",
@@ -2172,8 +2172,8 @@
 "oq": "joeun saenggagin geot gatayo."
 },
 "22_8": {
-"matn": "네 말에 동의하지만 문제가 하나 있어요.",
-"oq": "ne mare donguihajiman munjega hana isseoyo."
+"matn": "동의하지만 문제가 하나 있어요.",
+"oq": "donguihajiman munjega hana isseoyo."
 },
 "22_9": {
 "matn": "저한테는 너무 비싸요.",

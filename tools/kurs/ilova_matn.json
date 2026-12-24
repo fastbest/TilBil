@@ -1,0 +1,146 @@
+{
+ "bolim_tr": [
+  "Selamlaşma",
+  "Tanışma",
+  "Aile",
+  "Sayılar",
+  "Yemek ve içecek",
+  "Eşyalar ve renkler",
+  "Zaman",
+  "Evde",
+  "Alışveriş",
+  "Şehirde",
+  "Günlük hayat",
+  "Şu anda",
+  "Dün",
+  "Planlar",
+  "Hava durumu ve karşılaştırma",
+  "Sağlık",
+  "Restoranda",
+  "İş",
+  "Seyahat",
+  "Toptan satış",
+  "Anılar",
+  "Görüşler",
+  "Şart ve öğüt",
+  "Duygular",
+  "Haberler",
+  "Kariyer",
+  "Teknoloji",
+  "Gelenekler"
+ ],
+ "odam": {
+  "a": {
+   "kk": "Азиз",
+   "ky": "Азиз",
+   "tg": "Азиз"
+  },
+  "s": {
+   "kk": "Сардор",
+   "ky": "Сардор",
+   "tg": "Сардор"
+  },
+  "m": {
+   "kk": "Мадина",
+   "ky": "Мадина",
+   "tg": "Мадина"
+  },
+  "z": {
+   "kk": "Зарина",
+   "ky": "Зарина",
+   "tg": "Зарина"
+  }
+ },
+ "umumiy": {
+  "u_B2": {
+   "uz": "Munozara",
+   "tr": "Tartışma",
+   "ru": "Дискуссии",
+   "en": "Discussion",
+   "kk": "Пікірталас",
+   "ky": "Талкуу",
+   "tg": "Баҳс"
+  },
+  "u_B2+": {
+   "uz": "Erkin fikr",
+   "tr": "Özgür düşünce",
+   "ru": "Свободная беседа",
+   "en": "Free expression",
+   "kk": "Еркін ой",
+   "ky": "Эркин ой",
+   "tg": "Фикри озод"
+  },
+  "c_A1": {
+   "uz": "Oddiy kundalik iboralar.",
+   "tr": "Basit günlük ifadeler.",
+   "ru": "Простые повседневные фразы.",
+   "en": "Simple everyday phrases.",
+   "kk": "Қарапайым күнделікті сөз тіркестері.",
+   "ky": "Жөнөкөй күнүмдүк сөз айкаштары.",
+   "tg": "Ибораҳои оддии ҳаррӯза."
+  },
+  "c_A1+": {
+   "uz": "Oddiy savol-javoblar.",
+   "tr": "Basit soru ve cevaplar.",
+   "ru": "Простые вопросы и ответы.",
+   "en": "Simple questions and answers.",
+   "kk": "Қарапайым сұрақ-жауаптар.",
+   "ky": "Жөнөкөй суроо-жооптор.",
+   "tg": "Саволу ҷавобҳои оддӣ."
+  },
+  "c_A2": {
+   "uz": "Odatlar, oʻtgan zamon va rejalar.",
+   "tr": "Alışkanlıklar, geçmiş ve planlar.",
+   "ru": "Привычки, прошлое и планы.",
+   "en": "Habits, the past and plans.",
+   "kk": "Әдеттер, өткен шақ және жоспарлар.",
+   "ky": "Адаттар, өткөн чак жана пландар.",
+   "tg": "Одатҳо, гузашта ва нақшаҳо."
+  },
+  "c_A2+": {
+   "uz": "Sogʻliq, restoran, ish va sayohat.",
+   "tr": "Sağlık, restoran, iş ve seyahat.",
+   "ru": "Здоровье, ресторан, работа и поездки.",
+   "en": "Health, restaurants, work and travel.",
+   "kk": "Денсаулық, мейрамхана, жұмыс және саяхат.",
+   "ky": "Ден соолук, ресторан, жумуш жана саякат.",
+   "tg": "Саломатӣ, тарабхона, кор ва сафар."
+  },
+  "c_B1": {
+   "uz": "Tajriba, fikr, shart va his-tuygʻular.",
+   "tr": "Deneyim, görüş, şart ve duygular.",
+   "ru": "Опыт, мнение, условия и чувства.",
+   "en": "Experience, opinions, conditions and feelings.",
+   "kk": "Тәжірибе, пікір, шарт және сезімдер.",
+   "ky": "Тажрыйба, пикир, шарт жана сезимдер.",
+   "tg": "Таҷриба, фикр, шарт ва ҳиссиёт."
+  },
+  "c_B1+": {
+   "uz": "Ish suhbati, texnika, savdo va madaniyat.",
+   "tr": "İş görüşmesi, teknoloji, ticaret ve kültür.",
+   "ru": "Собеседование, техника, торговля и культура.",
+   "en": "Job interviews, technology, trade and culture.",
+   "kk": "Жұмыс сұхбаты, техника, сауда және мәдениет.",
+   "ky": "Жумуш маеги, техника, соода жана маданият.",
+   "tg": "Мусоҳиба, техника, савдо ва фарҳанг."
+  },
+  "c_B2": {
+   "uz": "Murakkab mavzularda bahs yuritish.",
+   "tr": "Karmaşık konularda tartışma.",
+   "ru": "Обсуждение сложных тем.",
+   "en": "Discussing complex topics.",
+   "kk": "Күрделі тақырыптарды талқылау.",
+   "ky": "Татаал темаларды талкуулоо.",
+   "tg": "Муҳокимаи мавзӯъҳои мураккаб."
+  },
+  "c_B2+": {
+   "uz": "Oʻz fikrini erkin va aniq bayon qilish.",
+   "tr": "Görüşünü rahat ve açık anlatma.",
+   "ru": "Свободное и точное выражение мыслей.",
+   "en": "Expressing ideas freely and precisely.",
+   "kk": "Өз ойын еркін әрі дәл жеткізу.",
+   "ky": "Өз оюн эркин жана так билдирүү.",
+   "tg": "Баёни озод ва дақиқи фикр."
+  }
+ }
+}

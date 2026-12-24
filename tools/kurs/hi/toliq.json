@@ -10407,9 +10407,9 @@
      "ru": "Есть. Она уже продаёт в интернете свои изделия.",
      "en": "She does. She already sells her handmade things online.",
      "id": "hi_b2_2_s5",
-     "matn": "है। वह अभी भी अपनी हाथ की बनी चीज़ें इंटरनेट पर बेचती है।",
+     "matn": "है। वह पहले से ही अपनी हाथ की बनी चीज़ें इंटरनेट पर बेच रही है।",
      "k": "m",
-     "oq": "Hai. Vah abhī bhī apnī hāth kī banī cīzẽ inṭarneṭ par bectī hai."
+     "oq": "Hai. Vah pahle se hī apnī hāth kī banī cīzẽ inṭarneṭ par bec rahī hai."
     },
     {
      "uz": "Unda oʻqishni tashlamasdan sinab koʻrsa boʻlmaydimi?",
@@ -12274,13 +12274,13 @@
    ],
    "matn": [
     {
-     "uz": "Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.",
-     "tr": "Yazdığımız her ekranın arkasında gerçek bir insan vardır.",
-     "ru": "За каждым экраном, которому мы пишем, стоит настоящий человек.",
-     "en": "Behind every screen we write to there is a real person.",
+     "uz": "Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.",
+     "tr": "Her ekranın arkasında yazdıklarımızı okuyan gerçek bir insan vardır.",
+     "ru": "По ту сторону каждого экрана нас читает настоящий человек.",
+     "en": "Behind every screen there is a real person reading our words.",
      "id": "hi_b2_8_m1",
-     "matn": "जिस स्क्रीन पर हम लिखते हैं, उसके पीछे एक असली इंसान होता है।",
-     "oq": "Jis skrīn par ham likhte haĩ, uske pīche ek aslī insān hotā hai."
+     "matn": "हर स्क्रीन के पीछे एक असली इंसान होता है, जो हमारे शब्द पढ़ता है।",
+     "oq": "Har skrīn ke pīche ek aslī insān hotā hai, jo hamāre shabd paṛhtā hai."
     },
     {
      "uz": "Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.",
@@ -12812,7 +12812,7 @@
      "oq": "Tumne ākhirī bār kāġaz kī kitāb kab paṛhī?"
     },
     {
-     "uz": "Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.",
+     "uz": "Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.",
      "tr": "Doğrusunu istersen hatırlamıyorum. Video izlemek bana daha kolay geliyor.",
      "ru": "Честно говоря, не помню. Мне проще смотреть видео.",
      "en": "To be honest, I can't remember. Watching videos is easier for me.",

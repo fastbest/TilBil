@@ -129,12 +129,14 @@
     "sarlavha": {
      "uz": "Harakat nomi: -는 것",
      "ru": "Имя действия: -는 것",
-     "tr": "İsim-fiil: -는 것"
+     "tr": "İsim-fiil: -는 것",
+     "en": "Making a noun of a verb: -는 것"
     },
     "izoh": {
      "uz": "Feʼl oʻzagi + -는 것 = «...ish»: 배우는 것 — oʻrganish. Ogʻzaki nutqda 거.",
      "ru": "Основа + -는 것 — «то, что делают»: 배우는 것 — учёба. В разговоре 거.",
-     "tr": "Kök + -는 것 = «...me»: 배우는 것 öğrenme. Konuşmada 거."
+     "tr": "Kök + -는 것 = «...me»: 배우는 것 öğrenme. Konuşmada 거.",
+     "en": "Verb stem + -는 것 means “doing ...”: 배우는 것 is “learning”. In speech it shortens to 거."
     },
     "misollar": [
      {
@@ -142,28 +144,32 @@
       "uz": "Uyda oʻqish qulay.",
       "ru": "Учиться дома удобно.",
       "tr": "Evde ders çalışmak rahat.",
-      "oq": "jibeseo gongbuhaneun geosi pyeonhaeyo."
+      "oq": "jibeseo gongbuhaneun geosi pyeonhaeyo.",
+      "en": "It is comfortable to study at home."
      },
      {
       "ko": "매일 연습하는 것이 중요해요.",
       "uz": "Har kuni mashq qilish muhim.",
       "ru": "Важно заниматься каждый день.",
       "tr": "Her gün alıştırma yapmak önemli.",
-      "oq": "maeil yeonseupaneun geosi jungyohaeyo."
+      "oq": "maeil yeonseupaneun geosi jungyohaeyo.",
+      "en": "It is important to practise every day."
      },
      {
       "ko": "온라인으로 배우는 사람이 많아요.",
       "uz": "Onlayn oʻrganadiganlar koʻp.",
       "ru": "Многие учатся онлайн.",
       "tr": "Çevrim içi öğrenen çok kişi var.",
-      "oq": "ollaineuro baeuneun sarami manayo."
+      "oq": "ollaineuro baeuneun sarami manayo.",
+      "en": "Many people learn online."
      },
      {
       "ko": "수업을 다시 볼 수 있어서 좋아요.",
       "uz": "Darsni qayta koʻrish mumkinligi yaxshi.",
       "ru": "Хорошо, что урок можно посмотреть снова.",
       "tr": "Dersi tekrar izleyebilmek güzel.",
-      "oq": "sueobeul dasi bol su isseoseo joayo."
+      "oq": "sueobeul dasi bol su isseoseo joayo.",
+      "en": "I like it that I can watch the lesson again."
      }
     ]
    }
@@ -592,12 +598,14 @@
     "sarlavha": {
      "uz": "Niyat: -(으)려고, -기로 했어요",
      "ru": "Намерение: -(으)려고, -기로 했어요",
-     "tr": "Niyet: -(으)려고, -기로 했어요"
+     "tr": "Niyet: -(으)려고, -기로 했어요",
+     "en": "Intention: -(으)려고, -기로 했어요"
     },
     "izoh": {
      "uz": "-(으)려고 — «...moqchi boʻlib», -기로 했어요 — «...ishga qaror qildim».",
      "ru": "-(으)려고 — «чтобы, собираясь», -기로 했어요 — «решил сделать».",
-     "tr": "-(으)려고 «...mek üzere, ...mek için», -기로 했어요 «...meye karar verdim»."
+     "tr": "-(으)려고 «...mek üzere, ...mek için», -기로 했어요 «...meye karar verdim».",
+     "en": "-(으)려고 means “in order to, planning to”, -기로 했어요 means “decided to”."
     },
     "misollar": [
      {
@@ -605,28 +613,32 @@
       "uz": "Biznes qilmoqchi boʻlib pul yigʻyapman.",
       "ru": "Я коплю деньги, чтобы открыть дело.",
       "tr": "İş kurmak için para biriktiriyorum.",
-      "oq": "saeobeul haryeogo doneul moeugo isseoyo."
+      "oq": "saeobeul haryeogo doneul moeugo isseoyo.",
+      "en": "I am saving money to start a business."
      },
      {
       "ko": "대학에 계속 다니기로 했어요.",
       "uz": "Universitetda oʻqishni davom ettirishga qaror qildim.",
       "ru": "Я решил продолжить учёбу в университете.",
       "tr": "Üniversiteye devam etmeye karar verdim.",
-      "oq": "daehage gyesok danigiro haesseoyo."
+      "oq": "daehage gyesok danigiro haesseoyo.",
+      "en": "I decided to stay at university."
      },
      {
       "ko": "실패하더라도 해 보고 싶어요.",
       "uz": "Muvaffaqiyatsiz boʻlsam ham, urinib koʻrmoqchiman.",
       "ru": "Даже если не получится, я хочу попробовать.",
       "tr": "Başarısız olsam bile denemek istiyorum.",
-      "oq": "silpaehadeorado hae bogo sipeoyo."
+      "oq": "silpaehadeorado hae bogo sipeoyo.",
+      "en": "I want to try even if I fail."
      },
      {
       "ko": "부모님께 말씀드려야겠어요.",
       "uz": "Ota-onamga aytishim kerak ekan.",
       "ru": "Пожалуй, нужно сказать родителям.",
       "tr": "Aileme söylesem iyi olacak.",
-      "oq": "bumonimkke malsseumdeuryeoyagesseoyo."
+      "oq": "bumonimkke malsseumdeuryeoyagesseoyo.",
+      "en": "I think I should tell my parents."
      }
     ]
    }
@@ -1055,12 +1067,14 @@
     "sarlavha": {
      "uz": "Majhul nisbat: -아/어지다, 되다",
      "ru": "Пассив: -아/어지다, 되다",
-     "tr": "Edilgen: -아/어지다, 되다"
+     "tr": "Edilgen: -아/어지다, 되다",
+     "en": "The passive: -아/어지다, 되다"
     },
     "izoh": {
      "uz": "짓다 → 지어지다 (qurilmoq), 건설하다 → 건설되다. Rasmiy matnda 되다 koʻp.",
      "ru": "짓다 → 지어지다 (строиться), 건설하다 → 건설되다. В официальном тексте часто 되다.",
-     "tr": "짓다 → 지어지다 (yapılmak), 건설하다 → 건설되다. Resmî metinde 되다 yaygın."
+     "tr": "짓다 → 지어지다 (yapılmak), 건설하다 → 건설되다. Resmî metinde 되다 yaygın.",
+     "en": "짓다 → 지어지다 (to be built), 건설하다 → 건설되다. 되다 is common in formal texts."
     },
     "misollar": [
      {
@@ -1068,28 +1082,32 @@
       "uz": "Bu koʻprik yuz yil oldin qurilgan.",
       "ru": "Этот мост построен сто лет назад.",
       "tr": "Bu köprü yüz yıl önce yapıldı.",
-      "oq": "i darineun baek nyeon jeone jieojyeosseoyo."
+      "oq": "i darineun baek nyeon jeone jieojyeosseoyo.",
+      "en": "This bridge was built a hundred years ago."
      },
      {
       "ko": "유적이 잘 보존되어 있어요.",
       "uz": "Yodgorlik yaxshi saqlangan.",
       "ru": "Памятник хорошо сохранился.",
       "tr": "Eser iyi korunmuş.",
-      "oq": "yujeogi jal bojondoeeo isseoyo."
+      "oq": "yujeogi jal bojondoeeo isseoyo.",
+      "en": "The monument is well preserved."
      },
      {
       "ko": "세계 유산으로 지정되었습니다.",
       "uz": "Jahon merosi deb eʼlon qilingan.",
       "ru": "Объявлен всемирным наследием.",
       "tr": "Dünya mirası ilan edildi.",
-      "oq": "segye yusaneuro jijeongdoeeotseumnida."
+      "oq": "segye yusaneuro jijeongdoeeotseumnida.",
+      "en": "It was named a World Heritage site."
      },
      {
       "ko": "돌로 만들어진 벽이에요.",
       "uz": "Toshdan qilingan devor.",
       "ru": "Это стена, сделанная из камня.",
       "tr": "Taştan yapılmış bir duvar.",
-      "oq": "dollo mandeureojin byeogieyo."
+      "oq": "dollo mandeureojin byeogieyo.",
+      "en": "It is a wall made of stone."
      }
     ]
    }
@@ -1518,12 +1536,14 @@
     "sarlavha": {
      "uz": "Maslahat: -는 게 좋다, -도록",
      "ru": "Совет: -는 게 좋다, -도록",
-     "tr": "Tavsiye: -는 게 좋다, -도록"
+     "tr": "Tavsiye: -는 게 좋다, -도록",
+     "en": "Advice: -는 게 좋다, -도록"
     },
     "izoh": {
      "uz": "-는 게 좋아요 — «...gan maʼqul», -도록 하세요 — rasmiyroq maslahat.",
      "ru": "-는 게 좋아요 — «лучше бы», -도록 하세요 — более официальный совет.",
-     "tr": "-는 게 좋아요 «...mek iyi olur», -도록 하세요 daha resmî tavsiye."
+     "tr": "-는 게 좋아요 «...mek iyi olur», -도록 하세요 daha resmî tavsiye.",
+     "en": "-는 게 좋아요 means “it is better to ...”; -도록 하세요 is more formal advice."
     },
     "misollar": [
      {
@@ -1531,28 +1551,32 @@
       "uz": "Erta yotgan maʼqul.",
       "ru": "Лучше ложиться рано.",
       "tr": "Erken yatmak iyi olur.",
-      "oq": "iljjik janeun ge joayo."
+      "oq": "iljjik janeun ge joayo.",
+      "en": "It is better to go to bed early."
      },
      {
       "ko": "물을 많이 마시도록 하세요.",
       "uz": "Koʻp suv ichishga harakat qiling.",
       "ru": "Старайтесь пить больше воды.",
       "tr": "Çok su içmeye çalışın.",
-      "oq": "mureul mani masidorok haseyo."
+      "oq": "mureul mani masidorok haseyo.",
+      "en": "Make sure you drink plenty of water."
      },
      {
       "ko": "단것을 줄이는 중이에요.",
       "uz": "Shirinlikni kamaytiryapman.",
       "ru": "Я сокращаю сладкое.",
       "tr": "Tatlıyı azaltıyorum.",
-      "oq": "dangeoseul jurineun jungieyo."
+      "oq": "dangeoseul jurineun jungieyo.",
+      "en": "I am cutting down on sweets."
      },
      {
       "ko": "무리하지 않는 편이 나아요.",
       "uz": "Oʻzini zoʻriqtirmagan yaxshiroq.",
       "ru": "Лучше не перенапрягаться.",
       "tr": "Kendini zorlamamak daha iyi.",
-      "oq": "murihaji anneun pyeoni naayo."
+      "oq": "murihaji anneun pyeoni naayo.",
+      "en": "It is better not to overdo it."
      }
     ]
    }
@@ -1981,12 +2005,14 @@
     "sarlavha": {
      "uz": "Oʻzgarish: -아/어지다, -(으)ㄹ수록",
      "ru": "Изменение: -아/어지다, -(으)ㄹ수록",
-     "tr": "Değişim: -아/어지다, -(으)ㄹ수록"
+     "tr": "Değişim: -아/어지다, -(으)ㄹ수록",
+     "en": "Change: -아/어지다, -(으)ㄹ수록"
     },
     "izoh": {
      "uz": "Sifat + -아/어지다 — «...lashmoq», -(으)ㄹ수록 — «...gan sari».",
      "ru": "Прилагательное + -아/어지다 — «становиться», -(으)ㄹ수록 — «чем ..., тем».",
-     "tr": "Sıfat + -아/어지다 «...leşmek», -(으)ㄹ수록 «...dikçe»."
+     "tr": "Sıfat + -아/어지다 «...leşmek», -(으)ㄹ수록 «...dikçe».",
+     "en": "Adjective + -아/어지다 means “to become ...”, -(으)ㄹ수록 means “the more ...”."
     },
     "misollar": [
      {
@@ -1994,28 +2020,32 @@
       "uz": "Havo tobora isib boryapti.",
       "ru": "Погода становится всё жарче.",
       "tr": "Hava gittikçe ısınıyor.",
-      "oq": "nalssiga jeomjeom deowojigo isseoyo."
+      "oq": "nalssiga jeomjeom deowojigo isseoyo.",
+      "en": "The weather is getting hotter and hotter."
      },
      {
       "ko": "시간이 지날수록 심해져요.",
       "uz": "Vaqt oʻtgan sari kuchayadi.",
       "ru": "Со временем становится хуже.",
       "tr": "Zaman geçtikçe kötüleşiyor.",
-      "oq": "sigani jinalsurok simhaejyeoyo."
+      "oq": "sigani jinalsurok simhaejyeoyo.",
+      "en": "It gets worse as time goes by."
      },
      {
       "ko": "가뭄으로 인해 수확이 줄었어요.",
       "uz": "Qurgʻoqchilik tufayli hosil kamaydi.",
       "ru": "Из-за засухи урожай сократился.",
       "tr": "Kuraklık nedeniyle ürün azaldı.",
-      "oq": "gamumeuro inhae suhwagi jureosseoyo."
+      "oq": "gamumeuro inhae suhwagi jureosseoyo.",
+      "en": "The harvest fell because of the drought."
      },
      {
       "ko": "물이 부족해질지도 몰라요.",
       "uz": "Suv yetishmay qolishi mumkin.",
       "ru": "Возможно, воды станет не хватать.",
       "tr": "Su yetmeyebilir.",
-      "oq": "muri bujokaejiljido mollayo."
+      "oq": "muri bujokaejiljido mollayo.",
+      "en": "We may run short of water."
      }
     ]
    }
@@ -2444,12 +2474,14 @@
     "sarlavha": {
      "uz": "Taxmin: -(으)ㄴ 모양이다, -(으)ㄹ 뻔했다",
      "ru": "Догадка: -(으)ㄴ 모양이다, -(으)ㄹ 뻔했다",
-     "tr": "Tahmin: -(으)ㄴ 모양이다, -(으)ㄹ 뻔했다"
+     "tr": "Tahmin: -(으)ㄴ 모양이다, -(으)ㄹ 뻔했다",
+     "en": "Guessing: -(으)ㄴ 모양이다, -(으)ㄹ 뻔했다"
     },
     "izoh": {
      "uz": "-(으)ㄴ 모양이에요 — «...ganga oʻxshaydi», -(으)ㄹ 뻔했어요 — «sal qoldi».",
      "ru": "-(으)ㄴ 모양이에요 — «похоже, что», -(으)ㄹ 뻔했어요 — «чуть не».",
-     "tr": "-(으)ㄴ 모양이에요 «galiba ...miş», -(으)ㄹ 뻔했어요 «az kalsın»."
+     "tr": "-(으)ㄴ 모양이에요 «galiba ...miş», -(으)ㄹ 뻔했어요 «az kalsın».",
+     "en": "-(으)ㄴ 모양이에요 means “it looks as if ...”, -(으)ㄹ 뻔했어요 means “almost ...”."
     },
     "misollar": [
      {
@@ -2457,28 +2489,32 @@
       "uz": "Hamma chiqib ketganga oʻxshaydi.",
       "ru": "Похоже, все ушли.",
       "tr": "Galiba herkes çıkmış.",
-      "oq": "dadeul nagan moyangieyo."
+      "oq": "dadeul nagan moyangieyo.",
+      "en": "It looks as if everyone has gone out."
      },
      {
       "ko": "넘어질 뻔했어요.",
       "uz": "Yiqilib tushishimga sal qoldi.",
       "ru": "Я чуть не упал.",
       "tr": "Az kalsın düşüyordum.",
-      "oq": "neomeojil ppeonhaesseoyo."
+      "oq": "neomeojil ppeonhaesseoyo.",
+      "en": "I almost fell."
      },
      {
       "ko": "경고를 못 들었나 봐요.",
       "uz": "Ogohlantirishni eshitmaganga oʻxshaydi.",
       "ru": "Видимо, он не слышал предупреждения.",
       "tr": "Galiba uyarıyı duymamış.",
-      "oq": "gyeonggoreul mot deureonna bwayo."
+      "oq": "gyeonggoreul mot deureonna bwayo.",
+      "en": "I guess they did not hear the warning."
      },
      {
       "ko": "불이 나자마자 밖으로 나갔어요.",
       "uz": "Yongʻin chiqishi bilan tashqariga chiqdim.",
       "ru": "Как только начался пожар, я вышел на улицу.",
       "tr": "Yangın çıkar çıkmaz dışarı çıktım.",
-      "oq": "buri najamaja bakkeuro nagasseoyo."
+      "oq": "buri najamaja bakkeuro nagasseoyo.",
+      "en": "As soon as the fire broke out, we went outside."
      }
     ]
    }
@@ -2907,12 +2943,14 @@
     "sarlavha": {
      "uz": "Qaramay: -(으)ㄴ데도, -기는 하지만",
      "ru": "Уступка: -(으)ㄴ데도, -기는 하지만",
-     "tr": "Karşıtlık: -(으)ㄴ데도, -기는 하지만"
+     "tr": "Karşıtlık: -(으)ㄴ데도, -기는 하지만",
+     "en": "Although: -(으)ㄴ데도, -기는 하지만"
     },
     "izoh": {
      "uz": "-(으)ㄴ데도 / -는데도 — «...ga qaramay», -기는 하지만 — «...ku-ya, lekin».",
      "ru": "-(으)ㄴ데도 / -는데도 — «хотя», -기는 하지만 — «это так, но».",
-     "tr": "-(으)ㄴ데도 / -는데도 «...diği hâlde», -기는 하지만 «...mesine ... ama»."
+     "tr": "-(으)ㄴ데도 / -는데도 «...diği hâlde», -기는 하지만 «...mesine ... ama».",
+     "en": "-(으)ㄴ데도 / -는데도 means “even though”, -기는 하지만 means “it is ..., but”."
     },
     "misollar": [
      {
@@ -2920,28 +2958,32 @@
       "uz": "Charchaganiga qaramay, telefon koʻradi.",
       "ru": "Хотя устал, смотрит в телефон.",
       "tr": "Yorgun olduğu hâlde telefona bakıyor.",
-      "oq": "pigonhandedo hyudaeponeul bwayo."
+      "oq": "pigonhandedo hyudaeponeul bwayo.",
+      "en": "I look at my phone even though I am tired."
      },
      {
       "ko": "편리하기는 하지만 눈에 안 좋아요.",
       "uz": "Qulay-ku, lekin koʻzga zarar.",
       "ru": "Удобно, конечно, но вредно для глаз.",
       "tr": "Kullanışlı olmasına kullanışlı ama göze zararlı.",
-      "oq": "pyeollihagineun hajiman nune an joayo."
+      "oq": "pyeollihagineun hajiman nune an joayo.",
+      "en": "It is convenient, but it is bad for the eyes."
      },
      {
       "ko": "휴대폰을 보느라고 못 들었어요.",
       "uz": "Telefonga qarab oʻtirib, eshitmabman.",
       "ru": "Я смотрел в телефон и не услышал.",
       "tr": "Telefona bakmaktan duymamışım.",
-      "oq": "hyudaeponeul boneurago mot deureosseoyo."
+      "oq": "hyudaeponeul boneurago mot deureosseoyo.",
+      "en": "I did not hear because I was looking at my phone."
      },
      {
       "ko": "이제 알림 없이 사는 데 익숙해졌어요.",
       "uz": "Endi bildirishnomasiz yashashga koʻnikdim.",
       "ru": "Теперь я привык жить без уведомлений.",
       "tr": "Artık bildirimsiz yaşamaya alıştım.",
-      "oq": "ije allim eopsi saneun de iksukaejyeosseoyo."
+      "oq": "ije allim eopsi saneun de iksukaejyeosseoyo.",
+      "en": "I have got used to living without notifications."
      }
     ]
    }
@@ -3370,12 +3412,14 @@
     "sarlavha": {
      "uz": "Bilvosita nutq: -냐고, -자고",
      "ru": "Косвенная речь: -냐고, -자고",
-     "tr": "Dolaylı anlatım: -냐고, -자고"
+     "tr": "Dolaylı anlatım: -냐고, -자고",
+     "en": "Reported speech: -냐고, -자고"
     },
     "izoh": {
      "uz": "Savol -냐고, taklif -자고, buyruq -(으)라고, xabar -다고.",
      "ru": "Вопрос -냐고, предложение -자고, приказ -(으)라고, сообщение -다고.",
-     "tr": "Soru -냐고, teklif -자고, emir -(으)라고, haber -다고."
+     "tr": "Soru -냐고, teklif -자고, emir -(으)라고, haber -다고.",
+     "en": "A question takes -냐고, a suggestion -자고, a command -(으)라고, a statement -다고."
     },
     "misollar": [
      {
@@ -3383,28 +3427,32 @@
       "uz": "U odamni taniysizmi, deb soʻradi.",
       "ru": "Он спросил, знаю ли я этого человека.",
       "tr": "O kişiyi tanıyıp tanımadığımı sordu.",
-      "oq": "geu sarameul anyago mureosseoyo."
+      "oq": "geu sarameul anyago mureosseoyo.",
+      "en": "They asked if I knew that person."
      },
      {
       "ko": "같이 신고하자고 했어요.",
       "uz": "Birga xabar beraylik, dedi.",
       "ru": "Он предложил вместе пожаловаться.",
       "tr": "Birlikte şikâyet edelim dedi.",
-      "oq": "gachi singohajago haesseoyo."
+      "oq": "gachi singohajago haesseoyo.",
+      "en": "They suggested that we report it together."
      },
      {
       "ko": "사진을 지우라고 했어요.",
       "uz": "Suratni oʻchir, dedi.",
       "ru": "Он сказал удалить фото.",
       "tr": "Fotoğrafı silmemi söyledi.",
-      "oq": "sajineul jiurago haesseoyo."
+      "oq": "sajineul jiurago haesseoyo.",
+      "en": "I told them to delete the photo."
      },
      {
       "ko": "미안하다고 사과했어요.",
       "uz": "Kechirasiz deb uzr soʻradi.",
       "ru": "Он извинился.",
       "tr": "Üzgün olduğunu söyleyip özür diledi.",
-      "oq": "mianhadago sagwahaesseoyo."
+      "oq": "mianhadago sagwahaesseoyo.",
+      "en": "They apologised and said they were sorry."
      }
     ]
    }
@@ -3415,8 +3463,8 @@
     "tr": "takipçi",
     "ru": "подписчик",
     "en": "follower",
-    "ko": "구독자",
-    "oq": "gudokja",
+    "ko": "팔로워",
+    "oq": "pallowo",
     "id": "b2_8_l1"
    },
    {
@@ -3603,12 +3651,12 @@
   ],
   "matn": [
    {
-    "uz": "Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.",
-    "tr": "Yazdığımız her ekranın arkasında gerçek bir insan vardır.",
-    "ru": "За каждым экраном, которому мы пишем, стоит настоящий человек.",
-    "en": "Behind every screen we write to there is a real person.",
-    "ko": "우리가 글을 쓰는 화면 뒤에는 진짜 사람이 있습니다.",
-    "oq": "uriga geureul sseuneun hwamyeon dwieneun jinjja sarami itseumnida.",
+    "uz": "Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.",
+    "tr": "Her ekranın arkasında yazdıklarımızı okuyan gerçek bir insan vardır.",
+    "ru": "По ту сторону каждого экрана нас читает настоящий человек.",
+    "en": "Behind every screen there is a real person reading our words.",
+    "ko": "모든 화면 뒤에는 우리 글을 읽는 진짜 사람이 있습니다.",
+    "oq": "modeun hwamyeon dwieneun uri geureul ingneun jinjja sarami itseumnida.",
     "id": "b2_8_m1"
    },
    {
@@ -3833,12 +3881,14 @@
     "sarlavha": {
      "uz": "Rasmiy yozma uslub: -(ㄴ/는)다",
      "ru": "Письменный стиль: -(ㄴ/는)다",
-     "tr": "Yazı dili: -(ㄴ/는)다"
+     "tr": "Yazı dili: -(ㄴ/는)다",
+     "en": "Formal written style: -(ㄴ/는)다"
     },
     "izoh": {
      "uz": "Gazeta va ilmiy matnda gap -다 bilan tugaydi: 한다, 이다. Bunda ohang betaraf boʻladi.",
      "ru": "В газетах и научных текстах фразы кончаются на -다: 한다, 이다. Тон нейтральный.",
-     "tr": "Gazete ve bilimsel metinde cümle -다 ile biter: 한다, 이다. Ton tarafsızdır."
+     "tr": "Gazete ve bilimsel metinde cümle -다 ile biter: 한다, 이다. Ton tarafsızdır.",
+     "en": "In newspapers and academic texts a sentence ends in -다: 한다, 이다. The tone is neutral."
     },
     "misollar": [
      {
@@ -3846,28 +3896,32 @@
       "uz": "Texnologiya tez rivojlanadi.",
       "ru": "Технологии быстро развиваются.",
       "tr": "Teknoloji hızla gelişir.",
-      "oq": "gisureun ppareuge baljeonhanda."
+      "oq": "gisureun ppareuge baljeonhanda.",
+      "en": "Technology develops quickly."
      },
      {
       "ko": "인간의 판단은 여전히 중요하다.",
       "uz": "Insonning hukmi hali ham muhim.",
       "ru": "Суждение человека по-прежнему важно.",
       "tr": "İnsan yargısı hâlâ önemlidir.",
-      "oq": "inganui pandaneun yeojeonhi jungyohada."
+      "oq": "inganui pandaneun yeojeonhi jungyohada.",
+      "en": "Human judgement is still important."
      },
      {
       "ko": "데이터에 따라 결과가 달라진다.",
       "uz": "Maʼlumotga qarab natija oʻzgaradi.",
       "ru": "Результат меняется в зависимости от данных.",
       "tr": "Sonuç verilere göre değişir.",
-      "oq": "deiteoe ttara gyeolgwaga dallajinda."
+      "oq": "deiteoe ttara gyeolgwaga dallajinda.",
+      "en": "The result depends on the data."
      },
      {
       "ko": "이것은 새로운 문제이다.",
       "uz": "Bu — yangi muammo.",
       "ru": "Это новая проблема.",
       "tr": "Bu yeni bir sorundur.",
-      "oq": "igeoseun saeroun munjeida."
+      "oq": "igeoseun saeroun munjeida.",
+      "en": "This is a new problem."
      }
     ]
    }
@@ -4296,12 +4350,14 @@
     "sarlavha": {
      "uz": "Nafaqat: -(으)ㄹ 뿐만 아니라",
      "ru": "Не только: -(으)ㄹ 뿐만 아니라",
-     "tr": "Yalnızca değil: -(으)ㄹ 뿐만 아니라"
+     "tr": "Yalnızca değil: -(으)ㄹ 뿐만 아니라",
+     "en": "Not only: -(으)ㄹ 뿐만 아니라"
     },
     "izoh": {
      "uz": "A뿐만 아니라 B도 — «nafaqat A, balki B ham», -(으)면서 — «...ayotib».",
      "ru": "A뿐만 아니라 B도 — «не только A, но и B», -(으)면서 — «одновременно».",
-     "tr": "A뿐만 아니라 B도 «yalnızca A değil, B de», -(으)면서 «...erken»."
+     "tr": "A뿐만 아니라 B도 «yalnızca A değil, B de», -(으)면서 «...erken».",
+     "en": "A뿐만 아니라 B도 means “not only A but also B”, -(으)면서 means “while ...-ing”."
     },
     "misollar": [
      {
@@ -4309,28 +4365,32 @@
       "uz": "Nafaqat qiziqarli, balki foydali.",
       "ru": "Не только интересно, но и полезно.",
       "tr": "Yalnızca eğlenceli değil, yararlı da.",
-      "oq": "jaemiisseul ppunman anira yuikaeyo."
+      "oq": "jaemiisseul ppunman anira yuikaeyo.",
+      "en": "It is not only fun but also useful."
      },
      {
       "ko": "음악을 들으면서 책을 읽어요.",
       "uz": "Musiqa tinglab kitob oʻqiyman.",
       "ru": "Читаю книгу под музыку.",
       "tr": "Müzik dinleyerek kitap okurum.",
-      "oq": "eumageul deureumyeonseo chaegeul ilgeoyo."
+      "oq": "eumageul deureumyeonseo chaegeul ilgeoyo.",
+      "en": "I read while listening to music."
      },
      {
       "ko": "너무 재미있어서 하루 만에 다 읽었어요.",
       "uz": "Shunchalik qiziq ediki, bir kunda oʻqib tugatdim.",
       "ru": "Так интересно, что я прочёл за день.",
       "tr": "O kadar güzeldi ki bir günde bitirdim.",
-      "oq": "neomu jaemiisseoseo haru mane da ilgeosseoyo."
+      "oq": "neomu jaemiisseoseo haru mane da ilgeosseoyo.",
+      "en": "It was so interesting that I finished it in a day."
      },
      {
       "ko": "읽으면 읽을수록 빠져들어요.",
       "uz": "Oʻqigan sari berilib ketasan.",
       "ru": "Чем больше читаешь, тем сильнее увлекает.",
       "tr": "Okudukça insanı içine çekiyor.",
-      "oq": "ilgeumyeon ilgeulsurok ppajyeodeureoyo."
+      "oq": "ilgeumyeon ilgeulsurok ppajyeodeureoyo.",
+      "en": "The more I read, the more I am drawn in."
      }
     ]
    }
@@ -4457,7 +4517,7 @@
     "k": "z"
    },
    {
-    "uz": "Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.",
+    "uz": "Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.",
     "tr": "Doğrusunu istersen hatırlamıyorum. Video izlemek bana daha kolay geliyor.",
     "ru": "Честно говоря, не помню. Мне проще смотреть видео.",
     "en": "To be honest, I can't remember. Watching videos is easier for me.",
@@ -4759,12 +4819,14 @@
     "sarlavha": {
      "uz": "Afsus: -(으)ㄹ걸 그랬다, -았/었더라면",
      "ru": "Сожаление: -(으)ㄹ걸 그랬다, -았/었더라면",
-     "tr": "Pişmanlık: -(으)ㄹ걸 그랬다, -았/었더라면"
+     "tr": "Pişmanlık: -(으)ㄹ걸 그랬다, -았/었더라면",
+     "en": "Regret: -(으)ㄹ걸 그랬다, -았/었더라면"
     },
     "izoh": {
      "uz": "-(으)ㄹ걸 그랬어요 — «...sam boʻlarkan», -았/었더라면 — «...ganida edi».",
      "ru": "-(으)ㄹ걸 그랬어요 — «надо было», -았/었더라면 — «если бы тогда».",
-     "tr": "-(으)ㄹ걸 그랬어요 «keşke ...seydim», -았/었더라면 «...miş olsaydı»."
+     "tr": "-(으)ㄹ걸 그랬어요 «keşke ...seydim», -았/었더라면 «...miş olsaydı».",
+     "en": "-(으)ㄹ걸 그랬어요 means “I should have ...”, -았/었더라면 means “if I had ...”."
     },
     "misollar": [
      {
@@ -4772,28 +4834,32 @@
       "uz": "Bolalar bilan koʻproq oʻynasam boʻlarkan.",
       "ru": "Надо было больше играть с детьми.",
       "tr": "Keşke çocuklarla daha çok oynasaydım.",
-      "oq": "aideulgwa deo nora julgeol geuraesseoyo."
+      "oq": "aideulgwa deo nora julgeol geuraesseoyo.",
+      "en": "I should have played with the children more."
      },
      {
       "ko": "그때 말했더라면 좋았을 텐데요.",
       "uz": "Oʻshanda aytganimda yaxshi boʻlardi.",
       "ru": "Хорошо бы я тогда сказал.",
       "tr": "O zaman söyleseydim iyi olurdu.",
-      "oq": "geuttae malhaetdeoramyeon joasseul tendeyo."
+      "oq": "geuttae malhaetdeoramyeon joasseul tendeyo.",
+      "en": "It would have been good if I had said it then."
      },
      {
       "ko": "제안을 거절한 것을 후회해요.",
       "uz": "Taklifni rad etganimga pushaymonman.",
       "ru": "Я жалею, что отказался от предложения.",
       "tr": "Teklifi reddettiğime pişmanım.",
-      "oq": "jeaneul geojeolhan geoseul huhoehaeyo."
+      "oq": "jeaneul geojeolhan geoseul huhoehaeyo.",
+      "en": "I regret turning down the offer."
      },
      {
       "ko": "일하는 대신 집에서 쉬었어요.",
       "uz": "Ishlash oʻrniga uyda dam oldim.",
       "ru": "Вместо работы я отдохнул дома.",
       "tr": "Çalışmak yerine evde dinlendim.",
-      "oq": "ilhaneun daesin jibeseo swieosseoyo."
+      "oq": "ilhaneun daesin jibeseo swieosseoyo.",
+      "en": "I rested at home instead of working."
      }
     ]
    }
@@ -5222,12 +5288,14 @@
     "sarlavha": {
      "uz": "Kuzatuv: -더라고요, -(으)ㄹ 만하다",
      "ru": "Впечатление: -더라고요, -(으)ㄹ 만하다",
-     "tr": "İzlenim: -더라고요, -(으)ㄹ 만하다"
+     "tr": "İzlenim: -더라고요, -(으)ㄹ 만하다",
+     "en": "What you noticed: -더라고요, -(으)ㄹ 만하다"
     },
     "izoh": {
      "uz": "-더라고요 — oʻzim koʻrib bildim, -(으)ㄹ 만해요 — «...ishga arziydi».",
      "ru": "-더라고요 — «я сам увидел», -(으)ㄹ 만해요 — «стоит сделать».",
-     "tr": "-더라고요 «kendim gördüm», -(으)ㄹ 만해요 «...meye değer»."
+     "tr": "-더라고요 «kendim gördüm», -(으)ㄹ 만해요 «...meye değer».",
+     "en": "-더라고요 tells what you saw for yourself, -(으)ㄹ 만해요 means “it is worth ...-ing”."
     },
     "misollar": [
      {
@@ -5235,28 +5303,32 @@
       "uz": "U shahar chindan ham chiroyli ekan.",
       "ru": "Тот город оказался очень красивым.",
       "tr": "O şehir gerçekten güzelmiş, gördüm.",
-      "oq": "geu dosineun jeongmal areumdapdeoragoyo."
+      "oq": "geu dosineun jeongmal areumdapdeoragoyo.",
+      "en": "That city is really beautiful, I found."
      },
      {
       "ko": "한번 가 볼 만해요.",
       "uz": "Bir borib koʻrishga arziydi.",
       "ru": "Туда стоит съездить.",
       "tr": "Bir kere gitmeye değer.",
-      "oq": "hanbeon ga bol manhaeyo."
+      "oq": "hanbeon ga bol manhaeyo.",
+      "en": "It is worth visiting once."
      },
      {
       "ko": "가기 전에 미리 예약하세요.",
       "uz": "Borishdan oldin bron qiling.",
       "ru": "Забронируйте заранее, перед поездкой.",
       "tr": "Gitmeden önce rezervasyon yapın.",
-      "oq": "gagi jeone miri yeyakaseyo."
+      "oq": "gagi jeone miri yeyakaseyo.",
+      "en": "Book in advance before you go."
      },
      {
       "ko": "박물관을 구경한 후에 차를 마셨어요.",
       "uz": "Muzeyni tomosha qilgandan keyin choy ichdik.",
       "ru": "Осмотрев музей, мы выпили чаю.",
       "tr": "Müzeyi gezdikten sonra çay içtik.",
-      "oq": "bangmulgwaneul gugyeonghan hue chareul masyeosseoyo."
+      "oq": "bangmulgwaneul gugyeonghan hue chareul masyeosseoyo.",
+      "en": "We had tea after looking round the museum."
      }
     ]
    }
@@ -5685,12 +5757,14 @@
     "sarlavha": {
      "uz": "Shart: -아/어야, -는 한",
      "ru": "Условие: -아/어야, -는 한",
-     "tr": "Şart: -아/어야, -는 한"
+     "tr": "Şart: -아/어야, -는 한",
+     "en": "Conditions: -아/어야, -는 한"
     },
     "izoh": {
      "uz": "-아/어야 — «faqat ...gandagina», -는 한 — «...ar ekan», 그렇지 않으면 — «aks holda».",
      "ru": "-아/어야 — «только если», -는 한 — «пока», 그렇지 않으면 — «иначе».",
-     "tr": "-아/어야 «ancak ...se», -는 한 «...dikçe», 그렇지 않으면 «yoksa»."
+     "tr": "-아/어야 «ancak ...se», -는 한 «...dikçe», 그렇지 않으면 «yoksa».",
+     "en": "-아/어야 means “only if”, -는 한 “as long as”, 그렇지 않으면 “otherwise”."
     },
     "misollar": [
      {
@@ -5698,28 +5772,32 @@
       "uz": "Sifat yaxshi boʻlgandagina mijoz qaytib keladi.",
       "ru": "Клиент вернётся, только если качество хорошее.",
       "tr": "Müşteri ancak kalite iyiyse geri gelir.",
-      "oq": "pumjiri joaya sonnimi dasi wayo."
+      "oq": "pumjiri joaya sonnimi dasi wayo.",
+      "en": "Customers come back only if the quality is good."
      },
      {
       "ko": "포기하지 않는 한 기회는 있어요.",
       "uz": "Taslim boʻlmas ekansiz, imkoniyat bor.",
       "ru": "Пока не сдаёшься, шанс есть.",
       "tr": "Pes etmedikçe fırsat vardır.",
-      "oq": "pogihaji anneun han gihoeneun isseoyo."
+      "oq": "pogihaji anneun han gihoeneun isseoyo.",
+      "en": "There is a chance as long as you do not give up."
      },
      {
       "ko": "계산을 잘하세요. 그렇지 않으면 손해를 봐요.",
       "uz": "Hisobni yaxshi yuriting. Aks holda zarar koʻrasiz.",
       "ru": "Хорошо считайте. Иначе будете в убытке.",
       "tr": "Hesabı iyi yapın. Yoksa zarar edersiniz.",
-      "oq": "gyesaneul jalhaseyo. geureochi aneumyeon sonhaereul bwayo."
+      "oq": "gyesaneul jalhaseyo. geureochi aneumyeon sonhaereul bwayo.",
+      "en": "Do the sums carefully. Otherwise you will lose money."
      },
      {
       "ko": "친구가 아니었으면 포기했을 거예요.",
       "uz": "Doʻstim boʻlmaganida, taslim boʻlgan boʻlardim.",
       "ru": "Если бы не друг, я бы сдался.",
       "tr": "Arkadaşım olmasaydı pes ederdim.",
-      "oq": "chinguga anieosseumyeon pogihaesseul geoyeyo."
+      "oq": "chinguga anieosseumyeon pogihaesseul geoyeyo.",
+      "en": "I would have given up if it had not been for my friend."
      }
     ]
    }
@@ -6148,12 +6226,14 @@
     "sarlavha": {
      "uz": "Taʼkid: 바로, -(이)야말로",
      "ru": "Выделение: 바로, -(이)야말로",
-     "tr": "Vurgu: 바로, -(이)야말로"
+     "tr": "Vurgu: 바로, -(이)야말로",
+     "en": "Emphasis: 바로, -(이)야말로"
     },
     "izoh": {
      "uz": "바로 — «aynan», -(이)야말로 — «...ning oʻzginasi», -는 것 같다 — «...ayotgandek».",
      "ru": "바로 — «именно», -(이)야말로 — «вот уж действительно», -는 것 같다 — «кажется, будто».",
-     "tr": "바로 «tam da», -(이)야말로 «işte asıl», -는 것 같다 «...iyor gibi»."
+     "tr": "바로 «tam da», -(이)야말로 «işte asıl», -는 것 같다 «...iyor gibi».",
+     "en": "바로 means “exactly”, -(이)야말로 “this very ...”, -는 것 같다 “it seems as if”."
     },
     "misollar": [
      {
@@ -6161,28 +6241,32 @@
       "uz": "Boshlash vaqti aynan hozir.",
       "ru": "Именно сейчас пора начинать.",
       "tr": "İşte asıl şimdi başlama zamanı.",
-      "oq": "jigeumiyamallo sijakal ttaeyeyo."
+      "oq": "jigeumiyamallo sijakal ttaeyeyo.",
+      "en": "Now is the very time to start."
      },
      {
       "ko": "중요한 것은 바로 꾸준함이에요.",
       "uz": "Muhim narsa — aynan izchillik.",
       "ru": "Самое важное — именно постоянство.",
       "tr": "Önemli olan tam da istikrardır.",
-      "oq": "jungyohan geoseun baro kkujunhamieyo."
+      "oq": "jungyohan geoseun baro kkujunhamieyo.",
+      "en": "What matters is precisely consistency."
      },
      {
       "ko": "시간이 날아가는 것 같아요.",
       "uz": "Vaqt uchib ketayotgandek.",
       "ru": "Кажется, будто время летит.",
       "tr": "Zaman uçup gidiyor gibi.",
-      "oq": "sigani naraganeun geot gatayo."
+      "oq": "sigani naraganeun geot gatayo.",
+      "en": "It feels as if time is flying."
      },
      {
       "ko": "여기까지 온 자신을 칭찬해 주세요.",
       "uz": "Shu yergacha kelgan oʻzingizni maqtang.",
       "ru": "Похвалите себя за то, что дошли до этого места.",
       "tr": "Buraya kadar geldiğiniz için kendinizi tebrik edin.",
-      "oq": "yeogikkaji on jasineul chingchanhae juseyo."
+      "oq": "yeogikkaji on jasineul chingchanhae juseyo.",
+      "en": "Praise yourself for having come this far."
      }
     ]
    }

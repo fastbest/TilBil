@@ -651,7 +651,7 @@ es_u13_4	ayol	A2	suhbat	¿Hay ascensor? Mi maleta pesa mucho.		Lift bormi? Chama
 es_u13_5	erkak	A2	suhbat	Sí, a la izquierda. El desayuno es de siete a diez.		Ha, chap tomonda. Nonushta yettidan oʻngacha.
 es_u13_6	ayol	A2	suhbat	¿Cuál es la contraseña del wifi?		Internet paroli nima?
 es_u13_7	erkak	A2	suhbat	Está escrita en el papel junto a la llave.		Kalit yonidagi qogʻozda yozilgan.
-es_u13_8	ayol	A2	suhbat	Gracias, ¡buenas noches!		Rahmat, hayrli tun!
+es_u13_8	ayol	A2	suhbat	Gracias, ¡buenas noches!		Rahmat, xayrli tun!
 es_u14_1	erkak	A2	suhbat	Mañana es el cumpleaños de Madina.		Ertaga Madinaning tugʻilgan kuni.
 es_u14_2	ayol	A2	suhbat	¿De verdad? ¿Qué le regalamos?		Rostdanmi? Nima sovgʻa qilamiz?
 es_u14_3	erkak	A2	suhbat	Le gustan los libros.		U kitoblarni yaxshi koʻradi.
@@ -663,7 +663,7 @@ es_u14_8	ayol	A2	suhbat	Vale, no se lo diré a nadie.		Xoʻp, hech kimga aytmaym
 es_u15_1	ayol	A2	suhbat	Sardor, ¿qué tal tu nuevo trabajo?		Sardor, yangi ishingiz qanday?
 es_u15_2	erkak	A2	suhbat	Bien, pero está lejos.		Yaxshi, lekin yoʻl uzoq.
 es_u15_3	ayol	A2	suhbat	¿Cuánto tardas?		Qancha vaqt ketadi?
-es_u15_4	erkak	A2	suhbat	Una hora en autobús. El metro es más rápido, pero va lleno.		Avtobusda bir soat. Metro tezroq, lekin olomon.
+es_u15_4	erkak	A2	suhbat	Una hora en autobús. El metro es más rápido, pero va lleno.		Avtobusda bir soat. Metro tezroq, lekin gavjum.
 es_u15_5	ayol	A2	suhbat	¿Cómo son tus compañeros?		Hamkasblaringiz qanday?
 es_u15_6	erkak	A2	suhbat	Muy simpáticos. Me ayudan mucho.		Juda ochiqkoʻngil. Menga koʻp yordam berishadi.
 es_u15_7	ayol	A2	suhbat	¡Eso es lo más importante!		Bu eng muhimi!
@@ -1155,7 +1155,7 @@ es_b2_7_m2	erkak	B2	matn	Sin embargo, si se usa demasiado, perjudica el sueño, 
 es_b2_7_m3	erkak	B2	matn	Para los niños el peligro es aún mayor, porque sus hábitos se están formando.		Bolalar uchun xavf yanada katta, chunki ularda odatlar endi shakllanmoqda.
 es_b2_7_m4	erkak	B2	matn	Más útil que prohibir es poner una regla común para la familia.		Taqiqlashdan koʻra, oila uchun umumiy qoida kiritish foydaliroq.
 es_b2_7_m5	erkak	B2	matn	Los niños no cumplen una regla que los adultos tampoco cumplen.		Kattalar oʻzi amal qilmagan qoidaga bolalar ham amal qilmaydi.
-es_b2_8_m1	erkak	B2	matn	Detrás de cada pantalla a la que escribimos hay una persona real.		Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.
+es_b2_8_m1	erkak	B2	matn	Detrás de cada pantalla hay una persona real que nos lee.		Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.
 es_b2_8_m2	erkak	B2	matn	Lo que no se puede decir a la cara, es mejor no escribirlo.		Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.
 es_b2_8_m3	erkak	B2	matn	Antes de compartir una noticia, hay que comprobar su fuente.		Xabarni ulashishdan oldin uning manbasini tekshirish lozim.
 es_b2_8_m4	erkak	B2	matn	Incluso un mensaje borrado puede quedar en el teléfono de alguien.		Oʻchirilgan yozuv ham kimningdir telefonida saqlanib qolishi mumkin.
@@ -1273,7 +1273,7 @@ es_b2_9_s6	ayol	B2+	suhbat	Se quedará con algunas tareas, pero también surgir�
 es_b2_9_s7	erkak	B2+	suhbat	Entonces ganará quien sepa usarla.		Demak, undan foydalanishni bilgan odam yutadi.
 es_b2_9_s8	ayol	B2+	suhbat	Sí, siempre que la última decisión quede en manos de las personas.		Ha, sharti shuki, oxirgi qaror insonda qolsin.
 es_b2_10_s1	ayol	B2+	suhbat	¿Cuándo leíste por última vez un libro en papel?		Oxirgi marta qachon qogʻoz kitob oʻqigansiz?
-es_b2_10_s2	erkak	B2+	suhbat	Sinceramente, no me acuerdo. Para mí es más fácil ver vídeos.		Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.
+es_b2_10_s2	erkak	B2+	suhbat	Sinceramente, no me acuerdo. Para mí es más fácil ver vídeos.		Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.
 es_b2_10_s3	ayol	B2+	suhbat	El vídeo te da la imagen hecha; en un libro la creas tú.		Video tayyor tasvirni beradi, kitobda esa uni oʻzingiz yaratasiz.
 es_b2_10_s4	erkak	B2+	suhbat	Bien dicho, pero yo me duermo en la tercera página.		Chiroyli gap, lekin men uchinchi sahifada uxlab qolaman.
 es_b2_10_s5	ayol	B2+	suhbat	Quizás eliges mal los libros. ¿Qué te interesa?		Balki kitobni notoʻgʻri tanlayotgandirsiz. Nimalar qiziqtiradi?

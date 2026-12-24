@@ -2054,7 +2054,7 @@
       "ru": "платье",
       "en": "dress",
       "id": "uz_9_12",
-      "matn": "koʻylak"
+      "matn": "ayollar koʻylagi"
      },
      {
       "uz": "shim",
@@ -3750,7 +3750,7 @@
       "ru": "столовая, ресторан",
       "en": "restaurant",
       "id": "uz_17_1",
-      "matn": "oshxona"
+      "matn": "restoran"
      },
      {
       "uz": "ofitsiant",
@@ -11048,12 +11048,12 @@
    ],
    "matn": [
     {
-     "uz": "Biz yozayotgan har bir ekran ortida haqiqiy inson turadi.",
-     "tr": "Yazdığımız her ekranın arkasında gerçek bir insan vardır.",
-     "ru": "За каждым экраном, которому мы пишем, стоит настоящий человек.",
-     "en": "Behind every screen we write to there is a real person.",
+     "uz": "Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor.",
+     "tr": "Her ekranın arkasında yazdıklarımızı okuyan gerçek bir insan vardır.",
+     "ru": "По ту сторону каждого экрана нас читает настоящий человек.",
+     "en": "Behind every screen there is a real person reading our words.",
      "id": "uz_b2_8_m1",
-     "matn": "Biz yozayotgan har bir ekran ortida haqiqiy inson turadi."
+     "matn": "Har bir ekran ortida yozganimizni oʻqiydigan haqiqiy inson bor."
     },
     {
      "uz": "Yuziga ayta olmaydigan gapni unga yozmagan maʼqul.",
@@ -11531,12 +11531,12 @@
      "k": "z"
     },
     {
-     "uz": "Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.",
+     "uz": "Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.",
      "tr": "Doğrusunu istersen hatırlamıyorum. Video izlemek bana daha kolay geliyor.",
      "ru": "Честно говоря, не помню. Мне проще смотреть видео.",
      "en": "To be honest, I can't remember. Watching videos is easier for me.",
      "id": "uz_b2_10_s2",
-     "matn": "Rostini aytsam, eslolmayman. Menga video koʻrish osonroq.",
+     "matn": "Rostini aytsam, eslay olmayman. Menga video koʻrish osonroq.",
      "k": "s"
     },
     {

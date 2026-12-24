@@ -27,7 +27,7 @@ z | Ha, biz olti kishimiz. Sizning opangiz bormi? | Evet, altı kişiyiz. Sizin 
 s | Yoʻq, lekin bitta ukam bor. | Hayır ama bir erkek kardeşim var. | Нет, но у меня есть младший брат. | No, but I have a younger brother. | 아니요, 남동생이 하나 있어요.
 z | U necha yoshda? | Kaç yaşında? | Сколько ему лет? | How old is he? | 몇 살이에요?
 s | Oʻn ikki yoshda. | On iki yaşında. | Ему двенадцать лет. | He is twelve. | 열두 살이에요.
-M | Bizning oilamiz katta. | Bizim ailemiz büyük. | Наша семья большая. | Our family is big. | 우리 가족은 많아요.
+M | Bizning oilamiz katta. | Bizim ailemiz büyük. | Наша семья большая. | Our family is big. | 우리 가족은 대가족이에요.
 M | Otam shifokor, onam uy bekasi. | Babam doktor, annem ev hanımı. | Мой отец врач, мама домохозяйка. | My father is a doctor, and my mother is a housewife. | 아버지는 의사이고 어머니는 주부예요.
 M | Mening ikkita akam va bitta singlim bor. | İki ağabeyim ve bir kız kardeşim var. | У меня два старших брата и младшая сестра. | I have two older brothers and a younger sister. | 오빠가 두 명, 여동생이 한 명 있어요.
 M | Kechqurun hammamiz birga choy ichamiz. | Akşam hep birlikte çay içeriz. | Вечером мы все вместе пьём чай. | In the evening we all drink tea together. | 저녁에 모두 같이 차를 마셔요.
