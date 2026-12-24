@@ -1,4 +1,158 @@
 fayl	ovoz	daraja	tur	matn	oqilish	uz
+zh_y1_1	erkak	A1	yozuv	妈	mā	ona
+zh_y1_2	erkak	A1	yozuv	麻	má	kanop
+zh_y1_3	erkak	A1	yozuv	马	mǎ	ot
+zh_y1_4	erkak	A1	yozuv	骂	mà	soʻkmoq
+zh_y1_5	erkak	A1	yozuv	吗	ma	soʻroq yuklamasi
+zh_y1_6	erkak	A1	yozuv	汤	tāng	shoʻrva
+zh_y1_7	erkak	A1	yozuv	糖	táng	shakar; konfet
+zh_y1_8	erkak	A1	yozuv	买	mǎi	sotib olmoq
+zh_y1_9	erkak	A1	yozuv	卖	mài	sotmoq
+zh_y1_10	erkak	A1	yozuv	书	shū	kitob
+zh_y1_11	erkak	A1	yozuv	树	shù	daraxt
+zh_y1_12	erkak	A1	yozuv	你好	nǐhǎo	salom
+zh_y1_13	erkak	A1	yozuv	不是	bùshì	emas
+zh_y1_14	erkak	A1	yozuv	一个	yīgè	bitta
+zh_y2_1	erkak	A1	yozuv	八	bā	sakkiz
+zh_y2_2	erkak	A1	yozuv	怕	pà	qoʻrqmoq
+zh_y2_3	erkak	A1	yozuv	门	mén	eshik
+zh_y2_4	erkak	A1	yozuv	饭	fàn	ovqat; guruch
+zh_y2_5	erkak	A1	yozuv	大	dà	katta
+zh_y2_6	erkak	A1	yozuv	他	tā	u (erkak kishi)
+zh_y2_7	erkak	A1	yozuv	你	nǐ	sen
+zh_y2_8	erkak	A1	yozuv	路	lù	yoʻl
+zh_y2_9	erkak	A1	yozuv	高	gāo	baland
+zh_y2_10	erkak	A1	yozuv	看	kàn	koʻrmoq, qaramoq
+zh_y2_11	erkak	A1	yozuv	喝	hē	ichmoq
+zh_y2_12	erkak	A1	yozuv	五	wǔ	besh
+zh_y2_13	erkak	A1	yozuv	女	nǚ	ayol
+zh_y2_14	erkak	A1	yozuv	绿	lǜ	yashil
+zh_y3_1	erkak	A1	yozuv	家	jiā	uy; oila
+zh_y3_2	erkak	A1	yozuv	七	qī	yetti
+zh_y3_3	erkak	A1	yozuv	西	xī	gʻarb
+zh_y3_4	erkak	A1	yozuv	去	qù	bormoq
+zh_y3_5	erkak	A1	yozuv	中	zhōng	oʻrta
+zh_y3_6	erkak	A1	yozuv	吃	chī	yemoq
+zh_y3_7	erkak	A1	yozuv	是	shì	boʻlmoq (…dir)
+zh_y3_8	erkak	A1	yozuv	热	rè	issiq
+zh_y3_9	erkak	A1	yozuv	做	zuò	qilmoq
+zh_y3_10	erkak	A1	yozuv	菜	cài	taom; sabzavot
+zh_y3_11	erkak	A1	yozuv	三	sān	uch
+zh_y3_12	erkak	A1	yozuv	字	zì	ieroglif, harf
+zh_y4_1	erkak	A1	yozuv	爱	ài	sevmoq
+zh_y4_2	erkak	A1	yozuv	黑	hēi	qora
+zh_y4_3	erkak	A1	yozuv	好	hǎo	yaxshi
+zh_y4_4	erkak	A1	yozuv	走	zǒu	yurmoq, ketmoq
+zh_y4_5	erkak	A1	yozuv	谢	xiè	minnatdor boʻlmoq
+zh_y4_6	erkak	A1	yozuv	小	xiǎo	kichik
+zh_y4_7	erkak	A1	yozuv	六	liù	olti
+zh_y4_8	erkak	A1	yozuv	多	duō	koʻp
+zh_y4_9	erkak	A1	yozuv	贵	guì	qimmat
+zh_y4_10	erkak	A1	yozuv	快	kuài	tez
+zh_y4_11	erkak	A1	yozuv	月	yuè	oy
+zh_y4_12	erkak	A1	yozuv	山	shān	togʻ
+zh_y4_13	erkak	A1	yozuv	上	shàng	tepa; chiqmoq
+zh_y4_14	erkak	A1	yozuv	人	rén	odam
+zh_y4_15	erkak	A1	yozuv	冷	lěng	sovuq
+zh_y4_16	erkak	A1	yozuv	东	dōng	sharq
+zh_y4_17	erkak	A1	yozuv	天	tiān	osmon; kun
+zh_y4_18	erkak	A1	yozuv	想	xiǎng	oʻylamoq; istamoq
+zh_y4_19	erkak	A1	yozuv	听	tīng	eshitmoq, tinglamoq
+zh_y4_20	erkak	A1	yozuv	远	yuǎn	uzoq
+zh_y4_21	erkak	A1	yozuv	春	chūn	bahor
+zh_y5_1	erkak	A1	yozuv	横	héng	gorizontal chiziq 一
+zh_y5_2	erkak	A1	yozuv	竖	shù	vertikal chiziq 丨
+zh_y5_3	erkak	A1	yozuv	撇	piě	chapga tushuvchi 丿
+zh_y5_4	erkak	A1	yozuv	捺	nà	oʻngga tushuvchi ㇏
+zh_y5_5	erkak	A1	yozuv	点	diǎn	nuqta 丶
+zh_y5_6	erkak	A1	yozuv	提	tí	yuqoriga koʻtariluvchi ㇀
+zh_y5_7	erkak	A1	yozuv	折	zhé	buriluvchi 𠃍
+zh_y5_8	erkak	A1	yozuv	钩	gōu	ilmoqli 亅
+zh_y6_1	erkak	A1	yozuv	一	yī	bir
+zh_y6_2	erkak	A1	yozuv	二	èr	ikki
+zh_y6_4	erkak	A1	yozuv	四	sì	toʻrt
+zh_y6_9	erkak	A1	yozuv	九	jiǔ	toʻqqiz
+zh_y6_10	erkak	A1	yozuv	十	shí	oʻn
+zh_y6_11	erkak	A1	yozuv	百	bǎi	yuz (100)
+zh_y6_12	erkak	A1	yozuv	千	qiān	ming
+zh_y6_13	erkak	A1	yozuv	万	wàn	oʻn ming
+zh_y6_14	erkak	A1	yozuv	两	liǎng	ikkita
+zh_y6_15	erkak	A1	yozuv	十二	shí'èr	oʻn ikki
+zh_y6_16	erkak	A1	yozuv	二十	èrshí	yigirma
+zh_y6_17	erkak	A1	yozuv	块	kuài	yuan (ogʻzaki); boʻlak
+zh_y7_1	erkak	A1	yozuv	日	rì	quyosh; kun
+zh_y7_4	erkak	A1	yozuv	水	shuǐ	suv
+zh_y7_5	erkak	A1	yozuv	火	huǒ	olov
+zh_y7_6	erkak	A1	yozuv	木	mù	daraxt, yogʻoch
+zh_y7_7	erkak	A1	yozuv	土	tǔ	tuproq
+zh_y7_8	erkak	A1	yozuv	石	shí	tosh
+zh_y7_9	erkak	A1	yozuv	田	tián	dala
+zh_y7_10	erkak	A1	yozuv	雨	yǔ	yomgʻir
+zh_y7_12	erkak	A1	yozuv	口	kǒu	ogʻiz
+zh_y7_13	erkak	A1	yozuv	手	shǒu	qoʻl
+zh_y7_14	erkak	A1	yozuv	目	mù	koʻz
+zh_y7_15	erkak	A1	yozuv	心	xīn	yurak
+zh_y7_17	erkak	A1	yozuv	车	chē	mashina
+zh_y7_18	erkak	A1	yozuv	林	lín	daraxtzor
+zh_y7_19	erkak	A1	yozuv	森	sēn	qalin oʻrmon
+zh_y7_20	erkak	A1	yozuv	明	míng	yorugʻ
+zh_y7_21	erkak	A1	yozuv	休	xiū	dam olmoq
+zh_y7_22	erkak	A1	yozuv	男	nán	erkak
+zh_y8_2	erkak	A1	yozuv	住	zhù	yashamoq
+zh_y8_3	erkak	A1	yozuv	她	tā	u (ayol kishi)
+zh_y8_5	erkak	A1	yozuv	河	hé	daryo
+zh_y8_6	erkak	A1	yozuv	海	hǎi	dengiz
+zh_y8_7	erkak	A1	yozuv	洗	xǐ	yuvmoq
+zh_y8_9	erkak	A1	yozuv	说	shuō	gapirmoq
+zh_y8_10	erkak	A1	yozuv	语	yǔ	til, nutq
+zh_y8_11	erkak	A1	yozuv	请	qǐng	marhamat, iltimos
+zh_y8_12	erkak	A1	yozuv	打	dǎ	urmoq; (telefon) qilmoq
+zh_y8_13	erkak	A1	yozuv	找	zhǎo	qidirmoq
+zh_y8_14	erkak	A1	yozuv	忙	máng	band
+zh_y8_16	erkak	A1	yozuv	花	huā	gul
+zh_y8_17	erkak	A1	yozuv	茶	chá	choy
+zh_y8_19	erkak	A1	yozuv	钱	qián	pul
+zh_y8_21	erkak	A1	yozuv	国	guó	mamlakat
+zh_y9_1	erkak	A1	yozuv	今天	jīntiān	bugun
+zh_y9_2	erkak	A1	yozuv	明天	míngtiān	ertaga
+zh_y9_3	erkak	A1	yozuv	昨天	zuótiān	kecha
+zh_y9_4	erkak	A1	yozuv	年	nián	yil
+zh_y9_5	erkak	A1	yozuv	现在	xiànzài	hozir
+zh_y9_6	erkak	A1	yozuv	星期一	xīngqīyī	dushanba
+zh_y9_7	erkak	A1	yozuv	星期天	xīngqītiān	yakshanba
+zh_y9_9	erkak	A1	yozuv	下	xià	past, ost
+zh_y9_10	erkak	A1	yozuv	里	lǐ	ichi
+zh_y9_11	erkak	A1	yozuv	外	wài	tashqari
+zh_y9_12	erkak	A1	yozuv	左	zuǒ	chap
+zh_y9_13	erkak	A1	yozuv	右	yòu	oʻng
+zh_y9_16	erkak	A1	yozuv	南	nán	janub
+zh_y9_17	erkak	A1	yozuv	北	běi	shimol
+zh_y9_18	erkak	A1	yozuv	中国	Zhōngguó	Xitoy
+zh_y9_19	erkak	A1	yozuv	北京	Běijīng	Pekin
+zh_y9_20	erkak	A1	yozuv	学校	xuéxiào	maktab
+zh_y9_21	erkak	A1	yozuv	商店	shāngdiàn	doʻkon
+zh_y9_22	erkak	A1	yozuv	医院	yīyuàn	kasalxona
+zh_y9_23	erkak	A1	yozuv	火车站	huǒchēzhàn	temir yoʻl vokzali
+zh_y9_24	erkak	A1	yozuv	入口	rùkǒu	kirish joyi
+zh_y9_25	erkak	A1	yozuv	出口	chūkǒu	chiqish joyi
+zh_y10_2	erkak	A1	yozuv	有	yǒu	bor, ega boʻlmoq
+zh_y10_3	erkak	A1	yozuv	来	lái	kelmoq
+zh_y10_7	erkak	A1	yozuv	写	xiě	yozmoq
+zh_y10_8	erkak	A1	yozuv	读	dú	oʻqimoq
+zh_y10_12	erkak	A1	yozuv	坐	zuò	oʻtirmoq
+zh_y10_13	erkak	A1	yozuv	学习	xuéxí	oʻrganmoq, oʻqimoq
+zh_y10_14	erkak	A1	yozuv	工作	gōngzuò	ishlamoq; ish
+zh_y10_18	erkak	A1	yozuv	少	shǎo	kam
+zh_y10_19	erkak	A1	yozuv	新	xīn	yangi
+zh_y10_20	erkak	A1	yozuv	旧	jiù	eski
+zh_y10_24	erkak	A1	yozuv	慢	màn	sekin
+zh_y10_25	erkak	A1	yozuv	红	hóng	qizil
+zh_y10_26	erkak	A1	yozuv	白	bái	oq
+zh_y10_28	erkak	A1	yozuv	大人	dàrén	katta yoshli odam
+zh_y10_29	erkak	A1	yozuv	大学	dàxué	universitet
+zh_y10_30	erkak	A1	yozuv	电话	diànhuà	telefon
+zh_y10_31	erkak	A1	yozuv	电脑	diànnǎo	kompyuter
+zh_y10_32	erkak	A1	yozuv	手机	shǒujī	mobil telefon
 zh_1_1	erkak	A1	ibora	您好！	Nínhǎo!	Salom!
 zh_1_2	erkak	A1	ibora	你好！	Nǐhǎo!	Salom! (norasmiy)
 zh_1_3	erkak	A1	ibora	早上好！	Zǎoshang hǎo!	Xayrli tong!
@@ -8,11 +162,8 @@ zh_1_6	erkak	A1	ibora	晚安！	Wǎn'ān!	Xayrli tun!
 zh_1_7	erkak	A1	ibora	谢谢您。	Xièxie nín.	Rahmat.
 zh_1_8	erkak	A1	ibora	谢谢！	Xièxie!	Rahmat! (norasmiy)
 zh_1_9	erkak	A1	ibora	不客气。	Bú kèqi.	Arzimaydi.
-zh_1_10	erkak	A1	ibora	请	qǐng	iltimos
 zh_1_11	erkak	A1	ibora	对不起。	Duìbuqǐ.	Kechirasiz. (uzr)
 zh_1_12	erkak	A1	ibora	请问。	Qǐngwèn.	Kechirasiz. (eʼtibor tortish)
-zh_1_13	erkak	A1	ibora	是	shì	ha
-zh_1_14	erkak	A1	ibora	不是	bùshì	yoʻq
 zh_1_15	erkak	A1	ibora	好的	hǎo de	xoʻp, boʻldi
 zh_1_16	erkak	A1	ibora	您好吗？	Nínhǎo ma?	Qalaysiz?
 zh_1_17	erkak	A1	ibora	你好吗？	Nǐhǎo ma?	Qalaysan?
@@ -22,7 +173,6 @@ zh_1_20	erkak	A1	ibora	再见！	Zàijiàn!	Xayr!
 zh_1_21	erkak	A1	ibora	拜拜！	Bàibài!	Xayr! (norasmiy)
 zh_1_22	erkak	A1	ibora	回头见！	Huítóujiàn!	Koʻrishguncha!
 zh_2_1	erkak	A1	ibora	我	wǒ	men
-zh_2_2	erkak	A1	ibora	你	nǐ	sen
 zh_2_3	erkak	A1	ibora	您	nín	siz
 zh_2_4	erkak	A1	ibora	他，她，它	tā, tā, tā	u
 zh_2_5	erkak	A1	ibora	我们	wǒmen	biz
@@ -56,7 +206,6 @@ zh_3_8	erkak	A1	ibora	孩子	háizi	bola
 zh_3_9	erkak	A1	ibora	儿子	érzi	oʻgʻil
 zh_3_10	erkak	A1	ibora	女儿	nǚ'ér	qiz
 zh_3_11	erkak	A1	ibora	丈夫，妻子	zhàngfū, qīzǐ	turmush oʻrtogʻi
-zh_3_12	erkak	A1	ibora	有	yǒu	bor
 zh_3_13	erkak	A1	ibora	没有	méiyǒu	yoʻq (mavjud emas)
 zh_3_14	erkak	A1	ibora	我有一个哥哥。	Wǒ yǒu yīgè gēge.	Bitta akam bor.
 zh_3_15	erkak	A1	ibora	我没有姐妹。	Wǒ méiyǒu jiěmèi.	Singlim yoʻq.
@@ -69,19 +218,8 @@ zh_3_21	erkak	A1	ibora	这是谁？	Zhè shì shuí?	Bu kim?
 zh_3_22	erkak	A1	ibora	已婚	yǐhūn	uylangan, turmushga chiqqan
 zh_3_23	erkak	A1	ibora	朋友	péngyou	doʻst, oʻrtoq
 zh_3_24	erkak	A1	ibora	我家人很多。	Wǒjiā rén hěnduō.	Oilam katta.
-zh_4_1	erkak	A1	ibora	一	yī	bir
-zh_4_2	erkak	A1	ibora	二	èr	ikki
-zh_4_3	erkak	A1	ibora	三	sān	uch
-zh_4_4	erkak	A1	ibora	四	sì	toʻrt
-zh_4_5	erkak	A1	ibora	五	wǔ	besh
-zh_4_6	erkak	A1	ibora	六	liù	olti
-zh_4_7	erkak	A1	ibora	七	qī	yetti
-zh_4_8	erkak	A1	ibora	八	bā	sakkiz
-zh_4_9	erkak	A1	ibora	九	jiǔ	toʻqqiz
-zh_4_10	erkak	A1	ibora	十	shí	oʻn
 zh_4_11	erkak	A1	ibora	零	líng	nol
 zh_4_12	erkak	A1	ibora	数字	shùzì	son
-zh_4_13	erkak	A1	ibora	二十	èrshí	yigirma
 zh_4_14	erkak	A1	ibora	三十	sānshí	oʻttiz
 zh_4_15	erkak	A1	ibora	四十	sìshí	qirq
 zh_4_16	erkak	A1	ibora	五十	wǔshí	ellik
@@ -99,8 +237,6 @@ zh_4_27	erkak	A1	ibora	您多大年纪？	Nín duō dà niánjì?	Necha yoshdasi
 zh_4_28	erkak	A1	ibora	我三十岁。	Wǒ sānshísuì.	Oʻttiz yoshdaman.
 zh_4_29	erkak	A1	ibora	电话号码	diànhuàhàomǎ	telefon raqami
 zh_4_30	erkak	A1	ibora	您的电话号码是多少？	Nín de diànhuàhàomǎ shì duōshǎo?	Telefon raqamingiz necha?
-zh_5_1	erkak	A1	ibora	水	shuǐ	suv
-zh_5_2	erkak	A1	ibora	茶	chá	choy
 zh_5_3	erkak	A1	ibora	咖啡	kāfēi	qahva
 zh_5_4	erkak	A1	ibora	牛奶	niúnǎi	sut
 zh_5_5	erkak	A1	ibora	面包	miànbāo	non
@@ -109,7 +245,6 @@ zh_5_7	erkak	A1	ibora	苹果	píngguǒ	olma
 zh_5_8	erkak	A1	ibora	鸡蛋	jīdàn	tuxum
 zh_5_9	erkak	A1	ibora	奶酪	nǎilào	pishloq
 zh_5_10	erkak	A1	ibora	米饭	mǐfàn	guruch
-zh_5_11	erkak	A1	ibora	汤	tāng	shoʻrva
 zh_5_12	erkak	A1	ibora	盐	yán	tuz
 zh_5_13	erkak	A1	ibora	我想要	wǒ xiǎngyào	xohlayman
 zh_5_14	erkak	A1	ibora	我想要茶。	Wǒ xiǎngyào chá.	Choy xohlayman.
@@ -135,10 +270,8 @@ zh_6_3	erkak	A1	ibora	绿色	lǜsè	yashil
 zh_6_4	erkak	A1	ibora	黄色	huángsè	sariq
 zh_6_5	erkak	A1	ibora	白色	báisè	oq
 zh_6_6	erkak	A1	ibora	黑色	hēisè	qora
-zh_6_7	erkak	A1	ibora	书	shū	kitob
 zh_6_8	erkak	A1	ibora	笔	bǐ	qalam, ruchka
 zh_6_9	erkak	A1	ibora	包	bāo	sumka
-zh_6_10	erkak	A1	ibora	手机	shǒujī	telefon
 zh_6_11	erkak	A1	ibora	钥匙	yàoshi	kalit
 zh_6_12	erkak	A1	ibora	鞋子	xiézi	poyabzal
 zh_6_13	erkak	A1	ibora	这个	zhège	bu
@@ -147,10 +280,6 @@ zh_6_15	erkak	A1	ibora	这是什么？	Zhè shì shénme?	Bu nima?
 zh_6_16	erkak	A1	ibora	这是一本书。	Zhè shì yī běnshū.	Bu kitob.
 zh_6_17	erkak	A1	ibora	这不是书。	Zhè bùshì shū.	Bu kitob emas.
 zh_6_18	erkak	A1	ibora	这是什么颜色？	Zhè shì shénme yánsè?	Bu qanaqa rangda?
-zh_6_19	erkak	A1	ibora	大	dà	katta
-zh_6_20	erkak	A1	ibora	小	xiǎo	kichik
-zh_6_21	erkak	A1	ibora	新	xīn	yangi
-zh_6_22	erkak	A1	ibora	旧	jiù	eski
 zh_6_23	erkak	A1	ibora	漂亮	piàoliang	chiroyli, yaxshi
 zh_6_24	erkak	A1	ibora	坏	huài	yomon
 zh_6_25	erkak	A1	ibora	我的手机是新的。	Wǒ de shǒujī shì xīn de.	Telefonim yangi.
@@ -159,13 +288,7 @@ zh_6_27	erkak	A1	ibora	汽车	qìchē	mashina
 zh_6_28	erkak	A1	ibora	桌子	zhuōzi	stol
 zh_6_29	erkak	A1	ibora	椅子	yǐzi	stul
 zh_6_30	erkak	A1	ibora	非常漂亮	fēicháng piàoliang	juda chiroyli
-zh_7_1	erkak	A1	ibora	今天	jīntiān	bugun
-zh_7_2	erkak	A1	ibora	明天	míngtiān	ertaga
-zh_7_3	erkak	A1	ibora	昨天	zuótiān	kecha
-zh_7_4	erkak	A1	ibora	现在	xiànzài	hozir
-zh_7_5	erkak	A1	ibora	天	tiān	kun
 zh_7_6	erkak	A1	ibora	星期	xīngqī	hafta
-zh_7_7	erkak	A1	ibora	星期一	xīngqīyī	dushanba
 zh_7_8	erkak	A1	ibora	星期二	xīngqī'èr	seshanba
 zh_7_9	erkak	A1	ibora	星期三	xīngqīsān	chorshanba
 zh_7_10	erkak	A1	ibora	星期四	xīngqīsì	payshanba
@@ -176,8 +299,6 @@ zh_7_14	erkak	A1	ibora	早上	zǎoshang	ertalab
 zh_7_15	erkak	A1	ibora	中午	zhōngwǔ	tush payti
 zh_7_16	erkak	A1	ibora	傍晚	bàngwǎn	kechqurun
 zh_7_17	erkak	A1	ibora	夜里	yèlǐ	tun
-zh_7_18	erkak	A1	ibora	月	yuè	oy (yilning)
-zh_7_19	erkak	A1	ibora	年	nián	yil
 zh_7_20	erkak	A1	ibora	现在几点？	Xiànzài jǐdiǎn?	Soat necha?
 zh_7_21	erkak	A1	ibora	现在三点。	Xiànzài sāndiǎn.	Soat uch.
 zh_7_22	erkak	A1	ibora	现在七点半。	Xiànzài qīdiǎn bàn.	Soat yetti yarim.
@@ -190,11 +311,9 @@ zh_7_28	erkak	A1	ibora	早	zǎo	erta
 zh_7_29	erkak	A1	ibora	晚	wǎn	kech
 zh_7_30	erkak	A1	ibora	每天	měitiān	har kuni
 zh_7_31	erkak	A1	ibora	明天见。	Míngtiān jiàn.	Ertaga koʻrishamiz.
-zh_8_1	erkak	A1	ibora	家	jiā	uy
 zh_8_2	erkak	A1	ibora	房间	fángjiān	xona
 zh_8_3	erkak	A1	ibora	厨房	chúfáng	oshxona
 zh_8_4	erkak	A1	ibora	浴室	yùshì	hammom, vannaxona
-zh_8_5	erkak	A1	ibora	门	mén	eshik
 zh_8_6	erkak	A1	ibora	窗户	chuānghù	deraza
 zh_8_7	erkak	A1	ibora	床	chuáng	karavot, oʻrin
 zh_8_8	erkak	A1	ibora	柜子	guìzi	shkaf
@@ -220,12 +339,9 @@ zh_8_27	erkak	A1	ibora	我住在塔什干。	Wǒ zhù zài Tǎshígān.	Toshkent
 zh_8_28	erkak	A1	ibora	楼层	lóucéng	qavat
 zh_8_29	erkak	A1	ibora	我家在三楼。	Wǒjiā zài sān lóu.	Uyim uchinchi qavatda.
 zh_8_30	erkak	A1	ibora	请进。	Qǐngjìn.	Marhamat, ichkariga kiring.
-zh_9_1	erkak	A1	ibora	商店	shāngdiàn	doʻkon
 zh_9_2	erkak	A1	ibora	市场	shìchǎng	bozor, rasta
-zh_9_3	erkak	A1	ibora	钱	qián	pul
 zh_9_4	erkak	A1	ibora	价格	jiàgé	narx
 zh_9_5	erkak	A1	ibora	便宜	piányi	arzon
-zh_9_6	erkak	A1	ibora	贵	guì	qimmat
 zh_9_7	erkak	A1	ibora	这个多少钱？	Zhège duōshǎoqián?	Bu necha pul?
 zh_9_8	erkak	A1	ibora	太贵了。	Tàiguì le.	Juda qimmat.
 zh_9_9	erkak	A1	ibora	有折扣吗？	Yǒu zhékòu ma?	Chegirma bormi?
@@ -249,8 +365,6 @@ zh_9_26	erkak	A1	ibora	小票	xiǎopiào	chek
 zh_9_27	erkak	A1	ibora	营业中	yíngyè zhōng	ochiq
 zh_9_28	erkak	A1	ibora	关门了	guānmén le	yopiq
 zh_10_1	erkak	A1	ibora	街道	jiēdào	koʻcha
-zh_10_2	erkak	A1	ibora	学校	xuéxiào	maktab
-zh_10_3	erkak	A1	ibora	医院	yīyuàn	kasalxona
 zh_10_4	erkak	A1	ibora	药店	yàodiàn	dorixona
 zh_10_5	erkak	A1	ibora	酒店	jiǔdiàn	mehmonxona
 zh_10_6	erkak	A1	ibora	清真寺	qīngzhēnsì	masjid
@@ -264,7 +378,6 @@ zh_10_13	erkak	A1	ibora	右边	yòubiān	oʻng
 zh_10_14	erkak	A1	ibora	左边	zuǒbiān	chap
 zh_10_15	erkak	A1	ibora	直走	zhí zǒu	toʻgʻri
 zh_10_16	erkak	A1	ibora	近	jìn	yaqin
-zh_10_17	erkak	A1	ibora	远	yuǎn	uzoq
 zh_10_18	erkak	A1	ibora	拐角	guǎijiǎo	burchak, muyulish
 zh_10_19	erkak	A1	ibora	请问，酒店在哪里？	Qǐngwèn, jiǔdiàn zài nǎlǐ?	Kechirasiz, mehmonxona qayerda?
 zh_10_20	erkak	A1	ibora	请一直往前走。	Qǐng yīzhí wǎngqiánzǒu.	Toʻgʻriga yuring.
@@ -380,7 +493,6 @@ zh_11_1	erkak	A2	ibora	醒来	xǐnglái	uygʻonmoq
 zh_11_2	erkak	A2	ibora	起床	qǐchuáng	turmoq
 zh_11_3	erkak	A2	ibora	穿衣服	chuān yīfu	kiyinmoq
 zh_11_4	erkak	A2	ibora	洗澡	xǐzǎo	yuvinmoq
-zh_11_5	erkak	A2	ibora	工作	gōngzuò	ishlamoq
 zh_11_6	erkak	A2	ibora	睡觉	shuìjiào	uxlamoq
 zh_11_7	erkak	A2	ibora	我早上七点起床。	Wǒ zǎoshang qīdiǎn qǐchuáng.	Ertalab yettida turaman.
 zh_11_8	erkak	A2	ibora	我吃早饭。	Wǒ chī zǎofàn.	Nonushta qilaman.
@@ -473,10 +585,7 @@ zh_14_22	erkak	A2	ibora	礼物	lǐwù	sovgʻa
 zh_14_23	erkak	A2	ibora	生日快乐！	Shēngrìkuàilè!	Tugʻilgan kuning muborak!
 zh_14_24	erkak	A2	ibora	恭喜！	Gōngxǐ!	Tabriklayman!
 zh_15_1	erkak	A2	ibora	天气	tiānqì	ob-havo
-zh_15_2	erkak	A2	ibora	热	rè	issiq
-zh_15_3	erkak	A2	ibora	冷	lěng	sovuq
 zh_15_4	erkak	A2	ibora	太阳	tàiyáng	quyosh
-zh_15_5	erkak	A2	ibora	雨	yǔ	yomgʻir
 zh_15_6	erkak	A2	ibora	雪	xuě	qor
 zh_15_7	erkak	A2	ibora	春天	chūntiān	bahor
 zh_15_8	erkak	A2	ibora	夏天	xiàtiān	yoz
@@ -490,9 +599,6 @@ zh_15_15	erkak	A2	ibora	更大	gèng dà	kattaroq
 zh_15_16	erkak	A2	ibora	最漂亮	zuì piàoliang	eng chiroyli
 zh_15_17	erkak	A2	ibora	火车比公交车快。	Huǒchē bǐ gōngjiāochē kuài.	Poyezd avtobusdan tezroq.
 zh_15_18	erkak	A2	ibora	这个更便宜。	Zhège gèng piányi.	Bu arzonroq.
-zh_15_19	erkak	A2	ibora	山	shān	togʻ
-zh_15_20	erkak	A2	ibora	海	hǎi	dengiz
-zh_15_21	erkak	A2	ibora	河	hé	daryo
 zh_15_22	erkak	A2	ibora	湖	hú	koʻl
 zh_15_23	erkak	A2	ibora	土耳其最大的城市是伊斯坦布尔。	Tǔ'ěrqí zuìdà de chéngshì shì Yīsītǎnbù'ěr.	Turkiyaning eng katta shahri Istanbul.
 zh_15_24	erkak	A2	ibora	哪个更好？	Nǎge gènghǎo?	Qaysi biri yaxshiroq?
@@ -500,7 +606,6 @@ zh_16_1	erkak	A2	ibora	头	tóu	bosh
 zh_16_2	erkak	A2	ibora	眼睛	yǎnjīng	koʻz
 zh_16_3	erkak	A2	ibora	牙齿	yáchǐ	tish
 zh_16_4	erkak	A2	ibora	肚子	dǔzi	qorin
-zh_16_5	erkak	A2	ibora	手	shǒu	qoʻl
 zh_16_6	erkak	A2	ibora	脚	jiǎo	oyoq
 zh_16_7	erkak	A2	ibora	生病	shēngbìng	kasal, bemor
 zh_16_8	erkak	A2	ibora	疼痛	téngtòng	ogʻriq

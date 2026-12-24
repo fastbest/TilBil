@@ -15897,5 +15897,5386 @@
     "幸せは言葉と同じです。一日ではなく、毎日少しずつ学ぶものです。"
    ]
   }
+ ],
+ "yozuv": [
+  {
+   "id": "ja_y1",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Hiragana 1",
+    "tr": "Hiragana 1",
+    "ru": "Хирагана 1",
+    "en": "Hiragana 1"
+   },
+   "qoida": {
+    "uz": "Hiragana yaponcha soʻzlar uchun ishlatiladi. Har bir belgi bitta boʻgʻin: a, ka, sa.",
+    "tr": "Hiragana Japonca kökenli kelimeler için kullanılır. Her işaret bir hecedir: a, ka, sa.",
+    "ru": "Хирагана используется для японских слов. Каждый знак обозначает слог: а, ка, са.",
+    "en": "Hiragana is used for native Japanese words. Each sign is one syllable: a, ka, sa."
+   },
+   "darslar": [
+    [
+     {
+      "id": "ja_y1_1",
+      "matn": "あ",
+      "ovoz": "ア",
+      "kana": "あ",
+      "oq": "a",
+      "uz": "a",
+      "tr": "a",
+      "ru": "а",
+      "en": "a",
+      "harf": true
+     },
+     {
+      "id": "ja_y1_2",
+      "matn": "い",
+      "ovoz": "イ",
+      "kana": "い",
+      "oq": "i",
+      "uz": "i",
+      "tr": "i",
+      "ru": "и",
+      "en": "i",
+      "harf": true
+     },
+     {
+      "id": "ja_y1_3",
+      "matn": "う",
+      "ovoz": "ウ",
+      "kana": "う",
+      "oq": "u",
+      "uz": "u",
+      "tr": "u",
+      "ru": "у",
+      "en": "u",
+      "harf": true,
+      "izoh": {
+       "uz": "Lablar yumaloqlanmaydi, choʻzilmaydi.",
+       "tr": "Dudaklar yuvarlanmaz.",
+       "ru": "Губы не округляются.",
+       "en": "The lips are not rounded."
+      }
+     },
+     {
+      "id": "ja_y1_4",
+      "matn": "え",
+      "ovoz": "エ",
+      "kana": "え",
+      "oq": "e",
+      "uz": "e",
+      "tr": "e",
+      "ru": "э",
+      "en": "e",
+      "harf": true
+     },
+     {
+      "id": "ja_y1_5",
+      "matn": "お",
+      "ovoz": "オ",
+      "kana": "お",
+      "oq": "o",
+      "uz": "o",
+      "tr": "o",
+      "ru": "о",
+      "en": "o",
+      "harf": true
+     },
+     {
+      "id": "ja_y1_6",
+      "matn": "か",
+      "ovoz": "カ",
+      "kana": "か",
+      "oq": "ka",
+      "uz": "ka",
+      "tr": "ka",
+      "ru": "ка",
+      "en": "ka",
+      "harf": true
+     },
+     {
+      "id": "ja_y1_7",
+      "matn": "き",
+      "ovoz": "キ",
+      "kana": "き",
+      "oq": "ki",
+      "uz": "ki",
+      "tr": "ki",
+      "ru": "ки",
+      "en": "ki",
+      "harf": true
+     },
+     {
+      "id": "ja_y1_8",
+      "matn": "く",
+      "ovoz": "ク",
+      "kana": "く",
+      "oq": "ku",
+      "uz": "ku",
+      "tr": "ku",
+      "ru": "ку",
+      "en": "ku",
+      "harf": true
+     },
+     {
+      "id": "ja_y1_9",
+      "matn": "け",
+      "ovoz": "ケ",
+      "kana": "け",
+      "oq": "ke",
+      "uz": "ke",
+      "tr": "ke",
+      "ru": "кэ",
+      "en": "ke",
+      "harf": true
+     },
+     {
+      "id": "ja_y1_10",
+      "matn": "こ",
+      "ovoz": "コ",
+      "kana": "こ",
+      "oq": "ko",
+      "uz": "ko",
+      "tr": "ko",
+      "ru": "ко",
+      "en": "ko",
+      "harf": true
+     },
+     {
+      "id": "ja_y1_11",
+      "matn": "さ",
+      "ovoz": "サ",
+      "kana": "さ",
+      "oq": "sa",
+      "uz": "sa",
+      "tr": "sa",
+      "ru": "са",
+      "en": "sa",
+      "harf": true
+     },
+     {
+      "id": "ja_y1_12",
+      "matn": "し",
+      "ovoz": "シ",
+      "kana": "し",
+      "oq": "shi",
+      "uz": "shi",
+      "tr": "şi",
+      "ru": "щи",
+      "en": "shi",
+      "harf": true,
+      "izoh": {
+       "uz": "«si» emas, «shi» deb oʻqiladi.",
+       "tr": "«si» değil, «şi» okunur.",
+       "ru": "Читается «щи», а не «си».",
+       "en": "Read “shi”, not “si”."
+      }
+     },
+     {
+      "id": "ja_y1_13",
+      "matn": "す",
+      "ovoz": "ス",
+      "kana": "す",
+      "oq": "su",
+      "uz": "su",
+      "tr": "su",
+      "ru": "су",
+      "en": "su",
+      "harf": true,
+      "izoh": {
+       "uz": "Gap oxirida «u» deyarli eshitilmaydi.",
+       "tr": "Cümle sonunda «u» neredeyse duyulmaz.",
+       "ru": "В конце фразы «у» почти не слышно.",
+       "en": "At the end of a sentence the “u” is almost silent."
+      }
+     },
+     {
+      "id": "ja_y1_14",
+      "matn": "せ",
+      "ovoz": "セ",
+      "kana": "せ",
+      "oq": "se",
+      "uz": "se",
+      "tr": "se",
+      "ru": "сэ",
+      "en": "se",
+      "harf": true
+     },
+     {
+      "id": "ja_y1_15",
+      "matn": "そ",
+      "ovoz": "ソ",
+      "kana": "そ",
+      "oq": "so",
+      "uz": "so",
+      "tr": "so",
+      "ru": "со",
+      "en": "so",
+      "harf": true
+     }
+    ],
+    [
+     {
+      "id": "ja_y1_16",
+      "matn": "いえ",
+      "uz": "uy",
+      "tr": "ev",
+      "ru": "дом",
+      "en": "house",
+      "kana": "いえ",
+      "oq": "ie"
+     },
+     {
+      "id": "ja_y1_17",
+      "matn": "うえ",
+      "uz": "tepa, ust",
+      "tr": "üst",
+      "ru": "верх",
+      "en": "top, above",
+      "kana": "うえ",
+      "oq": "ue"
+     },
+     {
+      "id": "ja_y1_18",
+      "matn": "あお",
+      "uz": "koʻk rang",
+      "tr": "mavi",
+      "ru": "синий цвет",
+      "en": "blue",
+      "kana": "あお",
+      "oq": "ao"
+     },
+     {
+      "id": "ja_y1_19",
+      "matn": "えき",
+      "uz": "bekat, vokzal",
+      "tr": "istasyon",
+      "ru": "станция",
+      "en": "station",
+      "kana": "えき",
+      "oq": "eki"
+     },
+     {
+      "id": "ja_y1_20",
+      "matn": "かさ",
+      "uz": "soyabon",
+      "tr": "şemsiye",
+      "ru": "зонт",
+      "en": "umbrella",
+      "kana": "かさ",
+      "oq": "kasa"
+     },
+     {
+      "id": "ja_y1_21",
+      "matn": "かお",
+      "uz": "yuz",
+      "tr": "yüz",
+      "ru": "лицо",
+      "en": "face",
+      "kana": "かお",
+      "oq": "kao"
+     },
+     {
+      "id": "ja_y1_22",
+      "matn": "あさ",
+      "uz": "ertalab",
+      "tr": "sabah",
+      "ru": "утро",
+      "en": "morning",
+      "kana": "あさ",
+      "oq": "asa"
+     },
+     {
+      "id": "ja_y1_23",
+      "matn": "しお",
+      "uz": "tuz",
+      "tr": "tuz",
+      "ru": "соль",
+      "en": "salt",
+      "kana": "しお",
+      "oq": "shio"
+     }
+    ],
+    [
+     {
+      "id": "ja_y1_24",
+      "matn": "いす",
+      "uz": "stul",
+      "tr": "sandalye",
+      "ru": "стул",
+      "en": "chair",
+      "kana": "いす",
+      "oq": "isu"
+     },
+     {
+      "id": "ja_y1_25",
+      "matn": "すし",
+      "uz": "sushi",
+      "tr": "suşi",
+      "ru": "суши",
+      "en": "sushi",
+      "kana": "すし",
+      "oq": "sushi"
+     },
+     {
+      "id": "ja_y1_26",
+      "matn": "あき",
+      "uz": "kuz",
+      "tr": "sonbahar",
+      "ru": "осень",
+      "en": "autumn",
+      "kana": "あき",
+      "oq": "aki"
+     },
+     {
+      "id": "ja_y1_27",
+      "matn": "せき",
+      "uz": "oʻrindiq, joy",
+      "tr": "koltuk, yer",
+      "ru": "место, сиденье",
+      "en": "seat",
+      "kana": "せき",
+      "oq": "seki"
+     },
+     {
+      "id": "ja_y1_28",
+      "matn": "そこ",
+      "uz": "oʻsha yer",
+      "tr": "orası",
+      "ru": "там (рядом с вами)",
+      "en": "there",
+      "kana": "そこ",
+      "oq": "soko"
+     },
+     {
+      "id": "ja_y1_29",
+      "matn": "きく",
+      "uz": "tinglamoq",
+      "tr": "dinlemek",
+      "ru": "слушать",
+      "en": "to listen",
+      "kana": "きく",
+      "oq": "kiku"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ja_y2",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Hiragana 2",
+    "tr": "Hiragana 2",
+    "ru": "Хирагана 2",
+    "en": "Hiragana 2"
+   },
+   "qoida": null,
+   "darslar": [
+    [
+     {
+      "id": "ja_y2_1",
+      "matn": "た",
+      "ovoz": "タ",
+      "kana": "た",
+      "oq": "ta",
+      "uz": "ta",
+      "tr": "ta",
+      "ru": "та",
+      "en": "ta",
+      "harf": true
+     },
+     {
+      "id": "ja_y2_2",
+      "matn": "ち",
+      "ovoz": "チ",
+      "kana": "ち",
+      "oq": "chi",
+      "uz": "chi",
+      "tr": "çi",
+      "ru": "чи",
+      "en": "chi",
+      "harf": true,
+      "izoh": {
+       "uz": "«ti» emas, «chi» deb oʻqiladi.",
+       "tr": "«ti» değil, «çi» okunur.",
+       "ru": "Читается «чи», а не «ти».",
+       "en": "Read “chi”, not “ti”."
+      }
+     },
+     {
+      "id": "ja_y2_3",
+      "matn": "つ",
+      "ovoz": "ツ",
+      "kana": "つ",
+      "oq": "tsu",
+      "uz": "tsu",
+      "tr": "tsu",
+      "ru": "цу",
+      "en": "tsu",
+      "harf": true,
+      "izoh": {
+       "uz": "«ts» bir tovush: tsu.",
+       "tr": "«ts» tek ses: tsu.",
+       "ru": "Читается «цу».",
+       "en": "“ts” is one sound: tsu."
+      }
+     },
+     {
+      "id": "ja_y2_4",
+      "matn": "て",
+      "ovoz": "テ",
+      "kana": "て",
+      "oq": "te",
+      "uz": "te",
+      "tr": "te",
+      "ru": "тэ",
+      "en": "te",
+      "harf": true
+     },
+     {
+      "id": "ja_y2_5",
+      "matn": "と",
+      "ovoz": "ト",
+      "kana": "と",
+      "oq": "to",
+      "uz": "to",
+      "tr": "to",
+      "ru": "то",
+      "en": "to",
+      "harf": true
+     },
+     {
+      "id": "ja_y2_6",
+      "matn": "な",
+      "ovoz": "ナ",
+      "kana": "な",
+      "oq": "na",
+      "uz": "na",
+      "tr": "na",
+      "ru": "на",
+      "en": "na",
+      "harf": true
+     },
+     {
+      "id": "ja_y2_7",
+      "matn": "に",
+      "ovoz": "ニ",
+      "kana": "に",
+      "oq": "ni",
+      "uz": "ni",
+      "tr": "ni",
+      "ru": "ни",
+      "en": "ni",
+      "harf": true
+     },
+     {
+      "id": "ja_y2_8",
+      "matn": "ぬ",
+      "ovoz": "ヌ",
+      "kana": "ぬ",
+      "oq": "nu",
+      "uz": "nu",
+      "tr": "nu",
+      "ru": "ну",
+      "en": "nu",
+      "harf": true
+     },
+     {
+      "id": "ja_y2_9",
+      "matn": "ね",
+      "ovoz": "ネ",
+      "kana": "ね",
+      "oq": "ne",
+      "uz": "ne",
+      "tr": "ne",
+      "ru": "нэ",
+      "en": "ne",
+      "harf": true
+     },
+     {
+      "id": "ja_y2_10",
+      "matn": "の",
+      "ovoz": "ノ",
+      "kana": "の",
+      "oq": "no",
+      "uz": "no",
+      "tr": "no",
+      "ru": "но",
+      "en": "no",
+      "harf": true
+     },
+     {
+      "id": "ja_y2_11",
+      "matn": "は",
+      "ovoz": "ハ",
+      "kana": "は",
+      "oq": "ha",
+      "uz": "ha",
+      "tr": "ha",
+      "ru": "ха",
+      "en": "ha",
+      "harf": true
+     },
+     {
+      "id": "ja_y2_12",
+      "matn": "ひ",
+      "ovoz": "ヒ",
+      "kana": "ひ",
+      "oq": "hi",
+      "uz": "hi",
+      "tr": "hi",
+      "ru": "хи",
+      "en": "hi",
+      "harf": true
+     },
+     {
+      "id": "ja_y2_13",
+      "matn": "ふ",
+      "ovoz": "フ",
+      "kana": "ふ",
+      "oq": "fu",
+      "uz": "fu",
+      "tr": "fu",
+      "ru": "фу",
+      "en": "fu",
+      "harf": true,
+      "izoh": {
+       "uz": "Lablar tegmaydi: «f» bilan «h» orasidagi tovush.",
+       "tr": "Dudaklar değmez: «f» ile «h» arası bir ses.",
+       "ru": "Звук между «ф» и «х».",
+       "en": "A sound between “f” and “h”."
+      }
+     },
+     {
+      "id": "ja_y2_14",
+      "matn": "へ",
+      "ovoz": "ヘ",
+      "kana": "へ",
+      "oq": "he",
+      "uz": "he",
+      "tr": "he",
+      "ru": "хэ",
+      "en": "he",
+      "harf": true
+     },
+     {
+      "id": "ja_y2_15",
+      "matn": "ほ",
+      "ovoz": "ホ",
+      "kana": "ほ",
+      "oq": "ho",
+      "uz": "ho",
+      "tr": "ho",
+      "ru": "хо",
+      "en": "ho",
+      "harf": true
+     }
+    ],
+    [
+     {
+      "id": "ja_y2_16",
+      "matn": "つくえ",
+      "uz": "yozuv stoli",
+      "tr": "çalışma masası",
+      "ru": "письменный стол",
+      "en": "desk",
+      "kana": "つくえ",
+      "oq": "tsukue"
+     },
+     {
+      "id": "ja_y2_17",
+      "matn": "なつ",
+      "uz": "yoz",
+      "tr": "yaz",
+      "ru": "лето",
+      "en": "summer",
+      "kana": "なつ",
+      "oq": "natsu"
+     },
+     {
+      "id": "ja_y2_18",
+      "matn": "なに",
+      "uz": "nima",
+      "tr": "ne",
+      "ru": "что",
+      "en": "what",
+      "kana": "なに",
+      "oq": "nani"
+     },
+     {
+      "id": "ja_y2_19",
+      "matn": "ひと",
+      "uz": "odam, kishi",
+      "tr": "insan, kişi",
+      "ru": "человек",
+      "en": "person",
+      "kana": "ひと",
+      "oq": "hito"
+     },
+     {
+      "id": "ja_y2_20",
+      "matn": "はな",
+      "uz": "gul",
+      "tr": "çiçek",
+      "ru": "цветок",
+      "en": "flower",
+      "kana": "はな",
+      "oq": "hana"
+     },
+     {
+      "id": "ja_y2_21",
+      "matn": "ほし",
+      "uz": "yulduz",
+      "tr": "yıldız",
+      "ru": "звезда",
+      "en": "star",
+      "kana": "ほし",
+      "oq": "hoshi"
+     },
+     {
+      "id": "ja_y2_22",
+      "matn": "はこ",
+      "uz": "quti",
+      "tr": "kutu",
+      "ru": "коробка",
+      "en": "box",
+      "kana": "はこ",
+      "oq": "hako"
+     }
+    ],
+    [
+     {
+      "id": "ja_y2_23",
+      "matn": "いぬ",
+      "uz": "it",
+      "tr": "köpek",
+      "ru": "собака",
+      "en": "dog",
+      "kana": "いぬ",
+      "oq": "inu"
+     },
+     {
+      "id": "ja_y2_24",
+      "matn": "ねこ",
+      "uz": "mushuk",
+      "tr": "kedi",
+      "ru": "кошка",
+      "en": "cat",
+      "kana": "ねこ",
+      "oq": "neko"
+     },
+     {
+      "id": "ja_y2_25",
+      "matn": "ふね",
+      "uz": "kema",
+      "tr": "gemi",
+      "ru": "корабль",
+      "en": "ship",
+      "kana": "ふね",
+      "oq": "fune"
+     },
+     {
+      "id": "ja_y2_26",
+      "matn": "おかね",
+      "uz": "pul",
+      "tr": "para",
+      "ru": "деньги",
+      "en": "money",
+      "kana": "おかね",
+      "oq": "okane"
+     },
+     {
+      "id": "ja_y2_27",
+      "matn": "にく",
+      "uz": "goʻsht",
+      "tr": "et",
+      "ru": "мясо",
+      "en": "meat",
+      "kana": "にく",
+      "oq": "niku"
+     },
+     {
+      "id": "ja_y2_28",
+      "matn": "くち",
+      "uz": "ogʻiz",
+      "tr": "ağız",
+      "ru": "рот",
+      "en": "mouth",
+      "kana": "くち",
+      "oq": "kuchi"
+     },
+     {
+      "id": "ja_y2_29",
+      "matn": "たかい",
+      "uz": "baland; qimmat",
+      "tr": "yüksek; pahalı",
+      "ru": "высокий; дорогой",
+      "en": "high; expensive",
+      "kana": "たかい",
+      "oq": "takai"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ja_y3",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Hiragana 3",
+    "tr": "Hiragana 3",
+    "ru": "Хирагана 3",
+    "en": "Hiragana 3"
+   },
+   "qoida": null,
+   "darslar": [
+    [
+     {
+      "id": "ja_y3_1",
+      "matn": "ま",
+      "ovoz": "マ",
+      "kana": "ま",
+      "oq": "ma",
+      "uz": "ma",
+      "tr": "ma",
+      "ru": "ма",
+      "en": "ma",
+      "harf": true
+     },
+     {
+      "id": "ja_y3_2",
+      "matn": "み",
+      "ovoz": "ミ",
+      "kana": "み",
+      "oq": "mi",
+      "uz": "mi",
+      "tr": "mi",
+      "ru": "ми",
+      "en": "mi",
+      "harf": true
+     },
+     {
+      "id": "ja_y3_3",
+      "matn": "む",
+      "ovoz": "ム",
+      "kana": "む",
+      "oq": "mu",
+      "uz": "mu",
+      "tr": "mu",
+      "ru": "му",
+      "en": "mu",
+      "harf": true
+     },
+     {
+      "id": "ja_y3_4",
+      "matn": "め",
+      "ovoz": "メ",
+      "kana": "め",
+      "oq": "me",
+      "uz": "me",
+      "tr": "me",
+      "ru": "мэ",
+      "en": "me",
+      "harf": true
+     },
+     {
+      "id": "ja_y3_5",
+      "matn": "も",
+      "ovoz": "モ",
+      "kana": "も",
+      "oq": "mo",
+      "uz": "mo",
+      "tr": "mo",
+      "ru": "мо",
+      "en": "mo",
+      "harf": true
+     },
+     {
+      "id": "ja_y3_6",
+      "matn": "や",
+      "ovoz": "ヤ",
+      "kana": "や",
+      "oq": "ya",
+      "uz": "ya",
+      "tr": "ya",
+      "ru": "я",
+      "en": "ya",
+      "harf": true
+     },
+     {
+      "id": "ja_y3_7",
+      "matn": "ゆ",
+      "ovoz": "ユ",
+      "kana": "ゆ",
+      "oq": "yu",
+      "uz": "yu",
+      "tr": "yu",
+      "ru": "ю",
+      "en": "yu",
+      "harf": true
+     },
+     {
+      "id": "ja_y3_8",
+      "matn": "よ",
+      "ovoz": "ヨ",
+      "kana": "よ",
+      "oq": "yo",
+      "uz": "yo",
+      "tr": "yo",
+      "ru": "ё",
+      "en": "yo",
+      "harf": true
+     },
+     {
+      "id": "ja_y3_9",
+      "matn": "ら",
+      "ovoz": "ラ",
+      "kana": "ら",
+      "oq": "ra",
+      "uz": "ra",
+      "tr": "ra",
+      "ru": "ра",
+      "en": "ra",
+      "harf": true,
+      "izoh": {
+       "uz": "«r» yumshoq: til tanglayga bir marta tegadi, «l»ga oʻxshab ketadi.",
+       "tr": "«r» yumuşaktır: dil damağa bir kez değer, «l»ye yakındır.",
+       "ru": "«Р» мягкая: язык касается нёба один раз, звук близок к «л».",
+       "en": "The “r” is a single light tap, close to “l”."
+      }
+     },
+     {
+      "id": "ja_y3_10",
+      "matn": "り",
+      "ovoz": "リ",
+      "kana": "り",
+      "oq": "ri",
+      "uz": "ri",
+      "tr": "ri",
+      "ru": "ри",
+      "en": "ri",
+      "harf": true
+     },
+     {
+      "id": "ja_y3_11",
+      "matn": "る",
+      "ovoz": "ル",
+      "kana": "る",
+      "oq": "ru",
+      "uz": "ru",
+      "tr": "ru",
+      "ru": "ру",
+      "en": "ru",
+      "harf": true
+     },
+     {
+      "id": "ja_y3_12",
+      "matn": "れ",
+      "ovoz": "レ",
+      "kana": "れ",
+      "oq": "re",
+      "uz": "re",
+      "tr": "re",
+      "ru": "рэ",
+      "en": "re",
+      "harf": true
+     },
+     {
+      "id": "ja_y3_13",
+      "matn": "ろ",
+      "ovoz": "ロ",
+      "kana": "ろ",
+      "oq": "ro",
+      "uz": "ro",
+      "tr": "ro",
+      "ru": "ро",
+      "en": "ro",
+      "harf": true
+     },
+     {
+      "id": "ja_y3_14",
+      "matn": "わ",
+      "ovoz": "ワ",
+      "kana": "わ",
+      "oq": "wa",
+      "uz": "wa",
+      "tr": "wa",
+      "ru": "ва",
+      "en": "wa",
+      "harf": true
+     },
+     {
+      "id": "ja_y3_15",
+      "matn": "を",
+      "ovoz": "オ",
+      "kana": "を",
+      "oq": "o",
+      "uz": "o",
+      "tr": "o",
+      "ru": "о",
+      "en": "o",
+      "harf": true,
+      "izoh": {
+       "uz": "«o» deb oʻqiladi, faqat yuklama sifatida ishlatiladi.",
+       "tr": "«o» okunur, yalnızca ek olarak kullanılır.",
+       "ru": "Читается «о», используется только как частица.",
+       "en": "Read “o”, used only as a particle."
+      }
+     },
+     {
+      "id": "ja_y3_16",
+      "matn": "ん",
+      "ovoz": "ン",
+      "kana": "ん",
+      "oq": "n",
+      "uz": "n",
+      "tr": "n",
+      "ru": "н",
+      "en": "n",
+      "harf": true,
+      "izoh": {
+       "uz": "Boʻgʻin oxiridagi «n». «b, p, m» oldida «m»ga yaqin.",
+       "tr": "Hece sonundaki «n». «b, p, m» önünde «m»ye yakın.",
+       "ru": "«Н» в конце слога. Перед «б, п, м» близко к «м».",
+       "en": "The final “n”. Before b, p, m it sounds like “m”."
+      }
+     }
+    ],
+    [
+     {
+      "id": "ja_y3_17",
+      "matn": "やま",
+      "uz": "togʻ",
+      "tr": "dağ",
+      "ru": "гора",
+      "en": "mountain",
+      "kana": "やま",
+      "oq": "yama"
+     },
+     {
+      "id": "ja_y3_18",
+      "matn": "かわ",
+      "uz": "daryo",
+      "tr": "nehir",
+      "ru": "река",
+      "en": "river",
+      "kana": "かわ",
+      "oq": "kawa"
+     },
+     {
+      "id": "ja_y3_19",
+      "matn": "ゆき",
+      "uz": "qor",
+      "tr": "kar",
+      "ru": "снег",
+      "en": "snow",
+      "kana": "ゆき",
+      "oq": "yuki"
+     },
+     {
+      "id": "ja_y3_20",
+      "matn": "よる",
+      "uz": "tun, kechasi",
+      "tr": "gece",
+      "ru": "ночь",
+      "en": "night",
+      "kana": "よる",
+      "oq": "yoru"
+     },
+     {
+      "id": "ja_y3_21",
+      "matn": "はる",
+      "uz": "bahor",
+      "tr": "ilkbahar",
+      "ru": "весна",
+      "en": "spring",
+      "kana": "はる",
+      "oq": "haru"
+     },
+     {
+      "id": "ja_y3_22",
+      "matn": "ふゆ",
+      "uz": "qish",
+      "tr": "kış",
+      "ru": "зима",
+      "en": "winter",
+      "kana": "ふゆ",
+      "oq": "fuyu"
+     },
+     {
+      "id": "ja_y3_23",
+      "matn": "もり",
+      "uz": "oʻrmon",
+      "tr": "orman",
+      "ru": "лес",
+      "en": "forest",
+      "kana": "もり",
+      "oq": "mori"
+     },
+     {
+      "id": "ja_y3_24",
+      "matn": "みせ",
+      "uz": "doʻkon",
+      "tr": "dükkân",
+      "ru": "магазин",
+      "en": "shop",
+      "kana": "みせ",
+      "oq": "mise"
+     }
+    ],
+    [
+     {
+      "id": "ja_y3_25",
+      "matn": "わたし",
+      "uz": "men",
+      "tr": "ben",
+      "ru": "я",
+      "en": "I",
+      "kana": "わたし",
+      "oq": "watashi"
+     },
+     {
+      "id": "ja_y3_26",
+      "matn": "くるま",
+      "uz": "mashina",
+      "tr": "araba",
+      "ru": "машина",
+      "en": "car",
+      "kana": "くるま",
+      "oq": "kuruma"
+     },
+     {
+      "id": "ja_y3_27",
+      "matn": "くすり",
+      "uz": "dori",
+      "tr": "ilaç",
+      "ru": "лекарство",
+      "en": "medicine",
+      "kana": "くすり",
+      "oq": "kusuri"
+     },
+     {
+      "id": "ja_y3_28",
+      "matn": "ほん",
+      "uz": "kitob",
+      "tr": "kitap",
+      "ru": "книга",
+      "en": "book",
+      "kana": "ほん",
+      "oq": "hon"
+     },
+     {
+      "id": "ja_y3_29",
+      "matn": "にほん",
+      "uz": "Yaponiya",
+      "tr": "Japonya",
+      "ru": "Япония",
+      "en": "Japan",
+      "kana": "にほん",
+      "oq": "nihon"
+     },
+     {
+      "id": "ja_y3_30",
+      "matn": "みみ",
+      "uz": "quloq",
+      "tr": "kulak",
+      "ru": "ухо",
+      "en": "ear",
+      "kana": "みみ",
+      "oq": "mimi"
+     },
+     {
+      "id": "ja_y3_31",
+      "matn": "まち",
+      "uz": "shahar, shaharcha",
+      "tr": "şehir, kasaba",
+      "ru": "город",
+      "en": "town",
+      "kana": "まち",
+      "oq": "machi"
+     },
+     {
+      "id": "ja_y3_32",
+      "matn": "さくら",
+      "uz": "sakura",
+      "tr": "sakura",
+      "ru": "сакура",
+      "en": "cherry blossom",
+      "kana": "さくら",
+      "oq": "sakura"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ja_y4",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Hiragana 4",
+    "tr": "Hiragana 4",
+    "ru": "Хирагана 4",
+    "en": "Hiragana 4"
+   },
+   "qoida": {
+    "uz": "Ikki chiziqcha (゛) tovushni jaranglilashtiradi: ka → ga. Doiracha (゜) «h»ni «p»ga aylantiradi: ha → pa.",
+    "tr": "İki çizgi (゛) sesi yumuşatır: ka → ga. Yuvarlak (゜) «h»yi «p» yapar: ha → pa.",
+    "ru": "Две чёрточки (゛) делают звук звонким: ка → га. Кружок (゜) превращает «х» в «п»: ха → па.",
+    "en": "Two strokes (゛) make the sound voiced: ka → ga. A small circle (゜) turns “h” into “p”: ha → pa."
+   },
+   "darslar": [
+    [
+     {
+      "id": "ja_y4_1",
+      "matn": "が",
+      "ovoz": "ガ",
+      "kana": "が",
+      "oq": "ga",
+      "uz": "ga",
+      "tr": "ga",
+      "ru": "га",
+      "en": "ga",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_2",
+      "matn": "ぎ",
+      "ovoz": "ギ",
+      "kana": "ぎ",
+      "oq": "gi",
+      "uz": "gi",
+      "tr": "gi",
+      "ru": "ги",
+      "en": "gi",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_3",
+      "matn": "ぐ",
+      "ovoz": "グ",
+      "kana": "ぐ",
+      "oq": "gu",
+      "uz": "gu",
+      "tr": "gu",
+      "ru": "гу",
+      "en": "gu",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_4",
+      "matn": "げ",
+      "ovoz": "ゲ",
+      "kana": "げ",
+      "oq": "ge",
+      "uz": "ge",
+      "tr": "ge",
+      "ru": "гэ",
+      "en": "ge",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_5",
+      "matn": "ご",
+      "ovoz": "ゴ",
+      "kana": "ご",
+      "oq": "go",
+      "uz": "go",
+      "tr": "go",
+      "ru": "го",
+      "en": "go",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_6",
+      "matn": "ざ",
+      "ovoz": "ザ",
+      "kana": "ざ",
+      "oq": "za",
+      "uz": "za",
+      "tr": "za",
+      "ru": "дза",
+      "en": "za",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_7",
+      "matn": "じ",
+      "ovoz": "ジ",
+      "kana": "じ",
+      "oq": "ji",
+      "uz": "ji",
+      "tr": "ci",
+      "ru": "дзи",
+      "en": "ji",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_8",
+      "matn": "ず",
+      "ovoz": "ズ",
+      "kana": "ず",
+      "oq": "zu",
+      "uz": "zu",
+      "tr": "zu",
+      "ru": "дзу",
+      "en": "zu",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_9",
+      "matn": "ぜ",
+      "ovoz": "ゼ",
+      "kana": "ぜ",
+      "oq": "ze",
+      "uz": "ze",
+      "tr": "ze",
+      "ru": "дзэ",
+      "en": "ze",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_10",
+      "matn": "ぞ",
+      "ovoz": "ゾ",
+      "kana": "ぞ",
+      "oq": "zo",
+      "uz": "zo",
+      "tr": "zo",
+      "ru": "дзо",
+      "en": "zo",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_11",
+      "matn": "だ",
+      "ovoz": "ダ",
+      "kana": "だ",
+      "oq": "da",
+      "uz": "da",
+      "tr": "da",
+      "ru": "да",
+      "en": "da",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_12",
+      "matn": "ぢ",
+      "ovoz": "ヂ",
+      "kana": "ぢ",
+      "oq": "ji",
+      "uz": "ji",
+      "tr": "ci",
+      "ru": "дзи",
+      "en": "ji",
+      "harf": true,
+      "izoh": {
+       "uz": "じ bilan bir xil oʻqiladi, kam uchraydi.",
+       "tr": "じ ile aynı okunur, az kullanılır.",
+       "ru": "Читается как じ, встречается редко.",
+       "en": "Read like じ; rare."
+      }
+     },
+     {
+      "id": "ja_y4_13",
+      "matn": "づ",
+      "ovoz": "ヅ",
+      "kana": "づ",
+      "oq": "zu",
+      "uz": "zu",
+      "tr": "zu",
+      "ru": "дзу",
+      "en": "zu",
+      "harf": true,
+      "izoh": {
+       "uz": "ず bilan bir xil oʻqiladi, kam uchraydi.",
+       "tr": "ず ile aynı okunur, az kullanılır.",
+       "ru": "Читается как ず, встречается редко.",
+       "en": "Read like ず; rare."
+      }
+     },
+     {
+      "id": "ja_y4_14",
+      "matn": "で",
+      "ovoz": "デ",
+      "kana": "で",
+      "oq": "de",
+      "uz": "de",
+      "tr": "de",
+      "ru": "дэ",
+      "en": "de",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_15",
+      "matn": "ど",
+      "ovoz": "ド",
+      "kana": "ど",
+      "oq": "do",
+      "uz": "do",
+      "tr": "do",
+      "ru": "до",
+      "en": "do",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_16",
+      "matn": "ば",
+      "ovoz": "バ",
+      "kana": "ば",
+      "oq": "ba",
+      "uz": "ba",
+      "tr": "ba",
+      "ru": "ба",
+      "en": "ba",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_17",
+      "matn": "び",
+      "ovoz": "ビ",
+      "kana": "び",
+      "oq": "bi",
+      "uz": "bi",
+      "tr": "bi",
+      "ru": "би",
+      "en": "bi",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_18",
+      "matn": "ぶ",
+      "ovoz": "ブ",
+      "kana": "ぶ",
+      "oq": "bu",
+      "uz": "bu",
+      "tr": "bu",
+      "ru": "бу",
+      "en": "bu",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_19",
+      "matn": "べ",
+      "ovoz": "ベ",
+      "kana": "べ",
+      "oq": "be",
+      "uz": "be",
+      "tr": "be",
+      "ru": "бэ",
+      "en": "be",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_20",
+      "matn": "ぼ",
+      "ovoz": "ボ",
+      "kana": "ぼ",
+      "oq": "bo",
+      "uz": "bo",
+      "tr": "bo",
+      "ru": "бо",
+      "en": "bo",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_21",
+      "matn": "ぱ",
+      "ovoz": "パ",
+      "kana": "ぱ",
+      "oq": "pa",
+      "uz": "pa",
+      "tr": "pa",
+      "ru": "па",
+      "en": "pa",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_22",
+      "matn": "ぴ",
+      "ovoz": "ピ",
+      "kana": "ぴ",
+      "oq": "pi",
+      "uz": "pi",
+      "tr": "pi",
+      "ru": "пи",
+      "en": "pi",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_23",
+      "matn": "ぷ",
+      "ovoz": "プ",
+      "kana": "ぷ",
+      "oq": "pu",
+      "uz": "pu",
+      "tr": "pu",
+      "ru": "пу",
+      "en": "pu",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_24",
+      "matn": "ぺ",
+      "ovoz": "ペ",
+      "kana": "ぺ",
+      "oq": "pe",
+      "uz": "pe",
+      "tr": "pe",
+      "ru": "пэ",
+      "en": "pe",
+      "harf": true
+     },
+     {
+      "id": "ja_y4_25",
+      "matn": "ぽ",
+      "ovoz": "ポ",
+      "kana": "ぽ",
+      "oq": "po",
+      "uz": "po",
+      "tr": "po",
+      "ru": "по",
+      "en": "po",
+      "harf": true
+     }
+    ],
+    [
+     {
+      "id": "ja_y4_26",
+      "matn": "みず",
+      "uz": "suv",
+      "tr": "su",
+      "ru": "вода",
+      "en": "water",
+      "kana": "みず",
+      "oq": "mizu"
+     },
+     {
+      "id": "ja_y4_27",
+      "matn": "かぎ",
+      "uz": "kalit",
+      "tr": "anahtar",
+      "ru": "ключ",
+      "en": "key",
+      "kana": "かぎ",
+      "oq": "kagi"
+     },
+     {
+      "id": "ja_y4_28",
+      "matn": "でんわ",
+      "uz": "telefon",
+      "tr": "telefon",
+      "ru": "телефон",
+      "en": "telephone",
+      "kana": "でんわ",
+      "oq": "denwa"
+     },
+     {
+      "id": "ja_y4_29",
+      "matn": "かぞく",
+      "uz": "oila",
+      "tr": "aile",
+      "ru": "семья",
+      "en": "family",
+      "kana": "かぞく",
+      "oq": "kazoku"
+     },
+     {
+      "id": "ja_y4_30",
+      "matn": "ともだち",
+      "uz": "doʻst",
+      "tr": "arkadaş",
+      "ru": "друг",
+      "en": "friend",
+      "kana": "ともだち",
+      "oq": "tomodachi"
+     },
+     {
+      "id": "ja_y4_31",
+      "matn": "たべもの",
+      "uz": "yegulik, ovqat",
+      "tr": "yiyecek",
+      "ru": "еда",
+      "en": "food",
+      "kana": "たべもの",
+      "oq": "tabemono"
+     },
+     {
+      "id": "ja_y4_32",
+      "matn": "かばん",
+      "uz": "sumka",
+      "tr": "çanta",
+      "ru": "сумка",
+      "en": "bag",
+      "kana": "かばん",
+      "oq": "kaban"
+     },
+     {
+      "id": "ja_y4_33",
+      "matn": "えんぴつ",
+      "uz": "qalam",
+      "tr": "kurşun kalem",
+      "ru": "карандаш",
+      "en": "pencil",
+      "kana": "えんぴつ",
+      "oq": "enpitsu"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ja_y5",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Hiragana 5",
+    "tr": "Hiragana 5",
+    "ru": "Хирагана 5",
+    "en": "Hiragana 5"
+   },
+   "qoida": {
+    "uz": "Kichik ゃ, ゅ, ょ oldingi belgi bilan qoʻshilib, bitta boʻgʻin boʻladi: き + ゃ = kya.",
+    "tr": "Küçük ゃ, ゅ, ょ önceki işaretle birleşip tek hece olur: き + ゃ = kya.",
+    "ru": "Маленькие ゃ, ゅ, ょ сливаются с предыдущим знаком в один слог: き + ゃ = кя.",
+    "en": "Small ゃ, ゅ, ょ join the sign before them into one syllable: き + ゃ = kya."
+   },
+   "darslar": [
+    [
+     {
+      "id": "ja_y5_1",
+      "matn": "きゃ",
+      "ovoz": "キャ",
+      "kana": "きゃ",
+      "oq": "kya",
+      "uz": "kya",
+      "tr": "kya",
+      "ru": "кя",
+      "en": "kya",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_2",
+      "matn": "きゅ",
+      "ovoz": "キュ",
+      "kana": "きゅ",
+      "oq": "kyu",
+      "uz": "kyu",
+      "tr": "kyu",
+      "ru": "кю",
+      "en": "kyu",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_3",
+      "matn": "きょ",
+      "ovoz": "キョ",
+      "kana": "きょ",
+      "oq": "kyo",
+      "uz": "kyo",
+      "tr": "kyo",
+      "ru": "кё",
+      "en": "kyo",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_4",
+      "matn": "しゃ",
+      "ovoz": "シャ",
+      "kana": "しゃ",
+      "oq": "sha",
+      "uz": "sha",
+      "tr": "şa",
+      "ru": "ща",
+      "en": "sha",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_5",
+      "matn": "しゅ",
+      "ovoz": "シュ",
+      "kana": "しゅ",
+      "oq": "shu",
+      "uz": "shu",
+      "tr": "şu",
+      "ru": "щу",
+      "en": "shu",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_6",
+      "matn": "しょ",
+      "ovoz": "ショ",
+      "kana": "しょ",
+      "oq": "sho",
+      "uz": "sho",
+      "tr": "şo",
+      "ru": "що",
+      "en": "sho",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_7",
+      "matn": "ちゃ",
+      "ovoz": "チャ",
+      "kana": "ちゃ",
+      "oq": "cha",
+      "uz": "cha",
+      "tr": "ça",
+      "ru": "ча",
+      "en": "cha",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_8",
+      "matn": "ちゅ",
+      "ovoz": "チュ",
+      "kana": "ちゅ",
+      "oq": "chu",
+      "uz": "chu",
+      "tr": "çu",
+      "ru": "чу",
+      "en": "chu",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_9",
+      "matn": "ちょ",
+      "ovoz": "チョ",
+      "kana": "ちょ",
+      "oq": "cho",
+      "uz": "cho",
+      "tr": "ço",
+      "ru": "чо",
+      "en": "cho",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_10",
+      "matn": "にゃ",
+      "ovoz": "ニャ",
+      "kana": "にゃ",
+      "oq": "nya",
+      "uz": "nya",
+      "tr": "nya",
+      "ru": "ня",
+      "en": "nya",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_11",
+      "matn": "にゅ",
+      "ovoz": "ニュ",
+      "kana": "にゅ",
+      "oq": "nyu",
+      "uz": "nyu",
+      "tr": "nyu",
+      "ru": "ню",
+      "en": "nyu",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_12",
+      "matn": "にょ",
+      "ovoz": "ニョ",
+      "kana": "にょ",
+      "oq": "nyo",
+      "uz": "nyo",
+      "tr": "nyo",
+      "ru": "нё",
+      "en": "nyo",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_13",
+      "matn": "ひゃ",
+      "ovoz": "ヒャ",
+      "kana": "ひゃ",
+      "oq": "hya",
+      "uz": "hya",
+      "tr": "hya",
+      "ru": "хя",
+      "en": "hya",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_14",
+      "matn": "ひゅ",
+      "ovoz": "ヒュ",
+      "kana": "ひゅ",
+      "oq": "hyu",
+      "uz": "hyu",
+      "tr": "hyu",
+      "ru": "хю",
+      "en": "hyu",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_15",
+      "matn": "ひょ",
+      "ovoz": "ヒョ",
+      "kana": "ひょ",
+      "oq": "hyo",
+      "uz": "hyo",
+      "tr": "hyo",
+      "ru": "хё",
+      "en": "hyo",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_16",
+      "matn": "みゃ",
+      "ovoz": "ミャ",
+      "kana": "みゃ",
+      "oq": "mya",
+      "uz": "mya",
+      "tr": "mya",
+      "ru": "мя",
+      "en": "mya",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_17",
+      "matn": "みゅ",
+      "ovoz": "ミュ",
+      "kana": "みゅ",
+      "oq": "myu",
+      "uz": "myu",
+      "tr": "myu",
+      "ru": "мю",
+      "en": "myu",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_18",
+      "matn": "みょ",
+      "ovoz": "ミョ",
+      "kana": "みょ",
+      "oq": "myo",
+      "uz": "myo",
+      "tr": "myo",
+      "ru": "мё",
+      "en": "myo",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_19",
+      "matn": "りゃ",
+      "ovoz": "リャ",
+      "kana": "りゃ",
+      "oq": "rya",
+      "uz": "rya",
+      "tr": "rya",
+      "ru": "ря",
+      "en": "rya",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_20",
+      "matn": "りゅ",
+      "ovoz": "リュ",
+      "kana": "りゅ",
+      "oq": "ryu",
+      "uz": "ryu",
+      "tr": "ryu",
+      "ru": "рю",
+      "en": "ryu",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_21",
+      "matn": "りょ",
+      "ovoz": "リョ",
+      "kana": "りょ",
+      "oq": "ryo",
+      "uz": "ryo",
+      "tr": "ryo",
+      "ru": "рё",
+      "en": "ryo",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_22",
+      "matn": "ぎゃ",
+      "ovoz": "ギャ",
+      "kana": "ぎゃ",
+      "oq": "gya",
+      "uz": "gya",
+      "tr": "gya",
+      "ru": "гя",
+      "en": "gya",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_23",
+      "matn": "ぎゅ",
+      "ovoz": "ギュ",
+      "kana": "ぎゅ",
+      "oq": "gyu",
+      "uz": "gyu",
+      "tr": "gyu",
+      "ru": "гю",
+      "en": "gyu",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_24",
+      "matn": "ぎょ",
+      "ovoz": "ギョ",
+      "kana": "ぎょ",
+      "oq": "gyo",
+      "uz": "gyo",
+      "tr": "gyo",
+      "ru": "гё",
+      "en": "gyo",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_25",
+      "matn": "じゃ",
+      "ovoz": "ジャ",
+      "kana": "じゃ",
+      "oq": "ja",
+      "uz": "ja",
+      "tr": "ca",
+      "ru": "дзя",
+      "en": "ja",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_26",
+      "matn": "じゅ",
+      "ovoz": "ジュ",
+      "kana": "じゅ",
+      "oq": "ju",
+      "uz": "ju",
+      "tr": "cu",
+      "ru": "дзю",
+      "en": "ju",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_27",
+      "matn": "じょ",
+      "ovoz": "ジョ",
+      "kana": "じょ",
+      "oq": "jo",
+      "uz": "jo",
+      "tr": "co",
+      "ru": "дзё",
+      "en": "jo",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_28",
+      "matn": "びゃ",
+      "ovoz": "ビャ",
+      "kana": "びゃ",
+      "oq": "bya",
+      "uz": "bya",
+      "tr": "bya",
+      "ru": "бя",
+      "en": "bya",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_29",
+      "matn": "びゅ",
+      "ovoz": "ビュ",
+      "kana": "びゅ",
+      "oq": "byu",
+      "uz": "byu",
+      "tr": "byu",
+      "ru": "бю",
+      "en": "byu",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_30",
+      "matn": "びょ",
+      "ovoz": "ビョ",
+      "kana": "びょ",
+      "oq": "byo",
+      "uz": "byo",
+      "tr": "byo",
+      "ru": "бё",
+      "en": "byo",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_31",
+      "matn": "ぴゃ",
+      "ovoz": "ピャ",
+      "kana": "ぴゃ",
+      "oq": "pya",
+      "uz": "pya",
+      "tr": "pya",
+      "ru": "пя",
+      "en": "pya",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_32",
+      "matn": "ぴゅ",
+      "ovoz": "ピュ",
+      "kana": "ぴゅ",
+      "oq": "pyu",
+      "uz": "pyu",
+      "tr": "pyu",
+      "ru": "пю",
+      "en": "pyu",
+      "harf": true
+     },
+     {
+      "id": "ja_y5_33",
+      "matn": "ぴょ",
+      "ovoz": "ピョ",
+      "kana": "ぴょ",
+      "oq": "pyo",
+      "uz": "pyo",
+      "tr": "pyo",
+      "ru": "пё",
+      "en": "pyo",
+      "harf": true
+     }
+    ],
+    [
+     {
+      "id": "ja_y5_34",
+      "matn": "おちゃ",
+      "uz": "choy",
+      "tr": "çay",
+      "ru": "чай",
+      "en": "tea",
+      "kana": "おちゃ",
+      "oq": "ocha"
+     },
+     {
+      "id": "ja_y5_35",
+      "matn": "しゃしん",
+      "uz": "surat, fotosurat",
+      "tr": "fotoğraf",
+      "ru": "фотография",
+      "en": "photo",
+      "kana": "しゃしん",
+      "oq": "shashin"
+     },
+     {
+      "id": "ja_y5_36",
+      "matn": "きょねん",
+      "uz": "oʻtgan yil",
+      "tr": "geçen yıl",
+      "ru": "прошлый год",
+      "en": "last year",
+      "kana": "きょねん",
+      "oq": "kyonen"
+     },
+     {
+      "id": "ja_y5_37",
+      "matn": "じしょ",
+      "uz": "lugʻat",
+      "tr": "sözlük",
+      "ru": "словарь",
+      "en": "dictionary",
+      "kana": "じしょ",
+      "oq": "jisho"
+     },
+     {
+      "id": "ja_y5_38",
+      "matn": "ひゃく",
+      "uz": "yuz (100)",
+      "tr": "yüz (100)",
+      "ru": "сто",
+      "en": "hundred",
+      "kana": "ひゃく",
+      "oq": "hyaku"
+     }
+    ],
+    [
+     {
+      "id": "ja_y5_39",
+      "matn": "きって",
+      "uz": "pochta markasi",
+      "tr": "posta pulu",
+      "ru": "почтовая марка",
+      "en": "postage stamp",
+      "kana": "きって",
+      "oq": "kitte",
+      "izoh": {
+       "uz": "Kichik っ keyingi undoshni ikkilantiradi: ki-t-te.",
+       "tr": "Küçük っ sonraki ünsüzü ikiler: ki-t-te.",
+       "ru": "Маленькая っ удваивает следующую согласную: ки-т-тэ.",
+       "en": "Small っ doubles the next consonant: ki-t-te."
+      }
+     },
+     {
+      "id": "ja_y5_40",
+      "matn": "ざっし",
+      "uz": "jurnal",
+      "tr": "dergi",
+      "ru": "журнал",
+      "en": "magazine",
+      "kana": "ざっし",
+      "oq": "zasshi"
+     },
+     {
+      "id": "ja_y5_41",
+      "matn": "がっこう",
+      "uz": "maktab",
+      "tr": "okul",
+      "ru": "школа",
+      "en": "school",
+      "kana": "がっこう",
+      "oq": "gakkou",
+      "izoh": {
+       "uz": "«ou» choʻziq «oo» boʻlib oʻqiladi.",
+       "tr": "«ou» uzun «oo» okunur.",
+       "ru": "«оу» читается как долгое «оо».",
+       "en": "“ou” is read as a long “oo”."
+      }
+     },
+     {
+      "id": "ja_y5_42",
+      "matn": "おかあさん",
+      "uz": "ona",
+      "tr": "anne",
+      "ru": "мама",
+      "en": "mother",
+      "kana": "おかあさん",
+      "oq": "okaasan"
+     },
+     {
+      "id": "ja_y5_43",
+      "matn": "おとうさん",
+      "uz": "ota",
+      "tr": "baba",
+      "ru": "папа",
+      "en": "father",
+      "kana": "おとうさん",
+      "oq": "otousan"
+     },
+     {
+      "id": "ja_y5_44",
+      "matn": "せんせい",
+      "uz": "oʻqituvchi",
+      "tr": "öğretmen",
+      "ru": "учитель",
+      "en": "teacher",
+      "kana": "せんせい",
+      "oq": "sensei",
+      "izoh": {
+       "uz": "«ei» choʻziq «ee» boʻlib oʻqiladi.",
+       "tr": "«ei» uzun «ee» okunur.",
+       "ru": "«эи» читается как долгое «ээ».",
+       "en": "“ei” is read as a long “ee”."
+      }
+     }
+    ],
+    [
+     {
+      "id": "ja_y5_45",
+      "matn": "これは ほんです。",
+      "uz": "Bu kitob.",
+      "tr": "Bu bir kitap.",
+      "ru": "Это книга.",
+      "en": "This is a book.",
+      "kana": "これは ほんです。",
+      "oq": "Kore wa hon desu.",
+      "izoh": {
+       "uz": "Yuklama は «wa» deb oʻqiladi.",
+       "tr": "は eki «wa» okunur.",
+       "ru": "Частица は читается «ва».",
+       "en": "The particle は is read “wa”."
+      }
+     },
+     {
+      "id": "ja_y5_46",
+      "matn": "えきへ いきます。",
+      "uz": "Bekatga boraman.",
+      "tr": "İstasyona gidiyorum.",
+      "ru": "Я иду на станцию.",
+      "en": "I am going to the station.",
+      "kana": "えきへ いきます。",
+      "oq": "Eki e ikimasu.",
+      "izoh": {
+       "uz": "Yuklama へ «e» deb oʻqiladi.",
+       "tr": "へ eki «e» okunur.",
+       "ru": "Частица へ читается «э».",
+       "en": "The particle へ is read “e”."
+      }
+     },
+     {
+      "id": "ja_y5_47",
+      "matn": "みずを のみます。",
+      "uz": "Suv ichaman.",
+      "tr": "Su içiyorum.",
+      "ru": "Я пью воду.",
+      "en": "I drink water.",
+      "kana": "みずを のみます。",
+      "oq": "Mizu o nomimasu."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ja_y6",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Katakana 1",
+    "tr": "Katakana 1",
+    "ru": "Катакана 1",
+    "en": "Katakana 1"
+   },
+   "qoida": {
+    "uz": "Katakana chet tilidan kirgan soʻzlar va chet el ismlari uchun ishlatiladi. Tovushlari hiragana bilan bir xil.",
+    "tr": "Katakana yabancı kelimeler ve yabancı isimler için kullanılır. Sesleri hiragana ile aynıdır.",
+    "ru": "Катакана используется для заимствованных слов и иностранных имён. Звуки те же, что в хирагане.",
+    "en": "Katakana is used for loanwords and foreign names. The sounds are the same as in hiragana."
+   },
+   "darslar": [
+    [
+     {
+      "id": "ja_y6_1",
+      "matn": "ア",
+      "ovoz": "ア",
+      "kana": "ア",
+      "oq": "a",
+      "uz": "a",
+      "tr": "a",
+      "ru": "а",
+      "en": "a",
+      "harf": true
+     },
+     {
+      "id": "ja_y6_2",
+      "matn": "イ",
+      "ovoz": "イ",
+      "kana": "イ",
+      "oq": "i",
+      "uz": "i",
+      "tr": "i",
+      "ru": "и",
+      "en": "i",
+      "harf": true
+     },
+     {
+      "id": "ja_y6_3",
+      "matn": "ウ",
+      "ovoz": "ウ",
+      "kana": "ウ",
+      "oq": "u",
+      "uz": "u",
+      "tr": "u",
+      "ru": "у",
+      "en": "u",
+      "harf": true
+     },
+     {
+      "id": "ja_y6_4",
+      "matn": "エ",
+      "ovoz": "エ",
+      "kana": "エ",
+      "oq": "e",
+      "uz": "e",
+      "tr": "e",
+      "ru": "э",
+      "en": "e",
+      "harf": true
+     },
+     {
+      "id": "ja_y6_5",
+      "matn": "オ",
+      "ovoz": "オ",
+      "kana": "オ",
+      "oq": "o",
+      "uz": "o",
+      "tr": "o",
+      "ru": "о",
+      "en": "o",
+      "harf": true
+     },
+     {
+      "id": "ja_y6_6",
+      "matn": "カ",
+      "ovoz": "カ",
+      "kana": "カ",
+      "oq": "ka",
+      "uz": "ka",
+      "tr": "ka",
+      "ru": "ка",
+      "en": "ka",
+      "harf": true
+     },
+     {
+      "id": "ja_y6_7",
+      "matn": "キ",
+      "ovoz": "キ",
+      "kana": "キ",
+      "oq": "ki",
+      "uz": "ki",
+      "tr": "ki",
+      "ru": "ки",
+      "en": "ki",
+      "harf": true
+     },
+     {
+      "id": "ja_y6_8",
+      "matn": "ク",
+      "ovoz": "ク",
+      "kana": "ク",
+      "oq": "ku",
+      "uz": "ku",
+      "tr": "ku",
+      "ru": "ку",
+      "en": "ku",
+      "harf": true
+     },
+     {
+      "id": "ja_y6_9",
+      "matn": "ケ",
+      "ovoz": "ケ",
+      "kana": "ケ",
+      "oq": "ke",
+      "uz": "ke",
+      "tr": "ke",
+      "ru": "кэ",
+      "en": "ke",
+      "harf": true
+     },
+     {
+      "id": "ja_y6_10",
+      "matn": "コ",
+      "ovoz": "コ",
+      "kana": "コ",
+      "oq": "ko",
+      "uz": "ko",
+      "tr": "ko",
+      "ru": "ко",
+      "en": "ko",
+      "harf": true
+     },
+     {
+      "id": "ja_y6_11",
+      "matn": "サ",
+      "ovoz": "サ",
+      "kana": "サ",
+      "oq": "sa",
+      "uz": "sa",
+      "tr": "sa",
+      "ru": "са",
+      "en": "sa",
+      "harf": true
+     },
+     {
+      "id": "ja_y6_12",
+      "matn": "シ",
+      "ovoz": "シ",
+      "kana": "シ",
+      "oq": "shi",
+      "uz": "shi",
+      "tr": "şi",
+      "ru": "щи",
+      "en": "shi",
+      "harf": true,
+      "izoh": {
+       "uz": "Uchta chiziq chapdan boshlanadi. ツ bilan adashtirmang.",
+       "tr": "Çizgiler soldan başlar. ツ ile karıştırmayın.",
+       "ru": "Чёрточки идут слева. Не путайте с ツ.",
+       "en": "The short strokes line up on the left. Do not confuse it with ツ."
+      }
+     },
+     {
+      "id": "ja_y6_13",
+      "matn": "ス",
+      "ovoz": "ス",
+      "kana": "ス",
+      "oq": "su",
+      "uz": "su",
+      "tr": "su",
+      "ru": "су",
+      "en": "su",
+      "harf": true
+     },
+     {
+      "id": "ja_y6_14",
+      "matn": "セ",
+      "ovoz": "セ",
+      "kana": "セ",
+      "oq": "se",
+      "uz": "se",
+      "tr": "se",
+      "ru": "сэ",
+      "en": "se",
+      "harf": true
+     },
+     {
+      "id": "ja_y6_15",
+      "matn": "ソ",
+      "ovoz": "ソ",
+      "kana": "ソ",
+      "oq": "so",
+      "uz": "so",
+      "tr": "so",
+      "ru": "со",
+      "en": "so",
+      "harf": true
+     }
+    ],
+    [
+     {
+      "id": "ja_y6_16",
+      "matn": "アイス",
+      "uz": "muzqaymoq",
+      "tr": "dondurma",
+      "ru": "мороженое",
+      "en": "ice cream",
+      "kana": "アイス",
+      "oq": "aisu"
+     },
+     {
+      "id": "ja_y6_17",
+      "matn": "ココア",
+      "uz": "kakao",
+      "tr": "kakao (içecek)",
+      "ru": "какао",
+      "en": "cocoa",
+      "kana": "ココア",
+      "oq": "kokoa"
+     },
+     {
+      "id": "ja_y6_18",
+      "matn": "キウイ",
+      "uz": "kivi",
+      "tr": "kivi",
+      "ru": "киви",
+      "en": "kiwi",
+      "kana": "キウイ",
+      "oq": "kiui"
+     },
+     {
+      "id": "ja_y6_19",
+      "matn": "ケーキ",
+      "uz": "tort",
+      "tr": "pasta, kek",
+      "ru": "торт",
+      "en": "cake",
+      "kana": "ケーキ",
+      "oq": "keeki",
+      "izoh": {
+       "uz": "ー belgisi unlini choʻzadi.",
+       "tr": "ー işareti ünlüyü uzatır.",
+       "ru": "Знак ー удлиняет гласную.",
+       "en": "The sign ー makes the vowel long."
+      }
+     },
+     {
+      "id": "ja_y6_20",
+      "matn": "スキー",
+      "uz": "changʻi",
+      "tr": "kayak",
+      "ru": "лыжи",
+      "en": "skiing",
+      "kana": "スキー",
+      "oq": "sukii"
+     },
+     {
+      "id": "ja_y6_21",
+      "matn": "ソース",
+      "uz": "sous",
+      "tr": "sos",
+      "ru": "соус",
+      "en": "sauce",
+      "kana": "ソース",
+      "oq": "soosu"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ja_y7",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Katakana 2",
+    "tr": "Katakana 2",
+    "ru": "Катакана 2",
+    "en": "Katakana 2"
+   },
+   "qoida": null,
+   "darslar": [
+    [
+     {
+      "id": "ja_y7_1",
+      "matn": "タ",
+      "ovoz": "タ",
+      "kana": "タ",
+      "oq": "ta",
+      "uz": "ta",
+      "tr": "ta",
+      "ru": "та",
+      "en": "ta",
+      "harf": true
+     },
+     {
+      "id": "ja_y7_2",
+      "matn": "チ",
+      "ovoz": "チ",
+      "kana": "チ",
+      "oq": "chi",
+      "uz": "chi",
+      "tr": "çi",
+      "ru": "чи",
+      "en": "chi",
+      "harf": true
+     },
+     {
+      "id": "ja_y7_3",
+      "matn": "ツ",
+      "ovoz": "ツ",
+      "kana": "ツ",
+      "oq": "tsu",
+      "uz": "tsu",
+      "tr": "tsu",
+      "ru": "цу",
+      "en": "tsu",
+      "harf": true,
+      "izoh": {
+       "uz": "Chiziqlar yuqoridan boshlanadi. シ bilan adashtirmang.",
+       "tr": "Çizgiler yukarıdan başlar. シ ile karıştırmayın.",
+       "ru": "Чёрточки идут сверху. Не путайте с シ.",
+       "en": "The short strokes line up along the top. Do not confuse it with シ."
+      }
+     },
+     {
+      "id": "ja_y7_4",
+      "matn": "テ",
+      "ovoz": "テ",
+      "kana": "テ",
+      "oq": "te",
+      "uz": "te",
+      "tr": "te",
+      "ru": "тэ",
+      "en": "te",
+      "harf": true
+     },
+     {
+      "id": "ja_y7_5",
+      "matn": "ト",
+      "ovoz": "ト",
+      "kana": "ト",
+      "oq": "to",
+      "uz": "to",
+      "tr": "to",
+      "ru": "то",
+      "en": "to",
+      "harf": true
+     },
+     {
+      "id": "ja_y7_6",
+      "matn": "ナ",
+      "ovoz": "ナ",
+      "kana": "ナ",
+      "oq": "na",
+      "uz": "na",
+      "tr": "na",
+      "ru": "на",
+      "en": "na",
+      "harf": true
+     },
+     {
+      "id": "ja_y7_7",
+      "matn": "ニ",
+      "ovoz": "ニ",
+      "kana": "ニ",
+      "oq": "ni",
+      "uz": "ni",
+      "tr": "ni",
+      "ru": "ни",
+      "en": "ni",
+      "harf": true
+     },
+     {
+      "id": "ja_y7_8",
+      "matn": "ヌ",
+      "ovoz": "ヌ",
+      "kana": "ヌ",
+      "oq": "nu",
+      "uz": "nu",
+      "tr": "nu",
+      "ru": "ну",
+      "en": "nu",
+      "harf": true
+     },
+     {
+      "id": "ja_y7_9",
+      "matn": "ネ",
+      "ovoz": "ネ",
+      "kana": "ネ",
+      "oq": "ne",
+      "uz": "ne",
+      "tr": "ne",
+      "ru": "нэ",
+      "en": "ne",
+      "harf": true
+     },
+     {
+      "id": "ja_y7_10",
+      "matn": "ノ",
+      "ovoz": "ノ",
+      "kana": "ノ",
+      "oq": "no",
+      "uz": "no",
+      "tr": "no",
+      "ru": "но",
+      "en": "no",
+      "harf": true
+     },
+     {
+      "id": "ja_y7_11",
+      "matn": "ハ",
+      "ovoz": "ハ",
+      "kana": "ハ",
+      "oq": "ha",
+      "uz": "ha",
+      "tr": "ha",
+      "ru": "ха",
+      "en": "ha",
+      "harf": true
+     },
+     {
+      "id": "ja_y7_12",
+      "matn": "ヒ",
+      "ovoz": "ヒ",
+      "kana": "ヒ",
+      "oq": "hi",
+      "uz": "hi",
+      "tr": "hi",
+      "ru": "хи",
+      "en": "hi",
+      "harf": true
+     },
+     {
+      "id": "ja_y7_13",
+      "matn": "フ",
+      "ovoz": "フ",
+      "kana": "フ",
+      "oq": "fu",
+      "uz": "fu",
+      "tr": "fu",
+      "ru": "фу",
+      "en": "fu",
+      "harf": true
+     },
+     {
+      "id": "ja_y7_14",
+      "matn": "ヘ",
+      "ovoz": "ヘ",
+      "kana": "ヘ",
+      "oq": "he",
+      "uz": "he",
+      "tr": "he",
+      "ru": "хэ",
+      "en": "he",
+      "harf": true
+     },
+     {
+      "id": "ja_y7_15",
+      "matn": "ホ",
+      "ovoz": "ホ",
+      "kana": "ホ",
+      "oq": "ho",
+      "uz": "ho",
+      "tr": "ho",
+      "ru": "хо",
+      "en": "ho",
+      "harf": true
+     }
+    ],
+    [
+     {
+      "id": "ja_y7_16",
+      "matn": "テスト",
+      "uz": "test, sinov",
+      "tr": "sınav, test",
+      "ru": "тест",
+      "en": "test",
+      "kana": "テスト",
+      "oq": "tesuto"
+     },
+     {
+      "id": "ja_y7_17",
+      "matn": "ノート",
+      "uz": "daftar",
+      "tr": "defter",
+      "ru": "тетрадь",
+      "en": "notebook",
+      "kana": "ノート",
+      "oq": "nooto"
+     },
+     {
+      "id": "ja_y7_18",
+      "matn": "ナイフ",
+      "uz": "pichoq",
+      "tr": "bıçak",
+      "ru": "нож",
+      "en": "knife",
+      "kana": "ナイフ",
+      "oq": "naifu"
+     },
+     {
+      "id": "ja_y7_19",
+      "matn": "タクシー",
+      "uz": "taksi",
+      "tr": "taksi",
+      "ru": "такси",
+      "en": "taxi",
+      "kana": "タクシー",
+      "oq": "takushii"
+     },
+     {
+      "id": "ja_y7_20",
+      "matn": "コーヒー",
+      "uz": "qahva",
+      "tr": "kahve",
+      "ru": "кофе",
+      "en": "coffee",
+      "kana": "コーヒー",
+      "oq": "koohii"
+     },
+     {
+      "id": "ja_y7_21",
+      "matn": "セーター",
+      "uz": "sviter",
+      "tr": "kazak",
+      "ru": "свитер",
+      "en": "sweater",
+      "kana": "セーター",
+      "oq": "seetaa"
+     },
+     {
+      "id": "ja_y7_22",
+      "matn": "ネクタイ",
+      "uz": "galstuk",
+      "tr": "kravat",
+      "ru": "галстук",
+      "en": "tie",
+      "kana": "ネクタイ",
+      "oq": "nekutai"
+     },
+     {
+      "id": "ja_y7_23",
+      "matn": "スーツケース",
+      "uz": "chamadon",
+      "tr": "valiz",
+      "ru": "чемодан",
+      "en": "suitcase",
+      "kana": "スーツケース",
+      "oq": "suutsukeesu"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ja_y8",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Katakana 3",
+    "tr": "Katakana 3",
+    "ru": "Катакана 3",
+    "en": "Katakana 3"
+   },
+   "qoida": null,
+   "darslar": [
+    [
+     {
+      "id": "ja_y8_1",
+      "matn": "マ",
+      "ovoz": "マ",
+      "kana": "マ",
+      "oq": "ma",
+      "uz": "ma",
+      "tr": "ma",
+      "ru": "ма",
+      "en": "ma",
+      "harf": true
+     },
+     {
+      "id": "ja_y8_2",
+      "matn": "ミ",
+      "ovoz": "ミ",
+      "kana": "ミ",
+      "oq": "mi",
+      "uz": "mi",
+      "tr": "mi",
+      "ru": "ми",
+      "en": "mi",
+      "harf": true
+     },
+     {
+      "id": "ja_y8_3",
+      "matn": "ム",
+      "ovoz": "ム",
+      "kana": "ム",
+      "oq": "mu",
+      "uz": "mu",
+      "tr": "mu",
+      "ru": "му",
+      "en": "mu",
+      "harf": true
+     },
+     {
+      "id": "ja_y8_4",
+      "matn": "メ",
+      "ovoz": "メ",
+      "kana": "メ",
+      "oq": "me",
+      "uz": "me",
+      "tr": "me",
+      "ru": "мэ",
+      "en": "me",
+      "harf": true
+     },
+     {
+      "id": "ja_y8_5",
+      "matn": "モ",
+      "ovoz": "モ",
+      "kana": "モ",
+      "oq": "mo",
+      "uz": "mo",
+      "tr": "mo",
+      "ru": "мо",
+      "en": "mo",
+      "harf": true
+     },
+     {
+      "id": "ja_y8_6",
+      "matn": "ヤ",
+      "ovoz": "ヤ",
+      "kana": "ヤ",
+      "oq": "ya",
+      "uz": "ya",
+      "tr": "ya",
+      "ru": "я",
+      "en": "ya",
+      "harf": true
+     },
+     {
+      "id": "ja_y8_7",
+      "matn": "ユ",
+      "ovoz": "ユ",
+      "kana": "ユ",
+      "oq": "yu",
+      "uz": "yu",
+      "tr": "yu",
+      "ru": "ю",
+      "en": "yu",
+      "harf": true
+     },
+     {
+      "id": "ja_y8_8",
+      "matn": "ヨ",
+      "ovoz": "ヨ",
+      "kana": "ヨ",
+      "oq": "yo",
+      "uz": "yo",
+      "tr": "yo",
+      "ru": "ё",
+      "en": "yo",
+      "harf": true
+     },
+     {
+      "id": "ja_y8_9",
+      "matn": "ラ",
+      "ovoz": "ラ",
+      "kana": "ラ",
+      "oq": "ra",
+      "uz": "ra",
+      "tr": "ra",
+      "ru": "ра",
+      "en": "ra",
+      "harf": true
+     },
+     {
+      "id": "ja_y8_10",
+      "matn": "リ",
+      "ovoz": "リ",
+      "kana": "リ",
+      "oq": "ri",
+      "uz": "ri",
+      "tr": "ri",
+      "ru": "ри",
+      "en": "ri",
+      "harf": true
+     },
+     {
+      "id": "ja_y8_11",
+      "matn": "ル",
+      "ovoz": "ル",
+      "kana": "ル",
+      "oq": "ru",
+      "uz": "ru",
+      "tr": "ru",
+      "ru": "ру",
+      "en": "ru",
+      "harf": true
+     },
+     {
+      "id": "ja_y8_12",
+      "matn": "レ",
+      "ovoz": "レ",
+      "kana": "レ",
+      "oq": "re",
+      "uz": "re",
+      "tr": "re",
+      "ru": "рэ",
+      "en": "re",
+      "harf": true
+     },
+     {
+      "id": "ja_y8_13",
+      "matn": "ロ",
+      "ovoz": "ロ",
+      "kana": "ロ",
+      "oq": "ro",
+      "uz": "ro",
+      "tr": "ro",
+      "ru": "ро",
+      "en": "ro",
+      "harf": true
+     },
+     {
+      "id": "ja_y8_14",
+      "matn": "ワ",
+      "ovoz": "ワ",
+      "kana": "ワ",
+      "oq": "wa",
+      "uz": "wa",
+      "tr": "wa",
+      "ru": "ва",
+      "en": "wa",
+      "harf": true
+     },
+     {
+      "id": "ja_y8_15",
+      "matn": "ヲ",
+      "ovoz": "オ",
+      "kana": "ヲ",
+      "oq": "o",
+      "uz": "o",
+      "tr": "o",
+      "ru": "о",
+      "en": "o",
+      "harf": true,
+      "izoh": {
+       "uz": "Zamonaviy yozuvda deyarli uchramaydi.",
+       "tr": "Günümüz yazısında neredeyse hiç görülmez.",
+       "ru": "В современном письме почти не встречается.",
+       "en": "Almost never seen in modern writing."
+      }
+     },
+     {
+      "id": "ja_y8_16",
+      "matn": "ン",
+      "ovoz": "ン",
+      "kana": "ン",
+      "oq": "n",
+      "uz": "n",
+      "tr": "n",
+      "ru": "н",
+      "en": "n",
+      "harf": true,
+      "izoh": {
+       "uz": "ソ bilan adashtirmang: ンda uzun chiziq pastdan yuqoriga yoziladi.",
+       "tr": "ソ ile karıştırmayın: ンda uzun çizgi aşağıdan yukarı yazılır.",
+       "ru": "Не путайте с ソ: в ン длинная черта пишется снизу вверх.",
+       "en": "Do not confuse it with ソ: the long stroke of ン is written upwards."
+      }
+     }
+    ],
+    [
+     {
+      "id": "ja_y8_17",
+      "matn": "ホテル",
+      "uz": "mehmonxona",
+      "tr": "otel",
+      "ru": "отель",
+      "en": "hotel",
+      "kana": "ホテル",
+      "oq": "hoteru"
+     },
+     {
+      "id": "ja_y8_18",
+      "matn": "レストラン",
+      "uz": "restoran",
+      "tr": "restoran",
+      "ru": "ресторан",
+      "en": "restaurant",
+      "kana": "レストラン",
+      "oq": "resutoran"
+     },
+     {
+      "id": "ja_y8_19",
+      "matn": "トイレ",
+      "uz": "hojatxona",
+      "tr": "tuvalet",
+      "ru": "туалет",
+      "en": "toilet",
+      "kana": "トイレ",
+      "oq": "toire"
+     },
+     {
+      "id": "ja_y8_20",
+      "matn": "カメラ",
+      "uz": "kamera, fotoapparat",
+      "tr": "fotoğraf makinesi",
+      "ru": "фотоаппарат",
+      "en": "camera",
+      "kana": "カメラ",
+      "oq": "kamera"
+     },
+     {
+      "id": "ja_y8_21",
+      "matn": "ミルク",
+      "uz": "sut",
+      "tr": "süt",
+      "ru": "молоко",
+      "en": "milk",
+      "kana": "ミルク",
+      "oq": "miruku"
+     },
+     {
+      "id": "ja_y8_22",
+      "matn": "ラーメン",
+      "uz": "ramen (lagʻmonga oʻxshash ovqat)",
+      "tr": "ramen (erişte çorbası)",
+      "ru": "рамэн (суп с лапшой)",
+      "en": "ramen",
+      "kana": "ラーメン",
+      "oq": "raamen"
+     },
+     {
+      "id": "ja_y8_23",
+      "matn": "メール",
+      "uz": "elektron xat",
+      "tr": "e-posta",
+      "ru": "электронное письмо",
+      "en": "email",
+      "kana": "メール",
+      "oq": "meeru"
+     },
+     {
+      "id": "ja_y8_24",
+      "matn": "タオル",
+      "uz": "sochiq",
+      "tr": "havlu",
+      "ru": "полотенце",
+      "en": "towel",
+      "kana": "タオル",
+      "oq": "taoru"
+     },
+     {
+      "id": "ja_y8_25",
+      "matn": "レモン",
+      "uz": "limon",
+      "tr": "limon",
+      "ru": "лимон",
+      "en": "lemon",
+      "kana": "レモン",
+      "oq": "remon"
+     },
+     {
+      "id": "ja_y8_26",
+      "matn": "エアコン",
+      "uz": "konditsioner",
+      "tr": "klima",
+      "ru": "кондиционер",
+      "en": "air conditioner",
+      "kana": "エアコン",
+      "oq": "eakon"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ja_y9",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Katakana 4",
+    "tr": "Katakana 4",
+    "ru": "Катакана 4",
+    "en": "Katakana 4"
+   },
+   "qoida": null,
+   "darslar": [
+    [
+     {
+      "id": "ja_y9_1",
+      "matn": "ガ",
+      "ovoz": "ガ",
+      "kana": "ガ",
+      "oq": "ga",
+      "uz": "ga",
+      "tr": "ga",
+      "ru": "га",
+      "en": "ga",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_2",
+      "matn": "ギ",
+      "ovoz": "ギ",
+      "kana": "ギ",
+      "oq": "gi",
+      "uz": "gi",
+      "tr": "gi",
+      "ru": "ги",
+      "en": "gi",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_3",
+      "matn": "グ",
+      "ovoz": "グ",
+      "kana": "グ",
+      "oq": "gu",
+      "uz": "gu",
+      "tr": "gu",
+      "ru": "гу",
+      "en": "gu",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_4",
+      "matn": "ゲ",
+      "ovoz": "ゲ",
+      "kana": "ゲ",
+      "oq": "ge",
+      "uz": "ge",
+      "tr": "ge",
+      "ru": "гэ",
+      "en": "ge",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_5",
+      "matn": "ゴ",
+      "ovoz": "ゴ",
+      "kana": "ゴ",
+      "oq": "go",
+      "uz": "go",
+      "tr": "go",
+      "ru": "го",
+      "en": "go",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_6",
+      "matn": "ザ",
+      "ovoz": "ザ",
+      "kana": "ザ",
+      "oq": "za",
+      "uz": "za",
+      "tr": "za",
+      "ru": "дза",
+      "en": "za",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_7",
+      "matn": "ジ",
+      "ovoz": "ジ",
+      "kana": "ジ",
+      "oq": "ji",
+      "uz": "ji",
+      "tr": "ci",
+      "ru": "дзи",
+      "en": "ji",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_8",
+      "matn": "ズ",
+      "ovoz": "ズ",
+      "kana": "ズ",
+      "oq": "zu",
+      "uz": "zu",
+      "tr": "zu",
+      "ru": "дзу",
+      "en": "zu",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_9",
+      "matn": "ゼ",
+      "ovoz": "ゼ",
+      "kana": "ゼ",
+      "oq": "ze",
+      "uz": "ze",
+      "tr": "ze",
+      "ru": "дзэ",
+      "en": "ze",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_10",
+      "matn": "ゾ",
+      "ovoz": "ゾ",
+      "kana": "ゾ",
+      "oq": "zo",
+      "uz": "zo",
+      "tr": "zo",
+      "ru": "дзо",
+      "en": "zo",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_11",
+      "matn": "ダ",
+      "ovoz": "ダ",
+      "kana": "ダ",
+      "oq": "da",
+      "uz": "da",
+      "tr": "da",
+      "ru": "да",
+      "en": "da",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_12",
+      "matn": "ヂ",
+      "ovoz": "ヂ",
+      "kana": "ヂ",
+      "oq": "ji",
+      "uz": "ji",
+      "tr": "ci",
+      "ru": "дзи",
+      "en": "ji",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_13",
+      "matn": "ヅ",
+      "ovoz": "ヅ",
+      "kana": "ヅ",
+      "oq": "zu",
+      "uz": "zu",
+      "tr": "zu",
+      "ru": "дзу",
+      "en": "zu",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_14",
+      "matn": "デ",
+      "ovoz": "デ",
+      "kana": "デ",
+      "oq": "de",
+      "uz": "de",
+      "tr": "de",
+      "ru": "дэ",
+      "en": "de",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_15",
+      "matn": "ド",
+      "ovoz": "ド",
+      "kana": "ド",
+      "oq": "do",
+      "uz": "do",
+      "tr": "do",
+      "ru": "до",
+      "en": "do",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_16",
+      "matn": "バ",
+      "ovoz": "バ",
+      "kana": "バ",
+      "oq": "ba",
+      "uz": "ba",
+      "tr": "ba",
+      "ru": "ба",
+      "en": "ba",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_17",
+      "matn": "ビ",
+      "ovoz": "ビ",
+      "kana": "ビ",
+      "oq": "bi",
+      "uz": "bi",
+      "tr": "bi",
+      "ru": "би",
+      "en": "bi",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_18",
+      "matn": "ブ",
+      "ovoz": "ブ",
+      "kana": "ブ",
+      "oq": "bu",
+      "uz": "bu",
+      "tr": "bu",
+      "ru": "бу",
+      "en": "bu",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_19",
+      "matn": "ベ",
+      "ovoz": "ベ",
+      "kana": "ベ",
+      "oq": "be",
+      "uz": "be",
+      "tr": "be",
+      "ru": "бэ",
+      "en": "be",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_20",
+      "matn": "ボ",
+      "ovoz": "ボ",
+      "kana": "ボ",
+      "oq": "bo",
+      "uz": "bo",
+      "tr": "bo",
+      "ru": "бо",
+      "en": "bo",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_21",
+      "matn": "パ",
+      "ovoz": "パ",
+      "kana": "パ",
+      "oq": "pa",
+      "uz": "pa",
+      "tr": "pa",
+      "ru": "па",
+      "en": "pa",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_22",
+      "matn": "ピ",
+      "ovoz": "ピ",
+      "kana": "ピ",
+      "oq": "pi",
+      "uz": "pi",
+      "tr": "pi",
+      "ru": "пи",
+      "en": "pi",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_23",
+      "matn": "プ",
+      "ovoz": "プ",
+      "kana": "プ",
+      "oq": "pu",
+      "uz": "pu",
+      "tr": "pu",
+      "ru": "пу",
+      "en": "pu",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_24",
+      "matn": "ペ",
+      "ovoz": "ペ",
+      "kana": "ペ",
+      "oq": "pe",
+      "uz": "pe",
+      "tr": "pe",
+      "ru": "пэ",
+      "en": "pe",
+      "harf": true
+     },
+     {
+      "id": "ja_y9_25",
+      "matn": "ポ",
+      "ovoz": "ポ",
+      "kana": "ポ",
+      "oq": "po",
+      "uz": "po",
+      "tr": "po",
+      "ru": "по",
+      "en": "po",
+      "harf": true
+     }
+    ],
+    [
+     {
+      "id": "ja_y9_26",
+      "matn": "バス",
+      "uz": "avtobus",
+      "tr": "otobüs",
+      "ru": "автобус",
+      "en": "bus",
+      "kana": "バス",
+      "oq": "basu"
+     },
+     {
+      "id": "ja_y9_27",
+      "matn": "テレビ",
+      "uz": "televizor",
+      "tr": "televizyon",
+      "ru": "телевизор",
+      "en": "television",
+      "kana": "テレビ",
+      "oq": "terebi"
+     },
+     {
+      "id": "ja_y9_28",
+      "matn": "パン",
+      "uz": "non",
+      "tr": "ekmek",
+      "ru": "хлеб",
+      "en": "bread",
+      "kana": "パン",
+      "oq": "pan"
+     },
+     {
+      "id": "ja_y9_29",
+      "matn": "ドア",
+      "uz": "eshik",
+      "tr": "kapı",
+      "ru": "дверь",
+      "en": "door",
+      "kana": "ドア",
+      "oq": "doa"
+     },
+     {
+      "id": "ja_y9_30",
+      "matn": "ビザ",
+      "uz": "viza",
+      "tr": "vize",
+      "ru": "виза",
+      "en": "visa",
+      "kana": "ビザ",
+      "oq": "biza"
+     },
+     {
+      "id": "ja_y9_31",
+      "matn": "ゲーム",
+      "uz": "oʻyin",
+      "tr": "oyun",
+      "ru": "игра",
+      "en": "game",
+      "kana": "ゲーム",
+      "oq": "geemu"
+     },
+     {
+      "id": "ja_y9_32",
+      "matn": "パスポート",
+      "uz": "pasport",
+      "tr": "pasaport",
+      "ru": "паспорт",
+      "en": "passport",
+      "kana": "パスポート",
+      "oq": "pasupooto"
+     },
+     {
+      "id": "ja_y9_33",
+      "matn": "アルバイト",
+      "uz": "qisman ish, qoʻshimcha ish",
+      "tr": "yarı zamanlı iş",
+      "ru": "подработка",
+      "en": "part-time job",
+      "kana": "アルバイト",
+      "oq": "arubaito"
+     },
+     {
+      "id": "ja_y9_34",
+      "matn": "デザイン",
+      "uz": "dizayn",
+      "tr": "tasarım",
+      "ru": "дизайн",
+      "en": "design",
+      "kana": "デザイン",
+      "oq": "dezain"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ja_y10",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Katakana 5",
+    "tr": "Katakana 5",
+    "ru": "Катакана 5",
+    "en": "Katakana 5"
+   },
+   "qoida": {
+    "uz": "Kichik ャ, ュ, ョ va ッ hiraganadagi kabi ishlaydi. Kichik ァ, ィ, ェ, ォ esa chet tovushlarini yozadi: ファ = fa.",
+    "tr": "Küçük ャ, ュ, ョ ve ッ hiraganadaki gibi çalışır. Küçük ァ, ィ, ェ, ォ yabancı sesleri yazar: ファ = fa.",
+    "ru": "Маленькие ャ, ュ, ョ и ッ работают так же, как в хирагане. Маленькие ァ, ィ, ェ, ォ передают иностранные звуки: ファ = фа.",
+    "en": "Small ャ, ュ, ョ and ッ work as in hiragana. Small ァ, ィ, ェ, ォ write foreign sounds: ファ = fa."
+   },
+   "darslar": [
+    [
+     {
+      "id": "ja_y10_1",
+      "matn": "キャ",
+      "ovoz": "キャ",
+      "kana": "キャ",
+      "oq": "kya",
+      "uz": "kya",
+      "tr": "kya",
+      "ru": "кя",
+      "en": "kya",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_2",
+      "matn": "キュ",
+      "ovoz": "キュ",
+      "kana": "キュ",
+      "oq": "kyu",
+      "uz": "kyu",
+      "tr": "kyu",
+      "ru": "кю",
+      "en": "kyu",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_3",
+      "matn": "キョ",
+      "ovoz": "キョ",
+      "kana": "キョ",
+      "oq": "kyo",
+      "uz": "kyo",
+      "tr": "kyo",
+      "ru": "кё",
+      "en": "kyo",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_4",
+      "matn": "シャ",
+      "ovoz": "シャ",
+      "kana": "シャ",
+      "oq": "sha",
+      "uz": "sha",
+      "tr": "şa",
+      "ru": "ща",
+      "en": "sha",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_5",
+      "matn": "シュ",
+      "ovoz": "シュ",
+      "kana": "シュ",
+      "oq": "shu",
+      "uz": "shu",
+      "tr": "şu",
+      "ru": "щу",
+      "en": "shu",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_6",
+      "matn": "ショ",
+      "ovoz": "ショ",
+      "kana": "ショ",
+      "oq": "sho",
+      "uz": "sho",
+      "tr": "şo",
+      "ru": "що",
+      "en": "sho",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_7",
+      "matn": "チャ",
+      "ovoz": "チャ",
+      "kana": "チャ",
+      "oq": "cha",
+      "uz": "cha",
+      "tr": "ça",
+      "ru": "ча",
+      "en": "cha",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_8",
+      "matn": "チュ",
+      "ovoz": "チュ",
+      "kana": "チュ",
+      "oq": "chu",
+      "uz": "chu",
+      "tr": "çu",
+      "ru": "чу",
+      "en": "chu",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_9",
+      "matn": "チョ",
+      "ovoz": "チョ",
+      "kana": "チョ",
+      "oq": "cho",
+      "uz": "cho",
+      "tr": "ço",
+      "ru": "чо",
+      "en": "cho",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_10",
+      "matn": "ジャ",
+      "ovoz": "ジャ",
+      "kana": "ジャ",
+      "oq": "ja",
+      "uz": "ja",
+      "tr": "ca",
+      "ru": "дзя",
+      "en": "ja",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_11",
+      "matn": "ジュ",
+      "ovoz": "ジュ",
+      "kana": "ジュ",
+      "oq": "ju",
+      "uz": "ju",
+      "tr": "cu",
+      "ru": "дзю",
+      "en": "ju",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_12",
+      "matn": "ジョ",
+      "ovoz": "ジョ",
+      "kana": "ジョ",
+      "oq": "jo",
+      "uz": "jo",
+      "tr": "co",
+      "ru": "дзё",
+      "en": "jo",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_13",
+      "matn": "ファ",
+      "ovoz": "ファ",
+      "kana": "ファ",
+      "oq": "fa",
+      "uz": "fa",
+      "tr": "fa",
+      "ru": "фа",
+      "en": "fa",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_14",
+      "matn": "フィ",
+      "ovoz": "フィ",
+      "kana": "フィ",
+      "oq": "fi",
+      "uz": "fi",
+      "tr": "fi",
+      "ru": "фи",
+      "en": "fi",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_15",
+      "matn": "フェ",
+      "ovoz": "フェ",
+      "kana": "フェ",
+      "oq": "fe",
+      "uz": "fe",
+      "tr": "fe",
+      "ru": "фэ",
+      "en": "fe",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_16",
+      "matn": "フォ",
+      "ovoz": "フォ",
+      "kana": "フォ",
+      "oq": "fo",
+      "uz": "fo",
+      "tr": "fo",
+      "ru": "фо",
+      "en": "fo",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_17",
+      "matn": "ティ",
+      "ovoz": "ティ",
+      "kana": "ティ",
+      "oq": "ti",
+      "uz": "ti",
+      "tr": "ti",
+      "ru": "ти",
+      "en": "ti",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_18",
+      "matn": "ディ",
+      "ovoz": "ディ",
+      "kana": "ディ",
+      "oq": "di",
+      "uz": "di",
+      "tr": "di",
+      "ru": "ди",
+      "en": "di",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_19",
+      "matn": "ウィ",
+      "ovoz": "ウィ",
+      "kana": "ウィ",
+      "oq": "wi",
+      "uz": "wi",
+      "tr": "wi",
+      "ru": "ви",
+      "en": "wi",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_20",
+      "matn": "ウェ",
+      "ovoz": "ウェ",
+      "kana": "ウェ",
+      "oq": "we",
+      "uz": "we",
+      "tr": "we",
+      "ru": "вэ",
+      "en": "we",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_21",
+      "matn": "チェ",
+      "ovoz": "チェ",
+      "kana": "チェ",
+      "oq": "che",
+      "uz": "che",
+      "tr": "çe",
+      "ru": "че",
+      "en": "che",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_22",
+      "matn": "ジェ",
+      "ovoz": "ジェ",
+      "kana": "ジェ",
+      "oq": "je",
+      "uz": "je",
+      "tr": "ce",
+      "ru": "дзе",
+      "en": "je",
+      "harf": true
+     },
+     {
+      "id": "ja_y10_23",
+      "matn": "シェ",
+      "ovoz": "シェ",
+      "kana": "シェ",
+      "oq": "she",
+      "uz": "she",
+      "tr": "şe",
+      "ru": "ще",
+      "en": "she",
+      "harf": true
+     }
+    ],
+    [
+     {
+      "id": "ja_y10_24",
+      "matn": "シャツ",
+      "uz": "koʻylak",
+      "tr": "gömlek",
+      "ru": "рубашка",
+      "en": "shirt",
+      "kana": "シャツ",
+      "oq": "shatsu"
+     },
+     {
+      "id": "ja_y10_25",
+      "matn": "ジュース",
+      "uz": "sharbat",
+      "tr": "meyve suyu",
+      "ru": "сок",
+      "en": "juice",
+      "kana": "ジュース",
+      "oq": "juusu"
+     },
+     {
+      "id": "ja_y10_26",
+      "matn": "ニュース",
+      "uz": "yangiliklar",
+      "tr": "haberler",
+      "ru": "новости",
+      "en": "news",
+      "kana": "ニュース",
+      "oq": "nyuusu"
+     },
+     {
+      "id": "ja_y10_27",
+      "matn": "メニュー",
+      "uz": "menyu",
+      "tr": "menü",
+      "ru": "меню",
+      "en": "menu",
+      "kana": "メニュー",
+      "oq": "menyuu"
+     },
+     {
+      "id": "ja_y10_28",
+      "matn": "チョコレート",
+      "uz": "shokolad",
+      "tr": "çikolata",
+      "ru": "шоколад",
+      "en": "chocolate",
+      "kana": "チョコレート",
+      "oq": "chokoreeto"
+     },
+     {
+      "id": "ja_y10_29",
+      "matn": "コンピューター",
+      "uz": "kompyuter",
+      "tr": "bilgisayar",
+      "ru": "компьютер",
+      "en": "computer",
+      "kana": "コンピューター",
+      "oq": "konpyuutaa"
+     },
+     {
+      "id": "ja_y10_30",
+      "matn": "ベッド",
+      "uz": "karavot",
+      "tr": "yatak",
+      "ru": "кровать",
+      "en": "bed",
+      "kana": "ベッド",
+      "oq": "beddo"
+     },
+     {
+      "id": "ja_y10_31",
+      "matn": "サッカー",
+      "uz": "futbol",
+      "tr": "futbol",
+      "ru": "футбол",
+      "en": "football",
+      "kana": "サッカー",
+      "oq": "sakkaa"
+     },
+     {
+      "id": "ja_y10_32",
+      "matn": "インターネット",
+      "uz": "internet",
+      "tr": "internet",
+      "ru": "интернет",
+      "en": "internet",
+      "kana": "インターネット",
+      "oq": "intaanetto"
+     }
+    ],
+    [
+     {
+      "id": "ja_y10_33",
+      "matn": "カフェ",
+      "uz": "kafe",
+      "tr": "kafe",
+      "ru": "кафе",
+      "en": "café",
+      "kana": "カフェ",
+      "oq": "kafe"
+     },
+     {
+      "id": "ja_y10_34",
+      "matn": "フォーク",
+      "uz": "sanchqi",
+      "tr": "çatal",
+      "ru": "вилка",
+      "en": "fork",
+      "kana": "フォーク",
+      "oq": "fooku"
+     },
+     {
+      "id": "ja_y10_35",
+      "matn": "ソファー",
+      "uz": "divan",
+      "tr": "kanepe",
+      "ru": "диван",
+      "en": "sofa",
+      "kana": "ソファー",
+      "oq": "sofaa"
+     },
+     {
+      "id": "ja_y10_36",
+      "matn": "パーティー",
+      "uz": "ziyofat, bazm",
+      "tr": "parti",
+      "ru": "вечеринка",
+      "en": "party",
+      "kana": "パーティー",
+      "oq": "paatii"
+     },
+     {
+      "id": "ja_y10_37",
+      "matn": "チェック",
+      "uz": "tekshiruv",
+      "tr": "kontrol",
+      "ru": "проверка",
+      "en": "check",
+      "kana": "チェック",
+      "oq": "chekku"
+     },
+     {
+      "id": "ja_y10_38",
+      "matn": "ウズベキスタン",
+      "uz": "Oʻzbekiston",
+      "tr": "Özbekistan",
+      "ru": "Узбекистан",
+      "en": "Uzbekistan",
+      "kana": "ウズベキスタン",
+      "oq": "uzubekisutan"
+     },
+     {
+      "id": "ja_y10_39",
+      "matn": "トルコ",
+      "uz": "Turkiya",
+      "tr": "Türkiye",
+      "ru": "Турция",
+      "en": "Türkiye",
+      "kana": "トルコ",
+      "oq": "toruko"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ja_y11",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Kanji 1: sonlar",
+    "tr": "Kanji 1: sayılar",
+    "ru": "Кандзи 1: числа",
+    "en": "Kanji 1: numbers"
+   },
+   "qoida": {
+    "uz": "Kanji maʼnoni bildiradi. Koʻp kanjining ikki xil oʻqilishi bor: yakka soʻzda yaponcha, qoʻshma soʻzda xitoycha oʻqilish koʻp uchraydi.",
+    "tr": "Kanji anlam taşır. Çoğu kanjinin iki okunuşu vardır: tek başına çoğunlukla Japonca, birleşik kelimede çoğunlukla Çince kökenli okunuş kullanılır.",
+    "ru": "Кандзи передаёт значение. У многих кандзи два чтения: отдельно чаще японское, в составных словах чаще китайское.",
+    "en": "A kanji carries meaning. Most have two readings: usually the Japanese one when alone and the Chinese-based one in compounds."
+   },
+   "darslar": [
+    [
+     {
+      "id": "ja_y11_1",
+      "matn": "一",
+      "uz": "bir",
+      "tr": "bir",
+      "ru": "один",
+      "en": "one",
+      "kana": "いち",
+      "oq": "ichi"
+     },
+     {
+      "id": "ja_y11_2",
+      "matn": "二",
+      "uz": "ikki",
+      "tr": "iki",
+      "ru": "два",
+      "en": "two",
+      "kana": "に",
+      "oq": "ni"
+     },
+     {
+      "id": "ja_y11_3",
+      "matn": "三",
+      "uz": "uch",
+      "tr": "üç",
+      "ru": "три",
+      "en": "three",
+      "kana": "さん",
+      "oq": "san"
+     },
+     {
+      "id": "ja_y11_4",
+      "matn": "四",
+      "uz": "toʻrt",
+      "tr": "dört",
+      "ru": "четыре",
+      "en": "four",
+      "kana": "よん",
+      "oq": "yon",
+      "izoh": {
+       "uz": "«shi» deb ham oʻqiladi.",
+       "tr": "«şi» diye de okunur.",
+       "ru": "Читается также «щи».",
+       "en": "Also read “shi”."
+      }
+     },
+     {
+      "id": "ja_y11_5",
+      "matn": "五",
+      "uz": "besh",
+      "tr": "beş",
+      "ru": "пять",
+      "en": "five",
+      "kana": "ご",
+      "oq": "go"
+     },
+     {
+      "id": "ja_y11_6",
+      "matn": "六",
+      "uz": "olti",
+      "tr": "altı",
+      "ru": "шесть",
+      "en": "six",
+      "kana": "ろく",
+      "oq": "roku"
+     },
+     {
+      "id": "ja_y11_7",
+      "matn": "七",
+      "uz": "yetti",
+      "tr": "yedi",
+      "ru": "семь",
+      "en": "seven",
+      "kana": "なな",
+      "oq": "nana",
+      "izoh": {
+       "uz": "«shichi» deb ham oʻqiladi.",
+       "tr": "«şiçi» diye de okunur.",
+       "ru": "Читается также «щичи».",
+       "en": "Also read “shichi”."
+      }
+     },
+     {
+      "id": "ja_y11_8",
+      "matn": "八",
+      "uz": "sakkiz",
+      "tr": "sekiz",
+      "ru": "восемь",
+      "en": "eight",
+      "kana": "はち",
+      "oq": "hachi"
+     },
+     {
+      "id": "ja_y11_9",
+      "matn": "九",
+      "uz": "toʻqqiz",
+      "tr": "dokuz",
+      "ru": "девять",
+      "en": "nine",
+      "kana": "きゅう",
+      "oq": "kyuu",
+      "izoh": {
+       "uz": "«ku» deb ham oʻqiladi: 九時 (kuji).",
+       "tr": "«ku» diye de okunur: 九時 (kuji).",
+       "ru": "Читается также «ку»: 九時 (кудзи).",
+       "en": "Also read “ku”: 九時 (kuji)."
+      }
+     },
+     {
+      "id": "ja_y11_10",
+      "matn": "十",
+      "uz": "oʻn",
+      "tr": "on",
+      "ru": "десять",
+      "en": "ten",
+      "kana": "じゅう",
+      "oq": "juu"
+     }
+    ],
+    [
+     {
+      "id": "ja_y11_11",
+      "matn": "百",
+      "uz": "yuz (100)",
+      "tr": "yüz",
+      "ru": "сто",
+      "en": "hundred",
+      "kana": "ひゃく",
+      "oq": "hyaku"
+     },
+     {
+      "id": "ja_y11_12",
+      "matn": "千",
+      "uz": "ming",
+      "tr": "bin",
+      "ru": "тысяча",
+      "en": "thousand",
+      "kana": "せん",
+      "oq": "sen"
+     },
+     {
+      "id": "ja_y11_13",
+      "matn": "一万",
+      "uz": "oʻn ming",
+      "tr": "on bin",
+      "ru": "десять тысяч",
+      "en": "ten thousand",
+      "kana": "いちまん",
+      "oq": "ichiman",
+      "izoh": {
+       "uz": "万 = 10 000. Yaponcha katta sonlar shu birlikda sanaladi.",
+       "tr": "万 = 10.000. Japoncada büyük sayılar bu birimle sayılır.",
+       "ru": "万 = 10 000. Большие числа считают этой единицей.",
+       "en": "万 = 10,000. Large numbers are counted in this unit."
+      }
+     },
+     {
+      "id": "ja_y11_14",
+      "matn": "千円",
+      "uz": "ming iyena",
+      "tr": "bin yen",
+      "ru": "тысяча иен",
+      "en": "a thousand yen",
+      "kana": "せんえん",
+      "oq": "sen'en"
+     },
+     {
+      "id": "ja_y11_15",
+      "matn": "三百",
+      "uz": "uch yuz",
+      "tr": "üç yüz",
+      "ru": "триста",
+      "en": "three hundred",
+      "kana": "さんびゃく",
+      "oq": "sanbyaku",
+      "izoh": {
+       "uz": "«hyaku» bu yerda «byaku»ga aylanadi.",
+       "tr": "«hyaku» burada «byaku» olur.",
+       "ru": "Здесь «хяку» меняется на «бяку».",
+       "en": "Here “hyaku” changes to “byaku”."
+      }
+     },
+     {
+      "id": "ja_y11_16",
+      "matn": "一つ",
+      "uz": "bitta (narsa)",
+      "tr": "bir tane",
+      "ru": "одна штука",
+      "en": "one (thing)",
+      "kana": "ひとつ",
+      "oq": "hitotsu"
+     },
+     {
+      "id": "ja_y11_17",
+      "matn": "二つ",
+      "uz": "ikkita (narsa)",
+      "tr": "iki tane",
+      "ru": "две штуки",
+      "en": "two (things)",
+      "kana": "ふたつ",
+      "oq": "futatsu"
+     },
+     {
+      "id": "ja_y11_18",
+      "matn": "一人",
+      "uz": "bir kishi; yolgʻiz",
+      "tr": "bir kişi; yalnız",
+      "ru": "один человек; один",
+      "en": "one person; alone",
+      "kana": "ひとり",
+      "oq": "hitori"
+     },
+     {
+      "id": "ja_y11_19",
+      "matn": "二人",
+      "uz": "ikki kishi",
+      "tr": "iki kişi",
+      "ru": "два человека",
+      "en": "two people",
+      "kana": "ふたり",
+      "oq": "futari"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ja_y12",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Kanji 2: vaqt",
+    "tr": "Kanji 2: zaman",
+    "ru": "Кандзи 2: время",
+    "en": "Kanji 2: time"
+   },
+   "qoida": null,
+   "darslar": [
+    [
+     {
+      "id": "ja_y12_1",
+      "matn": "日",
+      "uz": "quyosh; kun",
+      "tr": "güneş; gün",
+      "ru": "солнце; день",
+      "en": "sun; day",
+      "kana": "ひ",
+      "oq": "hi"
+     },
+     {
+      "id": "ja_y12_2",
+      "matn": "月",
+      "uz": "oy",
+      "tr": "ay",
+      "ru": "луна; месяц",
+      "en": "moon",
+      "kana": "つき",
+      "oq": "tsuki"
+     },
+     {
+      "id": "ja_y12_3",
+      "matn": "火",
+      "uz": "olov",
+      "tr": "ateş",
+      "ru": "огонь",
+      "en": "fire",
+      "kana": "ひ",
+      "oq": "hi"
+     },
+     {
+      "id": "ja_y12_4",
+      "matn": "水",
+      "uz": "suv",
+      "tr": "su",
+      "ru": "вода",
+      "en": "water",
+      "kana": "みず",
+      "oq": "mizu"
+     },
+     {
+      "id": "ja_y12_5",
+      "matn": "木",
+      "uz": "daraxt",
+      "tr": "ağaç",
+      "ru": "дерево",
+      "en": "tree",
+      "kana": "き",
+      "oq": "ki"
+     },
+     {
+      "id": "ja_y12_6",
+      "matn": "お金",
+      "uz": "pul",
+      "tr": "para",
+      "ru": "деньги",
+      "en": "money",
+      "kana": "おかね",
+      "oq": "okane",
+      "izoh": {
+       "uz": "金 — oltin, metall, pul.",
+       "tr": "金: altın, metal, para.",
+       "ru": "金 — золото, металл, деньги.",
+       "en": "金 means gold, metal, money."
+      }
+     },
+     {
+      "id": "ja_y12_7",
+      "matn": "土",
+      "uz": "tuproq",
+      "tr": "toprak",
+      "ru": "земля, почва",
+      "en": "soil",
+      "kana": "つち",
+      "oq": "tsuchi"
+     }
+    ],
+    [
+     {
+      "id": "ja_y12_8",
+      "matn": "月曜日",
+      "uz": "dushanba",
+      "tr": "pazartesi",
+      "ru": "понедельник",
+      "en": "Monday",
+      "kana": "げつようび",
+      "oq": "getsuyoubi",
+      "izoh": {
+       "uz": "Hafta kunlari osmon jismlari va unsurlar bilan ataladi: oy, olov, suv, daraxt, metall, tuproq, quyosh.",
+       "tr": "Günler gök cisimleri ve elementlerle adlandırılır: ay, ateş, su, ağaç, metal, toprak, güneş.",
+       "ru": "Дни недели названы по светилам и стихиям: луна, огонь, вода, дерево, металл, земля, солнце.",
+       "en": "Weekdays are named after the moon, fire, water, wood, metal, earth and the sun."
+      }
+     },
+     {
+      "id": "ja_y12_9",
+      "matn": "火曜日",
+      "uz": "seshanba",
+      "tr": "salı",
+      "ru": "вторник",
+      "en": "Tuesday",
+      "kana": "かようび",
+      "oq": "kayoubi"
+     },
+     {
+      "id": "ja_y12_10",
+      "matn": "水曜日",
+      "uz": "chorshanba",
+      "tr": "çarşamba",
+      "ru": "среда",
+      "en": "Wednesday",
+      "kana": "すいようび",
+      "oq": "suiyoubi"
+     },
+     {
+      "id": "ja_y12_11",
+      "matn": "木曜日",
+      "uz": "payshanba",
+      "tr": "perşembe",
+      "ru": "четверг",
+      "en": "Thursday",
+      "kana": "もくようび",
+      "oq": "mokuyoubi"
+     },
+     {
+      "id": "ja_y12_12",
+      "matn": "金曜日",
+      "uz": "juma",
+      "tr": "cuma",
+      "ru": "пятница",
+      "en": "Friday",
+      "kana": "きんようび",
+      "oq": "kin'youbi"
+     },
+     {
+      "id": "ja_y12_13",
+      "matn": "土曜日",
+      "uz": "shanba",
+      "tr": "cumartesi",
+      "ru": "суббота",
+      "en": "Saturday",
+      "kana": "どようび",
+      "oq": "doyoubi"
+     },
+     {
+      "id": "ja_y12_14",
+      "matn": "日曜日",
+      "uz": "yakshanba",
+      "tr": "pazar",
+      "ru": "воскресенье",
+      "en": "Sunday",
+      "kana": "にちようび",
+      "oq": "nichiyoubi"
+     }
+    ],
+    [
+     {
+      "id": "ja_y12_15",
+      "matn": "今",
+      "uz": "hozir",
+      "tr": "şimdi",
+      "ru": "сейчас",
+      "en": "now",
+      "kana": "いま",
+      "oq": "ima"
+     },
+     {
+      "id": "ja_y12_16",
+      "matn": "今日",
+      "uz": "bugun",
+      "tr": "bugün",
+      "ru": "сегодня",
+      "en": "today",
+      "kana": "きょう",
+      "oq": "kyou",
+      "izoh": {
+       "uz": "Alohida oʻqiladigan soʻz: belgilar boʻyicha oʻqilmaydi.",
+       "tr": "Özel okunuş: işaretlere göre okunmaz.",
+       "ru": "Особое чтение: не складывается из чтений знаков.",
+       "en": "A special reading, not the sum of its signs."
+      }
+     },
+     {
+      "id": "ja_y12_17",
+      "matn": "今年",
+      "uz": "bu yil",
+      "tr": "bu yıl",
+      "ru": "этот год",
+      "en": "this year",
+      "kana": "ことし",
+      "oq": "kotoshi"
+     },
+     {
+      "id": "ja_y12_18",
+      "matn": "毎日",
+      "uz": "har kuni",
+      "tr": "her gün",
+      "ru": "каждый день",
+      "en": "every day",
+      "kana": "まいにち",
+      "oq": "mainichi"
+     },
+     {
+      "id": "ja_y12_19",
+      "matn": "時間",
+      "uz": "vaqt; soat",
+      "tr": "zaman; saat",
+      "ru": "время; час",
+      "en": "time; hour",
+      "kana": "じかん",
+      "oq": "jikan"
+     },
+     {
+      "id": "ja_y12_20",
+      "matn": "一時",
+      "uz": "soat bir",
+      "tr": "saat bir",
+      "ru": "один час (время)",
+      "en": "one o'clock",
+      "kana": "いちじ",
+      "oq": "ichiji"
+     },
+     {
+      "id": "ja_y12_21",
+      "matn": "五分",
+      "uz": "besh daqiqa",
+      "tr": "beş dakika",
+      "ru": "пять минут",
+      "en": "five minutes",
+      "kana": "ごふん",
+      "oq": "gofun"
+     },
+     {
+      "id": "ja_y12_22",
+      "matn": "半分",
+      "uz": "yarmi",
+      "tr": "yarısı",
+      "ru": "половина",
+      "en": "half",
+      "kana": "はんぶん",
+      "oq": "hanbun"
+     },
+     {
+      "id": "ja_y12_23",
+      "matn": "一年",
+      "uz": "bir yil",
+      "tr": "bir yıl",
+      "ru": "один год",
+      "en": "one year",
+      "kana": "いちねん",
+      "oq": "ichinen"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ja_y13",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Kanji 3: tabiat va odamlar",
+    "tr": "Kanji 3: doğa ve insanlar",
+    "ru": "Кандзи 3: природа и люди",
+    "en": "Kanji 3: nature and people"
+   },
+   "qoida": null,
+   "darslar": [
+    [
+     {
+      "id": "ja_y13_1",
+      "matn": "山",
+      "uz": "togʻ",
+      "tr": "dağ",
+      "ru": "гора",
+      "en": "mountain",
+      "kana": "やま",
+      "oq": "yama",
+      "izoh": {
+       "uz": "Uch choʻqqili togʻ shaklidan kelib chiqqan.",
+       "tr": "Üç tepeli dağ şeklinden gelir.",
+       "ru": "Знак произошёл от рисунка трёх вершин.",
+       "en": "It comes from a picture of three peaks."
+      }
+     },
+     {
+      "id": "ja_y13_2",
+      "matn": "川",
+      "uz": "daryo",
+      "tr": "nehir",
+      "ru": "река",
+      "en": "river",
+      "kana": "かわ",
+      "oq": "kawa"
+     },
+     {
+      "id": "ja_y13_3",
+      "matn": "雨",
+      "uz": "yomgʻir",
+      "tr": "yağmur",
+      "ru": "дождь",
+      "en": "rain",
+      "kana": "あめ",
+      "oq": "ame"
+     },
+     {
+      "id": "ja_y13_4",
+      "matn": "空",
+      "uz": "osmon",
+      "tr": "gökyüzü",
+      "ru": "небо",
+      "en": "sky",
+      "kana": "そら",
+      "oq": "sora"
+     },
+     {
+      "id": "ja_y13_5",
+      "matn": "花",
+      "uz": "gul",
+      "tr": "çiçek",
+      "ru": "цветок",
+      "en": "flower",
+      "kana": "はな",
+      "oq": "hana"
+     },
+     {
+      "id": "ja_y13_6",
+      "matn": "森",
+      "uz": "oʻrmon",
+      "tr": "orman",
+      "ru": "лес",
+      "en": "forest",
+      "kana": "もり",
+      "oq": "mori",
+      "izoh": {
+       "uz": "Uchta daraxt (木) = oʻrmon.",
+       "tr": "Üç ağaç (木) = orman.",
+       "ru": "Три дерева (木) = лес.",
+       "en": "Three trees (木) = forest."
+      }
+     },
+     {
+      "id": "ja_y13_7",
+      "matn": "田",
+      "uz": "sholi dalasi",
+      "tr": "pirinç tarlası",
+      "ru": "рисовое поле",
+      "en": "rice field",
+      "kana": "た",
+      "oq": "ta"
+     },
+     {
+      "id": "ja_y13_8",
+      "matn": "石",
+      "uz": "tosh",
+      "tr": "taş",
+      "ru": "камень",
+      "en": "stone",
+      "kana": "いし",
+      "oq": "ishi"
+     },
+     {
+      "id": "ja_y13_9",
+      "matn": "天気",
+      "uz": "ob-havo",
+      "tr": "hava durumu",
+      "ru": "погода",
+      "en": "weather",
+      "kana": "てんき",
+      "oq": "tenki"
+     }
+    ],
+    [
+     {
+      "id": "ja_y13_10",
+      "matn": "人",
+      "uz": "odam",
+      "tr": "insan",
+      "ru": "человек",
+      "en": "person",
+      "kana": "ひと",
+      "oq": "hito"
+     },
+     {
+      "id": "ja_y13_11",
+      "matn": "男の人",
+      "uz": "erkak kishi",
+      "tr": "erkek",
+      "ru": "мужчина",
+      "en": "man",
+      "kana": "おとこのひと",
+      "oq": "otoko no hito",
+      "izoh": {
+       "uz": "男 = dala (田) + kuch (力).",
+       "tr": "男 = tarla (田) + güç (力).",
+       "ru": "男 = поле (田) + сила (力).",
+       "en": "男 = field (田) + strength (力)."
+      }
+     },
+     {
+      "id": "ja_y13_12",
+      "matn": "女の人",
+      "uz": "ayol kishi",
+      "tr": "kadın",
+      "ru": "женщина",
+      "en": "woman",
+      "kana": "おんなのひと",
+      "oq": "onna no hito"
+     },
+     {
+      "id": "ja_y13_13",
+      "matn": "子ども",
+      "uz": "bola",
+      "tr": "çocuk",
+      "ru": "ребёнок",
+      "en": "child",
+      "kana": "こども",
+      "oq": "kodomo"
+     },
+     {
+      "id": "ja_y13_14",
+      "matn": "父",
+      "uz": "otam",
+      "tr": "babam",
+      "ru": "мой отец",
+      "en": "my father",
+      "kana": "ちち",
+      "oq": "chichi",
+      "izoh": {
+       "uz": "Oʻz otangiz haqida. Birovning otasi: お父さん.",
+       "tr": "Kendi babanız için. Başkasının babası: お父さん.",
+       "ru": "О своём отце. О чужом: お父さん.",
+       "en": "For your own father. Someone else's: お父さん."
+      }
+     },
+     {
+      "id": "ja_y13_15",
+      "matn": "母",
+      "uz": "onam",
+      "tr": "annem",
+      "ru": "моя мать",
+      "en": "my mother",
+      "kana": "はは",
+      "oq": "haha"
+     },
+     {
+      "id": "ja_y13_16",
+      "matn": "友だち",
+      "uz": "doʻst",
+      "tr": "arkadaş",
+      "ru": "друг",
+      "en": "friend",
+      "kana": "ともだち",
+      "oq": "tomodachi"
+     },
+     {
+      "id": "ja_y13_17",
+      "matn": "名前",
+      "uz": "ism",
+      "tr": "isim",
+      "ru": "имя",
+      "en": "name",
+      "kana": "なまえ",
+      "oq": "namae"
+     },
+     {
+      "id": "ja_y13_18",
+      "matn": "口",
+      "uz": "ogʻiz",
+      "tr": "ağız",
+      "ru": "рот",
+      "en": "mouth",
+      "kana": "くち",
+      "oq": "kuchi"
+     },
+     {
+      "id": "ja_y13_19",
+      "matn": "目",
+      "uz": "koʻz",
+      "tr": "göz",
+      "ru": "глаз",
+      "en": "eye",
+      "kana": "め",
+      "oq": "me"
+     },
+     {
+      "id": "ja_y13_20",
+      "matn": "耳",
+      "uz": "quloq",
+      "tr": "kulak",
+      "ru": "ухо",
+      "en": "ear",
+      "kana": "みみ",
+      "oq": "mimi"
+     },
+     {
+      "id": "ja_y13_21",
+      "matn": "手",
+      "uz": "qoʻl",
+      "tr": "el",
+      "ru": "рука (кисть)",
+      "en": "hand",
+      "kana": "て",
+      "oq": "te"
+     },
+     {
+      "id": "ja_y13_22",
+      "matn": "足",
+      "uz": "oyoq",
+      "tr": "ayak",
+      "ru": "нога",
+      "en": "foot, leg",
+      "kana": "あし",
+      "oq": "ashi"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ja_y14",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Kanji 4: joy va yoʻnalish",
+    "tr": "Kanji 4: yer ve yön",
+    "ru": "Кандзи 4: место и направление",
+    "en": "Kanji 4: place and direction"
+   },
+   "qoida": null,
+   "darslar": [
+    [
+     {
+      "id": "ja_y14_1",
+      "matn": "上",
+      "uz": "tepa, ust",
+      "tr": "üst",
+      "ru": "верх",
+      "en": "top",
+      "kana": "うえ",
+      "oq": "ue"
+     },
+     {
+      "id": "ja_y14_2",
+      "matn": "下",
+      "uz": "past, ost",
+      "tr": "alt",
+      "ru": "низ",
+      "en": "bottom",
+      "kana": "した",
+      "oq": "shita"
+     },
+     {
+      "id": "ja_y14_3",
+      "matn": "中",
+      "uz": "ichi",
+      "tr": "iç",
+      "ru": "внутри",
+      "en": "inside",
+      "kana": "なか",
+      "oq": "naka"
+     },
+     {
+      "id": "ja_y14_4",
+      "matn": "外",
+      "uz": "tashqari",
+      "tr": "dış",
+      "ru": "снаружи",
+      "en": "outside",
+      "kana": "そと",
+      "oq": "soto"
+     },
+     {
+      "id": "ja_y14_5",
+      "matn": "前",
+      "uz": "old",
+      "tr": "ön",
+      "ru": "перед",
+      "en": "front",
+      "kana": "まえ",
+      "oq": "mae"
+     },
+     {
+      "id": "ja_y14_6",
+      "matn": "後ろ",
+      "uz": "orqa",
+      "tr": "arka",
+      "ru": "сзади",
+      "en": "behind",
+      "kana": "うしろ",
+      "oq": "ushiro"
+     },
+     {
+      "id": "ja_y14_7",
+      "matn": "右",
+      "uz": "oʻng",
+      "tr": "sağ",
+      "ru": "право",
+      "en": "right",
+      "kana": "みぎ",
+      "oq": "migi"
+     },
+     {
+      "id": "ja_y14_8",
+      "matn": "左",
+      "uz": "chap",
+      "tr": "sol",
+      "ru": "лево",
+      "en": "left",
+      "kana": "ひだり",
+      "oq": "hidari"
+     }
+    ],
+    [
+     {
+      "id": "ja_y14_9",
+      "matn": "北",
+      "uz": "shimol",
+      "tr": "kuzey",
+      "ru": "север",
+      "en": "north",
+      "kana": "きた",
+      "oq": "kita"
+     },
+     {
+      "id": "ja_y14_10",
+      "matn": "南",
+      "uz": "janub",
+      "tr": "güney",
+      "ru": "юг",
+      "en": "south",
+      "kana": "みなみ",
+      "oq": "minami"
+     },
+     {
+      "id": "ja_y14_11",
+      "matn": "東",
+      "uz": "sharq",
+      "tr": "doğu",
+      "ru": "восток",
+      "en": "east",
+      "kana": "ひがし",
+      "oq": "higashi"
+     },
+     {
+      "id": "ja_y14_12",
+      "matn": "西",
+      "uz": "gʻarb",
+      "tr": "batı",
+      "ru": "запад",
+      "en": "west",
+      "kana": "にし",
+      "oq": "nishi"
+     },
+     {
+      "id": "ja_y14_13",
+      "matn": "東京",
+      "uz": "Tokio",
+      "tr": "Tokyo",
+      "ru": "Токио",
+      "en": "Tokyo",
+      "kana": "とうきょう",
+      "oq": "toukyou",
+      "izoh": {
+       "uz": "Soʻzma-soʻz «sharqiy poytaxt».",
+       "tr": "Kelime anlamı «doğu başkenti».",
+       "ru": "Дословно «восточная столица».",
+       "en": "Literally “eastern capital”."
+      }
+     }
+    ],
+    [
+     {
+      "id": "ja_y14_14",
+      "matn": "駅",
+      "uz": "bekat, vokzal",
+      "tr": "istasyon",
+      "ru": "станция",
+      "en": "station",
+      "kana": "えき",
+      "oq": "eki"
+     },
+     {
+      "id": "ja_y14_15",
+      "matn": "道",
+      "uz": "yoʻl",
+      "tr": "yol",
+      "ru": "дорога",
+      "en": "road",
+      "kana": "みち",
+      "oq": "michi"
+     },
+     {
+      "id": "ja_y14_16",
+      "matn": "店",
+      "uz": "doʻkon",
+      "tr": "dükkân",
+      "ru": "магазин",
+      "en": "shop",
+      "kana": "みせ",
+      "oq": "mise"
+     },
+     {
+      "id": "ja_y14_17",
+      "matn": "国",
+      "uz": "mamlakat",
+      "tr": "ülke",
+      "ru": "страна",
+      "en": "country",
+      "kana": "くに",
+      "oq": "kuni"
+     },
+     {
+      "id": "ja_y14_18",
+      "matn": "日本",
+      "uz": "Yaponiya",
+      "tr": "Japonya",
+      "ru": "Япония",
+      "en": "Japan",
+      "kana": "にほん",
+      "oq": "nihon"
+     },
+     {
+      "id": "ja_y14_19",
+      "matn": "学校",
+      "uz": "maktab",
+      "tr": "okul",
+      "ru": "школа",
+      "en": "school",
+      "kana": "がっこう",
+      "oq": "gakkou"
+     },
+     {
+      "id": "ja_y14_20",
+      "matn": "会社",
+      "uz": "kompaniya",
+      "tr": "şirket",
+      "ru": "компания",
+      "en": "company",
+      "kana": "かいしゃ",
+      "oq": "kaisha"
+     },
+     {
+      "id": "ja_y14_21",
+      "matn": "病院",
+      "uz": "kasalxona",
+      "tr": "hastane",
+      "ru": "больница",
+      "en": "hospital",
+      "kana": "びょういん",
+      "oq": "byouin"
+     },
+     {
+      "id": "ja_y14_22",
+      "matn": "入口",
+      "uz": "kirish joyi",
+      "tr": "giriş",
+      "ru": "вход",
+      "en": "entrance",
+      "kana": "いりぐち",
+      "oq": "iriguchi",
+      "izoh": {
+       "uz": "Koʻchada koʻp uchraydigan yozuv.",
+       "tr": "Sokakta sık görülen bir yazı.",
+       "ru": "Частая надпись на улице.",
+       "en": "A sign you will often see."
+      }
+     },
+     {
+      "id": "ja_y14_23",
+      "matn": "出口",
+      "uz": "chiqish joyi",
+      "tr": "çıkış",
+      "ru": "выход",
+      "en": "exit",
+      "kana": "でぐち",
+      "oq": "deguchi"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ja_y15",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Kanji 5: feʼllar",
+    "tr": "Kanji 5: fiiller",
+    "ru": "Кандзи 5: глаголы",
+    "en": "Kanji 5: verbs"
+   },
+   "qoida": {
+    "uz": "Feʼlda oʻzak kanji bilan, oʻzgaradigan oxiri hiragana bilan yoziladi: 食べる → 食べます.",
+    "tr": "Fiilin kökü kanji ile, değişen sonu hiragana ile yazılır: 食べる → 食べます.",
+    "ru": "Корень глагола пишется кандзи, а изменяемая часть хираганой: 食べる → 食べます.",
+    "en": "The verb stem is written in kanji and the changing ending in hiragana: 食べる → 食べます."
+   },
+   "darslar": [
+    [
+     {
+      "id": "ja_y15_1",
+      "matn": "行く",
+      "uz": "bormoq",
+      "tr": "gitmek",
+      "ru": "идти, ехать",
+      "en": "to go",
+      "kana": "いく",
+      "oq": "iku"
+     },
+     {
+      "id": "ja_y15_2",
+      "matn": "来る",
+      "uz": "kelmoq",
+      "tr": "gelmek",
+      "ru": "приходить",
+      "en": "to come",
+      "kana": "くる",
+      "oq": "kuru"
+     },
+     {
+      "id": "ja_y15_3",
+      "matn": "見る",
+      "uz": "koʻrmoq",
+      "tr": "görmek, bakmak",
+      "ru": "смотреть, видеть",
+      "en": "to see",
+      "kana": "みる",
+      "oq": "miru"
+     },
+     {
+      "id": "ja_y15_4",
+      "matn": "聞く",
+      "uz": "tinglamoq; soʻramoq",
+      "tr": "dinlemek; sormak",
+      "ru": "слушать; спрашивать",
+      "en": "to listen; to ask",
+      "kana": "きく",
+      "oq": "kiku",
+      "izoh": {
+       "uz": "聞 = eshik (門) ichida quloq (耳).",
+       "tr": "聞 = kapı (門) içinde kulak (耳).",
+       "ru": "聞 = ухо (耳) внутри ворот (門).",
+       "en": "聞 = an ear (耳) inside a gate (門)."
+      }
+     },
+     {
+      "id": "ja_y15_5",
+      "matn": "読む",
+      "uz": "oʻqimoq",
+      "tr": "okumak",
+      "ru": "читать",
+      "en": "to read",
+      "kana": "よむ",
+      "oq": "yomu"
+     },
+     {
+      "id": "ja_y15_6",
+      "matn": "書く",
+      "uz": "yozmoq",
+      "tr": "yazmak",
+      "ru": "писать",
+      "en": "to write",
+      "kana": "かく",
+      "oq": "kaku"
+     },
+     {
+      "id": "ja_y15_7",
+      "matn": "話す",
+      "uz": "gapirmoq",
+      "tr": "konuşmak",
+      "ru": "говорить",
+      "en": "to speak",
+      "kana": "はなす",
+      "oq": "hanasu"
+     },
+     {
+      "id": "ja_y15_8",
+      "matn": "食べる",
+      "uz": "yemoq",
+      "tr": "yemek",
+      "ru": "есть",
+      "en": "to eat",
+      "kana": "たべる",
+      "oq": "taberu"
+     },
+     {
+      "id": "ja_y15_9",
+      "matn": "飲む",
+      "uz": "ichmoq",
+      "tr": "içmek",
+      "ru": "пить",
+      "en": "to drink",
+      "kana": "のむ",
+      "oq": "nomu"
+     }
+    ],
+    [
+     {
+      "id": "ja_y15_10",
+      "matn": "買う",
+      "uz": "sotib olmoq",
+      "tr": "satın almak",
+      "ru": "покупать",
+      "en": "to buy",
+      "kana": "かう",
+      "oq": "kau"
+     },
+     {
+      "id": "ja_y15_11",
+      "matn": "休む",
+      "uz": "dam olmoq",
+      "tr": "dinlenmek",
+      "ru": "отдыхать",
+      "en": "to rest",
+      "kana": "やすむ",
+      "oq": "yasumu",
+      "izoh": {
+       "uz": "休 = odam (人) daraxt (木) yonida.",
+       "tr": "休 = ağacın (木) yanında insan (人).",
+       "ru": "休 = человек (人) у дерева (木).",
+       "en": "休 = a person (人) by a tree (木)."
+      }
+     },
+     {
+      "id": "ja_y15_12",
+      "matn": "会う",
+      "uz": "uchrashmoq",
+      "tr": "buluşmak",
+      "ru": "встречаться",
+      "en": "to meet",
+      "kana": "あう",
+      "oq": "au"
+     },
+     {
+      "id": "ja_y15_13",
+      "matn": "出る",
+      "uz": "chiqmoq",
+      "tr": "çıkmak",
+      "ru": "выходить",
+      "en": "to go out",
+      "kana": "でる",
+      "oq": "deru"
+     },
+     {
+      "id": "ja_y15_14",
+      "matn": "入る",
+      "uz": "kirmoq",
+      "tr": "girmek",
+      "ru": "входить",
+      "en": "to enter",
+      "kana": "はいる",
+      "oq": "hairu"
+     },
+     {
+      "id": "ja_y15_15",
+      "matn": "立つ",
+      "uz": "turmoq (tik)",
+      "tr": "ayakta durmak",
+      "ru": "стоять, вставать",
+      "en": "to stand",
+      "kana": "たつ",
+      "oq": "tatsu"
+     },
+     {
+      "id": "ja_y15_16",
+      "matn": "待つ",
+      "uz": "kutmoq",
+      "tr": "beklemek",
+      "ru": "ждать",
+      "en": "to wait",
+      "kana": "まつ",
+      "oq": "matsu"
+     },
+     {
+      "id": "ja_y15_17",
+      "matn": "使う",
+      "uz": "ishlatmoq",
+      "tr": "kullanmak",
+      "ru": "использовать",
+      "en": "to use",
+      "kana": "つかう",
+      "oq": "tsukau"
+     },
+     {
+      "id": "ja_y15_18",
+      "matn": "働く",
+      "uz": "ishlamoq",
+      "tr": "çalışmak",
+      "ru": "работать",
+      "en": "to work",
+      "kana": "はたらく",
+      "oq": "hataraku"
+     },
+     {
+      "id": "ja_y15_19",
+      "matn": "分かる",
+      "uz": "tushunmoq",
+      "tr": "anlamak",
+      "ru": "понимать",
+      "en": "to understand",
+      "kana": "わかる",
+      "oq": "wakaru"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ja_y16",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Kanji 6: sifatlar va soʻzlar",
+    "tr": "Kanji 6: sıfatlar ve kelimeler",
+    "ru": "Кандзи 6: прилагательные и слова",
+    "en": "Kanji 6: adjectives and words"
+   },
+   "qoida": null,
+   "darslar": [
+    [
+     {
+      "id": "ja_y16_1",
+      "matn": "大きい",
+      "uz": "katta",
+      "tr": "büyük",
+      "ru": "большой",
+      "en": "big",
+      "kana": "おおきい",
+      "oq": "ookii"
+     },
+     {
+      "id": "ja_y16_2",
+      "matn": "小さい",
+      "uz": "kichik",
+      "tr": "küçük",
+      "ru": "маленький",
+      "en": "small",
+      "kana": "ちいさい",
+      "oq": "chiisai"
+     },
+     {
+      "id": "ja_y16_3",
+      "matn": "高い",
+      "uz": "baland; qimmat",
+      "tr": "yüksek; pahalı",
+      "ru": "высокий; дорогой",
+      "en": "high; expensive",
+      "kana": "たかい",
+      "oq": "takai"
+     },
+     {
+      "id": "ja_y16_4",
+      "matn": "安い",
+      "uz": "arzon",
+      "tr": "ucuz",
+      "ru": "дешёвый",
+      "en": "cheap",
+      "kana": "やすい",
+      "oq": "yasui"
+     },
+     {
+      "id": "ja_y16_5",
+      "matn": "新しい",
+      "uz": "yangi",
+      "tr": "yeni",
+      "ru": "новый",
+      "en": "new",
+      "kana": "あたらしい",
+      "oq": "atarashii"
+     },
+     {
+      "id": "ja_y16_6",
+      "matn": "古い",
+      "uz": "eski",
+      "tr": "eski",
+      "ru": "старый (о вещах)",
+      "en": "old",
+      "kana": "ふるい",
+      "oq": "furui"
+     },
+     {
+      "id": "ja_y16_7",
+      "matn": "長い",
+      "uz": "uzun",
+      "tr": "uzun",
+      "ru": "длинный",
+      "en": "long",
+      "kana": "ながい",
+      "oq": "nagai"
+     },
+     {
+      "id": "ja_y16_8",
+      "matn": "白い",
+      "uz": "oq",
+      "tr": "beyaz",
+      "ru": "белый",
+      "en": "white",
+      "kana": "しろい",
+      "oq": "shiroi"
+     },
+     {
+      "id": "ja_y16_9",
+      "matn": "黒い",
+      "uz": "qora",
+      "tr": "siyah",
+      "ru": "чёрный",
+      "en": "black",
+      "kana": "くろい",
+      "oq": "kuroi"
+     },
+     {
+      "id": "ja_y16_10",
+      "matn": "多い",
+      "uz": "koʻp",
+      "tr": "çok",
+      "ru": "много",
+      "en": "many",
+      "kana": "おおい",
+      "oq": "ooi"
+     },
+     {
+      "id": "ja_y16_11",
+      "matn": "少ない",
+      "uz": "kam",
+      "tr": "az",
+      "ru": "мало",
+      "en": "few",
+      "kana": "すくない",
+      "oq": "sukunai"
+     },
+     {
+      "id": "ja_y16_12",
+      "matn": "明るい",
+      "uz": "yorugʻ",
+      "tr": "aydınlık",
+      "ru": "светлый",
+      "en": "bright",
+      "kana": "あかるい",
+      "oq": "akarui",
+      "izoh": {
+       "uz": "明 = quyosh (日) + oy (月).",
+       "tr": "明 = güneş (日) + ay (月).",
+       "ru": "明 = солнце (日) + луна (月).",
+       "en": "明 = sun (日) + moon (月)."
+      }
+     }
+    ],
+    [
+     {
+      "id": "ja_y16_13",
+      "matn": "本",
+      "uz": "kitob",
+      "tr": "kitap",
+      "ru": "книга",
+      "en": "book",
+      "kana": "ほん",
+      "oq": "hon"
+     },
+     {
+      "id": "ja_y16_14",
+      "matn": "車",
+      "uz": "mashina",
+      "tr": "araba",
+      "ru": "машина",
+      "en": "car",
+      "kana": "くるま",
+      "oq": "kuruma"
+     },
+     {
+      "id": "ja_y16_15",
+      "matn": "電車",
+      "uz": "elektr poyezd",
+      "tr": "tren (elektrikli)",
+      "ru": "электричка",
+      "en": "train",
+      "kana": "でんしゃ",
+      "oq": "densha"
+     },
+     {
+      "id": "ja_y16_16",
+      "matn": "電話",
+      "uz": "telefon",
+      "tr": "telefon",
+      "ru": "телефон",
+      "en": "telephone",
+      "kana": "でんわ",
+      "oq": "denwa"
+     },
+     {
+      "id": "ja_y16_17",
+      "matn": "学生",
+      "uz": "talaba",
+      "tr": "öğrenci",
+      "ru": "студент",
+      "en": "student",
+      "kana": "がくせい",
+      "oq": "gakusei"
+     },
+     {
+      "id": "ja_y16_18",
+      "matn": "先生",
+      "uz": "oʻqituvchi",
+      "tr": "öğretmen",
+      "ru": "учитель",
+      "en": "teacher",
+      "kana": "せんせい",
+      "oq": "sensei"
+     },
+     {
+      "id": "ja_y16_19",
+      "matn": "日本語",
+      "uz": "yapon tili",
+      "tr": "Japonca",
+      "ru": "японский язык",
+      "en": "Japanese language",
+      "kana": "にほんご",
+      "oq": "nihongo"
+     },
+     {
+      "id": "ja_y16_20",
+      "matn": "英語",
+      "uz": "ingliz tili",
+      "tr": "İngilizce",
+      "ru": "английский язык",
+      "en": "English language",
+      "kana": "えいご",
+      "oq": "eigo"
+     },
+     {
+      "id": "ja_y16_21",
+      "matn": "仕事",
+      "uz": "ish",
+      "tr": "iş",
+      "ru": "работа",
+      "en": "work",
+      "kana": "しごと",
+      "oq": "shigoto"
+     }
+    ]
+   ]
+  }
  ]
 }

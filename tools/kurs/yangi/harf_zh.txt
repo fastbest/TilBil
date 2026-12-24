@@ -1,0 +1,231 @@
+# Xitoy talaffuzi va ierogliflari. "@p" boʻlimda pinyin katta, ieroglif kichik koʻrsatiladi (ovoz ieroglifdan olinadi)
+# ieroglif | pinyin | uz | tr | ru | en [|| izoh uz | tr | ru | en]
+@p Tonlar | Tonlar | Тоны | Tones
+=qoida | Xitoychada boʻgʻinning ohangi maʼnoni oʻzgartiradi. Toʻrtta ton bor: 1 — baland va tekis, 2 — koʻtariluvchi, 3 — pastga tushib koʻtariluvchi, 4 — keskin tushuvchi. Belgisiz boʻgʻin qisqa va tonsiz oʻqiladi. | Çincede hecenin ezgisi anlamı değiştirir. Dört ton vardır: 1 yüksek ve düz, 2 yükselen, 3 alçalıp yükselen, 4 sertçe düşen. İşaretsiz hece kısa ve tonsuz okunur. | В китайском мелодия слога меняет значение. Тонов четыре: 1 — высокий ровный, 2 — восходящий, 3 — нисходяще-восходящий, 4 — резко падающий. Слог без знака читается коротко, без тона. | In Chinese the melody of a syllable changes its meaning. There are four tones: 1 high and level, 2 rising, 3 dipping, 4 sharply falling. A syllable with no mark is short and toneless.
+妈 | mā | ona | anne | мама | mom || 1-ton: baland va tekis. | 1. ton: yüksek ve düz. | 1-й тон: высокий и ровный. | Tone 1: high and level.
+麻 | má | kanop | kenevir | конопля | hemp || 2-ton: «Nima?» deb soʻragandek koʻtariladi. | 2. ton: «Efendim?» der gibi yükselir. | 2-й тон: поднимается, как в вопросе «Что?». | Tone 2: rises, as when asking “What?”.
+马 | mǎ | ot | at | лошадь | horse || 3-ton: ovoz pastga tushadi, soʻng koʻtariladi. | 3. ton: ses alçalır, sonra yükselir. | 3-й тон: голос опускается, затем поднимается. | Tone 3: the voice dips, then rises.
+骂 | mà | soʻkmoq | azarlamak | ругать | to scold || 4-ton: qisqa va keskin tushadi. | 4. ton: kısa ve sert düşer. | 4-й тон: коротко и резко падает. | Tone 4: short and sharply falling.
+吗 | ma | soʻroq yuklamasi | soru eki | вопросительная частица | question particle || Tonsiz: qisqa va yengil. | Tonsuz: kısa ve hafif. | Без тона: коротко и легко. | Toneless: short and light.
+--
+汤 | tāng | shoʻrva | çorba | суп | soup
+糖 | táng | shakar; konfet | şeker | сахар; конфета | sugar; candy || Tonga eʼtibor bering: «shoʻrva» emas, «shakar». | Tona dikkat: «çorba» değil, «şeker». | Следите за тоном: не «суп», а «сахар». | Mind the tone: not “soup” but “sugar”.
+买 | mǎi | sotib olmoq | satın almak | покупать | to buy
+卖 | mài | sotmoq | satmak | продавать | to sell || Faqat ton farq qiladi: mǎi — olmoq, mài — sotmoq. | Yalnızca ton farklı: mǎi almak, mài satmak. | Отличается только тон: mǎi — покупать, mài — продавать. | Only the tone differs: mǎi is buy, mài is sell.
+书 | shū | kitob | kitap | книга | book
+树 | shù | daraxt | ağaç | дерево | tree
+--
+你好 | nǐhǎo | salom | merhaba | привет | hello || Ikkita 3-ton yonma-yon kelsa, birinchisi 2-ton boʻlib oʻqiladi: níhǎo. | İki 3. ton yan yana gelirse birincisi 2. ton okunur: níhǎo. | Если рядом два третьих тона, первый читается вторым: níhǎo. | When two third tones meet, the first is read as tone 2: níhǎo.
+不是 | bùshì | emas | değil | не является | is not || 4-ton oldida «bù» 2-ton boʻladi: búshì. | 4. tonun önünde «bù» 2. ton olur: búshì. | Перед 4-м тоном «bù» читается вторым: búshì. | Before a fourth tone “bù” becomes tone 2: búshì.
+一个 | yīgè | bitta | bir tane | один, одна штука | one (item) || «yī» 4-ton oldida 2-ton (yí), boshqa tonlar oldida 4-ton (yì) boʻladi. | «yī» 4. tonun önünde 2. ton (yí), diğer tonların önünde 4. ton (yì) olur. | «yī» перед 4-м тоном читается вторым (yí), перед остальными — четвёртым (yì). | “yī” becomes tone 2 (yí) before a fourth tone and tone 4 (yì) before the others.
+
+@p Pinyin 1: oddiy tovushlar | Pinyin 1: basit sesler | Пиньинь 1: простые звуки | Pinyin 1: simple sounds
+=qoida | Pinyin — xitoycha oʻqilishning lotin yozuvi. b, d, g jarangsiz va yengil, p, t, k esa kuchli nafas bilan aytiladi. | Pinyin, Çince okunuşun Latin harfli yazımıdır. b, d, g hafif ve nefessiz; p, t, k ise güçlü nefesle söylenir. | Пиньинь — запись чтения латиницей. b, d, g произносятся слабо и без придыхания, p, t, k — с сильным выдохом. | Pinyin writes Chinese sounds in Latin letters. b, d, g are light with no puff of air; p, t, k come with a strong puff.
+八 | bā | sakkiz | sekiz | восемь | eight || b: jarangsiz, nafassiz. | b: nefessiz, hafif «p»ye yakın. | b: слабое «п» без придыхания. | b: like a “p” with no puff of air.
+怕 | pà | qoʻrqmoq | korkmak | бояться | to fear || p: kuchli nafas bilan. | p: güçlü nefesle. | p: «п» с сильным выдохом. | p: with a strong puff of air.
+门 | mén | eshik | kapı | дверь | door
+饭 | fàn | ovqat; guruch | yemek; pilav | еда; рис | meal; rice
+大 | dà | katta | büyük | большой | big || d: nafassiz, yengil «t». | d: nefessiz, hafif «t». | d: слабое «т» без придыхания. | d: like a “t” with no puff of air.
+他 | tā | u (erkak kishi) | o (erkek) | он | he || t: kuchli nafas bilan. | t: güçlü nefesle. | t: «т» с сильным выдохом. | t: with a strong puff of air.
+你 | nǐ | sen | sen | ты | you
+路 | lù | yoʻl | yol | дорога | road
+--
+高 | gāo | baland | yüksek, uzun boylu | высокий | tall, high || g: nafassiz, yengil «k». | g: nefessiz, hafif «k». | g: слабое «к» без придыхания. | g: like a “k” with no puff of air.
+看 | kàn | koʻrmoq, qaramoq | bakmak, izlemek | смотреть | to look, watch || k: kuchli nafas bilan. | k: güçlü nefesle. | k: «к» с сильным выдохом. | k: with a strong puff of air.
+喝 | hē | ichmoq | içmek | пить | to drink || h: oʻzbekcha «x»ga yaqin. e: «oʻ» bilan «a» orasidagi tovush. | h: boğazdan gelen «h». e: «ı» ile «a» arası. | h: как русское «х». e: среднее между «э» и «ы». | h: a rough “h”. e: like the vowel in “duh”.
+五 | wǔ | besh | beş | пять | five
+女 | nǚ | ayol | kadın | женщина | woman || ü: turkcha «ü» kabi: lablar «u», til «i» holatida. | ü: Türkçe «ü» gibi. | ü: губы как для «у», язык как для «и». | ü: say “ee” with rounded lips.
+绿 | lǜ | yashil | yeşil | зелёный | green
+
+@p Pinyin 2: qiyin undoshlar | Pinyin 2: zor ünsüzler | Пиньинь 2: трудные согласные | Pinyin 2: difficult consonants
+=qoida | j, q, x — til oldinda, lablar yoyiq, yumshoq tovushlar. zh, ch, sh, r — til uchi orqaga qayriladi. z, c, s — til uchi tishlarga yaqin. | j, q, x: dil önde, dudaklar yayık, yumuşak sesler. zh, ch, sh, r: dil ucu geriye kıvrılır. z, c, s: dil ucu dişlere yakın. | j, q, x — мягкие, губы растянуты. zh, ch, sh, r — кончик языка загнут назад. z, c, s — кончик языка у зубов. | j, q, x are soft, with spread lips. zh, ch, sh, r are made with the tongue tip curled back. z, c, s are made with the tip near the teeth.
+家 | jiā | uy; oila | ev; aile | дом; семья | home; family || j: yumshoq «j», nafassiz. | j: yumuşak «c», nefessiz. | j: мягкое «цзь». | j: a soft “j”.
+七 | qī | yetti | yedi | семь | seven || q: yumshoq «ch», kuchli nafas bilan. | q: yumuşak «ç», güçlü nefesle. | q: мягкое «ць» с сильным выдохом. | q: a soft “ch” with a puff of air.
+西 | xī | gʻarb | batı | запад | west || x: juda yumshoq «sh». | x: çok yumuşak «ş». | x: мягкое «сь». | x: a very soft “sh”.
+去 | qù | bormoq | gitmek | идти, ехать | to go || j, q, x va y dan keyin «u» doim «ü» deb oʻqiladi. | j, q, x ve y sonrasında «u» her zaman «ü» okunur. | После j, q, x и y буква «u» всегда читается как «ü». | After j, q, x and y the letter “u” is always read “ü”.
+--
+中 | zhōng | oʻrta | orta | середина | middle || zh: til uchi orqada, nafassiz. | zh: dil ucu geride, «c»ye yakın. | zh: твёрдое «чж». | zh: like “j” with the tongue curled back.
+吃 | chī | yemoq | yemek | есть | to eat || ch: til uchi orqada, kuchli nafas bilan. | ch: dil ucu geride, güçlü nefesle «ç». | ch: твёрдое «ч» с выдохом. | ch: “ch” with the tongue curled back.
+是 | shì | boʻlmoq (…dir) | olmak (…dir) | быть, являться | to be || sh: til uchi orqada. «i» bu yerda «i» emas, qisqa «ı». | sh: dil ucu geride «ş». Buradaki «i», «ı» gibidir. | sh: твёрдое «ш». «i» здесь звучит как «ы». | sh: “sh” with the tongue curled back. The “i” here is not “ee”.
+热 | rè | issiq | sıcak | жаркий, горячий | hot || r: «j» (jurnal) bilan «r» orasida. | r: «j» ile «r» arası. | r: между «ж» и «р». | r: between “r” and the “s” in “pleasure”.
+--
+做 | zuò | qilmoq | yapmak | делать | to do || z: «dz», nafassiz. | z: «dz» gibi, nefessiz. | z: «цз». | z: like “ds” in “kids”.
+菜 | cài | taom; sabzavot | yemek; sebze | блюдо; овощи | dish; vegetable || c: «ts», kuchli nafas bilan. «k» emas! | c: «ts», güçlü nefesle. «k» veya «c» değil! | c: «ц» с выдохом, не «к»! | c: “ts” with a puff of air, never “k”.
+三 | sān | uch | üç | три | three
+字 | zì | ieroglif, harf | karakter, yazı | иероглиф | character || z, c, s dan keyin «i» qisqa «ı» deb oʻqiladi. | z, c, s sonrasında «i», «ı» okunur. | После z, c, s «i» читается как «ы». | After z, c, s the “i” is a buzzing sound, not “ee”.
+
+@p Pinyin 3: qoʻshma unlilar | Pinyin 3: birleşik ünlüler | Пиньинь 3: сложные гласные | Pinyin 3: compound vowels
+爱 | ài | sevmoq | sevmek | любить | to love || ai | ai | ai: «ай» | ai: as in “eye”
+黑 | hēi | qora | siyah | чёрный | black || ei | ei: «ey» | ei: «эй» | ei: as in “day”
+好 | hǎo | yaxshi | iyi | хороший | good || ao | ao | ao: «ао» | ao: as in “how”
+走 | zǒu | yurmoq, ketmoq | yürümek, gitmek | идти, уходить | to walk, leave || ou | ou | ou: «оу» | ou: as in “go”
+谢 | xiè | minnatdor boʻlmoq | teşekkür etmek | благодарить | to thank || ie: «iye» | ie: «iye» | ie: «е» | ie: “yeh”
+小 | xiǎo | kichik | küçük | маленький | small || iao: «yao» | iao: «yao» | iao: «яо» | iao: “yow”
+六 | liù | olti | altı | шесть | six || iu: «iou» deb oʻqiladi, «o» qisqa. | iu: kısa bir «o» ile «iou» okunur. | iu: читается «иоу». | iu: said “yo”.
+多 | duō | koʻp | çok | много | many || uo: «uo» | uo: «uo» | uo: «уо» | uo: “waw”
+贵 | guì | qimmat | pahalı | дорогой | expensive || ui: «uey» deb oʻqiladi. | ui: «uey» okunur. | ui: читается «уэй». | ui: said “way”.
+快 | kuài | tez | hızlı | быстрый | fast || uai: «uay» | uai: «uay» | uai: «уай» | uai: “why”
+月 | yuè | oy | ay | луна; месяц | moon; month || üe: «ü» + «e» | üe: «üe» | üe: «юэ» | üe: “ü” + “eh”
+--
+山 | shān | togʻ | dağ | гора | mountain || an: til uchi bilan yakunlanadi. | an: dil ucuyla biter. | an: «ань», кончик языка у зубов. | an: ends with the tongue tip.
+上 | shàng | tepa; chiqmoq | üst; çıkmak | верх; подниматься | up; to go up || ang: burun orqali yakunlanadi. | ang: genizden biter. | ang: «ан», звук уходит в нос. | ang: ends in the nose, as in “song”.
+人 | rén | odam | insan | человек | person || en | en: «ın» | en: «энь» | en: as in “taken”
+冷 | lěng | sovuq | soğuk | холодный | cold || eng | eng: «ıng» | eng: «эн» в нос | eng: as in “sung”
+东 | dōng | sharq | doğu | восток | east || ong: «ung»ga yaqin. | ong: «ung»a yakın. | ong: «ун» в нос. | ong: close to “oong”.
+天 | tiān | osmon; kun | gökyüzü; gün | небо; день | sky; day || ian: «ien» deb oʻqiladi. | ian: «yen» okunur. | ian: читается «ень». | ian: said “yen”.
+想 | xiǎng | oʻylamoq; istamoq | düşünmek; istemek | думать; хотеть | to think; want || iang: «yang» | iang: «yang» | iang: «ян» в нос | iang: “yahng”
+听 | tīng | eshitmoq, tinglamoq | dinlemek | слушать | to listen || ing | ing | ing: «ин» в нос | ing: as in “sing”
+远 | yuǎn | uzoq | uzak | далёкий | far || üan: «ü» + «en» | üan: «üen» | üan: «юань» | üan: “ü” + “en”
+春 | chūn | bahor | ilkbahar | весна | spring || un: «uen», «e» qisqa. | un: kısa «ı» ile «uın». | un: «унь». | un: “wun”.
+
+@ Chiziqlar | Çizgiler | Черты | Strokes
+=qoida | Ierogliflar chiziqlardan tuziladi. Yozish tartibi: yuqoridan pastga, chapdan oʻngga; avval gorizontal, keyin vertikal; ramka ichi toʻldirilgach yopiladi. | Karakterler çizgilerden oluşur. Yazım sırası: yukarıdan aşağıya, soldan sağa; önce yatay, sonra dikey; çerçeve içi dolunca kapatılır. | Иероглифы состоят из черт. Порядок: сверху вниз, слева направо; сначала горизонтальная, потом вертикальная; рамку закрывают в конце. | Characters are built from strokes. The order: top to bottom, left to right; horizontal before vertical; a frame is closed last.
+横 | héng | gorizontal chiziq 一 | yatay çizgi 一 | горизонтальная черта 一 | horizontal stroke 一 || Chapdan oʻngga yoziladi. | Soldan sağa yazılır. | Пишется слева направо. | Written left to right.
+竖 | shù | vertikal chiziq 丨 | dikey çizgi 丨 | вертикальная черта 丨 | vertical stroke 丨 || Yuqoridan pastga yoziladi. | Yukarıdan aşağıya yazılır. | Пишется сверху вниз. | Written top to bottom.
+撇 | piě | chapga tushuvchi 丿 | sola inen 丿 | откидная влево 丿 | left-falling stroke 丿
+捺 | nà | oʻngga tushuvchi ㇏ | sağa inen ㇏ | откидная вправо ㇏ | right-falling stroke ㇏
+点 | diǎn | nuqta 丶 | nokta 丶 | точка 丶 | dot 丶
+提 | tí | yuqoriga koʻtariluvchi ㇀ | yukarı kalkan ㇀ | восходящая черта ㇀ | rising stroke ㇀
+折 | zhé | buriluvchi 𠃍 | kırılan çizgi 𠃍 | ломаная черта 𠃍 | turning stroke 𠃍
+钩 | gōu | ilmoqli 亅 | kancalı 亅 | черта с крюком 亅 | hooked stroke 亅
+
+@ Ierogliflar 1: sonlar | Karakterler 1: sayılar | Иероглифы 1: числа | Characters 1: numbers
+一 | yī | bir | bir | один | one
+二 | èr | ikki | iki | два | two
+三 | sān | uch | üç | три | three
+四 | sì | toʻrt | dört | четыре | four
+五 | wǔ | besh | beş | пять | five
+六 | liù | olti | altı | шесть | six
+七 | qī | yetti | yedi | семь | seven
+八 | bā | sakkiz | sekiz | восемь | eight
+九 | jiǔ | toʻqqiz | dokuz | девять | nine
+十 | shí | oʻn | on | десять | ten
+--
+百 | bǎi | yuz (100) | yüz | сто | hundred
+千 | qiān | ming | bin | тысяча | thousand
+万 | wàn | oʻn ming | on bin | десять тысяч | ten thousand || Katta sonlar minglab emas, oʻn minglab sanaladi. | Büyük sayılar binle değil, on binle sayılır. | Большие числа считают не тысячами, а десятками тысяч. | Large numbers are counted in ten-thousands.
+两 | liǎng | ikkita | iki tane | две штуки | two (of something) || Narsa sanaganda 二 emas, 两 ishlatiladi: 两个. | Nesne sayarken 二 değil, 两 kullanılır: 两个. | При счёте предметов говорят не 二, а 两: 两个. | Use 两, not 二, when counting things: 两个.
+十二 | shí'èr | oʻn ikki | on iki | двенадцать | twelve || 10 + 2. | 10 + 2. | 10 + 2. | 10 + 2.
+二十 | èrshí | yigirma | yirmi | двадцать | twenty || 2 × 10. | 2 × 10. | 2 × 10. | 2 × 10.
+块 | kuài | yuan (ogʻzaki); boʻlak | yuan (konuşmada); parça | юань (разг.); кусок | yuan (spoken); piece
+
+@ Ierogliflar 2: rasmdan belgiga | Karakterler 2: resimden işarete | Иероглифы 2: от рисунка к знаку | Characters 2: from picture to sign
+=qoida | Eng qadimgi belgilar narsaning rasmidan kelib chiqqan. Ular boshqa ierogliflarning qismi boʻlib ham keladi. | En eski karakterler nesnelerin resminden gelir. Bunlar başka karakterlerin parçası da olur. | Самые древние знаки произошли от рисунков. Они же входят в состав других иероглифов. | The oldest characters began as pictures. They also serve as parts of other characters.
+日 | rì | quyosh; kun | güneş; gün | солнце; день | sun; day
+月 | yuè | oy | ay | луна; месяц | moon; month
+山 | shān | togʻ | dağ | гора | mountain
+水 | shuǐ | suv | su | вода | water
+火 | huǒ | olov | ateş | огонь | fire
+木 | mù | daraxt, yogʻoch | ağaç, odun | дерево | tree, wood
+土 | tǔ | tuproq | toprak | земля, почва | soil
+石 | shí | tosh | taş | камень | stone
+田 | tián | dala | tarla | поле | field
+雨 | yǔ | yomgʻir | yağmur | дождь | rain
+--
+人 | rén | odam | insan | человек | person
+口 | kǒu | ogʻiz | ağız | рот | mouth
+手 | shǒu | qoʻl | el | рука | hand
+目 | mù | koʻz | göz | глаз | eye || Hozirgi tilda «koʻz» — 眼睛; 目 koʻproq qoʻshma soʻzlarda keladi. | Günümüzde «göz» 眼睛 denir; 目 daha çok birleşik kelimelerde geçer. | Сейчас «глаз» — 眼睛; 目 встречается в составных словах. | Today “eye” is 眼睛; 目 appears mostly in compounds.
+心 | xīn | yurak | kalp | сердце | heart
+门 | mén | eshik | kapı | дверь | door
+车 | chē | mashina | araba | машина | car, vehicle
+--
+林 | lín | daraxtzor | koru | роща | grove || Ikkita daraxt (木). | İki ağaç (木). | Два дерева (木). | Two trees (木).
+森 | sēn | qalin oʻrmon | sık orman | густой лес | dense forest || Uchta daraxt (木). «Oʻrmon» soʻzi: 森林. | Üç ağaç (木). «Orman» kelimesi: 森林. | Три дерева (木). Слово «лес»: 森林. | Three trees (木). The word for forest: 森林.
+明 | míng | yorugʻ | aydınlık | светлый | bright || Quyosh (日) + oy (月). | Güneş (日) + ay (月). | Солнце (日) + луна (月). | Sun (日) + moon (月).
+休 | xiū | dam olmoq | dinlenmek | отдыхать | to rest || Odam (亻) daraxt (木) yonida. | Ağacın (木) yanında insan (亻). | Человек (亻) у дерева (木). | A person (亻) by a tree (木).
+男 | nán | erkak | erkek | мужчина | man || Dala (田) + kuch (力). | Tarla (田) + güç (力). | Поле (田) + сила (力). | Field (田) + strength (力).
+
+@ Ierogliflar 3: kalitlar | Karakterler 3: anahtarlar | Иероглифы 3: ключи | Characters 3: radicals
+=qoida | Koʻp ieroglif ikki qismdan iborat: kalit maʼnoga, ikkinchi qism oʻqilishiga ishora qiladi. Masalan 妈: 女 (ayol) + 马 (mǎ). | Çoğu karakter iki parçadan oluşur: anahtar anlamı, diğer parça okunuşu sezdirir. Örneğin 妈: 女 (kadın) + 马 (mǎ). | Большинство иероглифов состоит из двух частей: ключ намекает на значение, вторая часть на чтение. Например, 妈: 女 (женщина) + 马 (mǎ). | Most characters have two parts: the radical hints at the meaning, the other part at the sound. For example 妈: 女 (woman) + 马 (mǎ).
+他 | tā | u (erkak kishi) | o (erkek) | он | he || Kalit 亻: odam. | Anahtar 亻: insan. | Ключ 亻: человек. | Radical 亻: person.
+住 | zhù | yashamoq | oturmak, ikamet etmek | жить, проживать | to live || Kalit 亻: odam. | Anahtar 亻: insan. | Ключ 亻: человек. | Radical 亻: person.
+她 | tā | u (ayol kishi) | o (kadın) | она | she || Kalit 女: ayol. 他 bilan bir xil oʻqiladi. | Anahtar 女: kadın. 他 ile aynı okunur. | Ключ 女: женщина. Читается так же, как 他. | Radical 女: woman. Sounds the same as 他.
+好 | hǎo | yaxshi | iyi | хороший | good || Ayol (女) + bola (子). | Kadın (女) + çocuk (子). | Женщина (女) + ребёнок (子). | Woman (女) + child (子).
+--
+河 | hé | daryo | nehir | река | river || Kalit 氵: suv. | Anahtar 氵: su. | Ключ 氵: вода. | Radical 氵: water.
+海 | hǎi | dengiz | deniz | море | sea || Kalit 氵: suv. | Anahtar 氵: su. | Ключ 氵: вода. | Radical 氵: water.
+洗 | xǐ | yuvmoq | yıkamak | мыть | to wash || Kalit 氵: suv. | Anahtar 氵: su. | Ключ 氵: вода. | Radical 氵: water.
+冷 | lěng | sovuq | soğuk | холодный | cold || Kalit 冫: muz. Ikki chiziqcha, uchta emas. | Anahtar 冫: buz. Üç değil, iki çizgi. | Ключ 冫: лёд. Две черты, а не три. | Radical 冫: ice. Two strokes, not three.
+--
+说 | shuō | gapirmoq | konuşmak, söylemek | говорить | to speak || Kalit 讠: nutq. | Anahtar 讠: söz. | Ключ 讠: речь. | Radical 讠: speech.
+语 | yǔ | til, nutq | dil | язык, речь | language || Kalit 讠: nutq. | Anahtar 讠: söz. | Ключ 讠: речь. | Radical 讠: speech.
+请 | qǐng | marhamat, iltimos | lütfen | пожалуйста; просить | please || Kalit 讠; 青 (qīng) oʻqilishini bildiradi. | Anahtar 讠; 青 (qīng) okunuşu verir. | Ключ 讠; 青 (qīng) подсказывает чтение. | Radical 讠; 青 (qīng) gives the sound.
+--
+打 | dǎ | urmoq; (telefon) qilmoq | vurmak; (telefon) etmek | бить; звонить | to hit; to phone || Kalit 扌: qoʻl. | Anahtar 扌: el. | Ключ 扌: рука. | Radical 扌: hand.
+找 | zhǎo | qidirmoq | aramak | искать | to look for || Kalit 扌: qoʻl. | Anahtar 扌: el. | Ключ 扌: рука. | Radical 扌: hand.
+忙 | máng | band | meşgul | занятый | busy || Kalit 忄: yurak. | Anahtar 忄: kalp. | Ключ 忄: сердце. | Radical 忄: heart.
+想 | xiǎng | oʻylamoq; istamoq | düşünmek; istemek | думать; хотеть | to think; want || Kalit 心 pastda: yurak. | Anahtar 心 altta: kalp. | Ключ 心 внизу: сердце. | Radical 心 at the bottom: heart.
+--
+花 | huā | gul | çiçek | цветок | flower || Kalit 艹: oʻt-oʻlan; 化 (huà) oʻqilishini bildiradi. | Anahtar 艹: ot; 化 (huà) okunuşu verir. | Ключ 艹: трава; 化 (huà) подсказывает чтение. | Radical 艹: grass; 化 (huà) gives the sound.
+茶 | chá | choy | çay | чай | tea || Kalit 艹: oʻt-oʻlan. | Anahtar 艹: ot. | Ключ 艹: трава. | Radical 艹: grass.
+饭 | fàn | ovqat; guruch | yemek; pilav | еда; рис | meal; rice || Kalit 饣: ovqat; 反 (fǎn) oʻqilishini bildiradi. | Anahtar 饣: yemek; 反 (fǎn) okunuşu verir. | Ключ 饣: еда; 反 (fǎn) подсказывает чтение. | Radical 饣: food; 反 (fǎn) gives the sound.
+钱 | qián | pul | para | деньги | money || Kalit 钅: metall. | Anahtar 钅: metal. | Ключ 钅: металл. | Radical 钅: metal.
+远 | yuǎn | uzoq | uzak | далёкий | far || Kalit 辶: yurish; 元 (yuán) oʻqilishini bildiradi. | Anahtar 辶: yürümek; 元 (yuán) okunuşu verir. | Ключ 辶: движение; 元 (yuán) подсказывает чтение. | Radical 辶: walking; 元 (yuán) gives the sound.
+国 | guó | mamlakat | ülke | страна | country || Ramka 囗: chegara. | Çerçeve 囗: sınır. | Рамка 囗: граница. | Frame 囗: a border.
+
+@ Ierogliflar 4: vaqt va joy | Karakterler 4: zaman ve yer | Иероглифы 4: время и место | Characters 4: time and place
+今天 | jīntiān | bugun | bugün | сегодня | today || 天 — kun: 今天 bugun, 明天 ertaga, 昨天 kecha. | 天 gün demektir: 今天 bugün, 明天 yarın, 昨天 dün. | 天 — день: 今天 сегодня, 明天 завтра, 昨天 вчера. | 天 means day: 今天 today, 明天 tomorrow, 昨天 yesterday.
+明天 | míngtiān | ertaga | yarın | завтра | tomorrow
+昨天 | zuótiān | kecha | dün | вчера | yesterday
+年 | nián | yil | yıl | год | year
+现在 | xiànzài | hozir | şimdi | сейчас | now
+星期一 | xīngqīyī | dushanba | pazartesi | понедельник | Monday || Hafta kunlari sanaladi: 星期一 (1), 星期二 (2) … 星期六 (6). | Günler sayıyla söylenir: 星期一 (1), 星期二 (2) … 星期六 (6). | Дни недели считают: 星期一 (1), 星期二 (2) … 星期六 (6). | Weekdays are numbered: 星期一 (1), 星期二 (2) … 星期六 (6).
+星期天 | xīngqītiān | yakshanba | pazar | воскресенье | Sunday
+--
+上 | shàng | tepa, ust | üst | верх | up, on
+下 | xià | past, ost | alt | низ | down, under
+里 | lǐ | ichi | iç | внутри | inside
+外 | wài | tashqari | dış | снаружи | outside
+左 | zuǒ | chap | sol | лево | left
+右 | yòu | oʻng | sağ | право | right
+东 | dōng | sharq | doğu | восток | east
+西 | xī | gʻarb | batı | запад | west
+南 | nán | janub | güney | юг | south
+北 | běi | shimol | kuzey | север | north
+--
+中国 | Zhōngguó | Xitoy | Çin | Китай | China || Soʻzma-soʻz «oʻrtadagi mamlakat». | Kelime anlamı «ortadaki ülke». | Дословно «срединное государство». | Literally “middle country”.
+北京 | Běijīng | Pekin | Pekin | Пекин | Beijing || Soʻzma-soʻz «shimoliy poytaxt». | Kelime anlamı «kuzey başkenti». | Дословно «северная столица». | Literally “northern capital”.
+学校 | xuéxiào | maktab | okul | школа | school
+商店 | shāngdiàn | doʻkon | mağaza | магазин | shop
+医院 | yīyuàn | kasalxona | hastane | больница | hospital
+火车站 | huǒchēzhàn | temir yoʻl vokzali | tren garı | железнодорожный вокзал | railway station || 火 olov + 车 mashina = poyezd. | 火 ateş + 车 araba = tren. | 火 огонь + 车 повозка = поезд. | 火 fire + 车 vehicle = train.
+入口 | rùkǒu | kirish joyi | giriş | вход | entrance
+出口 | chūkǒu | chiqish joyi | çıkış | выход | exit
+
+@ Ierogliflar 5: harakat va sifat | Karakterler 5: eylem ve sıfat | Иероглифы 5: действия и признаки | Characters 5: actions and qualities
+=qoida | Xitoychada feʼl shaxs va zamon boʻyicha oʻzgarmaydi: 我吃, 你吃, 他吃. | Çincede fiil kişiye ve zamana göre değişmez: 我吃, 你吃, 他吃. | В китайском глагол не меняется по лицам и временам: 我吃, 你吃, 他吃. | Chinese verbs do not change for person or tense: 我吃, 你吃, 他吃.
+是 | shì | boʻlmoq (…dir) | olmak (…dir) | быть, являться | to be
+有 | yǒu | bor, ega boʻlmoq | var, sahip olmak | иметь(ся) | to have
+来 | lái | kelmoq | gelmek | приходить | to come
+去 | qù | bormoq | gitmek | идти, ехать | to go
+看 | kàn | koʻrmoq, qaramoq | bakmak, izlemek | смотреть | to look, watch
+听 | tīng | eshitmoq, tinglamoq | dinlemek | слушать | to listen
+写 | xiě | yozmoq | yazmak | писать | to write
+读 | dú | oʻqimoq | okumak | читать | to read
+吃 | chī | yemoq | yemek | есть | to eat
+喝 | hē | ichmoq | içmek | пить | to drink
+买 | mǎi | sotib olmoq | satın almak | покупать | to buy
+坐 | zuò | oʻtirmoq | oturmak | сидеть | to sit
+学习 | xuéxí | oʻrganmoq, oʻqimoq | öğrenmek, ders çalışmak | учиться | to study
+工作 | gōngzuò | ishlamoq; ish | çalışmak; iş | работать; работа | to work; job
+--
+大 | dà | katta | büyük | большой | big
+小 | xiǎo | kichik | küçük | маленький | small
+多 | duō | koʻp | çok | много | many
+少 | shǎo | kam | az | мало | few
+新 | xīn | yangi | yeni | новый | new
+旧 | jiù | eski | eski | старый (о вещах) | old
+高 | gāo | baland | yüksek, uzun boylu | высокий | tall, high
+贵 | guì | qimmat | pahalı | дорогой | expensive
+快 | kuài | tez | hızlı | быстрый | fast
+慢 | màn | sekin | yavaş | медленный | slow
+红 | hóng | qizil | kırmızı | красный | red
+白 | bái | oq | beyaz | белый | white
+黑 | hēi | qora | siyah | чёрный | black
+--
+大人 | dàrén | katta yoshli odam | yetişkin | взрослый | adult || 大 katta + 人 odam. | 大 büyük + 人 insan. | 大 большой + 人 человек. | 大 big + 人 person.
+大学 | dàxué | universitet | üniversite | университет | university || 大 katta + 学 oʻqish. | 大 büyük + 学 öğrenim. | 大 большой + 学 учёба. | 大 big + 学 study.
+电话 | diànhuà | telefon | telefon | телефон | telephone || 电 elektr + 话 gap. | 电 elektrik + 话 söz. | 电 электричество + 话 речь. | 电 electricity + 话 speech.
+电脑 | diànnǎo | kompyuter | bilgisayar | компьютер | computer || 电 elektr + 脑 miya. | 电 elektrik + 脑 beyin. | 电 электричество + 脑 мозг. | 电 electricity + 脑 brain.
+手机 | shǒujī | mobil telefon | cep telefonu | мобильный телефон | mobile phone || 手 qoʻl + 机 mashina, qurilma. | 手 el + 机 makine. | 手 рука + 机 аппарат. | 手 hand + 机 machine.

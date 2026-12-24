@@ -1,4 +1,338 @@
 fayl	ovoz	daraja	tur	matn	oqilish	uz
+ja_y1_1	erkak	A1	yozuv	ア	あ	a
+ja_y1_2	erkak	A1	yozuv	イ	い	i
+ja_y1_3	erkak	A1	yozuv	ウ	う	u
+ja_y1_4	erkak	A1	yozuv	エ	え	e
+ja_y1_5	erkak	A1	yozuv	オ	お	o
+ja_y1_6	erkak	A1	yozuv	カ	か	ka
+ja_y1_7	erkak	A1	yozuv	キ	き	ki
+ja_y1_8	erkak	A1	yozuv	ク	く	ku
+ja_y1_9	erkak	A1	yozuv	ケ	け	ke
+ja_y1_10	erkak	A1	yozuv	コ	こ	ko
+ja_y1_11	erkak	A1	yozuv	サ	さ	sa
+ja_y1_12	erkak	A1	yozuv	シ	し	shi
+ja_y1_13	erkak	A1	yozuv	ス	す	su
+ja_y1_14	erkak	A1	yozuv	セ	せ	se
+ja_y1_15	erkak	A1	yozuv	ソ	そ	so
+ja_y1_16	erkak	A1	yozuv	いえ	いえ	uy
+ja_y1_17	erkak	A1	yozuv	うえ	うえ	tepa, ust
+ja_y1_18	erkak	A1	yozuv	あお	あお	koʻk rang
+ja_y1_19	erkak	A1	yozuv	えき	えき	bekat, vokzal
+ja_y1_20	erkak	A1	yozuv	かさ	かさ	soyabon
+ja_y1_21	erkak	A1	yozuv	かお	かお	yuz
+ja_y1_22	erkak	A1	yozuv	あさ	あさ	ertalab
+ja_y1_23	erkak	A1	yozuv	しお	しお	tuz
+ja_y1_24	erkak	A1	yozuv	いす	いす	stul
+ja_y1_25	erkak	A1	yozuv	すし	すし	sushi
+ja_y1_26	erkak	A1	yozuv	あき	あき	kuz
+ja_y1_27	erkak	A1	yozuv	せき	せき	oʻrindiq, joy
+ja_y1_28	erkak	A1	yozuv	そこ	そこ	oʻsha yer
+ja_y1_29	erkak	A1	yozuv	きく	きく	tinglamoq
+ja_y2_1	erkak	A1	yozuv	タ	た	ta
+ja_y2_2	erkak	A1	yozuv	チ	ち	chi
+ja_y2_3	erkak	A1	yozuv	ツ	つ	tsu
+ja_y2_4	erkak	A1	yozuv	テ	て	te
+ja_y2_5	erkak	A1	yozuv	ト	と	to
+ja_y2_6	erkak	A1	yozuv	ナ	な	na
+ja_y2_7	erkak	A1	yozuv	ニ	に	ni
+ja_y2_8	erkak	A1	yozuv	ヌ	ぬ	nu
+ja_y2_9	erkak	A1	yozuv	ネ	ね	ne
+ja_y2_10	erkak	A1	yozuv	ノ	の	no
+ja_y2_11	erkak	A1	yozuv	ハ	は	ha
+ja_y2_12	erkak	A1	yozuv	ヒ	ひ	hi
+ja_y2_13	erkak	A1	yozuv	フ	ふ	fu
+ja_y2_14	erkak	A1	yozuv	ヘ	へ	he
+ja_y2_15	erkak	A1	yozuv	ホ	ほ	ho
+ja_y2_16	erkak	A1	yozuv	て	て	qoʻl
+ja_y2_17	erkak	A1	yozuv	つくえ	つくえ	yozuv stoli
+ja_y2_18	erkak	A1	yozuv	なつ	なつ	yoz
+ja_y2_19	erkak	A1	yozuv	なに	なに	nima
+ja_y2_20	erkak	A1	yozuv	ひと	ひと	odam, kishi
+ja_y2_21	erkak	A1	yozuv	はな	はな	gul
+ja_y2_22	erkak	A1	yozuv	ほし	ほし	yulduz
+ja_y2_23	erkak	A1	yozuv	はこ	はこ	quti
+ja_y2_24	erkak	A1	yozuv	いぬ	いぬ	it
+ja_y2_25	erkak	A1	yozuv	ねこ	ねこ	mushuk
+ja_y2_26	erkak	A1	yozuv	ふね	ふね	kema
+ja_y2_27	erkak	A1	yozuv	おかね	おかね	pul
+ja_y2_28	erkak	A1	yozuv	にく	にく	goʻsht
+ja_y2_29	erkak	A1	yozuv	くち	くち	ogʻiz
+ja_y2_30	erkak	A1	yozuv	たかい	たかい	baland; qimmat
+ja_y3_1	erkak	A1	yozuv	マ	ま	ma
+ja_y3_2	erkak	A1	yozuv	ミ	み	mi
+ja_y3_3	erkak	A1	yozuv	ム	む	mu
+ja_y3_4	erkak	A1	yozuv	メ	め	me
+ja_y3_5	erkak	A1	yozuv	モ	も	mo
+ja_y3_6	erkak	A1	yozuv	ヤ	や	ya
+ja_y3_7	erkak	A1	yozuv	ユ	ゆ	yu
+ja_y3_8	erkak	A1	yozuv	ヨ	よ	yo
+ja_y3_9	erkak	A1	yozuv	ラ	ら	ra
+ja_y3_10	erkak	A1	yozuv	リ	り	ri
+ja_y3_11	erkak	A1	yozuv	ル	る	ru
+ja_y3_12	erkak	A1	yozuv	レ	れ	re
+ja_y3_13	erkak	A1	yozuv	ロ	ろ	ro
+ja_y3_14	erkak	A1	yozuv	ワ	わ	wa
+ja_y3_16	erkak	A1	yozuv	ン	ん	n
+ja_y3_17	erkak	A1	yozuv	やま	やま	togʻ
+ja_y3_18	erkak	A1	yozuv	かわ	かわ	daryo
+ja_y3_19	erkak	A1	yozuv	ゆき	ゆき	qor
+ja_y3_20	erkak	A1	yozuv	よる	よる	tun, kechasi
+ja_y3_21	erkak	A1	yozuv	はる	はる	bahor
+ja_y3_22	erkak	A1	yozuv	ふゆ	ふゆ	qish
+ja_y3_23	erkak	A1	yozuv	もり	もり	oʻrmon
+ja_y3_24	erkak	A1	yozuv	みせ	みせ	doʻkon
+ja_y3_25	erkak	A1	yozuv	わたし	わたし	men
+ja_y3_26	erkak	A1	yozuv	くるま	くるま	mashina
+ja_y3_27	erkak	A1	yozuv	くすり	くすり	dori
+ja_y3_28	erkak	A1	yozuv	ほん	ほん	kitob
+ja_y3_29	erkak	A1	yozuv	にほん	にほん	Yaponiya
+ja_y3_30	erkak	A1	yozuv	みみ	みみ	quloq
+ja_y3_31	erkak	A1	yozuv	まち	まち	shahar, shaharcha
+ja_y3_32	erkak	A1	yozuv	さくら	さくら	sakura
+ja_y4_1	erkak	A1	yozuv	ガ	が	ga
+ja_y4_2	erkak	A1	yozuv	ギ	ぎ	gi
+ja_y4_3	erkak	A1	yozuv	グ	ぐ	gu
+ja_y4_4	erkak	A1	yozuv	ゲ	げ	ge
+ja_y4_5	erkak	A1	yozuv	ゴ	ご	go
+ja_y4_6	erkak	A1	yozuv	ザ	ざ	za
+ja_y4_7	erkak	A1	yozuv	ジ	じ	ji
+ja_y4_8	erkak	A1	yozuv	ズ	ず	zu
+ja_y4_9	erkak	A1	yozuv	ゼ	ぜ	ze
+ja_y4_10	erkak	A1	yozuv	ゾ	ぞ	zo
+ja_y4_11	erkak	A1	yozuv	ダ	だ	da
+ja_y4_12	erkak	A1	yozuv	ヂ	ぢ	ji
+ja_y4_13	erkak	A1	yozuv	ヅ	づ	zu
+ja_y4_14	erkak	A1	yozuv	デ	で	de
+ja_y4_15	erkak	A1	yozuv	ド	ど	do
+ja_y4_16	erkak	A1	yozuv	バ	ば	ba
+ja_y4_17	erkak	A1	yozuv	ビ	び	bi
+ja_y4_18	erkak	A1	yozuv	ブ	ぶ	bu
+ja_y4_19	erkak	A1	yozuv	ベ	べ	be
+ja_y4_20	erkak	A1	yozuv	ボ	ぼ	bo
+ja_y4_21	erkak	A1	yozuv	パ	ぱ	pa
+ja_y4_22	erkak	A1	yozuv	ピ	ぴ	pi
+ja_y4_23	erkak	A1	yozuv	プ	ぷ	pu
+ja_y4_24	erkak	A1	yozuv	ペ	ぺ	pe
+ja_y4_25	erkak	A1	yozuv	ポ	ぽ	po
+ja_y4_26	erkak	A1	yozuv	みず	みず	suv
+ja_y4_27	erkak	A1	yozuv	かぎ	かぎ	kalit
+ja_y4_28	erkak	A1	yozuv	でんわ	でんわ	telefon
+ja_y4_29	erkak	A1	yozuv	かぞく	かぞく	oila
+ja_y4_30	erkak	A1	yozuv	ともだち	ともだち	doʻst
+ja_y4_31	erkak	A1	yozuv	たべもの	たべもの	yegulik, ovqat
+ja_y4_32	erkak	A1	yozuv	かばん	かばん	sumka
+ja_y4_33	erkak	A1	yozuv	えんぴつ	えんぴつ	qalam
+ja_y5_1	erkak	A1	yozuv	キャ	きゃ	kya
+ja_y5_2	erkak	A1	yozuv	キュ	きゅ	kyu
+ja_y5_3	erkak	A1	yozuv	キョ	きょ	kyo
+ja_y5_4	erkak	A1	yozuv	シャ	しゃ	sha
+ja_y5_5	erkak	A1	yozuv	シュ	しゅ	shu
+ja_y5_6	erkak	A1	yozuv	ショ	しょ	sho
+ja_y5_7	erkak	A1	yozuv	チャ	ちゃ	cha
+ja_y5_8	erkak	A1	yozuv	チュ	ちゅ	chu
+ja_y5_9	erkak	A1	yozuv	チョ	ちょ	cho
+ja_y5_10	erkak	A1	yozuv	ニャ	にゃ	nya
+ja_y5_11	erkak	A1	yozuv	ニュ	にゅ	nyu
+ja_y5_12	erkak	A1	yozuv	ニョ	にょ	nyo
+ja_y5_13	erkak	A1	yozuv	ヒャ	ひゃ	hya
+ja_y5_14	erkak	A1	yozuv	ヒュ	ひゅ	hyu
+ja_y5_15	erkak	A1	yozuv	ヒョ	ひょ	hyo
+ja_y5_16	erkak	A1	yozuv	ミャ	みゃ	mya
+ja_y5_17	erkak	A1	yozuv	ミュ	みゅ	myu
+ja_y5_18	erkak	A1	yozuv	ミョ	みょ	myo
+ja_y5_19	erkak	A1	yozuv	リャ	りゃ	rya
+ja_y5_20	erkak	A1	yozuv	リュ	りゅ	ryu
+ja_y5_21	erkak	A1	yozuv	リョ	りょ	ryo
+ja_y5_22	erkak	A1	yozuv	ギャ	ぎゃ	gya
+ja_y5_23	erkak	A1	yozuv	ギュ	ぎゅ	gyu
+ja_y5_24	erkak	A1	yozuv	ギョ	ぎょ	gyo
+ja_y5_25	erkak	A1	yozuv	ジャ	じゃ	ja
+ja_y5_26	erkak	A1	yozuv	ジュ	じゅ	ju
+ja_y5_27	erkak	A1	yozuv	ジョ	じょ	jo
+ja_y5_28	erkak	A1	yozuv	ビャ	びゃ	bya
+ja_y5_29	erkak	A1	yozuv	ビュ	びゅ	byu
+ja_y5_30	erkak	A1	yozuv	ビョ	びょ	byo
+ja_y5_31	erkak	A1	yozuv	ピャ	ぴゃ	pya
+ja_y5_32	erkak	A1	yozuv	ピュ	ぴゅ	pyu
+ja_y5_33	erkak	A1	yozuv	ピョ	ぴょ	pyo
+ja_y5_34	erkak	A1	yozuv	おちゃ	おちゃ	choy
+ja_y5_35	erkak	A1	yozuv	しゃしん	しゃしん	surat, fotosurat
+ja_y5_36	erkak	A1	yozuv	きょねん	きょねん	oʻtgan yil
+ja_y5_37	erkak	A1	yozuv	じしょ	じしょ	lugʻat
+ja_y5_38	erkak	A1	yozuv	ひゃく	ひゃく	yuz (100)
+ja_y5_39	erkak	A1	yozuv	きって	きって	pochta markasi
+ja_y5_40	erkak	A1	yozuv	ざっし	ざっし	jurnal
+ja_y5_41	erkak	A1	yozuv	がっこう	がっこう	maktab
+ja_y5_42	erkak	A1	yozuv	おかあさん	おかあさん	ona
+ja_y5_43	erkak	A1	yozuv	おとうさん	おとうさん	ota
+ja_y5_44	erkak	A1	yozuv	せんせい	せんせい	oʻqituvchi
+ja_y5_45	erkak	A1	yozuv	これは ほんです。	これは ほんです。	Bu kitob.
+ja_y5_46	erkak	A1	yozuv	えきへ いきます。	えきへ いきます。	Bekatga boraman.
+ja_y5_47	erkak	A1	yozuv	みずを のみます。	みずを のみます。	Suv ichaman.
+ja_y6_16	erkak	A1	yozuv	アイス	アイス	muzqaymoq
+ja_y6_17	erkak	A1	yozuv	ココア	ココア	kakao
+ja_y6_18	erkak	A1	yozuv	キウイ	キウイ	kivi
+ja_y6_19	erkak	A1	yozuv	ケーキ	ケーキ	tort
+ja_y6_20	erkak	A1	yozuv	スキー	スキー	changʻi
+ja_y6_21	erkak	A1	yozuv	ソース	ソース	sous
+ja_y7_16	erkak	A1	yozuv	テスト	テスト	test, sinov
+ja_y7_17	erkak	A1	yozuv	ノート	ノート	daftar
+ja_y7_18	erkak	A1	yozuv	ナイフ	ナイフ	pichoq
+ja_y7_19	erkak	A1	yozuv	タクシー	タクシー	taksi
+ja_y7_20	erkak	A1	yozuv	コーヒー	コーヒー	qahva
+ja_y7_21	erkak	A1	yozuv	セーター	セーター	sviter
+ja_y7_22	erkak	A1	yozuv	ネクタイ	ネクタイ	galstuk
+ja_y7_23	erkak	A1	yozuv	スーツケース	スーツケース	chamadon
+ja_y8_17	erkak	A1	yozuv	ホテル	ホテル	mehmonxona
+ja_y8_18	erkak	A1	yozuv	レストラン	レストラン	restoran
+ja_y8_19	erkak	A1	yozuv	トイレ	トイレ	hojatxona
+ja_y8_20	erkak	A1	yozuv	カメラ	カメラ	kamera, fotoapparat
+ja_y8_21	erkak	A1	yozuv	ミルク	ミルク	sut
+ja_y8_22	erkak	A1	yozuv	ラーメン	ラーメン	ramen (lagʻmonga oʻxshash ovqat)
+ja_y8_23	erkak	A1	yozuv	メール	メール	elektron xat
+ja_y8_24	erkak	A1	yozuv	タオル	タオル	sochiq
+ja_y8_25	erkak	A1	yozuv	レモン	レモン	limon
+ja_y8_26	erkak	A1	yozuv	エアコン	エアコン	konditsioner
+ja_y9_26	erkak	A1	yozuv	バス	バス	avtobus
+ja_y9_27	erkak	A1	yozuv	テレビ	テレビ	televizor
+ja_y9_28	erkak	A1	yozuv	パン	パン	non
+ja_y9_29	erkak	A1	yozuv	ドア	ドア	eshik
+ja_y9_30	erkak	A1	yozuv	ビザ	ビザ	viza
+ja_y9_31	erkak	A1	yozuv	ゲーム	ゲーム	oʻyin
+ja_y9_32	erkak	A1	yozuv	パスポート	パスポート	pasport
+ja_y9_33	erkak	A1	yozuv	アルバイト	アルバイト	qisman ish, qoʻshimcha ish
+ja_y9_34	erkak	A1	yozuv	デザイン	デザイン	dizayn
+ja_y10_13	erkak	A1	yozuv	ファ	ファ	fa
+ja_y10_14	erkak	A1	yozuv	フィ	フィ	fi
+ja_y10_15	erkak	A1	yozuv	フェ	フェ	fe
+ja_y10_16	erkak	A1	yozuv	フォ	フォ	fo
+ja_y10_17	erkak	A1	yozuv	ティ	ティ	ti
+ja_y10_18	erkak	A1	yozuv	ディ	ディ	di
+ja_y10_19	erkak	A1	yozuv	ウィ	ウィ	wi
+ja_y10_20	erkak	A1	yozuv	ウェ	ウェ	we
+ja_y10_21	erkak	A1	yozuv	チェ	チェ	che
+ja_y10_22	erkak	A1	yozuv	ジェ	ジェ	je
+ja_y10_23	erkak	A1	yozuv	シェ	シェ	she
+ja_y10_24	erkak	A1	yozuv	シャツ	シャツ	koʻylak
+ja_y10_25	erkak	A1	yozuv	ジュース	ジュース	sharbat
+ja_y10_26	erkak	A1	yozuv	ニュース	ニュース	yangiliklar
+ja_y10_27	erkak	A1	yozuv	メニュー	メニュー	menyu
+ja_y10_28	erkak	A1	yozuv	チョコレート	チョコレート	shokolad
+ja_y10_29	erkak	A1	yozuv	コンピューター	コンピューター	kompyuter
+ja_y10_30	erkak	A1	yozuv	ベッド	ベッド	karavot
+ja_y10_31	erkak	A1	yozuv	サッカー	サッカー	futbol
+ja_y10_32	erkak	A1	yozuv	インターネット	インターネット	internet
+ja_y10_33	erkak	A1	yozuv	カフェ	カフェ	kafe
+ja_y10_34	erkak	A1	yozuv	フォーク	フォーク	sanchqi
+ja_y10_35	erkak	A1	yozuv	ソファー	ソファー	divan
+ja_y10_36	erkak	A1	yozuv	パーティー	パーティー	ziyofat, bazm
+ja_y10_37	erkak	A1	yozuv	チェック	チェック	tekshiruv
+ja_y10_38	erkak	A1	yozuv	ウズベキスタン	ウズベキスタン	Oʻzbekiston
+ja_y10_39	erkak	A1	yozuv	トルコ	トルコ	Turkiya
+ja_y11_1	erkak	A1	yozuv	いち	いち	bir
+ja_y11_2	erkak	A1	yozuv	に	に	ikki
+ja_y11_3	erkak	A1	yozuv	さん	さん	uch
+ja_y11_4	erkak	A1	yozuv	よん	よん	toʻrt
+ja_y11_5	erkak	A1	yozuv	ご	ご	besh
+ja_y11_6	erkak	A1	yozuv	ろく	ろく	olti
+ja_y11_7	erkak	A1	yozuv	なな	なな	yetti
+ja_y11_8	erkak	A1	yozuv	はち	はち	sakkiz
+ja_y11_9	erkak	A1	yozuv	きゅう	きゅう	toʻqqiz
+ja_y11_10	erkak	A1	yozuv	じゅう	じゅう	oʻn
+ja_y11_12	erkak	A1	yozuv	せん	せん	ming
+ja_y11_13	erkak	A1	yozuv	いちまん	いちまん	oʻn ming
+ja_y11_14	erkak	A1	yozuv	せんえん	せんえん	ming iyena
+ja_y11_15	erkak	A1	yozuv	さんびゃく	さんびゃく	uch yuz
+ja_y11_16	erkak	A1	yozuv	ひとつ	ひとつ	bitta (narsa)
+ja_y11_17	erkak	A1	yozuv	ふたつ	ふたつ	ikkita (narsa)
+ja_y11_18	erkak	A1	yozuv	ひとり	ひとり	bir kishi; yolgʻiz
+ja_y11_19	erkak	A1	yozuv	ふたり	ふたり	ikki kishi
+ja_y12_1	erkak	A1	yozuv	ひ	ひ	quyosh; kun
+ja_y12_2	erkak	A1	yozuv	つき	つき	oy
+ja_y12_5	erkak	A1	yozuv	き	き	daraxt
+ja_y12_7	erkak	A1	yozuv	つち	つち	tuproq
+ja_y12_8	erkak	A1	yozuv	月曜日	げつようび	dushanba
+ja_y12_9	erkak	A1	yozuv	火曜日	かようび	seshanba
+ja_y12_10	erkak	A1	yozuv	水曜日	すいようび	chorshanba
+ja_y12_11	erkak	A1	yozuv	木曜日	もくようび	payshanba
+ja_y12_12	erkak	A1	yozuv	金曜日	きんようび	juma
+ja_y12_13	erkak	A1	yozuv	土曜日	どようび	shanba
+ja_y12_14	erkak	A1	yozuv	日曜日	にちようび	yakshanba
+ja_y12_15	erkak	A1	yozuv	いま	いま	hozir
+ja_y12_16	erkak	A1	yozuv	きょう	きょう	bugun
+ja_y12_17	erkak	A1	yozuv	ことし	ことし	bu yil
+ja_y12_18	erkak	A1	yozuv	まいにち	まいにち	har kuni
+ja_y12_19	erkak	A1	yozuv	じかん	じかん	vaqt; soat
+ja_y12_20	erkak	A1	yozuv	いちじ	いちじ	soat bir
+ja_y12_21	erkak	A1	yozuv	ごふん	ごふん	besh daqiqa
+ja_y12_22	erkak	A1	yozuv	はんぶん	はんぶん	yarmi
+ja_y12_23	erkak	A1	yozuv	いちねん	いちねん	bir yil
+ja_y13_3	erkak	A1	yozuv	あめ	あめ	yomgʻir
+ja_y13_4	erkak	A1	yozuv	そら	そら	osmon
+ja_y13_7	erkak	A1	yozuv	た	た	sholi dalasi
+ja_y13_8	erkak	A1	yozuv	いし	いし	tosh
+ja_y13_9	erkak	A1	yozuv	てんき	てんき	ob-havo
+ja_y13_11	erkak	A1	yozuv	男の人	おとこのひと	erkak kishi
+ja_y13_12	erkak	A1	yozuv	女の人	おんなのひと	ayol kishi
+ja_y13_13	erkak	A1	yozuv	子ども	こども	bola
+ja_y13_14	erkak	A1	yozuv	ちち	ちち	otam
+ja_y13_15	erkak	A1	yozuv	はは	はは	onam
+ja_y13_16	erkak	A1	yozuv	友だち	ともだち	doʻst
+ja_y13_17	erkak	A1	yozuv	なまえ	なまえ	ism
+ja_y13_19	erkak	A1	yozuv	め	め	koʻz
+ja_y13_22	erkak	A1	yozuv	あし	あし	oyoq
+ja_y14_2	erkak	A1	yozuv	した	した	past, ost
+ja_y14_3	erkak	A1	yozuv	なか	なか	ichi
+ja_y14_4	erkak	A1	yozuv	そと	そと	tashqari
+ja_y14_5	erkak	A1	yozuv	まえ	まえ	old
+ja_y14_6	erkak	A1	yozuv	うしろ	うしろ	orqa
+ja_y14_7	erkak	A1	yozuv	みぎ	みぎ	oʻng
+ja_y14_8	erkak	A1	yozuv	ひだり	ひだり	chap
+ja_y14_9	erkak	A1	yozuv	きた	きた	shimol
+ja_y14_10	erkak	A1	yozuv	みなみ	みなみ	janub
+ja_y14_11	erkak	A1	yozuv	ひがし	ひがし	sharq
+ja_y14_12	erkak	A1	yozuv	にし	にし	gʻarb
+ja_y14_13	erkak	A1	yozuv	とうきょう	とうきょう	Tokio
+ja_y14_15	erkak	A1	yozuv	みち	みち	yoʻl
+ja_y14_17	erkak	A1	yozuv	くに	くに	mamlakat
+ja_y14_20	erkak	A1	yozuv	かいしゃ	かいしゃ	kompaniya
+ja_y14_21	erkak	A1	yozuv	びょういん	びょういん	kasalxona
+ja_y14_22	erkak	A1	yozuv	いりぐち	いりぐち	kirish joyi
+ja_y14_23	erkak	A1	yozuv	でぐち	でぐち	chiqish joyi
+ja_y15_1	erkak	A1	yozuv	いく	いく	bormoq
+ja_y15_2	erkak	A1	yozuv	くる	くる	kelmoq
+ja_y15_3	erkak	A1	yozuv	みる	みる	koʻrmoq
+ja_y15_5	erkak	A1	yozuv	よむ	よむ	oʻqimoq
+ja_y15_6	erkak	A1	yozuv	かく	かく	yozmoq
+ja_y15_7	erkak	A1	yozuv	はなす	はなす	gapirmoq
+ja_y15_8	erkak	A1	yozuv	食べる	たべる	yemoq
+ja_y15_9	erkak	A1	yozuv	のむ	のむ	ichmoq
+ja_y15_10	erkak	A1	yozuv	かう	かう	sotib olmoq
+ja_y15_11	erkak	A1	yozuv	やすむ	やすむ	dam olmoq
+ja_y15_12	erkak	A1	yozuv	あう	あう	uchrashmoq
+ja_y15_13	erkak	A1	yozuv	でる	でる	chiqmoq
+ja_y15_14	erkak	A1	yozuv	はいる	はいる	kirmoq
+ja_y15_15	erkak	A1	yozuv	たつ	たつ	turmoq (tik)
+ja_y15_16	erkak	A1	yozuv	まつ	まつ	kutmoq
+ja_y15_17	erkak	A1	yozuv	つかう	つかう	ishlatmoq
+ja_y15_18	erkak	A1	yozuv	はたらく	はたらく	ishlamoq
+ja_y15_19	erkak	A1	yozuv	分かる	わかる	tushunmoq
+ja_y16_1	erkak	A1	yozuv	大きい	おおきい	katta
+ja_y16_2	erkak	A1	yozuv	小さい	ちいさい	kichik
+ja_y16_4	erkak	A1	yozuv	やすい	やすい	arzon
+ja_y16_5	erkak	A1	yozuv	新しい	あたらしい	yangi
+ja_y16_6	erkak	A1	yozuv	ふるい	ふるい	eski
+ja_y16_7	erkak	A1	yozuv	ながい	ながい	uzun
+ja_y16_8	erkak	A1	yozuv	しろい	しろい	oq
+ja_y16_9	erkak	A1	yozuv	くろい	くろい	qora
+ja_y16_10	erkak	A1	yozuv	おおい	おおい	koʻp
+ja_y16_11	erkak	A1	yozuv	少ない	すくない	kam
+ja_y16_12	erkak	A1	yozuv	明るい	あかるい	yorugʻ
+ja_y16_15	erkak	A1	yozuv	でんしゃ	でんしゃ	elektr poyezd
+ja_y16_17	erkak	A1	yozuv	がくせい	がくせい	talaba
+ja_y16_19	erkak	A1	yozuv	日本語	にほんご	yapon tili
+ja_y16_20	erkak	A1	yozuv	えいご	えいご	ingliz tili
+ja_y16_21	erkak	A1	yozuv	しごと	しごと	ish
 ja_1_1	erkak	A1	ibora	こんにちは！	こんにちは！	Salom!
 ja_1_2	erkak	A1	ibora	やあ！	やあ！	Salom! (norasmiy)
 ja_1_3	erkak	A1	ibora	おはようございます！	おはようございます！	Xayrli tong!
@@ -20,13 +354,11 @@ ja_1_19	erkak	A1	ibora	ようこそ！	ようこそ！	Xush kelibsiz!
 ja_1_20	erkak	A1	ibora	さようなら！	さようなら！	Xayr!
 ja_1_21	erkak	A1	ibora	じゃあね！	じゃあね！	Xayr! (norasmiy)
 ja_1_22	erkak	A1	ibora	またね！	またね！	Koʻrishguncha!
-ja_2_1	erkak	A1	ibora	わたし	わたし	men
 ja_2_2	erkak	A1	ibora	きみ	きみ	sen
 ja_2_3	erkak	A1	ibora	あなた	あなた	siz
 ja_2_4	erkak	A1	ibora	彼、彼女	かれ、かのじょ	u
 ja_2_5	erkak	A1	ibora	私たち	わたしたち	biz
 ja_2_6	erkak	A1	ibora	かれら	かれら	ular
-ja_2_7	erkak	A1	ibora	なまえ	なまえ	ism
 ja_2_8	erkak	A1	ibora	お名前は何ですか？	おなまえはなんですか？	Ismingiz nima?
 ja_2_9	erkak	A1	ibora	私の名前はアリです。	わたしのなまえはアリです。	Mening ismim Ali.
 ja_2_10	erkak	A1	ibora	アイシェです。	アイシェです。	Men Oyshaman.
@@ -35,23 +367,15 @@ ja_2_12	erkak	A1	ibora	こちらこそ、はじめまして。	こちらこそ�
 ja_2_13	erkak	A1	ibora	どちらのご出身ですか？	どちらのごしゅっしんですか？	Qayerliksiz?
 ja_2_14	erkak	A1	ibora	ウズベキスタンから来ました。	ウズベキスタンからきました。	Oʻzbekistonlikman.
 ja_2_15	erkak	A1	ibora	ウズベク人	ウズベクにん	oʻzbek
-ja_2_16	erkak	A1	ibora	くに	くに	mamlakat
-ja_2_17	erkak	A1	ibora	まち	まち	shahar
-ja_2_18	erkak	A1	ibora	がくせい	がくせい	oʻquvchi, talaba
-ja_2_19	erkak	A1	ibora	せんせい	せんせい	oʻqituvchi
 ja_2_20	erkak	A1	ibora	いしゃ	いしゃ	shifokor
 ja_2_21	erkak	A1	ibora	てんしゅ	てんしゅ	savdogar, doʻkondor
 ja_2_22	erkak	A1	ibora	私は学生です。	わたしはがくせいです。	Men talabaman.
 ja_2_23	erkak	A1	ibora	あなたはお医者さんですか？	あなたはおいしゃさんですか？	Shifokormisiz?
 ja_2_24	erkak	A1	ibora	いいえ、医者ではありません。	いいえ、いしゃではありません。	Yoʻq, shifokor emasman.
-ja_3_1	erkak	A1	ibora	かぞく	かぞく	oila
-ja_3_2	erkak	A1	ibora	はは	はは	ona
-ja_3_3	erkak	A1	ibora	ちち	ちち	ota
 ja_3_4	erkak	A1	ibora	あに	あに	aka
 ja_3_5	erkak	A1	ibora	あね	あね	opa
 ja_3_6	erkak	A1	ibora	そふ	そふ	bobo
 ja_3_7	erkak	A1	ibora	そぼ	そぼ	buvi
-ja_3_8	erkak	A1	ibora	子ども	こども	bola
 ja_3_9	erkak	A1	ibora	むすこ	むすこ	oʻgʻil
 ja_3_10	erkak	A1	ibora	むすめ	むすめ	qiz
 ja_3_11	erkak	A1	ibora	夫、妻	おっと、つま	turmush oʻrtogʻi
@@ -66,18 +390,7 @@ ja_3_19	erkak	A1	ibora	きみの	きみの	sening
 ja_3_20	erkak	A1	ibora	こちらは私の母です。	こちらはわたしのははです。	Bu mening onam.
 ja_3_21	erkak	A1	ibora	この人は誰ですか？	このひとはだれですか？	Bu kim?
 ja_3_22	erkak	A1	ibora	結婚している	けっこんしている	uylangan, turmushga chiqqan
-ja_3_23	erkak	A1	ibora	友だち	ともだち	doʻst, oʻrtoq
 ja_3_24	erkak	A1	ibora	うちは大家族です。	うちはだいかぞくです。	Oilam katta.
-ja_4_1	erkak	A1	ibora	いち	いち	bir
-ja_4_2	erkak	A1	ibora	に	に	ikki
-ja_4_3	erkak	A1	ibora	さん	さん	uch
-ja_4_4	erkak	A1	ibora	よん	よん	toʻrt
-ja_4_5	erkak	A1	ibora	ご	ご	besh
-ja_4_6	erkak	A1	ibora	ろく	ろく	olti
-ja_4_7	erkak	A1	ibora	なな	なな	yetti
-ja_4_8	erkak	A1	ibora	はち	はち	sakkiz
-ja_4_9	erkak	A1	ibora	きゅう	きゅう	toʻqqiz
-ja_4_10	erkak	A1	ibora	じゅう	じゅう	oʻn
 ja_4_11	erkak	A1	ibora	ゼロ	ゼロ	nol
 ja_4_12	erkak	A1	ibora	すうじ	すうじ	son
 ja_4_13	erkak	A1	ibora	にじゅう	にじゅう	yigirma
@@ -88,8 +401,6 @@ ja_4_17	erkak	A1	ibora	ろくじゅう	ろくじゅう	oltmish
 ja_4_18	erkak	A1	ibora	ななじゅう	ななじゅう	yetmish
 ja_4_19	erkak	A1	ibora	はちじゅう	はちじゅう	sakson
 ja_4_20	erkak	A1	ibora	きゅうじゅう	きゅうじゅう	toʻqson
-ja_4_21	erkak	A1	ibora	ひゃく	ひゃく	yuz
-ja_4_22	erkak	A1	ibora	せん	せん	ming
 ja_4_23	erkak	A1	ibora	じゅういち	じゅういち	oʻn bir
 ja_4_24	erkak	A1	ibora	二十五	にじゅうご	yigirma besh
 ja_4_25	erkak	A1	ibora	いくつ	いくつ	nechta, necha
@@ -98,18 +409,12 @@ ja_4_27	erkak	A1	ibora	おいくつですか？	おいくつですか？	Necha y
 ja_4_28	erkak	A1	ibora	三十歳です。	さんじゅうさいです。	Oʻttiz yoshdaman.
 ja_4_29	erkak	A1	ibora	電話番号	でんわばんごう	telefon raqami
 ja_4_30	erkak	A1	ibora	電話番号は何番ですか？	でんわばんごうはなんばんですか？	Telefon raqamingiz necha?
-ja_5_1	erkak	A1	ibora	みず	みず	suv
-ja_5_2	erkak	A1	ibora	おちゃ	おちゃ	choy
-ja_5_3	erkak	A1	ibora	コーヒー	コーヒー	qahva
 ja_5_4	erkak	A1	ibora	ぎゅうにゅう	ぎゅうにゅう	sut
-ja_5_5	erkak	A1	ibora	パン	パン	non
-ja_5_6	erkak	A1	ibora	にく	にく	goʻsht
 ja_5_7	erkak	A1	ibora	りんご	りんご	olma
 ja_5_8	erkak	A1	ibora	たまご	たまご	tuxum
 ja_5_9	erkak	A1	ibora	チーズ	チーズ	pishloq
 ja_5_10	erkak	A1	ibora	ごはん	ごはん	guruch
 ja_5_11	erkak	A1	ibora	スープ	スープ	shoʻrva
-ja_5_12	erkak	A1	ibora	しお	しお	tuz
 ja_5_13	erkak	A1	ibora	ほしいです	ほしいです	xohlayman
 ja_5_14	erkak	A1	ibora	お茶がほしいです。	おちゃがほしいです。	Choy xohlayman.
 ja_5_15	erkak	A1	ibora	お水を一つお願いします。	おみずをひとつおねがいします。	Bitta suv, iltimos.
@@ -129,16 +434,11 @@ ja_5_28	erkak	A1	ibora	おいしい	おいしい	mazali
 ja_5_29	erkak	A1	ibora	どうぞ召し上がってください！	どうぞめしあがってください！	Yoqimli ishtaha!
 ja_5_30	erkak	A1	ibora	お会計をお願いします。	おかいけいをおねがいします。	Hisobni bering, iltimos.
 ja_6_1	erkak	A1	ibora	あか	あか	qizil
-ja_6_2	erkak	A1	ibora	あお	あお	koʻk
 ja_6_3	erkak	A1	ibora	みどり	みどり	yashil
 ja_6_4	erkak	A1	ibora	きいろ	きいろ	sariq
 ja_6_5	erkak	A1	ibora	しろ	しろ	oq
 ja_6_6	erkak	A1	ibora	くろ	くろ	qora
-ja_6_7	erkak	A1	ibora	ほん	ほん	kitob
 ja_6_8	erkak	A1	ibora	ペン	ペン	qalam, ruchka
-ja_6_9	erkak	A1	ibora	かばん	かばん	sumka
-ja_6_10	erkak	A1	ibora	でんわ	でんわ	telefon
-ja_6_11	erkak	A1	ibora	かぎ	かぎ	kalit
 ja_6_12	erkak	A1	ibora	くつ	くつ	poyabzal
 ja_6_13	erkak	A1	ibora	これ	これ	bu
 ja_6_14	erkak	A1	ibora	あれ	あれ	shu, anavi
@@ -146,36 +446,16 @@ ja_6_15	erkak	A1	ibora	これは何ですか？	これはなんですか？	Bu n
 ja_6_16	erkak	A1	ibora	これは本です。	これはほんです。	Bu kitob.
 ja_6_17	erkak	A1	ibora	これは本ではありません。	これはほんではありません。	Bu kitob emas.
 ja_6_18	erkak	A1	ibora	これは何色ですか？	これはなにいろですか？	Bu qanaqa rangda?
-ja_6_19	erkak	A1	ibora	大きい	おおきい	katta
-ja_6_20	erkak	A1	ibora	小さい	ちいさい	kichik
-ja_6_21	erkak	A1	ibora	新しい	あたらしい	yangi
-ja_6_22	erkak	A1	ibora	ふるい	ふるい	eski
 ja_6_23	erkak	A1	ibora	きれい	きれい	chiroyli, yaxshi
 ja_6_24	erkak	A1	ibora	わるい	わるい	yomon
 ja_6_25	erkak	A1	ibora	私の携帯は新しいです。	わたしのけいたいはあたらしいです。	Telefonim yangi.
 ja_6_26	erkak	A1	ibora	黒い車	くろいくるま	qora mashina
-ja_6_27	erkak	A1	ibora	くるま	くるま	mashina
-ja_6_28	erkak	A1	ibora	つくえ	つくえ	stol
-ja_6_29	erkak	A1	ibora	いす	いす	stul
 ja_6_30	erkak	A1	ibora	とてもきれい	とてもきれい	juda chiroyli
-ja_7_1	erkak	A1	ibora	きょう	きょう	bugun
 ja_7_2	erkak	A1	ibora	あした	あした	ertaga
 ja_7_3	erkak	A1	ibora	きのう	きのう	kecha
-ja_7_4	erkak	A1	ibora	いま	いま	hozir
-ja_7_5	erkak	A1	ibora	ひ	ひ	kun
 ja_7_6	erkak	A1	ibora	しゅう	しゅう	hafta
-ja_7_7	erkak	A1	ibora	月曜日	げつようび	dushanba
-ja_7_8	erkak	A1	ibora	火曜日	かようび	seshanba
-ja_7_9	erkak	A1	ibora	水曜日	すいようび	chorshanba
-ja_7_10	erkak	A1	ibora	木曜日	もくようび	payshanba
-ja_7_11	erkak	A1	ibora	金曜日	きんようび	juma
-ja_7_12	erkak	A1	ibora	土曜日	どようび	shanba
-ja_7_13	erkak	A1	ibora	日曜日	にちようび	yakshanba
-ja_7_14	erkak	A1	ibora	あさ	あさ	ertalab
 ja_7_15	erkak	A1	ibora	ひる	ひる	tush payti
 ja_7_16	erkak	A1	ibora	ゆうがた	ゆうがた	kechqurun
-ja_7_17	erkak	A1	ibora	よる	よる	tun
-ja_7_18	erkak	A1	ibora	つき	つき	oy (yilning)
 ja_7_19	erkak	A1	ibora	とし	とし	yil
 ja_7_20	erkak	A1	ibora	今、何時ですか？	いま、なんじですか？	Soat necha?
 ja_7_21	erkak	A1	ibora	三時です。	さんじです。	Soat uch.
@@ -187,15 +467,11 @@ ja_7_26	erkak	A1	ibora	今日は何曜日ですか？	きょうはなんよう�
 ja_7_27	erkak	A1	ibora	今日は月曜日です。	きょうはげつようびです。	Bugun dushanba.
 ja_7_28	erkak	A1	ibora	はやい	はやい	erta
 ja_7_29	erkak	A1	ibora	おそい	おそい	kech
-ja_7_30	erkak	A1	ibora	まいにち	まいにち	har kuni
 ja_7_31	erkak	A1	ibora	また明日。	またあした。	Ertaga koʻrishamiz.
-ja_8_1	erkak	A1	ibora	いえ	いえ	uy
 ja_8_2	erkak	A1	ibora	へや	へや	xona
 ja_8_3	erkak	A1	ibora	だいどころ	だいどころ	oshxona
 ja_8_4	erkak	A1	ibora	お風呂	おふろ	hammom, vannaxona
-ja_8_5	erkak	A1	ibora	ドア	ドア	eshik
 ja_8_6	erkak	A1	ibora	まど	まど	deraza
-ja_8_7	erkak	A1	ibora	ベッド	ベッド	karavot, oʻrin
 ja_8_8	erkak	A1	ibora	たな	たな	shkaf
 ja_8_9	erkak	A1	ibora	冷蔵庫	れいぞうこ	muzlatkich
 ja_8_10	erkak	A1	ibora	じゅうたん	じゅうたん	gilam
@@ -203,14 +479,10 @@ ja_8_11	erkak	A1	ibora	でんとう	でんとう	chiroq
 ja_8_12	erkak	A1	ibora	にわ	にわ	hovli, bogʻ
 ja_8_13	erkak	A1	ibora	どこ	どこ	qayerda
 ja_8_14	erkak	A1	ibora	ここ	ここ	bu yerda
-ja_8_15	erkak	A1	ibora	そこ	そこ	u yerda
 ja_8_16	erkak	A1	ibora	台所はどこですか？	だいどころはどこですか？	Oshxona qayerda?
 ja_8_17	erkak	A1	ibora	本は机の上にあります。	ほんはつくえのうえにあります。	Kitob stolda.
 ja_8_18	erkak	A1	ibora	家に誰がいますか？	いえにだれがいますか？	Uyda kim bor?
-ja_8_19	erkak	A1	ibora	うえ	うえ	ustida
-ja_8_20	erkak	A1	ibora	した	した	ostida
 ja_8_21	erkak	A1	ibora	となり	となり	yonida
-ja_8_22	erkak	A1	ibora	なか	なか	ichida
 ja_8_23	erkak	A1	ibora	かばんは机の下にあります。	かばんはつくえのしたにあります。	Sumka stolning ostida.
 ja_8_24	erkak	A1	ibora	かぎはかばんの中にあります。	かぎはかばんのなかにあります。	Kalit sumkaning ichida.
 ja_8_25	erkak	A1	ibora	住んでいます	すんでいます	yashayman
@@ -219,17 +491,12 @@ ja_8_27	erkak	A1	ibora	タシケントに住んでいます。	タシケント�
 ja_8_28	erkak	A1	ibora	かい	かい	qavat
 ja_8_29	erkak	A1	ibora	私の家は三階です。	わたしのいえはさんがいです。	Uyim uchinchi qavatda.
 ja_8_30	erkak	A1	ibora	どうぞ、お入りください。	どうぞ、おはいりください。	Marhamat, ichkariga kiring.
-ja_9_1	erkak	A1	ibora	みせ	みせ	doʻkon
 ja_9_2	erkak	A1	ibora	いちば	いちば	bozor, rasta
-ja_9_3	erkak	A1	ibora	おかね	おかね	pul
 ja_9_4	erkak	A1	ibora	ねだん	ねだん	narx
-ja_9_5	erkak	A1	ibora	やすい	やすい	arzon
-ja_9_6	erkak	A1	ibora	たかい	たかい	qimmat
 ja_9_7	erkak	A1	ibora	これはいくらですか？	これはいくらですか？	Bu necha pul?
 ja_9_8	erkak	A1	ibora	とても高いです。	とてもたかいです。	Juda qimmat.
 ja_9_9	erkak	A1	ibora	割引はありますか？	わりびきはありますか？	Chegirma bormi?
 ja_9_10	erkak	A1	ibora	もう少し安くなりますか？	もうすこしやすくなりますか？	Biroz arzonroq boʻladimi?
-ja_9_11	erkak	A1	ibora	シャツ	シャツ	koʻylak (erkaklar)
 ja_9_12	erkak	A1	ibora	ワンピース	ワンピース	koʻylak (ayollar)
 ja_9_13	erkak	A1	ibora	ズボン	ズボン	shim
 ja_9_14	erkak	A1	ibora	うわぎ	うわぎ	kurtka, pidjak
@@ -248,19 +515,11 @@ ja_9_26	erkak	A1	ibora	レシート	レシート	chek
 ja_9_27	erkak	A1	ibora	営業中	えいぎょうちゅう	ochiq
 ja_9_28	erkak	A1	ibora	へいてん	へいてん	yopiq
 ja_10_1	erkak	A1	ibora	とおり	とおり	koʻcha
-ja_10_2	erkak	A1	ibora	がっこう	がっこう	maktab
-ja_10_3	erkak	A1	ibora	びょういん	びょういん	kasalxona
 ja_10_4	erkak	A1	ibora	やっきょく	やっきょく	dorixona
-ja_10_5	erkak	A1	ibora	ホテル	ホテル	mehmonxona
 ja_10_6	erkak	A1	ibora	モスク	モスク	masjid
-ja_10_7	erkak	A1	ibora	バス	バス	avtobus
-ja_10_8	erkak	A1	ibora	タクシー	タクシー	taksi
-ja_10_9	erkak	A1	ibora	でんしゃ	でんしゃ	poyezd
 ja_10_10	erkak	A1	ibora	飛行機	ひこうき	samolyot
 ja_10_11	erkak	A1	ibora	バス停	バスてい	bekat
 ja_10_12	erkak	A1	ibora	くうこう	くうこう	aeroport
-ja_10_13	erkak	A1	ibora	みぎ	みぎ	oʻng
-ja_10_14	erkak	A1	ibora	ひだり	ひだり	chap
 ja_10_15	erkak	A1	ibora	まっすぐ	まっすぐ	toʻgʻri
 ja_10_16	erkak	A1	ibora	ちかい	ちかい	yaqin
 ja_10_17	erkak	A1	ibora	とおい	とおい	uzoq
@@ -378,7 +637,6 @@ ja_11_1	erkak	A2	ibora	目が覚める	めがさめる	uygʻonmoq
 ja_11_2	erkak	A2	ibora	起きる	おきる	turmoq
 ja_11_3	erkak	A2	ibora	着替える	きがえる	kiyinmoq
 ja_11_4	erkak	A2	ibora	体を洗う	からだをあらう	yuvinmoq
-ja_11_5	erkak	A2	ibora	はたらく	はたらく	ishlamoq
 ja_11_6	erkak	A2	ibora	ねる	ねる	uxlamoq
 ja_11_7	erkak	A2	ibora	朝七時に起きます。	あさしちじにおきます。	Ertalab yettida turaman.
 ja_11_8	erkak	A2	ibora	朝ご飯を食べます。	あさごはんをたべます。	Nonushta qilaman.
@@ -405,8 +663,6 @@ ja_12_4	erkak	A2	ibora	テレビを見ています。	テレビをみていま�
 ja_12_5	erkak	A2	ibora	子どもたちは寝ています。	こどもたちはねています。	Bolalar uxlayapti.
 ja_12_6	erkak	A2	ibora	私たちは君を待っています。	わたしたちはきみをまっています。	Seni kutyapmiz.
 ja_12_7	erkak	A2	ibora	電話する	でんわする	qoʻngʻiroq qilmoq
-ja_12_8	erkak	A2	ibora	はなす	はなす	gaplashmoq, gapirmoq
-ja_12_9	erkak	A2	ibora	まつ	まつ	kutmoq
 ja_12_10	erkak	A2	ibora	もしもし、どちらさまですか？	もしもし、どちらさまですか？	Alo, kimsiz?
 ja_12_11	erkak	A2	ibora	アリさんはいらっしゃいますか？	アリさんはいらっしゃいますか？	Ali aka oʻsha yerdami?
 ja_12_12	erkak	A2	ibora	あとで電話します。	あとででんわします。	Keyinroq qoʻngʻiroq qilaman.
@@ -435,7 +691,6 @@ ja_13_10	erkak	A2	ibora	友だちに会いました。	ともだちにあいま�
 ja_13_11	erkak	A2	ibora	とても疲れました。	とてもつかれました。	Juda charchadim.
 ja_13_12	erkak	A2	ibora	早く寝ました。	はやくねました。	Erta yotdim.
 ja_13_13	erkak	A2	ibora	せんしゅう	せんしゅう	oʻtgan hafta
-ja_13_14	erkak	A2	ibora	きょねん	きょねん	oʻtgan yil
 ja_13_15	erkak	A2	ibora	二日前	ふつかまえ	ikki kun oldin
 ja_13_16	erkak	A2	ibora	先週、イスタンブールへ行きました。	せんしゅう、イスタンブールへいきました。	Oʻtgan hafta Istanbulga bordik.
 ja_13_17	erkak	A2	ibora	気に入りましたか？	きにはいりましたか？	Yoqdimi?
@@ -470,16 +725,9 @@ ja_14_21	erkak	A2	ibora	お客さん	おきゃくさん	mehmon
 ja_14_22	erkak	A2	ibora	プレゼント	プレゼント	sovgʻa
 ja_14_23	erkak	A2	ibora	お誕生日おめでとうございます！	おたんじょうひおめでとうございます！	Tugʻilgan kuning muborak!
 ja_14_24	erkak	A2	ibora	おめでとうございます！	おめでとうございます！	Tabriklayman!
-ja_15_1	erkak	A2	ibora	てんき	てんき	ob-havo
 ja_15_2	erkak	A2	ibora	あつい	あつい	issiq
 ja_15_3	erkak	A2	ibora	さむい	さむい	sovuq
 ja_15_4	erkak	A2	ibora	たいよう	たいよう	quyosh
-ja_15_5	erkak	A2	ibora	あめ	あめ	yomgʻir
-ja_15_6	erkak	A2	ibora	ゆき	ゆき	qor
-ja_15_7	erkak	A2	ibora	はる	はる	bahor
-ja_15_8	erkak	A2	ibora	なつ	なつ	yoz
-ja_15_9	erkak	A2	ibora	あき	あき	kuz
-ja_15_10	erkak	A2	ibora	ふゆ	ふゆ	qish
 ja_15_11	erkak	A2	ibora	天気はどうですか？	てんきはどうですか？	Havo qanday?
 ja_15_12	erkak	A2	ibora	今日はとても寒いです。	きょうはとてもさむいです。	Bugun havo juda sovuq.
 ja_15_13	erkak	A2	ibora	もっと	もっと	yana, koʻproq (qiyoslashda)
@@ -488,24 +736,17 @@ ja_15_15	erkak	A2	ibora	もっと大きい	もっとおおきい	kattaroq
 ja_15_16	erkak	A2	ibora	一番きれい	いちばんきれい	eng chiroyli
 ja_15_17	erkak	A2	ibora	電車はバスより速いです。	でんしゃはバスよりはやいです。	Poyezd avtobusdan tezroq.
 ja_15_18	erkak	A2	ibora	これのほうが安いです。	これのほうがやすいです。	Bu arzonroq.
-ja_15_19	erkak	A2	ibora	やま	やま	togʻ
 ja_15_20	erkak	A2	ibora	うみ	うみ	dengiz
-ja_15_21	erkak	A2	ibora	かわ	かわ	daryo
 ja_15_22	erkak	A2	ibora	みずうみ	みずうみ	koʻl
 ja_15_23	erkak	A2	ibora	トルコで一番大きい町はイスタンブールです。	トルコでいちばんおおきいまちはイスタンブールです。	Turkiyaning eng katta shahri Istanbul.
 ja_15_24	erkak	A2	ibora	どちらのほうがいいですか？	どちらのほうがいいですか？	Qaysi biri yaxshiroq?
 ja_16_1	erkak	A2	ibora	あたま	あたま	bosh
-ja_16_2	erkak	A2	ibora	め	め	koʻz
 ja_16_3	erkak	A2	ibora	は	は	tish
 ja_16_4	erkak	A2	ibora	おなか	おなか	qorin
-ja_16_5	erkak	A2	ibora	て	て	qoʻl
-ja_16_6	erkak	A2	ibora	あし	あし	oyoq
 ja_16_7	erkak	A2	ibora	びょうき	びょうき	kasal, bemor
 ja_16_8	erkak	A2	ibora	いたみ	いたみ	ogʻriq
 ja_16_9	erkak	A2	ibora	ねつ	ねつ	isitma
-ja_16_10	erkak	A2	ibora	くすり	くすり	dori
 ja_16_11	erkak	A2	ibora	インフルエンザ	インフルエンザ	gripp
-ja_16_12	erkak	A2	ibora	せき	せき	yoʻtal
 ja_16_13	erkak	A2	ibora	どうしましたか？	どうしましたか？	Nimangiz ogʻriyapti?
 ja_16_14	erkak	A2	ibora	頭が痛いです。	あたまがいたいです。	Boshim ogʻriyapti.
 ja_16_15	erkak	A2	ibora	熱があります。	ねつがあります。	Isitmam bor.
@@ -518,7 +759,6 @@ ja_16_21	erkak	A2	ibora	水をたくさん飲んでください。	みずをた�
 ja_16_22	erkak	A2	ibora	休んだほうがいいです。	やすんだほうがいいです。	Dam olishingiz kerak.
 ja_16_23	erkak	A2	ibora	健康な	けんこうな	sogʻlom
 ja_16_24	erkak	A2	ibora	救急車を呼んでください！	きゅうきゅうしゃをよんでください！	Tez yordam chaqiring!
-ja_17_1	erkak	A2	ibora	レストラン	レストラン	oshxona (ovqatlanish joyi)
 ja_17_2	erkak	A2	ibora	てんいん	てんいん	ofitsiant
 ja_17_3	erkak	A2	ibora	ちゅうもん	ちゅうもん	buyurtma
 ja_17_4	erkak	A2	ibora	コップ	コップ	stakan
@@ -542,7 +782,6 @@ ja_17_21	erkak	A2	ibora	お会計をお願いできますか？	おかいけい�
 ja_17_22	erkak	A2	ibora	会計が間違っています。	かいけいがまちがっています。	Hisobda xato bor.
 ja_17_23	erkak	A2	ibora	おつりはいりません。	おつりはいりません。	Qaytimi kerak emas.
 ja_17_24	erkak	A2	ibora	全部とてもおいしかったです。	ぜんぶとてもおいしかったです。	Hammasi juda yaxshi edi.
-ja_18_1	erkak	A2	ibora	しごと	しごと	ish
 ja_18_2	erkak	A2	ibora	しょくば	しょくば	ish joyi
 ja_18_3	erkak	A2	ibora	じょうし	じょうし	xoʻjayin, boshliq
 ja_18_4	erkak	A2	ibora	きゃく	きゃく	mijoz
@@ -566,8 +805,6 @@ ja_18_21	erkak	A2	ibora	しつもん	しつもん	savol
 ja_18_22	erkak	A2	ibora	こたえ	こたえ	javob
 ja_18_23	erkak	A2	ibora	これはどういう意味ですか？	これはどういういみですか？	Bu nima degani?
 ja_18_24	erkak	A2	ibora	もう一度言ってもらえますか？	もういちどいってもらえますか？	Takrorlay olasizmi?
-ja_19_1	erkak	A2	ibora	パスポート	パスポート	pasport
-ja_19_2	erkak	A2	ibora	スーツケース	スーツケース	chamadon
 ja_19_3	erkak	A2	ibora	びん	びん	parvoz
 ja_19_4	erkak	A2	ibora	しゅっぱつ	しゅっぱつ	joʻnash
 ja_19_5	erkak	A2	ibora	とうちゃく	とうちゃく	yetib kelish
@@ -786,7 +1023,6 @@ ja_24_15	erkak	B1	ibora	気にしないでください。	きにしないでく�
 ja_24_16	erkak	B1	ibora	いつもそばにいますよ。	いつもそばにいますよ。	Doim yoningdaman.
 ja_24_17	erkak	B1	ibora	悲しまないで、いつか終わりますから。	かなしまないで、いつかおわりますから。	Xafa boʻlma, oʻtib ketadi.
 ja_24_18	erkak	B1	ibora	お悔やみ申し上げます。	おくやみもうしあげます。	Taʼziya bildiraman.
-ja_25_1	erkak	B1	ibora	ニュース	ニュース	yangilik, xabar
 ja_25_2	erkak	B1	ibora	しんぶん	しんぶん	gazeta
 ja_25_3	erkak	B1	ibora	情報源	じょうほうげん	manba
 ja_25_4	erkak	B1	ibora	本当の	ほんとうの	haqiqat, haqiqiy
@@ -992,7 +1228,6 @@ ja_b2_3_l7	erkak	B2	ibora	せいき	せいき	asr
 ja_b2_3_l8	erkak	B2	ibora	のこる	のこる	saqlanib qolmoq
 ja_b2_3_l9	erkak	B2	ibora	ぶんめい	ぶんめい	sivilizatsiya
 ja_b2_3_l10	erkak	B2	ibora	技術者	ぎじゅつしゃ	muhandis
-ja_b2_3_l11	erkak	B2	ibora	いし	いし	tosh
 ja_b2_3_l12	erkak	B2	ibora	たかさ	たかさ	balandlik
 ja_b2_4_l1	erkak	B2	ibora	生活スタイル	せいかつスタイル	turmush tarzi
 ja_b2_4_l2	erkak	B2	ibora	えいよう	えいよう	ovqatlanish

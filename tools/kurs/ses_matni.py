@@ -33,6 +33,8 @@ def kurs(til):
             for n, g in enumerate(m["qoida"][til]["misollar"], 1): q.append(("%s_%s_q%d" % (til, m["id"], n), "erkak", m["cefr"], "qoida", g[til], g.get("oq", ""), g["uz"]))
     else:
         j = L(til, "toliq.json"); r = lambda g: g.get("kana") or g.get("oq", "")
+        for v in j.get("yozuv", []):  # harf, ton, ieroglif darslari; q[7] = tayyor ovoz matni
+            for g in (g for d in v["darslar"] for g in d): q.append((g["id"], "erkak", "A1", "yozuv", g["matn"], r(g), g["uz"], g.get("ovoz")))
         for v in j["birliklar"]:
             for g in (g for d in v["darslar"] for g in d): q.append((g["id"], "erkak", v["cefr"][:2], "ibora", g["matn"], r(g), g["uz"]))
         for m in j["suhbatlar"]:
@@ -44,16 +46,16 @@ def kurs(til):
 S = {}; TAR = ["A1", "A2", "B1", "B2", "B2+"]
 for til in ("en", "tr", "ru", "ko", "de", "fr", "es", "it", "pt", "zh", "ja"):
     bor = {}; R = []; bir = []
-    for i, o, d, t, m, oq, uz in kurs(til):
-        s = toza(m, til, oq); assert s and not re.search(r"\d", s), (til, i, m)
+    for i, o, d, t, m, oq, uz, *ov in kurs(til):
+        s = ov and ov[0] or toza(m, til, oq); assert s and not re.search(r"\d", s), (til, i, m)
         if (o, s) in bor: bir.append((i, bor[o, s])); continue
         bor[o, s] = i; R.append((i, o, d, t, s, oq, uz))
     assert len({r[0] for r in R}) == len(R), til
-    R.sort(key=lambda r: (TAR.index(r[2]), {"ibora": 0, "suhbat": 1, "matn": 2, "qoida": 3, "mashq": 4}[r[3]]))
+    R.sort(key=lambda r: (TAR.index(r[2]), {"yozuv": -1, "ibora": 0, "suhbat": 1, "matn": 2, "qoida": 3, "mashq": 4}[r[3]]))
     with open(os.path.join(O, til + ".tsv"), "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n"); w.writerow(["fayl", "ovoz", "daraja", "tur", "matn", "oqilish", "uz"]); w.writerows(R)
     json.dump(dict(bir), open(os.path.join(O, til + "_bir_xil.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-    S[til] = {"qator": len(R), "bir_xil": len(bir), **{d: sum(len(r[4]) for r in R if r[2] == d) for d in TAR}, "A1_ibora": sum(len(r[4]) for r in R if r[2] == "A1" and r[3] == "ibora"), "jami": sum(len(r[4]) for r in R)}
+    S[til] = {"qator": len(R), "bir_xil": len(bir), **{d: sum(len(r[4]) for r in R if r[2] == d) for d in TAR}, "A1_ibora": sum(len(r[4]) for r in R if r[2] == "A1" and r[3] in ("ibora", "yozuv")), "jami": sum(len(r[4]) for r in R)}
 json.dump(S, open(os.path.join(O, "hisob.json"), "w"), indent=1)
 for t, v in S.items(): print(t, v)
 print("JAMI", sum(v["jami"] for v in S.values()), sum(v["qator"] for v in S.values()))

@@ -1,0 +1,364 @@
+# Yapon yozuvi. "! kana kana" = harflar (oʻqilishi avtomatik). "* belgi | uz | tr | ru | en" = shu harfga izoh. "=qoida | uz|tr|ru|en" = boʻlim boshidagi tushuntirish
+# soʻz | kana[=romaji] | uz | tr | ru | en [|| izoh uz | tr | ru | en]
+@ Hiragana 1 | Hiragana 1 | Хирагана 1 | Hiragana 1
+=qoida | Hiragana yaponcha soʻzlar uchun ishlatiladi. Har bir belgi bitta boʻgʻin: a, ka, sa. | Hiragana Japonca kökenli kelimeler için kullanılır. Her işaret bir hecedir: a, ka, sa. | Хирагана используется для японских слов. Каждый знак обозначает слог: а, ка, са. | Hiragana is used for native Japanese words. Each sign is one syllable: a, ka, sa.
+! あ い う え お
+* う | Lablar yumaloqlanmaydi, choʻzilmaydi. | Dudaklar yuvarlanmaz. | Губы не округляются. | The lips are not rounded.
+! か き く け こ
+! さ し す せ そ
+* し | «si» emas, «shi» deb oʻqiladi. | «si» değil, «şi» okunur. | Читается «щи», а не «си». | Read “shi”, not “si”.
+* す | Gap oxirida «u» deyarli eshitilmaydi. | Cümle sonunda «u» neredeyse duyulmaz. | В конце фразы «у» почти не слышно. | At the end of a sentence the “u” is almost silent.
+--
+いえ | いえ | uy | ev | дом | house
+うえ | うえ | tepa, ust | üst | верх | top, above
+あお | あお | koʻk rang | mavi | синий цвет | blue
+えき | えき | bekat, vokzal | istasyon | станция | station
+かさ | かさ | soyabon | şemsiye | зонт | umbrella
+かお | かお | yuz | yüz | лицо | face
+あさ | あさ | ertalab | sabah | утро | morning
+しお | しお | tuz | tuz | соль | salt
+--
+いす | いす | stul | sandalye | стул | chair
+すし | すし | sushi | suşi | суши | sushi
+あき | あき | kuz | sonbahar | осень | autumn
+せき | せき | oʻrindiq, joy | koltuk, yer | место, сиденье | seat
+そこ | そこ | oʻsha yer | orası | там (рядом с вами) | there
+きく | きく | tinglamoq | dinlemek | слушать | to listen
+
+@ Hiragana 2 | Hiragana 2 | Хирагана 2 | Hiragana 2
+! た ち つ て と
+* ち | «ti» emas, «chi» deb oʻqiladi. | «ti» değil, «çi» okunur. | Читается «чи», а не «ти». | Read “chi”, not “ti”.
+* つ | «ts» bir tovush: tsu. | «ts» tek ses: tsu. | Читается «цу». | “ts” is one sound: tsu.
+! な に ぬ ね の
+! は ひ ふ へ ほ
+* ふ | Lablar tegmaydi: «f» bilan «h» orasidagi tovush. | Dudaklar değmez: «f» ile «h» arası bir ses. | Звук между «ф» и «х». | A sound between “f” and “h”.
+--
+つくえ | つくえ | yozuv stoli | çalışma masası | письменный стол | desk
+なつ | なつ | yoz | yaz | лето | summer
+なに | なに | nima | ne | что | what
+ひと | ひと | odam, kishi | insan, kişi | человек | person
+はな | はな | gul | çiçek | цветок | flower
+ほし | ほし | yulduz | yıldız | звезда | star
+はこ | はこ | quti | kutu | коробка | box
+--
+いぬ | いぬ | it | köpek | собака | dog
+ねこ | ねこ | mushuk | kedi | кошка | cat
+ふね | ふね | kema | gemi | корабль | ship
+おかね | おかね | pul | para | деньги | money
+にく | にく | goʻsht | et | мясо | meat
+くち | くち | ogʻiz | ağız | рот | mouth
+たかい | たかい | baland; qimmat | yüksek; pahalı | высокий; дорогой | high; expensive
+
+@ Hiragana 3 | Hiragana 3 | Хирагана 3 | Hiragana 3
+! ま み む め も
+! や ゆ よ
+! ら り る れ ろ
+* ら | «r» yumshoq: til tanglayga bir marta tegadi, «l»ga oʻxshab ketadi. | «r» yumuşaktır: dil damağa bir kez değer, «l»ye yakındır. | «Р» мягкая: язык касается нёба один раз, звук близок к «л». | The “r” is a single light tap, close to “l”.
+! わ を ん
+* を | «o» deb oʻqiladi, faqat yuklama sifatida ishlatiladi. | «o» okunur, yalnızca ek olarak kullanılır. | Читается «о», используется только как частица. | Read “o”, used only as a particle.
+* ん | Boʻgʻin oxiridagi «n». «b, p, m» oldida «m»ga yaqin. | Hece sonundaki «n». «b, p, m» önünde «m»ye yakın. | «Н» в конце слога. Перед «б, п, м» близко к «м». | The final “n”. Before b, p, m it sounds like “m”.
+--
+やま | やま | togʻ | dağ | гора | mountain
+かわ | かわ | daryo | nehir | река | river
+ゆき | ゆき | qor | kar | снег | snow
+よる | よる | tun, kechasi | gece | ночь | night
+はる | はる | bahor | ilkbahar | весна | spring
+ふゆ | ふゆ | qish | kış | зима | winter
+もり | もり | oʻrmon | orman | лес | forest
+みせ | みせ | doʻkon | dükkân | магазин | shop
+--
+わたし | わたし | men | ben | я | I
+くるま | くるま | mashina | araba | машина | car
+くすり | くすり | dori | ilaç | лекарство | medicine
+ほん | ほん | kitob | kitap | книга | book
+にほん | にほん | Yaponiya | Japonya | Япония | Japan
+みみ | みみ | quloq | kulak | ухо | ear
+まち | まち | shahar, shaharcha | şehir, kasaba | город | town
+さくら | さくら | sakura | sakura | сакура | cherry blossom
+
+@ Hiragana 4 | Hiragana 4 | Хирагана 4 | Hiragana 4
+=qoida | Ikki chiziqcha (゛) tovushni jaranglilashtiradi: ka → ga. Doiracha (゜) «h»ni «p»ga aylantiradi: ha → pa. | İki çizgi (゛) sesi yumuşatır: ka → ga. Yuvarlak (゜) «h»yi «p» yapar: ha → pa. | Две чёрточки (゛) делают звук звонким: ка → га. Кружок (゜) превращает «х» в «п»: ха → па. | Two strokes (゛) make the sound voiced: ka → ga. A small circle (゜) turns “h” into “p”: ha → pa.
+! が ぎ ぐ げ ご
+! ざ じ ず ぜ ぞ
+! だ ぢ づ で ど
+* ぢ | じ bilan bir xil oʻqiladi, kam uchraydi. | じ ile aynı okunur, az kullanılır. | Читается как じ, встречается редко. | Read like じ; rare.
+* づ | ず bilan bir xil oʻqiladi, kam uchraydi. | ず ile aynı okunur, az kullanılır. | Читается как ず, встречается редко. | Read like ず; rare.
+! ば び ぶ べ ぼ
+! ぱ ぴ ぷ ぺ ぽ
+--
+みず | みず | suv | su | вода | water
+かぎ | かぎ | kalit | anahtar | ключ | key
+でんわ | でんわ | telefon | telefon | телефон | telephone
+かぞく | かぞく | oila | aile | семья | family
+ともだち | ともだち | doʻst | arkadaş | друг | friend
+たべもの | たべもの | yegulik, ovqat | yiyecek | еда | food
+かばん | かばん | sumka | çanta | сумка | bag
+えんぴつ | えんぴつ | qalam | kurşun kalem | карандаш | pencil
+
+@ Hiragana 5 | Hiragana 5 | Хирагана 5 | Hiragana 5
+=qoida | Kichik ゃ, ゅ, ょ oldingi belgi bilan qoʻshilib, bitta boʻgʻin boʻladi: き + ゃ = kya. | Küçük ゃ, ゅ, ょ önceki işaretle birleşip tek hece olur: き + ゃ = kya. | Маленькие ゃ, ゅ, ょ сливаются с предыдущим знаком в один слог: き + ゃ = кя. | Small ゃ, ゅ, ょ join the sign before them into one syllable: き + ゃ = kya.
+! きゃ きゅ きょ
+! しゃ しゅ しょ
+! ちゃ ちゅ ちょ
+! にゃ にゅ にょ
+! ひゃ ひゅ ひょ
+! みゃ みゅ みょ
+! りゃ りゅ りょ
+! ぎゃ ぎゅ ぎょ
+! じゃ じゅ じょ
+! びゃ びゅ びょ
+! ぴゃ ぴゅ ぴょ
+--
+おちゃ | おちゃ | choy | çay | чай | tea
+しゃしん | しゃしん | surat, fotosurat | fotoğraf | фотография | photo
+きょねん | きょねん | oʻtgan yil | geçen yıl | прошлый год | last year
+じしょ | じしょ | lugʻat | sözlük | словарь | dictionary
+ひゃく | ひゃく | yuz (100) | yüz (100) | сто | hundred
+--
+きって | きって | pochta markasi | posta pulu | почтовая марка | postage stamp || Kichik っ keyingi undoshni ikkilantiradi: ki-t-te. | Küçük っ sonraki ünsüzü ikiler: ki-t-te. | Маленькая っ удваивает следующую согласную: ки-т-тэ. | Small っ doubles the next consonant: ki-t-te.
+ざっし | ざっし | jurnal | dergi | журнал | magazine
+がっこう | がっこう | maktab | okul | школа | school || «ou» choʻziq «oo» boʻlib oʻqiladi. | «ou» uzun «oo» okunur. | «оу» читается как долгое «оо». | “ou” is read as a long “oo”.
+おかあさん | おかあさん | ona | anne | мама | mother
+おとうさん | おとうさん | ota | baba | папа | father
+せんせい | せんせい | oʻqituvchi | öğretmen | учитель | teacher || «ei» choʻziq «ee» boʻlib oʻqiladi. | «ei» uzun «ee» okunur. | «эи» читается как долгое «ээ». | “ei” is read as a long “ee”.
+--
+これは ほんです。 | これは ほんです。=Kore wa hon desu. | Bu kitob. | Bu bir kitap. | Это книга. | This is a book. || Yuklama は «wa» deb oʻqiladi. | は eki «wa» okunur. | Частица は читается «ва». | The particle は is read “wa”.
+えきへ いきます。 | えきへ いきます。=Eki e ikimasu. | Bekatga boraman. | İstasyona gidiyorum. | Я иду на станцию. | I am going to the station. || Yuklama へ «e» deb oʻqiladi. | へ eki «e» okunur. | Частица へ читается «э». | The particle へ is read “e”.
+みずを のみます。 | みずを のみます。=Mizu o nomimasu. | Suv ichaman. | Su içiyorum. | Я пью воду. | I drink water.
+
+@ Katakana 1 | Katakana 1 | Катакана 1 | Katakana 1
+=qoida | Katakana chet tilidan kirgan soʻzlar va chet el ismlari uchun ishlatiladi. Tovushlari hiragana bilan bir xil. | Katakana yabancı kelimeler ve yabancı isimler için kullanılır. Sesleri hiragana ile aynıdır. | Катакана используется для заимствованных слов и иностранных имён. Звуки те же, что в хирагане. | Katakana is used for loanwords and foreign names. The sounds are the same as in hiragana.
+! ア イ ウ エ オ
+! カ キ ク ケ コ
+! サ シ ス セ ソ
+* シ | Uchta chiziq chapdan boshlanadi. ツ bilan adashtirmang. | Çizgiler soldan başlar. ツ ile karıştırmayın. | Чёрточки идут слева. Не путайте с ツ. | The short strokes line up on the left. Do not confuse it with ツ.
+--
+アイス | アイス | muzqaymoq | dondurma | мороженое | ice cream
+ココア | ココア | kakao | kakao (içecek) | какао | cocoa
+キウイ | キウイ | kivi | kivi | киви | kiwi
+ケーキ | ケーキ | tort | pasta, kek | торт | cake || ー belgisi unlini choʻzadi. | ー işareti ünlüyü uzatır. | Знак ー удлиняет гласную. | The sign ー makes the vowel long.
+スキー | スキー | changʻi | kayak | лыжи | skiing
+ソース | ソース | sous | sos | соус | sauce
+
+@ Katakana 2 | Katakana 2 | Катакана 2 | Katakana 2
+! タ チ ツ テ ト
+* ツ | Chiziqlar yuqoridan boshlanadi. シ bilan adashtirmang. | Çizgiler yukarıdan başlar. シ ile karıştırmayın. | Чёрточки идут сверху. Не путайте с シ. | The short strokes line up along the top. Do not confuse it with シ.
+! ナ ニ ヌ ネ ノ
+! ハ ヒ フ ヘ ホ
+--
+テスト | テスト | test, sinov | sınav, test | тест | test
+ノート | ノート | daftar | defter | тетрадь | notebook
+ナイフ | ナイフ | pichoq | bıçak | нож | knife
+タクシー | タクシー | taksi | taksi | такси | taxi
+コーヒー | コーヒー | qahva | kahve | кофе | coffee
+セーター | セーター | sviter | kazak | свитер | sweater
+ネクタイ | ネクタイ | galstuk | kravat | галстук | tie
+スーツケース | スーツケース | chamadon | valiz | чемодан | suitcase
+
+@ Katakana 3 | Katakana 3 | Катакана 3 | Katakana 3
+! マ ミ ム メ モ
+! ヤ ユ ヨ
+! ラ リ ル レ ロ
+! ワ ヲ ン
+* ヲ | Zamonaviy yozuvda deyarli uchramaydi. | Günümüz yazısında neredeyse hiç görülmez. | В современном письме почти не встречается. | Almost never seen in modern writing.
+* ン | ソ bilan adashtirmang: ンda uzun chiziq pastdan yuqoriga yoziladi. | ソ ile karıştırmayın: ンda uzun çizgi aşağıdan yukarı yazılır. | Не путайте с ソ: в ン длинная черта пишется снизу вверх. | Do not confuse it with ソ: the long stroke of ン is written upwards.
+--
+ホテル | ホテル | mehmonxona | otel | отель | hotel
+レストラン | レストラン | restoran | restoran | ресторан | restaurant
+トイレ | トイレ | hojatxona | tuvalet | туалет | toilet
+カメラ | カメラ | kamera, fotoapparat | fotoğraf makinesi | фотоаппарат | camera
+ミルク | ミルク | sut | süt | молоко | milk
+ラーメン | ラーメン | ramen (lagʻmonga oʻxshash ovqat) | ramen (erişte çorbası) | рамэн (суп с лапшой) | ramen
+メール | メール | elektron xat | e-posta | электронное письмо | email
+タオル | タオル | sochiq | havlu | полотенце | towel
+レモン | レモン | limon | limon | лимон | lemon
+エアコン | エアコン | konditsioner | klima | кондиционер | air conditioner
+
+@ Katakana 4 | Katakana 4 | Катакана 4 | Katakana 4
+! ガ ギ グ ゲ ゴ
+! ザ ジ ズ ゼ ゾ
+! ダ ヂ ヅ デ ド
+! バ ビ ブ ベ ボ
+! パ ピ プ ペ ポ
+--
+バス | バス | avtobus | otobüs | автобус | bus
+テレビ | テレビ | televizor | televizyon | телевизор | television
+パン | パン | non | ekmek | хлеб | bread
+ドア | ドア | eshik | kapı | дверь | door
+ビザ | ビザ | viza | vize | виза | visa
+ゲーム | ゲーム | oʻyin | oyun | игра | game
+パスポート | パスポート | pasport | pasaport | паспорт | passport
+アルバイト | アルバイト | qisman ish, qoʻshimcha ish | yarı zamanlı iş | подработка | part-time job
+デザイン | デザイン | dizayn | tasarım | дизайн | design
+
+@ Katakana 5 | Katakana 5 | Катакана 5 | Katakana 5
+=qoida | Kichik ャ, ュ, ョ va ッ hiraganadagi kabi ishlaydi. Kichik ァ, ィ, ェ, ォ esa chet tovushlarini yozadi: ファ = fa. | Küçük ャ, ュ, ョ ve ッ hiraganadaki gibi çalışır. Küçük ァ, ィ, ェ, ォ yabancı sesleri yazar: ファ = fa. | Маленькие ャ, ュ, ョ и ッ работают так же, как в хирагане. Маленькие ァ, ィ, ェ, ォ передают иностранные звуки: ファ = фа. | Small ャ, ュ, ョ and ッ work as in hiragana. Small ァ, ィ, ェ, ォ write foreign sounds: ファ = fa.
+! キャ キュ キョ シャ シュ ショ チャ チュ チョ ジャ ジュ ジョ
+! ファ フィ フェ フォ ティ ディ ウィ ウェ チェ ジェ シェ
+--
+シャツ | シャツ | koʻylak | gömlek | рубашка | shirt
+ジュース | ジュース | sharbat | meyve suyu | сок | juice
+ニュース | ニュース | yangiliklar | haberler | новости | news
+メニュー | メニュー | menyu | menü | меню | menu
+チョコレート | チョコレート | shokolad | çikolata | шоколад | chocolate
+コンピューター | コンピューター | kompyuter | bilgisayar | компьютер | computer
+ベッド | ベッド | karavot | yatak | кровать | bed
+サッカー | サッカー | futbol | futbol | футбол | football
+インターネット | インターネット | internet | internet | интернет | internet
+--
+カフェ | カフェ | kafe | kafe | кафе | café
+フォーク | フォーク | sanchqi | çatal | вилка | fork
+ソファー | ソファー | divan | kanepe | диван | sofa
+パーティー | パーティー | ziyofat, bazm | parti | вечеринка | party
+チェック | チェック | tekshiruv | kontrol | проверка | check
+ウズベキスタン | ウズベキスタン | Oʻzbekiston | Özbekistan | Узбекистан | Uzbekistan
+トルコ | トルコ | Turkiya | Türkiye | Турция | Türkiye
+
+@ Kanji 1: sonlar | Kanji 1: sayılar | Кандзи 1: числа | Kanji 1: numbers
+=qoida | Kanji maʼnoni bildiradi. Koʻp kanjining ikki xil oʻqilishi bor: yakka soʻzda yaponcha, qoʻshma soʻzda xitoycha oʻqilish koʻp uchraydi. | Kanji anlam taşır. Çoğu kanjinin iki okunuşu vardır: tek başına çoğunlukla Japonca, birleşik kelimede çoğunlukla Çince kökenli okunuş kullanılır. | Кандзи передаёт значение. У многих кандзи два чтения: отдельно чаще японское, в составных словах чаще китайское. | A kanji carries meaning. Most have two readings: usually the Japanese one when alone and the Chinese-based one in compounds.
+一 | いち | bir | bir | один | one
+二 | に | ikki | iki | два | two
+三 | さん | uch | üç | три | three
+四 | よん | toʻrt | dört | четыре | four || «shi» deb ham oʻqiladi. | «şi» diye de okunur. | Читается также «щи». | Also read “shi”.
+五 | ご | besh | beş | пять | five
+六 | ろく | olti | altı | шесть | six
+七 | なな | yetti | yedi | семь | seven || «shichi» deb ham oʻqiladi. | «şiçi» diye de okunur. | Читается также «щичи». | Also read “shichi”.
+八 | はち | sakkiz | sekiz | восемь | eight
+九 | きゅう | toʻqqiz | dokuz | девять | nine || «ku» deb ham oʻqiladi: 九時 (kuji). | «ku» diye de okunur: 九時 (kuji). | Читается также «ку»: 九時 (кудзи). | Also read “ku”: 九時 (kuji).
+十 | じゅう | oʻn | on | десять | ten
+--
+百 | ひゃく | yuz (100) | yüz | сто | hundred
+千 | せん | ming | bin | тысяча | thousand
+一万 | いちまん | oʻn ming | on bin | десять тысяч | ten thousand || 万 = 10 000. Yaponcha katta sonlar shu birlikda sanaladi. | 万 = 10.000. Japoncada büyük sayılar bu birimle sayılır. | 万 = 10 000. Большие числа считают этой единицей. | 万 = 10,000. Large numbers are counted in this unit.
+千円 | せんえん | ming iyena | bin yen | тысяча иен | a thousand yen
+三百 | さんびゃく | uch yuz | üç yüz | триста | three hundred || «hyaku» bu yerda «byaku»ga aylanadi. | «hyaku» burada «byaku» olur. | Здесь «хяку» меняется на «бяку». | Here “hyaku” changes to “byaku”.
+一つ | ひとつ | bitta (narsa) | bir tane | одна штука | one (thing)
+二つ | ふたつ | ikkita (narsa) | iki tane | две штуки | two (things)
+一人 | ひとり | bir kishi; yolgʻiz | bir kişi; yalnız | один человек; один | one person; alone
+二人 | ふたり | ikki kishi | iki kişi | два человека | two people
+
+@ Kanji 2: vaqt | Kanji 2: zaman | Кандзи 2: время | Kanji 2: time
+日 | ひ | quyosh; kun | güneş; gün | солнце; день | sun; day
+月 | つき | oy | ay | луна; месяц | moon
+火 | ひ | olov | ateş | огонь | fire
+水 | みず | suv | su | вода | water
+木 | き | daraxt | ağaç | дерево | tree
+お金 | おかね | pul | para | деньги | money || 金 — oltin, metall, pul. | 金: altın, metal, para. | 金 — золото, металл, деньги. | 金 means gold, metal, money.
+土 | つち | tuproq | toprak | земля, почва | soil
+--
+月曜日 | げつようび | dushanba | pazartesi | понедельник | Monday || Hafta kunlari osmon jismlari va unsurlar bilan ataladi: oy, olov, suv, daraxt, metall, tuproq, quyosh. | Günler gök cisimleri ve elementlerle adlandırılır: ay, ateş, su, ağaç, metal, toprak, güneş. | Дни недели названы по светилам и стихиям: луна, огонь, вода, дерево, металл, земля, солнце. | Weekdays are named after the moon, fire, water, wood, metal, earth and the sun.
+火曜日 | かようび | seshanba | salı | вторник | Tuesday
+水曜日 | すいようび | chorshanba | çarşamba | среда | Wednesday
+木曜日 | もくようび | payshanba | perşembe | четверг | Thursday
+金曜日 | きんようび | juma | cuma | пятница | Friday
+土曜日 | どようび | shanba | cumartesi | суббота | Saturday
+日曜日 | にちようび | yakshanba | pazar | воскресенье | Sunday
+--
+今 | いま | hozir | şimdi | сейчас | now
+今日 | きょう | bugun | bugün | сегодня | today || Alohida oʻqiladigan soʻz: belgilar boʻyicha oʻqilmaydi. | Özel okunuş: işaretlere göre okunmaz. | Особое чтение: не складывается из чтений знаков. | A special reading, not the sum of its signs.
+今年 | ことし | bu yil | bu yıl | этот год | this year
+毎日 | まいにち | har kuni | her gün | каждый день | every day
+時間 | じかん | vaqt; soat | zaman; saat | время; час | time; hour
+一時 | いちじ | soat bir | saat bir | один час (время) | one o'clock
+五分 | ごふん | besh daqiqa | beş dakika | пять минут | five minutes
+半分 | はんぶん | yarmi | yarısı | половина | half
+一年 | いちねん | bir yil | bir yıl | один год | one year
+
+@ Kanji 3: tabiat va odamlar | Kanji 3: doğa ve insanlar | Кандзи 3: природа и люди | Kanji 3: nature and people
+山 | やま | togʻ | dağ | гора | mountain || Uch choʻqqili togʻ shaklidan kelib chiqqan. | Üç tepeli dağ şeklinden gelir. | Знак произошёл от рисунка трёх вершин. | It comes from a picture of three peaks.
+川 | かわ | daryo | nehir | река | river
+雨 | あめ | yomgʻir | yağmur | дождь | rain
+空 | そら | osmon | gökyüzü | небо | sky
+花 | はな | gul | çiçek | цветок | flower
+森 | もり | oʻrmon | orman | лес | forest || Uchta daraxt (木) = oʻrmon. | Üç ağaç (木) = orman. | Три дерева (木) = лес. | Three trees (木) = forest.
+田 | た | sholi dalasi | pirinç tarlası | рисовое поле | rice field
+石 | いし | tosh | taş | камень | stone
+天気 | てんき | ob-havo | hava durumu | погода | weather
+--
+人 | ひと | odam | insan | человек | person
+男の人 | おとこのひと=otoko no hito | erkak kishi | erkek | мужчина | man || 男 = dala (田) + kuch (力). | 男 = tarla (田) + güç (力). | 男 = поле (田) + сила (力). | 男 = field (田) + strength (力).
+女の人 | おんなのひと=onna no hito | ayol kishi | kadın | женщина | woman
+子ども | こども | bola | çocuk | ребёнок | child
+父 | ちち | otam | babam | мой отец | my father || Oʻz otangiz haqida. Birovning otasi: お父さん. | Kendi babanız için. Başkasının babası: お父さん. | О своём отце. О чужом: お父さん. | For your own father. Someone else's: お父さん.
+母 | はは | onam | annem | моя мать | my mother
+友だち | ともだち | doʻst | arkadaş | друг | friend
+名前 | なまえ | ism | isim | имя | name
+口 | くち | ogʻiz | ağız | рот | mouth
+目 | め | koʻz | göz | глаз | eye
+耳 | みみ | quloq | kulak | ухо | ear
+手 | て | qoʻl | el | рука (кисть) | hand
+足 | あし | oyoq | ayak | нога | foot, leg
+
+@ Kanji 4: joy va yoʻnalish | Kanji 4: yer ve yön | Кандзи 4: место и направление | Kanji 4: place and direction
+上 | うえ | tepa, ust | üst | верх | top
+下 | した | past, ost | alt | низ | bottom
+中 | なか | ichi | iç | внутри | inside
+外 | そと | tashqari | dış | снаружи | outside
+前 | まえ | old | ön | перед | front
+後ろ | うしろ | orqa | arka | сзади | behind
+右 | みぎ | oʻng | sağ | право | right
+左 | ひだり | chap | sol | лево | left
+--
+北 | きた | shimol | kuzey | север | north
+南 | みなみ | janub | güney | юг | south
+東 | ひがし | sharq | doğu | восток | east
+西 | にし | gʻarb | batı | запад | west
+東京 | とうきょう | Tokio | Tokyo | Токио | Tokyo || Soʻzma-soʻz «sharqiy poytaxt». | Kelime anlamı «doğu başkenti». | Дословно «восточная столица». | Literally “eastern capital”.
+--
+駅 | えき | bekat, vokzal | istasyon | станция | station
+道 | みち | yoʻl | yol | дорога | road
+店 | みせ | doʻkon | dükkân | магазин | shop
+国 | くに | mamlakat | ülke | страна | country
+日本 | にほん | Yaponiya | Japonya | Япония | Japan
+学校 | がっこう | maktab | okul | школа | school
+会社 | かいしゃ | kompaniya | şirket | компания | company
+病院 | びょういん | kasalxona | hastane | больница | hospital
+入口 | いりぐち | kirish joyi | giriş | вход | entrance || Koʻchada koʻp uchraydigan yozuv. | Sokakta sık görülen bir yazı. | Частая надпись на улице. | A sign you will often see.
+出口 | でぐち | chiqish joyi | çıkış | выход | exit
+
+@ Kanji 5: feʼllar | Kanji 5: fiiller | Кандзи 5: глаголы | Kanji 5: verbs
+=qoida | Feʼlda oʻzak kanji bilan, oʻzgaradigan oxiri hiragana bilan yoziladi: 食べる → 食べます. | Fiilin kökü kanji ile, değişen sonu hiragana ile yazılır: 食べる → 食べます. | Корень глагола пишется кандзи, а изменяемая часть хираганой: 食べる → 食べます. | The verb stem is written in kanji and the changing ending in hiragana: 食べる → 食べます.
+行く | いく | bormoq | gitmek | идти, ехать | to go
+来る | くる | kelmoq | gelmek | приходить | to come
+見る | みる | koʻrmoq | görmek, bakmak | смотреть, видеть | to see
+聞く | きく | tinglamoq; soʻramoq | dinlemek; sormak | слушать; спрашивать | to listen; to ask || 聞 = eshik (門) ichida quloq (耳). | 聞 = kapı (門) içinde kulak (耳). | 聞 = ухо (耳) внутри ворот (門). | 聞 = an ear (耳) inside a gate (門).
+読む | よむ | oʻqimoq | okumak | читать | to read
+書く | かく | yozmoq | yazmak | писать | to write
+話す | はなす | gapirmoq | konuşmak | говорить | to speak
+食べる | たべる | yemoq | yemek | есть | to eat
+飲む | のむ | ichmoq | içmek | пить | to drink
+--
+買う | かう | sotib olmoq | satın almak | покупать | to buy
+休む | やすむ | dam olmoq | dinlenmek | отдыхать | to rest || 休 = odam (人) daraxt (木) yonida. | 休 = ağacın (木) yanında insan (人). | 休 = человек (人) у дерева (木). | 休 = a person (人) by a tree (木).
+会う | あう | uchrashmoq | buluşmak | встречаться | to meet
+出る | でる | chiqmoq | çıkmak | выходить | to go out
+入る | はいる | kirmoq | girmek | входить | to enter
+立つ | たつ | turmoq (tik) | ayakta durmak | стоять, вставать | to stand
+待つ | まつ | kutmoq | beklemek | ждать | to wait
+使う | つかう | ishlatmoq | kullanmak | использовать | to use
+働く | はたらく | ishlamoq | çalışmak | работать | to work
+分かる | わかる | tushunmoq | anlamak | понимать | to understand
+
+@ Kanji 6: sifatlar va soʻzlar | Kanji 6: sıfatlar ve kelimeler | Кандзи 6: прилагательные и слова | Kanji 6: adjectives and words
+大きい | おおきい | katta | büyük | большой | big
+小さい | ちいさい | kichik | küçük | маленький | small
+高い | たかい | baland; qimmat | yüksek; pahalı | высокий; дорогой | high; expensive
+安い | やすい | arzon | ucuz | дешёвый | cheap
+新しい | あたらしい | yangi | yeni | новый | new
+古い | ふるい | eski | eski | старый (о вещах) | old
+長い | ながい | uzun | uzun | длинный | long
+白い | しろい | oq | beyaz | белый | white
+黒い | くろい | qora | siyah | чёрный | black
+多い | おおい | koʻp | çok | много | many
+少ない | すくない | kam | az | мало | few
+明るい | あかるい | yorugʻ | aydınlık | светлый | bright || 明 = quyosh (日) + oy (月). | 明 = güneş (日) + ay (月). | 明 = солнце (日) + луна (月). | 明 = sun (日) + moon (月).
+--
+本 | ほん | kitob | kitap | книга | book
+車 | くるま | mashina | araba | машина | car
+電車 | でんしゃ | elektr poyezd | tren (elektrikli) | электричка | train
+電話 | でんわ | telefon | telefon | телефон | telephone
+学生 | がくせい | talaba | öğrenci | студент | student
+先生 | せんせい | oʻqituvchi | öğretmen | учитель | teacher
+日本語 | にほんご | yapon tili | Japonca | японский язык | Japanese language
+英語 | えいご | ingliz tili | İngilizce | английский язык | English language
+仕事 | しごと | ish | iş | работа | work

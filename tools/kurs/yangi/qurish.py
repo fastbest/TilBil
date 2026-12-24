@@ -2,6 +2,7 @@
 """yangi/<til>.txt + umumiy.txt + suhbat.json + b2.json -> ../<til>/toliq.json   (python3 yangi/qurish.py [til ...])
 <til>.txt:  =N birlik gaplari / ...   =sN suhbat: nom [/ boshqa odam] / qatorlar ...   =bN B2: nom / 30 qator   =g N|bN | uz | tr | ru | en | misol ;; misol"""
 import json, os, re, sys, collections
+from harf import yozuv
 D = os.path.dirname(os.path.abspath(__file__)); K = os.path.join(D, "..")
 NOM = {"de": ("Nemis tili", "Almanca", "Немецкий", "German"), "fr": ("Fransuz tili", "Fransızca", "Французский", "French"), "es": ("Ispan tili", "İspanyolca", "Испанский", "Spanish"),
        "it": ("Italyan tili", "İtalyanca", "Итальянский", "Italian"), "pt": ("Portugal tili", "Portekizce", "Португальский", "Portuguese"), "zh": ("Xitoy tili", "Çince", "Китайский", "Chinese"), "ja": ("Yapon tili", "Japonca", "Японский", "Japanese")}
@@ -99,6 +100,8 @@ def qur(til):
                     else: v["kana"], v["oq"] = r
                 [qosh(a) for a in v.values()]
         qosh([J["birliklar"], J["suhbatlar"], J["b2"]])
+    y = yozuv(til, xato)
+    if y: J["yozuv"] = y
     os.makedirs(os.path.join(K, til), exist_ok=True)
     json.dump(J, open(os.path.join(K, til, "toliq.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(til, "ibora", sum(len(d) for v in J["birliklar"] for d in v["darslar"]), "suhbat", len(J["suhbatlar"]), "b2", len(J["b2"]), "qoida", len(J["qoidalar"]), "muammo:", x[0]); return x[0]

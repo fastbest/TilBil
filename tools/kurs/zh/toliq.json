@@ -14511,5 +14511,2478 @@
     "想一想，从前连一句简单的问候你都觉得难。"
    ]
   }
+ ],
+ "yozuv": [
+  {
+   "id": "zh_y1",
+   "cefr": "A1",
+   "tur": "pinyin",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Tonlar",
+    "tr": "Tonlar",
+    "ru": "Тоны",
+    "en": "Tones"
+   },
+   "qoida": {
+    "uz": "Xitoychada boʻgʻinning ohangi maʼnoni oʻzgartiradi. Toʻrtta ton bor: 1 — baland va tekis, 2 — koʻtariluvchi, 3 — pastga tushib koʻtariluvchi, 4 — keskin tushuvchi. Belgisiz boʻgʻin qisqa va tonsiz oʻqiladi.",
+    "tr": "Çincede hecenin ezgisi anlamı değiştirir. Dört ton vardır: 1 yüksek ve düz, 2 yükselen, 3 alçalıp yükselen, 4 sertçe düşen. İşaretsiz hece kısa ve tonsuz okunur.",
+    "ru": "В китайском мелодия слога меняет значение. Тонов четыре: 1 — высокий ровный, 2 — восходящий, 3 — нисходяще-восходящий, 4 — резко падающий. Слог без знака читается коротко, без тона.",
+    "en": "In Chinese the melody of a syllable changes its meaning. There are four tones: 1 high and level, 2 rising, 3 dipping, 4 sharply falling. A syllable with no mark is short and toneless."
+   },
+   "darslar": [
+    [
+     {
+      "id": "zh_y1_1",
+      "matn": "妈",
+      "uz": "ona",
+      "tr": "anne",
+      "ru": "мама",
+      "en": "mom",
+      "oq": "mā",
+      "izoh": {
+       "uz": "1-ton: baland va tekis.",
+       "tr": "1. ton: yüksek ve düz.",
+       "ru": "1-й тон: высокий и ровный.",
+       "en": "Tone 1: high and level."
+      }
+     },
+     {
+      "id": "zh_y1_2",
+      "matn": "麻",
+      "uz": "kanop",
+      "tr": "kenevir",
+      "ru": "конопля",
+      "en": "hemp",
+      "oq": "má",
+      "izoh": {
+       "uz": "2-ton: «Nima?» deb soʻragandek koʻtariladi.",
+       "tr": "2. ton: «Efendim?» der gibi yükselir.",
+       "ru": "2-й тон: поднимается, как в вопросе «Что?».",
+       "en": "Tone 2: rises, as when asking “What?”."
+      }
+     },
+     {
+      "id": "zh_y1_3",
+      "matn": "马",
+      "uz": "ot",
+      "tr": "at",
+      "ru": "лошадь",
+      "en": "horse",
+      "oq": "mǎ",
+      "izoh": {
+       "uz": "3-ton: ovoz pastga tushadi, soʻng koʻtariladi.",
+       "tr": "3. ton: ses alçalır, sonra yükselir.",
+       "ru": "3-й тон: голос опускается, затем поднимается.",
+       "en": "Tone 3: the voice dips, then rises."
+      }
+     },
+     {
+      "id": "zh_y1_4",
+      "matn": "骂",
+      "uz": "soʻkmoq",
+      "tr": "azarlamak",
+      "ru": "ругать",
+      "en": "to scold",
+      "oq": "mà",
+      "izoh": {
+       "uz": "4-ton: qisqa va keskin tushadi.",
+       "tr": "4. ton: kısa ve sert düşer.",
+       "ru": "4-й тон: коротко и резко падает.",
+       "en": "Tone 4: short and sharply falling."
+      }
+     },
+     {
+      "id": "zh_y1_5",
+      "matn": "吗",
+      "uz": "soʻroq yuklamasi",
+      "tr": "soru eki",
+      "ru": "вопросительная частица",
+      "en": "question particle",
+      "oq": "ma",
+      "izoh": {
+       "uz": "Tonsiz: qisqa va yengil.",
+       "tr": "Tonsuz: kısa ve hafif.",
+       "ru": "Без тона: коротко и легко.",
+       "en": "Toneless: short and light."
+      }
+     }
+    ],
+    [
+     {
+      "id": "zh_y1_6",
+      "matn": "汤",
+      "uz": "shoʻrva",
+      "tr": "çorba",
+      "ru": "суп",
+      "en": "soup",
+      "oq": "tāng"
+     },
+     {
+      "id": "zh_y1_7",
+      "matn": "糖",
+      "uz": "shakar; konfet",
+      "tr": "şeker",
+      "ru": "сахар; конфета",
+      "en": "sugar; candy",
+      "oq": "táng",
+      "izoh": {
+       "uz": "Tonga eʼtibor bering: «shoʻrva» emas, «shakar».",
+       "tr": "Tona dikkat: «çorba» değil, «şeker».",
+       "ru": "Следите за тоном: не «суп», а «сахар».",
+       "en": "Mind the tone: not “soup” but “sugar”."
+      }
+     },
+     {
+      "id": "zh_y1_8",
+      "matn": "买",
+      "uz": "sotib olmoq",
+      "tr": "satın almak",
+      "ru": "покупать",
+      "en": "to buy",
+      "oq": "mǎi"
+     },
+     {
+      "id": "zh_y1_9",
+      "matn": "卖",
+      "uz": "sotmoq",
+      "tr": "satmak",
+      "ru": "продавать",
+      "en": "to sell",
+      "oq": "mài",
+      "izoh": {
+       "uz": "Faqat ton farq qiladi: mǎi — olmoq, mài — sotmoq.",
+       "tr": "Yalnızca ton farklı: mǎi almak, mài satmak.",
+       "ru": "Отличается только тон: mǎi — покупать, mài — продавать.",
+       "en": "Only the tone differs: mǎi is buy, mài is sell."
+      }
+     },
+     {
+      "id": "zh_y1_10",
+      "matn": "书",
+      "uz": "kitob",
+      "tr": "kitap",
+      "ru": "книга",
+      "en": "book",
+      "oq": "shū"
+     },
+     {
+      "id": "zh_y1_11",
+      "matn": "树",
+      "uz": "daraxt",
+      "tr": "ağaç",
+      "ru": "дерево",
+      "en": "tree",
+      "oq": "shù"
+     }
+    ],
+    [
+     {
+      "id": "zh_y1_12",
+      "matn": "你好",
+      "uz": "salom",
+      "tr": "merhaba",
+      "ru": "привет",
+      "en": "hello",
+      "oq": "nǐhǎo",
+      "izoh": {
+       "uz": "Ikkita 3-ton yonma-yon kelsa, birinchisi 2-ton boʻlib oʻqiladi: níhǎo.",
+       "tr": "İki 3. ton yan yana gelirse birincisi 2. ton okunur: níhǎo.",
+       "ru": "Если рядом два третьих тона, первый читается вторым: níhǎo.",
+       "en": "When two third tones meet, the first is read as tone 2: níhǎo."
+      }
+     },
+     {
+      "id": "zh_y1_13",
+      "matn": "不是",
+      "uz": "emas",
+      "tr": "değil",
+      "ru": "не является",
+      "en": "is not",
+      "oq": "bùshì",
+      "izoh": {
+       "uz": "4-ton oldida «bù» 2-ton boʻladi: búshì.",
+       "tr": "4. tonun önünde «bù» 2. ton olur: búshì.",
+       "ru": "Перед 4-м тоном «bù» читается вторым: búshì.",
+       "en": "Before a fourth tone “bù” becomes tone 2: búshì."
+      }
+     },
+     {
+      "id": "zh_y1_14",
+      "matn": "一个",
+      "uz": "bitta",
+      "tr": "bir tane",
+      "ru": "один, одна штука",
+      "en": "one (item)",
+      "oq": "yīgè",
+      "izoh": {
+       "uz": "«yī» 4-ton oldida 2-ton (yí), boshqa tonlar oldida 4-ton (yì) boʻladi.",
+       "tr": "«yī» 4. tonun önünde 2. ton (yí), diğer tonların önünde 4. ton (yì) olur.",
+       "ru": "«yī» перед 4-м тоном читается вторым (yí), перед остальными — четвёртым (yì).",
+       "en": "“yī” becomes tone 2 (yí) before a fourth tone and tone 4 (yì) before the others."
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "id": "zh_y2",
+   "cefr": "A1",
+   "tur": "pinyin",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Pinyin 1: oddiy tovushlar",
+    "tr": "Pinyin 1: basit sesler",
+    "ru": "Пиньинь 1: простые звуки",
+    "en": "Pinyin 1: simple sounds"
+   },
+   "qoida": {
+    "uz": "Pinyin — xitoycha oʻqilishning lotin yozuvi. b, d, g jarangsiz va yengil, p, t, k esa kuchli nafas bilan aytiladi.",
+    "tr": "Pinyin, Çince okunuşun Latin harfli yazımıdır. b, d, g hafif ve nefessiz; p, t, k ise güçlü nefesle söylenir.",
+    "ru": "Пиньинь — запись чтения латиницей. b, d, g произносятся слабо и без придыхания, p, t, k — с сильным выдохом.",
+    "en": "Pinyin writes Chinese sounds in Latin letters. b, d, g are light with no puff of air; p, t, k come with a strong puff."
+   },
+   "darslar": [
+    [
+     {
+      "id": "zh_y2_1",
+      "matn": "八",
+      "uz": "sakkiz",
+      "tr": "sekiz",
+      "ru": "восемь",
+      "en": "eight",
+      "oq": "bā",
+      "izoh": {
+       "uz": "b: jarangsiz, nafassiz.",
+       "tr": "b: nefessiz, hafif «p»ye yakın.",
+       "ru": "b: слабое «п» без придыхания.",
+       "en": "b: like a “p” with no puff of air."
+      }
+     },
+     {
+      "id": "zh_y2_2",
+      "matn": "怕",
+      "uz": "qoʻrqmoq",
+      "tr": "korkmak",
+      "ru": "бояться",
+      "en": "to fear",
+      "oq": "pà",
+      "izoh": {
+       "uz": "p: kuchli nafas bilan.",
+       "tr": "p: güçlü nefesle.",
+       "ru": "p: «п» с сильным выдохом.",
+       "en": "p: with a strong puff of air."
+      }
+     },
+     {
+      "id": "zh_y2_3",
+      "matn": "门",
+      "uz": "eshik",
+      "tr": "kapı",
+      "ru": "дверь",
+      "en": "door",
+      "oq": "mén"
+     },
+     {
+      "id": "zh_y2_4",
+      "matn": "饭",
+      "uz": "ovqat; guruch",
+      "tr": "yemek; pilav",
+      "ru": "еда; рис",
+      "en": "meal; rice",
+      "oq": "fàn"
+     },
+     {
+      "id": "zh_y2_5",
+      "matn": "大",
+      "uz": "katta",
+      "tr": "büyük",
+      "ru": "большой",
+      "en": "big",
+      "oq": "dà",
+      "izoh": {
+       "uz": "d: nafassiz, yengil «t».",
+       "tr": "d: nefessiz, hafif «t».",
+       "ru": "d: слабое «т» без придыхания.",
+       "en": "d: like a “t” with no puff of air."
+      }
+     },
+     {
+      "id": "zh_y2_6",
+      "matn": "他",
+      "uz": "u (erkak kishi)",
+      "tr": "o (erkek)",
+      "ru": "он",
+      "en": "he",
+      "oq": "tā",
+      "izoh": {
+       "uz": "t: kuchli nafas bilan.",
+       "tr": "t: güçlü nefesle.",
+       "ru": "t: «т» с сильным выдохом.",
+       "en": "t: with a strong puff of air."
+      }
+     },
+     {
+      "id": "zh_y2_7",
+      "matn": "你",
+      "uz": "sen",
+      "tr": "sen",
+      "ru": "ты",
+      "en": "you",
+      "oq": "nǐ"
+     },
+     {
+      "id": "zh_y2_8",
+      "matn": "路",
+      "uz": "yoʻl",
+      "tr": "yol",
+      "ru": "дорога",
+      "en": "road",
+      "oq": "lù"
+     }
+    ],
+    [
+     {
+      "id": "zh_y2_9",
+      "matn": "高",
+      "uz": "baland",
+      "tr": "yüksek, uzun boylu",
+      "ru": "высокий",
+      "en": "tall, high",
+      "oq": "gāo",
+      "izoh": {
+       "uz": "g: nafassiz, yengil «k».",
+       "tr": "g: nefessiz, hafif «k».",
+       "ru": "g: слабое «к» без придыхания.",
+       "en": "g: like a “k” with no puff of air."
+      }
+     },
+     {
+      "id": "zh_y2_10",
+      "matn": "看",
+      "uz": "koʻrmoq, qaramoq",
+      "tr": "bakmak, izlemek",
+      "ru": "смотреть",
+      "en": "to look, watch",
+      "oq": "kàn",
+      "izoh": {
+       "uz": "k: kuchli nafas bilan.",
+       "tr": "k: güçlü nefesle.",
+       "ru": "k: «к» с сильным выдохом.",
+       "en": "k: with a strong puff of air."
+      }
+     },
+     {
+      "id": "zh_y2_11",
+      "matn": "喝",
+      "uz": "ichmoq",
+      "tr": "içmek",
+      "ru": "пить",
+      "en": "to drink",
+      "oq": "hē",
+      "izoh": {
+       "uz": "h: oʻzbekcha «x»ga yaqin. e: «oʻ» bilan «a» orasidagi tovush.",
+       "tr": "h: boğazdan gelen «h». e: «ı» ile «a» arası.",
+       "ru": "h: как русское «х». e: среднее между «э» и «ы».",
+       "en": "h: a rough “h”. e: like the vowel in “duh”."
+      }
+     },
+     {
+      "id": "zh_y2_12",
+      "matn": "五",
+      "uz": "besh",
+      "tr": "beş",
+      "ru": "пять",
+      "en": "five",
+      "oq": "wǔ"
+     },
+     {
+      "id": "zh_y2_13",
+      "matn": "女",
+      "uz": "ayol",
+      "tr": "kadın",
+      "ru": "женщина",
+      "en": "woman",
+      "oq": "nǚ",
+      "izoh": {
+       "uz": "ü: turkcha «ü» kabi: lablar «u», til «i» holatida.",
+       "tr": "ü: Türkçe «ü» gibi.",
+       "ru": "ü: губы как для «у», язык как для «и».",
+       "en": "ü: say “ee” with rounded lips."
+      }
+     },
+     {
+      "id": "zh_y2_14",
+      "matn": "绿",
+      "uz": "yashil",
+      "tr": "yeşil",
+      "ru": "зелёный",
+      "en": "green",
+      "oq": "lǜ"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "zh_y3",
+   "cefr": "A1",
+   "tur": "pinyin",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Pinyin 2: qiyin undoshlar",
+    "tr": "Pinyin 2: zor ünsüzler",
+    "ru": "Пиньинь 2: трудные согласные",
+    "en": "Pinyin 2: difficult consonants"
+   },
+   "qoida": {
+    "uz": "j, q, x — til oldinda, lablar yoyiq, yumshoq tovushlar. zh, ch, sh, r — til uchi orqaga qayriladi. z, c, s — til uchi tishlarga yaqin.",
+    "tr": "j, q, x: dil önde, dudaklar yayık, yumuşak sesler. zh, ch, sh, r: dil ucu geriye kıvrılır. z, c, s: dil ucu dişlere yakın.",
+    "ru": "j, q, x — мягкие, губы растянуты. zh, ch, sh, r — кончик языка загнут назад. z, c, s — кончик языка у зубов.",
+    "en": "j, q, x are soft, with spread lips. zh, ch, sh, r are made with the tongue tip curled back. z, c, s are made with the tip near the teeth."
+   },
+   "darslar": [
+    [
+     {
+      "id": "zh_y3_1",
+      "matn": "家",
+      "uz": "uy; oila",
+      "tr": "ev; aile",
+      "ru": "дом; семья",
+      "en": "home; family",
+      "oq": "jiā",
+      "izoh": {
+       "uz": "j: yumshoq «j», nafassiz.",
+       "tr": "j: yumuşak «c», nefessiz.",
+       "ru": "j: мягкое «цзь».",
+       "en": "j: a soft “j”."
+      }
+     },
+     {
+      "id": "zh_y3_2",
+      "matn": "七",
+      "uz": "yetti",
+      "tr": "yedi",
+      "ru": "семь",
+      "en": "seven",
+      "oq": "qī",
+      "izoh": {
+       "uz": "q: yumshoq «ch», kuchli nafas bilan.",
+       "tr": "q: yumuşak «ç», güçlü nefesle.",
+       "ru": "q: мягкое «ць» с сильным выдохом.",
+       "en": "q: a soft “ch” with a puff of air."
+      }
+     },
+     {
+      "id": "zh_y3_3",
+      "matn": "西",
+      "uz": "gʻarb",
+      "tr": "batı",
+      "ru": "запад",
+      "en": "west",
+      "oq": "xī",
+      "izoh": {
+       "uz": "x: juda yumshoq «sh».",
+       "tr": "x: çok yumuşak «ş».",
+       "ru": "x: мягкое «сь».",
+       "en": "x: a very soft “sh”."
+      }
+     },
+     {
+      "id": "zh_y3_4",
+      "matn": "去",
+      "uz": "bormoq",
+      "tr": "gitmek",
+      "ru": "идти, ехать",
+      "en": "to go",
+      "oq": "qù",
+      "izoh": {
+       "uz": "j, q, x va y dan keyin «u» doim «ü» deb oʻqiladi.",
+       "tr": "j, q, x ve y sonrasında «u» her zaman «ü» okunur.",
+       "ru": "После j, q, x и y буква «u» всегда читается как «ü».",
+       "en": "After j, q, x and y the letter “u” is always read “ü”."
+      }
+     }
+    ],
+    [
+     {
+      "id": "zh_y3_5",
+      "matn": "中",
+      "uz": "oʻrta",
+      "tr": "orta",
+      "ru": "середина",
+      "en": "middle",
+      "oq": "zhōng",
+      "izoh": {
+       "uz": "zh: til uchi orqada, nafassiz.",
+       "tr": "zh: dil ucu geride, «c»ye yakın.",
+       "ru": "zh: твёрдое «чж».",
+       "en": "zh: like “j” with the tongue curled back."
+      }
+     },
+     {
+      "id": "zh_y3_6",
+      "matn": "吃",
+      "uz": "yemoq",
+      "tr": "yemek",
+      "ru": "есть",
+      "en": "to eat",
+      "oq": "chī",
+      "izoh": {
+       "uz": "ch: til uchi orqada, kuchli nafas bilan.",
+       "tr": "ch: dil ucu geride, güçlü nefesle «ç».",
+       "ru": "ch: твёрдое «ч» с выдохом.",
+       "en": "ch: “ch” with the tongue curled back."
+      }
+     },
+     {
+      "id": "zh_y3_7",
+      "matn": "是",
+      "uz": "boʻlmoq (…dir)",
+      "tr": "olmak (…dir)",
+      "ru": "быть, являться",
+      "en": "to be",
+      "oq": "shì",
+      "izoh": {
+       "uz": "sh: til uchi orqada. «i» bu yerda «i» emas, qisqa «ı».",
+       "tr": "sh: dil ucu geride «ş». Buradaki «i», «ı» gibidir.",
+       "ru": "sh: твёрдое «ш». «i» здесь звучит как «ы».",
+       "en": "sh: “sh” with the tongue curled back. The “i” here is not “ee”."
+      }
+     },
+     {
+      "id": "zh_y3_8",
+      "matn": "热",
+      "uz": "issiq",
+      "tr": "sıcak",
+      "ru": "жаркий, горячий",
+      "en": "hot",
+      "oq": "rè",
+      "izoh": {
+       "uz": "r: «j» (jurnal) bilan «r» orasida.",
+       "tr": "r: «j» ile «r» arası.",
+       "ru": "r: между «ж» и «р».",
+       "en": "r: between “r” and the “s” in “pleasure”."
+      }
+     }
+    ],
+    [
+     {
+      "id": "zh_y3_9",
+      "matn": "做",
+      "uz": "qilmoq",
+      "tr": "yapmak",
+      "ru": "делать",
+      "en": "to do",
+      "oq": "zuò",
+      "izoh": {
+       "uz": "z: «dz», nafassiz.",
+       "tr": "z: «dz» gibi, nefessiz.",
+       "ru": "z: «цз».",
+       "en": "z: like “ds” in “kids”."
+      }
+     },
+     {
+      "id": "zh_y3_10",
+      "matn": "菜",
+      "uz": "taom; sabzavot",
+      "tr": "yemek; sebze",
+      "ru": "блюдо; овощи",
+      "en": "dish; vegetable",
+      "oq": "cài",
+      "izoh": {
+       "uz": "c: «ts», kuchli nafas bilan. «k» emas!",
+       "tr": "c: «ts», güçlü nefesle. «k» veya «c» değil!",
+       "ru": "c: «ц» с выдохом, не «к»!",
+       "en": "c: “ts” with a puff of air, never “k”."
+      }
+     },
+     {
+      "id": "zh_y3_11",
+      "matn": "三",
+      "uz": "uch",
+      "tr": "üç",
+      "ru": "три",
+      "en": "three",
+      "oq": "sān"
+     },
+     {
+      "id": "zh_y3_12",
+      "matn": "字",
+      "uz": "ieroglif, harf",
+      "tr": "karakter, yazı",
+      "ru": "иероглиф",
+      "en": "character",
+      "oq": "zì",
+      "izoh": {
+       "uz": "z, c, s dan keyin «i» qisqa «ı» deb oʻqiladi.",
+       "tr": "z, c, s sonrasında «i», «ı» okunur.",
+       "ru": "После z, c, s «i» читается как «ы».",
+       "en": "After z, c, s the “i” is a buzzing sound, not “ee”."
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "id": "zh_y4",
+   "cefr": "A1",
+   "tur": "pinyin",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Pinyin 3: qoʻshma unlilar",
+    "tr": "Pinyin 3: birleşik ünlüler",
+    "ru": "Пиньинь 3: сложные гласные",
+    "en": "Pinyin 3: compound vowels"
+   },
+   "qoida": null,
+   "darslar": [
+    [
+     {
+      "id": "zh_y4_1",
+      "matn": "爱",
+      "uz": "sevmoq",
+      "tr": "sevmek",
+      "ru": "любить",
+      "en": "to love",
+      "oq": "ài",
+      "izoh": {
+       "uz": "ai",
+       "tr": "ai",
+       "ru": "ai: «ай»",
+       "en": "ai: as in “eye”"
+      }
+     },
+     {
+      "id": "zh_y4_2",
+      "matn": "黑",
+      "uz": "qora",
+      "tr": "siyah",
+      "ru": "чёрный",
+      "en": "black",
+      "oq": "hēi",
+      "izoh": {
+       "uz": "ei",
+       "tr": "ei: «ey»",
+       "ru": "ei: «эй»",
+       "en": "ei: as in “day”"
+      }
+     },
+     {
+      "id": "zh_y4_3",
+      "matn": "好",
+      "uz": "yaxshi",
+      "tr": "iyi",
+      "ru": "хороший",
+      "en": "good",
+      "oq": "hǎo",
+      "izoh": {
+       "uz": "ao",
+       "tr": "ao",
+       "ru": "ao: «ао»",
+       "en": "ao: as in “how”"
+      }
+     },
+     {
+      "id": "zh_y4_4",
+      "matn": "走",
+      "uz": "yurmoq, ketmoq",
+      "tr": "yürümek, gitmek",
+      "ru": "идти, уходить",
+      "en": "to walk, leave",
+      "oq": "zǒu",
+      "izoh": {
+       "uz": "ou",
+       "tr": "ou",
+       "ru": "ou: «оу»",
+       "en": "ou: as in “go”"
+      }
+     },
+     {
+      "id": "zh_y4_5",
+      "matn": "谢",
+      "uz": "minnatdor boʻlmoq",
+      "tr": "teşekkür etmek",
+      "ru": "благодарить",
+      "en": "to thank",
+      "oq": "xiè",
+      "izoh": {
+       "uz": "ie: «iye»",
+       "tr": "ie: «iye»",
+       "ru": "ie: «е»",
+       "en": "ie: “yeh”"
+      }
+     },
+     {
+      "id": "zh_y4_6",
+      "matn": "小",
+      "uz": "kichik",
+      "tr": "küçük",
+      "ru": "маленький",
+      "en": "small",
+      "oq": "xiǎo",
+      "izoh": {
+       "uz": "iao: «yao»",
+       "tr": "iao: «yao»",
+       "ru": "iao: «яо»",
+       "en": "iao: “yow”"
+      }
+     },
+     {
+      "id": "zh_y4_7",
+      "matn": "六",
+      "uz": "olti",
+      "tr": "altı",
+      "ru": "шесть",
+      "en": "six",
+      "oq": "liù",
+      "izoh": {
+       "uz": "iu: «iou» deb oʻqiladi, «o» qisqa.",
+       "tr": "iu: kısa bir «o» ile «iou» okunur.",
+       "ru": "iu: читается «иоу».",
+       "en": "iu: said “yo”."
+      }
+     },
+     {
+      "id": "zh_y4_8",
+      "matn": "多",
+      "uz": "koʻp",
+      "tr": "çok",
+      "ru": "много",
+      "en": "many",
+      "oq": "duō",
+      "izoh": {
+       "uz": "uo: «uo»",
+       "tr": "uo: «uo»",
+       "ru": "uo: «уо»",
+       "en": "uo: “waw”"
+      }
+     },
+     {
+      "id": "zh_y4_9",
+      "matn": "贵",
+      "uz": "qimmat",
+      "tr": "pahalı",
+      "ru": "дорогой",
+      "en": "expensive",
+      "oq": "guì",
+      "izoh": {
+       "uz": "ui: «uey» deb oʻqiladi.",
+       "tr": "ui: «uey» okunur.",
+       "ru": "ui: читается «уэй».",
+       "en": "ui: said “way”."
+      }
+     },
+     {
+      "id": "zh_y4_10",
+      "matn": "快",
+      "uz": "tez",
+      "tr": "hızlı",
+      "ru": "быстрый",
+      "en": "fast",
+      "oq": "kuài",
+      "izoh": {
+       "uz": "uai: «uay»",
+       "tr": "uai: «uay»",
+       "ru": "uai: «уай»",
+       "en": "uai: “why”"
+      }
+     },
+     {
+      "id": "zh_y4_11",
+      "matn": "月",
+      "uz": "oy",
+      "tr": "ay",
+      "ru": "луна; месяц",
+      "en": "moon; month",
+      "oq": "yuè",
+      "izoh": {
+       "uz": "üe: «ü» + «e»",
+       "tr": "üe: «üe»",
+       "ru": "üe: «юэ»",
+       "en": "üe: “ü” + “eh”"
+      }
+     }
+    ],
+    [
+     {
+      "id": "zh_y4_12",
+      "matn": "山",
+      "uz": "togʻ",
+      "tr": "dağ",
+      "ru": "гора",
+      "en": "mountain",
+      "oq": "shān",
+      "izoh": {
+       "uz": "an: til uchi bilan yakunlanadi.",
+       "tr": "an: dil ucuyla biter.",
+       "ru": "an: «ань», кончик языка у зубов.",
+       "en": "an: ends with the tongue tip."
+      }
+     },
+     {
+      "id": "zh_y4_13",
+      "matn": "上",
+      "uz": "tepa; chiqmoq",
+      "tr": "üst; çıkmak",
+      "ru": "верх; подниматься",
+      "en": "up; to go up",
+      "oq": "shàng",
+      "izoh": {
+       "uz": "ang: burun orqali yakunlanadi.",
+       "tr": "ang: genizden biter.",
+       "ru": "ang: «ан», звук уходит в нос.",
+       "en": "ang: ends in the nose, as in “song”."
+      }
+     },
+     {
+      "id": "zh_y4_14",
+      "matn": "人",
+      "uz": "odam",
+      "tr": "insan",
+      "ru": "человек",
+      "en": "person",
+      "oq": "rén",
+      "izoh": {
+       "uz": "en",
+       "tr": "en: «ın»",
+       "ru": "en: «энь»",
+       "en": "en: as in “taken”"
+      }
+     },
+     {
+      "id": "zh_y4_15",
+      "matn": "冷",
+      "uz": "sovuq",
+      "tr": "soğuk",
+      "ru": "холодный",
+      "en": "cold",
+      "oq": "lěng",
+      "izoh": {
+       "uz": "eng",
+       "tr": "eng: «ıng»",
+       "ru": "eng: «эн» в нос",
+       "en": "eng: as in “sung”"
+      }
+     },
+     {
+      "id": "zh_y4_16",
+      "matn": "东",
+      "uz": "sharq",
+      "tr": "doğu",
+      "ru": "восток",
+      "en": "east",
+      "oq": "dōng",
+      "izoh": {
+       "uz": "ong: «ung»ga yaqin.",
+       "tr": "ong: «ung»a yakın.",
+       "ru": "ong: «ун» в нос.",
+       "en": "ong: close to “oong”."
+      }
+     },
+     {
+      "id": "zh_y4_17",
+      "matn": "天",
+      "uz": "osmon; kun",
+      "tr": "gökyüzü; gün",
+      "ru": "небо; день",
+      "en": "sky; day",
+      "oq": "tiān",
+      "izoh": {
+       "uz": "ian: «ien» deb oʻqiladi.",
+       "tr": "ian: «yen» okunur.",
+       "ru": "ian: читается «ень».",
+       "en": "ian: said “yen”."
+      }
+     },
+     {
+      "id": "zh_y4_18",
+      "matn": "想",
+      "uz": "oʻylamoq; istamoq",
+      "tr": "düşünmek; istemek",
+      "ru": "думать; хотеть",
+      "en": "to think; want",
+      "oq": "xiǎng",
+      "izoh": {
+       "uz": "iang: «yang»",
+       "tr": "iang: «yang»",
+       "ru": "iang: «ян» в нос",
+       "en": "iang: “yahng”"
+      }
+     },
+     {
+      "id": "zh_y4_19",
+      "matn": "听",
+      "uz": "eshitmoq, tinglamoq",
+      "tr": "dinlemek",
+      "ru": "слушать",
+      "en": "to listen",
+      "oq": "tīng",
+      "izoh": {
+       "uz": "ing",
+       "tr": "ing",
+       "ru": "ing: «ин» в нос",
+       "en": "ing: as in “sing”"
+      }
+     },
+     {
+      "id": "zh_y4_20",
+      "matn": "远",
+      "uz": "uzoq",
+      "tr": "uzak",
+      "ru": "далёкий",
+      "en": "far",
+      "oq": "yuǎn",
+      "izoh": {
+       "uz": "üan: «ü» + «en»",
+       "tr": "üan: «üen»",
+       "ru": "üan: «юань»",
+       "en": "üan: “ü” + “en”"
+      }
+     },
+     {
+      "id": "zh_y4_21",
+      "matn": "春",
+      "uz": "bahor",
+      "tr": "ilkbahar",
+      "ru": "весна",
+      "en": "spring",
+      "oq": "chūn",
+      "izoh": {
+       "uz": "un: «uen», «e» qisqa.",
+       "tr": "un: kısa «ı» ile «uın».",
+       "ru": "un: «унь».",
+       "en": "un: “wun”."
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "id": "zh_y5",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Chiziqlar",
+    "tr": "Çizgiler",
+    "ru": "Черты",
+    "en": "Strokes"
+   },
+   "qoida": {
+    "uz": "Ierogliflar chiziqlardan tuziladi. Yozish tartibi: yuqoridan pastga, chapdan oʻngga; avval gorizontal, keyin vertikal; ramka ichi toʻldirilgach yopiladi.",
+    "tr": "Karakterler çizgilerden oluşur. Yazım sırası: yukarıdan aşağıya, soldan sağa; önce yatay, sonra dikey; çerçeve içi dolunca kapatılır.",
+    "ru": "Иероглифы состоят из черт. Порядок: сверху вниз, слева направо; сначала горизонтальная, потом вертикальная; рамку закрывают в конце.",
+    "en": "Characters are built from strokes. The order: top to bottom, left to right; horizontal before vertical; a frame is closed last."
+   },
+   "darslar": [
+    [
+     {
+      "id": "zh_y5_1",
+      "matn": "横",
+      "uz": "gorizontal chiziq 一",
+      "tr": "yatay çizgi 一",
+      "ru": "горизонтальная черта 一",
+      "en": "horizontal stroke 一",
+      "oq": "héng",
+      "izoh": {
+       "uz": "Chapdan oʻngga yoziladi.",
+       "tr": "Soldan sağa yazılır.",
+       "ru": "Пишется слева направо.",
+       "en": "Written left to right."
+      }
+     },
+     {
+      "id": "zh_y5_2",
+      "matn": "竖",
+      "uz": "vertikal chiziq 丨",
+      "tr": "dikey çizgi 丨",
+      "ru": "вертикальная черта 丨",
+      "en": "vertical stroke 丨",
+      "oq": "shù",
+      "izoh": {
+       "uz": "Yuqoridan pastga yoziladi.",
+       "tr": "Yukarıdan aşağıya yazılır.",
+       "ru": "Пишется сверху вниз.",
+       "en": "Written top to bottom."
+      }
+     },
+     {
+      "id": "zh_y5_3",
+      "matn": "撇",
+      "uz": "chapga tushuvchi 丿",
+      "tr": "sola inen 丿",
+      "ru": "откидная влево 丿",
+      "en": "left-falling stroke 丿",
+      "oq": "piě"
+     },
+     {
+      "id": "zh_y5_4",
+      "matn": "捺",
+      "uz": "oʻngga tushuvchi ㇏",
+      "tr": "sağa inen ㇏",
+      "ru": "откидная вправо ㇏",
+      "en": "right-falling stroke ㇏",
+      "oq": "nà"
+     },
+     {
+      "id": "zh_y5_5",
+      "matn": "点",
+      "uz": "nuqta 丶",
+      "tr": "nokta 丶",
+      "ru": "точка 丶",
+      "en": "dot 丶",
+      "oq": "diǎn"
+     },
+     {
+      "id": "zh_y5_6",
+      "matn": "提",
+      "uz": "yuqoriga koʻtariluvchi ㇀",
+      "tr": "yukarı kalkan ㇀",
+      "ru": "восходящая черта ㇀",
+      "en": "rising stroke ㇀",
+      "oq": "tí"
+     },
+     {
+      "id": "zh_y5_7",
+      "matn": "折",
+      "uz": "buriluvchi 𠃍",
+      "tr": "kırılan çizgi 𠃍",
+      "ru": "ломаная черта 𠃍",
+      "en": "turning stroke 𠃍",
+      "oq": "zhé"
+     },
+     {
+      "id": "zh_y5_8",
+      "matn": "钩",
+      "uz": "ilmoqli 亅",
+      "tr": "kancalı 亅",
+      "ru": "черта с крюком 亅",
+      "en": "hooked stroke 亅",
+      "oq": "gōu"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "zh_y6",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Ierogliflar 1: sonlar",
+    "tr": "Karakterler 1: sayılar",
+    "ru": "Иероглифы 1: числа",
+    "en": "Characters 1: numbers"
+   },
+   "qoida": null,
+   "darslar": [
+    [
+     {
+      "id": "zh_y6_1",
+      "matn": "一",
+      "uz": "bir",
+      "tr": "bir",
+      "ru": "один",
+      "en": "one",
+      "oq": "yī"
+     },
+     {
+      "id": "zh_y6_2",
+      "matn": "二",
+      "uz": "ikki",
+      "tr": "iki",
+      "ru": "два",
+      "en": "two",
+      "oq": "èr"
+     },
+     {
+      "id": "zh_y6_3",
+      "matn": "三",
+      "uz": "uch",
+      "tr": "üç",
+      "ru": "три",
+      "en": "three",
+      "oq": "sān"
+     },
+     {
+      "id": "zh_y6_4",
+      "matn": "四",
+      "uz": "toʻrt",
+      "tr": "dört",
+      "ru": "четыре",
+      "en": "four",
+      "oq": "sì"
+     },
+     {
+      "id": "zh_y6_5",
+      "matn": "五",
+      "uz": "besh",
+      "tr": "beş",
+      "ru": "пять",
+      "en": "five",
+      "oq": "wǔ"
+     },
+     {
+      "id": "zh_y6_6",
+      "matn": "六",
+      "uz": "olti",
+      "tr": "altı",
+      "ru": "шесть",
+      "en": "six",
+      "oq": "liù"
+     },
+     {
+      "id": "zh_y6_7",
+      "matn": "七",
+      "uz": "yetti",
+      "tr": "yedi",
+      "ru": "семь",
+      "en": "seven",
+      "oq": "qī"
+     },
+     {
+      "id": "zh_y6_8",
+      "matn": "八",
+      "uz": "sakkiz",
+      "tr": "sekiz",
+      "ru": "восемь",
+      "en": "eight",
+      "oq": "bā"
+     },
+     {
+      "id": "zh_y6_9",
+      "matn": "九",
+      "uz": "toʻqqiz",
+      "tr": "dokuz",
+      "ru": "девять",
+      "en": "nine",
+      "oq": "jiǔ"
+     },
+     {
+      "id": "zh_y6_10",
+      "matn": "十",
+      "uz": "oʻn",
+      "tr": "on",
+      "ru": "десять",
+      "en": "ten",
+      "oq": "shí"
+     }
+    ],
+    [
+     {
+      "id": "zh_y6_11",
+      "matn": "百",
+      "uz": "yuz (100)",
+      "tr": "yüz",
+      "ru": "сто",
+      "en": "hundred",
+      "oq": "bǎi"
+     },
+     {
+      "id": "zh_y6_12",
+      "matn": "千",
+      "uz": "ming",
+      "tr": "bin",
+      "ru": "тысяча",
+      "en": "thousand",
+      "oq": "qiān"
+     },
+     {
+      "id": "zh_y6_13",
+      "matn": "万",
+      "uz": "oʻn ming",
+      "tr": "on bin",
+      "ru": "десять тысяч",
+      "en": "ten thousand",
+      "oq": "wàn",
+      "izoh": {
+       "uz": "Katta sonlar minglab emas, oʻn minglab sanaladi.",
+       "tr": "Büyük sayılar binle değil, on binle sayılır.",
+       "ru": "Большие числа считают не тысячами, а десятками тысяч.",
+       "en": "Large numbers are counted in ten-thousands."
+      }
+     },
+     {
+      "id": "zh_y6_14",
+      "matn": "两",
+      "uz": "ikkita",
+      "tr": "iki tane",
+      "ru": "две штуки",
+      "en": "two (of something)",
+      "oq": "liǎng",
+      "izoh": {
+       "uz": "Narsa sanaganda 二 emas, 两 ishlatiladi: 两个.",
+       "tr": "Nesne sayarken 二 değil, 两 kullanılır: 两个.",
+       "ru": "При счёте предметов говорят не 二, а 两: 两个.",
+       "en": "Use 两, not 二, when counting things: 两个."
+      }
+     },
+     {
+      "id": "zh_y6_15",
+      "matn": "十二",
+      "uz": "oʻn ikki",
+      "tr": "on iki",
+      "ru": "двенадцать",
+      "en": "twelve",
+      "oq": "shí'èr",
+      "izoh": {
+       "uz": "10 + 2.",
+       "tr": "10 + 2.",
+       "ru": "10 + 2.",
+       "en": "10 + 2."
+      }
+     },
+     {
+      "id": "zh_y6_16",
+      "matn": "二十",
+      "uz": "yigirma",
+      "tr": "yirmi",
+      "ru": "двадцать",
+      "en": "twenty",
+      "oq": "èrshí",
+      "izoh": {
+       "uz": "2 × 10.",
+       "tr": "2 × 10.",
+       "ru": "2 × 10.",
+       "en": "2 × 10."
+      }
+     },
+     {
+      "id": "zh_y6_17",
+      "matn": "块",
+      "uz": "yuan (ogʻzaki); boʻlak",
+      "tr": "yuan (konuşmada); parça",
+      "ru": "юань (разг.); кусок",
+      "en": "yuan (spoken); piece",
+      "oq": "kuài"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "zh_y7",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Ierogliflar 2: rasmdan belgiga",
+    "tr": "Karakterler 2: resimden işarete",
+    "ru": "Иероглифы 2: от рисунка к знаку",
+    "en": "Characters 2: from picture to sign"
+   },
+   "qoida": {
+    "uz": "Eng qadimgi belgilar narsaning rasmidan kelib chiqqan. Ular boshqa ierogliflarning qismi boʻlib ham keladi.",
+    "tr": "En eski karakterler nesnelerin resminden gelir. Bunlar başka karakterlerin parçası da olur.",
+    "ru": "Самые древние знаки произошли от рисунков. Они же входят в состав других иероглифов.",
+    "en": "The oldest characters began as pictures. They also serve as parts of other characters."
+   },
+   "darslar": [
+    [
+     {
+      "id": "zh_y7_1",
+      "matn": "日",
+      "uz": "quyosh; kun",
+      "tr": "güneş; gün",
+      "ru": "солнце; день",
+      "en": "sun; day",
+      "oq": "rì"
+     },
+     {
+      "id": "zh_y7_2",
+      "matn": "月",
+      "uz": "oy",
+      "tr": "ay",
+      "ru": "луна; месяц",
+      "en": "moon; month",
+      "oq": "yuè"
+     },
+     {
+      "id": "zh_y7_3",
+      "matn": "山",
+      "uz": "togʻ",
+      "tr": "dağ",
+      "ru": "гора",
+      "en": "mountain",
+      "oq": "shān"
+     },
+     {
+      "id": "zh_y7_4",
+      "matn": "水",
+      "uz": "suv",
+      "tr": "su",
+      "ru": "вода",
+      "en": "water",
+      "oq": "shuǐ"
+     },
+     {
+      "id": "zh_y7_5",
+      "matn": "火",
+      "uz": "olov",
+      "tr": "ateş",
+      "ru": "огонь",
+      "en": "fire",
+      "oq": "huǒ"
+     },
+     {
+      "id": "zh_y7_6",
+      "matn": "木",
+      "uz": "daraxt, yogʻoch",
+      "tr": "ağaç, odun",
+      "ru": "дерево",
+      "en": "tree, wood",
+      "oq": "mù"
+     },
+     {
+      "id": "zh_y7_7",
+      "matn": "土",
+      "uz": "tuproq",
+      "tr": "toprak",
+      "ru": "земля, почва",
+      "en": "soil",
+      "oq": "tǔ"
+     },
+     {
+      "id": "zh_y7_8",
+      "matn": "石",
+      "uz": "tosh",
+      "tr": "taş",
+      "ru": "камень",
+      "en": "stone",
+      "oq": "shí"
+     },
+     {
+      "id": "zh_y7_9",
+      "matn": "田",
+      "uz": "dala",
+      "tr": "tarla",
+      "ru": "поле",
+      "en": "field",
+      "oq": "tián"
+     },
+     {
+      "id": "zh_y7_10",
+      "matn": "雨",
+      "uz": "yomgʻir",
+      "tr": "yağmur",
+      "ru": "дождь",
+      "en": "rain",
+      "oq": "yǔ"
+     }
+    ],
+    [
+     {
+      "id": "zh_y7_11",
+      "matn": "人",
+      "uz": "odam",
+      "tr": "insan",
+      "ru": "человек",
+      "en": "person",
+      "oq": "rén"
+     },
+     {
+      "id": "zh_y7_12",
+      "matn": "口",
+      "uz": "ogʻiz",
+      "tr": "ağız",
+      "ru": "рот",
+      "en": "mouth",
+      "oq": "kǒu"
+     },
+     {
+      "id": "zh_y7_13",
+      "matn": "手",
+      "uz": "qoʻl",
+      "tr": "el",
+      "ru": "рука",
+      "en": "hand",
+      "oq": "shǒu"
+     },
+     {
+      "id": "zh_y7_14",
+      "matn": "目",
+      "uz": "koʻz",
+      "tr": "göz",
+      "ru": "глаз",
+      "en": "eye",
+      "oq": "mù",
+      "izoh": {
+       "uz": "Hozirgi tilda «koʻz» — 眼睛; 目 koʻproq qoʻshma soʻzlarda keladi.",
+       "tr": "Günümüzde «göz» 眼睛 denir; 目 daha çok birleşik kelimelerde geçer.",
+       "ru": "Сейчас «глаз» — 眼睛; 目 встречается в составных словах.",
+       "en": "Today “eye” is 眼睛; 目 appears mostly in compounds."
+      }
+     },
+     {
+      "id": "zh_y7_15",
+      "matn": "心",
+      "uz": "yurak",
+      "tr": "kalp",
+      "ru": "сердце",
+      "en": "heart",
+      "oq": "xīn"
+     },
+     {
+      "id": "zh_y7_16",
+      "matn": "门",
+      "uz": "eshik",
+      "tr": "kapı",
+      "ru": "дверь",
+      "en": "door",
+      "oq": "mén"
+     },
+     {
+      "id": "zh_y7_17",
+      "matn": "车",
+      "uz": "mashina",
+      "tr": "araba",
+      "ru": "машина",
+      "en": "car, vehicle",
+      "oq": "chē"
+     }
+    ],
+    [
+     {
+      "id": "zh_y7_18",
+      "matn": "林",
+      "uz": "daraxtzor",
+      "tr": "koru",
+      "ru": "роща",
+      "en": "grove",
+      "oq": "lín",
+      "izoh": {
+       "uz": "Ikkita daraxt (木).",
+       "tr": "İki ağaç (木).",
+       "ru": "Два дерева (木).",
+       "en": "Two trees (木)."
+      }
+     },
+     {
+      "id": "zh_y7_19",
+      "matn": "森",
+      "uz": "qalin oʻrmon",
+      "tr": "sık orman",
+      "ru": "густой лес",
+      "en": "dense forest",
+      "oq": "sēn",
+      "izoh": {
+       "uz": "Uchta daraxt (木). «Oʻrmon» soʻzi: 森林.",
+       "tr": "Üç ağaç (木). «Orman» kelimesi: 森林.",
+       "ru": "Три дерева (木). Слово «лес»: 森林.",
+       "en": "Three trees (木). The word for forest: 森林."
+      }
+     },
+     {
+      "id": "zh_y7_20",
+      "matn": "明",
+      "uz": "yorugʻ",
+      "tr": "aydınlık",
+      "ru": "светлый",
+      "en": "bright",
+      "oq": "míng",
+      "izoh": {
+       "uz": "Quyosh (日) + oy (月).",
+       "tr": "Güneş (日) + ay (月).",
+       "ru": "Солнце (日) + луна (月).",
+       "en": "Sun (日) + moon (月)."
+      }
+     },
+     {
+      "id": "zh_y7_21",
+      "matn": "休",
+      "uz": "dam olmoq",
+      "tr": "dinlenmek",
+      "ru": "отдыхать",
+      "en": "to rest",
+      "oq": "xiū",
+      "izoh": {
+       "uz": "Odam (亻) daraxt (木) yonida.",
+       "tr": "Ağacın (木) yanında insan (亻).",
+       "ru": "Человек (亻) у дерева (木).",
+       "en": "A person (亻) by a tree (木)."
+      }
+     },
+     {
+      "id": "zh_y7_22",
+      "matn": "男",
+      "uz": "erkak",
+      "tr": "erkek",
+      "ru": "мужчина",
+      "en": "man",
+      "oq": "nán",
+      "izoh": {
+       "uz": "Dala (田) + kuch (力).",
+       "tr": "Tarla (田) + güç (力).",
+       "ru": "Поле (田) + сила (力).",
+       "en": "Field (田) + strength (力)."
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "id": "zh_y8",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Ierogliflar 3: kalitlar",
+    "tr": "Karakterler 3: anahtarlar",
+    "ru": "Иероглифы 3: ключи",
+    "en": "Characters 3: radicals"
+   },
+   "qoida": {
+    "uz": "Koʻp ieroglif ikki qismdan iborat: kalit maʼnoga, ikkinchi qism oʻqilishiga ishora qiladi. Masalan 妈: 女 (ayol) + 马 (mǎ).",
+    "tr": "Çoğu karakter iki parçadan oluşur: anahtar anlamı, diğer parça okunuşu sezdirir. Örneğin 妈: 女 (kadın) + 马 (mǎ).",
+    "ru": "Большинство иероглифов состоит из двух частей: ключ намекает на значение, вторая часть на чтение. Например, 妈: 女 (женщина) + 马 (mǎ).",
+    "en": "Most characters have two parts: the radical hints at the meaning, the other part at the sound. For example 妈: 女 (woman) + 马 (mǎ)."
+   },
+   "darslar": [
+    [
+     {
+      "id": "zh_y8_1",
+      "matn": "他",
+      "uz": "u (erkak kishi)",
+      "tr": "o (erkek)",
+      "ru": "он",
+      "en": "he",
+      "oq": "tā",
+      "izoh": {
+       "uz": "Kalit 亻: odam.",
+       "tr": "Anahtar 亻: insan.",
+       "ru": "Ключ 亻: человек.",
+       "en": "Radical 亻: person."
+      }
+     },
+     {
+      "id": "zh_y8_2",
+      "matn": "住",
+      "uz": "yashamoq",
+      "tr": "oturmak, ikamet etmek",
+      "ru": "жить, проживать",
+      "en": "to live",
+      "oq": "zhù",
+      "izoh": {
+       "uz": "Kalit 亻: odam.",
+       "tr": "Anahtar 亻: insan.",
+       "ru": "Ключ 亻: человек.",
+       "en": "Radical 亻: person."
+      }
+     },
+     {
+      "id": "zh_y8_3",
+      "matn": "她",
+      "uz": "u (ayol kishi)",
+      "tr": "o (kadın)",
+      "ru": "она",
+      "en": "she",
+      "oq": "tā",
+      "izoh": {
+       "uz": "Kalit 女: ayol. 他 bilan bir xil oʻqiladi.",
+       "tr": "Anahtar 女: kadın. 他 ile aynı okunur.",
+       "ru": "Ключ 女: женщина. Читается так же, как 他.",
+       "en": "Radical 女: woman. Sounds the same as 他."
+      }
+     },
+     {
+      "id": "zh_y8_4",
+      "matn": "好",
+      "uz": "yaxshi",
+      "tr": "iyi",
+      "ru": "хороший",
+      "en": "good",
+      "oq": "hǎo",
+      "izoh": {
+       "uz": "Ayol (女) + bola (子).",
+       "tr": "Kadın (女) + çocuk (子).",
+       "ru": "Женщина (女) + ребёнок (子).",
+       "en": "Woman (女) + child (子)."
+      }
+     }
+    ],
+    [
+     {
+      "id": "zh_y8_5",
+      "matn": "河",
+      "uz": "daryo",
+      "tr": "nehir",
+      "ru": "река",
+      "en": "river",
+      "oq": "hé",
+      "izoh": {
+       "uz": "Kalit 氵: suv.",
+       "tr": "Anahtar 氵: su.",
+       "ru": "Ключ 氵: вода.",
+       "en": "Radical 氵: water."
+      }
+     },
+     {
+      "id": "zh_y8_6",
+      "matn": "海",
+      "uz": "dengiz",
+      "tr": "deniz",
+      "ru": "море",
+      "en": "sea",
+      "oq": "hǎi",
+      "izoh": {
+       "uz": "Kalit 氵: suv.",
+       "tr": "Anahtar 氵: su.",
+       "ru": "Ключ 氵: вода.",
+       "en": "Radical 氵: water."
+      }
+     },
+     {
+      "id": "zh_y8_7",
+      "matn": "洗",
+      "uz": "yuvmoq",
+      "tr": "yıkamak",
+      "ru": "мыть",
+      "en": "to wash",
+      "oq": "xǐ",
+      "izoh": {
+       "uz": "Kalit 氵: suv.",
+       "tr": "Anahtar 氵: su.",
+       "ru": "Ключ 氵: вода.",
+       "en": "Radical 氵: water."
+      }
+     },
+     {
+      "id": "zh_y8_8",
+      "matn": "冷",
+      "uz": "sovuq",
+      "tr": "soğuk",
+      "ru": "холодный",
+      "en": "cold",
+      "oq": "lěng",
+      "izoh": {
+       "uz": "Kalit 冫: muz. Ikki chiziqcha, uchta emas.",
+       "tr": "Anahtar 冫: buz. Üç değil, iki çizgi.",
+       "ru": "Ключ 冫: лёд. Две черты, а не три.",
+       "en": "Radical 冫: ice. Two strokes, not three."
+      }
+     }
+    ],
+    [
+     {
+      "id": "zh_y8_9",
+      "matn": "说",
+      "uz": "gapirmoq",
+      "tr": "konuşmak, söylemek",
+      "ru": "говорить",
+      "en": "to speak",
+      "oq": "shuō",
+      "izoh": {
+       "uz": "Kalit 讠: nutq.",
+       "tr": "Anahtar 讠: söz.",
+       "ru": "Ключ 讠: речь.",
+       "en": "Radical 讠: speech."
+      }
+     },
+     {
+      "id": "zh_y8_10",
+      "matn": "语",
+      "uz": "til, nutq",
+      "tr": "dil",
+      "ru": "язык, речь",
+      "en": "language",
+      "oq": "yǔ",
+      "izoh": {
+       "uz": "Kalit 讠: nutq.",
+       "tr": "Anahtar 讠: söz.",
+       "ru": "Ключ 讠: речь.",
+       "en": "Radical 讠: speech."
+      }
+     },
+     {
+      "id": "zh_y8_11",
+      "matn": "请",
+      "uz": "marhamat, iltimos",
+      "tr": "lütfen",
+      "ru": "пожалуйста; просить",
+      "en": "please",
+      "oq": "qǐng",
+      "izoh": {
+       "uz": "Kalit 讠; 青 (qīng) oʻqilishini bildiradi.",
+       "tr": "Anahtar 讠; 青 (qīng) okunuşu verir.",
+       "ru": "Ключ 讠; 青 (qīng) подсказывает чтение.",
+       "en": "Radical 讠; 青 (qīng) gives the sound."
+      }
+     }
+    ],
+    [
+     {
+      "id": "zh_y8_12",
+      "matn": "打",
+      "uz": "urmoq; (telefon) qilmoq",
+      "tr": "vurmak; (telefon) etmek",
+      "ru": "бить; звонить",
+      "en": "to hit; to phone",
+      "oq": "dǎ",
+      "izoh": {
+       "uz": "Kalit 扌: qoʻl.",
+       "tr": "Anahtar 扌: el.",
+       "ru": "Ключ 扌: рука.",
+       "en": "Radical 扌: hand."
+      }
+     },
+     {
+      "id": "zh_y8_13",
+      "matn": "找",
+      "uz": "qidirmoq",
+      "tr": "aramak",
+      "ru": "искать",
+      "en": "to look for",
+      "oq": "zhǎo",
+      "izoh": {
+       "uz": "Kalit 扌: qoʻl.",
+       "tr": "Anahtar 扌: el.",
+       "ru": "Ключ 扌: рука.",
+       "en": "Radical 扌: hand."
+      }
+     },
+     {
+      "id": "zh_y8_14",
+      "matn": "忙",
+      "uz": "band",
+      "tr": "meşgul",
+      "ru": "занятый",
+      "en": "busy",
+      "oq": "máng",
+      "izoh": {
+       "uz": "Kalit 忄: yurak.",
+       "tr": "Anahtar 忄: kalp.",
+       "ru": "Ключ 忄: сердце.",
+       "en": "Radical 忄: heart."
+      }
+     },
+     {
+      "id": "zh_y8_15",
+      "matn": "想",
+      "uz": "oʻylamoq; istamoq",
+      "tr": "düşünmek; istemek",
+      "ru": "думать; хотеть",
+      "en": "to think; want",
+      "oq": "xiǎng",
+      "izoh": {
+       "uz": "Kalit 心 pastda: yurak.",
+       "tr": "Anahtar 心 altta: kalp.",
+       "ru": "Ключ 心 внизу: сердце.",
+       "en": "Radical 心 at the bottom: heart."
+      }
+     }
+    ],
+    [
+     {
+      "id": "zh_y8_16",
+      "matn": "花",
+      "uz": "gul",
+      "tr": "çiçek",
+      "ru": "цветок",
+      "en": "flower",
+      "oq": "huā",
+      "izoh": {
+       "uz": "Kalit 艹: oʻt-oʻlan; 化 (huà) oʻqilishini bildiradi.",
+       "tr": "Anahtar 艹: ot; 化 (huà) okunuşu verir.",
+       "ru": "Ключ 艹: трава; 化 (huà) подсказывает чтение.",
+       "en": "Radical 艹: grass; 化 (huà) gives the sound."
+      }
+     },
+     {
+      "id": "zh_y8_17",
+      "matn": "茶",
+      "uz": "choy",
+      "tr": "çay",
+      "ru": "чай",
+      "en": "tea",
+      "oq": "chá",
+      "izoh": {
+       "uz": "Kalit 艹: oʻt-oʻlan.",
+       "tr": "Anahtar 艹: ot.",
+       "ru": "Ключ 艹: трава.",
+       "en": "Radical 艹: grass."
+      }
+     },
+     {
+      "id": "zh_y8_18",
+      "matn": "饭",
+      "uz": "ovqat; guruch",
+      "tr": "yemek; pilav",
+      "ru": "еда; рис",
+      "en": "meal; rice",
+      "oq": "fàn",
+      "izoh": {
+       "uz": "Kalit 饣: ovqat; 反 (fǎn) oʻqilishini bildiradi.",
+       "tr": "Anahtar 饣: yemek; 反 (fǎn) okunuşu verir.",
+       "ru": "Ключ 饣: еда; 反 (fǎn) подсказывает чтение.",
+       "en": "Radical 饣: food; 反 (fǎn) gives the sound."
+      }
+     },
+     {
+      "id": "zh_y8_19",
+      "matn": "钱",
+      "uz": "pul",
+      "tr": "para",
+      "ru": "деньги",
+      "en": "money",
+      "oq": "qián",
+      "izoh": {
+       "uz": "Kalit 钅: metall.",
+       "tr": "Anahtar 钅: metal.",
+       "ru": "Ключ 钅: металл.",
+       "en": "Radical 钅: metal."
+      }
+     },
+     {
+      "id": "zh_y8_20",
+      "matn": "远",
+      "uz": "uzoq",
+      "tr": "uzak",
+      "ru": "далёкий",
+      "en": "far",
+      "oq": "yuǎn",
+      "izoh": {
+       "uz": "Kalit 辶: yurish; 元 (yuán) oʻqilishini bildiradi.",
+       "tr": "Anahtar 辶: yürümek; 元 (yuán) okunuşu verir.",
+       "ru": "Ключ 辶: движение; 元 (yuán) подсказывает чтение.",
+       "en": "Radical 辶: walking; 元 (yuán) gives the sound."
+      }
+     },
+     {
+      "id": "zh_y8_21",
+      "matn": "国",
+      "uz": "mamlakat",
+      "tr": "ülke",
+      "ru": "страна",
+      "en": "country",
+      "oq": "guó",
+      "izoh": {
+       "uz": "Ramka 囗: chegara.",
+       "tr": "Çerçeve 囗: sınır.",
+       "ru": "Рамка 囗: граница.",
+       "en": "Frame 囗: a border."
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "id": "zh_y9",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Ierogliflar 4: vaqt va joy",
+    "tr": "Karakterler 4: zaman ve yer",
+    "ru": "Иероглифы 4: время и место",
+    "en": "Characters 4: time and place"
+   },
+   "qoida": null,
+   "darslar": [
+    [
+     {
+      "id": "zh_y9_1",
+      "matn": "今天",
+      "uz": "bugun",
+      "tr": "bugün",
+      "ru": "сегодня",
+      "en": "today",
+      "oq": "jīntiān",
+      "izoh": {
+       "uz": "天 — kun: 今天 bugun, 明天 ertaga, 昨天 kecha.",
+       "tr": "天 gün demektir: 今天 bugün, 明天 yarın, 昨天 dün.",
+       "ru": "天 — день: 今天 сегодня, 明天 завтра, 昨天 вчера.",
+       "en": "天 means day: 今天 today, 明天 tomorrow, 昨天 yesterday."
+      }
+     },
+     {
+      "id": "zh_y9_2",
+      "matn": "明天",
+      "uz": "ertaga",
+      "tr": "yarın",
+      "ru": "завтра",
+      "en": "tomorrow",
+      "oq": "míngtiān"
+     },
+     {
+      "id": "zh_y9_3",
+      "matn": "昨天",
+      "uz": "kecha",
+      "tr": "dün",
+      "ru": "вчера",
+      "en": "yesterday",
+      "oq": "zuótiān"
+     },
+     {
+      "id": "zh_y9_4",
+      "matn": "年",
+      "uz": "yil",
+      "tr": "yıl",
+      "ru": "год",
+      "en": "year",
+      "oq": "nián"
+     },
+     {
+      "id": "zh_y9_5",
+      "matn": "现在",
+      "uz": "hozir",
+      "tr": "şimdi",
+      "ru": "сейчас",
+      "en": "now",
+      "oq": "xiànzài"
+     },
+     {
+      "id": "zh_y9_6",
+      "matn": "星期一",
+      "uz": "dushanba",
+      "tr": "pazartesi",
+      "ru": "понедельник",
+      "en": "Monday",
+      "oq": "xīngqīyī",
+      "izoh": {
+       "uz": "Hafta kunlari sanaladi: 星期一 (1), 星期二 (2) … 星期六 (6).",
+       "tr": "Günler sayıyla söylenir: 星期一 (1), 星期二 (2) … 星期六 (6).",
+       "ru": "Дни недели считают: 星期一 (1), 星期二 (2) … 星期六 (6).",
+       "en": "Weekdays are numbered: 星期一 (1), 星期二 (2) … 星期六 (6)."
+      }
+     },
+     {
+      "id": "zh_y9_7",
+      "matn": "星期天",
+      "uz": "yakshanba",
+      "tr": "pazar",
+      "ru": "воскресенье",
+      "en": "Sunday",
+      "oq": "xīngqītiān"
+     }
+    ],
+    [
+     {
+      "id": "zh_y9_8",
+      "matn": "上",
+      "uz": "tepa, ust",
+      "tr": "üst",
+      "ru": "верх",
+      "en": "up, on",
+      "oq": "shàng"
+     },
+     {
+      "id": "zh_y9_9",
+      "matn": "下",
+      "uz": "past, ost",
+      "tr": "alt",
+      "ru": "низ",
+      "en": "down, under",
+      "oq": "xià"
+     },
+     {
+      "id": "zh_y9_10",
+      "matn": "里",
+      "uz": "ichi",
+      "tr": "iç",
+      "ru": "внутри",
+      "en": "inside",
+      "oq": "lǐ"
+     },
+     {
+      "id": "zh_y9_11",
+      "matn": "外",
+      "uz": "tashqari",
+      "tr": "dış",
+      "ru": "снаружи",
+      "en": "outside",
+      "oq": "wài"
+     },
+     {
+      "id": "zh_y9_12",
+      "matn": "左",
+      "uz": "chap",
+      "tr": "sol",
+      "ru": "лево",
+      "en": "left",
+      "oq": "zuǒ"
+     },
+     {
+      "id": "zh_y9_13",
+      "matn": "右",
+      "uz": "oʻng",
+      "tr": "sağ",
+      "ru": "право",
+      "en": "right",
+      "oq": "yòu"
+     },
+     {
+      "id": "zh_y9_14",
+      "matn": "东",
+      "uz": "sharq",
+      "tr": "doğu",
+      "ru": "восток",
+      "en": "east",
+      "oq": "dōng"
+     },
+     {
+      "id": "zh_y9_15",
+      "matn": "西",
+      "uz": "gʻarb",
+      "tr": "batı",
+      "ru": "запад",
+      "en": "west",
+      "oq": "xī"
+     },
+     {
+      "id": "zh_y9_16",
+      "matn": "南",
+      "uz": "janub",
+      "tr": "güney",
+      "ru": "юг",
+      "en": "south",
+      "oq": "nán"
+     },
+     {
+      "id": "zh_y9_17",
+      "matn": "北",
+      "uz": "shimol",
+      "tr": "kuzey",
+      "ru": "север",
+      "en": "north",
+      "oq": "běi"
+     }
+    ],
+    [
+     {
+      "id": "zh_y9_18",
+      "matn": "中国",
+      "uz": "Xitoy",
+      "tr": "Çin",
+      "ru": "Китай",
+      "en": "China",
+      "oq": "Zhōngguó",
+      "izoh": {
+       "uz": "Soʻzma-soʻz «oʻrtadagi mamlakat».",
+       "tr": "Kelime anlamı «ortadaki ülke».",
+       "ru": "Дословно «срединное государство».",
+       "en": "Literally “middle country”."
+      }
+     },
+     {
+      "id": "zh_y9_19",
+      "matn": "北京",
+      "uz": "Pekin",
+      "tr": "Pekin",
+      "ru": "Пекин",
+      "en": "Beijing",
+      "oq": "Běijīng",
+      "izoh": {
+       "uz": "Soʻzma-soʻz «shimoliy poytaxt».",
+       "tr": "Kelime anlamı «kuzey başkenti».",
+       "ru": "Дословно «северная столица».",
+       "en": "Literally “northern capital”."
+      }
+     },
+     {
+      "id": "zh_y9_20",
+      "matn": "学校",
+      "uz": "maktab",
+      "tr": "okul",
+      "ru": "школа",
+      "en": "school",
+      "oq": "xuéxiào"
+     },
+     {
+      "id": "zh_y9_21",
+      "matn": "商店",
+      "uz": "doʻkon",
+      "tr": "mağaza",
+      "ru": "магазин",
+      "en": "shop",
+      "oq": "shāngdiàn"
+     },
+     {
+      "id": "zh_y9_22",
+      "matn": "医院",
+      "uz": "kasalxona",
+      "tr": "hastane",
+      "ru": "больница",
+      "en": "hospital",
+      "oq": "yīyuàn"
+     },
+     {
+      "id": "zh_y9_23",
+      "matn": "火车站",
+      "uz": "temir yoʻl vokzali",
+      "tr": "tren garı",
+      "ru": "железнодорожный вокзал",
+      "en": "railway station",
+      "oq": "huǒchēzhàn",
+      "izoh": {
+       "uz": "火 olov + 车 mashina = poyezd.",
+       "tr": "火 ateş + 车 araba = tren.",
+       "ru": "火 огонь + 车 повозка = поезд.",
+       "en": "火 fire + 车 vehicle = train."
+      }
+     },
+     {
+      "id": "zh_y9_24",
+      "matn": "入口",
+      "uz": "kirish joyi",
+      "tr": "giriş",
+      "ru": "вход",
+      "en": "entrance",
+      "oq": "rùkǒu"
+     },
+     {
+      "id": "zh_y9_25",
+      "matn": "出口",
+      "uz": "chiqish joyi",
+      "tr": "çıkış",
+      "ru": "выход",
+      "en": "exit",
+      "oq": "chūkǒu"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "zh_y10",
+   "cefr": "A1",
+   "tur": "yozuv",
+   "ikon": "pen-tool",
+   "nom": {
+    "uz": "Ierogliflar 5: harakat va sifat",
+    "tr": "Karakterler 5: eylem ve sıfat",
+    "ru": "Иероглифы 5: действия и признаки",
+    "en": "Characters 5: actions and qualities"
+   },
+   "qoida": {
+    "uz": "Xitoychada feʼl shaxs va zamon boʻyicha oʻzgarmaydi: 我吃, 你吃, 他吃.",
+    "tr": "Çincede fiil kişiye ve zamana göre değişmez: 我吃, 你吃, 他吃.",
+    "ru": "В китайском глагол не меняется по лицам и временам: 我吃, 你吃, 他吃.",
+    "en": "Chinese verbs do not change for person or tense: 我吃, 你吃, 他吃."
+   },
+   "darslar": [
+    [
+     {
+      "id": "zh_y10_1",
+      "matn": "是",
+      "uz": "boʻlmoq (…dir)",
+      "tr": "olmak (…dir)",
+      "ru": "быть, являться",
+      "en": "to be",
+      "oq": "shì"
+     },
+     {
+      "id": "zh_y10_2",
+      "matn": "有",
+      "uz": "bor, ega boʻlmoq",
+      "tr": "var, sahip olmak",
+      "ru": "иметь(ся)",
+      "en": "to have",
+      "oq": "yǒu"
+     },
+     {
+      "id": "zh_y10_3",
+      "matn": "来",
+      "uz": "kelmoq",
+      "tr": "gelmek",
+      "ru": "приходить",
+      "en": "to come",
+      "oq": "lái"
+     },
+     {
+      "id": "zh_y10_4",
+      "matn": "去",
+      "uz": "bormoq",
+      "tr": "gitmek",
+      "ru": "идти, ехать",
+      "en": "to go",
+      "oq": "qù"
+     },
+     {
+      "id": "zh_y10_5",
+      "matn": "看",
+      "uz": "koʻrmoq, qaramoq",
+      "tr": "bakmak, izlemek",
+      "ru": "смотреть",
+      "en": "to look, watch",
+      "oq": "kàn"
+     },
+     {
+      "id": "zh_y10_6",
+      "matn": "听",
+      "uz": "eshitmoq, tinglamoq",
+      "tr": "dinlemek",
+      "ru": "слушать",
+      "en": "to listen",
+      "oq": "tīng"
+     },
+     {
+      "id": "zh_y10_7",
+      "matn": "写",
+      "uz": "yozmoq",
+      "tr": "yazmak",
+      "ru": "писать",
+      "en": "to write",
+      "oq": "xiě"
+     },
+     {
+      "id": "zh_y10_8",
+      "matn": "读",
+      "uz": "oʻqimoq",
+      "tr": "okumak",
+      "ru": "читать",
+      "en": "to read",
+      "oq": "dú"
+     },
+     {
+      "id": "zh_y10_9",
+      "matn": "吃",
+      "uz": "yemoq",
+      "tr": "yemek",
+      "ru": "есть",
+      "en": "to eat",
+      "oq": "chī"
+     },
+     {
+      "id": "zh_y10_10",
+      "matn": "喝",
+      "uz": "ichmoq",
+      "tr": "içmek",
+      "ru": "пить",
+      "en": "to drink",
+      "oq": "hē"
+     },
+     {
+      "id": "zh_y10_11",
+      "matn": "买",
+      "uz": "sotib olmoq",
+      "tr": "satın almak",
+      "ru": "покупать",
+      "en": "to buy",
+      "oq": "mǎi"
+     },
+     {
+      "id": "zh_y10_12",
+      "matn": "坐",
+      "uz": "oʻtirmoq",
+      "tr": "oturmak",
+      "ru": "сидеть",
+      "en": "to sit",
+      "oq": "zuò"
+     },
+     {
+      "id": "zh_y10_13",
+      "matn": "学习",
+      "uz": "oʻrganmoq, oʻqimoq",
+      "tr": "öğrenmek, ders çalışmak",
+      "ru": "учиться",
+      "en": "to study",
+      "oq": "xuéxí"
+     },
+     {
+      "id": "zh_y10_14",
+      "matn": "工作",
+      "uz": "ishlamoq; ish",
+      "tr": "çalışmak; iş",
+      "ru": "работать; работа",
+      "en": "to work; job",
+      "oq": "gōngzuò"
+     }
+    ],
+    [
+     {
+      "id": "zh_y10_15",
+      "matn": "大",
+      "uz": "katta",
+      "tr": "büyük",
+      "ru": "большой",
+      "en": "big",
+      "oq": "dà"
+     },
+     {
+      "id": "zh_y10_16",
+      "matn": "小",
+      "uz": "kichik",
+      "tr": "küçük",
+      "ru": "маленький",
+      "en": "small",
+      "oq": "xiǎo"
+     },
+     {
+      "id": "zh_y10_17",
+      "matn": "多",
+      "uz": "koʻp",
+      "tr": "çok",
+      "ru": "много",
+      "en": "many",
+      "oq": "duō"
+     },
+     {
+      "id": "zh_y10_18",
+      "matn": "少",
+      "uz": "kam",
+      "tr": "az",
+      "ru": "мало",
+      "en": "few",
+      "oq": "shǎo"
+     },
+     {
+      "id": "zh_y10_19",
+      "matn": "新",
+      "uz": "yangi",
+      "tr": "yeni",
+      "ru": "новый",
+      "en": "new",
+      "oq": "xīn"
+     },
+     {
+      "id": "zh_y10_20",
+      "matn": "旧",
+      "uz": "eski",
+      "tr": "eski",
+      "ru": "старый (о вещах)",
+      "en": "old",
+      "oq": "jiù"
+     },
+     {
+      "id": "zh_y10_21",
+      "matn": "高",
+      "uz": "baland",
+      "tr": "yüksek, uzun boylu",
+      "ru": "высокий",
+      "en": "tall, high",
+      "oq": "gāo"
+     },
+     {
+      "id": "zh_y10_22",
+      "matn": "贵",
+      "uz": "qimmat",
+      "tr": "pahalı",
+      "ru": "дорогой",
+      "en": "expensive",
+      "oq": "guì"
+     },
+     {
+      "id": "zh_y10_23",
+      "matn": "快",
+      "uz": "tez",
+      "tr": "hızlı",
+      "ru": "быстрый",
+      "en": "fast",
+      "oq": "kuài"
+     },
+     {
+      "id": "zh_y10_24",
+      "matn": "慢",
+      "uz": "sekin",
+      "tr": "yavaş",
+      "ru": "медленный",
+      "en": "slow",
+      "oq": "màn"
+     },
+     {
+      "id": "zh_y10_25",
+      "matn": "红",
+      "uz": "qizil",
+      "tr": "kırmızı",
+      "ru": "красный",
+      "en": "red",
+      "oq": "hóng"
+     },
+     {
+      "id": "zh_y10_26",
+      "matn": "白",
+      "uz": "oq",
+      "tr": "beyaz",
+      "ru": "белый",
+      "en": "white",
+      "oq": "bái"
+     },
+     {
+      "id": "zh_y10_27",
+      "matn": "黑",
+      "uz": "qora",
+      "tr": "siyah",
+      "ru": "чёрный",
+      "en": "black",
+      "oq": "hēi"
+     }
+    ],
+    [
+     {
+      "id": "zh_y10_28",
+      "matn": "大人",
+      "uz": "katta yoshli odam",
+      "tr": "yetişkin",
+      "ru": "взрослый",
+      "en": "adult",
+      "oq": "dàrén",
+      "izoh": {
+       "uz": "大 katta + 人 odam.",
+       "tr": "大 büyük + 人 insan.",
+       "ru": "大 большой + 人 человек.",
+       "en": "大 big + 人 person."
+      }
+     },
+     {
+      "id": "zh_y10_29",
+      "matn": "大学",
+      "uz": "universitet",
+      "tr": "üniversite",
+      "ru": "университет",
+      "en": "university",
+      "oq": "dàxué",
+      "izoh": {
+       "uz": "大 katta + 学 oʻqish.",
+       "tr": "大 büyük + 学 öğrenim.",
+       "ru": "大 большой + 学 учёба.",
+       "en": "大 big + 学 study."
+      }
+     },
+     {
+      "id": "zh_y10_30",
+      "matn": "电话",
+      "uz": "telefon",
+      "tr": "telefon",
+      "ru": "телефон",
+      "en": "telephone",
+      "oq": "diànhuà",
+      "izoh": {
+       "uz": "电 elektr + 话 gap.",
+       "tr": "电 elektrik + 话 söz.",
+       "ru": "电 электричество + 话 речь.",
+       "en": "电 electricity + 话 speech."
+      }
+     },
+     {
+      "id": "zh_y10_31",
+      "matn": "电脑",
+      "uz": "kompyuter",
+      "tr": "bilgisayar",
+      "ru": "компьютер",
+      "en": "computer",
+      "oq": "diànnǎo",
+      "izoh": {
+       "uz": "电 elektr + 脑 miya.",
+       "tr": "电 elektrik + 脑 beyin.",
+       "ru": "电 электричество + 脑 мозг.",
+       "en": "电 electricity + 脑 brain."
+      }
+     },
+     {
+      "id": "zh_y10_32",
+      "matn": "手机",
+      "uz": "mobil telefon",
+      "tr": "cep telefonu",
+      "ru": "мобильный телефон",
+      "en": "mobile phone",
+      "oq": "shǒujī",
+      "izoh": {
+       "uz": "手 qoʻl + 机 mashina, qurilma.",
+       "tr": "手 el + 机 makine.",
+       "ru": "手 рука + 机 аппарат.",
+       "en": "手 hand + 机 machine."
+      }
+     }
+    ]
+   ]
+  }
  ]
 }
