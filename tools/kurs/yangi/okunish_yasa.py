@@ -15,8 +15,11 @@ def hamma(t):
     return list(dict.fromkeys(r))
 ISM = {"阿齐兹": "Āqízī", "玛迪娜": "Mǎdínà", "扎丽娜": "Zhālìnà", "萨尔多尔": "Sà'ěrduō'ěr", "贾苏尔": "Jiǎsū'ěr", "阿里": "Ālǐ", "艾谢": "Àixiè", "安集延": "Ānjíyán", "塔什干": "Tǎshígān", "撒马尔罕": "Sāmǎ'ěrhǎn", "雷吉斯坦": "Léijísītǎn",
        "乌兹别克斯坦": "Wūzībiékèsītǎn", "乌兹别克": "Wūzībiékè", "伊斯坦布尔": "Yīsītǎnbù'ěr", "土耳其": "Tǔ'ěrqí", "中国": "Zhōngguó", "中文": "Zhōngwén", "长城": "Chángchéng", "吉萨": "Jísà", "古希腊": "Gǔ Xīlà", "俄语": "Éyǔ", "英语": "Yīngyǔ"}
-QOL = {}  # soʻz -> pinyin (qoʻlda tuzatish)
-for w in list(ISM): jieba.add_word(w, 10**7)
+QOL = {"得": "de", "我得走了": "wǒ děi zǒu le", "说得对": "shuō de duì", "用得上": "yòng de shàng", "多长时间": "duō cháng shíjiān", "长": "cháng", "一会儿": "yīhuìr", "白白地": "báibái de", "地": "de",
+       "教会": "jiāohuì", "种下": "zhòngxià", "空着手": "kōngzhe shǒu", "觉": "jiào", "有空桌": "yǒu kòng zhuō", "上过当": "shàngguo dàng", "上过一次当": "shàngguo yī cì dàng", "的话": "de huà", "谢谢": "xièxie", "妈妈": "māma", "爸爸": "bàba",
+       "哥哥": "gēge", "姐姐": "jiějie", "弟弟": "dìdi", "妹妹": "mèimei", "爷爷": "yéye", "奶奶": "nǎinai", "看看": "kànkan", "早上好": "zǎoshang hǎo", "晚上好": "wǎnshang hǎo", "晚上": "wǎnshang", "早上": "zǎoshang", "朋友": "péngyou", "喜欢": "xǐhuan",
+       "什么": "shénme", "知道": "zhīdào", "时候": "shíhou", "衣服": "yīfu", "漂亮": "piàoliang", "舒服": "shūfu", "名字": "míngzi", "先生": "xiānsheng", "消息": "xiāoxi", "便宜": "piányi", "请等一下": "qǐng děng yīxià", "对不起": "duìbuqǐ", "不客气": "bú kèqi", "没关系": "méi guānxi"}
+for w in list(ISM) + [q for q in QOL if len(q) > 1]: jieba.add_word(w, 10**7)
 TB = {"，": ", ", "。": ". ", "？": "? ", "！": "! ", "、": ", ", "；": "; ", "：": ": ", "……": "... ", "…": ".", "（": " (", "）": ") "}
 def zh(s):
     o = []
@@ -31,7 +34,11 @@ def zh(s):
     return re.sub(r"(^|[.?!] )(\w)", lambda m: m[1] + m[2].upper(), t) if re.search("[。？！]", s) else t
 TG = fugashi.Tagger()
 def hira(s): return "".join(chr(ord(c) - 0x60) if "ァ" <= c <= "ヶ" else c for c in s)
-TOK = {"私": "わたし", "明日": "あした", "一日": "いちにち", "君": "きみ", "二十歳": "はたち", "昨日": "きのう", "今日": "きょう", "家": "いえ", "日本": "にほん"}
+TOK = {"私": "わたし", "明日": "あした", "一日": "いちにち", "君": "きみ", "二十歳": "はたち", "昨日": "きのう", "今日": "きょう", "日本": "にほん", "行っ": "いっ", "来る": "くる", "言う": "いう", "辛い": "からい", "辛く": "からく", "市場": "いちば"}
+IB = {"何時間": "なんじかん", "何時": "なんじ", "何を": "なに を", "何か": "なにか", "何が": "なに が", "何も": "なにも", "何になさい": "なに に なさい", "二日前": "ふつかまえ", "何個": "なんこ", "二人部屋": "ふたりべや", "三泊": "さんぱく", "お姉さん": "おねえさん", "一足": "いっそく",
+      "三十分": "さんじゅっぷん", "何名": "なんめい", "一か月": "いっかげつ", "三か月": "さんかげつ", "四つ": "よっつ", "五つ": "いつつ", "六つ": "むっつ", "三つ": "みっつ", "一つ": "ひとつ", "二つ": "ふたつ", "七つ": "ななつ", "営業日": "えいぎょうび", "五十足": "ごじゅっそく", "十ページ": "じゅっページ",
+      "市場は調べ": "しじょう wa しらべ", "十ありました": "とお ありました", "二十個": "にじゅっこ", "百個": "ひゃっこ", "一週間": "いっしゅうかん", "一通": "いっつう", "三階": "さんがい", "御社": "おんしゃ", "何冊": "なんさつ", "七不思議": "ななふしぎ", "二十歳": "はたち", "七ドル": "ななドル", "2007年": "にせんななねん", "日本語": "にほんご", "専門家": "せんもんか"}
+IBR = re.compile("|".join(sorted(IB, key=len, reverse=True)))
 SOAT = {"四": "よ", "七": "しち", "九": "く"}
 RO = {}
 for q, l in {"a": "あかさたなはまやらわがざだばぱ", "i": "いきしちにひみ_り_ぎじぢびぴ", "u": "うくすつぬふむゆる_ぐずづぶぷ", "e": "えけせてねへめ_れ_げぜでべぺ", "o": "おこそとのほもよろをごぞどぼぽ"}.items():
@@ -52,8 +59,13 @@ def romaji(k):
         o += r
     return o.replace("\x01", "")
 def ja(s):
-    T = list(TG(s)); kn = []; ro = []
+    T = list(TG(s)); kn = []; ro = []; joy = 0; band = [(m.start(), m.end(), IB[m[0]]) for m in IBR.finditer(s) if not (m[0] in ("二十歳", "三十分") and s[m.start()-1:m.start()] in list("十百二"))]
     for i, w in enumerate(T):
+        a0 = s.index(w.surface, joy); joy = a0 + len(w.surface); b = [x for x in band if x[0] <= a0 < x[1]]
+        if b:
+            if a0 == b[0][0] or i == 0 or not (b[0][0] <= a0 - 1): kn.append(b[0][2].replace(" wa ", "は").replace(" ", "")); ro.append(romaji(b[0][2]))
+            if joy > b[0][1]: kn.append(s[b[0][1]:joy]); ro[-1] += romaji(s[b[0][1]:joy])
+            continue
         f = w.feature; k = getattr(f, "kana", None); sf = w.surface; nx = T[i+1].surface if i + 1 < len(T) else ""
         kj = re.search("[一-鿿々]", sf)
         if sf in SOAT and nx in ("時",): h = SOAT[sf]
