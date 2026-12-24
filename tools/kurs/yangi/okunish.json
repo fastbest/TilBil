@@ -1545,7 +1545,7 @@
 ],
 "私の名前はアリです。": [
 "わたしのなまえはアリです。",
-"Watashi no namae wa ari desu."
+"Watashi no namae wa Ari desu."
 ],
 "アイシェです。": [
 "アイシェです。",
@@ -1605,7 +1605,7 @@
 ],
 "いいえ、医者ではありません。": [
 "いいえ、いしゃではありません。",
-"Iie, isha de wa arimasen."
+"Iie, isha de wa Arimasen."
 ],
 "家族": [
 "かぞく",
@@ -1653,11 +1653,11 @@
 ],
 "あります、います": [
 "あります、います",
-"arimasu, imasu"
+"Arimasu, imasu"
 ],
 "ありません、いません": [
 "ありません、いません",
-"arimasen, imasen"
+"Arimasen, imasen"
 ],
 "兄が一人います。": [
 "あにがひとりいます。",
@@ -1905,7 +1905,7 @@
 ],
 "好きではありません": [
 "すきではありません",
-"sukide wa arimasen"
+"suki de wa Arimasen"
 ],
 "空腹": [
 "くうふく",
@@ -1937,7 +1937,7 @@
 ],
 "どうぞ召し上がってください！": [
 "どうぞめしあがってください！",
-"Douzo meshiagate kudasai!"
+"Douzo meshiagatte kudasai!"
 ],
 "お会計をお願いします。": [
 "おかいけいをおねがいします。",
@@ -2009,7 +2009,7 @@
 ],
 "これは本ではありません。": [
 "これはほんではありません。",
-"Kore wa hon de wa arimasen."
+"Kore wa hon de wa Arimasen."
 ],
 "これは何色ですか？": [
 "これはなにいろですか？",
@@ -2088,32 +2088,32 @@
 "shuu"
 ],
 "月曜日": [
-"げつようひ",
-"getsuyou hi"
+"げつようび",
+"getsuyoubi"
 ],
 "火曜日": [
-"かようひ",
-"kayou hi"
+"かようび",
+"kayoubi"
 ],
 "水曜日": [
-"すいようひ",
-"suiyou hi"
+"すいようび",
+"suiyoubi"
 ],
 "木曜日": [
-"もくようひ",
-"mokuyou hi"
+"もくようび",
+"mokuyoubi"
 ],
 "金曜日": [
-"きんようひ",
-"kinyou hi"
+"きんようび",
+"kinyoubi"
 ],
 "土曜日": [
-"どようひ",
-"doyou hi"
+"どようび",
+"doyoubi"
 ],
 "日曜日": [
-"にちようひ",
-"nichiyou hi"
+"にちようび",
+"nichiyoubi"
 ],
 "朝": [
 "あさ",
@@ -2136,8 +2136,8 @@
 "tsuki"
 ],
 "年": [
-"ねん",
-"nen"
+"とし",
+"toshi"
 ],
 "今、何時ですか？": [
 "いま、なんじですか？",
@@ -2164,12 +2164,12 @@
 "bun"
 ],
 "今日は何曜日ですか？": [
-"きょうはなんようひですか？",
-"Kyou wa nanyou hi desu ka?"
+"きょうはなんようびですか？",
+"Kyou wa nanyoubi desu ka?"
 ],
 "今日は月曜日です。": [
-"きょうはげつようひです。",
-"Kyou wa getsuyou hi desu."
+"きょうはげつようびです。",
+"Kyou wa getsuyoubi desu."
 ],
 "早い": [
 "はやい",
@@ -2253,7 +2253,7 @@
 ],
 "本は机の上にあります。": [
 "ほんはつくえのうえにあります。",
-"Hon wa tsukue no ue ni arimasu."
+"Hon wa tsukue no ue ni Arimasu."
 ],
 "家に誰がいますか？": [
 "いえにだれがいますか？",
@@ -2277,11 +2277,11 @@
 ],
 "かばんは机の下にあります。": [
 "かばんはつくえのしたにあります。",
-"Kaban wa tsukue no shita ni arimasu."
+"Kaban wa tsukue no shita ni Arimasu."
 ],
 "かぎはかばんの中にあります。": [
 "かぎはかばんのなかにあります。",
-"Kagi wa kaban no naka ni arimasu."
+"Kagi wa kaban no naka ni Arimasu."
 ],
 "住んでいます": [
 "すんでいます",
@@ -2341,7 +2341,7 @@
 ],
 "割引はありますか？": [
 "わりびきはありますか？",
-"Waribiki wa arimasu ka?"
+"Waribiki wa Arimasu ka?"
 ],
 "もう少し安くなりますか？": [
 "もうすこしやすくなりますか？",
@@ -2389,11 +2389,11 @@
 ],
 "ほかの色はありますか？": [
 "ほかのいろはありますか？",
-"Hoka no iro wa arimasu ka?"
+"Hoka no iro wa Arimasu ka?"
 ],
 "サイズ四十二はありますか？": [
 "サイズよんじゅうにはありますか？",
-"Saizu yonjuu ni wa arimasu ka?"
+"Saizu yonjuu ni wa Arimasu ka?"
 ],
 "現金": [
 "げんきん",
@@ -2488,8 +2488,8 @@
 "tooi"
 ],
 "角": [
-"かく",
-"kaku"
+"かど",
+"kado"
 ],
 "すみません、ホテルはどこですか？": [
 "すみません、ホテルはどこですか？",
@@ -2497,15 +2497,15 @@
 ],
 "まっすぐ行ってください。": [
 "まっすぐいってください。",
-"Massugu ite kudasai."
+"Massugu itte kudasai."
 ],
 "右に曲がってください。": [
 "みぎにまがってください。",
-"Migi ni magate kudasai."
+"Migi ni magatte kudasai."
 ],
 "左に曲がってください。": [
 "ひだりにまがってください。",
-"Hidari ni magate kudasai."
+"Hidari ni magatte kudasai."
 ],
 "遠いですか？": [
 "とおいですか？",
@@ -2613,7 +2613,7 @@
 ],
 "めったに": [
 "めったに",
-"mettani"
+"metta ni"
 ],
 "コーヒーは飲みません。": [
 "コーヒーはのみません。",
@@ -2629,7 +2629,7 @@
 ],
 "ひまなときに何をしますか？": [
 "ひまなときになにをしますか？",
-"Himana toki ni nani o shimasu ka?"
+"Hima na toki ni nani o shimasu ka?"
 ],
 "本を読みます。": [
 "ほんをよみます。",
@@ -2661,7 +2661,7 @@
 ],
 "私たちは君を待っています。": [
 "わたしたちはきみをまっています。",
-"Watashitachi wa kimi o mate imasu."
+"Watashitachi wa kimi o matte imasu."
 ],
 "電話する": [
 "でんわする",
@@ -2729,7 +2729,7 @@
 ],
 "雨が降っています。": [
 "あめがふっています。",
-"Ame ga fute imasu."
+"Ame ga futte imasu."
 ],
 "あなたの言うことがわかりません。": [
 "あなたのいうことがわかりません。",
@@ -2797,7 +2797,7 @@
 ],
 "先週、イスタンブールへ行きました。": [
 "せんしゅう、イスタンブールへいきました。",
-"Senshuu, isutanbuuru e ikimashita."
+"Senshuu, Isutanbuuru e ikimashita."
 ],
 "気に入りましたか？": [
 "きにはいりましたか？",
@@ -2821,15 +2821,15 @@
 ],
 "どうして来なかったのですか？": [
 "どうしてこなかったのですか？",
-"Dou shite konakata no desu ka?"
+"Dou shite konakatta no desu ka?"
 ],
 "病気でした。": [
 "びょうきでした。",
-"Byoukideshita."
+"Byouki deshita."
 ],
 "天気がよかったです。": [
 "てんきがよかったです。",
-"Tenki ga yokata desu."
+"Tenki ga yokatta desu."
 ],
 "行くつもりです": [
 "いくつもりです",
@@ -3017,7 +3017,7 @@
 ],
 "トルコで一番大きい町はイスタンブールです。": [
 "トルコでいちばんおおきいまちはイスタンブールです。",
-"Toruko de ichiban ookii machi wa isutanbuuru desu."
+"Toruko de ichiban ookii machi wa Isutanbuuru desu."
 ],
 "どちらのほうがいいですか？": [
 "どちらのほうがいいですか？",
@@ -3081,7 +3081,7 @@
 ],
 "熱があります。": [
 "ねつがあります。",
-"Netsu ga arimasu."
+"Netsu ga Arimasu."
 ],
 "気分がよくないです。": [
 "きぶんがよくないです。",
@@ -3089,11 +3089,11 @@
 ],
 "病院に行ったほうがいいですよ。": [
 "びょういんにいったほうがいいですよ。",
-"Byouin ni ita hou ga ii desu yo."
+"Byouin ni itta hou ga ii desu yo."
 ],
 "お大事に！": [
 "おだいじに！",
-"Odaijini!"
+"Odaiji ni!"
 ],
 "この薬を一日に二回飲んでください。": [
 "このくすりをいちにちににかいのんでください。",
@@ -3109,11 +3109,11 @@
 ],
 "休んだほうがいいです。": [
 "やすんだほうがいいです。",
-"Yasun da hou ga ii desu."
+"Yasunda hou ga ii desu."
 ],
 "健康な": [
 "けんこうな",
-"kenkouna"
+"kenkou na"
 ],
 "救急車を呼んでください！": [
 "きゅうきゅうしゃをよんでください！",
@@ -3145,7 +3145,7 @@
 ],
 "空いている席はありますか？": [
 "あいているせきはありますか？",
-"Aite iru seki wa arimasu ka?"
+"Aite iru seki wa Arimasu ka?"
 ],
 "メニューを見せてもらえますか？": [
 "メニューをみせてもらえますか？",
@@ -3181,11 +3181,11 @@
 ],
 "新鮮な": [
 "しんせんな",
-"shinsenna"
+"shinsen na"
 ],
 "肉なしの料理はありますか？": [
 "にくなしのりょうりはありますか？",
-"Niku nashi no ryouri wa arimasu ka?"
+"Niku nashi no ryouri wa Arimasu ka?"
 ],
 "辛くしないでください。": [
 "からくしないでください。",
@@ -3205,7 +3205,7 @@
 ],
 "会計が間違っています。": [
 "かいけいがまちがっています。",
-"Kaikei ga machigate imasu."
+"Kaikei ga machigatte imasu."
 ],
 "おつりはいりません。": [
 "おつりはいりません。",
@@ -3213,7 +3213,7 @@
 ],
 "全部とてもおいしかったです。": [
 "ぜんぶとてもおいしかったです。",
-"Zenbu totemo oishikata desu."
+"Zenbu totemo oishikatta desu."
 ],
 "仕事": [
 "しごと",
@@ -3245,7 +3245,7 @@
 ],
 "自分の店があります。": [
 "じぶんのみせがあります。",
-"Jibun no mise ga arimasu."
+"Jibun no mise ga Arimasu."
 ],
 "工場で働いています。": [
 "こうじょうではたらいています。",
@@ -3309,7 +3309,7 @@
 ],
 "もう一度言ってもらえますか？": [
 "もういちどいってもらえますか？",
-"Mou ichi do ite moraemasu ka?"
+"Mou ichi do itte moraemasu ka?"
 ],
 "パスポート": [
 "パスポート",
@@ -3361,7 +3361,7 @@
 ],
 "予約があります。": [
 "よやくがあります。",
-"Yoyaku ga arimasu."
+"Yoyaku ga Arimasu."
 ],
 "二人部屋をお願いします。": [
 "ふたりべやをおねがいします。",
@@ -3385,7 +3385,7 @@
 ],
 "手伝ってもらえますか？": [
 "てつだってもらえますか？",
-"Tetsudate moraemasu ka?"
+"Tetsudatte moraemasu ka?"
 ],
 "パスポートをなくしました。": [
 "パスポートをなくしました。",
@@ -3401,7 +3401,7 @@
 ],
 "日本語が上手ではありません。": [
 "にほんごがじょうずではありません。",
-"Nihongo ga jouzude wa arimasen."
+"Nihongo ga jouzu de wa Arimasen."
 ],
 "ゆっくり話してもらえますか？": [
 "ゆっくりはなしてもらえますか？",
@@ -3445,11 +3445,11 @@
 ],
 "どんな色がありますか？": [
 "どんないろがありますか？",
-"Donna iro ga arimasu ka?"
+"Donna iro ga Arimasu ka?"
 ],
 "見本を送ってもらえますか？": [
 "みほんをおくってもらえますか？",
-"Mihon o okute moraemasu ka?"
+"Mihon o okutte moraemasu ka?"
 ],
 "品質はどうですか？": [
 "ひんしつはどうですか？",
@@ -3469,7 +3469,7 @@
 ],
 "お金はどうやって送ればいいですか？": [
 "おかねはどうやっておくればいいですか？",
-"Okane wa dou yate okureba ii desu ka?"
+"Okane wa dou yatte okureba ii desu ka?"
 ],
 "半分は今、半分はあとで。": [
 "はんぶんはいま、はんぶんはあとで。",
@@ -3481,7 +3481,7 @@
 ],
 "この商品は不良品でした。": [
 "このしょうひんはふりょうひんでした。",
-"Kono shouhin wa furyouhindeshita."
+"Kono shouhin wa furyouhin deshita."
 ],
 "交換できますか？": [
 "こうかんできますか？",
@@ -3497,15 +3497,15 @@
 ],
 "日本に行ったことがありますか？": [
 "にほんにいったことがありますか？",
-"Nihon ni ita koto ga arimasu ka?"
+"Nihon ni itta koto ga Arimasu ka?"
 ],
 "二回行ったことがあります。": [
 "にかいいったことがあります。",
-"Ni kai ita koto ga arimasu."
+"Ni kai itta koto ga Arimasu."
 ],
 "生まれてから一度も海を見たことがありません。": [
 "うまれてからいちどもうみをみたことがありません。",
-"Umarete kara ichi do mo umi o mita koto ga arimasen."
+"Umarete kara ichi do mo umi o mita koto ga Arimasen."
 ],
 "子どものころ、村に住んでいました。": [
 "こどものころ、むらにすんでいました。",
@@ -3545,7 +3545,7 @@
 ],
 "私が着いたとき、彼らはもう帰っていました。": [
 "わたしがついたとき、かれらはもうかえっていました。",
-"Watashi ga tsuita toki, karera wa mou kaete imashita."
+"Watashi ga tsuita toki, karera wa mou kaette imashita."
 ],
 "道を歩いているときに彼を見ました。": [
 "みちをあるいているときにかれをみました。",
@@ -3557,7 +3557,7 @@
 ],
 "実は、みんなが私を待っていたのです。": [
 "じつは、みんながわたしをまっていたのです。",
-"Jitsu wa, minna ga watashi o mate ita no desu."
+"Jitsu wa, minna ga watashi o matte ita no desu."
 ],
 "私たちはたくさん笑いました。": [
 "わたしたちはたくさんわらいました。",
@@ -3565,7 +3565,7 @@
 ],
 "あなたもいたらよかったのに。": [
 "あなたもいたらよかったのに。",
-"Anata mo itara yokata no ni."
+"Anata mo itara yokatta no ni."
 ],
 "私の考えでは": [
 "わたしのかんがえでは",
@@ -3597,7 +3597,7 @@
 ],
 "賛成ですが、一つ問題があります。": [
 "さんせいですが、ひとつもんだいがあります。",
-"Sansei desu ga, hitotsu mondai ga arimasu."
+"Sansei desu ga, hitotsu mondai ga Arimasu."
 ],
 "私には高すぎます。": [
 "わたしにはたかすぎます。",
@@ -3613,11 +3613,11 @@
 ],
 "それは考えたこともありませんでした。": [
 "それはかんがえたこともありませんでした。",
-"Sore wa kangaeta koto mo arimasendeshita."
+"Sore wa kangaeta koto mo Arimasendeshita."
 ],
 "なぜなら": [
 "なぜなら",
-"nazenara"
+"naze nara"
 ],
 "だから": [
 "だから",
@@ -3645,11 +3645,11 @@
 ],
 "雨が降っていたので、来られませんでした。": [
 "あめがふっていたので、こられませんでした。",
-"Ame ga fute ita node, koraremasendeshita."
+"Ame ga futte ita no de, koraremasendeshita."
 ],
 "遅れてしまったので、おわびします。": [
 "おくれてしまったので、おわびします。",
-"Okurete shimata node, owabi shimasu."
+"Okurete shimatta no de, owabi shimasu."
 ],
 "難しくても、あきらめません。": [
 "むずかしくても、あきらめません。",
@@ -3661,7 +3661,7 @@
 ],
 "話題を変えないようにしましょう。": [
 "わだいをかえないようにしましょう。",
-"Wadai o kaenai youni shimashou."
+"Wadai o kaenai you ni shimashou."
 ],
 "もし": [
 "もし",
@@ -3673,19 +3673,19 @@
 ],
 "雨が降ったら、家にいます。": [
 "あめがふったら、いえにいます。",
-"Ame ga futara, ie ni imasu."
+"Ame ga futtara, ie ni imasu."
 ],
 "助けが必要なら、電話してください。": [
 "たすけがひつようなら、でんわしてください。",
-"Tasuke ga hitsuyounara, denwa shite kudasai."
+"Tasuke ga hitsuyou nara, denwa shite kudasai."
 ],
 "お金があったら、家を買うのに。": [
 "おかねがあったら、いえをかうのに。",
-"Okane ga atara, ie o kau no ni."
+"Okane ga attara, ie o kau no ni."
 ],
 "私があなただったら、引き受けます。": [
 "わたしがあなただったら、ひきうけます。",
-"Watashi ga anatadatara, hikiukemasu."
+"Watashi ga anata dattara, hikiukemasu."
 ],
 "助言": [
 "じょげん",
@@ -3693,7 +3693,7 @@
 ],
 "やってみる": [
 "やってみる",
-"yate miru"
+"yatte miru"
 ],
 "気をつける": [
 "きをつける",
@@ -3725,7 +3725,7 @@
 ],
 "やってみなければわかりません。": [
 "やってみなければわかりません。",
-"Yate minakereba wakarimasen."
+"Yatte minakereba wakarimasen."
 ],
 "体に気をつけてください。": [
 "からだにきをつけてください。",
@@ -3737,7 +3737,7 @@
 ],
 "幸せな": [
 "しあわせな",
-"shiawasena"
+"shiawase na"
 ],
 "悲しい": [
 "かなしい",
@@ -3745,7 +3745,7 @@
 ],
 "怒っている": [
 "おこっている",
-"okote iru"
+"okotte iru"
 ],
 "わくわくしている": [
 "わくわくしている",
@@ -3765,7 +3765,7 @@
 ],
 "私に怒っていますか？": [
 "わたしにおこっていますか？",
-"Watashi ni okote imasu ka?"
+"Watashi ni okotte imasu ka?"
 ],
 "あなたを誇りに思います。": [
 "あなたをほこりにおもいます。",
@@ -3789,7 +3789,7 @@
 ],
 "傷つけるつもりはありませんでした。": [
 "きずつけるつもりはありませんでした。",
-"Kizutsukeru tsumori wa arimasendeshita."
+"Kizutsukeru tsumori wa Arimasendeshita."
 ],
 "気にしないでください。": [
 "きにしないでください。",
@@ -3841,7 +3841,7 @@
 ],
 "彼は私に待つように言いました。": [
 "かれはわたしにまつようにいいました。",
-"Kare wa watashi ni matsu youni iimashita."
+"Kare wa watashi ni matsu you ni iimashita."
 ],
 "彼がどこに住んでいるか知りません。": [
 "かれがどこにすんでいるかしりません。",
@@ -3873,7 +3873,7 @@
 ],
 "ネットで読んだことを全部信じないでください。": [
 "ネットでよんだことをぜんぶしんじないでください。",
-"Netto de yon da koto o zenbu shinjinaide kudasai."
+"Netto de yonda koto o zenbu shinjinaide kudasai."
 ],
 "情報源を確かめましたか？": [
 "じょうほうげんをたしかめましたか？",
@@ -3989,7 +3989,7 @@
 ],
 "電源を切って、もう一度入れてみましたか？": [
 "でんげんをきって、もういちどいれてみましたか？",
-"Dengen o kite, mou ichi do irete mimashita ka?"
+"Dengen o kitte, mou ichi do irete mimashita ka?"
 ],
 "修理はいくらですか？": [
 "しゅうりはいくらですか？",
@@ -4085,7 +4085,7 @@
 ],
 "取っておけば、いつか役に立つ。": [
 "とっておけば、いつかやくにたつ。",
-"Tote okeba, itsu ka yaku ni tatsu."
+"Totte okeba, itsu ka yaku ni tatsu."
 ],
 "優しい言葉は人の心を開く。": [
 "やさしいことばはひとのこころをひらく。",
@@ -4121,11 +4121,11 @@
 ],
 "さようなら、アジズさん！": [
 "さようなら、アジズさん！",
-"Sayounara, ajizusan!"
+"Sayounara, Ajizusan!"
 ],
 "私の名前はマディナです。": [
 "わたしのなまえはマディナです。",
-"Watashi no namae wa madina desu."
+"Watashi no namae wa Madina desu."
 ],
 "二十五歳です。": [
 "にじゅうごさいです。",
@@ -4145,11 +4145,11 @@
 ],
 "ザリナさん、この人は誰ですか？": [
 "ザリナさん、このひとはだれですか？",
-"Za rinasan, kono hito wa dare desu ka?"
+"Zarinasan, kono hito wa dare desu ka?"
 ],
 "私の兄です。名前はジャスルです。": [
 "わたしのあにです。なまえはジャスルです。",
-"Watashi no ani desu. Namae wa jasu ru desu."
+"Watashi no ani desu. Namae wa Jasuru desu."
 ],
 "この女の人は？": [
 "このおんなのひとは？",
@@ -4209,11 +4209,11 @@
 ],
 "いいえ、ミルクなしで。砂糖はありますか？": [
 "いいえ、ミルクなしで。さとうはありますか？",
-"Iie, miruku nashi de. Satou wa arimasu ka?"
+"Iie, miruku nashi de. Satou wa Arimasu ka?"
 ],
 "はい、あります。ほかに何かいかがですか？": [
 "はい、あります。ほかになにかいかがですか？",
-"Hai, arimasu. Hoka ni nanika ikaga desu ka?"
+"Hai, Arimasu. Hoka ni nanika ikaga desu ka?"
 ],
 "ケーキも一つください。全部でいくらですか？": [
 "ケーキもひとつください。ぜんぶでいくらですか？",
@@ -4256,32 +4256,32 @@
 "Yo ji desu."
 ],
 "今日は水曜日です。": [
-"きょうはすいようひです。",
-"Kyou wa suiyou hi desu."
+"きょうはすいようびです。",
+"Kyou wa suiyoubi desu."
 ],
 "じゃあ、明日は授業がありませんね！": [
 "じゃあ、あしたはじゅぎょうがありませんね！",
-"Jaa, ashita wa jugyou ga arimasen ne!"
+"Jaa, ashita wa jugyou ga Arimasen ne!"
 ],
 "はい、明日は休みです。": [
 "はい、あしたはやすみです。",
 "Hai, ashita wa yasumi desu."
 ],
 "月曜日と金曜日に語学の授業があります。": [
-"げつようひときんようひにごがくのじゅぎょうがあります。",
-"Getsuyou hi to kinyou hi ni gogaku no jugyou ga arimasu."
+"げつようびときんようびにごがくのじゅぎょうがあります。",
+"Getsuyoubi to kinyoubi ni gogaku no jugyou ga Arimasu."
 ],
 "授業は四時に始まります。": [
 "じゅぎょうはよじにはじまります。",
 "Jugyou wa yo ji ni hajimarimasu."
 ],
 "土曜日は友だちに会います。": [
-"どようひはともだちにあいます。",
-"Doyou hi wa tomodachi ni aimasu."
+"どようびはともだちにあいます。",
+"Doyoubi wa tomodachi ni aimasu."
 ],
 "日曜日は家で休みます。": [
-"にちようひはいえでやすみます。",
-"Nichiyou hi wa ie de yasumimasu."
+"にちようびはいえでやすみます。",
+"Nichiyoubi wa ie de yasumimasu."
 ],
 "はい、白いシャツを探しています。": [
 "はい、しろいシャツをさがしています。",
@@ -4313,7 +4313,7 @@
 ],
 "この店には服がたくさんあります。": [
 "このみせにはふくがたくさんあります。",
-"Kono mise ni wa fuku ga takusan arimasu."
+"Kono mise ni wa fuku ga takusan Arimasu."
 ],
 "シャツはきれいですが、少し高いです。": [
 "シャツはきれいですが、すこしたかいです。",
@@ -4321,7 +4321,7 @@
 ],
 "今日は割引があります。": [
 "きょうはわりびきがあります。",
-"Kyou wa waribiki ga arimasu."
+"Kyou wa waribiki ga Arimasu."
 ],
 "シャツを二枚と靴を一足買いました。": [
 "シャツをにまいとくつをいっそくかいました。",
@@ -4333,7 +4333,7 @@
 ],
 "まっすぐ行って、それから左に曲がってください。": [
 "まっすぐいって、それからひだりにまがってください。",
-"Massugu ite, sore kara hidari ni magate kudasai."
+"Massugu itte, sore kara hidari ni magatte kudasai."
 ],
 "いいえ、歩いて五分です。": [
 "いいえ、あるいてごふんです。",
@@ -4341,7 +4341,7 @@
 ],
 "近くに薬局もありますか？": [
 "ちかくにやっきょくもありますか？",
-"Chikaku ni yakkyoku mo arimasu ka?"
+"Chikaku ni yakkyoku mo Arimasu ka?"
 ],
 "はい、銀行のとなりです。": [
 "はい、ぎんこうのとなりです。",
@@ -4349,19 +4349,19 @@
 ],
 "どうもありがとうございます！": [
 "どうもありがとうございます！",
-"Dou mo arigatou gozaimasu!"
+"Dou mo Arigatou gozaimasu!"
 ],
 "私の家は町の中心にあります。": [
 "わたしのいえはまちのちゅうしんにあります。",
-"Watashi no ie wa machi no chuushin ni arimasu."
+"Watashi no ie wa machi no chuushin ni Arimasu."
 ],
 "家のとなりに大きな公園があります。": [
 "いえのとなりにおおきなこうえんがあります。",
-"Ie no tonari ni ookina kouen ga arimasu."
+"Ie no tonari ni ookina kouen ga Arimasu."
 ],
 "公園の向かいに銀行と薬局があります。": [
 "こうえんのむかいにぎんこうとやっきょくがあります。",
-"Kouen no mukai ni ginkou to yakkyoku ga arimasu."
+"Kouen no mukai ni ginkou to yakkyoku ga Arimasu."
 ],
 "地下鉄の駅はとても近いです。": [
 "ちかてつのえきはとてもちかいです。",
@@ -4369,7 +4369,7 @@
 ],
 "ザリナさん、何時に起きますか？": [
 "ザリナさん、なんじにおきますか？",
-"Za rinasan, nanji ni okimasu ka?"
+"Zarinasan, nanji ni okimasu ka?"
 ],
 "六時に起きます。アジズさんは？": [
 "ろくじにおきます。アジズさんは？",
@@ -4381,7 +4381,7 @@
 ],
 "走ってから、朝ご飯を食べます。": [
 "はしってから、あさごはんをたべます。",
-"Hashite kara, asagohan o tabemasu."
+"Hashitte kara, asagohan o tabemasu."
 ],
 "毎日走りますか？": [
 "まいにちはしりますか？",
@@ -4417,7 +4417,7 @@
 ],
 "もしもし、マディナさんはいますか？": [
 "もしもし、マディナさんはいますか？",
-"Moshimoshi, madinasan wa imasu ka?"
+"Moshimoshi, Madinasan wa imasu ka?"
 ],
 "いいえ、今は家にいません。どちらさまですか？": [
 "いいえ、いまはいえにいません。どちらさまですか？",
@@ -4425,11 +4425,11 @@
 ],
 "会社の同僚のサルドルです。": [
 "かいしゃのどうりょうのサルドルです。",
-"Kaisha no douryou no saru doru desu."
+"Kaisha no douryou no Sarudoru desu."
 ],
 "五時に帰ってきます。": [
 "ごじにかえってきます。",
-"Go ji ni kaete kimasu."
+"Go ji ni kaette kimasu."
 ],
 "わかりました。あとでかけ直します。": [
 "わかりました。あとでかけなおします。",
@@ -4453,15 +4453,15 @@
 ],
 "同僚の方から電話がありました。": [
 "どうりょうのほうからでんわがありました。",
-"Douryou no hou kara denwa ga arimashita."
+"Douryou no hou kara denwa ga Arimashita."
 ],
 "明日は会議がありません。": [
 "あしたはかいぎがありません。",
-"Ashita wa kaigi ga arimasen."
+"Ashita wa kaigi ga Arimasen."
 ],
 "あとでまた電話があります。": [
 "あとでまたでんわがあります。",
-"Ato de mata denwa ga arimasu."
+"Ato de mata denwa ga Arimasu."
 ],
 "アジズさん、週末は何をしましたか？": [
 "アジズさん、しゅうまつはなにをしましたか？",
@@ -4473,19 +4473,19 @@
 ],
 "いいですね！天気はどうでしたか？": [
 "いいですね！てんきはどうでしたか？",
-"Ii desu ne! Tenki wa doudeshita ka?"
+"Ii desu ne! Tenki wa dou deshita ka?"
 ],
 "寒かったですが、晴れていました。マディナさんは？": [
 "さむかったですが、はれていました。マディナさんは？",
-"Samukata desu ga, harete imashita. Madinasan wa?"
+"Samukatta desu ga, harete imashita. Madinasan wa?"
 ],
 "家にいました。少し具合が悪かったんです。": [
 "いえにいました。すこしぐあいがわるかったんです。",
-"Ie ni imashita. Sukoshi guai ga warukata n desu."
+"Ie ni imashita. Sukoshi guai ga warukatta n desu."
 ],
 "大変でしたね！もう大丈夫ですか？": [
 "たいへんでしたね！もうだいじょうぶですか？",
-"Taihendeshita ne! Mou daijoubu desu ka?"
+"Taihen deshita ne! Mou daijoubu desu ka?"
 ],
 "はい、ずっとよくなりました。次は私も行きます。": [
 "はい、ずっとよくなりました。つぎはわたしもいきます。",
@@ -4496,8 +4496,8 @@
 "Mochiron, issho ni ikimashou!"
 ],
 "先週の土曜日、私たちは山へ行きました。": [
-"せんしゅうのどようひ、わたしたちはやまへいきました。",
-"Senshuu no doyou hi, watashitachi wa yama e ikimashita."
+"せんしゅうのどようび、わたしたちはやまへいきました。",
+"Senshuu no doyoubi, watashitachi wa yama e ikimashita."
 ],
 "朝早くバスに乗りました。": [
 "あさはやくバスにのりました。",
@@ -4505,7 +4505,7 @@
 ],
 "山には雪がありました。": [
 "やまにはゆきがありました。",
-"Yama ni wa yuki ga arimashita."
+"Yama ni wa yuki ga Arimashita."
 ],
 "熱いお茶を飲んで、写真をたくさん撮りました。": [
 "あついおちゃをのんで、しゃしんをたくさんとりました。",
@@ -4513,7 +4513,7 @@
 ],
 "とても疲れましたが、楽しかったです。": [
 "とてもつかれましたが、たのしかったです。",
-"Totemo tsukaremashita ga, tanoshikata desu."
+"Totemo tsukaremashita ga, tanoshikatta desu."
 ],
 "こんにちは。どうしましたか？": [
 "こんにちは。どうしましたか？",
@@ -4529,15 +4529,15 @@
 ],
 "三日前からです。": [
 "みっかまえからです。",
-"Mika mae kara desu."
+"Mikka mae kara desu."
 ],
 "熱はありますか？": [
 "ねつはありますか？",
-"Netsu wa arimasu ka?"
+"Netsu wa Arimasu ka?"
 ],
 "昨日はありましたが、今日はありません。": [
 "きのうはありましたが、きょうはありません。",
-"Kinou wa arimashita ga, kyou wa arimasen."
+"Kinou wa Arimashita ga, kyou wa Arimasen."
 ],
 "風邪ですね。ゆっくり休んで、水をたくさん飲んでください。": [
 "かぜですね。ゆっくりやすんで、みずをたくさんのんでください。",
@@ -4545,7 +4545,7 @@
 ],
 "先生、ありがとうございます。": [
 "せんせい、ありがとうございます。",
-"Sensei, arigatou gozaimasu."
+"Sensei, Arigatou gozaimasu."
 ],
 "健康はとても大切です。": [
 "けんこうはとてもたいせつです。",
@@ -4569,7 +4569,7 @@
 ],
 "二人です。窓側の席はありますか？": [
 "ふたりです。まどがわのせきはありますか？",
-"Futari desu. Madogawa no seki wa arimasu ka?"
+"Futari desu. Madogawa no seki wa Arimasu ka?"
 ],
 "はい、こちらへどうぞ。メニューです。": [
 "はい、こちらへどうぞ。メニューです。",
@@ -4577,7 +4577,7 @@
 ],
 "この料理に肉は入っていますか？": [
 "このりょうりににくははいっていますか？",
-"Kono ryouri ni niku wa haite imasu ka?"
+"Kono ryouri ni niku wa haitte imasu ka?"
 ],
 "いいえ、野菜だけです。とてもおいしいですよ。": [
 "いいえ、やさいだけです。とてもおいしいですよ。",
@@ -4605,11 +4605,11 @@
 ],
 "料理はおいしかったですが、量が少なかったです。": [
 "りょうりはおいしかったですが、りょうがすくなかったです。",
-"Ryouri wa oishikata desu ga, ryou ga sukunakata desu."
+"Ryouri wa oishikatta desu ga, ryou ga sukunakatta desu."
 ],
 "デザートが一番おいしかったです。": [
 "デザートがいちばんおいしかったです。",
-"Dezaato ga ichiban oishikata desu."
+"Dezaato ga ichiban oishikatta desu."
 ],
 "パスポートをお願いします。": [
 "パスポートをおねがいします。",
@@ -4620,8 +4620,8 @@
 "Suutsukeesu wa ikutsu desu ka?"
 ],
 "一つです。このかばんは持って入れますか？": [
-"ひとつです。このかばんはもっていれますか？",
-"Hitotsu desu. Kono kaban wa mote iremasu ka?"
+"ひとつです。このかばんはもってはいれますか？",
+"Hitotsu desu. Kono kaban wa motte hairemasu ka?"
 ],
 "はい、大丈夫です。窓側ですか、通路側ですか？": [
 "はい、だいじょうぶです。まどがわですか、つうろがわですか？",
@@ -4641,7 +4641,7 @@
 ],
 "来月、イスタンブールへ行きます。": [
 "らいげつ、イスタンブールへいきます。",
-"Raigetsu, isutanbuuru e ikimasu."
+"Raigetsu, Isutanbuuru e ikimasu."
 ],
 "航空券はインターネットで買いました。": [
 "こうくうけんはインターネットでかいました。",
@@ -4649,7 +4649,7 @@
 ],
 "ホテルに三日間泊まります。": [
 "ホテルにみっかかんとまります。",
-"Hoteru ni mi kakan tomarimasu."
+"Hoteru ni mikkakan tomarimasu."
 ],
 "海と古い通りを見たいです。": [
 "うみとふるいとおりをみたいです。",
@@ -4657,11 +4657,11 @@
 ],
 "いらっしゃいませ！ご予約はありますか？": [
 "いらっしゃいませ！ごよやくはありますか？",
-"Irasshaimase! Goyoyaku wa arimasu ka?"
+"Irasshaimase! Goyoyaku wa Arimasu ka?"
 ],
 "はい、ザリナという名前です。二泊です。": [
 "はい、ザリナというなまえです。にはくです。",
-"Hai, zarina to iu namae desu. Ni haku desu."
+"Hai, Zarina to iu namae desu. Ni haku desu."
 ],
 "こちらがかぎです。三階です。": [
 "こちらがかぎです。さんがいです。",
@@ -4669,15 +4669,15 @@
 ],
 "エレベーターはありますか？スーツケースが重いんです。": [
 "エレベーターはありますか？スーツケースがおもいんです。",
-"Erebeetaa wa arimasu ka? Suutsukeesu ga omoi n desu."
+"Erebeetaa wa Arimasu ka? Suutsukeesu ga omoi n desu."
 ],
 "はい、左側にあります。朝食は七時から十時までです。": [
 "はい、ひだりがわにあります。ちょうしょくはしちじからじゅうじまでです。",
-"Hai, hidarigawa ni arimasu. Choushoku wa shichi ji kara juu ji made desu."
+"Hai, hidarigawa ni Arimasu. Choushoku wa shichi ji kara juu ji made desu."
 ],
 "かぎのとなりの紙に書いてあります。": [
 "かぎのとなりのかみにかいてあります。",
-"Kagi no tonari no kami ni kaite arimasu."
+"Kagi no tonari no kami ni kaite Arimasu."
 ],
 "ありがとうございます。おやすみなさい！": [
 "ありがとうございます。おやすみなさい！",
@@ -4685,11 +4685,11 @@
 ],
 "ホテルは海の近くにあります。": [
 "ホテルはうみのちかくにあります。",
-"Hoteru wa umi no chikaku ni arimasu."
+"Hoteru wa umi no chikaku ni Arimasu."
 ],
 "部屋はきれいで明るいです。": [
 "へやはきれいであかるいです。",
-"Heya wa kireide akarui desu."
+"Heya wa kirei de akarui desu."
 ],
 "スタッフはとても親切です。": [
 "スタッフはとてもしんせつです。",
@@ -4701,7 +4701,7 @@
 ],
 "明日はマディナさんの誕生日です。": [
 "あしたはマディナさんのたんじょうひです。",
-"Ashita wa madinasan no tanjou hi desu."
+"Ashita wa Madinasan no tanjou hi desu."
 ],
 "本当ですか？何をあげましょうか？": [
 "ほんとうですか？なにをあげましょうか？",
@@ -4745,11 +4745,11 @@
 ],
 "いつもそうやって笑っていてください！": [
 "いつもそうやってわらっていてください！",
-"Itsu mo sou yate warate ite kudasai!"
+"Itsu mo sou yatte waratte ite kudasai!"
 ],
 "サルドルさん、新しい仕事はどうですか？": [
 "サルドルさん、あたらしいしごとはどうですか？",
-"Saru dorusan, atarashii shigoto wa dou desu ka?"
+"Sarudorusan, atarashii shigoto wa dou desu ka?"
 ],
 "いいですよ。でも、遠いんです。": [
 "いいですよ。でも、とおいんです。",
@@ -4785,11 +4785,11 @@
 ],
 "仕事は九時に始まって、六時に終わります。": [
 "しごとはくじにはじまって、ろくじにおわります。",
-"Shigoto wa ku ji ni hajimate, roku ji ni owarimasu."
+"Shigoto wa ku ji ni hajimatte, roku ji ni owarimasu."
 ],
 "最初は大変でしたが、今は楽になりました。": [
 "さいしょはたいへんでしたが、いまはらくになりました。",
-"Saisho wa taihendeshita ga, ima wa rakuni narimashita."
+"Saisho wa taihen deshita ga, ima wa raku ni narimashita."
 ],
 "毎日新しいことを学んでいます。": [
 "まいにちあたらしいことをまなんでいます。",
@@ -4829,7 +4829,7 @@
 ],
 "私たちの町には四つの季節があります。": [
 "わたしたちのまちにはよっつのきせつがあります。",
-"Watashitachi no machi ni wa yottsu no kisetsu ga arimasu."
+"Watashitachi no machi ni wa yottsu no kisetsu ga Arimasu."
 ],
 "夏はとても暑く、冬は寒いです。": [
 "なつはとてもあつく、ふゆはさむいです。",
@@ -4845,7 +4845,7 @@
 ],
 "簡単に自己紹介をお願いします。": [
 "かんたんにじこしょうかいをおねがいします。",
-"Kantanni jiko shoukai o onegai shimasu."
+"Kantan ni jiko shoukai o onegai shimasu."
 ],
 "五年間、販売の仕事をしています。": [
 "ごねんかん、はんばいのしごとをしています。",
@@ -4869,7 +4869,7 @@
 ],
 "採用になったら、いつから働けますか？": [
 "さいようになったら、いつからはたらけますか？",
-"Saiyou ni natara, itsu kara hatarakemasu ka?"
+"Saiyou ni nattara, itsu kara hatarakemasu ka?"
 ],
 "来月の初めからです。": [
 "らいげつのはじめからです。",
@@ -4889,7 +4889,7 @@
 ],
 "わからないときは、正直に言ってください。": [
 "わからないときは、しょうじきにいってください。",
-"Wakaranai toki wa, shoujikini ite kudasai."
+"Wakaranai toki wa, shoujiki ni itte kudasai."
 ],
 "最後に質問することも忘れないでください。": [
 "さいごにしつもんすることもわすれないでください。",
@@ -4909,7 +4909,7 @@
 ],
 "画面は大丈夫なので、バッテリーの問題かもしれません。": [
 "がめんはだいじょうぶなので、バッテリーのもんだいかもしれません。",
-"Gamen wa daijoubuna node, batterii no mondai ka mo shiremasen."
+"Gamen wa daijoubu na no de, batterii no mondai ka mo shiremasen."
 ],
 "写真は消えませんよね？": [
 "しゃしんはきえませんよね？",
@@ -4937,11 +4937,11 @@
 ],
 "アプリは早めに更新してください。": [
 "アプリははやめにこうしんしてください。",
-"Apuri wa hayameni koushin shite kudasai."
+"Apuri wa hayame ni koushin shite kudasai."
 ],
 "大切な写真はバックアップしてください。": [
 "たいせつなしゃしんはバックアップしてください。",
-"Taisetsuna shashin wa bakkuappu shite kudasai."
+"Taisetsu na shashin wa bakkuappu shite kudasai."
 ],
 "パスワードは誰にも教えないでください。": [
 "パスワードはだれにもおしえないでください。",
@@ -4953,19 +4953,19 @@
 ],
 "一足八ドルで、最低五十足からです。": [
 "いっそくはちドルで、さいていごじゅっそくからです。",
-"Issoku hachi dorude, saitei gojussoku kara desu."
+"Issoku hachi doru de, saitei gojussoku kara desu."
 ],
 "二百足買ったら、割引してもらえますか？": [
 "にひゃくそくかったら、わりびきしてもらえますか？",
-"Nihyaku soku katara, waribiki shite moraemasu ka?"
+"Nihyaku soku kattara, waribiki shite moraemasu ka?"
 ],
 "それなら七ドルにします。": [
 "それならななドルにします。",
-"Sorenara nanadoru ni shimasu."
+"Sore nara nanadoru ni shimasu."
 ],
 "品質を確かめたいので、見本をもらえますか？": [
 "ひんしつをたしかめたいので、みほんをもらえますか？",
-"Hinshitsu o tashikametai node, mihon o moraemasu ka?"
+"Hinshitsu o tashikametai no de, mihon o moraemasu ka?"
 ],
 "もちろんです。明日お送りします。": [
 "もちろんです。あしたおおくりします。",
@@ -4977,7 +4977,7 @@
 ],
 "半分は前払いで、残りは配達のときです。": [
 "はんぶんはまえばらいで、のこりははいたつのときです。",
-"Hanbun wa maebaraide, nokori wa haitatsu no toki desu."
+"Hanbun wa maebarai de, nokori wa haitatsu no toki desu."
 ],
 "お客さま、ご注文を受け付けました。": [
 "おきゃくさま、ごちゅうもんをうけつけました。",
@@ -4993,11 +4993,11 @@
 ],
 "ご質問がありましたら、ご連絡ください。": [
 "ごしつもんがありましたら、ごれんらくください。",
-"Goshitsumon ga arimashitara, gorenraku kudasai."
+"Goshitsumon ga Arimashitara, gorenraku kudasai."
 ],
 "ザリナさん、どうやってそんなに早く言葉を覚えたのですか？": [
 "ザリナさん、どうやってそんなにはやくことばをおぼえたのですか？",
-"Za rinasan, dou yate sonnani hayaku kotoba o oboeta no desu ka?"
+"Zarinasan, dou yatte sonna ni hayaku kotoba o oboeta no desu ka?"
 ],
 "毎日二十分練習しました。": [
 "まいにちにじゅうふんれんしゅうしました。",
@@ -5009,7 +5009,7 @@
 ],
 "はい、大切なのは休まないことです。": [
 "はい、たいせつなのはやすまないことです。",
-"Hai, taisetsuna no wa yasumanai koto desu."
+"Hai, taisetsu na no wa yasumanai koto desu."
 ],
 "私は間違えるのが恥ずかしいです。": [
 "わたしはまちがえるのがはずかしいです。",
@@ -5025,7 +5025,7 @@
 ],
 "よかったら、一緒に話す練習をしましょう。": [
 "よかったら、いっしょにはなすれんしゅうをしましょう。",
-"Yokatara, issho ni hanasu renshuu o shimashou."
+"Yokattara, issho ni hanasu renshuu o shimashou."
 ],
 "新しい言葉を学ぶことは、新しいドアを開けることです。": [
 "あたらしいことばをまなぶことは、あたらしいドアをあけることです。",
@@ -5033,7 +5033,7 @@
 ],
 "まず一番必要な単語を覚えましょう。": [
 "まずいちばんひつようなたんごをおぼえましょう。",
-"Mazu ichiban hitsuyouna tango o oboemashou."
+"Mazu ichiban hitsuyou na tango o oboemashou."
 ],
 "次に、それを文の中で使いましょう。": [
 "つぎに、それをぶんのなかでつかいましょう。",
@@ -5041,11 +5041,11 @@
 ],
 "耳も学ぶので、たくさん聞きましょう。": [
 "みみもまなぶので、たくさんききましょう。",
-"Mimi mo manabu node, takusan kikimashou."
+"Mimi mo manabu no de, takusan kikimashou."
 ],
 "一番大切なのは、根気と練習です。": [
 "いちばんたいせつなのは、こんきとれんしゅうです。",
-"Ichiban taisetsuna no wa, konki to renshuu desu."
+"Ichiban taisetsu na no wa, konki to renshuu desu."
 ],
 "都会と田舎、どちらに住むほうがいいと思いますか？": [
 "とかいといなか、どちらにすむほうがいいとおもいますか？",
@@ -5065,7 +5065,7 @@
 ],
 "田舎では、人々がお互いを知っています。": [
 "いなかでは、ひとびとがおたがいをしっています。",
-"Inaka de wa, hitobito ga otagai o shite imasu."
+"Inaka de wa, hitobito ga otagai o shitte imasu."
 ],
 "はい、それは大きな長所ですね。": [
 "はい、それはおおきなちょうしょですね。",
@@ -5089,23 +5089,23 @@
 ],
 "田舎は空気がきれいで、生活が静かです。": [
 "いなかはくうきがきれいで、せいかつがしずかです。",
-"Inaka wa kuuki ga kireide, seikatsu ga shizuka desu."
+"Inaka wa kuuki ga kirei de, seikatsu ga shizuka desu."
 ],
 "どちらにもいい点と悪い点があります。": [
 "どちらにもいいてんとわるいてんがあります。",
-"Dochira ni mo ii ten to warui ten ga arimasu."
+"Dochira ni mo ii ten to warui ten ga Arimasu."
 ],
 "サルドルさん、どうしてそんなに悲しいのですか？": [
 "サルドルさん、どうしてそんなにかなしいのですか？",
-"Saru dorusan, dou shite sonnani kanashii no desu ka?"
+"Sarudorusan, dou shite sonna ni kanashii no desu ka?"
 ],
 "昨日、電車にかばんを忘れてしまったんです。": [
 "きのう、でんしゃにかばんをわすれてしまったんです。",
-"Kinou, densha ni kaban o wasurete shimata n desu."
+"Kinou, densha ni kaban o wasurete shimatta n desu."
 ],
 "ええっ！中に何が入っていましたか？": [
 "ええっ！なかになにがはいっていましたか？",
-"Ee! Naka ni nani ga haite imashita ka?"
+"Ee!! Naka ni nani ga haitte imashita ka?"
 ],
 "書類とパソコンです。": [
 "しょるいとパソコンです。",
@@ -5117,15 +5117,15 @@
 ],
 "はい、見つかったら連絡してくれるそうです。": [
 "はい、みつかったられんらくしてくれるそうです。",
-"Hai, mitsukatara renraku shite kureru sou desu."
+"Hai, mitsukattara renraku shite kureru sou desu."
 ],
 "心配しないでください。私のかばんも一度見つかったことがあります。": [
 "しんぱいしないでください。わたしのかばんもいちどみつかったことがあります。",
-"Shinpai shinaide kudasai. Watashi no kaban mo ichi do mitsukata koto ga arimasu."
+"Shinpai shinaide kudasai. Watashi no kaban mo ichi do mitsukatta koto ga Arimasu."
 ],
 "あ、電話が鳴っています。駅からです！": [
 "あ、でんわがなっています。えきからです！",
-"A, denwa ga nate imasu. Eki kara desu!"
+"A, denwa ga natte imasu. Eki kara desu!"
 ],
 "ある日、バスで財布をなくしました。": [
 "あるひ、バスでさいふをなくしました。",
@@ -5133,15 +5133,15 @@
 ],
 "もう見つからないと思っていました。": [
 "もうみつからないとおもっていました。",
-"Mou mitsukaranai to omote imashita."
+"Mou mitsukaranai to omotte imashita."
 ],
 "しかし、夜に知らない人から電話がありました。": [
 "しかし、よるにしらないひとからでんわがありました。",
-"Shikashi, yoru ni shiranai hito kara denwa ga arimashita."
+"Shikashi, yoru ni shiranai hito kara denwa ga Arimashita."
 ],
 "その人は財布を拾って、中にある私の番号を見たのです。": [
 "そのひとはさいふをひろって、なかにあるわたしのばんごうをみたのです。",
-"Sono hito wa saifu o hirote, naka ni aru watashi no bangou o mita no desu."
+"Sono hito wa saifu o hirotte, naka ni aru watashi no bangou o mita no desu."
 ],
 "世の中にはいい人がたくさんいます。": [
 "よのなかにはいいひとがたくさんいます。",
@@ -5149,7 +5149,7 @@
 ],
 "どうして自分の袋を持って市場へ行くのですか？": [
 "どうしてじぶんのふくろをもっていちばへいくのですか？",
-"Dou shite jibun no fukuro o mote ichiba e iku no desu ka?"
+"Dou shite jibun no fukuro o motte ichiba e iku no desu ka?"
 ],
 "ビニール袋を減らすためです。": [
 "ビニールふくろをへらすためです。",
@@ -5161,7 +5161,7 @@
 ],
 "みんながそう言ったら、何も変わりません。": [
 "みんながそういったら、なにもかわりません。",
-"Minna ga sou itara, nanimo kawarimasen."
+"Minna ga sou ittara, nanimo kawarimasen."
 ],
 "そのとおりですね。ほかに何ができますか？": [
 "そのとおりですね。ほかになにができますか？",
@@ -5193,11 +5193,11 @@
 ],
 "電気を消して、水をむだにしないでください。": [
 "でんきをけして、みずをむだにしないでください。",
-"Denki o keshite, mizu o mudani shinaide kudasai."
+"Denki o keshite, mizu o muda ni shinaide kudasai."
 ],
 "今日植えた木は、明日、日かげを作ってくれます。": [
 "きょううえたきは、あした、ひかげをつくってくれます。",
-"Kyou ueta ki wa, ashita, hikage o tsukute kuremasu."
+"Kyou ueta ki wa, ashita, hikage o tsukutte kuremasu."
 ],
 "どうぞ、お入りください！お待ちしていました。": [
 "どうぞ、おはいりください！おまちしていました。",
@@ -5205,19 +5205,19 @@
 ],
 "お招きありがとうございます。これ、ほんの気持ちです。": [
 "おまねきありがとうございます。これ、ほんのきもちです。",
-"Omaneki arigatou gozaimasu. Kore, honno kimochi desu."
+"Omaneki Arigatou gozaimasu. Kore, honno kimochi desu."
 ],
 "気を使わなくてもよかったのに！座ってください、お茶ができています。": [
 "きをつかわなくてもよかったのに！すわってください、おちゃができています。",
-"Ki o tsukawanakute mo yokata no ni! Suwate kudasai, ocha ga dekite imasu."
+"Ki o tsukawanakute mo yokatta no ni! Suwatte kudasai, ocha ga dekite imasu."
 ],
 "すばらしい料理ですね！全部ご自分で作ったのですか？": [
 "すばらしいりょうりですね！ぜんぶごじぶんでつくったのですか？",
-"Subarashii ryouri desu ne! Zenbu gojibun de tsukuta no desu ka?"
+"Subarashii ryouri desu ne! Zenbu gojibun de tsukutta no desu ka?"
 ],
 "プロフは夫が作って、サムサは私が作りました。": [
 "プロフはおっとがつくって、サムサはわたしがつくりました。",
-"Purofu wa otto ga tsukute, samusa wa watashi ga tsukurimashita."
+"Purofu wa otto ga tsukutte, samusa wa watashi ga tsukurimashita."
 ],
 "とてもおいしいです！作り方を書いてもらえますか？": [
 "とてもおいしいです！つくりかたをかいてもらえますか？",
@@ -5233,7 +5233,7 @@
 ],
 "ウズベキスタンでは、お客さんはとても大切にされます。": [
 "ウズベキスタンでは、おきゃくさんはとてもたいせつにされます。",
-"Uzubekisutan de wa, okyakusan wa totemo taisetsuni saremasu."
+"Uzubekisutan de wa, okyakusan wa totemo taisetsu ni saremasu."
 ],
 "お客さんにはまずパンとお茶を出します。": [
 "おきゃくさんにはまずパンとおちゃをだします。",
@@ -5245,7 +5245,7 @@
 ],
 "お客さんは手ぶらでは来ません。": [
 "おきゃくさんはてぶらではきません。",
-"Okyakusan wa teburade wa kimasen."
+"Okyakusan wa tebura de wa kimasen."
 ],
 "話はよく夜中まで続きます。": [
 "はなしはよくよなかまでつづきます。",
@@ -5269,11 +5269,11 @@
 ],
 "効果的な": [
 "こうかてきな",
-"koukatekina"
+"koukateki na"
 ],
 "柔軟な": [
 "じゅうなんな",
-"juunanna"
+"juunan na"
 ],
 "集中する": [
 "しゅうちゅうする",
@@ -5301,15 +5301,15 @@
 ],
 "オンライン教育についてどう思いますか？": [
 "オンラインきょういくについてどうおもいますか？",
-"On rain kyouiku ni tsuite dou omoimasu ka?"
+"Onrain kyouiku ni tsuite dou omoimasu ka?"
 ],
 "遠い村に住んでいる人にとって、大きなチャンスだと思います。": [
 "とおいむらにすんでいるひとにとって、おおきなチャンスだとおもいます。",
-"Tooi mura ni sunde iru hito ni tote, ookina chansu da to omoimasu."
+"Tooi mura ni sunde iru hito ni totte, ookina chansu da to omoimasu."
 ],
 "そうですね。でも、直接会って話すことの代わりにはなりません。": [
 "そうですね。でも、ちょくせつあってはなすことのかわりにはなりません。",
-"Sou desu ne. De mo, chokusetsu ate hanasu koto no kawari ni wa narimasen."
+"Sou desu ne. De mo, chokusetsu atte hanasu koto no kawari ni wa narimasen."
 ],
 "賛成です。それでも、録画した授業はもう一度見られます。": [
 "さんせいです。それでも、ろくがしたじゅぎょうはもういちどみられます。",
@@ -5328,12 +5328,12 @@
 "Tabun, ryouhou o kumiawaseru no ga ichiban ii deshou."
 ],
 "そのとおりです。週に二日は教室で、残りは家で。": [
-"そのとおりです。しゅうにふたかはきょうしつで、のこりはいえで。",
-"Sono toori desu. Shuu ni futaka wa kyoushitsu de, nokori wa ie de."
+"そのとおりです。しゅうにふつかはきょうしつで、のこりはいえで。",
+"Sono toori desu. Shuu ni futsuka wa kyoushitsu de, nokori wa ie de."
 ],
 "近年、オンライン教育は世界中に広まりました。": [
-"きんねん、オンラインきょういくはせかいちゅうにひろまりました。",
-"Kinnen, on rain kyouiku wa sekaichuu ni hiromarimashita."
+"きんねん、オンラインきょういくはせかいじゅうにひろまりました。",
+"Kinnen, onrain kyouiku wa sekaijuu ni hiromarimashita."
 ],
 "最大の利点は、どこでも都合のいい時間に学べることです。": [
 "さいだいのりてんは、どこでもつごうのいいじかんにまなべることです。",
@@ -5353,7 +5353,7 @@
 ],
 "オンライン教育のほうが時間を選びやすいです。": [
 "オンラインきょういくのほうがじかんをえらびやすいです。",
-"On rain kyouiku no hou ga jikan o erabiyasui desu."
+"Onrain kyouiku no hou ga jikan o erabiyasui desu."
 ],
 "すべての学生がコースを終えます。": [
 "すべてのがくせいがコースをおえます。",
@@ -5361,15 +5361,15 @@
 ],
 "多くの学校が両方の方法を使っています。": [
 "おおくのがっこうがりょうほうのほうほうをつかっています。",
-"Ooku no gakkou ga ryouhou no houhou o tsukate imasu."
+"Ooku no gakkou ga ryouhou no houhou o tsukatte imasu."
 ],
 "どちらの方法があなたに合っていますか、それはなぜですか？": [
 "どちらのほうほうがあなたにあっていますか、それはなぜですか？",
-"Dochira no houhou ga anata ni ate imasu ka, sore wa naze desu ka?"
+"Dochira no houhou ga anata ni atte imasu ka, sore wa naze desu ka?"
 ],
 "オンライン教育の長所を二つ、短所を一つ書いてください。": [
 "オンラインきょういくのちょうしょをふたつ、たんしょをひとつかいてください。",
-"On rain kyouiku no chousho o futatsu, tansho o hitotsu kaite kudasai."
+"Onrain kyouiku no chousho o futatsu, tansho o hitotsu kaite kudasai."
 ],
 "若い世代": [
 "わかいせだい",
@@ -5421,15 +5421,15 @@
 ],
 "妹が大学をやめて、自分の事業を始めたいと言っています。": [
 "いもうとがだいがくをやめて、じぶんのじぎょうをはじめたいといっています。",
-"Imouto ga daigaku o yamete, jibun no jigyou o hajimetai to ite imasu."
+"Imouto ga daigaku o yamete, jibun no jigyou o hajimetai to itte imasu."
 ],
 "ご両親は何と言っていますか？": [
 "ごりょうしんはなんといっていますか？",
-"Goryoushin wa nan to ite imasu ka?"
+"Goryoushin wa nan to itte imasu ka?"
 ],
 "母は大反対で、父は考えているところです。": [
 "はははだいはんたいで、ちちはかんがえているところです。",
-"Haha wa daihantaide, chichi wa kangaete iru tokoro desu."
+"Haha wa daihantai de, chichi wa kangaete iru tokoro desu."
 ],
 "どの世代も前の世代とは違います。計画はあるのですか？": [
 "どのせだいもまえのせだいとはちがいます。けいかくはあるのですか？",
@@ -5437,23 +5437,23 @@
 ],
 "あります。もうネットで手作りの品物を売っています。": [
 "あります。もうネットでてづくりのしなものをうっています。",
-"Arimasu. Mou netto de tezukuri no shinamono o ute imasu."
+"Arimasu. Mou netto de tezukuri no shinamono o utte imasu."
 ],
 "それなら、大学をやめずに試してみることはできませんか？": [
 "それなら、だいがくをやめずにためしてみることはできませんか？",
-"Sorenara, daigaku o yamezu ni tameshite miru koto wa dekimasen ka?"
+"Sore nara, daigaku o yamezu ni tameshite miru koto wa dekimasen ka?"
 ],
 "私もそう提案しました。一年間、両方やってみたらと。": [
 "わたしもそうていあんしました。いちねんかん、りょうほうやってみたらと。",
-"Watashi mo sou teian shimashita. Ichi nenkan, ryouhou yate mitara to."
+"Watashi mo sou teian shimashita. Ichi nenkan, ryouhou yatte mitara to."
 ],
 "賢い助言ですね。大切なのは、一人だと感じさせないことです。": [
 "かしこいじょげんですね。たいせつなのは、ひとりだとかんじさせないことです。",
-"Kashikoi jogen desu ne. Taisetsuna no wa, hitori da to kanjisasenai koto desu."
+"Kashikoi jogen desu ne. Taisetsu na no wa, hitori da to kanjisasenai koto desu."
 ],
 "若いころは、人生で最も大切な決断をする時期です。": [
 "わかいころは、じんせいでもっともたいせつなけつだんをするじきです。",
-"Wakai koro wa, jinsei de mottomo taisetsuna ketsudan o suru jiki desu."
+"Wakai koro wa, jinsei de mottomo taisetsu na ketsudan o suru jiki desu."
 ],
 "仕事、住まい、家庭の問題がほとんど同時に現れます。": [
 "しごと、すまい、かていのもんだいがほとんどどうじにあらわれます。",
@@ -5465,7 +5465,7 @@
 ],
 "しかし、人にはそれぞれの道と速さがあります。": [
 "しかし、ひとにはそれぞれのみちとはやさがあります。",
-"Shikashi, hito ni wa sorezore no michi to hayasa ga arimasu."
+"Shikashi, hito ni wa sorezore no michi to hayasa ga Arimasu."
 ],
 "社会は、失敗してやり直す機会を若者に与えるべきです。": [
 "しゃかいは、しっぱいしてやりなおすきかいをわかものにあたえるべきです。",
@@ -5473,7 +5473,7 @@
 ],
 "若いころには大切な決断が少ないです。": [
 "わかいころにはたいせつなけつだんがすくないです。",
-"Wakai koro ni wa taisetsuna ketsudan ga sukunai desu."
+"Wakai koro ni wa taisetsu na ketsudan ga sukunai desu."
 ],
 "自分を他人と比べる若者もいます。": [
 "じぶんをたにんとくらべるわかものもいます。",
@@ -5481,11 +5481,11 @@
 ],
 "人によって速さは違います。": [
 "ひとによってはやさはちがいます。",
-"Hito ni yote hayasa wa chigaimasu."
+"Hito ni yotte hayasa wa chigaimasu."
 ],
 "もう一度二十歳になったら、何を変えたいですか？": [
 "もういちどはたちになったら、なにをかえたいですか？",
-"Mou ichi do hatachi ni natara, nani o kaetai desu ka?"
+"Mou ichi do hatachi ni nattara, nani o kaetai desu ka?"
 ],
 "大学をやめたい友だちに、五つの文で助言を書いてください。": [
 "だいがくをやめたいともだちに、いつつのぶんでじょげんをかいてください。",
@@ -5561,7 +5561,7 @@
 ],
 "いくつもの王朝にわたって、何百年もかかりました。": [
 "いくつものおうちょうにわたって、なんびゃくねんもかかりました。",
-"Ikutsu mo no ouchou ni watate, nanbyaku nen mo kakarimashita."
+"Ikutsu mo no ouchou ni watatte, nanbyaku nen mo kakarimashita."
 ],
 "現代の機械なしでとは、想像しにくいですね。": [
 "げんだいのきかいなしでとは、そうぞうしにくいですね。",
@@ -5577,7 +5577,7 @@
 ],
 "そのうち今日まで残っているのは、ギザの大ピラミッドだけです。": [
 "そのうちきょうまでのこっているのは、ギザのだいピラミッドだけです。",
-"Sono uchi kyou made nokote iru no wa, giza no daipiramiddo dake desu."
+"Sono uchi kyou made nokotte iru no wa, giza no daipiramiddo dake desu."
 ],
 "ほかのものは、地震や火事、戦争のために失われました。": [
 "ほかのものは、じしんやかじ、せんそうのためにうしなわれました。",
@@ -5589,15 +5589,15 @@
 ],
 "このような遺跡は、一つの民族のものではなく、人類全体のものです。": [
 "このようないせきは、ひとつのみんぞくのものではなく、じんるいぜんたいのものです。",
-"Kono youna iseki wa, hitotsu no minzoku no monode wa naku, jinrui zentai no mono desu."
+"Kono you na iseki wa, hitotsu no minzoku no mono de wa naku, jinrui zentai no mono desu."
 ],
 "ギザの大ピラミッドは今も立っています。": [
 "ギザのだいピラミッドはいまもたっています。",
-"Giza no daipiramiddo wa ima mo tate imasu."
+"Giza no daipiramiddo wa ima mo tatte imasu."
 ],
 "最初の一覧には建造物が十ありました。": [
 "さいしょのいちらんにはけんぞうぶつがとおありました。",
-"Saisho no ichiran ni wa kenzoubutsu ga too arimashita."
+"Saisho no ichiran ni wa kenzoubutsu ga too Arimashita."
 ],
 "新しい七不思議は投票で選ばれました。": [
 "あたらしいななふしぎはとうひょうでえらばれました。",
@@ -5609,7 +5609,7 @@
 ],
 "行ったことのある歴史的な場所を五つの文で説明してください。": [
 "いったことのあるれきしてきなばしょをいつつのぶんでせつめいしてください。",
-"Ita koto no aru rekishitekina basho o itsutsu no bun de setsumei shite kudasai."
+"Itta koto no aru rekishiteki na basho o itsutsu no bun de setsumei shite kudasai."
 ],
 "生活スタイル": [
 "せいかつスタイル",
@@ -5629,11 +5629,11 @@
 ],
 "有害な": [
 "ゆうがいな",
-"yuugaina"
+"yuugai na"
 ],
 "有益な": [
 "ゆうえきな",
-"yuuekina"
+"yuueki na"
 ],
 "不眠症": [
 "ふみんしょう",
@@ -5665,11 +5665,11 @@
 ],
 "秘訣なんてありません。三か月前から早く寝ているだけです。": [
 "ひけつなんてありません。さんかげつまえからはやくねているだけです。",
-"Hiketsu nante arimasen. Sankagetsu mae kara hayaku nete iru dake desu."
+"Hiketsu nante Arimasen. Sankagetsu mae kara hayaku nete iru dake desu."
 ],
 "私もやってみましたが、携帯を手放せませんでした。": [
 "わたしもやってみましたが、けいたいをてばなせませんでした。",
-"Watashi mo yate mimashita ga, keitai o tebanasemasendeshita."
+"Watashi mo yatte mimashita ga, keitai o tebanasemasendeshita."
 ],
 "別の部屋に置いてください。私はそれでうまくいきました。": [
 "べつのへやにおいてください。わたしはそれでうまくいきました。",
@@ -5681,19 +5681,19 @@
 ],
 "完全にやめたものはなくて、甘い物を減らしただけです。": [
 "かんぜんにやめたものはなくて、あまいものをへらしただけです。",
-"Kanzenni yameta mono wa nakute, amai mono o herashita dake desu."
+"Kanzen ni yameta mono wa nakute, amai mono o herashita dake desu."
 ],
 "ジムに行く時間がなかったら？": [
 "ジムにいくじかんがなかったら？",
-"Jimu ni iku jikan ga nakatara?"
+"Jimu ni iku jikan ga nakattara?"
 ],
 "エレベーターの代わりに階段を使ってください。小さく始めれば十分です。": [
 "エレベーターのかわりにかいだんをつかってください。ちいさくはじめればじゅうぶんです。",
-"Erebeetaa no kawari ni kaidan o tsukate kudasai. Chiisaku hajimereba juubun desu."
+"Erebeetaa no kawari ni kaidan o tsukatte kudasai. Chiisaku hajimereba juubun desu."
 ],
 "健康とは、病気でないということだけではありません。": [
 "けんこうとは、びょうきでないということだけではありません。",
-"Kenkou to wa, byoukide nai to iu koto dake de wa arimasen."
+"Kenkou to wa, byouki de nai to iu koto dake de wa Arimasen."
 ],
 "それは体と心と人間関係のバランスです。": [
 "それはからだとこころとにんげんかんけいのバランスです。",
@@ -5701,11 +5701,11 @@
 ],
 "専門家は、十分な睡眠と毎日の運動を最も大切な基本だと考えています。": [
 "せんもんかは、じゅうぶんなすいみんとまいにちのうんどうをもっともたいせつなきほんだとかんがえています。",
-"Senmonka wa, juubunna suimin to mainichi no undou o mottomo taisetsuna kihon da to kangaete imasu."
+"Senmonka wa, juubun na suimin to mainichi no undou o mottomo taisetsu na kihon da to kangaete imasu."
 ],
 "急な変化は長続きしませんが、小さな習慣は残ります。": [
 "きゅうなへんかはながつづきしませんが、ちいさなしゅうかんはのこります。",
-"Kyuuna henka wa nagatsuzuki shimasen ga, chiisana shuukan wa nokorimasu."
+"Kyuu na henka wa nagatsuzuki shimasen ga, chiisana shuukan wa nokorimasu."
 ],
 "ですから、一度に一つの習慣だけを変えるのがいいでしょう。": [
 "ですから、いちどにひとつのしゅうかんだけをかえるのがいいでしょう。",
@@ -5729,7 +5729,7 @@
 ],
 "自分のために、一週間の簡単な習慣の計画を書いてください。": [
 "じぶんのために、いっしゅうかんのかんたんなしゅうかんのけいかくをかいてください。",
-"Jibun no tame ni, isshuukan no kantanna shuukan no keikaku o kaite kudasai."
+"Jibun no tame ni, isshuukan no kantan na shuukan no keikaku o kaite kudasai."
 ],
 "気候": [
 "きこう",
@@ -5781,7 +5781,7 @@
 ],
 "今年の夏の暑さを覚えていますか？あんな暑さは初めてでした。": [
 "ことしのなつのあつさをおぼえていますか？あんなあつさははじめてでした。",
-"Kotoshi no natsu no atsusa o oboete imasu ka? Anna atsusa wa hajimetedeshita."
+"Kotoshi no natsu no atsusa o oboete imasu ka? Anna atsusa wa hajimete deshita."
 ],
 "はい。おじの畑では収穫が半分に減りました。": [
 "はい。おじのはたけではしゅうかくがはんぶんにへりました。",
@@ -5789,7 +5789,7 @@
 ],
 "ただ暑い年だったのか、それとも気候が変わっているのでしょうか？": [
 "ただあついとしだったのか、それともきこうがかわっているのでしょうか？",
-"Tada atsui toshidata no ka, sore to mo kikou ga kawate iru no deshou ka?"
+"Tada atsui toshi datta no ka, sore to mo kikou ga kawatte iru no deshou ka?"
 ],
 "一年だけでは何も証明できませんが、何十年ものデータははっきり示しています。": [
 "いちねんだけではなにもしょうめいできませんが、なんじゅうねんものデータははっきりしめしています。",
@@ -5805,15 +5805,15 @@
 ],
 "近所の人が屋根に太陽光パネルを付けました。電気代がかなり減ったそうです。": [
 "きんじょのひとがやねにたいようこうパネルをつけました。でんきだいがかなりへったそうです。",
-"Kinjo no hito ga yane ni taiyoukou paneru o tsukemashita. Denkidai ga kanari heta sou desu."
+"Kinjo no hito ga yane ni taiyoukou paneru o tsukemashita. Denkidai ga kanari hetta sou desu."
 ],
 "ほら、お財布にも自然にもいいですね！": [
 "ほら、おさいふにもしぜんにもいいですね！",
-"Hora, osaifu ni mo shizenni mo ii desu ne!"
+"Hora, osaifu ni mo shizen ni mo ii desu ne!"
 ],
 "科学者によると、地球の平均気温は少しずつ上がっています。": [
 "かがくしゃによると、ちきゅうのへいきんきおんはすこしずつあがっています。",
-"Kagakusha ni yoru to, chikyuu no heikin kion wa sukoshi zutsu agate imasu."
+"Kagakusha ni yoru to, chikyuu no heikin kion wa sukoshi zutsu agatte imasu."
 ],
 "主な原因は、石油やガス、石炭を燃やすときに出る気体です。": [
 "おもなげんいんは、せきゆやガス、せきたんをもやすときにでるきたいです。",
@@ -5825,7 +5825,7 @@
 ],
 "変化を完全に止めるのは難しいですが、遅らせることはできます。": [
 "へんかをかんぜんにとめるのはむずかしいですが、おくらせることはできます。",
-"Henka o kanzenni tomeru no wa muzukashii desu ga, okuraseru koto wa dekimasu."
+"Henka o kanzen ni tomeru no wa muzukashii desu ga, okuraseru koto wa dekimasu."
 ],
 "そのためには、政府も市民も責任を分け合わなければなりません。": [
 "そのためには、せいふもしみんもせきにんをわけあわなければなりません。",
@@ -5905,15 +5905,15 @@
 ],
 "はい、電灯が揺れました。子どもたちはとても怖がりました。": [
 "はい、でんとうがゆれました。こどもたちはとてもこわがりました。",
-"Hai, dentou ga yuremashita. Kodomotachi wa totemo kowagarimashita."
+"Hai, dentou ga yuremashita. Kodomotachi wa totemo kowagari mashita."
 ],
 "机の下に入って頭を守り、揺れが止まるのを待ちました。": [
 "つくえのしたにはいってあたまをまもり、ゆれがとまるのをまちました。",
-"Tsukue no shita ni haite atama o mamori, yure ga tomaru no o machimashita."
+"Tsukue no shita ni haitte atama o mamori, yure ga tomaru no o machimashita."
 ],
 "正しい行動ですね！私は慌ててエレベーターに走ってしまいました。": [
 "ただしいこうどうですね！わたしはあわててエレベーターにはしってしまいました。",
-"Tadashii koudou desu ne! Watashi wa awatete erebeetaa ni hashite shimaimashita."
+"Tadashii koudou desu ne! Watashi wa awatete erebeetaa ni hashitte shimaimashita."
 ],
 "エレベーターは危険です。停電したら閉じ込められますよ。": [
 "エレベーターはきけんです。ていでんしたらとじこめられますよ。",
@@ -5921,7 +5921,7 @@
 ],
 "今はもうわかっています。非常用のかばんも用意しました。": [
 "いまはもうわかっています。ひじょうようのかばんもよういしました。",
-"Ima wa mou wakate imasu. Hijouyou no kaban mo youi shimashita."
+"Ima wa mou wakatte imasu. Hijouyou no kaban mo youi shimashita."
 ],
 "えらいですね。水、書類、薬、懐中電灯を忘れないでください。": [
 "えらいですね。みず、しょるい、くすり、かいちゅうでんとうをわすれないでください。",
@@ -5933,19 +5933,19 @@
 ],
 "丈夫な建物と早い警報が、何千人もの命を救います。": [
 "じょうぶなたてものとはやいけいほうが、なんぜんにんものいのちをすくいます。",
-"Joubuna tatemono to hayai keihou ga, nanzennin mo no inochi o sukuimasu."
+"Joubu na tatemono to hayai keihou ga, nanzennin mo no inochi o sukuimasu."
 ],
 "どの家族も、集まる場所と大切な番号を前もって決めておくべきです。": [
 "どのかぞくも、あつまるばしょとたいせつなばんごうをまえもってきめておくべきです。",
-"Dono kazoku mo, atsumaru basho to taisetsuna bangou o mae mote kimete okubeki desu."
+"Dono kazoku mo, atsumaru basho to taisetsu na bangou o mae motte kimete okubeki desu."
 ],
 "災害のあと、一番助けてくれるのは近所の人であることが多いです。": [
 "さいがいのあと、いちばんたすけてくれるのはきんじょのひとであることがおおいです。",
-"Saigai no ato, ichiban tasukete kureru no wa kinjo no hitode aru koto ga ooi desu."
+"Saigai no ato, ichiban tasukete kureru no wa kinjo no hito de aru koto ga ooi desu."
 ],
 "ですから、仲のいい地域が一番の守りなのです。": [
 "ですから、なかのいいちいきがいちばんのまもりなのです。",
-"Desu kara, naka no ii chiiki ga ichiban no mamorina no desu."
+"Desu kara, naka no ii chiiki ga ichiban no mamori na no desu."
 ],
 "地震のときはエレベーターに乗るべきです。": [
 "じしんのときはエレベーターにのるべきです。",
@@ -5953,7 +5953,7 @@
 ],
 "家族は集まる場所を前もって知っておくべきです。": [
 "かぞくはあつまるばしょをまえもってしっておくべきです。",
-"Kazoku wa atsumaru basho o mae mote shite okubeki desu."
+"Kazoku wa atsumaru basho o mae motte shitte okubeki desu."
 ],
 "近所の人はよく大きな助けになります。": [
 "きんじょのひとはよくおおきなたすけになります。",
@@ -5989,11 +5989,11 @@
 ],
 "むだに": [
 "むだに",
-"mudani"
+"muda ni"
 ],
 "面と向かって": [
 "めんとむかって",
-"men to mukate"
+"men to mukatte"
 ],
 "管理する": [
 "かんりする",
@@ -6021,27 +6021,27 @@
 ],
 "すみません、仕事の大事なメッセージを待っているんです。": [
 "すみません、しごとのだいじなメッセージをまっているんです。",
-"Sumimasen, shigoto no daijina messeeji o mate iru n desu."
+"Sumimasen, shigoto no daiji na messeeji o matte iru n desu."
 ],
 "昨日もそう言っていましたよ。一日に何時間使いますか？": [
 "きのうもそういっていましたよ。いちにちになんじかんつかいますか？",
-"Kinou mo sou ite imashita yo. Ichinichi ni nanjikan tsukaimasu ka?"
+"Kinou mo sou itte imashita yo. Ichinichi ni nanjikan tsukaimasu ka?"
 ],
 "見てみます。えっ、六時間！信じられません。": [
 "みてみます。えっ、ろくじかん！しんじられません。",
-"Mite mimasu. E, roku jikan! Shinjiraremasen."
+"Mite mimasu. E,, roku jikan! Shinjiraremasen."
 ],
 "たいていの人はそうですよ。私は通知を切って抜け出せました。": [
 "たいていのひとはそうですよ。わたしはつうちをきってぬけだせました。",
-"Taitei no hito wa sou desu yo. Watashi wa tsuuchi o kite nukedasemashita."
+"Taitei no hito wa sou desu yo. Watashi wa tsuuchi o kitte nukedasemashita."
 ],
 "大事なことを見逃すのが心配ではありませんか？": [
 "だいじなことをみのがすのがしんぱいではありませんか？",
-"Daijina koto o minogasu no ga shinpaide wa arimasen ka?"
+"Daiji na koto o minogasu no ga shinpai de wa Arimasen ka?"
 ],
 "本当に大事なら、電話が来ますよ。": [
 "ほんとうにだいじなら、でんわがきますよ。",
-"Hontou ni daijinara, denwa ga kimasu yo."
+"Hontou ni daiji nara, denwa ga kimasu yo."
 ],
 "なるほど。今夜は携帯なしで過ごします。": [
 "なるほど。こんやはけいたいなしですごします。",
@@ -6049,15 +6049,15 @@
 ],
 "携帯が生活を便利にしたことは否定できません。": [
 "けいたいがせいかつをべんりにしたことはひていできません。",
-"Keitai ga seikatsu o benrini shita koto wa hitei dekimasen."
+"Keitai ga seikatsu o benri ni shita koto wa hitei dekimasen."
 ],
 "しかし、使いすぎると、睡眠や目、集中力に害があります。": [
 "しかし、つかいすぎると、すいみんやめ、しゅうちゅうりょくにがいがあります。",
-"Shikashi, tsukai sugiru to, suimin ya me, shuuchuuryoku ni gai ga arimasu."
+"Shikashi, tsukai sugiru to, suimin ya me, shuuchuuryoku ni gai ga Arimasu."
 ],
 "子どもは習慣がまだ作られている途中なので、危険はさらに大きいです。": [
 "こどもはしゅうかんがまだつくられているとちゅうなので、きけんはさらにおおきいです。",
-"Kodomo wa shuukan ga mada tsukurarete iru tochuuna node, kiken wa sarani ookii desu."
+"Kodomo wa shuukan ga mada tsukurarete iru tochuu na no de, kiken wa sarani ookii desu."
 ],
 "禁止するよりも、家族共通のルールを作るほうが役に立ちます。": [
 "きんしするよりも、かぞくきょうつうのルールをつくるほうがやくにたちます。",
@@ -6069,7 +6069,7 @@
 ],
 "文章によると、携帯には何の利点もありません。": [
 "ぶんしょうによると、けいたいにはなんのりてんもありません。",
-"Bunshou ni yoru to, keitai ni wa nan no riten mo arimasen."
+"Bunshou ni yoru to, keitai ni wa nan no riten mo Arimasen."
 ],
 "共通のルールは禁止より役に立ちます。": [
 "きょうつうのルールはきんしよりやくにたちます。",
@@ -6113,7 +6113,7 @@
 ],
 "失礼な": [
 "しつれいな",
-"shitsureina"
+"shitsurei na"
 ],
 "自分の行動への責任": [
 "じぶんのこうどうへのせきにん",
@@ -6141,15 +6141,15 @@
 ],
 "本当ですか？その人を知っていますか？": [
 "ほんとうですか？そのひとをしっていますか？",
-"Hontou desu ka? Sono hito o shite imasu ka?"
+"Hontou desu ka? Sono hito o shitte imasu ka?"
 ],
 "はい、同僚です。悪気はなかったのですが、いやでした。": [
 "はい、どうりょうです。わるぎはなかったのですが、いやでした。",
-"Hai, douryou desu. Warugi wa nakata no desu ga, iyadeshita."
+"Hai, douryou desu. Warugi wa nakatta no desu ga, iya deshita."
 ],
 "コメントには書かないで、個人メッセージで言ってください。そうすれば恥をかかせません。": [
 "コメントにはかかないで、こじんメッセージでいってください。そうすればはじをかかせません。",
-"Komento ni wa kakanaide, kojin messeeji de ite kudasai. Sou sureba haji o kakasemasen."
+"Komento ni wa kakanaide, kojin messeeji de itte kudasai. Sou sureba haji o kakasemasen."
 ],
 "そうですね。みんなの前で批判するのは失礼です。": [
 "そうですね。みんなのまえでひはんするのはしつれいです。",
@@ -6165,7 +6165,7 @@
 ],
 "いいえ、ブロックしました。沈黙が一番いい答えのこともあります。": [
 "いいえ、ブロックしました。ちんもくがいちばんいいこたえのこともあります。",
-"Iie, burokku shimashita. Chinmoku ga ichiban ii kotae no koto mo arimasu."
+"Iie, burokku shimashita. Chinmoku ga ichiban ii kotae no koto mo Arimasu."
 ],
 "私たちが書き込む画面の向こうには、本物の人間がいます。": [
 "わたしたちがかきこむがめんのむこうには、ほんもののにんげんがいます。",
@@ -6173,15 +6173,15 @@
 ],
 "面と向かって言えないことは、書かないほうがいいです。": [
 "めんとむかっていえないことは、かかないほうがいいです。",
-"Men to mukate ienai koto wa, kakanai hou ga ii desu."
+"Men to mukatte ienai koto wa, kakanai hou ga ii desu."
 ],
 "情報を広める前に、出どころを確かめる必要があります。": [
 "じょうほうをひろめるまえに、でどころをたしかめるひつようがあります。",
-"Jouhou o hiromeru mae ni, dedokoro o tashikameru hitsuyou ga arimasu."
+"Jouhou o hiromeru mae ni, dedokoro o tashikameru hitsuyou ga Arimasu."
 ],
 "消した投稿でも、誰かの携帯に残っているかもしれません。": [
 "けしたとうこうでも、だれかのけいたいにのこっているかもしれません。",
-"Keshita toukou de mo, dare ka no keitai ni nokote iru ka mo shiremasen."
+"Keshita toukou de mo, dare ka no keitai ni nokotte iru ka mo shiremasen."
 ],
 "画面の向こうでも、礼儀は礼儀です。": [
 "がめんのむこうでも、れいぎはれいぎです。",
@@ -6193,7 +6193,7 @@
 ],
 "消した投稿は完全になくなります。": [
 "けしたとうこうはかんぜんになくなります。",
-"Keshita toukou wa kanzenni nakunarimasu."
+"Keshita toukou wa kanzen ni nakunarimasu."
 ],
 "ネットでは失礼でもかまいません。": [
 "ネットではしつれいでもかまいません。",
@@ -6201,11 +6201,11 @@
 ],
 "侮辱的なコメントにどう答えますか？": [
 "ぶじょくてきなコメントにどうこたえますか？",
-"Bujokutekina komento ni dou kotaemasu ka?"
+"Bujokuteki na komento ni dou kotaemasu ka?"
 ],
 "自分の写真を消してもらうための丁寧なメッセージを書いてください。": [
 "じぶんのしゃしんをけしてもらうためのていねいなメッセージをかいてください。",
-"Jibun no shashin o keshite morau tame no teineina messeeji o kaite kudasai."
+"Jibun no shashin o keshite morau tame no teinei na messeeji o kaite kudasai."
 ],
 "人工知能": [
 "じんこうちのう",
@@ -6261,7 +6261,7 @@
 ],
 "構成は自分で作って、文体だけ直してもらいました。": [
 "こうせいはじぶんでつくって、ぶんたいだけなおしてもらいました。",
-"Kousei wa jibun de tsukute, buntai dake naoshite moraimashita."
+"Kousei wa jibun de tsukutte, buntai dake naoshite moraimashita."
 ],
 "数字は確かめましたか？ときどき自信たっぷりに間違えますから。": [
 "すうじはたしかめましたか？ときどきじしんたっぷりにまちがえますから。",
@@ -6281,7 +6281,7 @@
 ],
 "つまり、使い方を知っている人が有利になるのですね。": [
 "つまり、つかいかたをしっているひとがゆうりになるのですね。",
-"Tsumari, tsukaikata o shite iru hito ga yuurini naru no desu ne."
+"Tsumari, tsukaikata o shitte iru hito ga yuuri ni naru no desu ne."
 ],
 "はい、最後の決定を人間がするという条件で。": [
 "はい、さいごのけっていをにんげんがするというじょうけんで。",
@@ -6289,31 +6289,31 @@
 ],
 "人工知能は、ふつう人間の知能が必要な作業を行います。": [
 "じんこうちのうは、ふつうにんげんのちのうがひつようなさぎょうをおこないます。",
-"Jinkou chinou wa, futsuu ningen no chinou ga hitsuyouna sagyou o okonaimasu."
+"Jinkou chinou wa, futsuu ningen no chinou ga hitsuyou na sagyou o okonaimasu."
 ],
 "医療では病気の早期発見に、産業では費用の削減に役立っています。": [
 "いりょうではびょうきのそうきはっけんに、さんぎょうではひようのさくげんにやくだっています。",
-"Iryou de wa byouki no souki hakken ni, sangyou de wa hiyou no sakugen ni yakudate imasu."
+"Iryou de wa byouki no souki hakken ni, sangyou de wa hiyou no sakugen ni yakudatte imasu."
 ],
 "しかし、学んだデータが間違っていれば、結論も間違います。": [
 "しかし、まなんだデータがまちがっていれば、けつろんもまちがいます。",
-"Shikashi, manan da deeta ga machigate ireba, ketsuron mo machigaimasu."
+"Shikashi, mananda deeta ga machigatte ireba, ketsuron mo machigaimasu."
 ],
 "さらに、間違いの責任が誰にあるのかという問題は残ったままです。": [
 "さらに、まちがいのせきにんがだれにあるのかというもんだいはのこったままです。",
-"Sarani, machigai no sekinin ga dare ni aru no ka to iu mondai wa nokota mama desu."
+"Sarani, machigai no sekinin ga dare ni aru no ka to iu mondai wa nokotta mama desu."
 ],
 "技術が強力になればなるほど、人間の責任も大きくなります。": [
 "ぎじゅつがきょうりょくになればなるほど、にんげんのせきにんもおおきくなります。",
-"Gijutsu ga kyouryokuni nareba naru hodo, ningen no sekinin mo ookiku narimasu."
+"Gijutsu ga kyouryoku ni nareba naru hodo, ningen no sekinin mo ookiku narimasu."
 ],
 "間違ったデータは間違った結論を生みます。": [
 "まちがったデータはまちがったけつろんをうみます。",
-"Machigata deeta wa machigata ketsuron o umimasu."
+"Machigatta deeta wa machigatta ketsuron o umimasu."
 ],
 "間違いの責任が誰にあるかは、もう決まっています。": [
 "まちがいのせきにんがだれにあるかは、もうきまっています。",
-"Machigai no sekinin ga dare ni aru ka wa, mou kimate imasu."
+"Machigai no sekinin ga dare ni aru ka wa, mou kimatte imasu."
 ],
 "人工知能は医療で使われています。": [
 "じんこうちのうはいりょうでつかわれています。",
@@ -6349,7 +6349,7 @@
 ],
 "印象的な": [
 "いんしょうてきな",
-"inshoutekina"
+"inshouteki na"
 ],
 "内容": [
 "ないよう",
@@ -6377,11 +6377,11 @@
 ],
 "最後に紙の本を読んだのはいつですか？": [
 "さいごにかみのほんをよんだのはいつですか？",
-"Saigo ni kami no hon o yon da no wa itsu desu ka?"
+"Saigo ni kami no hon o yonda no wa itsu desu ka?"
 ],
 "正直に言うと、覚えていません。動画を見るほうが楽なので。": [
 "しょうじきにいうと、おぼえていません。どうがをみるほうがらくなので。",
-"Shoujikini iu to, oboete imasen. Douga o miru hou ga rakuna node."
+"Shoujiki ni iu to, oboete imasen. Douga o miru hou ga raku na no de."
 ],
 "動画は完成した映像をくれますが、本では自分で作り出すのです。": [
 "どうがはかんせいしたえいぞうをくれますが、ほんではじぶんでつくりだすのです。",
@@ -6393,7 +6393,7 @@
 ],
 "本の選び方が合っていないのかもしれません。何に興味がありますか？": [
 "ほんのえらびかたがあっていないのかもしれません。なんにきょうみがありますか？",
-"Hon no erabikata ga ate inai no ka mo shiremasen. Nan ni kyoumi ga arimasu ka?"
+"Hon no erabikata ga atte inai no ka mo shiremasen. Nan ni kyoumi ga Arimasu ka?"
 ],
 "旅行と歴史です。": [
 "りょこうとれきしです。",
@@ -6417,15 +6417,15 @@
 ],
 "ですから、読書は知識だけでなく、思いやりも育てます。": [
 "ですから、どくしょはちしきだけでなく、おもいやりもそだてます。",
-"Desu kara, dokusho wa chishiki dakede naku, omoiyari mo sodatemasu."
+"Desu kara, dokusho wa chishiki dake de naku, omoiyari mo sodatemasu."
 ],
 "時間がないというのは、たいてい言い訳です。十五分なら誰にでもあります。": [
 "じかんがないというのは、たいていいいわけです。じゅうごふんならだれにでもあります。",
-"Jikan ga nai to iu no wa, taitei iiwake desu. Juu go funnara dare nide mo arimasu."
+"Jikan ga nai to iu no wa, taitei iiwake desu. Juu go fun nara dare ni de mo Arimasu."
 ],
 "大切なのは何冊読んだかではなく、そこから何を得たかです。": [
 "たいせつなのはなんさつよんだかではなく、そこからなにをえたかです。",
-"Taisetsuna no wa nansatsu yon da ka de wa naku, soko kara nani o eta ka desu."
+"Taisetsu na no wa nansatsu yonda ka de wa naku, soko kara nani o eta ka desu."
 ],
 "読書は思いやりを育てます。": [
 "どくしょはおもいやりをそだてます。",
@@ -6433,7 +6433,7 @@
 ],
 "一番大切なのは本の数です。": [
 "いちばんたいせつなのはほんのかずです。",
-"Ichiban taisetsuna no wa hon no kazu desu."
+"Ichiban taisetsu na no wa hon no kazu desu."
 ],
 "誰でも一日に十五分は見つけられます。": [
 "だれでもいちにちにじゅうごふんはみつけられます。",
@@ -6445,7 +6445,7 @@
 ],
 "好きな本について短い書評を書いてください。": [
 "すきなほんについてみじかいしょひょうをかいてください。",
-"Sukina hon ni tsuite mijikai shohyou o kaite kudasai."
+"Suki na hon ni tsuite mijikai shohyou o kaite kudasai."
 ],
 "家事": [
 "かじ",
@@ -6461,7 +6461,7 @@
 ],
 "公平な": [
 "こうへいな",
-"kouheina"
+"kouhei na"
 ],
 "犠牲にする": [
 "ぎせいにする",
@@ -6505,7 +6505,7 @@
 ],
 "週に三日、別の町にいなければならないからです。": [
 "しゅうにみっか、べつのまちにいなければならないからです。",
-"Shuu ni mika, betsu no machi ni inakereba naranai kara desu."
+"Shuu ni mikka, betsu no machi ni inakereba naranai kara desu."
 ],
 "お子さんはまだ小さいですよね？": [
 "おこさんはまだちいさいですよね？",
@@ -6513,7 +6513,7 @@
 ],
 "はい。給料は倍ですが、子どもたちの子ども時代は戻ってきません。": [
 "はい。きゅうりょうはばいですが、こどもたちのこどもじだいはもどってきません。",
-"Hai. Kyuuryou wa bai desu ga, kodomotachi no kodomo jidai wa modote kimasen."
+"Hai. Kyuuryou wa bai desu ga, kodomotachi no kodomo jidai wa modotte kimasen."
 ],
 "奥さんと相談しましたか？": [
 "おくさんとそうだんしましたか？",
@@ -6529,11 +6529,11 @@
 ],
 "仕事と家庭の完璧なバランスは、ほとんどありません。": [
 "しごととかていのかんぺきなバランスは、ほとんどありません。",
-"Shigoto to katei no kanpekina baransu wa, hotondo arimasen."
+"Shigoto to katei no kanpeki na baransu wa, hotondo Arimasen."
 ],
 "仕事に手がかかる週もあれば、家族に手がかかる週もあります。": [
 "しごとにてがかかるしゅうもあれば、かぞくにてがかかるしゅうもあります。",
-"Shigoto ni te ga kakaru shuu mo areba, kazoku ni te ga kakaru shuu mo arimasu."
+"Shigoto ni te ga kakaru shuu mo areba, kazoku ni te ga kakaru shuu mo Arimasu."
 ],
 "いつも同じ側が損をするとき、問題が始まります。": [
 "いつもおなじがわがそんをするとき、もんだいがはじまります。",
@@ -6541,7 +6541,7 @@
 ],
 "家事を公平に分担する家庭では、けんかが少なくなります。": [
 "かじをこうへいにぶんたんするかていでは、けんかがすくなくなります。",
-"Kaji o kouheini buntan suru katei de wa, kenka ga sukunaku narimasu."
+"Kaji o kouhei ni buntan suru katei de wa, kenka ga sukunaku narimasu."
 ],
 "年月がたつと、人は家族と過ごした時間ではなく、働きすぎたことを後悔するものです。": [
 "としつきがたつと、ひとはかぞくとすごしたじかんではなく、はたらきすぎたことをこうかいするものです。",
@@ -6549,11 +6549,11 @@
 ],
 "完璧なバランスを取るのは簡単です。": [
 "かんぺきなバランスをとるのはかんたんです。",
-"Kanpekina baransu o toru no wa kantan desu."
+"Kanpeki na baransu o toru no wa kantan desu."
 ],
 "家事を公平に分担すると、けんかが減ります。": [
 "かじをこうへいにぶんたんすると、けんかがへります。",
-"Kaji o kouheini buntan suru to, kenka ga herimasu."
+"Kaji o kouhei ni buntan suru to, kenka ga herimasu."
 ],
 "人は主に家族と過ごした時間を後悔します。": [
 "ひとはおもにかぞくとすごしたじかんをこうかいします。",
@@ -6561,11 +6561,11 @@
 ],
 "あなたがサルドルさんなら、どう決めますか？": [
 "あなたがサルドルさんなら、どうきめますか？",
-"Anata ga saru dorusannara, dou kimemasu ka?"
+"Anata ga Sarudorusan nara, dou kimemasu ka?"
 ],
 "在宅勤務をお願いする正式な手紙を上司に書いてください。": [
 "ざいたくきんむをおねがいするせいしきなてがみをじょうしにかいてください。",
-"Zaitaku kinmu o onegai suru seishikina tegami o joushi ni kaite kudasai."
+"Zaitaku kinmu o onegai suru seishiki na tegami o joushi ni kaite kudasai."
 ],
 "観光業": [
 "かんこうぎょう",
@@ -6617,11 +6617,11 @@
 ],
 "外国の友だちがサマルカンドに来ます。何を見せたらいいでしょうか？": [
 "がいこくのともだちがサマルカンドにきます。なにをみせたらいいでしょうか？",
-"Gaikoku no tomodachi ga samarukando ni kimasu. Nani o misetara ii deshou ka?"
+"Gaikoku no tomodachi ga Samarukando ni kimasu. Nani o misetara ii deshou ka?"
 ],
 "レギスタン広場は誰でも見せます。紙の工房に連れて行ってください。": [
 "レギスタンひろばはだれでもみせます。かみのこうぼうにつれていってください。",
-"Regisutan hiroba wa dare de mo misemasu. Kami no koubou ni tsurete ite kudasai."
+"Regisutan hiroba wa dare de mo misemasu. Kami no koubou ni tsurete itte kudasai."
 ],
 "紙の工房ですか？そこは何がおもしろいのですか？": [
 "かみのこうぼうですか？そこはなにがおもしろいのですか？",
@@ -6629,7 +6629,7 @@
 ],
 "桑の木から昔のやり方で紙を作っていて、自分でも体験できます。": [
 "くわのきからむかしのやりかたでかみをつくっていて、じぶんでもたいけんできます。",
-"Kuwa no ki kara mukashi no yarikata de kami o tsukute ite, jibun de mo taiken dekimasu."
+"Kuwa no ki kara mukashi no yarikata de kami o tsukutte ite, jibun de mo taiken dekimasu."
 ],
 "すてきですね！お昼ご飯はどうしましょう？": [
 "すてきですね！おひるごはんはどうしましょう？",
@@ -6645,7 +6645,7 @@
 ],
 "そのとおりです。お土産には自分で作った紙を持って帰れますね！": [
 "そのとおりです。おみやげにはじぶんでつくったかみをもってかえれますね！",
-"Sono toori desu. Omiyage ni wa jibun de tsukuta kami o mote kaeremasu ne!"
+"Sono toori desu. Omiyage ni wa jibun de tsukutta kami o motte kaeremasu ne!"
 ],
 "観光は多くの町の主な収入源です。": [
 "かんこうはおおくのまちのおもなしゅうにゅうげんです。",
@@ -6661,7 +6661,7 @@
 ],
 "そのため、一日の訪問者数を制限し始めた町もあります。": [
 "そのため、いちにちのほうもんしゃすうをせいげんしはじめたまちもあります。",
-"Sono tame, ichi nichi no houmonsha suu o seigen shi hajimeta machi mo arimasu."
+"Sono tame, ichi nichi no houmonsha suu o seigen shi hajimeta machi mo Arimasu."
 ],
 "よい観光客は写真だけを持ち帰り、ごみを残しません。": [
 "よいかんこうきゃくはしゃしんだけをもちかえり、ごみをのこしません。",
@@ -6677,7 +6677,7 @@
 ],
 "訪問者の数を制限している町もあります。": [
 "ほうもんしゃのかずをせいげんしているまちもあります。",
-"Houmonsha no kazu o seigen shite iru machi mo arimasu."
+"Houmonsha no kazu o seigen shite iru machi mo Arimasu."
 ],
 "あなたの町に来たお客さんに何を見せたいですか？": [
 "あなたのまちにきたおきゃくさんになにをみせたいですか？",
@@ -6745,15 +6745,15 @@
 ],
 "近所にそういう店が二つありますが、品質がよくありません。": [
 "きんじょにそういうみせがふたつありますが、ひんしつがよくありません。",
-"Kinjo ni sou iu mise ga futatsu arimasu ga, hinshitsu ga yoku arimasen."
+"Kinjo ni sou iu mise ga futatsu Arimasu ga, hinshitsu ga yoku Arimasen."
 ],
 "それなら品質で差をつけられますね。資本は？": [
 "それならひんしつでさをつけられますね。しほんは？",
-"Sorenara hinshitsu de sa o tsukeraremasu ne. Shihon wa?"
+"Sore nara hinshitsu de sa o tsukeraremasu ne. Shihon wa?"
 ],
 "半分はあります。残りは借りようかと思っています。": [
 "はんぶんはあります。のこりはかりようかとおもっています。",
-"Hanbun wa arimasu. Nokori wa kariyou ka to omote imasu."
+"Hanbun wa Arimasu. Nokori wa kariyou ka to omotte imasu."
 ],
 "まず小さく始めてください。借金は利益を食べてしまいます。": [
 "まずちいさくはじめてください。しゃっきんはりえきをたべてしまいます。",
@@ -6773,7 +6773,7 @@
 ],
 "最初の店が閉まったとき、人生が終わったと思いました。": [
 "さいしょのみせがしまったとき、じんせいがおわったとおもいました。",
-"Saisho no mise ga shimata toki, jinsei ga owata to omoimashita."
+"Saisho no mise ga shimatta toki, jinsei ga owatta to omoimashita."
 ],
 "しかし実際は、その失敗がお客さんの声を聞くことを教えてくれました。": [
 "しかしじっさいは、そのしっぱいがおきゃくさんのこえをきくことをおしえてくれました。",
@@ -6785,7 +6785,7 @@
 ],
 "急がず、計算を正しくして、約束を守ってください。": [
 "いそがず、けいさんをただしくして、やくそくをまもってください。",
-"Isogazu, keisan o tadashiku shite, yakusoku o mamote kudasai."
+"Isogazu, keisan o tadashiku shite, yakusoku o mamotte kudasai."
 ],
 "筆者の最初の店は閉まりました。": [
 "ひっしゃのさいしょのみせはしまりました。",
@@ -6793,7 +6793,7 @@
 ],
 "だまされた客はよく戻ってきます。": [
 "だまされたきゃくはよくもどってきます。",
-"Damasareta kyaku wa yoku modote kimasu."
+"Damasareta kyaku wa yoku modotte kimasu."
 ],
 "失敗は筆者に役立つ教訓を与えました。": [
 "しっぱいはひっしゃにやくだつきょうくんをあたえました。",
@@ -6809,7 +6809,7 @@
 ],
 "大切にする": [
 "たいせつにする",
-"taisetsuni suru"
+"taisetsu ni suru"
 ],
 "慌ただしさ": [
 "あわただしさ",
@@ -6857,15 +6857,15 @@
 ],
 "あんなにリストを作るのに、一日の終わりには半分残っています。": [
 "あんなにリストをつくるのに、いちにちのおわりにははんぶんのこっています。",
-"Annani risuto o tsukuru no ni, ichi nichi no owari ni wa hanbun nokote imasu."
+"Anna ni risuto o tsukuru no ni, ichi nichi no owari ni wa hanbun nokotte imasu."
 ],
 "リストにはいくつ用事がありますか？": [
 "リストにはいくつようじがありますか？",
-"Risuto ni wa ikutsu youji ga arimasu ka?"
+"Risuto ni wa ikutsu youji ga Arimasu ka?"
 ],
 "今日は二十個でした。": [
 "きょうはにじゅっこでした。",
-"Kyou wa nijukkodeshita."
+"Kyou wa nijukko deshita."
 ],
 "二十個は計画ではなく、夢ですよ。私は三つだけ選びます。": [
 "にじゅっこはけいかくではなく、ゆめですよ。わたしはみっつだけえらびます。",
@@ -6877,7 +6877,7 @@
 ],
 "大切なことなら明日に回します。大切でなければ、自然に消えます。": [
 "たいせつなことならあしたにまわします。たいせつでなければ、しぜんにきえます。",
-"Taisetsuna kotonara ashita ni mawashimasu. Taisetsude nakereba, shizenni kiemasu."
+"Taisetsu na koto nara ashita ni mawashimasu. Taisetsu de nakereba, shizen ni kiemasu."
 ],
 "言うのは簡単です。私はいつも時間に追われている気がします。": [
 "いうのはかんたんです。わたしはいつもじかんにおわれているきがします。",
@@ -6885,7 +6885,7 @@
 ],
 "時間の管理とは、もっと働くことではなく、不要なことを手放すことです。": [
 "じかんのかんりとは、もっとはたらくことではなく、ふようなことをてばなすことです。",
-"Jikan no kanri to wa, motto hataraku koto de wa naku, fuyouna koto o tebanasu koto desu."
+"Jikan no kanri to wa, motto hataraku koto de wa naku, fuyou na koto o tebanasu koto desu."
 ],
 "学習者の皆さん、この課までよくたどり着きました。": [
 "がくしゅうしゃのみなさん、このかまでよくたどりつきました。",
@@ -6893,7 +6893,7 @@
 ],
 "簡単なあいさつさえ難しかったころを思い出してください。": [
 "かんたんなあいさつさえむずかしかったころをおもいだしてください。",
-"Kantanna aisatsu sae muzukashikata koro o omoidashite kudasai."
+"Kantan na aisatsu sae muzukashikatta koro o omoidashite kudasai."
 ],
 "今日は一通の手紙を理解しながら読んでいます。": [
 "きょうはいっつうのてがみをりかいしながらよんでいます。",
@@ -6905,7 +6905,7 @@
 ],
 "学んだことを使い、身近な人を大切にして、自分の道を進んでください。": [
 "まなんだことをつかい、みぢかなひとをたいせつにして、じぶんのみちをすすんでください。",
-"Manan da koto o tsukai, mijikana hito o taisetsuni shite, jibun no michi o susunde kudasai."
+"Mananda koto o tsukai, mijika na hito o taisetsu ni shite, jibun no michi o susunde kudasai."
 ],
 "筆者は幸せを言葉にたとえています。": [
 "ひっしゃはしあわせをことばにたとえています。",
@@ -6921,7 +6921,7 @@
 ],
 "今日、何があなたを幸せにしましたか？": [
 "きょう、なにがあなたをしあわせにしましたか？",
-"Kyou, nani ga anata o shiawaseni shimashita ka?"
+"Kyou, nani ga anata o shiawase ni shimashita ka?"
 ],
 "五年後の自分に手紙を書いてください。": [
 "ごねんごのじぶんにてがみをかいてください。",
@@ -6933,11 +6933,11 @@
 ],
 "カフェで": [
 "カフェで",
-"kafede"
+"kafe de"
 ],
 "洋服の店で": [
 "ようふくのみせで",
-"youfuku no misede"
+"youfuku no mise de"
 ],
 "道を聞く": [
 "みちをきく",
@@ -6953,19 +6953,19 @@
 ],
 "病院で": [
 "びょういんで",
-"byouinde"
+"byouin de"
 ],
 "レストランで": [
 "レストランで",
-"resutorande"
+"resutoran de"
 ],
 "空港で": [
 "くうこうで",
-"kuukoude"
+"kuukou de"
 ],
 "ホテルで": [
 "ホテルで",
-"hoterude"
+"hoteru de"
 ],
 "新しい仕事": [
 "あたらしいしごと",
@@ -7005,11 +7005,11 @@
 ],
 "友だちの家で": [
 "ともだちのいえで",
-"tomodachi no iede"
+"tomodachi no ie de"
 ],
 "オンライン教育": [
 "オンラインきょういく",
-"on rain kyouiku"
+"onrain kyouiku"
 ],
 "若者": [
 "わかもの",
@@ -7021,7 +7021,7 @@
 ],
 "健康な生活": [
 "けんこうなせいかつ",
-"kenkouna seikatsu"
+"kenkou na seikatsu"
 ],
 "気候変動": [
 "きこうへんどう",
