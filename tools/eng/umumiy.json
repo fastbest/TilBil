@@ -1,0 +1,2003 @@
+{
+"1_1": {
+"matn": "Hello!"
+},
+"1_2": {
+"matn": "Hi!"
+},
+"1_3": {
+"matn": "Good morning!"
+},
+"1_4": {
+"matn": "Good afternoon!"
+},
+"1_5": {
+"matn": "Good evening!"
+},
+"1_6": {
+"matn": "Good night!"
+},
+"1_7": {
+"matn": "Thank you."
+},
+"1_8": {
+"matn": "Thanks!"
+},
+"1_9": {
+"matn": "You're welcome."
+},
+"1_10": {
+"matn": "please"
+},
+"1_11": {
+"matn": "I'm sorry."
+},
+"1_12": {
+"matn": "Excuse me."
+},
+"1_13": {
+"matn": "yes"
+},
+"1_14": {
+"matn": "no"
+},
+"1_15": {
+"matn": "OK"
+},
+"1_16": {
+"matn": "How are you? (polite)"
+},
+"1_17": {
+"matn": "How are you?"
+},
+"1_18": {
+"matn": "I'm fine."
+},
+"1_19": {
+"matn": "Welcome!"
+},
+"1_20": {
+"matn": "Goodbye!"
+},
+"1_21": {
+"matn": "Bye!"
+},
+"1_22": {
+"matn": "See you!"
+},
+"2_1": {
+"matn": "I"
+},
+"2_2": {
+"matn": "you"
+},
+"2_3": {
+"matn": "you (polite, plural)"
+},
+"2_4": {
+"matn": "he, she, it"
+},
+"2_5": {
+"matn": "we"
+},
+"2_6": {
+"matn": "they"
+},
+"2_7": {
+"matn": "name"
+},
+"2_8": {
+"matn": "What is your name?"
+},
+"2_9": {
+"matn": "My name is Ali."
+},
+"2_10": {
+"matn": "I am Ayşe."
+},
+"2_11": {
+"matn": "Nice to meet you."
+},
+"2_12": {
+"matn": "Nice to meet you too."
+},
+"2_13": {
+"matn": "Where are you from?"
+},
+"2_14": {
+"matn": "I am from Uzbekistan."
+},
+"2_15": {
+"matn": "Uzbek"
+},
+"2_16": {
+"matn": "country"
+},
+"2_17": {
+"matn": "city"
+},
+"2_18": {
+"matn": "student"
+},
+"2_19": {
+"matn": "teacher"
+},
+"2_20": {
+"matn": "doctor"
+},
+"2_21": {
+"matn": "shopkeeper"
+},
+"2_22": {
+"matn": "I am a student."
+},
+"2_23": {
+"matn": "Are you a doctor?"
+},
+"2_24": {
+"matn": "No, I am not a doctor."
+},
+"3_1": {
+"matn": "family"
+},
+"3_2": {
+"matn": "mother"
+},
+"3_3": {
+"matn": "father"
+},
+"3_4": {
+"matn": "older brother"
+},
+"3_5": {
+"matn": "older sister"
+},
+"3_6": {
+"matn": "grandfather"
+},
+"3_7": {
+"matn": "grandmother"
+},
+"3_8": {
+"matn": "child"
+},
+"3_9": {
+"matn": "son"
+},
+"3_10": {
+"matn": "daughter, girl"
+},
+"3_11": {
+"matn": "husband or wife"
+},
+"3_12": {
+"matn": "there is, have"
+},
+"3_13": {
+"matn": "there isn't, don't have"
+},
+"3_14": {
+"matn": "I have an older brother."
+},
+"3_15": {
+"matn": "I don't have a sister."
+},
+"3_16": {
+"matn": "Do you have children?"
+},
+"3_17": {
+"matn": "Yes, I have two children."
+},
+"3_18": {
+"matn": "my"
+},
+"3_19": {
+"matn": "your"
+},
+"3_20": {
+"matn": "This is my mother."
+},
+"3_21": {
+"matn": "Who is this?"
+},
+"3_22": {
+"matn": "married"
+},
+"3_23": {
+"matn": "friend"
+},
+"3_24": {
+"matn": "My family is big."
+},
+"4_1": {
+"matn": "one"
+},
+"4_2": {
+"matn": "two"
+},
+"4_3": {
+"matn": "three"
+},
+"4_4": {
+"matn": "four"
+},
+"4_5": {
+"matn": "five"
+},
+"4_6": {
+"matn": "six"
+},
+"4_7": {
+"matn": "seven"
+},
+"4_8": {
+"matn": "eight"
+},
+"4_9": {
+"matn": "nine"
+},
+"4_10": {
+"matn": "ten"
+},
+"4_11": {
+"matn": "zero"
+},
+"4_12": {
+"matn": "number"
+},
+"4_13": {
+"matn": "twenty"
+},
+"4_14": {
+"matn": "thirty"
+},
+"4_15": {
+"matn": "forty"
+},
+"4_16": {
+"matn": "fifty"
+},
+"4_17": {
+"matn": "sixty"
+},
+"4_18": {
+"matn": "seventy"
+},
+"4_19": {
+"matn": "eighty"
+},
+"4_20": {
+"matn": "ninety"
+},
+"4_21": {
+"matn": "one hundred"
+},
+"4_22": {
+"matn": "one thousand"
+},
+"4_23": {
+"matn": "eleven"
+},
+"4_24": {
+"matn": "twenty-five"
+},
+"4_25": {
+"matn": "how many"
+},
+"4_26": {
+"matn": "age"
+},
+"4_27": {
+"matn": "How old are you?"
+},
+"4_28": {
+"matn": "I am thirty years old."
+},
+"4_29": {
+"matn": "phone number"
+},
+"4_30": {
+"matn": "What is your phone number?"
+},
+"5_1": {
+"matn": "water"
+},
+"5_2": {
+"matn": "tea"
+},
+"5_3": {
+"matn": "coffee"
+},
+"5_4": {
+"matn": "milk"
+},
+"5_5": {
+"matn": "bread"
+},
+"5_6": {
+"matn": "meat"
+},
+"5_7": {
+"matn": "apple"
+},
+"5_8": {
+"matn": "egg"
+},
+"5_9": {
+"matn": "cheese"
+},
+"5_10": {
+"matn": "rice"
+},
+"5_11": {
+"matn": "soup"
+},
+"5_12": {
+"matn": "salt"
+},
+"5_13": {
+"matn": "I want"
+},
+"5_14": {
+"matn": "I want tea."
+},
+"5_15": {
+"matn": "One water, please."
+},
+"5_16": {
+"matn": "What would you like?"
+},
+"5_17": {
+"matn": "Without sugar, please."
+},
+"5_18": {
+"matn": "Here you are."
+},
+"5_19": {
+"matn": "I love, I like"
+},
+"5_20": {
+"matn": "I like coffee."
+},
+"5_21": {
+"matn": "I don't like"
+},
+"5_22": {
+"matn": "hungry"
+},
+"5_23": {
+"matn": "I am hungry."
+},
+"5_24": {
+"matn": "I am thirsty."
+},
+"5_25": {
+"matn": "breakfast"
+},
+"5_26": {
+"matn": "lunch"
+},
+"5_27": {
+"matn": "dinner"
+},
+"5_28": {
+"matn": "delicious"
+},
+"5_29": {
+"matn": "Enjoy your meal!"
+},
+"5_30": {
+"matn": "The bill, please."
+},
+"6_1": {
+"matn": "red"
+},
+"6_2": {
+"matn": "blue"
+},
+"6_3": {
+"matn": "green"
+},
+"6_4": {
+"matn": "yellow"
+},
+"6_5": {
+"matn": "white"
+},
+"6_6": {
+"matn": "black"
+},
+"6_7": {
+"matn": "book"
+},
+"6_8": {
+"matn": "pen, pencil"
+},
+"6_9": {
+"matn": "bag"
+},
+"6_10": {
+"matn": "phone"
+},
+"6_11": {
+"matn": "key"
+},
+"6_12": {
+"matn": "shoes"
+},
+"6_13": {
+"matn": "this"
+},
+"6_14": {
+"matn": "that"
+},
+"6_15": {
+"matn": "What is this?"
+},
+"6_16": {
+"matn": "This is a book."
+},
+"6_17": {
+"matn": "This is not a book."
+},
+"6_18": {
+"matn": "What colour is this?"
+},
+"6_19": {
+"matn": "big"
+},
+"6_20": {
+"matn": "small"
+},
+"6_21": {
+"matn": "new"
+},
+"6_22": {
+"matn": "old"
+},
+"6_23": {
+"matn": "beautiful, nice"
+},
+"6_24": {
+"matn": "bad"
+},
+"6_25": {
+"matn": "My phone is new."
+},
+"6_26": {
+"matn": "a black car"
+},
+"6_27": {
+"matn": "car"
+},
+"6_28": {
+"matn": "table"
+},
+"6_29": {
+"matn": "chair"
+},
+"6_30": {
+"matn": "very beautiful"
+},
+"7_1": {
+"matn": "today"
+},
+"7_2": {
+"matn": "tomorrow"
+},
+"7_3": {
+"matn": "yesterday"
+},
+"7_4": {
+"matn": "now"
+},
+"7_5": {
+"matn": "day"
+},
+"7_6": {
+"matn": "week"
+},
+"7_7": {
+"matn": "Monday"
+},
+"7_8": {
+"matn": "Tuesday"
+},
+"7_9": {
+"matn": "Wednesday"
+},
+"7_10": {
+"matn": "Thursday"
+},
+"7_11": {
+"matn": "Friday"
+},
+"7_12": {
+"matn": "Saturday"
+},
+"7_13": {
+"matn": "Sunday"
+},
+"7_14": {
+"matn": "morning"
+},
+"7_15": {
+"matn": "noon"
+},
+"7_16": {
+"matn": "evening"
+},
+"7_17": {
+"matn": "night"
+},
+"7_18": {
+"matn": "month"
+},
+"7_19": {
+"matn": "year"
+},
+"7_20": {
+"matn": "What time is it?"
+},
+"7_21": {
+"matn": "It is three o'clock."
+},
+"7_22": {
+"matn": "It is half past seven."
+},
+"7_23": {
+"matn": "At what time?"
+},
+"7_24": {
+"matn": "At eight o'clock."
+},
+"7_25": {
+"matn": "minute"
+},
+"7_26": {
+"matn": "What day is it today?"
+},
+"7_27": {
+"matn": "Today is Monday."
+},
+"7_28": {
+"matn": "early"
+},
+"7_29": {
+"matn": "late"
+},
+"7_30": {
+"matn": "every day"
+},
+"7_31": {
+"matn": "See you tomorrow."
+},
+"8_1": {
+"matn": "house, home"
+},
+"8_2": {
+"matn": "room"
+},
+"8_3": {
+"matn": "kitchen"
+},
+"8_4": {
+"matn": "bathroom"
+},
+"8_5": {
+"matn": "door"
+},
+"8_6": {
+"matn": "window"
+},
+"8_7": {
+"matn": "bed"
+},
+"8_8": {
+"matn": "cupboard, wardrobe"
+},
+"8_9": {
+"matn": "fridge"
+},
+"8_10": {
+"matn": "carpet"
+},
+"8_11": {
+"matn": "lamp"
+},
+"8_12": {
+"matn": "garden, yard"
+},
+"8_13": {
+"matn": "where"
+},
+"8_14": {
+"matn": "here"
+},
+"8_15": {
+"matn": "there"
+},
+"8_16": {
+"matn": "Where is the kitchen?"
+},
+"8_17": {
+"matn": "The book is on the table."
+},
+"8_18": {
+"matn": "Who is at home?"
+},
+"8_19": {
+"matn": "on top of"
+},
+"8_20": {
+"matn": "under"
+},
+"8_21": {
+"matn": "next to"
+},
+"8_22": {
+"matn": "inside"
+},
+"8_23": {
+"matn": "The bag is under the table."
+},
+"8_24": {
+"matn": "The key is in the bag."
+},
+"8_25": {
+"matn": "I live"
+},
+"8_26": {
+"matn": "Where do you live?"
+},
+"8_27": {
+"matn": "I live in Tashkent."
+},
+"8_28": {
+"matn": "floor"
+},
+"8_29": {
+"matn": "My home is on the third floor."
+},
+"8_30": {
+"matn": "Please come in."
+},
+"9_1": {
+"matn": "shop"
+},
+"9_2": {
+"matn": "bazaar"
+},
+"9_3": {
+"matn": "money"
+},
+"9_4": {
+"matn": "price"
+},
+"9_5": {
+"matn": "cheap"
+},
+"9_6": {
+"matn": "expensive"
+},
+"9_7": {
+"matn": "How much is this?"
+},
+"9_8": {
+"matn": "It is very expensive."
+},
+"9_9": {
+"matn": "Is there a discount?"
+},
+"9_10": {
+"matn": "Can it be a bit cheaper?"
+},
+"9_11": {
+"matn": "shirt"
+},
+"9_12": {
+"matn": "dress"
+},
+"9_13": {
+"matn": "trousers"
+},
+"9_14": {
+"matn": "jacket"
+},
+"9_15": {
+"matn": "size (clothes)"
+},
+"9_16": {
+"matn": "shoe size"
+},
+"9_17": {
+"matn": "Can I help you?"
+},
+"9_18": {
+"matn": "I'm just looking."
+},
+"9_19": {
+"matn": "Can I try it on?"
+},
+"9_20": {
+"matn": "I'll take this."
+},
+"9_21": {
+"matn": "Is there another colour?"
+},
+"9_22": {
+"matn": "Do you have size forty-two?"
+},
+"9_23": {
+"matn": "cash"
+},
+"9_24": {
+"matn": "card"
+},
+"9_25": {
+"matn": "Cash or card?"
+},
+"9_26": {
+"matn": "receipt"
+},
+"9_27": {
+"matn": "open"
+},
+"9_28": {
+"matn": "closed"
+},
+"10_1": {
+"matn": "street"
+},
+"10_2": {
+"matn": "school"
+},
+"10_3": {
+"matn": "hospital"
+},
+"10_4": {
+"matn": "pharmacy"
+},
+"10_5": {
+"matn": "hotel"
+},
+"10_6": {
+"matn": "mosque"
+},
+"10_7": {
+"matn": "bus"
+},
+"10_8": {
+"matn": "taxi"
+},
+"10_9": {
+"matn": "train"
+},
+"10_10": {
+"matn": "plane"
+},
+"10_11": {
+"matn": "stop"
+},
+"10_12": {
+"matn": "airport"
+},
+"10_13": {
+"matn": "right"
+},
+"10_14": {
+"matn": "left"
+},
+"10_15": {
+"matn": "straight"
+},
+"10_16": {
+"matn": "near"
+},
+"10_17": {
+"matn": "far"
+},
+"10_18": {
+"matn": "corner"
+},
+"10_19": {
+"matn": "Excuse me, where is the hotel?"
+},
+"10_20": {
+"matn": "Go straight."
+},
+"10_21": {
+"matn": "Turn right."
+},
+"10_22": {
+"matn": "Turn left."
+},
+"10_23": {
+"matn": "Is it far?"
+},
+"10_24": {
+"matn": "No, it is very near."
+},
+"10_25": {
+"matn": "I am going"
+},
+"10_26": {
+"matn": "I am going to school."
+},
+"10_27": {
+"matn": "Where are you going?"
+},
+"10_28": {
+"matn": "To the airport, please."
+},
+"10_29": {
+"matn": "ticket"
+},
+"10_30": {
+"matn": "Two tickets, please."
+},
+"10_31": {
+"matn": "I am lost."
+},
+"11_1": {
+"matn": "to wake up"
+},
+"11_2": {
+"matn": "to get up"
+},
+"11_3": {
+"matn": "to get dressed"
+},
+"11_4": {
+"matn": "to wash oneself"
+},
+"11_5": {
+"matn": "to work"
+},
+"11_6": {
+"matn": "to sleep"
+},
+"11_7": {
+"matn": "I get up at seven in the morning."
+},
+"11_8": {
+"matn": "I have breakfast."
+},
+"11_9": {
+"matn": "I go to work by bus."
+},
+"11_10": {
+"matn": "I come back home in the evening."
+},
+"11_11": {
+"matn": "I go to bed late."
+},
+"11_12": {
+"matn": "I drink tea in the mornings."
+},
+"11_13": {
+"matn": "always"
+},
+"11_14": {
+"matn": "usually"
+},
+"11_15": {
+"matn": "sometimes"
+},
+"11_16": {
+"matn": "often"
+},
+"11_17": {
+"matn": "never, not at all"
+},
+"11_18": {
+"matn": "rarely"
+},
+"11_19": {
+"matn": "I don't drink coffee."
+},
+"11_20": {
+"matn": "I am never late."
+},
+"11_21": {
+"matn": "Do you do sports?"
+},
+"11_22": {
+"matn": "What do you do in your free time?"
+},
+"11_23": {
+"matn": "I read books."
+},
+"11_24": {
+"matn": "I listen to music."
+},
+"12_1": {
+"matn": "What are you doing?"
+},
+"12_2": {
+"matn": "I am working."
+},
+"12_3": {
+"matn": "I am eating."
+},
+"12_4": {
+"matn": "I am watching TV."
+},
+"12_5": {
+"matn": "The children are sleeping."
+},
+"12_6": {
+"matn": "We are waiting for you."
+},
+"12_7": {
+"matn": "to call"
+},
+"12_8": {
+"matn": "to talk, to speak"
+},
+"12_9": {
+"matn": "to wait"
+},
+"12_10": {
+"matn": "Hello, who is this?"
+},
+"12_11": {
+"matn": "Is Mr Ali there?"
+},
+"12_12": {
+"matn": "I'll call later."
+},
+"12_13": {
+"matn": "Wrong number."
+},
+"12_14": {
+"matn": "The line is busy."
+},
+"12_15": {
+"matn": "One minute, please."
+},
+"12_16": {
+"matn": "My battery is running out."
+},
+"12_17": {
+"matn": "I'll send a message."
+},
+"12_18": {
+"matn": "I can't hear you."
+},
+"12_19": {
+"matn": "I am looking for my key."
+},
+"12_20": {
+"matn": "I am learning English."
+},
+"12_21": {
+"matn": "I am busy at the moment."
+},
+"12_22": {
+"matn": "Where are you going?"
+},
+"12_23": {
+"matn": "It is raining."
+},
+"12_24": {
+"matn": "I don't understand you."
+},
+"13_1": {
+"matn": "I came"
+},
+"13_2": {
+"matn": "I went"
+},
+"13_3": {
+"matn": "I saw"
+},
+"13_4": {
+"matn": "I took, I bought"
+},
+"13_5": {
+"matn": "I did, I made"
+},
+"13_6": {
+"matn": "I said"
+},
+"13_7": {
+"matn": "What did you do yesterday?"
+},
+"13_8": {
+"matn": "I stayed at home."
+},
+"13_9": {
+"matn": "I watched a film."
+},
+"13_10": {
+"matn": "I met my friend."
+},
+"13_11": {
+"matn": "I got very tired."
+},
+"13_12": {
+"matn": "I went to bed early."
+},
+"13_13": {
+"matn": "last week"
+},
+"13_14": {
+"matn": "last year"
+},
+"13_15": {
+"matn": "two days ago"
+},
+"13_16": {
+"matn": "Last week we went to Istanbul."
+},
+"13_17": {
+"matn": "Did you like it?"
+},
+"13_18": {
+"matn": "I liked it very much."
+},
+"13_19": {
+"matn": "He didn't come."
+},
+"13_20": {
+"matn": "I didn't understand."
+},
+"13_21": {
+"matn": "I forgot."
+},
+"13_22": {
+"matn": "Why didn't you come?"
+},
+"13_23": {
+"matn": "I was ill."
+},
+"13_24": {
+"matn": "The weather was nice."
+},
+"14_1": {
+"matn": "I will go"
+},
+"14_2": {
+"matn": "I will come"
+},
+"14_3": {
+"matn": "What will you do tomorrow?"
+},
+"14_4": {
+"matn": "I will work tomorrow."
+},
+"14_5": {
+"matn": "We will go to the sea on holiday."
+},
+"14_6": {
+"matn": "He won't come."
+},
+"14_7": {
+"matn": "next week"
+},
+"14_8": {
+"matn": "soon"
+},
+"14_9": {
+"matn": "maybe"
+},
+"14_10": {
+"matn": "definitely"
+},
+"14_11": {
+"matn": "to prepare"
+},
+"14_12": {
+"matn": "to decide"
+},
+"14_13": {
+"matn": "Will you come with me?"
+},
+"14_14": {
+"matn": "Let's go!"
+},
+"14_15": {
+"matn": "Let's meet at six."
+},
+"14_16": {
+"matn": "I'd love to."
+},
+"14_17": {
+"matn": "Unfortunately I can't come."
+},
+"14_18": {
+"matn": "Another time."
+},
+"14_19": {
+"matn": "birthday"
+},
+"14_20": {
+"matn": "wedding"
+},
+"14_21": {
+"matn": "guest"
+},
+"14_22": {
+"matn": "present"
+},
+"14_23": {
+"matn": "Happy birthday!"
+},
+"14_24": {
+"matn": "Congratulations!"
+},
+"15_1": {
+"matn": "weather"
+},
+"15_2": {
+"matn": "hot"
+},
+"15_3": {
+"matn": "cold"
+},
+"15_4": {
+"matn": "sun"
+},
+"15_5": {
+"matn": "rain"
+},
+"15_6": {
+"matn": "snow"
+},
+"15_7": {
+"matn": "spring"
+},
+"15_8": {
+"matn": "summer"
+},
+"15_9": {
+"matn": "autumn"
+},
+"15_10": {
+"matn": "winter"
+},
+"15_11": {
+"matn": "What is the weather like?"
+},
+"15_12": {
+"matn": "It is very cold today."
+},
+"15_13": {
+"matn": "more"
+},
+"15_14": {
+"matn": "most"
+},
+"15_15": {
+"matn": "bigger"
+},
+"15_16": {
+"matn": "the most beautiful"
+},
+"15_17": {
+"matn": "The train is faster than the bus."
+},
+"15_18": {
+"matn": "This is cheaper."
+},
+"15_19": {
+"matn": "mountain"
+},
+"15_20": {
+"matn": "sea"
+},
+"15_21": {
+"matn": "river"
+},
+"15_22": {
+"matn": "lake"
+},
+"15_23": {
+"matn": "The biggest city in Türkiye is Istanbul."
+},
+"15_24": {
+"matn": "Which one is better?"
+},
+"16_1": {
+"matn": "head"
+},
+"16_2": {
+"matn": "eye"
+},
+"16_3": {
+"matn": "tooth"
+},
+"16_4": {
+"matn": "belly"
+},
+"16_5": {
+"matn": "hand"
+},
+"16_6": {
+"matn": "foot"
+},
+"16_7": {
+"matn": "ill, patient"
+},
+"16_8": {
+"matn": "pain"
+},
+"16_9": {
+"matn": "fever"
+},
+"16_10": {
+"matn": "medicine"
+},
+"16_11": {
+"matn": "flu"
+},
+"16_12": {
+"matn": "cough"
+},
+"16_13": {
+"matn": "What is wrong?"
+},
+"16_14": {
+"matn": "I have a headache."
+},
+"16_15": {
+"matn": "I have a fever."
+},
+"16_16": {
+"matn": "I don't feel well."
+},
+"16_17": {
+"matn": "You should see a doctor."
+},
+"16_18": {
+"matn": "Get well soon!"
+},
+"16_19": {
+"matn": "Take this medicine twice a day."
+},
+"16_20": {
+"matn": "After meals."
+},
+"16_21": {
+"matn": "Drink a lot of water."
+},
+"16_22": {
+"matn": "You need to rest."
+},
+"16_23": {
+"matn": "healthy"
+},
+"16_24": {
+"matn": "Call an ambulance!"
+},
+"17_1": {
+"matn": "restaurant"
+},
+"17_2": {
+"matn": "waiter"
+},
+"17_3": {
+"matn": "order"
+},
+"17_4": {
+"matn": "glass"
+},
+"17_5": {
+"matn": "plate"
+},
+"17_6": {
+"matn": "spoon"
+},
+"17_7": {
+"matn": "Is there a free table?"
+},
+"17_8": {
+"matn": "May I have the menu?"
+},
+"17_9": {
+"matn": "What do you recommend?"
+},
+"17_10": {
+"matn": "I'll have lentil soup."
+},
+"17_11": {
+"matn": "The same for me."
+},
+"17_12": {
+"matn": "What would you like to drink?"
+},
+"17_13": {
+"matn": "sweet"
+},
+"17_14": {
+"matn": "spicy"
+},
+"17_15": {
+"matn": "salty"
+},
+"17_16": {
+"matn": "fresh"
+},
+"17_17": {
+"matn": "Is there anything without meat?"
+},
+"17_18": {
+"matn": "Not spicy, please."
+},
+"17_19": {
+"matn": "The soup has got cold."
+},
+"17_20": {
+"matn": "I didn't order this."
+},
+"17_21": {
+"matn": "Can we have the bill?"
+},
+"17_22": {
+"matn": "There is a mistake in the bill."
+},
+"17_23": {
+"matn": "Keep the change."
+},
+"17_24": {
+"matn": "Everything was very good."
+},
+"18_1": {
+"matn": "work"
+},
+"18_2": {
+"matn": "workplace"
+},
+"18_3": {
+"matn": "boss"
+},
+"18_4": {
+"matn": "customer"
+},
+"18_5": {
+"matn": "meeting"
+},
+"18_6": {
+"matn": "salary"
+},
+"18_7": {
+"matn": "What do you do?"
+},
+"18_8": {
+"matn": "I have my own shop."
+},
+"18_9": {
+"matn": "I work in a factory."
+},
+"18_10": {
+"matn": "I repair phones."
+},
+"18_11": {
+"matn": "I am looking for a job."
+},
+"18_12": {
+"matn": "I am off today."
+},
+"18_13": {
+"matn": "I can do it"
+},
+"18_14": {
+"matn": "I can't do it"
+},
+"18_15": {
+"matn": "I can speak English."
+},
+"18_16": {
+"matn": "Can you drive?"
+},
+"18_17": {
+"matn": "I have to go."
+},
+"18_18": {
+"matn": "I must finish this."
+},
+"18_19": {
+"matn": "lesson"
+},
+"18_20": {
+"matn": "exam"
+},
+"18_21": {
+"matn": "question"
+},
+"18_22": {
+"matn": "answer"
+},
+"18_23": {
+"matn": "What does this mean?"
+},
+"18_24": {
+"matn": "Could you repeat that?"
+},
+"19_1": {
+"matn": "passport"
+},
+"19_2": {
+"matn": "suitcase"
+},
+"19_3": {
+"matn": "flight"
+},
+"19_4": {
+"matn": "departure"
+},
+"19_5": {
+"matn": "arrival"
+},
+"19_6": {
+"matn": "return, round trip"
+},
+"19_7": {
+"matn": "What time does the plane leave?"
+},
+"19_8": {
+"matn": "My flight was delayed."
+},
+"19_9": {
+"matn": "My suitcase is lost."
+},
+"19_10": {
+"matn": "A window seat, please."
+},
+"19_11": {
+"matn": "What is the gate number?"
+},
+"19_12": {
+"matn": "Have a good trip!"
+},
+"19_13": {
+"matn": "I have a reservation."
+},
+"19_14": {
+"matn": "I'd like a double room."
+},
+"19_15": {
+"matn": "I'll stay three nights."
+},
+"19_16": {
+"matn": "Is breakfast included?"
+},
+"19_17": {
+"matn": "What is the internet password?"
+},
+"19_18": {
+"matn": "May I see the room?"
+},
+"19_19": {
+"matn": "Can you help me?"
+},
+"19_20": {
+"matn": "I lost my passport."
+},
+"19_21": {
+"matn": "The air conditioner doesn't work."
+},
+"19_22": {
+"matn": "Call the police!"
+},
+"19_23": {
+"matn": "My English is not good."
+},
+"19_24": {
+"matn": "Could you speak slowly?"
+},
+"20_1": {
+"matn": "wholesale"
+},
+"20_2": {
+"matn": "retail"
+},
+"20_3": {
+"matn": "goods"
+},
+"20_4": {
+"matn": "piece"
+},
+"20_5": {
+"matn": "cargo, parcel"
+},
+"20_6": {
+"matn": "quality"
+},
+"20_7": {
+"matn": "What is the wholesale price?"
+},
+"20_8": {
+"matn": "What is the minimum quantity?"
+},
+"20_9": {
+"matn": "I want one hundred pieces."
+},
+"20_10": {
+"matn": "Which colours are there?"
+},
+"20_11": {
+"matn": "Can you send a sample?"
+},
+"20_12": {
+"matn": "How is the quality?"
+},
+"20_13": {
+"matn": "When will it be ready?"
+},
+"20_14": {
+"matn": "How long does delivery take?"
+},
+"20_15": {
+"matn": "Do you ship to Uzbekistan?"
+},
+"20_16": {
+"matn": "How should I send the money?"
+},
+"20_17": {
+"matn": "Half now, half later."
+},
+"20_18": {
+"matn": "Can you issue an invoice?"
+},
+"20_19": {
+"matn": "These goods turned out faulty."
+},
+"20_20": {
+"matn": "Can we exchange it?"
+},
+"20_21": {
+"matn": "What is your best price?"
+},
+"20_22": {
+"matn": "Deal!"
+},
+"21_1": {
+"matn": "Have you ever been to England?"
+},
+"21_2": {
+"matn": "I have been there twice."
+},
+"21_3": {
+"matn": "I have never seen the sea in my life."
+},
+"21_4": {
+"matn": "As a child I lived in a village."
+},
+"21_5": {
+"matn": "We used to go to my grandfather's every summer."
+},
+"21_6": {
+"matn": "I will never forget that day."
+},
+"21_7": {
+"matn": "first"
+},
+"21_8": {
+"matn": "then"
+},
+"21_9": {
+"matn": "at that moment"
+},
+"21_10": {
+"matn": "suddenly"
+},
+"21_11": {
+"matn": "in the end"
+},
+"21_12": {
+"matn": "to remember"
+},
+"21_13": {
+"matn": "When I arrived, they had already left."
+},
+"21_14": {
+"matn": "I saw him while walking on the road."
+},
+"21_15": {
+"matn": "I opened the door and was surprised."
+},
+"21_16": {
+"matn": "It turned out they were all waiting for me."
+},
+"21_17": {
+"matn": "We laughed a lot."
+},
+"21_18": {
+"matn": "I wish you had been there."
+},
+"22_1": {
+"matn": "in my opinion"
+},
+"22_2": {
+"matn": "in your opinion"
+},
+"22_3": {
+"matn": "you are right"
+},
+"22_4": {
+"matn": "I agree"
+},
+"22_5": {
+"matn": "I disagree"
+},
+"22_6": {
+"matn": "I am not sure"
+},
+"22_7": {
+"matn": "I think this is a good idea."
+},
+"22_8": {
+"matn": "I agree with you, but there is a problem."
+},
+"22_9": {
+"matn": "To me it is too expensive."
+},
+"22_10": {
+"matn": "What do you think?"
+},
+"22_11": {
+"matn": "You may be right."
+},
+"22_12": {
+"matn": "I had never thought of that."
+},
+"22_13": {
+"matn": "because"
+},
+"22_14": {
+"matn": "that is why"
+},
+"22_15": {
+"matn": "but"
+},
+"22_16": {
+"matn": "still, even so"
+},
+"22_17": {
+"matn": "for example"
+},
+"22_18": {
+"matn": "moreover"
+},
+"22_19": {
+"matn": "Expensive but good quality."
+},
+"22_20": {
+"matn": "We couldn't come because it was raining."
+},
+"22_21": {
+"matn": "I was late, so I apologise."
+},
+"22_22": {
+"matn": "Even if it is hard, I won't give up."
+},
+"22_23": {
+"matn": "I see this differently."
+},
+"22_24": {
+"matn": "Let's not change the subject."
+},
+"23_1": {
+"matn": "if"
+},
+"23_2": {
+"matn": "If I have time, I'll come."
+},
+"23_3": {
+"matn": "If it rains, we'll stay at home."
+},
+"23_4": {
+"matn": "Call me if you need help."
+},
+"23_5": {
+"matn": "If I had money, I would buy a house."
+},
+"23_6": {
+"matn": "If I were you, I would accept."
+},
+"23_7": {
+"matn": "advice"
+},
+"23_8": {
+"matn": "to try"
+},
+"23_9": {
+"matn": "to pay attention"
+},
+"23_10": {
+"matn": "to give up"
+},
+"23_11": {
+"matn": "to succeed"
+},
+"23_12": {
+"matn": "to hurry"
+},
+"23_13": {
+"matn": "You had better ask an expert."
+},
+"23_14": {
+"matn": "Don't hurry, think it over."
+},
+"23_15": {
+"matn": "You shouldn't do this."
+},
+"23_16": {
+"matn": "You can't know without trying."
+},
+"23_17": {
+"matn": "Take care of yourself."
+},
+"23_18": {
+"matn": "Don't worry, everything will be fine."
+},
+"24_1": {
+"matn": "happy"
+},
+"24_2": {
+"matn": "sad"
+},
+"24_3": {
+"matn": "angry"
+},
+"24_4": {
+"matn": "excited"
+},
+"24_5": {
+"matn": "tense"
+},
+"24_6": {
+"matn": "proud"
+},
+"24_7": {
+"matn": "Why are you sad?"
+},
+"24_8": {
+"matn": "Are you angry with me?"
+},
+"24_9": {
+"matn": "I am proud of you."
+},
+"24_10": {
+"matn": "I am very excited."
+},
+"24_11": {
+"matn": "I miss you."
+},
+"24_12": {
+"matn": "I am very glad about this."
+},
+"24_13": {
+"matn": "Sorry, I didn't know."
+},
+"24_14": {
+"matn": "I didn't mean to hurt you."
+},
+"24_15": {
+"matn": "It doesn't matter."
+},
+"24_16": {
+"matn": "I am always here for you."
+},
+"24_17": {
+"matn": "Don't be sad, it will pass."
+},
+"24_18": {
+"matn": "My condolences."
+},
+"25_1": {
+"matn": "news"
+},
+"25_2": {
+"matn": "newspaper"
+},
+"25_3": {
+"matn": "source"
+},
+"25_4": {
+"matn": "truth, real"
+},
+"25_5": {
+"matn": "lie"
+},
+"25_6": {
+"matn": "to share"
+},
+"25_7": {
+"matn": "Did you hear the news?"
+},
+"25_8": {
+"matn": "He said he would come tomorrow."
+},
+"25_9": {
+"matn": "He told me to wait."
+},
+"25_10": {
+"matn": "I don't know where he lives."
+},
+"25_11": {
+"matn": "They say prices will go up."
+},
+"25_12": {
+"matn": "I don't think this is true."
+},
+"25_13": {
+"matn": "broadcast"
+},
+"25_14": {
+"matn": "social media"
+},
+"25_15": {
+"matn": "to follow"
+},
+"25_16": {
+"matn": "to comment"
+},
+"25_17": {
+"matn": "Don't believe everything you read online."
+},
+"25_18": {
+"matn": "Did you check the source?"
+},
+"26_1": {
+"matn": "CV"
+},
+"26_2": {
+"matn": "experience"
+},
+"26_3": {
+"matn": "to apply"
+},
+"26_4": {
+"matn": "responsibility"
+},
+"26_5": {
+"matn": "goal"
+},
+"26_6": {
+"matn": "to graduate"
+},
+"26_7": {
+"matn": "Could you tell me about yourself?"
+},
+"26_8": {
+"matn": "I have been in trade for five years."
+},
+"26_9": {
+"matn": "I worked in a shop before."
+},
+"26_10": {
+"matn": "Why do you want this job?"
+},
+"26_11": {
+"matn": "I want to learn new things."
+},
+"26_12": {
+"matn": "When can you start?"
+},
+"26_13": {
+"matn": "contract"
+},
+"26_14": {
+"matn": "signature"
+},
+"26_15": {
+"matn": "full-time"
+},
+"26_16": {
+"matn": "working hours"
+},
+"26_17": {
+"matn": "What will the salary be?"
+},
+"26_18": {
+"matn": "We will let you know."
+},
+"27_1": {
+"matn": "screen"
+},
+"27_2": {
+"matn": "app"
+},
+"27_3": {
+"matn": "password"
+},
+"27_4": {
+"matn": "connection, link"
+},
+"27_5": {
+"matn": "to upload, to install"
+},
+"27_6": {
+"matn": "to delete"
+},
+"27_7": {
+"matn": "My phone screen broke."
+},
+"27_8": {
+"matn": "The internet is very slow."
+},
+"27_9": {
+"matn": "I forgot my password."
+},
+"27_10": {
+"matn": "Have you tried turning it off and on?"
+},
+"27_11": {
+"matn": "How much is the repair?"
+},
+"27_12": {
+"matn": "It will be ready by tomorrow."
+},
+"27_13": {
+"matn": "warranty"
+},
+"27_14": {
+"matn": "battery"
+},
+"27_15": {
+"matn": "to back up"
+},
+"27_16": {
+"matn": "to update"
+},
+"27_17": {
+"matn": "I don't want to lose my photos."
+},
+"27_18": {
+"matn": "This part must be replaced."
+},
+"28_1": {
+"matn": "tradition"
+},
+"28_2": {
+"matn": "holiday, feast"
+},
+"28_3": {
+"matn": "neighbour"
+},
+"28_4": {
+"matn": "respect"
+},
+"28_5": {
+"matn": "to offer (food)"
+},
+"28_6": {
+"matn": "local, regional"
+},
+"28_7": {
+"matn": "Happy holiday!"
+},
+"28_8": {
+"matn": "Guests are offered tea."
+},
+"28_9": {
+"matn": "Shoes are taken off when entering a home."
+},
+"28_10": {
+"matn": "Come again."
+},
+"28_11": {
+"matn": "Until we meet again."
+},
+"28_12": {
+"matn": "Drop by drop, a lake forms."
+},
+"28_13": {
+"matn": "Don't put off until tomorrow what you can do today."
+},
+"28_14": {
+"matn": "Two hands are better than one."
+},
+"28_15": {
+"matn": "A friend in need is a friend indeed."
+},
+"28_16": {
+"matn": "Save it, its time will come."
+},
+"28_17": {
+"matn": "Kind words can move anyone."
+}
+}

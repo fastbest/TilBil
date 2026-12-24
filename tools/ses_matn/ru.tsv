@@ -304,6 +304,87 @@ ru_302	erkak	A1	ibora	Один билет до Москвы.		Moskvagacha bitta 
 ru_303	erkak	A1	ibora	Остановите здесь, пожалуйста.		Shu yerda toʻxtating, iltimos.
 ru_304	erkak	A1	ibora	Я не понимаю.		Tushunmayapman.
 ru_305	erkak	A1	ibora	Говорите медленнее, пожалуйста.		Sekinroq gapiring, iltimos.
+ru_q1_8	erkak	A1	ibora	Спасибо!		Rahmat! (norasmiy)
+ru_q1_9	erkak	A1	ibora	Пожалуйста.		Arzimaydi.
+ru_q1_12	erkak	A1	ibora	Простите.		Kechirasiz. (eʼtibor tortish)
+ru_q1_15	erkak	A1	ibora	хорошо, ладно		xoʻp, boʻldi
+ru_q1_17	erkak	A1	ibora	Как ты?		Qalaysan?
+ru_q1_18	erkak	A1	ibora	У меня всё хорошо.		Yaxshiman.
+ru_q1_22	erkak	A1	ibora	Увидимся!		Koʻrishguncha!
+ru_q2_4	erkak	A1	ibora	он, она, оно		u
+ru_q2_9	erkak	A1	ibora	Меня зовут Али.		Mening ismim Ali.
+ru_q2_10	erkak	A1	ibora	Я Айше.		Men Oyshaman.
+ru_q2_12	erkak	A1	ibora	Мне тоже очень приятно.		Men ham xursandman.
+ru_q2_15	erkak	A1	ibora	узбек		oʻzbek
+ru_q2_18	erkak	A1	ibora	ученик, студент		oʻquvchi, talaba
+ru_q2_21	erkak	A1	ibora	торговец, лавочник		savdogar, doʻkondor
+ru_q3_4	erkak	A1	ibora	старший брат		aka
+ru_q3_5	erkak	A1	ibora	старшая сестра		opa
+ru_q3_10	erkak	A1	ibora	дочь, девочка		qiz
+ru_q3_11	erkak	A1	ibora	супруг, супруга		turmush oʻrtogʻi
+ru_q3_12	erkak	A1	ibora	есть, имеется		bor
+ru_q3_14	erkak	A1	ibora	У меня есть старший брат.		Bitta akam bor.
+ru_q3_15	erkak	A1	ibora	У меня нет сестры.		Singlim yoʻq.
+ru_q3_17	erkak	A1	ibora	Да, у меня двое детей.		Ha, ikkita bolam bor.
+ru_q3_19	erkak	A1	ibora	твой		sening
+ru_q3_22	erkak	A1	ibora	женат, замужем		uylangan, turmushga chiqqan
+ru_q3_24	erkak	A1	ibora	У меня большая семья.		Oilam katta.
+ru_q4_24	erkak	A1	ibora	двадцать пять		yigirma besh
+ru_q4_26	erkak	A1	ibora	возраст		yosh
+ru_q4_30	erkak	A1	ibora	Какой у вас номер телефона?		Telefon raqamingiz necha?
+ru_q5_13	erkak	A1	ibora	хочу		xohlayman
+ru_q5_15	erkak	A1	ibora	Одну воду, пожалуйста.		Bitta suv, iltimos.
+ru_q5_17	erkak	A1	ibora	Без сахара, пожалуйста.		Shakarsiz boʻlsin.
+ru_q5_19	erkak	A1	ibora	люблю		yaxshi koʻraman
+ru_q5_21	erkak	A1	ibora	не люблю		yaxshi koʻrmayman
+ru_q5_22	erkak	A1	ibora	голодный		och
+ru_q5_24	erkak	A1	ibora	Я хочу пить.		Chanqadim.
+ru_q5_28	erkak	A1	ibora	вкусный		mazali
+ru_q6_8	erkak	A1	ibora	ручка, карандаш		qalam, ruchka
+ru_q6_13	erkak	A1	ibora	это, этот		bu
+ru_q6_14	erkak	A1	ibora	вон тот		shu, anavi
+ru_q6_17	erkak	A1	ibora	Это не книга.		Bu kitob emas.
+ru_q6_18	erkak	A1	ibora	Какого это цвета?		Bu qanaqa rangda?
+ru_q6_23	erkak	A1	ibora	красивый, хороший		chiroyli, yaxshi
+ru_q6_25	erkak	A1	ibora	Мой телефон новый.		Telefonim yangi.
+ru_q6_26	erkak	A1	ibora	чёрная машина		qora mashina
+ru_q6_30	erkak	A1	ibora	очень красивый		juda chiroyli
+ru_q7_15	erkak	A1	ibora	полдень		tush payti
+ru_q7_26	erkak	A1	ibora	Какой сегодня день недели?		Bugun haftaning qaysi kuni?
+ru_q7_31	erkak	A1	ibora	Увидимся завтра.		Ertaga koʻrishamiz.
+ru_q8_10	erkak	A1	ibora	ковёр		gilam
+ru_q8_12	erkak	A1	ibora	сад, двор		hovli, bogʻ
+ru_q8_18	erkak	A1	ibora	Кто дома?		Uyda kim bor?
+ru_q8_21	erkak	A1	ibora	рядом с		yonida
+ru_q8_22	erkak	A1	ibora	внутри		ichida
+ru_q8_24	erkak	A1	ibora	Ключ внутри сумки.		Kalit sumkaning ichida.
+ru_q8_25	erkak	A1	ibora	я живу		yashayman
+ru_q8_26	erkak	A1	ibora	Где вы живёте?		Qayerda yashaysiz?
+ru_q8_29	erkak	A1	ibora	Моя квартира на третьем этаже.		Uyim uchinchi qavatda.
+ru_q8_30	erkak	A1	ibora	Пожалуйста, входите.		Marhamat, ichkariga kiring.
+ru_q9_1	erkak	A1	ibora	магазин, лавка		doʻkon
+ru_q9_2	erkak	A1	ibora	торговые ряды, рынок		bozor, rasta
+ru_q9_5	erkak	A1	ibora	дешёвый		arzon
+ru_q9_6	erkak	A1	ibora	дорогой		qimmat
+ru_q9_7	erkak	A1	ibora	Сколько это стоит?		Bu necha pul?
+ru_q9_8	erkak	A1	ibora	Очень дорого.		Juda qimmat.
+ru_q9_10	erkak	A1	ibora	Можно немного дешевле?		Biroz arzonroq boʻladimi?
+ru_q9_14	erkak	A1	ibora	куртка, пиджак		kurtka, pidjak
+ru_q9_16	erkak	A1	ibora	размер обуви		oyoq kiyim oʻlchami
+ru_q9_17	erkak	A1	ibora	Могу я помочь?		Yordam bera olamanmi?
+ru_q9_20	erkak	A1	ibora	Я беру это.		Buni olaman.
+ru_q9_22	erkak	A1	ibora	Есть сорок второй размер?		Qirq ikkinchi oʻlcham bormi?
+ru_q9_25	erkak	A1	ibora	Наличные или карта?		Naqdmi yoki karta?
+ru_q10_6	erkak	A1	ibora	мечеть		masjid
+ru_q10_13	erkak	A1	ibora	правый		oʻng
+ru_q10_14	erkak	A1	ibora	левый		chap
+ru_q10_19	erkak	A1	ibora	Простите, где гостиница?		Kechirasiz, mehmonxona qayerda?
+ru_q10_22	erkak	A1	ibora	Поверните налево.		Chapga buriling.
+ru_q10_24	erkak	A1	ibora	Нет, очень близко.		Yoʻq, juda yaqin.
+ru_q10_25	erkak	A1	ibora	иду, еду		ketyapman, boryapman
+ru_q10_27	erkak	A1	ibora	Куда вы идёте?		Qayerga ketyapsiz?
+ru_q10_28	erkak	A1	ibora	В аэропорт, пожалуйста.		Aeroportga, iltimos.
+ru_q10_30	erkak	A1	ibora	Два билета, пожалуйста.		Ikkita chipta, iltimos.
 ru_u1_1	erkak	A1	suhbat	Здравствуйте! Я Азиз. Как вас зовут?		Salom! Men Azizman. Ismingiz nima?
 ru_u1_2	ayol	A1	suhbat	Меня зовут Мадина. Очень приятно.		Mening ismim Madina. Xursandman.
 ru_u1_3	erkak	A1	suhbat	Мне тоже. Откуда вы?		Men ham. Qayerliksiz?
@@ -650,6 +731,129 @@ ru_552	erkak	A2	ibora	дата		sana
 ru_553	erkak	A2	ibora	копия		nusxa
 ru_554	erkak	A2	ibora	Заполните анкету.		Anketani toʻldiring.
 ru_555	erkak	A2	ibora	Распишитесь здесь.		Shu yerga imzo qoʻying.
+ru_q11_4	erkak	A2	ibora	мыться		yuvinmoq
+ru_q11_7	erkak	A2	ibora	Я встаю в семь утра.		Ertalab yettida turaman.
+ru_q11_8	erkak	A2	ibora	Я завтракаю.		Nonushta qilaman.
+ru_q11_9	erkak	A2	ibora	Я езжу на работу на автобусе.		Ishga avtobusda boraman.
+ru_q11_10	erkak	A2	ibora	Вечером я возвращаюсь домой.		Kechqurun uyga qaytaman.
+ru_q11_11	erkak	A2	ibora	Я поздно ложусь.		Kech yotaman.
+ru_q11_12	erkak	A2	ibora	По утрам я пью чай.		Ertalablari choy ichaman.
+ru_q11_17	erkak	A2	ibora	совсем, никогда		hech, umuman
+ru_q11_19	erkak	A2	ibora	Я не пью кофе.		Qahva ichmayman.
+ru_q11_21	erkak	A2	ibora	Ты занимаешься спортом?		Sport bilan shugʻullanasanmi?
+ru_q12_2	erkak	A2	ibora	Я работаю.		Ishlayapman.
+ru_q12_4	erkak	A2	ibora	Я смотрю телевизор.		Televizor koʻryapman.
+ru_q12_5	erkak	A2	ibora	Дети спят.		Bolalar uxlayapti.
+ru_q12_6	erkak	A2	ibora	Мы тебя ждём.		Seni kutyapmiz.
+ru_q12_8	erkak	A2	ibora	разговаривать, говорить		gaplashmoq, gapirmoq
+ru_q12_11	erkak	A2	ibora	Али-бей на месте?		Ali aka oʻsha yerdami?
+ru_q12_12	erkak	A2	ibora	Я позвоню позже.		Keyinroq qoʻngʻiroq qilaman.
+ru_q12_14	erkak	A2	ibora	Линия занята.		Liniya band.
+ru_q12_15	erkak	A2	ibora	Минутку, пожалуйста.		Bir daqiqa, iltimos.
+ru_q12_16	erkak	A2	ibora	У меня садится телефон.		Quvvatim tugayapti.
+ru_q12_17	erkak	A2	ibora	Я напишу сообщение.		Xabar yozaman.
+ru_q12_18	erkak	A2	ibora	Тебя не слышно.		Ovozing eshitilmayapti.
+ru_q12_19	erkak	A2	ibora	Я ищу свой ключ.		Kalitimni qidiryapman.
+ru_q12_20	erkak	A2	ibora	Я учу русский.		Turk tilini oʻrganyapman.
+ru_q12_21	erkak	A2	ibora	Сейчас я занят.		Hozir bandman.
+ru_q12_22	erkak	A2	ibora	Куда ты идёшь?		Qayerga ketyapsan?
+ru_q12_24	erkak	A2	ibora	Я тебя не понимаю.		Seni tushunmayapman.
+ru_q13_1	erkak	A2	ibora	я пришёл		keldim
+ru_q13_2	erkak	A2	ibora	я ушёл, я поехал		bordim, ketdim
+ru_q13_3	erkak	A2	ibora	я увидел		koʻrdim
+ru_q13_4	erkak	A2	ibora	я взял, я купил		oldim
+ru_q13_5	erkak	A2	ibora	я сделал		qildim
+ru_q13_6	erkak	A2	ibora	я сказал		aytdim
+ru_q13_7	erkak	A2	ibora	Что ты делал вчера?		Kecha nima qilding?
+ru_q13_8	erkak	A2	ibora	Я остался дома.		Uyda qoldim.
+ru_q13_9	erkak	A2	ibora	Я посмотрел фильм.		Kino koʻrdim.
+ru_q13_10	erkak	A2	ibora	Я встретился с другом.		Doʻstim bilan uchrashdim.
+ru_q13_11	erkak	A2	ibora	Я очень устал.		Juda charchadim.
+ru_q13_12	erkak	A2	ibora	Я рано лёг.		Erta yotdim.
+ru_q13_16	erkak	A2	ibora	На прошлой неделе мы ездили в Стамбул.		Oʻtgan hafta Istanbulga bordik.
+ru_q13_17	erkak	A2	ibora	Тебе понравилось?		Yoqdimi?
+ru_q13_20	erkak	A2	ibora	Я не понял.		Tushunmadim.
+ru_q13_22	erkak	A2	ibora	Почему ты не пришёл?		Nega kelmading?
+ru_q13_23	erkak	A2	ibora	Я болел.		Kasal edim.
+ru_q13_24	erkak	A2	ibora	Погода была хорошая.		Havo yaxshi edi.
+ru_q14_1	erkak	A2	ibora	я пойду, я поеду		boraman (kelasida)
+ru_q14_2	erkak	A2	ibora	я приду		kelaman (kelasida)
+ru_q14_3	erkak	A2	ibora	Что ты будешь делать завтра?		Ertaga nima qilasan?
+ru_q14_4	erkak	A2	ibora	Завтра я буду работать.		Ertaga ishlayman.
+ru_q14_5	erkak	A2	ibora	В отпуске мы поедем на море.		Taʼtilda dengizga boramiz.
+ru_q14_8	erkak	A2	ibora	скоро		tez orada
+ru_q14_9	erkak	A2	ibora	может быть		balki, ehtimol
+ru_q14_10	erkak	A2	ibora	обязательно, точно		albatta, aniq
+ru_q14_11	erkak	A2	ibora	готовить, подготовить		tayyorlamoq
+ru_q14_12	erkak	A2	ibora	решать		qaror qilmoq
+ru_q14_15	erkak	A2	ibora	Встретимся в шесть.		Soat oltida uchrashaylik.
+ru_q14_16	erkak	A2	ibora	С удовольствием.		Juda xohlayman.
+ru_q14_17	erkak	A2	ibora	К сожалению, не смогу.		Afsuski, bora olmayman.
+ru_q14_18	erkak	A2	ibora	В другой раз.		Boshqa payt.
+ru_q14_21	erkak	A2	ibora	гость		mehmon
+ru_q14_24	erkak	A2	ibora	Поздравляю!		Tabriklayman!
+ru_q15_2	erkak	A2	ibora	жаркий, горячий		issiq
+ru_q15_11	erkak	A2	ibora	Какая погода?		Havo qanday?
+ru_q15_12	erkak	A2	ibora	Сегодня очень холодно.		Bugun havo juda sovuq.
+ru_q15_13	erkak	A2	ibora	более		yana, koʻproq (qiyoslashda)
+ru_q15_14	erkak	A2	ibora	самый		eng
+ru_q15_16	erkak	A2	ibora	самый красивый		eng chiroyli
+ru_q15_18	erkak	A2	ibora	Это дешевле.		Bu arzonroq.
+ru_q15_22	erkak	A2	ibora	озеро		koʻl
+ru_q15_23	erkak	A2	ibora	Самый большой город Турции — Стамбул.		Turkiyaning eng katta shahri Istanbul.
+ru_q16_6	erkak	A2	ibora	нога, ступня		oyoq
+ru_q16_7	erkak	A2	ibora	больной		kasal, bemor
+ru_q16_8	erkak	A2	ibora	боль		ogʻriq
+ru_q16_9	erkak	A2	ibora	температура, жар		isitma
+ru_q16_11	erkak	A2	ibora	грипп		gripp
+ru_q16_16	erkak	A2	ibora	Я плохо себя чувствую.		Oʻzimni yaxshi his qilmayapman.
+ru_q16_17	erkak	A2	ibora	Тебе надо к врачу.		Shifokorga borishing kerak.
+ru_q16_19	erkak	A2	ibora	Принимайте это лекарство два раза в день.		Bu dorini kuniga ikki marta iching.
+ru_q16_20	erkak	A2	ibora	После еды.		Ovqatdan keyin.
+ru_q16_21	erkak	A2	ibora	Пейте много воды.		Koʻp suv iching.
+ru_q16_23	erkak	A2	ibora	здоровый		sogʻlom
+ru_q17_1	erkak	A2	ibora	столовая, ресторан		oshxona (ovqatlanish joyi)
+ru_q17_8	erkak	A2	ibora	Можно меню?		Menyuni olsam boʻladimi?
+ru_q17_10	erkak	A2	ibora	Я возьму чечевичный суп.		Men yasmiq shoʻrvasi olay.
+ru_q17_12	erkak	A2	ibora	Что будете пить?		Ichimlikka nima olasiz?
+ru_q17_17	erkak	A2	ibora	Есть что-нибудь без мяса?		Goʻshtsiz biror narsa bormi?
+ru_q17_18	erkak	A2	ibora	Неостро, пожалуйста.		Achchiqsiz boʻlsin, iltimos.
+ru_q17_20	erkak	A2	ibora	Я этого не заказывал.		Men buni soʻramagan edim.
+ru_q17_21	erkak	A2	ibora	Можно нам счёт?		Hisobni olsak boʻladimi?
+ru_q17_22	erkak	A2	ibora	В счёте ошибка.		Hisobda xato bor.
+ru_q17_24	erkak	A2	ibora	Всё было очень хорошо.		Hammasi juda yaxshi edi.
+ru_q18_2	erkak	A2	ibora	место работы		ish joyi
+ru_q18_3	erkak	A2	ibora	начальник, хозяин		xoʻjayin, boshliq
+ru_q18_5	erkak	A2	ibora	совещание		yigʻilish
+ru_q18_12	erkak	A2	ibora	У меня сегодня выходной.		Bugun dam olish kunim.
+ru_q18_13	erkak	A2	ibora	я могу сделать		qila olaman
+ru_q18_14	erkak	A2	ibora	я не могу сделать		qila olmayman
+ru_q18_15	erkak	A2	ibora	Я могу говорить по-русски.		Turkcha gapira olaman.
+ru_q18_16	erkak	A2	ibora	Ты умеешь водить?		Mashina hayday olasanmi?
+ru_q18_18	erkak	A2	ibora	Я должен это закончить.		Buni tugatishim kerak.
+ru_q18_24	erkak	A2	ibora	Можете повторить?		Takrorlay olasizmi?
+ru_q19_7	erkak	A2	ibora	Во сколько вылетает самолёт?		Samolyot soat nechada uchadi?
+ru_q19_8	erkak	A2	ibora	Мой рейс задержался.		Samolyotim kechikdi.
+ru_q19_11	erkak	A2	ibora	Какой номер выхода?		Chiqish darvozasi qaysi?
+ru_q19_13	erkak	A2	ibora	У меня есть бронь.		Menda bron bor.
+ru_q19_14	erkak	A2	ibora	Мне нужен двухместный номер.		Ikki kishilik xona kerak.
+ru_q19_15	erkak	A2	ibora	Я останусь на три ночи.		Uch kecha qolaman.
+ru_q19_17	erkak	A2	ibora	Какой пароль от интернета?		Internet paroli nima?
+ru_q19_19	erkak	A2	ibora	Вы можете мне помочь?		Menga yordam bera olasizmi?
+ru_q19_21	erkak	A2	ibora	Кондиционер не работает.		Konditsioner ishlamayapti.
+ru_q19_24	erkak	A2	ibora	Можете говорить медленнее?		Sekinroq gapira olasizmi?
+ru_q20_2	erkak	A2	ibora	в розницу		chakana
+ru_q20_5	erkak	A2	ibora	груз, посылка		yuk, joʻnatma
+ru_q20_10	erkak	A2	ibora	Какие есть цвета?		Qaysi ranglari bor?
+ru_q20_11	erkak	A2	ibora	Можете прислать образец?		Namuna yubora olasizmi?
+ru_q20_12	erkak	A2	ibora	Какое качество?		Sifati qanday?
+ru_q20_14	erkak	A2	ibora	Сколько идёт доставка?		Yetkazib berish qancha vaqt oladi?
+ru_q20_16	erkak	A2	ibora	Как отправить деньги?		Pulni qanday yuboray?
+ru_q20_17	erkak	A2	ibora	Половина сейчас, половина потом.		Yarmi hozir, yarmi keyin.
+ru_q20_18	erkak	A2	ibora	Можете выписать счёт?		Hisob-faktura yozib berasizmi?
+ru_q20_19	erkak	A2	ibora	Этот товар оказался бракованным.		Bu tovar buzuq chiqdi.
+ru_q20_20	erkak	A2	ibora	Можно обменять?		Almashtirsak boʻladimi?
+ru_q20_21	erkak	A2	ibora	Какая последняя цена?		Oxirgi narxi qancha?
 ru_u9_1	ayol	A2	suhbat	Азиз, что ты делал на выходных?		Aziz, dam olish kunlari nima qildingiz?
 ru_u9_2	erkak	A2	suhbat	Я ездил с друзьями в горы.		Doʻstlarim bilan toqqa bordim.
 ru_u9_3	ayol	A2	suhbat	Здорово! Какая была погода?		Zoʻr! Havo qanday edi?
@@ -896,6 +1100,94 @@ ru_702	erkak	B1	ibora	Век живи — век учись.		Umr boʻyi yasha, 
 ru_703	erkak	B1	ibora	Один в поле не воин.		Yolgʻiz otning changi chiqmas.
 ru_704	erkak	B1	ibora	Без труда не вытащишь и рыбку из пруда.		Mehnatsiz rohat yoʻq.
 ru_705	erkak	B1	ibora	Семь раз отмерь, один раз отрежь.		Yetti oʻlchab, bir kes.
+ru_q21_1	erkak	B1	ibora	Ты когда-нибудь был в России?		Hech Turkiyaga borganmisan?
+ru_q21_3	erkak	B1	ibora	Я никогда в жизни не видел моря.		Umrimda dengiz koʻrmaganman.
+ru_q21_5	erkak	B1	ibora	Раньше каждое лето мы ездили к дедушке.		Ilgari har yoz bobomnikiga borardik.
+ru_q21_6	erkak	B1	ibora	Я никогда не забуду тот день.		Oʻsha kunni hech unutmayman.
+ru_q21_9	erkak	B1	ibora	в это время		oʻsha payt
+ru_q21_11	erkak	B1	ibora	в конце концов		oxirida, nihoyat
+ru_q21_12	erkak	B1	ibora	помнить, вспоминать		eslamoq
+ru_q21_13	erkak	B1	ibora	Когда я пришёл, они уже ушли.		Men kelganimda ular ketib boʻlgan edi.
+ru_q21_14	erkak	B1	ibora	Я увидел его, когда шёл по дороге.		Yoʻlda ketayotib uni koʻrdim.
+ru_q21_15	erkak	B1	ibora	Я открыл дверь и удивился.		Eshikni ochdim va hayron qoldim.
+ru_q21_16	erkak	B1	ibora	Оказывается, все ждали меня.		Aslida hammasi meni kutayotgan ekan.
+ru_q21_17	erkak	B1	ibora	Мы очень смеялись.		Juda kuldik.
+ru_q21_18	erkak	B1	ibora	Жаль, что тебя там не было.		Qani edi, sen ham oʻsha yerda boʻlsang.
+ru_q22_2	erkak	B1	ibora	по-твоему		seningcha
+ru_q22_3	erkak	B1	ibora	ты прав		haqsan
+ru_q22_8	erkak	B1	ibora	Я согласен с тобой, но есть одна проблема.		Senga qoʻshilaman, lekin bitta muammo bor.
+ru_q22_9	erkak	B1	ibora	Как по мне, слишком дорого.		Menga qolsa, juda qimmat.
+ru_q22_10	erkak	B1	ibora	Что ты думаешь?		Nima deb oʻylaysan?
+ru_q22_11	erkak	B1	ibora	Возможно, ты прав.		Haq boʻlishing mumkin.
+ru_q22_12	erkak	B1	ibora	Я об этом даже не думал.		Bu haqda umuman oʻylamagan ekanman.
+ru_q22_16	erkak	B1	ibora	всё-таки		shunga qaramay
+ru_q22_18	erkak	B1	ibora	к тому же		buning ustiga
+ru_q22_19	erkak	B1	ibora	Дорого, но качественно.		Qimmat, lekin sifatli.
+ru_q22_20	erkak	B1	ibora	Мы не смогли прийти, потому что шёл дождь.		Yomgʻir yoqqani uchun kela olmadik.
+ru_q22_22	erkak	B1	ibora	Хоть и трудно, я не сдамся.		Qiyin boʻlsa ham voz kechmayman.
+ru_q22_23	erkak	B1	ibora	Я думаю об этом иначе.		Bu borada boshqacha fikrdaman.
+ru_q22_24	erkak	B1	ibora	Давайте не менять тему.		Mavzuni oʻzgartirmaylik.
+ru_q23_2	erkak	B1	ibora	Если будет время, приду.		Vaqtim boʻlsa, kelaman.
+ru_q23_4	erkak	B1	ibora	Если понадобится помощь, звони.		Yordam kerak boʻlsa, qoʻngʻiroq qil.
+ru_q23_5	erkak	B1	ibora	Были бы деньги, я бы купил дом.		Pulim boʻlsa, uy olardim.
+ru_q23_6	erkak	B1	ibora	На твоём месте я бы согласился.		Oʻrningda boʻlsam, rozi boʻlardim.
+ru_q23_9	erkak	B1	ibora	обращать внимание		eʼtibor bermoq
+ru_q23_10	erkak	B1	ibora	отказываться		voz kechmoq
+ru_q23_11	erkak	B1	ibora	справиться, добиться		uddalamoq
+ru_q23_12	erkak	B1	ibora	торопиться		shoshilmoq
+ru_q23_13	erkak	B1	ibora	Лучше посоветоваться со специалистом.		Mutaxassis bilan maslahatlashsang yaxshi boʻladi.
+ru_q23_14	erkak	B1	ibora	Не торопись, подумай хорошенько.		Shoshilma, yaxshilab oʻyla.
+ru_q23_15	erkak	B1	ibora	Тебе не стоит этого делать.		Buni qilmasliging kerak.
+ru_q23_16	erkak	B1	ibora	Не попробуешь — не узнаешь.		Sinab koʻrmasdan bila olmaysan.
+ru_q23_17	erkak	B1	ibora	Береги себя.		Oʻzingni ehtiyot qil.
+ru_q23_18	erkak	B1	ibora	Не волнуйся, всё наладится.		Xavotir olma, hammasi yaxshi boʻladi.
+ru_q24_4	erkak	B1	ibora	взволнованный		hayajonli
+ru_q24_5	erkak	B1	ibora	напряжённый		asabiy, tarang
+ru_q24_6	erkak	B1	ibora	гордый		magʻrur, faxrlangan
+ru_q24_7	erkak	B1	ibora	Почему ты грустный?		Nega xafasan?
+ru_q24_8	erkak	B1	ibora	Ты на меня рассердился?		Mendan jahling chiqdimi?
+ru_q24_9	erkak	B1	ibora	Я горжусь тобой.		Sen bilan faxrlanaman.
+ru_q24_10	erkak	B1	ibora	Я очень волнуюсь.		Juda hayajondaman.
+ru_q24_11	erkak	B1	ibora	Я по тебе соскучился.		Seni sogʻindim.
+ru_q24_12	erkak	B1	ibora	Я очень этому рад.		Bundan juda xursand boʻldim.
+ru_q24_13	erkak	B1	ibora	Извини, я не знал.		Aybga buyurma, bilmagan edim.
+ru_q24_14	erkak	B1	ibora	Я не хотел тебя обидеть.		Seni ranjitmoqchi emas edim.
+ru_q24_17	erkak	B1	ibora	Не грусти, это пройдёт.		Xafa boʻlma, oʻtib ketadi.
+ru_q25_4	erkak	B1	ibora	правда, настоящий		haqiqat, haqiqiy
+ru_q25_6	erkak	B1	ibora	делиться		ulashmoq
+ru_q25_7	erkak	B1	ibora	Ты слышал новость?		Xabarni eshitdingmi?
+ru_q25_9	erkak	B1	ibora	Он сказал мне подождать.		Menga kutishimni aytdi.
+ru_q25_12	erkak	B1	ibora	Не думаю, что это правда.		Buni toʻgʻri deb oʻylamayman.
+ru_q25_13	erkak	B1	ibora	передача, трансляция		efir, koʻrsatuv
+ru_q25_15	erkak	B1	ibora	подписываться, следить		kuzatib bormoq
+ru_q25_16	erkak	B1	ibora	комментировать		izoh yozmoq
+ru_q25_17	erkak	B1	ibora	Не верь всему, что читаешь в интернете.		Internetda oʻqigan hamma narsangga ishonma.
+ru_q25_18	erkak	B1	ibora	Ты проверил источник?		Manbasini tekshirdingmi?
+ru_q26_3	erkak	B1	ibora	подавать заявку		ariza bermoq
+ru_q26_4	erkak	B1	ibora	ответственность		masʼuliyat
+ru_q26_6	erkak	B1	ibora	окончить		bitirmoq (oʻqishni)
+ru_q26_9	erkak	B1	ibora	Раньше я работал в магазине.		Ilgari doʻkonda ishlaganman.
+ru_q26_10	erkak	B1	ibora	Почему вы хотите эту работу?		Nega bu ishni xohlaysiz?
+ru_q26_11	erkak	B1	ibora	Я хочу учиться новому.		Yangi narsalar oʻrganmoqchiman.
+ru_q26_15	erkak	B1	ibora	полная занятость		toʻliq stavka
+ru_q26_16	erkak	B1	ibora	рабочие часы		ish vaqti
+ru_q26_18	erkak	B1	ibora	Мы вам сообщим.		Sizga xabar beramiz.
+ru_q27_4	erkak	B1	ibora	соединение, ссылка		ulanish, havola
+ru_q27_5	erkak	B1	ibora	загружать, устанавливать		yuklamoq
+ru_q27_6	erkak	B1	ibora	удалять		oʻchirib tashlamoq
+ru_q27_7	erkak	B1	ibora	У моего телефона разбился экран.		Telefonimning ekrani sindi.
+ru_q27_10	erkak	B1	ibora	Вы пробовали выключить и включить?		Oʻchirib yoqib koʻrdingizmi?
+ru_q27_15	erkak	B1	ibora	делать резервную копию		zaxira nusxa olmoq
+ru_q27_16	erkak	B1	ibora	обновлять		yangilamoq
+ru_q27_17	erkak	B1	ibora	Чтобы мои фотографии не удалились.		Suratlarim oʻchib ketmasin.
+ru_q28_6	erkak	B1	ibora	местный, региональный		mahalliy, oʻsha joyga xos
+ru_q28_8	erkak	B1	ibora	Гостя угощают чаем.		Mehmonga choy tortiladi.
+ru_q28_10	erkak	B1	ibora	Приходите ещё.		Yana kutib qolamiz.
+ru_q28_11	erkak	B1	ibora	До скорой встречи.		Koʻrishguncha.
+ru_q28_12	erkak	B1	ibora	Капля по капле — озеро.		Tomchilab koʻl boʻladi.
+ru_q28_13	erkak	B1	ibora	Не откладывай на завтра то, что можно сделать сегодня.		Bugungi ishni ertaga qoldirma.
+ru_q28_16	erkak	B1	ibora	Запас карман не тянет.		Saqlab qoʻygan narsang bir kun kerak boʻladi.
+ru_q28_17	erkak	B1	ibora	Ласковое слово и змею выманит.		Shirin soʻz ilonni inidan chiqaradi.
 ru_u17_1	ayol	B1	suhbat	Расскажите немного о себе.		Oʻzingiz haqingizda biroz gapirib bering.
 ru_u17_2	erkak	B1	suhbat	Я пять лет работаю в сфере продаж.		Men besh yildan beri savdo sohasida ishlayman.
 ru_u17_3	ayol	B1	suhbat	Почему вы хотите сменить работу?		Nega ishingizni oʻzgartirmoqchisiz?

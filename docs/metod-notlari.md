@@ -127,3 +127,9 @@ TilBil uchun qilingan qaydlar. Kitobdagi gaplar koʻchirilmaydi; TilBil dialogla
 - Xitoycha pinyin, yaponcha kana/romaji: `okunish_yasa.py` (Actions, `okunish` tarmogʻi), qoʻlda tuzatish `okunish_tuzat.json`.
 - Koreys kursining inglizchasi: `yangi/ko_en.py` → `ko/en.json`.
 - Ovoz matnlari: `python3 tools/kurs/ses_matni.py` → `tools/ses_matn/<til>.tsv`; bir xil gaplar `<til>_bir_xil.json` da. Ovoz faqat foydalanuvchi namunani tasdiqlagach yaratiladi.
+
+## Qoʻshimcha tillar — 24.12.2026
+- Maqsad til: `yangi/{uz,pl,fa,hi}.txt`. uz.txt ni `uz_yasa.py` yasaydi (qoidalar `uz_qoida.txt`). fa da `matn~oʻqilishi`, hi oʻqilishi `hi_oq.py` da avtomatik.
+- Yozuv darslari: `yangi/harf_{ja,zh,uz,fa,hi}.txt` → `harf.py` → toliq.json ichida "yozuv".
+- Ona tillari: `ona/{kk,ky,tg}.txt` → `python3 tools/kurs/ona/ona_qurish.py` → `<til>.json` {id: tarjima}; til nomli 4 gap `til_nomi.json`; en/ru/ko maqsad matni `umumiy.json`.
+- kk/ky/tg da qoida izohlari yoʻq: vaqtincha ruscha koʻrsatiladi. Arab kursi bu tillarga tarjima qilinmagan.

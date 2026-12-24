@@ -1,0 +1,2670 @@
+{
+"1_1": {
+"matn": "안녕하세요!",
+"oq": "annyeonghaseyo!"
+},
+"1_2": {
+"matn": "안녕!",
+"oq": "annyeong!"
+},
+"1_3": {
+"matn": "좋은 아침이에요!",
+"oq": "joeun achimieyo!"
+},
+"1_4": {
+"matn": "좋은 오후예요!",
+"oq": "joeun ohuyeyo!"
+},
+"1_5": {
+"matn": "좋은 저녁이에요!",
+"oq": "joeun jeonyeogieyo!"
+},
+"1_6": {
+"matn": "안녕히 주무세요!",
+"oq": "annyeonghi jumuseyo!"
+},
+"1_7": {
+"matn": "감사합니다.",
+"oq": "gamsahamnida."
+},
+"1_8": {
+"matn": "고마워!",
+"oq": "gomawo!"
+},
+"1_9": {
+"matn": "천만에요.",
+"oq": "cheonmaneyo."
+},
+"1_10": {
+"matn": "부탁합니다",
+"oq": "butakamnida"
+},
+"1_11": {
+"matn": "죄송합니다.",
+"oq": "joesonghamnida."
+},
+"1_12": {
+"matn": "실례합니다.",
+"oq": "sillyehamnida."
+},
+"1_13": {
+"matn": "네",
+"oq": "ne"
+},
+"1_14": {
+"matn": "아니요",
+"oq": "aniyo"
+},
+"1_15": {
+"matn": "좋아요",
+"oq": "joayo"
+},
+"1_16": {
+"matn": "어떻게 지내세요?",
+"oq": "eotteoke jinaeseyo?"
+},
+"1_17": {
+"matn": "잘 지내?",
+"oq": "jal jinae?"
+},
+"1_18": {
+"matn": "잘 지내요.",
+"oq": "jal jinaeyo."
+},
+"1_19": {
+"matn": "어서 오세요!",
+"oq": "eoseo oseyo!"
+},
+"1_20": {
+"matn": "안녕히 가세요!",
+"oq": "annyeonghi gaseyo!"
+},
+"1_21": {
+"matn": "잘 가!",
+"oq": "jal ga!"
+},
+"1_22": {
+"matn": "또 만나요!",
+"oq": "tto mannayo!"
+},
+"2_1": {
+"matn": "저, 나",
+"oq": "jeo, na"
+},
+"2_2": {
+"matn": "너",
+"oq": "neo"
+},
+"2_3": {
+"matn": "당신, 여러분",
+"oq": "dangsin, yeoreobun"
+},
+"2_4": {
+"matn": "그, 그녀",
+"oq": "geu, geunyeo"
+},
+"2_5": {
+"matn": "우리",
+"oq": "uri"
+},
+"2_6": {
+"matn": "그들",
+"oq": "geudeul"
+},
+"2_7": {
+"matn": "이름",
+"oq": "ireum"
+},
+"2_8": {
+"matn": "이름이 뭐예요?",
+"oq": "ireumi mwoyeyo?"
+},
+"2_9": {
+"matn": "제 이름은 알리예요.",
+"oq": "je ireumeun alliyeyo."
+},
+"2_10": {
+"matn": "저는 아이셰예요.",
+"oq": "jeoneun aisyeyeyo."
+},
+"2_11": {
+"matn": "만나서 반갑습니다.",
+"oq": "mannaseo bangapseumnida."
+},
+"2_12": {
+"matn": "저도 반갑습니다.",
+"oq": "jeodo bangapseumnida."
+},
+"2_13": {
+"matn": "어느 나라 사람이에요?",
+"oq": "eoneu nara saramieyo?"
+},
+"2_14": {
+"matn": "저는 우즈베키스탄에서 왔어요.",
+"oq": "jeoneun ujeubekiseutaneseo wasseoyo."
+},
+"2_15": {
+"matn": "우즈베크 사람",
+"oq": "ujeubekeu saram"
+},
+"2_16": {
+"matn": "나라",
+"oq": "nara"
+},
+"2_17": {
+"matn": "도시",
+"oq": "dosi"
+},
+"2_18": {
+"matn": "학생",
+"oq": "haksaeng"
+},
+"2_19": {
+"matn": "선생님",
+"oq": "seonsaengnim"
+},
+"2_20": {
+"matn": "의사",
+"oq": "uisa"
+},
+"2_21": {
+"matn": "가게 주인",
+"oq": "gage juin"
+},
+"2_22": {
+"matn": "저는 학생이에요.",
+"oq": "jeoneun haksaengieyo."
+},
+"2_23": {
+"matn": "의사예요?",
+"oq": "uisayeyo?"
+},
+"2_24": {
+"matn": "아니요, 저는 의사가 아니에요.",
+"oq": "aniyo, jeoneun uisaga anieyo."
+},
+"3_1": {
+"matn": "가족",
+"oq": "gajok"
+},
+"3_2": {
+"matn": "어머니",
+"oq": "eomeoni"
+},
+"3_3": {
+"matn": "아버지",
+"oq": "abeoji"
+},
+"3_4": {
+"matn": "형, 오빠",
+"oq": "hyeong, oppa"
+},
+"3_5": {
+"matn": "누나, 언니",
+"oq": "nuna, eonni"
+},
+"3_6": {
+"matn": "할아버지",
+"oq": "harabeoji"
+},
+"3_7": {
+"matn": "할머니",
+"oq": "halmeoni"
+},
+"3_8": {
+"matn": "아이",
+"oq": "ai"
+},
+"3_9": {
+"matn": "아들",
+"oq": "adeul"
+},
+"3_10": {
+"matn": "딸",
+"oq": "ttal"
+},
+"3_11": {
+"matn": "남편, 아내",
+"oq": "nampyeon, anae"
+},
+"3_12": {
+"matn": "있다",
+"oq": "itda"
+},
+"3_13": {
+"matn": "없다",
+"oq": "eopda"
+},
+"3_14": {
+"matn": "형이 한 명 있어요.",
+"oq": "hyeongi han myeong isseoyo."
+},
+"3_15": {
+"matn": "여동생이 없어요.",
+"oq": "yeodongsaengi eopseoyo."
+},
+"3_16": {
+"matn": "아이가 있어요?",
+"oq": "aiga isseoyo?"
+},
+"3_17": {
+"matn": "네, 아이가 두 명 있어요.",
+"oq": "ne, aiga du myeong isseoyo."
+},
+"3_18": {
+"matn": "제, 나의",
+"oq": "je, naui"
+},
+"3_19": {
+"matn": "네, 너의",
+"oq": "ne, neoui"
+},
+"3_20": {
+"matn": "이분은 제 어머니예요.",
+"oq": "ibuneun je eomeoniyeyo."
+},
+"3_21": {
+"matn": "이 사람은 누구예요?",
+"oq": "i sarameun nuguyeyo?"
+},
+"3_22": {
+"matn": "결혼한",
+"oq": "gyeolhonhan"
+},
+"3_23": {
+"matn": "친구",
+"oq": "chingu"
+},
+"3_24": {
+"matn": "우리 가족은 대가족이에요.",
+"oq": "uri gajogeun daegajogieyo."
+},
+"4_1": {
+"matn": "하나, 일",
+"oq": "hana, il"
+},
+"4_2": {
+"matn": "둘, 이",
+"oq": "dul, i"
+},
+"4_3": {
+"matn": "셋, 삼",
+"oq": "set, sam"
+},
+"4_4": {
+"matn": "넷, 사",
+"oq": "net, sa"
+},
+"4_5": {
+"matn": "다섯, 오",
+"oq": "daseot, o"
+},
+"4_6": {
+"matn": "여섯, 육",
+"oq": "yeoseot, yuk"
+},
+"4_7": {
+"matn": "일곱, 칠",
+"oq": "ilgop, chil"
+},
+"4_8": {
+"matn": "여덟, 팔",
+"oq": "yeodeol, pal"
+},
+"4_9": {
+"matn": "아홉, 구",
+"oq": "ahop, gu"
+},
+"4_10": {
+"matn": "열, 십",
+"oq": "yeol, sip"
+},
+"4_11": {
+"matn": "영",
+"oq": "yeong"
+},
+"4_12": {
+"matn": "숫자",
+"oq": "sutja"
+},
+"4_13": {
+"matn": "스물, 이십",
+"oq": "seumul, isip"
+},
+"4_14": {
+"matn": "서른, 삼십",
+"oq": "seoreun, samsip"
+},
+"4_15": {
+"matn": "마흔, 사십",
+"oq": "maheun, sasip"
+},
+"4_16": {
+"matn": "쉰, 오십",
+"oq": "swin, osip"
+},
+"4_17": {
+"matn": "예순, 육십",
+"oq": "yesun, yuksip"
+},
+"4_18": {
+"matn": "일흔, 칠십",
+"oq": "ilheun, chilsip"
+},
+"4_19": {
+"matn": "여든, 팔십",
+"oq": "yeodeun, palsip"
+},
+"4_20": {
+"matn": "아흔, 구십",
+"oq": "aheun, gusip"
+},
+"4_21": {
+"matn": "백",
+"oq": "baek"
+},
+"4_22": {
+"matn": "천",
+"oq": "cheon"
+},
+"4_23": {
+"matn": "열하나, 십일",
+"oq": "yeolhana, sibil"
+},
+"4_24": {
+"matn": "스물다섯, 이십오",
+"oq": "seumuldaseot, isibo"
+},
+"4_25": {
+"matn": "몇",
+"oq": "myeot"
+},
+"4_26": {
+"matn": "나이",
+"oq": "nai"
+},
+"4_27": {
+"matn": "몇 살이에요?",
+"oq": "myeot sarieyo?"
+},
+"4_28": {
+"matn": "저는 서른 살이에요.",
+"oq": "jeoneun seoreun sarieyo."
+},
+"4_29": {
+"matn": "전화번호",
+"oq": "jeonhwabeonho"
+},
+"4_30": {
+"matn": "전화번호가 뭐예요?",
+"oq": "jeonhwabeonhoga mwoyeyo?"
+},
+"5_1": {
+"matn": "물",
+"oq": "mul"
+},
+"5_2": {
+"matn": "차",
+"oq": "cha"
+},
+"5_3": {
+"matn": "커피",
+"oq": "keopi"
+},
+"5_4": {
+"matn": "우유",
+"oq": "uyu"
+},
+"5_5": {
+"matn": "빵",
+"oq": "ppang"
+},
+"5_6": {
+"matn": "고기",
+"oq": "gogi"
+},
+"5_7": {
+"matn": "사과",
+"oq": "sagwa"
+},
+"5_8": {
+"matn": "달걀",
+"oq": "dalgyal"
+},
+"5_9": {
+"matn": "치즈",
+"oq": "chijeu"
+},
+"5_10": {
+"matn": "쌀, 밥",
+"oq": "ssal, bap"
+},
+"5_11": {
+"matn": "국",
+"oq": "guk"
+},
+"5_12": {
+"matn": "소금",
+"oq": "sogeum"
+},
+"5_13": {
+"matn": "원해요",
+"oq": "wonhaeyo"
+},
+"5_14": {
+"matn": "차를 마시고 싶어요.",
+"oq": "chareul masigo sipeoyo."
+},
+"5_15": {
+"matn": "물 한 잔 주세요.",
+"oq": "mul han jan juseyo."
+},
+"5_16": {
+"matn": "무엇을 드릴까요?",
+"oq": "mueoseul deurilkkayo?"
+},
+"5_17": {
+"matn": "설탕 없이 주세요.",
+"oq": "seoltang eopsi juseyo."
+},
+"5_18": {
+"matn": "여기 있어요.",
+"oq": "yeogi isseoyo."
+},
+"5_19": {
+"matn": "좋아해요",
+"oq": "joahaeyo"
+},
+"5_20": {
+"matn": "커피를 좋아해요.",
+"oq": "keopireul joahaeyo."
+},
+"5_21": {
+"matn": "안 좋아해요",
+"oq": "an joahaeyo"
+},
+"5_22": {
+"matn": "배고픈",
+"oq": "baegopeun"
+},
+"5_23": {
+"matn": "배가 고파요.",
+"oq": "baega gopayo."
+},
+"5_24": {
+"matn": "목이 말라요.",
+"oq": "mogi mallayo."
+},
+"5_25": {
+"matn": "아침 식사",
+"oq": "achim siksa"
+},
+"5_26": {
+"matn": "점심 식사",
+"oq": "jeomsim siksa"
+},
+"5_27": {
+"matn": "저녁 식사",
+"oq": "jeonyeok siksa"
+},
+"5_28": {
+"matn": "맛있는",
+"oq": "masinneun"
+},
+"5_29": {
+"matn": "맛있게 드세요!",
+"oq": "masitge deuseyo!"
+},
+"5_30": {
+"matn": "계산서 주세요.",
+"oq": "gyesanseo juseyo."
+},
+"6_1": {
+"matn": "빨간색",
+"oq": "ppalgansaek"
+},
+"6_2": {
+"matn": "파란색",
+"oq": "paransaek"
+},
+"6_3": {
+"matn": "초록색",
+"oq": "choroksaek"
+},
+"6_4": {
+"matn": "노란색",
+"oq": "noransaek"
+},
+"6_5": {
+"matn": "흰색",
+"oq": "huinsaek"
+},
+"6_6": {
+"matn": "검은색",
+"oq": "geomeunsaek"
+},
+"6_7": {
+"matn": "책",
+"oq": "chaek"
+},
+"6_8": {
+"matn": "펜, 연필",
+"oq": "pen, yeonpil"
+},
+"6_9": {
+"matn": "가방",
+"oq": "gabang"
+},
+"6_10": {
+"matn": "전화기",
+"oq": "jeonhwagi"
+},
+"6_11": {
+"matn": "열쇠",
+"oq": "yeolsoe"
+},
+"6_12": {
+"matn": "신발",
+"oq": "sinbal"
+},
+"6_13": {
+"matn": "이것",
+"oq": "igeot"
+},
+"6_14": {
+"matn": "저것",
+"oq": "jeogeot"
+},
+"6_15": {
+"matn": "이것은 뭐예요?",
+"oq": "igeoseun mwoyeyo?"
+},
+"6_16": {
+"matn": "이것은 책이에요.",
+"oq": "igeoseun chaegieyo."
+},
+"6_17": {
+"matn": "이것은 책이 아니에요.",
+"oq": "igeoseun chaegi anieyo."
+},
+"6_18": {
+"matn": "이것은 무슨 색이에요?",
+"oq": "igeoseun museun saegieyo?"
+},
+"6_19": {
+"matn": "큰",
+"oq": "keun"
+},
+"6_20": {
+"matn": "작은",
+"oq": "jageun"
+},
+"6_21": {
+"matn": "새로운",
+"oq": "saeroun"
+},
+"6_22": {
+"matn": "오래된",
+"oq": "oraedoen"
+},
+"6_23": {
+"matn": "예쁜",
+"oq": "yeppeun"
+},
+"6_24": {
+"matn": "나쁜",
+"oq": "nappeun"
+},
+"6_25": {
+"matn": "제 전화기는 새것이에요.",
+"oq": "je jeonhwagineun saegeosieyo."
+},
+"6_26": {
+"matn": "검은색 자동차",
+"oq": "geomeunsaek jadongcha"
+},
+"6_27": {
+"matn": "자동차",
+"oq": "jadongcha"
+},
+"6_28": {
+"matn": "책상",
+"oq": "chaeksang"
+},
+"6_29": {
+"matn": "의자",
+"oq": "uija"
+},
+"6_30": {
+"matn": "아주 예쁜",
+"oq": "aju yeppeun"
+},
+"7_1": {
+"matn": "오늘",
+"oq": "oneul"
+},
+"7_2": {
+"matn": "내일",
+"oq": "naeil"
+},
+"7_3": {
+"matn": "어제",
+"oq": "eoje"
+},
+"7_4": {
+"matn": "지금",
+"oq": "jigeum"
+},
+"7_5": {
+"matn": "날, 일",
+"oq": "nal, il"
+},
+"7_6": {
+"matn": "주",
+"oq": "ju"
+},
+"7_7": {
+"matn": "월요일",
+"oq": "woryoil"
+},
+"7_8": {
+"matn": "화요일",
+"oq": "hwayoil"
+},
+"7_9": {
+"matn": "수요일",
+"oq": "suyoil"
+},
+"7_10": {
+"matn": "목요일",
+"oq": "mogyoil"
+},
+"7_11": {
+"matn": "금요일",
+"oq": "geumyoil"
+},
+"7_12": {
+"matn": "토요일",
+"oq": "toyoil"
+},
+"7_13": {
+"matn": "일요일",
+"oq": "iryoil"
+},
+"7_14": {
+"matn": "아침",
+"oq": "achim"
+},
+"7_15": {
+"matn": "정오",
+"oq": "jeongo"
+},
+"7_16": {
+"matn": "저녁",
+"oq": "jeonyeok"
+},
+"7_17": {
+"matn": "밤",
+"oq": "bam"
+},
+"7_18": {
+"matn": "달, 월",
+"oq": "dal, wol"
+},
+"7_19": {
+"matn": "년, 해",
+"oq": "nyeon, hae"
+},
+"7_20": {
+"matn": "몇 시예요?",
+"oq": "myeot siyeyo?"
+},
+"7_21": {
+"matn": "세 시예요.",
+"oq": "se siyeyo."
+},
+"7_22": {
+"matn": "일곱 시 반이에요.",
+"oq": "ilgop si banieyo."
+},
+"7_23": {
+"matn": "몇 시에 해요?",
+"oq": "myeot sie haeyo?"
+},
+"7_24": {
+"matn": "여덟 시에 해요.",
+"oq": "yeodeol sie haeyo."
+},
+"7_25": {
+"matn": "분",
+"oq": "bun"
+},
+"7_26": {
+"matn": "오늘은 무슨 요일이에요?",
+"oq": "oneureun museun yoirieyo?"
+},
+"7_27": {
+"matn": "오늘은 월요일이에요.",
+"oq": "oneureun woryoirieyo."
+},
+"7_28": {
+"matn": "일찍",
+"oq": "iljjik"
+},
+"7_29": {
+"matn": "늦게",
+"oq": "neutge"
+},
+"7_30": {
+"matn": "매일",
+"oq": "maeil"
+},
+"7_31": {
+"matn": "내일 봐요.",
+"oq": "naeil bwayo."
+},
+"8_1": {
+"matn": "집",
+"oq": "jip"
+},
+"8_2": {
+"matn": "방",
+"oq": "bang"
+},
+"8_3": {
+"matn": "부엌",
+"oq": "bueok"
+},
+"8_4": {
+"matn": "욕실",
+"oq": "yoksil"
+},
+"8_5": {
+"matn": "문",
+"oq": "mun"
+},
+"8_6": {
+"matn": "창문",
+"oq": "changmun"
+},
+"8_7": {
+"matn": "침대",
+"oq": "chimdae"
+},
+"8_8": {
+"matn": "옷장",
+"oq": "otjang"
+},
+"8_9": {
+"matn": "냉장고",
+"oq": "naengjanggo"
+},
+"8_10": {
+"matn": "카펫",
+"oq": "kapet"
+},
+"8_11": {
+"matn": "전등",
+"oq": "jeondeung"
+},
+"8_12": {
+"matn": "정원, 마당",
+"oq": "jeongwon, madang"
+},
+"8_13": {
+"matn": "어디",
+"oq": "eodi"
+},
+"8_14": {
+"matn": "여기",
+"oq": "yeogi"
+},
+"8_15": {
+"matn": "저기",
+"oq": "jeogi"
+},
+"8_16": {
+"matn": "부엌이 어디예요?",
+"oq": "bueoki eodiyeyo?"
+},
+"8_17": {
+"matn": "책이 책상 위에 있어요.",
+"oq": "chaegi chaeksang wie isseoyo."
+},
+"8_18": {
+"matn": "집에 누가 있어요?",
+"oq": "jibe nuga isseoyo?"
+},
+"8_19": {
+"matn": "위에",
+"oq": "wie"
+},
+"8_20": {
+"matn": "아래에",
+"oq": "araee"
+},
+"8_21": {
+"matn": "옆에",
+"oq": "yeope"
+},
+"8_22": {
+"matn": "안에",
+"oq": "ane"
+},
+"8_23": {
+"matn": "가방이 책상 아래에 있어요.",
+"oq": "gabangi chaeksang araee isseoyo."
+},
+"8_24": {
+"matn": "열쇠가 가방 안에 있어요.",
+"oq": "yeolsoega gabang ane isseoyo."
+},
+"8_25": {
+"matn": "살아요",
+"oq": "sarayo"
+},
+"8_26": {
+"matn": "어디에 살아요?",
+"oq": "eodie sarayo?"
+},
+"8_27": {
+"matn": "저는 타슈켄트에 살아요.",
+"oq": "jeoneun tasyukenteue sarayo."
+},
+"8_28": {
+"matn": "층",
+"oq": "cheung"
+},
+"8_29": {
+"matn": "우리 집은 삼 층에 있어요.",
+"oq": "uri jibeun sam cheunge isseoyo."
+},
+"8_30": {
+"matn": "들어오세요.",
+"oq": "deureooseyo."
+},
+"9_1": {
+"matn": "가게",
+"oq": "gage"
+},
+"9_2": {
+"matn": "시장",
+"oq": "sijang"
+},
+"9_3": {
+"matn": "돈",
+"oq": "don"
+},
+"9_4": {
+"matn": "가격",
+"oq": "gagyeok"
+},
+"9_5": {
+"matn": "싼",
+"oq": "ssan"
+},
+"9_6": {
+"matn": "비싼",
+"oq": "bissan"
+},
+"9_7": {
+"matn": "이것은 얼마예요?",
+"oq": "igeoseun eolmayeyo?"
+},
+"9_8": {
+"matn": "너무 비싸요.",
+"oq": "neomu bissayo."
+},
+"9_9": {
+"matn": "할인돼요?",
+"oq": "harindwaeyo?"
+},
+"9_10": {
+"matn": "조금 깎아 주실 수 있어요?",
+"oq": "jogeum kkakka jusil su isseoyo?"
+},
+"9_11": {
+"matn": "셔츠",
+"oq": "syeocheu"
+},
+"9_12": {
+"matn": "원피스",
+"oq": "wonpiseu"
+},
+"9_13": {
+"matn": "바지",
+"oq": "baji"
+},
+"9_14": {
+"matn": "재킷",
+"oq": "jaekit"
+},
+"9_15": {
+"matn": "사이즈",
+"oq": "saijeu"
+},
+"9_16": {
+"matn": "신발 사이즈",
+"oq": "sinbal saijeu"
+},
+"9_17": {
+"matn": "도와드릴까요?",
+"oq": "dowadeurilkkayo?"
+},
+"9_18": {
+"matn": "그냥 구경하고 있어요.",
+"oq": "geunyang gugyeonghago isseoyo."
+},
+"9_19": {
+"matn": "입어 봐도 돼요?",
+"oq": "ibeo bwado dwaeyo?"
+},
+"9_20": {
+"matn": "이걸로 할게요.",
+"oq": "igeollo halgeyo."
+},
+"9_21": {
+"matn": "다른 색도 있어요?",
+"oq": "dareun saekdo isseoyo?"
+},
+"9_22": {
+"matn": "사십이 사이즈 있어요?",
+"oq": "sasibi saijeu isseoyo?"
+},
+"9_23": {
+"matn": "현금",
+"oq": "hyeongeum"
+},
+"9_24": {
+"matn": "카드",
+"oq": "kadeu"
+},
+"9_25": {
+"matn": "현금이에요, 카드예요?",
+"oq": "hyeongeumieyo, kadeuyeyo?"
+},
+"9_26": {
+"matn": "영수증",
+"oq": "yeongsujeung"
+},
+"9_27": {
+"matn": "열린",
+"oq": "yeollin"
+},
+"9_28": {
+"matn": "닫힌",
+"oq": "datin"
+},
+"10_1": {
+"matn": "거리",
+"oq": "geori"
+},
+"10_2": {
+"matn": "학교",
+"oq": "hakgyo"
+},
+"10_3": {
+"matn": "병원",
+"oq": "byeongwon"
+},
+"10_4": {
+"matn": "약국",
+"oq": "yakguk"
+},
+"10_5": {
+"matn": "호텔",
+"oq": "hotel"
+},
+"10_6": {
+"matn": "이슬람 사원",
+"oq": "iseullam sawon"
+},
+"10_7": {
+"matn": "버스",
+"oq": "beoseu"
+},
+"10_8": {
+"matn": "택시",
+"oq": "taeksi"
+},
+"10_9": {
+"matn": "기차",
+"oq": "gicha"
+},
+"10_10": {
+"matn": "비행기",
+"oq": "bihaenggi"
+},
+"10_11": {
+"matn": "정류장",
+"oq": "jeongnyujang"
+},
+"10_12": {
+"matn": "공항",
+"oq": "gonghang"
+},
+"10_13": {
+"matn": "오른쪽",
+"oq": "oreunjjok"
+},
+"10_14": {
+"matn": "왼쪽",
+"oq": "oenjjok"
+},
+"10_15": {
+"matn": "똑바로",
+"oq": "ttokbaro"
+},
+"10_16": {
+"matn": "가까운",
+"oq": "gakkaun"
+},
+"10_17": {
+"matn": "먼",
+"oq": "meon"
+},
+"10_18": {
+"matn": "모퉁이",
+"oq": "motungi"
+},
+"10_19": {
+"matn": "실례합니다, 호텔이 어디예요?",
+"oq": "sillyehamnida, hoteri eodiyeyo?"
+},
+"10_20": {
+"matn": "똑바로 가세요.",
+"oq": "ttokbaro gaseyo."
+},
+"10_21": {
+"matn": "오른쪽으로 도세요.",
+"oq": "oreunjjogeuro doseyo."
+},
+"10_22": {
+"matn": "왼쪽으로 도세요.",
+"oq": "oenjjogeuro doseyo."
+},
+"10_23": {
+"matn": "멀어요?",
+"oq": "meoreoyo?"
+},
+"10_24": {
+"matn": "아니요, 아주 가까워요.",
+"oq": "aniyo, aju gakkawoyo."
+},
+"10_25": {
+"matn": "가고 있어요",
+"oq": "gago isseoyo"
+},
+"10_26": {
+"matn": "학교에 가고 있어요.",
+"oq": "hakgyoe gago isseoyo."
+},
+"10_27": {
+"matn": "어디 가세요?",
+"oq": "eodi gaseyo?"
+},
+"10_28": {
+"matn": "공항으로 가 주세요.",
+"oq": "gonghangeuro ga juseyo."
+},
+"10_29": {
+"matn": "표",
+"oq": "pyo"
+},
+"10_30": {
+"matn": "표 두 장 주세요.",
+"oq": "pyo du jang juseyo."
+},
+"10_31": {
+"matn": "길을 잃었어요.",
+"oq": "gireul ireosseoyo."
+},
+"11_1": {
+"matn": "잠에서 깨다",
+"oq": "jameseo kkaeda"
+},
+"11_2": {
+"matn": "일어나다",
+"oq": "ireonada"
+},
+"11_3": {
+"matn": "옷을 입다",
+"oq": "oseul ipda"
+},
+"11_4": {
+"matn": "씻다",
+"oq": "ssitda"
+},
+"11_5": {
+"matn": "일하다",
+"oq": "ilhada"
+},
+"11_6": {
+"matn": "자다",
+"oq": "jada"
+},
+"11_7": {
+"matn": "아침 일곱 시에 일어나요.",
+"oq": "achim ilgop sie ireonayo."
+},
+"11_8": {
+"matn": "아침을 먹어요.",
+"oq": "achimeul meogeoyo."
+},
+"11_9": {
+"matn": "버스로 출근해요.",
+"oq": "beoseuro chulgeunhaeyo."
+},
+"11_10": {
+"matn": "저녁에 집에 돌아와요.",
+"oq": "jeonyeoge jibe dorawayo."
+},
+"11_11": {
+"matn": "늦게 자요.",
+"oq": "neutge jayo."
+},
+"11_12": {
+"matn": "아침마다 차를 마셔요.",
+"oq": "achimmada chareul masyeoyo."
+},
+"11_13": {
+"matn": "항상",
+"oq": "hangsang"
+},
+"11_14": {
+"matn": "보통",
+"oq": "botong"
+},
+"11_15": {
+"matn": "가끔",
+"oq": "gakkeum"
+},
+"11_16": {
+"matn": "자주",
+"oq": "jaju"
+},
+"11_17": {
+"matn": "전혀",
+"oq": "jeonhyeo"
+},
+"11_18": {
+"matn": "드물게",
+"oq": "deumulge"
+},
+"11_19": {
+"matn": "저는 커피를 안 마셔요.",
+"oq": "jeoneun keopireul an masyeoyo."
+},
+"11_20": {
+"matn": "저는 절대 지각하지 않아요.",
+"oq": "jeoneun jeoldae jigakaji anayo."
+},
+"11_21": {
+"matn": "운동해요?",
+"oq": "undonghaeyo?"
+},
+"11_22": {
+"matn": "시간이 있을 때 뭐 해요?",
+"oq": "sigani isseul ttae mwo haeyo?"
+},
+"11_23": {
+"matn": "저는 책을 읽어요.",
+"oq": "jeoneun chaegeul ilgeoyo."
+},
+"11_24": {
+"matn": "저는 음악을 들어요.",
+"oq": "jeoneun eumageul deureoyo."
+},
+"12_1": {
+"matn": "뭐 하고 있어요?",
+"oq": "mwo hago isseoyo?"
+},
+"12_2": {
+"matn": "일하고 있어요.",
+"oq": "ilhago isseoyo."
+},
+"12_3": {
+"matn": "밥을 먹고 있어요.",
+"oq": "babeul meokgo isseoyo."
+},
+"12_4": {
+"matn": "텔레비전을 보고 있어요.",
+"oq": "tellebijeoneul bogo isseoyo."
+},
+"12_5": {
+"matn": "아이들이 자고 있어요.",
+"oq": "aideuri jago isseoyo."
+},
+"12_6": {
+"matn": "우리는 너를 기다리고 있어.",
+"oq": "urineun neoreul gidarigo isseo."
+},
+"12_7": {
+"matn": "전화하다",
+"oq": "jeonhwahada"
+},
+"12_8": {
+"matn": "이야기하다",
+"oq": "iyagihada"
+},
+"12_9": {
+"matn": "기다리다",
+"oq": "gidarida"
+},
+"12_10": {
+"matn": "여보세요, 누구세요?",
+"oq": "yeoboseyo, nuguseyo?"
+},
+"12_11": {
+"matn": "알리 씨 계세요?",
+"oq": "alli ssi gyeseyo?"
+},
+"12_12": {
+"matn": "나중에 전화할게요.",
+"oq": "najunge jeonhwahalgeyo."
+},
+"12_13": {
+"matn": "잘못 거셨어요.",
+"oq": "jalmot geosyeosseoyo."
+},
+"12_14": {
+"matn": "통화 중이에요.",
+"oq": "tonghwa jungieyo."
+},
+"12_15": {
+"matn": "잠시만요.",
+"oq": "jamsimanyo."
+},
+"12_16": {
+"matn": "배터리가 다 되어 가요.",
+"oq": "baeteoriga da doeeo gayo."
+},
+"12_17": {
+"matn": "메시지를 보낼게요.",
+"oq": "mesijireul bonaelgeyo."
+},
+"12_18": {
+"matn": "목소리가 안 들려요.",
+"oq": "moksoriga an deullyeoyo."
+},
+"12_19": {
+"matn": "열쇠를 찾고 있어요.",
+"oq": "yeolsoereul chatgo isseoyo."
+},
+"12_20": {
+"matn": "한국어를 배우고 있어요.",
+"oq": "hangugeoreul baeugo isseoyo."
+},
+"12_21": {
+"matn": "지금 바빠요.",
+"oq": "jigeum bappayo."
+},
+"12_22": {
+"matn": "어디 가고 있어요?",
+"oq": "eodi gago isseoyo?"
+},
+"12_23": {
+"matn": "비가 오고 있어요.",
+"oq": "biga ogo isseoyo."
+},
+"12_24": {
+"matn": "네 말을 이해 못 하겠어.",
+"oq": "ne mareul ihae mot hagesseo."
+},
+"13_1": {
+"matn": "왔어요",
+"oq": "wasseoyo"
+},
+"13_2": {
+"matn": "갔어요",
+"oq": "gasseoyo"
+},
+"13_3": {
+"matn": "봤어요",
+"oq": "bwasseoyo"
+},
+"13_4": {
+"matn": "샀어요",
+"oq": "sasseoyo"
+},
+"13_5": {
+"matn": "했어요",
+"oq": "haesseoyo"
+},
+"13_6": {
+"matn": "말했어요",
+"oq": "malhaesseoyo"
+},
+"13_7": {
+"matn": "어제 뭐 했어요?",
+"oq": "eoje mwo haesseoyo?"
+},
+"13_8": {
+"matn": "집에 있었어요.",
+"oq": "jibe isseosseoyo."
+},
+"13_9": {
+"matn": "영화를 봤어요.",
+"oq": "yeonghwareul bwasseoyo."
+},
+"13_10": {
+"matn": "친구를 만났어요.",
+"oq": "chingureul mannasseoyo."
+},
+"13_11": {
+"matn": "아주 피곤했어요.",
+"oq": "aju pigonhaesseoyo."
+},
+"13_12": {
+"matn": "일찍 잤어요.",
+"oq": "iljjik jasseoyo."
+},
+"13_13": {
+"matn": "지난주",
+"oq": "jinanju"
+},
+"13_14": {
+"matn": "작년",
+"oq": "jangnyeon"
+},
+"13_15": {
+"matn": "이틀 전",
+"oq": "iteul jeon"
+},
+"13_16": {
+"matn": "지난주에 우리는 이스탄불에 갔어요.",
+"oq": "jinanjue urineun iseutanbure gasseoyo."
+},
+"13_17": {
+"matn": "마음에 들었어요?",
+"oq": "maeume deureosseoyo?"
+},
+"13_18": {
+"matn": "아주 마음에 들었어요.",
+"oq": "aju maeume deureosseoyo."
+},
+"13_19": {
+"matn": "그 사람은 안 왔어요.",
+"oq": "geu sarameun an wasseoyo."
+},
+"13_20": {
+"matn": "이해 못 했어요.",
+"oq": "ihae mot haesseoyo."
+},
+"13_21": {
+"matn": "잊어버렸어요.",
+"oq": "ijeobeoryeosseoyo."
+},
+"13_22": {
+"matn": "왜 안 왔어요?",
+"oq": "wae an wasseoyo?"
+},
+"13_23": {
+"matn": "아팠어요.",
+"oq": "apasseoyo."
+},
+"13_24": {
+"matn": "날씨가 좋았어요.",
+"oq": "nalssiga joasseoyo."
+},
+"14_1": {
+"matn": "갈 거예요",
+"oq": "gal geoyeyo"
+},
+"14_2": {
+"matn": "올 거예요",
+"oq": "ol geoyeyo"
+},
+"14_3": {
+"matn": "내일 뭐 할 거예요?",
+"oq": "naeil mwo hal geoyeyo?"
+},
+"14_4": {
+"matn": "내일 일할 거예요.",
+"oq": "naeil ilhal geoyeyo."
+},
+"14_5": {
+"matn": "휴가 때 바다에 갈 거예요.",
+"oq": "hyuga ttae badae gal geoyeyo."
+},
+"14_6": {
+"matn": "그 사람은 안 올 거예요.",
+"oq": "geu sarameun an ol geoyeyo."
+},
+"14_7": {
+"matn": "다음 주",
+"oq": "daeum ju"
+},
+"14_8": {
+"matn": "곧",
+"oq": "got"
+},
+"14_9": {
+"matn": "아마",
+"oq": "ama"
+},
+"14_10": {
+"matn": "꼭",
+"oq": "kkok"
+},
+"14_11": {
+"matn": "준비하다",
+"oq": "junbihada"
+},
+"14_12": {
+"matn": "결정하다",
+"oq": "gyeoljeonghada"
+},
+"14_13": {
+"matn": "저랑 같이 갈래요?",
+"oq": "jeorang gachi gallaeyo?"
+},
+"14_14": {
+"matn": "갑시다!",
+"oq": "gapsida!"
+},
+"14_15": {
+"matn": "여섯 시에 만나요.",
+"oq": "yeoseot sie mannayo."
+},
+"14_16": {
+"matn": "기꺼이요.",
+"oq": "gikkeoiyo."
+},
+"14_17": {
+"matn": "아쉽지만 못 가요.",
+"oq": "aswipjiman mot gayo."
+},
+"14_18": {
+"matn": "다음에요.",
+"oq": "daeumeyo."
+},
+"14_19": {
+"matn": "생일",
+"oq": "saengil"
+},
+"14_20": {
+"matn": "결혼식",
+"oq": "gyeolhonsik"
+},
+"14_21": {
+"matn": "손님",
+"oq": "sonnim"
+},
+"14_22": {
+"matn": "선물",
+"oq": "seonmul"
+},
+"14_23": {
+"matn": "생일 축하해요!",
+"oq": "saengil chukahaeyo!"
+},
+"14_24": {
+"matn": "축하합니다!",
+"oq": "chukahamnida!"
+},
+"15_1": {
+"matn": "날씨",
+"oq": "nalssi"
+},
+"15_2": {
+"matn": "더운",
+"oq": "deoun"
+},
+"15_3": {
+"matn": "추운",
+"oq": "chuun"
+},
+"15_4": {
+"matn": "해",
+"oq": "hae"
+},
+"15_5": {
+"matn": "비",
+"oq": "bi"
+},
+"15_6": {
+"matn": "눈",
+"oq": "nun"
+},
+"15_7": {
+"matn": "봄",
+"oq": "bom"
+},
+"15_8": {
+"matn": "여름",
+"oq": "yeoreum"
+},
+"15_9": {
+"matn": "가을",
+"oq": "gaeul"
+},
+"15_10": {
+"matn": "겨울",
+"oq": "gyeoul"
+},
+"15_11": {
+"matn": "날씨가 어때요?",
+"oq": "nalssiga eottaeyo?"
+},
+"15_12": {
+"matn": "오늘은 아주 추워요.",
+"oq": "oneureun aju chuwoyo."
+},
+"15_13": {
+"matn": "더",
+"oq": "deo"
+},
+"15_14": {
+"matn": "가장",
+"oq": "gajang"
+},
+"15_15": {
+"matn": "더 큰",
+"oq": "deo keun"
+},
+"15_16": {
+"matn": "가장 아름다운",
+"oq": "gajang areumdaun"
+},
+"15_17": {
+"matn": "기차가 버스보다 빨라요.",
+"oq": "gichaga beoseuboda ppallayo."
+},
+"15_18": {
+"matn": "이것이 더 싸요.",
+"oq": "igeosi deo ssayo."
+},
+"15_19": {
+"matn": "산",
+"oq": "san"
+},
+"15_20": {
+"matn": "바다",
+"oq": "bada"
+},
+"15_21": {
+"matn": "강",
+"oq": "gang"
+},
+"15_22": {
+"matn": "호수",
+"oq": "hosu"
+},
+"15_23": {
+"matn": "튀르키예에서 가장 큰 도시는 이스탄불이에요.",
+"oq": "twireukiyeeseo gajang keun dosineun iseutanburieyo."
+},
+"15_24": {
+"matn": "어느 것이 더 좋아요?",
+"oq": "eoneu geosi deo joayo?"
+},
+"16_1": {
+"matn": "머리",
+"oq": "meori"
+},
+"16_2": {
+"matn": "눈 (신체)",
+"oq": "nun (sinche)"
+},
+"16_3": {
+"matn": "이",
+"oq": "i"
+},
+"16_4": {
+"matn": "배",
+"oq": "bae"
+},
+"16_5": {
+"matn": "손, 팔",
+"oq": "son, pal"
+},
+"16_6": {
+"matn": "발, 다리",
+"oq": "bal, dari"
+},
+"16_7": {
+"matn": "환자, 아픈",
+"oq": "hwanja, apeun"
+},
+"16_8": {
+"matn": "통증",
+"oq": "tongjeung"
+},
+"16_9": {
+"matn": "열",
+"oq": "yeol"
+},
+"16_10": {
+"matn": "약",
+"oq": "yak"
+},
+"16_11": {
+"matn": "독감",
+"oq": "dokgam"
+},
+"16_12": {
+"matn": "기침",
+"oq": "gichim"
+},
+"16_13": {
+"matn": "어디가 아프세요?",
+"oq": "eodiga apeuseyo?"
+},
+"16_14": {
+"matn": "머리가 아파요.",
+"oq": "meoriga apayo."
+},
+"16_15": {
+"matn": "열이 나요.",
+"oq": "yeori nayo."
+},
+"16_16": {
+"matn": "몸이 안 좋아요.",
+"oq": "momi an joayo."
+},
+"16_17": {
+"matn": "병원에 가 보셔야 해요.",
+"oq": "byeongwone ga bosyeoya haeyo."
+},
+"16_18": {
+"matn": "빨리 나으세요!",
+"oq": "ppalli naeuseyo!"
+},
+"16_19": {
+"matn": "이 약을 하루에 두 번 드세요.",
+"oq": "i yageul harue du beon deuseyo."
+},
+"16_20": {
+"matn": "식사 후에요.",
+"oq": "siksa hueyo."
+},
+"16_21": {
+"matn": "물을 많이 드세요.",
+"oq": "mureul mani deuseyo."
+},
+"16_22": {
+"matn": "쉬셔야 해요.",
+"oq": "swisyeoya haeyo."
+},
+"16_23": {
+"matn": "건강한",
+"oq": "geonganghan"
+},
+"16_24": {
+"matn": "구급차를 불러 주세요!",
+"oq": "gugeupchareul bulleo juseyo!"
+},
+"17_1": {
+"matn": "식당",
+"oq": "sikdang"
+},
+"17_2": {
+"matn": "종업원",
+"oq": "jongeobwon"
+},
+"17_3": {
+"matn": "주문",
+"oq": "jumun"
+},
+"17_4": {
+"matn": "유리잔",
+"oq": "yurijan"
+},
+"17_5": {
+"matn": "접시",
+"oq": "jeopsi"
+},
+"17_6": {
+"matn": "숟가락",
+"oq": "sutgarak"
+},
+"17_7": {
+"matn": "빈자리 있어요?",
+"oq": "binjari isseoyo?"
+},
+"17_8": {
+"matn": "메뉴판 좀 주시겠어요?",
+"oq": "menyupan jom jusigesseoyo?"
+},
+"17_9": {
+"matn": "무엇을 추천하세요?",
+"oq": "mueoseul chucheonhaseyo?"
+},
+"17_10": {
+"matn": "저는 렌틸콩 수프로 할게요.",
+"oq": "jeoneun rentilkong supeuro halgeyo."
+},
+"17_11": {
+"matn": "저도 같은 걸로 주세요.",
+"oq": "jeodo gateun geollo juseyo."
+},
+"17_12": {
+"matn": "음료는 뭐로 하시겠어요?",
+"oq": "eumnyoneun mworo hasigesseoyo?"
+},
+"17_13": {
+"matn": "단",
+"oq": "dan"
+},
+"17_14": {
+"matn": "매운",
+"oq": "maeun"
+},
+"17_15": {
+"matn": "짠",
+"oq": "jjan"
+},
+"17_16": {
+"matn": "신선한",
+"oq": "sinseonhan"
+},
+"17_17": {
+"matn": "고기 없는 음식 있어요?",
+"oq": "gogi eomneun eumsik isseoyo?"
+},
+"17_18": {
+"matn": "안 맵게 해 주세요.",
+"oq": "an maepge hae juseyo."
+},
+"17_19": {
+"matn": "국이 식었어요.",
+"oq": "gugi sigeosseoyo."
+},
+"17_20": {
+"matn": "이건 주문 안 했어요.",
+"oq": "igeon jumun an haesseoyo."
+},
+"17_21": {
+"matn": "계산서 좀 주시겠어요?",
+"oq": "gyesanseo jom jusigesseoyo?"
+},
+"17_22": {
+"matn": "계산서가 잘못됐어요.",
+"oq": "gyesanseoga jalmotdwaesseoyo."
+},
+"17_23": {
+"matn": "잔돈은 괜찮아요.",
+"oq": "jandoneun gwaenchanayo."
+},
+"17_24": {
+"matn": "다 아주 좋았어요.",
+"oq": "da aju joasseoyo."
+},
+"18_1": {
+"matn": "일",
+"oq": "il"
+},
+"18_2": {
+"matn": "직장",
+"oq": "jikjang"
+},
+"18_3": {
+"matn": "사장님",
+"oq": "sajangnim"
+},
+"18_4": {
+"matn": "고객",
+"oq": "gogaek"
+},
+"18_5": {
+"matn": "회의",
+"oq": "hoeui"
+},
+"18_6": {
+"matn": "월급",
+"oq": "wolgeup"
+},
+"18_7": {
+"matn": "무슨 일을 하세요?",
+"oq": "museun ireul haseyo?"
+},
+"18_8": {
+"matn": "제 가게가 있어요.",
+"oq": "je gagega isseoyo."
+},
+"18_9": {
+"matn": "공장에서 일해요.",
+"oq": "gongjangeseo ilhaeyo."
+},
+"18_10": {
+"matn": "전화기를 수리해요.",
+"oq": "jeonhwagireul surihaeyo."
+},
+"18_11": {
+"matn": "일자리를 찾고 있어요.",
+"oq": "iljarireul chatgo isseoyo."
+},
+"18_12": {
+"matn": "오늘은 쉬는 날이에요.",
+"oq": "oneureun swineun narieyo."
+},
+"18_13": {
+"matn": "할 수 있어요",
+"oq": "hal su isseoyo"
+},
+"18_14": {
+"matn": "할 수 없어요",
+"oq": "hal su eopseoyo"
+},
+"18_15": {
+"matn": "한국어를 할 수 있어요.",
+"oq": "hangugeoreul hal su isseoyo."
+},
+"18_16": {
+"matn": "운전할 수 있어요?",
+"oq": "unjeonhal su isseoyo?"
+},
+"18_17": {
+"matn": "가야 해요.",
+"oq": "gaya haeyo."
+},
+"18_18": {
+"matn": "이것을 끝내야 해요.",
+"oq": "igeoseul kkeunnaeya haeyo."
+},
+"18_19": {
+"matn": "수업",
+"oq": "sueop"
+},
+"18_20": {
+"matn": "시험",
+"oq": "siheom"
+},
+"18_21": {
+"matn": "질문",
+"oq": "jilmun"
+},
+"18_22": {
+"matn": "대답",
+"oq": "daedap"
+},
+"18_23": {
+"matn": "이게 무슨 뜻이에요?",
+"oq": "ige museun tteusieyo?"
+},
+"18_24": {
+"matn": "다시 말씀해 주시겠어요?",
+"oq": "dasi malsseumhae jusigesseoyo?"
+},
+"19_1": {
+"matn": "여권",
+"oq": "yeogwon"
+},
+"19_2": {
+"matn": "여행 가방",
+"oq": "yeohaeng gabang"
+},
+"19_3": {
+"matn": "비행편",
+"oq": "bihaengpyeon"
+},
+"19_4": {
+"matn": "출발",
+"oq": "chulbal"
+},
+"19_5": {
+"matn": "도착",
+"oq": "dochak"
+},
+"19_6": {
+"matn": "왕복",
+"oq": "wangbok"
+},
+"19_7": {
+"matn": "비행기가 몇 시에 출발해요?",
+"oq": "bihaenggiga myeot sie chulbalhaeyo?"
+},
+"19_8": {
+"matn": "제 비행기가 연착됐어요.",
+"oq": "je bihaenggiga yeonchakdwaesseoyo."
+},
+"19_9": {
+"matn": "제 여행 가방이 없어졌어요.",
+"oq": "je yeohaeng gabangi eopseojyeosseoyo."
+},
+"19_10": {
+"matn": "창가 자리로 주세요.",
+"oq": "changga jariro juseyo."
+},
+"19_11": {
+"matn": "탑승구가 몇 번이에요?",
+"oq": "tapseungguga myeot beonieyo?"
+},
+"19_12": {
+"matn": "좋은 여행 되세요!",
+"oq": "joeun yeohaeng doeseyo!"
+},
+"19_13": {
+"matn": "예약했어요.",
+"oq": "yeyakaesseoyo."
+},
+"19_14": {
+"matn": "이인실로 주세요.",
+"oq": "iinsillo juseyo."
+},
+"19_15": {
+"matn": "사흘 밤 묵을 거예요.",
+"oq": "saheul bam mugeul geoyeyo."
+},
+"19_16": {
+"matn": "아침 식사가 포함돼요?",
+"oq": "achim siksaga pohamdwaeyo?"
+},
+"19_17": {
+"matn": "인터넷 비밀번호가 뭐예요?",
+"oq": "inteonet bimilbeonhoga mwoyeyo?"
+},
+"19_18": {
+"matn": "방을 볼 수 있어요?",
+"oq": "bangeul bol su isseoyo?"
+},
+"19_19": {
+"matn": "도와주시겠어요?",
+"oq": "dowajusigesseoyo?"
+},
+"19_20": {
+"matn": "여권을 잃어버렸어요.",
+"oq": "yeogwoneul ireobeoryeosseoyo."
+},
+"19_21": {
+"matn": "에어컨이 안 돼요.",
+"oq": "eeokeoni an dwaeyo."
+},
+"19_22": {
+"matn": "경찰을 불러 주세요!",
+"oq": "gyeongchareul bulleo juseyo!"
+},
+"19_23": {
+"matn": "제 한국어는 서툴러요.",
+"oq": "je hangugeoneun seotulleoyo."
+},
+"19_24": {
+"matn": "천천히 말씀해 주시겠어요?",
+"oq": "cheoncheonhi malsseumhae jusigesseoyo?"
+},
+"20_1": {
+"matn": "도매",
+"oq": "domae"
+},
+"20_2": {
+"matn": "소매",
+"oq": "somae"
+},
+"20_3": {
+"matn": "상품",
+"oq": "sangpum"
+},
+"20_4": {
+"matn": "개",
+"oq": "gae"
+},
+"20_5": {
+"matn": "화물, 소포",
+"oq": "hwamul, sopo"
+},
+"20_6": {
+"matn": "품질",
+"oq": "pumjil"
+},
+"20_7": {
+"matn": "도매가가 얼마예요?",
+"oq": "domaegaga eolmayeyo?"
+},
+"20_8": {
+"matn": "최소 수량이 몇 개예요?",
+"oq": "choeso suryangi myeot gaeyeyo?"
+},
+"20_9": {
+"matn": "백 개가 필요해요.",
+"oq": "baek gaega piryohaeyo."
+},
+"20_10": {
+"matn": "어떤 색이 있어요?",
+"oq": "eotteon saegi isseoyo?"
+},
+"20_11": {
+"matn": "샘플을 보내 주실 수 있어요?",
+"oq": "saempeureul bonae jusil su isseoyo?"
+},
+"20_12": {
+"matn": "품질이 어때요?",
+"oq": "pumjiri eottaeyo?"
+},
+"20_13": {
+"matn": "언제 준비돼요?",
+"oq": "eonje junbidwaeyo?"
+},
+"20_14": {
+"matn": "배송은 얼마나 걸려요?",
+"oq": "baesongeun eolmana geollyeoyo?"
+},
+"20_15": {
+"matn": "우즈베키스탄으로 배송돼요?",
+"oq": "ujeubekiseutaneuro baesongdwaeyo?"
+},
+"20_16": {
+"matn": "돈을 어떻게 보내면 돼요?",
+"oq": "doneul eotteoke bonaemyeon dwaeyo?"
+},
+"20_17": {
+"matn": "절반은 지금, 절반은 나중에요.",
+"oq": "jeolbaneun jigeum, jeolbaneun najungeyo."
+},
+"20_18": {
+"matn": "영수증을 발행해 주실 수 있어요?",
+"oq": "yeongsujeungeul balhaenghae jusil su isseoyo?"
+},
+"20_19": {
+"matn": "이 상품은 불량이에요.",
+"oq": "i sangpumeun bullyangieyo."
+},
+"20_20": {
+"matn": "교환할 수 있어요?",
+"oq": "gyohwanhal su isseoyo?"
+},
+"20_21": {
+"matn": "최저가가 얼마예요?",
+"oq": "choejeogaga eolmayeyo?"
+},
+"20_22": {
+"matn": "좋아요, 그렇게 하죠!",
+"oq": "joayo, geureoke hajyo!"
+},
+"21_1": {
+"matn": "한국에 가 본 적 있어요?",
+"oq": "hanguge ga bon jeok isseoyo?"
+},
+"21_2": {
+"matn": "거기에 두 번 가 봤어요.",
+"oq": "geogie du beon ga bwasseoyo."
+},
+"21_3": {
+"matn": "평생 바다를 본 적이 없어요.",
+"oq": "pyeongsaeng badareul bon jeogi eopseoyo."
+},
+"21_4": {
+"matn": "어렸을 때 시골에서 살았어요.",
+"oq": "eoryeosseul ttae sigoreseo sarasseoyo."
+},
+"21_5": {
+"matn": "우리는 여름마다 할아버지 댁에 가곤 했어요.",
+"oq": "urineun yeoreummada harabeoji daege gagon haesseoyo."
+},
+"21_6": {
+"matn": "그날을 절대 잊지 않을 거예요.",
+"oq": "geunareul jeoldae itji aneul geoyeyo."
+},
+"21_7": {
+"matn": "먼저",
+"oq": "meonjeo"
+},
+"21_8": {
+"matn": "그다음에",
+"oq": "geudaeume"
+},
+"21_9": {
+"matn": "그 순간",
+"oq": "geu sungan"
+},
+"21_10": {
+"matn": "갑자기",
+"oq": "gapjagi"
+},
+"21_11": {
+"matn": "결국",
+"oq": "gyeolguk"
+},
+"21_12": {
+"matn": "기억하다",
+"oq": "gieokada"
+},
+"21_13": {
+"matn": "제가 왔을 때 그들은 이미 떠났어요.",
+"oq": "jega wasseul ttae geudeureun imi tteonasseoyo."
+},
+"21_14": {
+"matn": "길을 걷다가 그 사람을 봤어요.",
+"oq": "gireul geotdaga geu sarameul bwasseoyo."
+},
+"21_15": {
+"matn": "문을 열고 깜짝 놀랐어요.",
+"oq": "muneul yeolgo kkamjjak nollasseoyo."
+},
+"21_16": {
+"matn": "알고 보니 모두 저를 기다리고 있었어요.",
+"oq": "algo boni modu jeoreul gidarigo isseosseoyo."
+},
+"21_17": {
+"matn": "우리는 많이 웃었어요.",
+"oq": "urineun mani useosseoyo."
+},
+"21_18": {
+"matn": "너도 거기 있었으면 좋았을 텐데.",
+"oq": "neodo geogi isseosseumyeon joasseul tende."
+},
+"22_1": {
+"matn": "제 생각에는",
+"oq": "je saenggageneun"
+},
+"22_2": {
+"matn": "네 생각에는",
+"oq": "ne saenggageneun"
+},
+"22_3": {
+"matn": "당신 말이 맞아요",
+"oq": "dangsin mari majayo"
+},
+"22_4": {
+"matn": "동의해요",
+"oq": "donguihaeyo"
+},
+"22_5": {
+"matn": "동의하지 않아요",
+"oq": "donguihaji anayo"
+},
+"22_6": {
+"matn": "잘 모르겠어요",
+"oq": "jal moreugesseoyo"
+},
+"22_7": {
+"matn": "좋은 생각인 것 같아요.",
+"oq": "joeun saenggagin geot gatayo."
+},
+"22_8": {
+"matn": "네 말에 동의하지만 문제가 하나 있어요.",
+"oq": "ne mare donguihajiman munjega hana isseoyo."
+},
+"22_9": {
+"matn": "저한테는 너무 비싸요.",
+"oq": "jeohanteneun neomu bissayo."
+},
+"22_10": {
+"matn": "어떻게 생각해요?",
+"oq": "eotteoke saenggakaeyo?"
+},
+"22_11": {
+"matn": "네 말이 맞을 수도 있어요.",
+"oq": "ne mari majeul sudo isseoyo."
+},
+"22_12": {
+"matn": "그런 생각은 한 번도 못 해 봤어요.",
+"oq": "geureon saenggageun han beondo mot hae bwasseoyo."
+},
+"22_13": {
+"matn": "왜냐하면",
+"oq": "waenyahamyeon"
+},
+"22_14": {
+"matn": "그래서",
+"oq": "geuraeseo"
+},
+"22_15": {
+"matn": "하지만",
+"oq": "hajiman"
+},
+"22_16": {
+"matn": "그래도",
+"oq": "geuraedo"
+},
+"22_17": {
+"matn": "예를 들어",
+"oq": "yereul deureo"
+},
+"22_18": {
+"matn": "게다가",
+"oq": "gedaga"
+},
+"22_19": {
+"matn": "비싸지만 품질이 좋아요.",
+"oq": "bissajiman pumjiri joayo."
+},
+"22_20": {
+"matn": "비가 와서 못 갔어요.",
+"oq": "biga waseo mot gasseoyo."
+},
+"22_21": {
+"matn": "늦어서 사과드려요.",
+"oq": "neujeoseo sagwadeuryeoyo."
+},
+"22_22": {
+"matn": "어려워도 포기하지 않을 거예요.",
+"oq": "eoryeowodo pogihaji aneul geoyeyo."
+},
+"22_23": {
+"matn": "저는 다르게 생각해요.",
+"oq": "jeoneun dareuge saenggakaeyo."
+},
+"22_24": {
+"matn": "주제를 바꾸지 맙시다.",
+"oq": "jujereul bakkuji mapsida."
+},
+"23_1": {
+"matn": "만약",
+"oq": "manyak"
+},
+"23_2": {
+"matn": "시간이 있으면 갈게요.",
+"oq": "sigani isseumyeon galgeyo."
+},
+"23_3": {
+"matn": "비가 오면 집에 있을 거예요.",
+"oq": "biga omyeon jibe isseul geoyeyo."
+},
+"23_4": {
+"matn": "도움이 필요하면 전화해.",
+"oq": "doumi piryohamyeon jeonhwahae."
+},
+"23_5": {
+"matn": "돈이 있으면 집을 살 텐데.",
+"oq": "doni isseumyeon jibeul sal tende."
+},
+"23_6": {
+"matn": "내가 너라면 받아들일 거야.",
+"oq": "naega neoramyeon badadeuril geoya."
+},
+"23_7": {
+"matn": "조언",
+"oq": "joeon"
+},
+"23_8": {
+"matn": "시도하다",
+"oq": "sidohada"
+},
+"23_9": {
+"matn": "주의하다",
+"oq": "juuihada"
+},
+"23_10": {
+"matn": "포기하다",
+"oq": "pogihada"
+},
+"23_11": {
+"matn": "성공하다",
+"oq": "seonggonghada"
+},
+"23_12": {
+"matn": "서두르다",
+"oq": "seodureuda"
+},
+"23_13": {
+"matn": "전문가에게 물어보는 게 좋겠어요.",
+"oq": "jeonmungaege mureoboneun ge jokesseoyo."
+},
+"23_14": {
+"matn": "서두르지 말고 잘 생각해 봐.",
+"oq": "seodureuji malgo jal saenggakae bwa."
+},
+"23_15": {
+"matn": "이렇게 하면 안 돼.",
+"oq": "ireoke hamyeon an dwae."
+},
+"23_16": {
+"matn": "해 보지 않으면 몰라.",
+"oq": "hae boji aneumyeon molla."
+},
+"23_17": {
+"matn": "몸조심해.",
+"oq": "momjosimhae."
+},
+"23_18": {
+"matn": "걱정하지 마, 다 잘될 거야.",
+"oq": "geokjeonghaji ma, da jaldoel geoya."
+},
+"24_1": {
+"matn": "행복한",
+"oq": "haengbokan"
+},
+"24_2": {
+"matn": "슬픈",
+"oq": "seulpeun"
+},
+"24_3": {
+"matn": "화난",
+"oq": "hwanan"
+},
+"24_4": {
+"matn": "들뜬",
+"oq": "deultteun"
+},
+"24_5": {
+"matn": "긴장한",
+"oq": "ginjanghan"
+},
+"24_6": {
+"matn": "자랑스러운",
+"oq": "jarangseureoun"
+},
+"24_7": {
+"matn": "왜 슬퍼?",
+"oq": "wae seulpeo?"
+},
+"24_8": {
+"matn": "나한테 화났어?",
+"oq": "nahante hwanasseo?"
+},
+"24_9": {
+"matn": "네가 자랑스러워.",
+"oq": "nega jarangseureowo."
+},
+"24_10": {
+"matn": "아주 설레요.",
+"oq": "aju seolleyo."
+},
+"24_11": {
+"matn": "보고 싶어.",
+"oq": "bogo sipeo."
+},
+"24_12": {
+"matn": "그래서 아주 기뻐요.",
+"oq": "geuraeseo aju gippeoyo."
+},
+"24_13": {
+"matn": "미안해, 몰랐어.",
+"oq": "mianhae, mollasseo."
+},
+"24_14": {
+"matn": "상처 주려던 건 아니었어.",
+"oq": "sangcheo juryeodeon geon anieosseo."
+},
+"24_15": {
+"matn": "괜찮아요.",
+"oq": "gwaenchanayo."
+},
+"24_16": {
+"matn": "난 항상 네 곁에 있어.",
+"oq": "nan hangsang ne gyeote isseo."
+},
+"24_17": {
+"matn": "슬퍼하지 마, 다 지나갈 거야.",
+"oq": "seulpeohaji ma, da jinagal geoya."
+},
+"24_18": {
+"matn": "삼가 조의를 표합니다.",
+"oq": "samga jouireul pyohamnida."
+},
+"25_1": {
+"matn": "소식, 뉴스",
+"oq": "sosik, nyuseu"
+},
+"25_2": {
+"matn": "신문",
+"oq": "sinmun"
+},
+"25_3": {
+"matn": "출처",
+"oq": "chulcheo"
+},
+"25_4": {
+"matn": "진실",
+"oq": "jinsil"
+},
+"25_5": {
+"matn": "거짓말",
+"oq": "geojinmal"
+},
+"25_6": {
+"matn": "공유하다",
+"oq": "gongyuhada"
+},
+"25_7": {
+"matn": "그 소식 들었어?",
+"oq": "geu sosik deureosseo?"
+},
+"25_8": {
+"matn": "그 사람이 내일 온다고 했어요.",
+"oq": "geu sarami naeil ondago haesseoyo."
+},
+"25_9": {
+"matn": "그 사람이 저한테 기다리라고 했어요.",
+"oq": "geu sarami jeohante gidarirago haesseoyo."
+},
+"25_10": {
+"matn": "그 사람이 어디에 사는지 몰라요.",
+"oq": "geu sarami eodie saneunji mollayo."
+},
+"25_11": {
+"matn": "가격이 오른대요.",
+"oq": "gagyeogi oreundaeyo."
+},
+"25_12": {
+"matn": "이게 사실이라고 생각하지 않아요.",
+"oq": "ige sasirirago saenggakaji anayo."
+},
+"25_13": {
+"matn": "방송",
+"oq": "bangsong"
+},
+"25_14": {
+"matn": "소셜 미디어",
+"oq": "sosyeol midieo"
+},
+"25_15": {
+"matn": "팔로우하다",
+"oq": "pallouhada"
+},
+"25_16": {
+"matn": "댓글을 달다",
+"oq": "daetgeureul dalda"
+},
+"25_17": {
+"matn": "인터넷에서 읽은 걸 다 믿지 마.",
+"oq": "inteoneseseo ilgeun geol da mitji ma."
+},
+"25_18": {
+"matn": "출처를 확인했어?",
+"oq": "chulcheoreul hwaginhaesseo?"
+},
+"26_1": {
+"matn": "이력서",
+"oq": "iryeokseo"
+},
+"26_2": {
+"matn": "경험",
+"oq": "gyeongheom"
+},
+"26_3": {
+"matn": "지원하다",
+"oq": "jiwonhada"
+},
+"26_4": {
+"matn": "책임",
+"oq": "chaegim"
+},
+"26_5": {
+"matn": "목표",
+"oq": "mokpyo"
+},
+"26_6": {
+"matn": "졸업하다",
+"oq": "joreopada"
+},
+"26_7": {
+"matn": "자기소개를 해 주시겠어요?",
+"oq": "jagisogaereul hae jusigesseoyo?"
+},
+"26_8": {
+"matn": "오 년째 장사를 하고 있어요.",
+"oq": "o nyeonjjae jangsareul hago isseoyo."
+},
+"26_9": {
+"matn": "전에는 가게에서 일했어요.",
+"oq": "jeoneneun gageeseo ilhaesseoyo."
+},
+"26_10": {
+"matn": "왜 이 일을 하고 싶으세요?",
+"oq": "wae i ireul hago sipeuseyo?"
+},
+"26_11": {
+"matn": "새로운 것을 배우고 싶어요.",
+"oq": "saeroun geoseul baeugo sipeoyo."
+},
+"26_12": {
+"matn": "언제 시작할 수 있어요?",
+"oq": "eonje sijakal su isseoyo?"
+},
+"26_13": {
+"matn": "계약서",
+"oq": "gyeyakseo"
+},
+"26_14": {
+"matn": "서명",
+"oq": "seomyeong"
+},
+"26_15": {
+"matn": "정규직",
+"oq": "jeonggyujik"
+},
+"26_16": {
+"matn": "근무 시간",
+"oq": "geunmu sigan"
+},
+"26_17": {
+"matn": "월급은 얼마예요?",
+"oq": "wolgeubeun eolmayeyo?"
+},
+"26_18": {
+"matn": "연락드리겠습니다.",
+"oq": "yeollakdeurigetseumnida."
+},
+"27_1": {
+"matn": "화면",
+"oq": "hwamyeon"
+},
+"27_2": {
+"matn": "앱",
+"oq": "aep"
+},
+"27_3": {
+"matn": "비밀번호",
+"oq": "bimilbeonho"
+},
+"27_4": {
+"matn": "연결, 링크",
+"oq": "yeongyeol, ringkeu"
+},
+"27_5": {
+"matn": "업로드하다, 설치하다",
+"oq": "eoprodeuhada, seolchihada"
+},
+"27_6": {
+"matn": "삭제하다",
+"oq": "sakjehada"
+},
+"27_7": {
+"matn": "휴대폰 화면이 깨졌어요.",
+"oq": "hyudaepon hwamyeoni kkaejyeosseoyo."
+},
+"27_8": {
+"matn": "인터넷이 너무 느려요.",
+"oq": "inteonesi neomu neuryeoyo."
+},
+"27_9": {
+"matn": "비밀번호를 잊어버렸어요.",
+"oq": "bimilbeonhoreul ijeobeoryeosseoyo."
+},
+"27_10": {
+"matn": "껐다가 다시 켜 보셨어요?",
+"oq": "kkeotdaga dasi kyeo bosyeosseoyo?"
+},
+"27_11": {
+"matn": "수리비가 얼마예요?",
+"oq": "suribiga eolmayeyo?"
+},
+"27_12": {
+"matn": "내일까지 될 거예요.",
+"oq": "naeilkkaji doel geoyeyo."
+},
+"27_13": {
+"matn": "보증",
+"oq": "bojeung"
+},
+"27_14": {
+"matn": "배터리",
+"oq": "baeteori"
+},
+"27_15": {
+"matn": "백업하다",
+"oq": "baegeopada"
+},
+"27_16": {
+"matn": "업데이트하다",
+"oq": "eopdeiteuhada"
+},
+"27_17": {
+"matn": "사진을 잃고 싶지 않아요.",
+"oq": "sajineul ilko sipji anayo."
+},
+"27_18": {
+"matn": "이 부품은 교체해야 해요.",
+"oq": "i bupumeun gyochehaeya haeyo."
+},
+"28_1": {
+"matn": "전통",
+"oq": "jeontong"
+},
+"28_2": {
+"matn": "명절",
+"oq": "myeongjeol"
+},
+"28_3": {
+"matn": "이웃",
+"oq": "iut"
+},
+"28_4": {
+"matn": "존중",
+"oq": "jonjung"
+},
+"28_5": {
+"matn": "대접하다",
+"oq": "daejeopada"
+},
+"28_6": {
+"matn": "지역의",
+"oq": "jiyeogui"
+},
+"28_7": {
+"matn": "즐거운 명절 보내세요!",
+"oq": "jeulgeoun myeongjeol bonaeseyo!"
+},
+"28_8": {
+"matn": "손님에게 차를 대접해요.",
+"oq": "sonnimege chareul daejeopaeyo."
+},
+"28_9": {
+"matn": "집에 들어갈 때 신발을 벗어요.",
+"oq": "jibe deureogal ttae sinbareul beoseoyo."
+},
+"28_10": {
+"matn": "또 오세요.",
+"oq": "tto oseyo."
+},
+"28_11": {
+"matn": "다시 만날 때까지요.",
+"oq": "dasi mannal ttaekkajiyo."
+},
+"28_12": {
+"matn": "티끌 모아 태산.",
+"oq": "tikkeul moa taesan."
+},
+"28_13": {
+"matn": "오늘 할 일을 내일로 미루지 마라.",
+"oq": "oneul hal ireul naeillo miruji mara."
+},
+"28_14": {
+"matn": "백지장도 맞들면 낫다.",
+"oq": "baekjijangdo matdeulmyeon natda."
+},
+"28_15": {
+"matn": "어려울 때 친구가 진짜 친구다.",
+"oq": "eoryeoul ttae chinguga jinjja chinguda."
+},
+"28_16": {
+"matn": "잘 두면 언젠가 쓸 데가 있어요.",
+"oq": "jal dumyeon eonjenga sseul dega isseoyo."
+},
+"28_17": {
+"matn": "말 한마디로 천 냥 빚도 갚는다.",
+"oq": "mal hanmadiro cheon nyang bitdo gamneunda."
+}
+}

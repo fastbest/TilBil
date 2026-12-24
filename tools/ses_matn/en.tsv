@@ -1,4 +1,102 @@
 fayl	ovoz	daraja	tur	matn	oqilish	uz
+en_q1_11	erkak	A1	ibora	I'm sorry.		Kechirasiz. (uzr)
+en_q1_15	erkak	A1	ibora	OK		xoʻp, boʻldi
+en_q1_22	erkak	A1	ibora	See you!		Koʻrishguncha!
+en_q2_4	erkak	A1	ibora	he, she, it		u
+en_q2_9	erkak	A1	ibora	My name is Ali.		Mening ismim Ali.
+en_q2_10	erkak	A1	ibora	I am Ayşe.		Men Oyshaman.
+en_q2_12	erkak	A1	ibora	Nice to meet you too.		Men ham xursandman.
+en_q2_15	erkak	A1	ibora	Uzbek		oʻzbek
+en_q2_21	erkak	A1	ibora	shopkeeper		savdogar, doʻkondor
+en_q2_23	erkak	A1	ibora	Are you a doctor?		Shifokormisiz?
+en_q2_24	erkak	A1	ibora	No, I am not a doctor.		Yoʻq, shifokor emasman.
+en_q3_4	erkak	A1	ibora	older brother		aka
+en_q3_5	erkak	A1	ibora	older sister		opa
+en_q3_10	erkak	A1	ibora	daughter, girl		qiz
+en_q3_11	erkak	A1	ibora	husband or wife		turmush oʻrtogʻi
+en_q3_12	erkak	A1	ibora	there is, have		bor
+en_q3_13	erkak	A1	ibora	there isn't, don't have		yoʻq (mavjud emas)
+en_q3_14	erkak	A1	ibora	I have an older brother.		Bitta akam bor.
+en_q3_15	erkak	A1	ibora	I don't have a sister.		Singlim yoʻq.
+en_q3_21	erkak	A1	ibora	Who is this?		Bu kim?
+en_q3_22	erkak	A1	ibora	married		uylangan, turmushga chiqqan
+en_q3_24	erkak	A1	ibora	My family is big.		Oilam katta.
+en_q4_17	erkak	A1	ibora	sixty		oltmish
+en_q4_18	erkak	A1	ibora	seventy		yetmish
+en_q4_19	erkak	A1	ibora	eighty		sakson
+en_q4_20	erkak	A1	ibora	ninety		toʻqson
+en_q4_22	erkak	A1	ibora	one thousand		ming
+en_q4_24	erkak	A1	ibora	twenty-five		yigirma besh
+en_q4_25	erkak	A1	ibora	how many		nechta, necha
+en_q4_28	erkak	A1	ibora	I am thirty years old.		Oʻttiz yoshdaman.
+en_q4_30	erkak	A1	ibora	What is your phone number?		Telefon raqamingiz necha?
+en_q5_14	erkak	A1	ibora	I want tea.		Choy xohlayman.
+en_q5_15	erkak	A1	ibora	One water, please.		Bitta suv, iltimos.
+en_q5_16	erkak	A1	ibora	What would you like?		Nima xohlaysiz?
+en_q5_17	erkak	A1	ibora	Without sugar, please.		Shakarsiz boʻlsin.
+en_q5_19	erkak	A1	ibora	I love, I like		yaxshi koʻraman
+en_q5_20	erkak	A1	ibora	I like coffee.		Qahvani yaxshi koʻraman.
+en_q5_21	erkak	A1	ibora	I don't like		yaxshi koʻrmayman
+en_q5_24	erkak	A1	ibora	I am thirsty.		Chanqadim.
+en_q5_29	erkak	A1	ibora	Enjoy your meal!		Yoqimli ishtaha!
+en_q5_30	erkak	A1	ibora	The bill, please.		Hisobni bering, iltimos.
+en_q6_8	erkak	A1	ibora	pen, pencil		qalam, ruchka
+en_q6_15	erkak	A1	ibora	What is this?		Bu nima?
+en_q6_16	erkak	A1	ibora	This is a book.		Bu kitob.
+en_q6_17	erkak	A1	ibora	This is not a book.		Bu kitob emas.
+en_q6_18	erkak	A1	ibora	What colour is this?		Bu qanaqa rangda?
+en_q6_23	erkak	A1	ibora	beautiful, nice		chiroyli, yaxshi
+en_q6_26	erkak	A1	ibora	a black car		qora mashina
+en_q6_30	erkak	A1	ibora	very beautiful		juda chiroyli
+en_q7_15	erkak	A1	ibora	noon		tush payti
+en_q7_22	erkak	A1	ibora	It is half past seven.		Soat yetti yarim.
+en_q7_23	erkak	A1	ibora	At what time?		Soat nechada?
+en_q7_24	erkak	A1	ibora	At eight o'clock.		Soat sakkizda.
+en_q7_26	erkak	A1	ibora	What day is it today?		Bugun haftaning qaysi kuni?
+en_q7_31	erkak	A1	ibora	See you tomorrow.		Ertaga koʻrishamiz.
+en_q8_1	erkak	A1	ibora	house, home		uy
+en_q8_8	erkak	A1	ibora	cupboard, wardrobe		shkaf
+en_q8_9	erkak	A1	ibora	fridge		muzlatkich
+en_q8_10	erkak	A1	ibora	carpet		gilam
+en_q8_12	erkak	A1	ibora	garden, yard		hovli, bogʻ
+en_q8_13	erkak	A1	ibora	where		qayerda
+en_q8_18	erkak	A1	ibora	Who is at home?		Uyda kim bor?
+en_q8_19	erkak	A1	ibora	on top of		ustida
+en_q8_22	erkak	A1	ibora	inside		ichida
+en_q8_23	erkak	A1	ibora	The bag is under the table.		Sumka stolning ostida.
+en_q8_24	erkak	A1	ibora	The key is in the bag.		Kalit sumkaning ichida.
+en_q8_25	erkak	A1	ibora	I live		yashayman
+en_q8_26	erkak	A1	ibora	Where do you live?		Qayerda yashaysiz?
+en_q8_27	erkak	A1	ibora	I live in Tashkent.		Toshkentda yashayman.
+en_q8_29	erkak	A1	ibora	My home is on the third floor.		Uyim uchinchi qavatda.
+en_q8_30	erkak	A1	ibora	Please come in.		Marhamat, ichkariga kiring.
+en_q9_2	erkak	A1	ibora	bazaar		bozor, rasta
+en_q9_7	erkak	A1	ibora	How much is this?		Bu necha pul?
+en_q9_8	erkak	A1	ibora	It is very expensive.		Juda qimmat.
+en_q9_9	erkak	A1	ibora	Is there a discount?		Chegirma bormi?
+en_q9_10	erkak	A1	ibora	Can it be a bit cheaper?		Biroz arzonroq boʻladimi?
+en_q9_13	erkak	A1	ibora	trousers		shim
+en_q9_16	erkak	A1	ibora	shoe size		oyoq kiyim oʻlchami
+en_q9_20	erkak	A1	ibora	I'll take this.		Buni olaman.
+en_q9_21	erkak	A1	ibora	Is there another colour?		Boshqa rangi bormi?
+en_q9_22	erkak	A1	ibora	Do you have size forty-two?		Qirq ikkinchi oʻlcham bormi?
+en_q9_23	erkak	A1	ibora	cash		naqd pul
+en_q9_24	erkak	A1	ibora	card		karta
+en_q9_25	erkak	A1	ibora	Cash or card?		Naqdmi yoki karta?
+en_q10_6	erkak	A1	ibora	mosque		masjid
+en_q10_10	erkak	A1	ibora	plane		samolyot
+en_q10_11	erkak	A1	ibora	stop		bekat
+en_q10_15	erkak	A1	ibora	straight		toʻgʻri
+en_q10_18	erkak	A1	ibora	corner		burchak, muyulish
+en_q10_19	erkak	A1	ibora	Excuse me, where is the hotel?		Kechirasiz, mehmonxona qayerda?
+en_q10_20	erkak	A1	ibora	Go straight.		Toʻgʻriga yuring.
+en_q10_21	erkak	A1	ibora	Turn right.		Oʻngga buriling.
+en_q10_24	erkak	A1	ibora	No, it is very near.		Yoʻq, juda yaqin.
+en_q10_25	erkak	A1	ibora	I am going		ketyapman, boryapman
+en_q10_26	erkak	A1	ibora	I am going to school.		Maktabga ketyapman.
+en_q10_27	erkak	A1	ibora	Where are you going?		Qayerga ketyapsiz?
+en_q10_28	erkak	A1	ibora	To the airport, please.		Aeroportga, iltimos.
+en_q10_30	erkak	A1	ibora	Two tickets, please.		Ikkita chipta, iltimos.
 en_u1_1	erkak	A1	suhbat	Hello! I'm Aziz. What's your name?		Salom! Men Azizman. Ismingiz nima?
 en_u1_2	ayol	A1	suhbat	My name is Madina. Nice to meet you.		Mening ismim Madina. Xursandman.
 en_u1_3	erkak	A1	suhbat	Nice to meet you too. Where are you from?		Men ham. Qayerliksiz?
@@ -47,7 +145,6 @@ en_u6_4	erkak	A1	suhbat	No, it's five minutes on foot.		Yoʻq, piyoda besh daqiq
 en_u6_5	ayol	A1	suhbat	Is there a pharmacy nearby too?		Yaqin orada dorixona ham bormi?
 en_u6_6	erkak	A1	suhbat	Yes, next to the bank.		Ha, bankning yonida.
 en_u6_7	ayol	A1	suhbat	Thank you very much!		Katta rahmat!
-en_u6_8	erkak	A1	suhbat	You're welcome.		Arzimaydi.
 en_u7_1	erkak	A1	suhbat	Zarina, what time do you get up?		Zarina, soat nechada turasiz?
 en_u7_2	ayol	A1	suhbat	I get up at six. And you?		Soat oltida turaman. Siz-chi?
 en_u7_3	erkak	A1	suhbat	At eight. What do you do in the morning?		Men sakkizda. Ertalab nima qilasiz?
@@ -428,6 +525,163 @@ a2_address	erkak	A2	ibora	address		manzil
 a2_been_to	erkak	A2	ibora	Have you ever been to London?		Londonda boʻlganmisiz?
 a2_never_been	erkak	A2	ibora	No, I have never been there.		Yoʻq, u yerda hech qachon boʻlmaganman.
 a2_have_good_trip	erkak	A2	ibora	Have a good trip!		Oq yoʻl!
+en_q11_1	erkak	A2	ibora	to wake up		uygʻonmoq
+en_q11_2	erkak	A2	ibora	to get up		turmoq
+en_q11_3	erkak	A2	ibora	to get dressed		kiyinmoq
+en_q11_4	erkak	A2	ibora	to wash oneself		yuvinmoq
+en_q11_5	erkak	A2	ibora	to work		ishlamoq
+en_q11_6	erkak	A2	ibora	to sleep		uxlamoq
+en_q11_7	erkak	A2	ibora	I get up at seven in the morning.		Ertalab yettida turaman.
+en_q11_8	erkak	A2	ibora	I have breakfast.		Nonushta qilaman.
+en_q11_9	erkak	A2	ibora	I go to work by bus.		Ishga avtobusda boraman.
+en_q11_10	erkak	A2	ibora	I come back home in the evening.		Kechqurun uyga qaytaman.
+en_q11_11	erkak	A2	ibora	I go to bed late.		Kech yotaman.
+en_q11_12	erkak	A2	ibora	I drink tea in the mornings.		Ertalablari choy ichaman.
+en_q11_17	erkak	A2	ibora	never, not at all		hech, umuman
+en_q11_18	erkak	A2	ibora	rarely		kamdan-kam
+en_q11_19	erkak	A2	ibora	I don't drink coffee.		Qahva ichmayman.
+en_q11_20	erkak	A2	ibora	I am never late.		Hech qachon kechikmayman.
+en_q11_21	erkak	A2	ibora	Do you do sports?		Sport bilan shugʻullanasanmi?
+en_q11_23	erkak	A2	ibora	I read books.		Kitob oʻqiyman.
+en_q11_24	erkak	A2	ibora	I listen to music.		Musiqa tinglayman.
+en_q12_4	erkak	A2	ibora	I am watching TV.		Televizor koʻryapman.
+en_q12_5	erkak	A2	ibora	The children are sleeping.		Bolalar uxlayapti.
+en_q12_6	erkak	A2	ibora	We are waiting for you.		Seni kutyapmiz.
+en_q12_7	erkak	A2	ibora	to call		qoʻngʻiroq qilmoq
+en_q12_8	erkak	A2	ibora	to talk, to speak		gaplashmoq, gapirmoq
+en_q12_9	erkak	A2	ibora	to wait		kutmoq
+en_q12_10	erkak	A2	ibora	Hello, who is this?		Alo, kimsiz?
+en_q12_11	erkak	A2	ibora	Is Mr Ali there?		Ali aka oʻsha yerdami?
+en_q12_12	erkak	A2	ibora	I'll call later.		Keyinroq qoʻngʻiroq qilaman.
+en_q12_14	erkak	A2	ibora	The line is busy.		Liniya band.
+en_q12_15	erkak	A2	ibora	One minute, please.		Bir daqiqa, iltimos.
+en_q12_16	erkak	A2	ibora	My battery is running out.		Quvvatim tugayapti.
+en_q12_17	erkak	A2	ibora	I'll send a message.		Xabar yozaman.
+en_q12_18	erkak	A2	ibora	I can't hear you.		Ovozing eshitilmayapti.
+en_q12_19	erkak	A2	ibora	I am looking for my key.		Kalitimni qidiryapman.
+en_q12_20	erkak	A2	ibora	I am learning English.		Turk tilini oʻrganyapman.
+en_q12_21	erkak	A2	ibora	I am busy at the moment.		Hozir bandman.
+en_q12_23	erkak	A2	ibora	It is raining.		Yomgʻir yogʻyapti.
+en_q12_24	erkak	A2	ibora	I don't understand you.		Seni tushunmayapman.
+en_q13_1	erkak	A2	ibora	I came		keldim
+en_q13_2	erkak	A2	ibora	I went		bordim, ketdim
+en_q13_3	erkak	A2	ibora	I saw		koʻrdim
+en_q13_4	erkak	A2	ibora	I took, I bought		oldim
+en_q13_5	erkak	A2	ibora	I did, I made		qildim
+en_q13_6	erkak	A2	ibora	I said		aytdim
+en_q13_7	erkak	A2	ibora	What did you do yesterday?		Kecha nima qilding?
+en_q13_8	erkak	A2	ibora	I stayed at home.		Uyda qoldim.
+en_q13_9	erkak	A2	ibora	I watched a film.		Kino koʻrdim.
+en_q13_10	erkak	A2	ibora	I met my friend.		Doʻstim bilan uchrashdim.
+en_q13_11	erkak	A2	ibora	I got very tired.		Juda charchadim.
+en_q13_12	erkak	A2	ibora	I went to bed early.		Erta yotdim.
+en_q13_14	erkak	A2	ibora	last year		oʻtgan yil
+en_q13_16	erkak	A2	ibora	Last week we went to Istanbul.		Oʻtgan hafta Istanbulga bordik.
+en_q13_18	erkak	A2	ibora	I liked it very much.		Juda yoqdi.
+en_q13_19	erkak	A2	ibora	He didn't come.		Kelmadi.
+en_q13_20	erkak	A2	ibora	I didn't understand.		Tushunmadim.
+en_q13_21	erkak	A2	ibora	I forgot.		Unutdim.
+en_q13_22	erkak	A2	ibora	Why didn't you come?		Nega kelmading?
+en_q13_23	erkak	A2	ibora	I was ill.		Kasal edim.
+en_q13_24	erkak	A2	ibora	The weather was nice.		Havo yaxshi edi.
+en_q14_1	erkak	A2	ibora	I will go		boraman (kelasida)
+en_q14_2	erkak	A2	ibora	I will come		kelaman (kelasida)
+en_q14_3	erkak	A2	ibora	What will you do tomorrow?		Ertaga nima qilasan?
+en_q14_4	erkak	A2	ibora	I will work tomorrow.		Ertaga ishlayman.
+en_q14_5	erkak	A2	ibora	We will go to the sea on holiday.		Taʼtilda dengizga boramiz.
+en_q14_6	erkak	A2	ibora	He won't come.		Kelmaydi. (kelasida)
+en_q14_8	erkak	A2	ibora	soon		tez orada
+en_q14_10	erkak	A2	ibora	definitely		albatta, aniq
+en_q14_11	erkak	A2	ibora	to prepare		tayyorlamoq
+en_q14_12	erkak	A2	ibora	to decide		qaror qilmoq
+en_q14_13	erkak	A2	ibora	Will you come with me?		Men bilan borasanmi?
+en_q14_16	erkak	A2	ibora	I'd love to.		Juda xohlayman.
+en_q14_17	erkak	A2	ibora	Unfortunately I can't come.		Afsuski, bora olmayman.
+en_q14_18	erkak	A2	ibora	Another time.		Boshqa payt.
+en_q15_9	erkak	A2	ibora	autumn		kuz
+en_q15_11	erkak	A2	ibora	What is the weather like?		Havo qanday?
+en_q15_12	erkak	A2	ibora	It is very cold today.		Bugun havo juda sovuq.
+en_q15_13	erkak	A2	ibora	more		yana, koʻproq (qiyoslashda)
+en_q15_14	erkak	A2	ibora	most		eng
+en_q15_18	erkak	A2	ibora	This is cheaper.		Bu arzonroq.
+en_q15_22	erkak	A2	ibora	lake		koʻl
+en_q15_23	erkak	A2	ibora	The biggest city in Türkiye is Istanbul.		Turkiyaning eng katta shahri Istanbul.
+en_q16_3	erkak	A2	ibora	tooth		tish
+en_q16_4	erkak	A2	ibora	belly		qorin
+en_q16_6	erkak	A2	ibora	foot		oyoq
+en_q16_7	erkak	A2	ibora	ill, patient		kasal, bemor
+en_q16_11	erkak	A2	ibora	flu		gripp
+en_q16_13	erkak	A2	ibora	What is wrong?		Nimangiz ogʻriyapti?
+en_q16_15	erkak	A2	ibora	I have a fever.		Isitmam bor.
+en_q16_19	erkak	A2	ibora	Take this medicine twice a day.		Bu dorini kuniga ikki marta iching.
+en_q16_20	erkak	A2	ibora	After meals.		Ovqatdan keyin.
+en_q16_21	erkak	A2	ibora	Drink a lot of water.		Koʻp suv iching.
+en_q16_22	erkak	A2	ibora	You need to rest.		Dam olishingiz kerak.
+en_q17_1	erkak	A2	ibora	restaurant		oshxona (ovqatlanish joyi)
+en_q17_7	erkak	A2	ibora	Is there a free table?		Boʻsh stol bormi?
+en_q17_8	erkak	A2	ibora	May I have the menu?		Menyuni olsam boʻladimi?
+en_q17_9	erkak	A2	ibora	What do you recommend?		Nimani tavsiya qilasiz?
+en_q17_10	erkak	A2	ibora	I'll have lentil soup.		Men yasmiq shoʻrvasi olay.
+en_q17_11	erkak	A2	ibora	The same for me.		Menga ham xuddi shundan.
+en_q17_12	erkak	A2	ibora	What would you like to drink?		Ichimlikka nima olasiz?
+en_q17_15	erkak	A2	ibora	salty		shoʻr
+en_q17_17	erkak	A2	ibora	Is there anything without meat?		Goʻshtsiz biror narsa bormi?
+en_q17_18	erkak	A2	ibora	Not spicy, please.		Achchiqsiz boʻlsin, iltimos.
+en_q17_19	erkak	A2	ibora	The soup has got cold.		Shoʻrva sovib qolibdi.
+en_q17_20	erkak	A2	ibora	I didn't order this.		Men buni soʻramagan edim.
+en_q17_21	erkak	A2	ibora	Can we have the bill?		Hisobni olsak boʻladimi?
+en_q17_22	erkak	A2	ibora	There is a mistake in the bill.		Hisobda xato bor.
+en_q17_23	erkak	A2	ibora	Keep the change.		Qaytimi kerak emas.
+en_q17_24	erkak	A2	ibora	Everything was very good.		Hammasi juda yaxshi edi.
+en_q18_2	erkak	A2	ibora	workplace		ish joyi
+en_q18_4	erkak	A2	ibora	customer		mijoz
+en_q18_8	erkak	A2	ibora	I have my own shop.		Oʻz doʻkonim bor.
+en_q18_9	erkak	A2	ibora	I work in a factory.		Zavodda ishlayman.
+en_q18_10	erkak	A2	ibora	I repair phones.		Telefon tuzataman.
+en_q18_11	erkak	A2	ibora	I am looking for a job.		Ish qidiryapman.
+en_q18_12	erkak	A2	ibora	I am off today.		Bugun dam olish kunim.
+en_q18_13	erkak	A2	ibora	I can do it		qila olaman
+en_q18_14	erkak	A2	ibora	I can't do it		qila olmayman
+en_q18_15	erkak	A2	ibora	I can speak English.		Turkcha gapira olaman.
+en_q18_17	erkak	A2	ibora	I have to go.		Ketishim kerak.
+en_q18_18	erkak	A2	ibora	I must finish this.		Buni tugatishim kerak.
+en_q18_23	erkak	A2	ibora	What does this mean?		Bu nima degani?
+en_q18_24	erkak	A2	ibora	Could you repeat that?		Takrorlay olasizmi?
+en_q19_4	erkak	A2	ibora	departure		joʻnash
+en_q19_5	erkak	A2	ibora	arrival		yetib kelish
+en_q19_6	erkak	A2	ibora	return, round trip		borish-kelish
+en_q19_7	erkak	A2	ibora	What time does the plane leave?		Samolyot soat nechada uchadi?
+en_q19_8	erkak	A2	ibora	My flight was delayed.		Samolyotim kechikdi.
+en_q19_9	erkak	A2	ibora	My suitcase is lost.		Chamadonim yoʻqoldi.
+en_q19_11	erkak	A2	ibora	What is the gate number?		Chiqish darvozasi qaysi?
+en_q19_14	erkak	A2	ibora	I'd like a double room.		Ikki kishilik xona kerak.
+en_q19_15	erkak	A2	ibora	I'll stay three nights.		Uch kecha qolaman.
+en_q19_17	erkak	A2	ibora	What is the internet password?		Internet paroli nima?
+en_q19_18	erkak	A2	ibora	May I see the room?		Xonani koʻrsam boʻladimi?
+en_q19_19	erkak	A2	ibora	Can you help me?		Menga yordam bera olasizmi?
+en_q19_21	erkak	A2	ibora	The air conditioner doesn't work.		Konditsioner ishlamayapti.
+en_q19_22	erkak	A2	ibora	Call the police!		Politsiyaga qoʻngʻiroq qiling!
+en_q19_23	erkak	A2	ibora	My English is not good.		Turk tilim yaxshi emas.
+en_q19_24	erkak	A2	ibora	Could you speak slowly?		Sekinroq gapira olasizmi?
+en_q20_1	erkak	A2	ibora	wholesale		ulgurji
+en_q20_2	erkak	A2	ibora	retail		chakana
+en_q20_3	erkak	A2	ibora	goods		tovar, mol
+en_q20_4	erkak	A2	ibora	piece		dona
+en_q20_5	erkak	A2	ibora	cargo, parcel		yuk, joʻnatma
+en_q20_7	erkak	A2	ibora	What is the wholesale price?		Ulgurji narxi qancha?
+en_q20_8	erkak	A2	ibora	What is the minimum quantity?		Eng kamida necha dona?
+en_q20_9	erkak	A2	ibora	I want one hundred pieces.		Yuz dona kerak.
+en_q20_10	erkak	A2	ibora	Which colours are there?		Qaysi ranglari bor?
+en_q20_11	erkak	A2	ibora	Can you send a sample?		Namuna yubora olasizmi?
+en_q20_12	erkak	A2	ibora	How is the quality?		Sifati qanday?
+en_q20_13	erkak	A2	ibora	When will it be ready?		Qachon tayyor boʻladi?
+en_q20_16	erkak	A2	ibora	How should I send the money?		Pulni qanday yuboray?
+en_q20_17	erkak	A2	ibora	Half now, half later.		Yarmi hozir, yarmi keyin.
+en_q20_18	erkak	A2	ibora	Can you issue an invoice?		Hisob-faktura yozib berasizmi?
+en_q20_19	erkak	A2	ibora	These goods turned out faulty.		Bu tovar buzuq chiqdi.
+en_q20_20	erkak	A2	ibora	Can we exchange it?		Almashtirsak boʻladimi?
+en_q20_21	erkak	A2	ibora	What is your best price?		Oxirgi narxi qancha?
+en_q20_22	erkak	A2	ibora	Deal!		Kelishdik!
 en_u9_1	ayol	A2	suhbat	Aziz, what did you do at the weekend?		Aziz, dam olish kunlari nima qildingiz?
 en_u9_2	erkak	A2	suhbat	I went to the mountains with my friends.		Doʻstlarim bilan toqqa bordim.
 en_u9_3	ayol	A2	suhbat	Great! What was the weather like?		Zoʻr! Havo qanday edi?
@@ -702,6 +956,134 @@ b1_actions_speak	erkak	B1	ibora	Actions speak louder than words.		Gapga emas, is
 b1_friend_in_need	erkak	B1	ibora	A friend in need is a friend indeed.		Doʻst ogʻir kunda bilinadi.
 b1_piece_of_cake	erkak	B1	ibora	It's a piece of cake.		Bu juda oson.
 b1_break_a_leg	erkak	B1	ibora	Break a leg!		Omad yor boʻlsin!
+en_q21_1	erkak	B1	ibora	Have you ever been to England?		Hech Turkiyaga borganmisan?
+en_q21_2	erkak	B1	ibora	I have been there twice.		Ikki marta borganman.
+en_q21_3	erkak	B1	ibora	I have never seen the sea in my life.		Umrimda dengiz koʻrmaganman.
+en_q21_4	erkak	B1	ibora	As a child I lived in a village.		Bolaligimda qishloqda yashardim.
+en_q21_5	erkak	B1	ibora	We used to go to my grandfather's every summer.		Ilgari har yoz bobomnikiga borardik.
+en_q21_6	erkak	B1	ibora	I will never forget that day.		Oʻsha kunni hech unutmayman.
+en_q21_9	erkak	B1	ibora	at that moment		oʻsha payt
+en_q21_12	erkak	B1	ibora	to remember		eslamoq
+en_q21_13	erkak	B1	ibora	When I arrived, they had already left.		Men kelganimda ular ketib boʻlgan edi.
+en_q21_14	erkak	B1	ibora	I saw him while walking on the road.		Yoʻlda ketayotib uni koʻrdim.
+en_q21_15	erkak	B1	ibora	I opened the door and was surprised.		Eshikni ochdim va hayron qoldim.
+en_q21_16	erkak	B1	ibora	It turned out they were all waiting for me.		Aslida hammasi meni kutayotgan ekan.
+en_q21_17	erkak	B1	ibora	We laughed a lot.		Juda kuldik.
+en_q21_18	erkak	B1	ibora	I wish you had been there.		Qani edi, sen ham oʻsha yerda boʻlsang.
+en_q22_1	erkak	B1	ibora	in my opinion		menimcha
+en_q22_2	erkak	B1	ibora	in your opinion		seningcha
+en_q22_3	erkak	B1	ibora	you are right		haqsan
+en_q22_4	erkak	B1	ibora	I agree		qoʻshilaman
+en_q22_5	erkak	B1	ibora	I disagree		qoʻshilmayman
+en_q22_6	erkak	B1	ibora	I am not sure		ishonchim komil emas
+en_q22_7	erkak	B1	ibora	I think this is a good idea.		Menimcha, bu yaxshi fikr.
+en_q22_8	erkak	B1	ibora	I agree with you, but there is a problem.		Senga qoʻshilaman, lekin bitta muammo bor.
+en_q22_9	erkak	B1	ibora	To me it is too expensive.		Menga qolsa, juda qimmat.
+en_q22_10	erkak	B1	ibora	What do you think?		Nima deb oʻylaysan?
+en_q22_11	erkak	B1	ibora	You may be right.		Haq boʻlishing mumkin.
+en_q22_12	erkak	B1	ibora	I had never thought of that.		Bu haqda umuman oʻylamagan ekanman.
+en_q22_14	erkak	B1	ibora	that is why		shuning uchun
+en_q22_15	erkak	B1	ibora	but		lekin
+en_q22_16	erkak	B1	ibora	still, even so		shunga qaramay
+en_q22_18	erkak	B1	ibora	moreover		buning ustiga
+en_q22_19	erkak	B1	ibora	Expensive but good quality.		Qimmat, lekin sifatli.
+en_q22_20	erkak	B1	ibora	We couldn't come because it was raining.		Yomgʻir yoqqani uchun kela olmadik.
+en_q22_21	erkak	B1	ibora	I was late, so I apologise.		Kechikdim, shuning uchun uzr soʻrayman.
+en_q22_22	erkak	B1	ibora	Even if it is hard, I won't give up.		Qiyin boʻlsa ham voz kechmayman.
+en_q22_23	erkak	B1	ibora	I see this differently.		Bu borada boshqacha fikrdaman.
+en_q22_24	erkak	B1	ibora	Let's not change the subject.		Mavzuni oʻzgartirmaylik.
+en_q23_1	erkak	B1	ibora	if		agar
+en_q23_2	erkak	B1	ibora	If I have time, I'll come.		Vaqtim boʻlsa, kelaman.
+en_q23_4	erkak	B1	ibora	Call me if you need help.		Yordam kerak boʻlsa, qoʻngʻiroq qil.
+en_q23_5	erkak	B1	ibora	If I had money, I would buy a house.		Pulim boʻlsa, uy olardim.
+en_q23_6	erkak	B1	ibora	If I were you, I would accept.		Oʻrningda boʻlsam, rozi boʻlardim.
+en_q23_7	erkak	B1	ibora	advice		tavsiya
+en_q23_8	erkak	B1	ibora	to try		sinab koʻrmoq
+en_q23_9	erkak	B1	ibora	to pay attention		eʼtibor bermoq
+en_q23_10	erkak	B1	ibora	to give up		voz kechmoq
+en_q23_11	erkak	B1	ibora	to succeed		uddalamoq
+en_q23_12	erkak	B1	ibora	to hurry		shoshilmoq
+en_q23_13	erkak	B1	ibora	You had better ask an expert.		Mutaxassis bilan maslahatlashsang yaxshi boʻladi.
+en_q23_14	erkak	B1	ibora	Don't hurry, think it over.		Shoshilma, yaxshilab oʻyla.
+en_q23_15	erkak	B1	ibora	You shouldn't do this.		Buni qilmasliging kerak.
+en_q23_16	erkak	B1	ibora	You can't know without trying.		Sinab koʻrmasdan bila olmaysan.
+en_q23_17	erkak	B1	ibora	Take care of yourself.		Oʻzingni ehtiyot qil.
+en_q23_18	erkak	B1	ibora	Don't worry, everything will be fine.		Xavotir olma, hammasi yaxshi boʻladi.
+en_q24_1	erkak	B1	ibora	happy		baxtli
+en_q24_2	erkak	B1	ibora	sad		xafa
+en_q24_3	erkak	B1	ibora	angry		jahli chiqqan
+en_q24_5	erkak	B1	ibora	tense		asabiy, tarang
+en_q24_7	erkak	B1	ibora	Why are you sad?		Nega xafasan?
+en_q24_8	erkak	B1	ibora	Are you angry with me?		Mendan jahling chiqdimi?
+en_q24_9	erkak	B1	ibora	I am proud of you.		Sen bilan faxrlanaman.
+en_q24_10	erkak	B1	ibora	I am very excited.		Juda hayajondaman.
+en_q24_11	erkak	B1	ibora	I miss you.		Seni sogʻindim.
+en_q24_12	erkak	B1	ibora	I am very glad about this.		Bundan juda xursand boʻldim.
+en_q24_13	erkak	B1	ibora	Sorry, I didn't know.		Aybga buyurma, bilmagan edim.
+en_q24_15	erkak	B1	ibora	It doesn't matter.		Hechqisi yoʻq.
+en_q24_16	erkak	B1	ibora	I am always here for you.		Doim yoningdaman.
+en_q24_17	erkak	B1	ibora	Don't be sad, it will pass.		Xafa boʻlma, oʻtib ketadi.
+en_q24_18	erkak	B1	ibora	My condolences.		Taʼziya bildiraman.
+en_q25_1	erkak	B1	ibora	news		yangilik, xabar
+en_q25_2	erkak	B1	ibora	newspaper		gazeta
+en_q25_4	erkak	B1	ibora	truth, real		haqiqat, haqiqiy
+en_q25_5	erkak	B1	ibora	lie		yolgʻon
+en_q25_6	erkak	B1	ibora	to share		ulashmoq
+en_q25_7	erkak	B1	ibora	Did you hear the news?		Xabarni eshitdingmi?
+en_q25_8	erkak	B1	ibora	He said he would come tomorrow.		Ertaga kelishini aytdi.
+en_q25_9	erkak	B1	ibora	He told me to wait.		Menga kutishimni aytdi.
+en_q25_10	erkak	B1	ibora	I don't know where he lives.		Qayerda yashashini bilmayman.
+en_q25_11	erkak	B1	ibora	They say prices will go up.		Narxlar oshar emish.
+en_q25_12	erkak	B1	ibora	I don't think this is true.		Buni toʻgʻri deb oʻylamayman.
+en_q25_13	erkak	B1	ibora	broadcast		efir, koʻrsatuv
+en_q25_14	erkak	B1	ibora	social media		ijtimoiy tarmoq
+en_q25_15	erkak	B1	ibora	to follow		kuzatib bormoq
+en_q25_16	erkak	B1	ibora	to comment		izoh yozmoq
+en_q25_17	erkak	B1	ibora	Don't believe everything you read online.		Internetda oʻqigan hamma narsangga ishonma.
+en_q25_18	erkak	B1	ibora	Did you check the source?		Manbasini tekshirdingmi?
+en_q26_1	erkak	B1	ibora	CV		rezyume
+en_q26_3	erkak	B1	ibora	to apply		ariza bermoq
+en_q26_4	erkak	B1	ibora	responsibility		masʼuliyat
+en_q26_5	erkak	B1	ibora	goal		maqsad
+en_q26_6	erkak	B1	ibora	to graduate		bitirmoq (oʻqishni)
+en_q26_7	erkak	B1	ibora	Could you tell me about yourself?		Oʻzingiz haqingizda biroz gapirib berasizmi?
+en_q26_8	erkak	B1	ibora	I have been in trade for five years.		Besh yildan beri savdo qilaman.
+en_q26_9	erkak	B1	ibora	I worked in a shop before.		Ilgari doʻkonda ishlaganman.
+en_q26_11	erkak	B1	ibora	I want to learn new things.		Yangi narsalar oʻrganmoqchiman.
+en_q26_14	erkak	B1	ibora	signature		imzo
+en_q26_16	erkak	B1	ibora	working hours		ish vaqti
+en_q26_17	erkak	B1	ibora	What will the salary be?		Maosh qancha boʻladi?
+en_q26_18	erkak	B1	ibora	We will let you know.		Sizga xabar beramiz.
+en_q27_1	erkak	B1	ibora	screen		ekran
+en_q27_2	erkak	B1	ibora	app		ilova
+en_q27_3	erkak	B1	ibora	password		parol
+en_q27_4	erkak	B1	ibora	connection, link		ulanish, havola
+en_q27_5	erkak	B1	ibora	to upload, to install		yuklamoq
+en_q27_6	erkak	B1	ibora	to delete		oʻchirib tashlamoq
+en_q27_7	erkak	B1	ibora	My phone screen broke.		Telefonimning ekrani sindi.
+en_q27_8	erkak	B1	ibora	The internet is very slow.		Internet juda sekin.
+en_q27_10	erkak	B1	ibora	Have you tried turning it off and on?		Oʻchirib yoqib koʻrdingizmi?
+en_q27_11	erkak	B1	ibora	How much is the repair?		Taʼmiri qancha turadi?
+en_q27_13	erkak	B1	ibora	warranty		kafolat
+en_q27_14	erkak	B1	ibora	battery		batareya
+en_q27_15	erkak	B1	ibora	to back up		zaxira nusxa olmoq
+en_q27_16	erkak	B1	ibora	to update		yangilamoq
+en_q27_17	erkak	B1	ibora	I don't want to lose my photos.		Suratlarim oʻchib ketmasin.
+en_q27_18	erkak	B1	ibora	This part must be replaced.		Bu qism almashtirilishi kerak.
+en_q28_2	erkak	B1	ibora	holiday, feast		bayram
+en_q28_3	erkak	B1	ibora	neighbour		qoʻshni
+en_q28_5	erkak	B1	ibora	to offer		mehmon qilmoq, tortmoq
+en_q28_6	erkak	B1	ibora	local, regional		mahalliy, oʻsha joyga xos
+en_q28_7	erkak	B1	ibora	Happy holiday!		Bayramingiz muborak!
+en_q28_8	erkak	B1	ibora	Guests are offered tea.		Mehmonga choy tortiladi.
+en_q28_9	erkak	B1	ibora	Shoes are taken off when entering a home.		Uyga kirishda oyoq kiyim yechiladi.
+en_q28_10	erkak	B1	ibora	Come again.		Yana kutib qolamiz.
+en_q28_11	erkak	B1	ibora	Until we meet again.		Koʻrishguncha.
+en_q28_12	erkak	B1	ibora	Drop by drop, a lake forms.		Tomchilab koʻl boʻladi.
+en_q28_13	erkak	B1	ibora	Don't put off until tomorrow what you can do today.		Bugungi ishni ertaga qoldirma.
+en_q28_14	erkak	B1	ibora	Two hands are better than one.		Yolgʻiz otning changi chiqmas.
+en_q28_16	erkak	B1	ibora	Save it, its time will come.		Saqlab qoʻygan narsang bir kun kerak boʻladi.
+en_q28_17	erkak	B1	ibora	Kind words can move anyone.		Shirin soʻz ilonni inidan chiqaradi.
 en_u17_1	ayol	B1	suhbat	Could you tell me a little about yourself?		Oʻzingiz haqingizda biroz gapirib bering.
 en_u17_2	erkak	B1	suhbat	I have worked in sales for five years.		Men besh yildan beri savdo sohasida ishlayman.
 en_u17_3	ayol	B1	suhbat	Why do you want to change your job?		Nega ishingizni oʻzgartirmoqchisiz?
@@ -817,7 +1199,6 @@ en_b2_1_l10	erkak	B2	ibora	result		natija
 en_b2_1_l11	erkak	B2	ibora	condition		sharoit
 en_b2_1_l12	erkak	B2	ibora	to replace		almashtirmoq (oʻrnini bosmoq)
 en_b2_2_l1	erkak	B2	ibora	young people		yoshlar (oʻspirin va yigit-qizlar)
-en_b2_2_l2	erkak	B2	ibora	parents		ota-onalar
 en_b2_2_l3	erkak	B2	ibora	independent		mustaqil
 en_b2_2_l4	erkak	B2	ibora	pressure		bosim
 en_b2_2_l6	erkak	B2	ibora	generation		avlod

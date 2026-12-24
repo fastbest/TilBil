@@ -280,6 +280,187 @@ ko_280	erkak	A1	ibora	길을 잃었어요.	gireul ireosseoyo	Adashib qoldim.
 ko_281	erkak	A1	ibora	도와주세요!	dowajuseyo	Yordam bering!
 ko_282	erkak	A1	ibora	한국어를 잘 못해요.	hangugeoreul jal motaeyo	Koreys tilini yaxshi bilmayman.
 ko_283	erkak	A1	ibora	천천히 말해 주세요.	cheoncheonhi malhae juseyo	Sekinroq gapiring.
+ko_q1_1	erkak	A1	ibora	안녕하세요!	annyeonghaseyo!	Salom!
+ko_q1_3	erkak	A1	ibora	좋은 아침이에요!	joeun achimieyo!	Xayrli tong!
+ko_q1_4	erkak	A1	ibora	좋은 오후예요!	joeun ohuyeyo!	Xayrli kun!
+ko_q1_5	erkak	A1	ibora	좋은 저녁이에요!	joeun jeonyeogieyo!	Xayrli kech!
+ko_q1_6	erkak	A1	ibora	안녕히 주무세요!	annyeonghi jumuseyo!	Xayrli tun!
+ko_q1_8	erkak	A1	ibora	고마워!	gomawo!	Rahmat! (norasmiy)
+ko_q1_9	erkak	A1	ibora	천만에요.	cheonmaneyo.	Arzimaydi.
+ko_q1_10	erkak	A1	ibora	부탁합니다	butakamnida	iltimos
+ko_q1_12	erkak	A1	ibora	실례합니다.	sillyehamnida.	Kechirasiz. (eʼtibor tortish)
+ko_q1_15	erkak	A1	ibora	좋아요	joayo	xoʻp, boʻldi
+ko_q1_16	erkak	A1	ibora	어떻게 지내세요?	eotteoke jinaeseyo?	Qalaysiz?
+ko_q1_17	erkak	A1	ibora	잘 지내?	jal jinae?	Qalaysan?
+ko_q1_18	erkak	A1	ibora	잘 지내요.	jal jinaeyo.	Yaxshiman.
+ko_q1_20	erkak	A1	ibora	안녕히 가세요!	annyeonghi gaseyo!	Xayr!
+ko_q1_21	erkak	A1	ibora	잘 가!	jal ga!	Xayr! (norasmiy)
+ko_q1_22	erkak	A1	ibora	또 만나요!	tto mannayo!	Koʻrishguncha!
+ko_q2_1	erkak	A1	ibora	저, 나	jeo, na	men
+ko_q2_2	erkak	A1	ibora	너	neo	sen
+ko_q2_3	erkak	A1	ibora	당신, 여러분	dangsin, yeoreobun	siz
+ko_q2_4	erkak	A1	ibora	그, 그녀	geu, geunyeo	u
+ko_q2_6	erkak	A1	ibora	그들	geudeul	ular
+ko_q2_9	erkak	A1	ibora	제 이름은 알리예요.	je ireumeun alliyeyo.	Mening ismim Ali.
+ko_q2_10	erkak	A1	ibora	저는 아이셰예요.	jeoneun aisyeyeyo.	Men Oyshaman.
+ko_q2_11	erkak	A1	ibora	만나서 반갑습니다.	mannaseo bangapseumnida.	Tanishganimdan xursandman.
+ko_q2_12	erkak	A1	ibora	저도 반갑습니다.	jeodo bangapseumnida.	Men ham xursandman.
+ko_q2_14	erkak	A1	ibora	저는 우즈베키스탄에서 왔어요.	jeoneun ujeubekiseutaneseo wasseoyo.	Oʻzbekistonlikman.
+ko_q2_15	erkak	A1	ibora	우즈베크 사람	ujeubekeu saram	oʻzbek
+ko_q2_17	erkak	A1	ibora	도시	dosi	shahar
+ko_q2_21	erkak	A1	ibora	가게 주인	gage juin	savdogar, doʻkondor
+ko_q2_23	erkak	A1	ibora	의사예요?	uisayeyo?	Shifokormisiz?
+ko_q2_24	erkak	A1	ibora	아니요, 저는 의사가 아니에요.	aniyo, jeoneun uisaga anieyo.	Yoʻq, shifokor emasman.
+ko_q3_4	erkak	A1	ibora	형, 오빠	hyeong, oppa	aka
+ko_q3_5	erkak	A1	ibora	누나, 언니	nuna, eonni	opa
+ko_q3_11	erkak	A1	ibora	남편, 아내	nampyeon, anae	turmush oʻrtogʻi
+ko_q3_12	erkak	A1	ibora	있다	itda	bor
+ko_q3_13	erkak	A1	ibora	없다	eopda	yoʻq (mavjud emas)
+ko_q3_14	erkak	A1	ibora	형이 한 명 있어요.	hyeongi han myeong isseoyo.	Bitta akam bor.
+ko_q3_15	erkak	A1	ibora	여동생이 없어요.	yeodongsaengi eopseoyo.	Singlim yoʻq.
+ko_q3_17	erkak	A1	ibora	네, 아이가 두 명 있어요.	ne, aiga du myeong isseoyo.	Ha, ikkita bolam bor.
+ko_q3_18	erkak	A1	ibora	제, 나의	je, naui	mening
+ko_q3_19	erkak	A1	ibora	네, 너의	ne, neoui	sening
+ko_q3_20	erkak	A1	ibora	이분은 제 어머니예요.	ibuneun je eomeoniyeyo.	Bu mening onam.
+ko_q3_21	erkak	A1	ibora	이 사람은 누구예요?	i sarameun nuguyeyo?	Bu kim?
+ko_q3_22	erkak	A1	ibora	결혼한	gyeolhonhan	uylangan, turmushga chiqqan
+ko_q3_24	erkak	A1	ibora	우리 가족은 대가족이에요.	uri gajogeun daegajogieyo.	Oilam katta.
+ko_q4_1	erkak	A1	ibora	하나, 일	hana, il	bir
+ko_q4_2	erkak	A1	ibora	둘, 이	dul, i	ikki
+ko_q4_3	erkak	A1	ibora	셋, 삼	set, sam	uch
+ko_q4_4	erkak	A1	ibora	넷, 사	net, sa	toʻrt
+ko_q4_5	erkak	A1	ibora	다섯, 오	daseot, o	besh
+ko_q4_6	erkak	A1	ibora	여섯, 육	yeoseot, yuk	olti
+ko_q4_7	erkak	A1	ibora	일곱, 칠	ilgop, chil	yetti
+ko_q4_8	erkak	A1	ibora	여덟, 팔	yeodeol, pal	sakkiz
+ko_q4_9	erkak	A1	ibora	아홉, 구	ahop, gu	toʻqqiz
+ko_q4_10	erkak	A1	ibora	열, 십	yeol, sip	oʻn
+ko_q4_11	erkak	A1	ibora	영	yeong	nol
+ko_q4_12	erkak	A1	ibora	숫자	sutja	son
+ko_q4_13	erkak	A1	ibora	스물, 이십	seumul, isip	yigirma
+ko_q4_14	erkak	A1	ibora	서른, 삼십	seoreun, samsip	oʻttiz
+ko_q4_15	erkak	A1	ibora	마흔, 사십	maheun, sasip	qirq
+ko_q4_16	erkak	A1	ibora	쉰, 오십	swin, osip	ellik
+ko_q4_17	erkak	A1	ibora	예순, 육십	yesun, yuksip	oltmish
+ko_q4_18	erkak	A1	ibora	일흔, 칠십	ilheun, chilsip	yetmish
+ko_q4_19	erkak	A1	ibora	여든, 팔십	yeodeun, palsip	sakson
+ko_q4_20	erkak	A1	ibora	아흔, 구십	aheun, gusip	toʻqson
+ko_q4_23	erkak	A1	ibora	열하나, 십일	yeolhana, sibil	oʻn bir
+ko_q4_24	erkak	A1	ibora	스물다섯, 이십오	seumuldaseot, isibo	yigirma besh
+ko_q4_26	erkak	A1	ibora	나이	nai	yosh
+ko_q4_28	erkak	A1	ibora	저는 서른 살이에요.	jeoneun seoreun sarieyo.	Oʻttiz yoshdaman.
+ko_q5_8	erkak	A1	ibora	달걀	dalgyal	tuxum
+ko_q5_9	erkak	A1	ibora	치즈	chijeu	pishloq
+ko_q5_10	erkak	A1	ibora	쌀, 밥	ssal, bap	guruch
+ko_q5_13	erkak	A1	ibora	원해요	wonhaeyo	xohlayman
+ko_q5_14	erkak	A1	ibora	차를 마시고 싶어요.	chareul masigo sipeoyo.	Choy xohlayman.
+ko_q5_15	erkak	A1	ibora	물 한 잔 주세요.	mul han jan juseyo.	Bitta suv, iltimos.
+ko_q5_16	erkak	A1	ibora	무엇을 드릴까요?	mueoseul deurilkkayo?	Nima xohlaysiz?
+ko_q5_17	erkak	A1	ibora	설탕 없이 주세요.	seoltang eopsi juseyo.	Shakarsiz boʻlsin.
+ko_q5_19	erkak	A1	ibora	좋아해요	joahaeyo	yaxshi koʻraman
+ko_q5_20	erkak	A1	ibora	커피를 좋아해요.	keopireul joahaeyo.	Qahvani yaxshi koʻraman.
+ko_q5_21	erkak	A1	ibora	안 좋아해요	an joahaeyo	yaxshi koʻrmayman
+ko_q5_22	erkak	A1	ibora	배고픈	baegopeun	och
+ko_q5_23	erkak	A1	ibora	배가 고파요.	baega gopayo.	Qornim och.
+ko_q5_24	erkak	A1	ibora	목이 말라요.	mogi mallayo.	Chanqadim.
+ko_q5_25	erkak	A1	ibora	아침 식사	achim siksa	nonushta
+ko_q5_26	erkak	A1	ibora	점심 식사	jeomsim siksa	tushlik
+ko_q5_27	erkak	A1	ibora	저녁 식사	jeonyeok siksa	kechki ovqat
+ko_q5_28	erkak	A1	ibora	맛있는	masinneun	mazali
+ko_q5_29	erkak	A1	ibora	맛있게 드세요!	masitge deuseyo!	Yoqimli ishtaha!
+ko_q5_30	erkak	A1	ibora	계산서 주세요.	gyesanseo juseyo.	Hisobni bering, iltimos.
+ko_q6_5	erkak	A1	ibora	흰색	huinsaek	oq
+ko_q6_8	erkak	A1	ibora	펜, 연필	pen, yeonpil	qalam, ruchka
+ko_q6_10	erkak	A1	ibora	전화기	jeonhwagi	telefon
+ko_q6_14	erkak	A1	ibora	저것	jeogeot	shu, anavi
+ko_q6_15	erkak	A1	ibora	이것은 뭐예요?	igeoseun mwoyeyo?	Bu nima?
+ko_q6_16	erkak	A1	ibora	이것은 책이에요.	igeoseun chaegieyo.	Bu kitob.
+ko_q6_17	erkak	A1	ibora	이것은 책이 아니에요.	igeoseun chaegi anieyo.	Bu kitob emas.
+ko_q6_18	erkak	A1	ibora	이것은 무슨 색이에요?	igeoseun museun saegieyo?	Bu qanaqa rangda?
+ko_q6_19	erkak	A1	ibora	큰	keun	katta
+ko_q6_20	erkak	A1	ibora	작은	jageun	kichik
+ko_q6_21	erkak	A1	ibora	새로운	saeroun	yangi
+ko_q6_22	erkak	A1	ibora	오래된	oraedoen	eski
+ko_q6_23	erkak	A1	ibora	예쁜	yeppeun	chiroyli, yaxshi
+ko_q6_24	erkak	A1	ibora	나쁜	nappeun	yomon
+ko_q6_25	erkak	A1	ibora	제 전화기는 새것이에요.	je jeonhwagineun saegeosieyo.	Telefonim yangi.
+ko_q6_26	erkak	A1	ibora	검은색 자동차	geomeunsaek jadongcha	qora mashina
+ko_q6_27	erkak	A1	ibora	자동차	jadongcha	mashina
+ko_q6_28	erkak	A1	ibora	책상	chaeksang	stol
+ko_q6_29	erkak	A1	ibora	의자	uija	stul
+ko_q6_30	erkak	A1	ibora	아주 예쁜	aju yeppeun	juda chiroyli
+ko_q7_5	erkak	A1	ibora	날, 일	nal, il	kun
+ko_q7_6	erkak	A1	ibora	주	ju	hafta
+ko_q7_15	erkak	A1	ibora	정오	jeongo	tush payti
+ko_q7_17	erkak	A1	ibora	밤	bam	tun
+ko_q7_18	erkak	A1	ibora	달, 월	dal, wol	oy (yilning)
+ko_q7_19	erkak	A1	ibora	년, 해	nyeon, hae	yil
+ko_q7_22	erkak	A1	ibora	일곱 시 반이에요.	ilgop si banieyo.	Soat yetti yarim.
+ko_q7_23	erkak	A1	ibora	몇 시에 해요?	myeot sie haeyo?	Soat nechada?
+ko_q7_24	erkak	A1	ibora	여덟 시에 해요.	yeodeol sie haeyo.	Soat sakkizda.
+ko_q7_26	erkak	A1	ibora	오늘은 무슨 요일이에요?	oneureun museun yoirieyo?	Bugun haftaning qaysi kuni?
+ko_q7_28	erkak	A1	ibora	일찍	iljjik	erta
+ko_q7_29	erkak	A1	ibora	늦게	neutge	kech
+ko_q8_3	erkak	A1	ibora	부엌	bueok	oshxona
+ko_q8_4	erkak	A1	ibora	욕실	yoksil	hammom, vannaxona
+ko_q8_5	erkak	A1	ibora	문	mun	eshik
+ko_q8_6	erkak	A1	ibora	창문	changmun	deraza
+ko_q8_7	erkak	A1	ibora	침대	chimdae	karavot, oʻrin
+ko_q8_8	erkak	A1	ibora	옷장	otjang	shkaf
+ko_q8_9	erkak	A1	ibora	냉장고	naengjanggo	muzlatkich
+ko_q8_10	erkak	A1	ibora	카펫	kapet	gilam
+ko_q8_11	erkak	A1	ibora	전등	jeondeung	chiroq
+ko_q8_12	erkak	A1	ibora	정원, 마당	jeongwon, madang	hovli, bogʻ
+ko_q8_13	erkak	A1	ibora	어디	eodi	qayerda
+ko_q8_16	erkak	A1	ibora	부엌이 어디예요?	bueoki eodiyeyo?	Oshxona qayerda?
+ko_q8_17	erkak	A1	ibora	책이 책상 위에 있어요.	chaegi chaeksang wie isseoyo.	Kitob stolda.
+ko_q8_18	erkak	A1	ibora	집에 누가 있어요?	jibe nuga isseoyo?	Uyda kim bor?
+ko_q8_19	erkak	A1	ibora	위에	wie	ustida
+ko_q8_20	erkak	A1	ibora	아래에	araee	ostida
+ko_q8_21	erkak	A1	ibora	옆에	yeope	yonida
+ko_q8_22	erkak	A1	ibora	안에	ane	ichida
+ko_q8_23	erkak	A1	ibora	가방이 책상 아래에 있어요.	gabangi chaeksang araee isseoyo.	Sumka stolning ostida.
+ko_q8_24	erkak	A1	ibora	열쇠가 가방 안에 있어요.	yeolsoega gabang ane isseoyo.	Kalit sumkaning ichida.
+ko_q8_25	erkak	A1	ibora	살아요	sarayo	yashayman
+ko_q8_26	erkak	A1	ibora	어디에 살아요?	eodie sarayo?	Qayerda yashaysiz?
+ko_q8_27	erkak	A1	ibora	저는 타슈켄트에 살아요.	jeoneun tasyukenteue sarayo.	Toshkentda yashayman.
+ko_q8_28	erkak	A1	ibora	층	cheung	qavat
+ko_q8_29	erkak	A1	ibora	우리 집은 삼 층에 있어요.	uri jibeun sam cheunge isseoyo.	Uyim uchinchi qavatda.
+ko_q8_30	erkak	A1	ibora	들어오세요.	deureooseyo.	Marhamat, ichkariga kiring.
+ko_q9_4	erkak	A1	ibora	가격	gagyeok	narx
+ko_q9_5	erkak	A1	ibora	싼	ssan	arzon
+ko_q9_6	erkak	A1	ibora	비싼	bissan	qimmat
+ko_q9_7	erkak	A1	ibora	이것은 얼마예요?	igeoseun eolmayeyo?	Bu necha pul?
+ko_q9_9	erkak	A1	ibora	할인돼요?	harindwaeyo?	Chegirma bormi?
+ko_q9_10	erkak	A1	ibora	조금 깎아 주실 수 있어요?	jogeum kkakka jusil su isseoyo?	Biroz arzonroq boʻladimi?
+ko_q9_12	erkak	A1	ibora	원피스	wonpiseu	koʻylak (ayollar)
+ko_q9_14	erkak	A1	ibora	재킷	jaekit	kurtka, pidjak
+ko_q9_16	erkak	A1	ibora	신발 사이즈	sinbal saijeu	oyoq kiyim oʻlchami
+ko_q9_17	erkak	A1	ibora	도와드릴까요?	dowadeurilkkayo?	Yordam bera olamanmi?
+ko_q9_18	erkak	A1	ibora	그냥 구경하고 있어요.	geunyang gugyeonghago isseoyo.	Shunchaki qarayapman.
+ko_q9_20	erkak	A1	ibora	이걸로 할게요.	igeollo halgeyo.	Buni olaman.
+ko_q9_21	erkak	A1	ibora	다른 색도 있어요?	dareun saekdo isseoyo?	Boshqa rangi bormi?
+ko_q9_22	erkak	A1	ibora	사십이 사이즈 있어요?	sasibi saijeu isseoyo?	Qirq ikkinchi oʻlcham bormi?
+ko_q9_24	erkak	A1	ibora	카드	kadeu	karta
+ko_q9_25	erkak	A1	ibora	현금이에요, 카드예요?	hyeongeumieyo, kadeuyeyo?	Naqdmi yoki karta?
+ko_q9_27	erkak	A1	ibora	열린	yeollin	ochiq
+ko_q9_28	erkak	A1	ibora	닫힌	datin	yopiq
+ko_q10_1	erkak	A1	ibora	거리	geori	koʻcha
+ko_q10_6	erkak	A1	ibora	이슬람 사원	iseullam sawon	masjid
+ko_q10_11	erkak	A1	ibora	정류장	jeongnyujang	bekat
+ko_q10_15	erkak	A1	ibora	똑바로	ttokbaro	toʻgʻri
+ko_q10_16	erkak	A1	ibora	가까운	gakkaun	yaqin
+ko_q10_17	erkak	A1	ibora	먼	meon	uzoq
+ko_q10_18	erkak	A1	ibora	모퉁이	motungi	burchak, muyulish
+ko_q10_19	erkak	A1	ibora	실례합니다, 호텔이 어디예요?	sillyehamnida, hoteri eodiyeyo?	Kechirasiz, mehmonxona qayerda?
+ko_q10_21	erkak	A1	ibora	오른쪽으로 도세요.	oreunjjogeuro doseyo.	Oʻngga buriling.
+ko_q10_22	erkak	A1	ibora	왼쪽으로 도세요.	oenjjogeuro doseyo.	Chapga buriling.
+ko_q10_24	erkak	A1	ibora	아니요, 아주 가까워요.	aniyo, aju gakkawoyo.	Yoʻq, juda yaqin.
+ko_q10_25	erkak	A1	ibora	가고 있어요	gago isseoyo	ketyapman, boryapman
+ko_q10_26	erkak	A1	ibora	학교에 가고 있어요.	hakgyoe gago isseoyo.	Maktabga ketyapman.
+ko_q10_27	erkak	A1	ibora	어디 가세요?	eodi gaseyo?	Qayerga ketyapsiz?
+ko_q10_28	erkak	A1	ibora	공항으로 가 주세요.	gonghangeuro ga juseyo.	Aeroportga, iltimos.
+ko_q10_29	erkak	A1	ibora	표	pyo	chipta
 ko_u1_1	erkak	A1	suhbat	안녕하세요! 저는 아지즈예요. 이름이 뭐예요?	annyeonghaseyo! jeoneun ajijeuyeyo. ireumi mwoyeyo?	Salom! Men Azizman. Ismingiz nima?
 ko_u1_2	ayol	A1	suhbat	저는 마디나예요. 반가워요.	jeoneun madinayeyo. bangawoyo.	Mening ismim Madina. Xursandman.
 ko_u1_3	erkak	A1	suhbat	저도 반가워요. 어디에서 왔어요?	jeodo bangawoyo. eodieseo wasseoyo?	Men ham. Qayerliksiz?
@@ -610,6 +791,147 @@ ko_503	erkak	A2	ibora	조금 깎아 주세요.	jogeum kkakka juseyo	Ozgina chegi
 ko_504	erkak	A2	ibora	이거 고장 났어요.	igeo gojang nasseoyo	Bu buzuq ekan.
 ko_505	erkak	A2	ibora	교환할 수 있어요?	gyohwanhal su isseoyo	Almashtirsam boʻladimi?
 ko_506	erkak	A2	ibora	환불해 주세요.	hwanbulhae juseyo	Pulini qaytarib bering.
+ko_q11_1	erkak	A2	ibora	잠에서 깨다	jameseo kkaeda	uygʻonmoq
+ko_q11_3	erkak	A2	ibora	옷을 입다	oseul ipda	kiyinmoq
+ko_q11_7	erkak	A2	ibora	아침 일곱 시에 일어나요.	achim ilgop sie ireonayo.	Ertalab yettida turaman.
+ko_q11_9	erkak	A2	ibora	버스로 출근해요.	beoseuro chulgeunhaeyo.	Ishga avtobusda boraman.
+ko_q11_10	erkak	A2	ibora	저녁에 집에 돌아와요.	jeonyeoge jibe dorawayo.	Kechqurun uyga qaytaman.
+ko_q11_12	erkak	A2	ibora	아침마다 차를 마셔요.	achimmada chareul masyeoyo.	Ertalablari choy ichaman.
+ko_q11_18	erkak	A2	ibora	드물게	deumulge	kamdan-kam
+ko_q11_19	erkak	A2	ibora	저는 커피를 안 마셔요.	jeoneun keopireul an masyeoyo.	Qahva ichmayman.
+ko_q11_20	erkak	A2	ibora	저는 절대 지각하지 않아요.	jeoneun jeoldae jigakaji anayo.	Hech qachon kechikmayman.
+ko_q11_21	erkak	A2	ibora	운동해요?	undonghaeyo?	Sport bilan shugʻullanasanmi?
+ko_q11_23	erkak	A2	ibora	저는 책을 읽어요.	jeoneun chaegeul ilgeoyo.	Kitob oʻqiyman.
+ko_q11_24	erkak	A2	ibora	저는 음악을 들어요.	jeoneun eumageul deureoyo.	Musiqa tinglayman.
+ko_q12_1	erkak	A2	ibora	뭐 하고 있어요?	mwo hago isseoyo?	Nima qilyapsan?
+ko_q12_4	erkak	A2	ibora	텔레비전을 보고 있어요.	tellebijeoneul bogo isseoyo.	Televizor koʻryapman.
+ko_q12_5	erkak	A2	ibora	아이들이 자고 있어요.	aideuri jago isseoyo.	Bolalar uxlayapti.
+ko_q12_6	erkak	A2	ibora	우리는 너를 기다리고 있어.	urineun neoreul gidarigo isseo.	Seni kutyapmiz.
+ko_q12_8	erkak	A2	ibora	이야기하다	iyagihada	gaplashmoq, gapirmoq
+ko_q12_10	erkak	A2	ibora	여보세요, 누구세요?	yeoboseyo, nuguseyo?	Alo, kimsiz?
+ko_q12_11	erkak	A2	ibora	알리 씨 계세요?	alli ssi gyeseyo?	Ali aka oʻsha yerdami?
+ko_q12_14	erkak	A2	ibora	통화 중이에요.	tonghwa jungieyo.	Liniya band.
+ko_q12_15	erkak	A2	ibora	잠시만요.	jamsimanyo.	Bir daqiqa, iltimos.
+ko_q12_16	erkak	A2	ibora	배터리가 다 되어 가요.	baeteoriga da doeeo gayo.	Quvvatim tugayapti.
+ko_q12_17	erkak	A2	ibora	메시지를 보낼게요.	mesijireul bonaelgeyo.	Xabar yozaman.
+ko_q12_18	erkak	A2	ibora	목소리가 안 들려요.	moksoriga an deullyeoyo.	Ovozing eshitilmayapti.
+ko_q12_19	erkak	A2	ibora	열쇠를 찾고 있어요.	yeolsoereul chatgo isseoyo.	Kalitimni qidiryapman.
+ko_q12_20	erkak	A2	ibora	한국어를 배우고 있어요.	hangugeoreul baeugo isseoyo.	Turk tilini oʻrganyapman.
+ko_q12_22	erkak	A2	ibora	어디 가고 있어요?	eodi gago isseoyo?	Qayerga ketyapsan?
+ko_q12_23	erkak	A2	ibora	비가 오고 있어요.	biga ogo isseoyo.	Yomgʻir yogʻyapti.
+ko_q12_24	erkak	A2	ibora	네 말을 이해 못 하겠어.	ne mareul ihae mot hagesseo.	Seni tushunmayapman.
+ko_q13_6	erkak	A2	ibora	말했어요	malhaesseoyo	aytdim
+ko_q13_11	erkak	A2	ibora	아주 피곤했어요.	aju pigonhaesseoyo.	Juda charchadim.
+ko_q13_12	erkak	A2	ibora	일찍 잤어요.	iljjik jasseoyo.	Erta yotdim.
+ko_q13_16	erkak	A2	ibora	지난주에 우리는 이스탄불에 갔어요.	jinanjue urineun iseutanbure gasseoyo.	Oʻtgan hafta Istanbulga bordik.
+ko_q13_17	erkak	A2	ibora	마음에 들었어요?	maeume deureosseoyo?	Yoqdimi?
+ko_q13_18	erkak	A2	ibora	아주 마음에 들었어요.	aju maeume deureosseoyo.	Juda yoqdi.
+ko_q13_19	erkak	A2	ibora	그 사람은 안 왔어요.	geu sarameun an wasseoyo.	Kelmadi.
+ko_q13_20	erkak	A2	ibora	이해 못 했어요.	ihae mot haesseoyo.	Tushunmadim.
+ko_q13_24	erkak	A2	ibora	날씨가 좋았어요.	nalssiga joasseoyo.	Havo yaxshi edi.
+ko_q14_2	erkak	A2	ibora	올 거예요	ol geoyeyo	kelaman (kelasida)
+ko_q14_4	erkak	A2	ibora	내일 일할 거예요.	naeil ilhal geoyeyo.	Ertaga ishlayman.
+ko_q14_5	erkak	A2	ibora	휴가 때 바다에 갈 거예요.	hyuga ttae badae gal geoyeyo.	Taʼtilda dengizga boramiz.
+ko_q14_6	erkak	A2	ibora	그 사람은 안 올 거예요.	geu sarameun an ol geoyeyo.	Kelmaydi. (kelasida)
+ko_q14_9	erkak	A2	ibora	아마	ama	balki, ehtimol
+ko_q14_10	erkak	A2	ibora	꼭	kkok	albatta, aniq
+ko_q14_11	erkak	A2	ibora	준비하다	junbihada	tayyorlamoq
+ko_q14_12	erkak	A2	ibora	결정하다	gyeoljeonghada	qaror qilmoq
+ko_q14_13	erkak	A2	ibora	저랑 같이 갈래요?	jeorang gachi gallaeyo?	Men bilan borasanmi?
+ko_q14_14	erkak	A2	ibora	갑시다!	gapsida!	Qani, ketdik!
+ko_q14_15	erkak	A2	ibora	여섯 시에 만나요.	yeoseot sie mannayo.	Soat oltida uchrashaylik.
+ko_q14_16	erkak	A2	ibora	기꺼이요.	gikkeoiyo.	Juda xohlayman.
+ko_q14_17	erkak	A2	ibora	아쉽지만 못 가요.	aswipjiman mot gayo.	Afsuski, bora olmayman.
+ko_q14_18	erkak	A2	ibora	다음에요.	daeumeyo.	Boshqa payt.
+ko_q14_21	erkak	A2	ibora	손님	sonnim	mehmon
+ko_q14_24	erkak	A2	ibora	축하합니다!	chukahamnida!	Tabriklayman!
+ko_q15_2	erkak	A2	ibora	더운	deoun	issiq
+ko_q15_3	erkak	A2	ibora	추운	chuun	sovuq
+ko_q15_4	erkak	A2	ibora	해	hae	quyosh
+ko_q15_11	erkak	A2	ibora	날씨가 어때요?	nalssiga eottaeyo?	Havo qanday?
+ko_q15_12	erkak	A2	ibora	오늘은 아주 추워요.	oneureun aju chuwoyo.	Bugun havo juda sovuq.
+ko_q15_14	erkak	A2	ibora	가장	gajang	eng
+ko_q15_15	erkak	A2	ibora	더 큰	deo keun	kattaroq
+ko_q15_16	erkak	A2	ibora	가장 아름다운	gajang areumdaun	eng chiroyli
+ko_q15_18	erkak	A2	ibora	이것이 더 싸요.	igeosi deo ssayo.	Bu arzonroq.
+ko_q15_22	erkak	A2	ibora	호수	hosu	koʻl
+ko_q15_23	erkak	A2	ibora	튀르키예에서 가장 큰 도시는 이스탄불이에요.	twireukiyeeseo gajang keun dosineun iseutanburieyo.	Turkiyaning eng katta shahri Istanbul.
+ko_q16_5	erkak	A2	ibora	손, 팔	son, pal	qoʻl
+ko_q16_6	erkak	A2	ibora	발, 다리	bal, dari	oyoq
+ko_q16_7	erkak	A2	ibora	환자, 아픈	hwanja, apeun	kasal, bemor
+ko_q16_8	erkak	A2	ibora	통증	tongjeung	ogʻriq
+ko_q16_11	erkak	A2	ibora	독감	dokgam	gripp
+ko_q16_13	erkak	A2	ibora	어디가 아프세요?	eodiga apeuseyo?	Nimangiz ogʻriyapti?
+ko_q16_15	erkak	A2	ibora	열이 나요.	yeori nayo.	Isitmam bor.
+ko_q16_16	erkak	A2	ibora	몸이 안 좋아요.	momi an joayo.	Oʻzimni yaxshi his qilmayapman.
+ko_q16_17	erkak	A2	ibora	병원에 가 보셔야 해요.	byeongwone ga bosyeoya haeyo.	Shifokorga borishing kerak.
+ko_q16_18	erkak	A2	ibora	빨리 나으세요!	ppalli naeuseyo!	Tuzalib keting!
+ko_q16_19	erkak	A2	ibora	이 약을 하루에 두 번 드세요.	i yageul harue du beon deuseyo.	Bu dorini kuniga ikki marta iching.
+ko_q16_20	erkak	A2	ibora	식사 후에요.	siksa hueyo.	Ovqatdan keyin.
+ko_q16_22	erkak	A2	ibora	쉬셔야 해요.	swisyeoya haeyo.	Dam olishingiz kerak.
+ko_q16_23	erkak	A2	ibora	건강한	geonganghan	sogʻlom
+ko_q17_2	erkak	A2	ibora	종업원	jongeobwon	ofitsiant
+ko_q17_4	erkak	A2	ibora	유리잔	yurijan	stakan
+ko_q17_7	erkak	A2	ibora	빈자리 있어요?	binjari isseoyo?	Boʻsh stol bormi?
+ko_q17_8	erkak	A2	ibora	메뉴판 좀 주시겠어요?	menyupan jom jusigesseoyo?	Menyuni olsam boʻladimi?
+ko_q17_9	erkak	A2	ibora	무엇을 추천하세요?	mueoseul chucheonhaseyo?	Nimani tavsiya qilasiz?
+ko_q17_10	erkak	A2	ibora	저는 렌틸콩 수프로 할게요.	jeoneun rentilkong supeuro halgeyo.	Men yasmiq shoʻrvasi olay.
+ko_q17_12	erkak	A2	ibora	음료는 뭐로 하시겠어요?	eumnyoneun mworo hasigesseoyo?	Ichimlikka nima olasiz?
+ko_q17_13	erkak	A2	ibora	단	dan	shirin
+ko_q17_14	erkak	A2	ibora	매운	maeun	achchiq
+ko_q17_15	erkak	A2	ibora	짠	jjan	shoʻr
+ko_q17_16	erkak	A2	ibora	신선한	sinseonhan	yangi, barra
+ko_q17_17	erkak	A2	ibora	고기 없는 음식 있어요?	gogi eomneun eumsik isseoyo?	Goʻshtsiz biror narsa bormi?
+ko_q17_19	erkak	A2	ibora	국이 식었어요.	gugi sigeosseoyo.	Shoʻrva sovib qolibdi.
+ko_q17_20	erkak	A2	ibora	이건 주문 안 했어요.	igeon jumun an haesseoyo.	Men buni soʻramagan edim.
+ko_q17_21	erkak	A2	ibora	계산서 좀 주시겠어요?	gyesanseo jom jusigesseoyo?	Hisobni olsak boʻladimi?
+ko_q17_22	erkak	A2	ibora	계산서가 잘못됐어요.	gyesanseoga jalmotdwaesseoyo.	Hisobda xato bor.
+ko_q17_23	erkak	A2	ibora	잔돈은 괜찮아요.	jandoneun gwaenchanayo.	Qaytimi kerak emas.
+ko_q17_24	erkak	A2	ibora	다 아주 좋았어요.	da aju joasseoyo.	Hammasi juda yaxshi edi.
+ko_q18_2	erkak	A2	ibora	직장	jikjang	ish joyi
+ko_q18_4	erkak	A2	ibora	고객	gogaek	mijoz
+ko_q18_5	erkak	A2	ibora	회의	hoeui	yigʻilish
+ko_q18_8	erkak	A2	ibora	제 가게가 있어요.	je gagega isseoyo.	Oʻz doʻkonim bor.
+ko_q18_10	erkak	A2	ibora	전화기를 수리해요.	jeonhwagireul surihaeyo.	Telefon tuzataman.
+ko_q18_11	erkak	A2	ibora	일자리를 찾고 있어요.	iljarireul chatgo isseoyo.	Ish qidiryapman.
+ko_q18_13	erkak	A2	ibora	할 수 있어요	hal su isseoyo	qila olaman
+ko_q18_14	erkak	A2	ibora	할 수 없어요	hal su eopseoyo	qila olmayman
+ko_q18_15	erkak	A2	ibora	한국어를 할 수 있어요.	hangugeoreul hal su isseoyo.	Turkcha gapira olaman.
+ko_q18_17	erkak	A2	ibora	가야 해요.	gaya haeyo.	Ketishim kerak.
+ko_q18_18	erkak	A2	ibora	이것을 끝내야 해요.	igeoseul kkeunnaeya haeyo.	Buni tugatishim kerak.
+ko_q18_22	erkak	A2	ibora	대답	daedap	javob
+ko_q18_24	erkak	A2	ibora	다시 말씀해 주시겠어요?	dasi malsseumhae jusigesseoyo?	Takrorlay olasizmi?
+ko_q19_2	erkak	A2	ibora	여행 가방	yeohaeng gabang	chamadon
+ko_q19_3	erkak	A2	ibora	비행편	bihaengpyeon	parvoz
+ko_q19_7	erkak	A2	ibora	비행기가 몇 시에 출발해요?	bihaenggiga myeot sie chulbalhaeyo?	Samolyot soat nechada uchadi?
+ko_q19_8	erkak	A2	ibora	제 비행기가 연착됐어요.	je bihaenggiga yeonchakdwaesseoyo.	Samolyotim kechikdi.
+ko_q19_9	erkak	A2	ibora	제 여행 가방이 없어졌어요.	je yeohaeng gabangi eopseojyeosseoyo.	Chamadonim yoʻqoldi.
+ko_q19_11	erkak	A2	ibora	탑승구가 몇 번이에요?	tapseungguga myeot beonieyo?	Chiqish darvozasi qaysi?
+ko_q19_14	erkak	A2	ibora	이인실로 주세요.	iinsillo juseyo.	Ikki kishilik xona kerak.
+ko_q19_15	erkak	A2	ibora	사흘 밤 묵을 거예요.	saheul bam mugeul geoyeyo.	Uch kecha qolaman.
+ko_q19_16	erkak	A2	ibora	아침 식사가 포함돼요?	achim siksaga pohamdwaeyo?	Nonushta kiradimi?
+ko_q19_17	erkak	A2	ibora	인터넷 비밀번호가 뭐예요?	inteonet bimilbeonhoga mwoyeyo?	Internet paroli nima?
+ko_q19_18	erkak	A2	ibora	방을 볼 수 있어요?	bangeul bol su isseoyo?	Xonani koʻrsam boʻladimi?
+ko_q19_19	erkak	A2	ibora	도와주시겠어요?	dowajusigesseoyo?	Menga yordam bera olasizmi?
+ko_q19_23	erkak	A2	ibora	제 한국어는 서툴러요.	je hangugeoneun seotulleoyo.	Turk tilim yaxshi emas.
+ko_q19_24	erkak	A2	ibora	천천히 말씀해 주시겠어요?	cheoncheonhi malsseumhae jusigesseoyo?	Sekinroq gapira olasizmi?
+ko_q20_2	erkak	A2	ibora	소매	somae	chakana
+ko_q20_5	erkak	A2	ibora	화물, 소포	hwamul, sopo	yuk, joʻnatma
+ko_q20_7	erkak	A2	ibora	도매가가 얼마예요?	domaegaga eolmayeyo?	Ulgurji narxi qancha?
+ko_q20_8	erkak	A2	ibora	최소 수량이 몇 개예요?	choeso suryangi myeot gaeyeyo?	Eng kamida necha dona?
+ko_q20_9	erkak	A2	ibora	백 개가 필요해요.	baek gaega piryohaeyo.	Yuz dona kerak.
+ko_q20_10	erkak	A2	ibora	어떤 색이 있어요?	eotteon saegi isseoyo?	Qaysi ranglari bor?
+ko_q20_11	erkak	A2	ibora	샘플을 보내 주실 수 있어요?	saempeureul bonae jusil su isseoyo?	Namuna yubora olasizmi?
+ko_q20_12	erkak	A2	ibora	품질이 어때요?	pumjiri eottaeyo?	Sifati qanday?
+ko_q20_13	erkak	A2	ibora	언제 준비돼요?	eonje junbidwaeyo?	Qachon tayyor boʻladi?
+ko_q20_14	erkak	A2	ibora	배송은 얼마나 걸려요?	baesongeun eolmana geollyeoyo?	Yetkazib berish qancha vaqt oladi?
+ko_q20_15	erkak	A2	ibora	우즈베키스탄으로 배송돼요?	ujeubekiseutaneuro baesongdwaeyo?	Oʻzbekistonga joʻnatasizmi?
+ko_q20_16	erkak	A2	ibora	돈을 어떻게 보내면 돼요?	doneul eotteoke bonaemyeon dwaeyo?	Pulni qanday yuboray?
+ko_q20_17	erkak	A2	ibora	절반은 지금, 절반은 나중에요.	jeolbaneun jigeum, jeolbaneun najungeyo.	Yarmi hozir, yarmi keyin.
+ko_q20_18	erkak	A2	ibora	영수증을 발행해 주실 수 있어요?	yeongsujeungeul balhaenghae jusil su isseoyo?	Hisob-faktura yozib berasizmi?
+ko_q20_19	erkak	A2	ibora	이 상품은 불량이에요.	i sangpumeun bullyangieyo.	Bu tovar buzuq chiqdi.
+ko_q20_21	erkak	A2	ibora	최저가가 얼마예요?	choejeogaga eolmayeyo?	Oxirgi narxi qancha?
+ko_q20_22	erkak	A2	ibora	좋아요, 그렇게 하죠!	joayo, geureoke hajyo!	Kelishdik!
 ko_u9_1	ayol	A2	suhbat	아지즈 씨, 주말에 뭐 했어요?	ajijeu ssi, jumare mwo haesseoyo?	Aziz, dam olish kunlari nima qildingiz?
 ko_u9_2	erkak	A2	suhbat	친구들하고 산에 갔어요.	chingudeulhago sane gasseoyo.	Doʻstlarim bilan toqqa bordim.
 ko_u9_3	ayol	A2	suhbat	좋았겠네요! 날씨는 어땠어요?	joatgenneyo! nalssineun eottaesseoyo?	Zoʻr! Havo qanday edi?
@@ -853,6 +1175,120 @@ ko_650	erkak	B1	ibora	티끌 모아 태산.	tikkeul moa taesan	Tomchilab koʻl b
 ko_651	erkak	B1	ibora	고생 끝에 낙이 온다.	gosaeng kkeute nagi onda	Mehnatning tagi rohat.
 ko_652	erkak	B1	ibora	백문이 불여일견.	baengmuni buryeoilgyeon	Yuz marta eshitgandan bir marta koʻrgan yaxshi.
 ko_653	erkak	B1	ibora	천 리 길도 한 걸음부터.	cheon ri gildo han georeumbuteo	Ming chaqirimlik yoʻl bir qadamdan boshlanadi.
+ko_q21_1	erkak	B1	ibora	한국에 가 본 적 있어요?	hanguge ga bon jeok isseoyo?	Hech Turkiyaga borganmisan?
+ko_q21_2	erkak	B1	ibora	거기에 두 번 가 봤어요.	geogie du beon ga bwasseoyo.	Ikki marta borganman.
+ko_q21_3	erkak	B1	ibora	평생 바다를 본 적이 없어요.	pyeongsaeng badareul bon jeogi eopseoyo.	Umrimda dengiz koʻrmaganman.
+ko_q21_4	erkak	B1	ibora	어렸을 때 시골에서 살았어요.	eoryeosseul ttae sigoreseo sarasseoyo.	Bolaligimda qishloqda yashardim.
+ko_q21_5	erkak	B1	ibora	우리는 여름마다 할아버지 댁에 가곤 했어요.	urineun yeoreummada harabeoji daege gagon haesseoyo.	Ilgari har yoz bobomnikiga borardik.
+ko_q21_6	erkak	B1	ibora	그날을 절대 잊지 않을 거예요.	geunareul jeoldae itji aneul geoyeyo.	Oʻsha kunni hech unutmayman.
+ko_q21_9	erkak	B1	ibora	그 순간	geu sungan	oʻsha payt
+ko_q21_11	erkak	B1	ibora	결국	gyeolguk	oxirida, nihoyat
+ko_q21_12	erkak	B1	ibora	기억하다	gieokada	eslamoq
+ko_q21_13	erkak	B1	ibora	제가 왔을 때 그들은 이미 떠났어요.	jega wasseul ttae geudeureun imi tteonasseoyo.	Men kelganimda ular ketib boʻlgan edi.
+ko_q21_14	erkak	B1	ibora	길을 걷다가 그 사람을 봤어요.	gireul geotdaga geu sarameul bwasseoyo.	Yoʻlda ketayotib uni koʻrdim.
+ko_q21_15	erkak	B1	ibora	문을 열고 깜짝 놀랐어요.	muneul yeolgo kkamjjak nollasseoyo.	Eshikni ochdim va hayron qoldim.
+ko_q21_16	erkak	B1	ibora	알고 보니 모두 저를 기다리고 있었어요.	algo boni modu jeoreul gidarigo isseosseoyo.	Aslida hammasi meni kutayotgan ekan.
+ko_q21_17	erkak	B1	ibora	우리는 많이 웃었어요.	urineun mani useosseoyo.	Juda kuldik.
+ko_q21_18	erkak	B1	ibora	너도 거기 있었으면 좋았을 텐데.	neodo geogi isseosseumyeon joasseul tende.	Qani edi, sen ham oʻsha yerda boʻlsang.
+ko_q22_2	erkak	B1	ibora	네 생각에는	ne saenggageneun	seningcha
+ko_q22_3	erkak	B1	ibora	당신 말이 맞아요	dangsin mari majayo	haqsan
+ko_q22_4	erkak	B1	ibora	동의해요	donguihaeyo	qoʻshilaman
+ko_q22_5	erkak	B1	ibora	동의하지 않아요	donguihaji anayo	qoʻshilmayman
+ko_q22_6	erkak	B1	ibora	잘 모르겠어요	jal moreugesseoyo	ishonchim komil emas
+ko_q22_8	erkak	B1	ibora	네 말에 동의하지만 문제가 하나 있어요.	ne mare donguihajiman munjega hana isseoyo.	Senga qoʻshilaman, lekin bitta muammo bor.
+ko_q22_9	erkak	B1	ibora	저한테는 너무 비싸요.	jeohanteneun neomu bissayo.	Menga qolsa, juda qimmat.
+ko_q22_10	erkak	B1	ibora	어떻게 생각해요?	eotteoke saenggakaeyo?	Nima deb oʻylaysan?
+ko_q22_11	erkak	B1	ibora	네 말이 맞을 수도 있어요.	ne mari majeul sudo isseoyo.	Haq boʻlishing mumkin.
+ko_q22_12	erkak	B1	ibora	그런 생각은 한 번도 못 해 봤어요.	geureon saenggageun han beondo mot hae bwasseoyo.	Bu haqda umuman oʻylamagan ekanman.
+ko_q22_17	erkak	B1	ibora	예를 들어	yereul deureo	masalan
+ko_q22_18	erkak	B1	ibora	게다가	gedaga	buning ustiga
+ko_q22_19	erkak	B1	ibora	비싸지만 품질이 좋아요.	bissajiman pumjiri joayo.	Qimmat, lekin sifatli.
+ko_q22_21	erkak	B1	ibora	늦어서 사과드려요.	neujeoseo sagwadeuryeoyo.	Kechikdim, shuning uchun uzr soʻrayman.
+ko_q22_22	erkak	B1	ibora	어려워도 포기하지 않을 거예요.	eoryeowodo pogihaji aneul geoyeyo.	Qiyin boʻlsa ham voz kechmayman.
+ko_q22_24	erkak	B1	ibora	주제를 바꾸지 맙시다.	jujereul bakkuji mapsida.	Mavzuni oʻzgartirmaylik.
+ko_q23_1	erkak	B1	ibora	만약	manyak	agar
+ko_q23_2	erkak	B1	ibora	시간이 있으면 갈게요.	sigani isseumyeon galgeyo.	Vaqtim boʻlsa, kelaman.
+ko_q23_4	erkak	B1	ibora	도움이 필요하면 전화해.	doumi piryohamyeon jeonhwahae.	Yordam kerak boʻlsa, qoʻngʻiroq qil.
+ko_q23_5	erkak	B1	ibora	돈이 있으면 집을 살 텐데.	doni isseumyeon jibeul sal tende.	Pulim boʻlsa, uy olardim.
+ko_q23_6	erkak	B1	ibora	내가 너라면 받아들일 거야.	naega neoramyeon badadeuril geoya.	Oʻrningda boʻlsam, rozi boʻlardim.
+ko_q23_7	erkak	B1	ibora	조언	joeon	tavsiya
+ko_q23_8	erkak	B1	ibora	시도하다	sidohada	sinab koʻrmoq
+ko_q23_9	erkak	B1	ibora	주의하다	juuihada	eʼtibor bermoq
+ko_q23_10	erkak	B1	ibora	포기하다	pogihada	voz kechmoq
+ko_q23_11	erkak	B1	ibora	성공하다	seonggonghada	uddalamoq
+ko_q23_12	erkak	B1	ibora	서두르다	seodureuda	shoshilmoq
+ko_q23_13	erkak	B1	ibora	전문가에게 물어보는 게 좋겠어요.	jeonmungaege mureoboneun ge jokesseoyo.	Mutaxassis bilan maslahatlashsang yaxshi boʻladi.
+ko_q23_14	erkak	B1	ibora	서두르지 말고 잘 생각해 봐.	seodureuji malgo jal saenggakae bwa.	Shoshilma, yaxshilab oʻyla.
+ko_q23_15	erkak	B1	ibora	이렇게 하면 안 돼.	ireoke hamyeon an dwae.	Buni qilmasliging kerak.
+ko_q23_16	erkak	B1	ibora	해 보지 않으면 몰라.	hae boji aneumyeon molla.	Sinab koʻrmasdan bila olmaysan.
+ko_q23_17	erkak	B1	ibora	몸조심해.	momjosimhae.	Oʻzingni ehtiyot qil.
+ko_q23_18	erkak	B1	ibora	걱정하지 마, 다 잘될 거야.	geokjeonghaji ma, da jaldoel geoya.	Xavotir olma, hammasi yaxshi boʻladi.
+ko_q24_1	erkak	B1	ibora	행복한	haengbokan	baxtli
+ko_q24_2	erkak	B1	ibora	슬픈	seulpeun	xafa
+ko_q24_3	erkak	B1	ibora	화난	hwanan	jahli chiqqan
+ko_q24_4	erkak	B1	ibora	들뜬	deultteun	hayajonli
+ko_q24_5	erkak	B1	ibora	긴장한	ginjanghan	asabiy, tarang
+ko_q24_6	erkak	B1	ibora	자랑스러운	jarangseureoun	magʻrur, faxrlangan
+ko_q24_7	erkak	B1	ibora	왜 슬퍼?	wae seulpeo?	Nega xafasan?
+ko_q24_8	erkak	B1	ibora	나한테 화났어?	nahante hwanasseo?	Mendan jahling chiqdimi?
+ko_q24_9	erkak	B1	ibora	네가 자랑스러워.	nega jarangseureowo.	Sen bilan faxrlanaman.
+ko_q24_10	erkak	B1	ibora	아주 설레요.	aju seolleyo.	Juda hayajondaman.
+ko_q24_11	erkak	B1	ibora	보고 싶어.	bogo sipeo.	Seni sogʻindim.
+ko_q24_12	erkak	B1	ibora	그래서 아주 기뻐요.	geuraeseo aju gippeoyo.	Bundan juda xursand boʻldim.
+ko_q24_13	erkak	B1	ibora	미안해, 몰랐어.	mianhae, mollasseo.	Aybga buyurma, bilmagan edim.
+ko_q24_14	erkak	B1	ibora	상처 주려던 건 아니었어.	sangcheo juryeodeon geon anieosseo.	Seni ranjitmoqchi emas edim.
+ko_q24_16	erkak	B1	ibora	난 항상 네 곁에 있어.	nan hangsang ne gyeote isseo.	Doim yoningdaman.
+ko_q24_17	erkak	B1	ibora	슬퍼하지 마, 다 지나갈 거야.	seulpeohaji ma, da jinagal geoya.	Xafa boʻlma, oʻtib ketadi.
+ko_q24_18	erkak	B1	ibora	삼가 조의를 표합니다.	samga jouireul pyohamnida.	Taʼziya bildiraman.
+ko_q25_1	erkak	B1	ibora	소식, 뉴스	sosik, nyuseu	yangilik, xabar
+ko_q25_3	erkak	B1	ibora	출처	chulcheo	manba
+ko_q25_4	erkak	B1	ibora	진실	jinsil	haqiqat, haqiqiy
+ko_q25_6	erkak	B1	ibora	공유하다	gongyuhada	ulashmoq
+ko_q25_7	erkak	B1	ibora	그 소식 들었어?	geu sosik deureosseo?	Xabarni eshitdingmi?
+ko_q25_8	erkak	B1	ibora	그 사람이 내일 온다고 했어요.	geu sarami naeil ondago haesseoyo.	Ertaga kelishini aytdi.
+ko_q25_9	erkak	B1	ibora	그 사람이 저한테 기다리라고 했어요.	geu sarami jeohante gidarirago haesseoyo.	Menga kutishimni aytdi.
+ko_q25_10	erkak	B1	ibora	그 사람이 어디에 사는지 몰라요.	geu sarami eodie saneunji mollayo.	Qayerda yashashini bilmayman.
+ko_q25_12	erkak	B1	ibora	이게 사실이라고 생각하지 않아요.	ige sasirirago saenggakaji anayo.	Buni toʻgʻri deb oʻylamayman.
+ko_q25_13	erkak	B1	ibora	방송	bangsong	efir, koʻrsatuv
+ko_q25_14	erkak	B1	ibora	소셜 미디어	sosyeol midieo	ijtimoiy tarmoq
+ko_q25_15	erkak	B1	ibora	팔로우하다	pallouhada	kuzatib bormoq
+ko_q25_16	erkak	B1	ibora	댓글을 달다	daetgeureul dalda	izoh yozmoq
+ko_q25_17	erkak	B1	ibora	인터넷에서 읽은 걸 다 믿지 마.	inteoneseseo ilgeun geol da mitji ma.	Internetda oʻqigan hamma narsangga ishonma.
+ko_q25_18	erkak	B1	ibora	출처를 확인했어?	chulcheoreul hwaginhaesseo?	Manbasini tekshirdingmi?
+ko_q26_3	erkak	B1	ibora	지원하다	jiwonhada	ariza bermoq
+ko_q26_6	erkak	B1	ibora	졸업하다	joreopada	bitirmoq (oʻqishni)
+ko_q26_7	erkak	B1	ibora	자기소개를 해 주시겠어요?	jagisogaereul hae jusigesseoyo?	Oʻzingiz haqingizda biroz gapirib berasizmi?
+ko_q26_8	erkak	B1	ibora	오 년째 장사를 하고 있어요.	o nyeonjjae jangsareul hago isseoyo.	Besh yildan beri savdo qilaman.
+ko_q26_9	erkak	B1	ibora	전에는 가게에서 일했어요.	jeoneneun gageeseo ilhaesseoyo.	Ilgari doʻkonda ishlaganman.
+ko_q26_10	erkak	B1	ibora	왜 이 일을 하고 싶으세요?	wae i ireul hago sipeuseyo?	Nega bu ishni xohlaysiz?
+ko_q26_11	erkak	B1	ibora	새로운 것을 배우고 싶어요.	saeroun geoseul baeugo sipeoyo.	Yangi narsalar oʻrganmoqchiman.
+ko_q26_12	erkak	B1	ibora	언제 시작할 수 있어요?	eonje sijakal su isseoyo?	Qachon boshlay olasiz?
+ko_q26_15	erkak	B1	ibora	정규직	jeonggyujik	toʻliq stavka
+ko_q26_16	erkak	B1	ibora	근무 시간	geunmu sigan	ish vaqti
+ko_q26_17	erkak	B1	ibora	월급은 얼마예요?	wolgeubeun eolmayeyo?	Maosh qancha boʻladi?
+ko_q27_4	erkak	B1	ibora	연결, 링크	yeongyeol, ringkeu	ulanish, havola
+ko_q27_5	erkak	B1	ibora	업로드하다, 설치하다	eoprodeuhada, seolchihada	yuklamoq
+ko_q27_6	erkak	B1	ibora	삭제하다	sakjehada	oʻchirib tashlamoq
+ko_q27_7	erkak	B1	ibora	휴대폰 화면이 깨졌어요.	hyudaepon hwamyeoni kkaejyeosseoyo.	Telefonimning ekrani sindi.
+ko_q27_10	erkak	B1	ibora	껐다가 다시 켜 보셨어요?	kkeotdaga dasi kyeo bosyeosseoyo?	Oʻchirib yoqib koʻrdingizmi?
+ko_q27_12	erkak	B1	ibora	내일까지 될 거예요.	naeilkkaji doel geoyeyo.	Ertagacha tayyor boʻladi.
+ko_q27_13	erkak	B1	ibora	보증	bojeung	kafolat
+ko_q27_15	erkak	B1	ibora	백업하다	baegeopada	zaxira nusxa olmoq
+ko_q27_16	erkak	B1	ibora	업데이트하다	eopdeiteuhada	yangilamoq
+ko_q27_17	erkak	B1	ibora	사진을 잃고 싶지 않아요.	sajineul ilko sipji anayo.	Suratlarim oʻchib ketmasin.
+ko_q27_18	erkak	B1	ibora	이 부품은 교체해야 해요.	i bupumeun gyochehaeya haeyo.	Bu qism almashtirilishi kerak.
+ko_q28_4	erkak	B1	ibora	존중	jonjung	hurmat
+ko_q28_5	erkak	B1	ibora	대접하다	daejeopada	mehmon qilmoq, tortmoq
+ko_q28_6	erkak	B1	ibora	지역의	jiyeogui	mahalliy, oʻsha joyga xos
+ko_q28_7	erkak	B1	ibora	즐거운 명절 보내세요!	jeulgeoun myeongjeol bonaeseyo!	Bayramingiz muborak!
+ko_q28_8	erkak	B1	ibora	손님에게 차를 대접해요.	sonnimege chareul daejeopaeyo.	Mehmonga choy tortiladi.
+ko_q28_9	erkak	B1	ibora	집에 들어갈 때 신발을 벗어요.	jibe deureogal ttae sinbareul beoseoyo.	Uyga kirishda oyoq kiyim yechiladi.
+ko_q28_11	erkak	B1	ibora	다시 만날 때까지요.	dasi mannal ttaekkajiyo.	Koʻrishguncha.
+ko_q28_13	erkak	B1	ibora	오늘 할 일을 내일로 미루지 마라.	oneul hal ireul naeillo miruji mara.	Bugungi ishni ertaga qoldirma.
+ko_q28_14	erkak	B1	ibora	백지장도 맞들면 낫다.	baekjijangdo matdeulmyeon natda.	Yolgʻiz otning changi chiqmas.
+ko_q28_15	erkak	B1	ibora	어려울 때 친구가 진짜 친구다.	eoryeoul ttae chinguga jinjja chinguda.	Doʻst ogʻir kunda bilinadi.
+ko_q28_16	erkak	B1	ibora	잘 두면 언젠가 쓸 데가 있어요.	jal dumyeon eonjenga sseul dega isseoyo.	Saqlab qoʻygan narsang bir kun kerak boʻladi.
+ko_q28_17	erkak	B1	ibora	말 한마디로 천 냥 빚도 갚는다.	mal hanmadiro cheon nyang bitdo gamneunda.	Shirin soʻz ilonni inidan chiqaradi.
 ko_u17_1	ayol	B1	suhbat	자기소개를 해 주세요.	jagisogaereul hae juseyo.	Oʻzingiz haqingizda biroz gapirib bering.
 ko_u17_2	erkak	B1	suhbat	저는 오 년 동안 판매 일을 했습니다.	jeoneun o nyeon dongan panmae ireul haetseumnida.	Men besh yildan beri savdo sohasida ishlayman.
 ko_u17_3	ayol	B1	suhbat	왜 직장을 옮기려고 하세요?	wae jikjangeul omgiryeogo haseyo?	Nega ishingizni oʻzgartirmoqchisiz?

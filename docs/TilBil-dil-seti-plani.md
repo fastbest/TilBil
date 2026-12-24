@@ -2,44 +2,53 @@
 
 24 Aralık 2026
 
-**Hedef:** Duolingo'nun ana dil setini TilBil'de de sunmak. Farkımız: Özbekçe konuşanlar ve B2+'ya kadar Arapça.
+**Hedef:** Duolingo'nun ana dil setini TilBil'de de sunmak ve Orta Asya dillerini eklemek. Farkımız: Özbekçe, Kazakça, Kırgızca ve Tacikçe konuşanlar.
 
-**Kapsam:** 4 konuşulan dil, 12 öğrenilen dil, 45 kurs.
+**Kapsam:** 7 konuşulan dil, 16 öğrenilen dil, 105 kurs.
 
 | Durum | Kurs sayısı |
 |---|---|
 | Açık | 4 |
-| Metni hazır, uygulamada kapalı | 41 |
-| **Toplam** | **45** |
+| Metni hazır, uygulamada kapalı | 101 |
+| **Toplam** | **105** |
 
 ## 1. Kurs tablosu
 
 - ✅ Uygulamada açık
 - 📝 Metni hazır, uygulamada kapalı
+- ⬜ Yazılmadı
 - — Kendi dili
 
-| Öğrenilen dil | Özbekçeden | Türkçeden | Rusçadan | İngilizceden |
-|---|---|---|---|---|
-| Arapça | ✅ | ✅ | ✅ | ✅ |
-| İngilizce | 📝 | 📝 | 📝 | — |
-| Türkçe | 📝 | — | 📝 | 📝 |
-| Rusça | 📝 | 📝 | — | 📝 |
-| Korece | 📝 | 📝 | 📝 | 📝 |
-| Almanca | 📝 | 📝 | 📝 | 📝 |
-| Fransızca | 📝 | 📝 | 📝 | 📝 |
-| İspanyolca | 📝 | 📝 | 📝 | 📝 |
-| İtalyanca | 📝 | 📝 | 📝 | 📝 |
-| Portekizce | 📝 | 📝 | 📝 | 📝 |
-| Çince | 📝 | 📝 | 📝 | 📝 |
-| Japonca | 📝 | 📝 | 📝 | 📝 |
+| Öğrenilen dil | Özbekçeden | Türkçeden | Rusçadan | İngilizceden | Kazakçadan | Kırgızcadan | Tacikçeden |
+|---|---|---|---|---|---|---|---|
+| Arapça | ✅ | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
+| İngilizce | 📝 | 📝 | 📝 | — | 📝 | 📝 | 📝 |
+| Türkçe | 📝 | — | 📝 | 📝 | 📝 | 📝 | 📝 |
+| Rusça | 📝 | 📝 | — | 📝 | 📝 | 📝 | 📝 |
+| Korece | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 |
+| Almanca | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 |
+| Fransızca | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 |
+| İspanyolca | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 |
+| İtalyanca | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 |
+| Portekizce | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 |
+| Çince | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 |
+| Japonca | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 |
+| Özbekçe | — | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 |
+| Lehçe | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 |
+| Farsça | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 |
+| Hintçe | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 |
 
 Metinler A1'den B2+'ya kadar yazıldı. Dili iyi bilen biri henüz okumadı.
+
+**Kazakça, Kırgızca ve Tacikçe kurslarda eksik olanlar**
+- Dil bilgisi notları ve harf dersi açıklamaları bu dillere çevrilmedi. Şimdilik Rusçası gösterilebilir.
+- Arapça kursun çevirisi yok: Arapça ayrı bir ders listesi kullanıyor.
 
 ## 2. Duolingo ile karşılaştırma
 
 | Konuşulan dil | Duolingo'daki kurslar | Bizim farkımız |
 |---|---|---|
-| Özbekçe | Hiç yok | 12 kursun hepsi |
+| Özbekçe | Hiç yok | 15 kursun hepsi |
 | Türkçe | 9 dil B2, Rusça A1 | Arapça, B2+'ya kadar Rusça |
 | Rusça | 9 dil B2 | Arapça, Türkçe |
 | İngilizce | Yaklaşık 40 kurs; Arapça ve Türkçe A1, Rusça A2 | Arapça, Türkçe ve Rusça B2+'ya kadar |
@@ -48,16 +57,16 @@ Metinler A1'den B2+'ya kadar yazıldı. Dili iyi bilen biri henüz okumadı.
 
 ## 3. Maliyetin kuralı
 
-**Ses, öğrenilen dile bağlıdır; konuşulan dile bağlı değildir.** Almanca sesler bir kez üretilir, Özbekçe, Türkçe, Rusça ve İngilizce konuşanların dördü de aynı sesi dinler. Yani 45 kurs için 45 değil, 12 ses seti gerekir.
+**Ses, öğrenilen dile bağlıdır; konuşulan dile bağlı değildir.** Almanca sesler bir kez üretilir, Özbekçe, Türkçe, Rusça ve İngilizce konuşanların dördü de aynı sesi dinler. Yani 105 kurs için 105 değil, 16 ses seti gerekir.
 
 ### Seslendirilecek karakterler
 
 | Dil | A1 kelime ve cümle | Tamamı (A1–B2+) |
 |---|---|---|
-| İngilizce | Hazır | 34.050 |
+| İngilizce | 1.389 | 40.693 |
 | Türkçe | 2.370 | 31.401 |
-| Rusça | 2.642 | 32.884 |
-| Korece | 1.032 | 16.016 |
+| Rusça | 3.755 | 38.030 |
+| Korece | 2.113 | 19.517 |
 | Almanca | 3.280 | 38.021 |
 | Fransızca | 3.182 | 38.324 |
 | İspanyolca | 3.043 | 34.576 |
@@ -65,9 +74,13 @@ Metinler A1'den B2+'ya kadar yazıldı. Dili iyi bilen biri henüz okumadı.
 | Portekizce | 2.957 | 34.000 |
 | Çince | 999 | 10.239 |
 | Japonca | 2.051 | 16.460 |
-| **Toplam** | **24.470** | **320.659** |
+| Özbekçe | 2.705 | 32.770 |
+| Lehçe | 2.815 | 32.657 |
+| Farsça | 2.223 | 28.423 |
+| Hintçe | 2.514 | 30.702 |
+| **Toplam** | **38.310** | **460.501** |
 
-Sayılar `TilBil-ses-metinleri.xlsx` dosyasından alındı. Arapça ve İngilizce A1'in sesi hazır, burada sayılmadı.
+Sayılar `TilBil-ses-metinleri.xlsx` dosyasından alındı. Arapça ve İngilizce A1'in sesi hazır, burada sayılmadı. İngilizce, Rusça ve Korecede yaklaşık 15.000 karakter yalnızca Kazakça, Kırgızca ve Tacikçe kurslar içindir.
 
 Metin yazmak ElevenLabs kredisi harcamaz.
 
@@ -99,10 +112,14 @@ Ses: yaklaşık 5.400 karakter.
 5. **İspanyolca**
 6. **İtalyanca**
 7. **Portekizce**
+8. **Lehçe:** Polonya'da çalışmak isteyenler
+9. **Farsça**
+10. **Hintçe**
+11. **Özbekçe:** sesi ayrıca çözülmeli, ElevenLabs'ın Özbekçe desteği denenmeli veya bir insan kaydetmeli
 
 Metinler hazır. Her dilin önce metni okutulur, sonra sesi seçilir, sonra açılır. Sıralama bir öneridir; kullanıcı isteğine göre değişebilir.
 
-Ses: yaklaşık 18.400 karakter.
+Ses: yaklaşık 28.700 karakter.
 
 ### Aşama 4: Üst seviyeler
 - [ ] A2, B1, B2, B2+ sırayla
@@ -142,7 +159,7 @@ Diyaloglar ve B2 metinleri ortaktır: yeni bir dil için baştan yazılmaz, o di
 
 ## 8. Sonraki fırsat
 
-Duolingo listesinde Kazakça da görünmüyor. Kazakça konuşanlar için yalnızca çeviri gerekir, yeni ses gerekmez. 12 dilin hepsi 12 yeni kurs demektir.
+Kazakça, Kırgızca ve Tacikçe konuşanlar için kurslar yeni ders sesi gerektirmez, yalnızca çeviri ister. Çeviriler hazır. Sıradaki aday Azerbaycanca olabilir.
 
 ## Kaynaklar
 

@@ -43,10 +43,19 @@ def kurs(til):
             for b in ("lugat", "suhbat", "matn", "togri", "munozara"):
                 for g in m[b]: q.append((g["id"], JK[g.get("k", "M")], m["cefr"], {"lugat": "ibora", "togri": "mashq", "munozara": "mashq"}.get(b, b), g["matn"], r(g), g["uz"]))
     return q
+def umumiy(til):
+    """kk/ky/tg uchun ochiladigan en, ru, ko kurslarining umumiy roʻyxatdagi qoʻshimcha gaplari"""
+    import sys; sys.path.insert(0, os.path.join(D, "yangi")); import qurish as Q
+    U = L("../eng" if til == "en" else til, "umumiy.json"); r = []
+    for n, u in enumerate(Q.U, 1):
+        for i, g in enumerate((g for d in u["d"] for g in d), 1): k = "%d_%d" % (n, i); r.append(("%s_q%s" % (til, k), "erkak", u["cefr"][:2], "ibora", U[k]["matn"], U[k].get("oq", ""), g["uz"]))
+    return r
+def tayyor_en():
+    return {("erkak", toza(l.split("|")[1].strip(), "en")): "a1_" + l.split("|")[0].strip() for l in open(os.path.join(D, "../eng/a1.txt"), encoding="utf-8") if "|" in l and l[0] not in "#@"}
 S = {}; TAR = ["A1", "A2", "B1", "B2", "B2+"]
 for til in ("en", "tr", "ru", "ko", "de", "fr", "es", "it", "pt", "zh", "ja", "uz", "pl", "fa", "hi"):
-    bor = {}; R = []; bir = []
-    for i, o, d, t, m, oq, uz, *ov in kurs(til):
+    bor = tayyor_en() if til == "en" else {}; R = []; bir = []
+    for i, o, d, t, m, oq, uz, *ov in kurs(til) + (umumiy(til) if til in ("en", "ru", "ko") else []):
         s = ov and ov[0] or toza(m, til, oq); assert s and not re.search(r"\d", s), (til, i, m)
         if (o, s) in bor: bir.append((i, bor[o, s])); continue
         bor[o, s] = i; R.append((i, o, d, t, s, oq, uz))
