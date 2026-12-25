@@ -24,7 +24,7 @@
     window.TILBIL_TIL = til;
     var qosh = ["kk", "ky", "tg"].indexOf(til) >= 0 && ["en", "tr", "ru", "ko"].indexOf(k) >= 0; // bu tillar uchun umumiy darslar
     f = ["kurs/" + k + "/" + (qosh ? "umum" : "data") + ".js", "kurs/t/" + til + ".js", "kurs/" + k + "/" + til + ".js", "kurs/almashtir.js", "tarjima.js", "ui.js"];
-  } else f = ["data.js", "suhbat.js", "qollanma.js", "tarjima.js", "variantlar.js", "ui.js"].concat(["kk", "ky", "tg"].indexOf(til) >= 0 ? ["kurs/ar/" + til + ".js"] : []);
+  } else f = ["data.js", "suhbat.js", "hikoya.js", "qollanma.js", "tarjima.js", "variantlar.js", "ui.js"].concat(["kk", "ky", "tg"].indexOf(til) >= 0 ? ["kurs/ar/" + til + ".js"] : []);
   document.write(f.map(function (x) { return '<script src="' + x + '"><\/script>'; }).join(""));
 })();
 </script>
