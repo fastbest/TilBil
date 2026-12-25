@@ -1470,6 +1470,35 @@
     orqaga = function () { modalRoot.innerHTML = ""; orqaga = eski; return true; };
   }
 
+  // ===== Xato haqida xabar (xato.js: kun davomida toʻplanadi, bir marta yuboriladi) =====
+  function xm(i) { var x = TILBIL_XATO_UI.matn(S.til || "uz", i); return (S.til || "uz") === "uz" && S.alifbo === "kirill" ? kirill(x) : x; }
+  function xatoTugma(joy, it) {
+    if (!joy || !it) return;
+    var b = el('<button class="xato-tugma">' + ik("flag") + '<span>' + xm(0) + '</span></button>');
+    b.onclick = function () { xatoOyna(it); }; joy.appendChild(b);
+  }
+  function xatoOyna(it) {
+    var eski = orqaga, tanl = null, U = TILBIL_XATO_UI, p = el('<div class="parda"><div class="varaq xato-oyna"' + (S.til === "fa" || S.til === "ar" ? ' dir="rtl"' : "") + '><h3>' + xm(1) + '</h3><p><span class="ar">' + it.ar + '</span> — ' + esc(t(it.uz)) + '</p>' +
+      U.turlar.map(function (x, i) { return '<button class="tanlov" aria-pressed="false" data-x="' + x[0] + '"><span class="bayroq">' + ik(x[1]) + '</span><span>' + xm(i + 2) + '</span></button>'; }).join("") +
+      '<textarea maxlength="' + U.IZOH + '" aria-label="' + esc(xm(6)) + '" placeholder="' + esc(xm(6)) + '"></textarea><div class="xato-ogoh" aria-live="polite"></div>' +
+      '<button class="tugma" data-s>' + xm(7) + '</button><button class="tugma oq" data-y>' + xm(10) + '</button></div></div>');
+    function yop() { modalRoot.innerHTML = ""; orqaga = eski; return true; }
+    modalRoot.innerHTML = ""; modalRoot.appendChild(p); orqaga = yop;
+    p.onclick = function (e) { if (e.target === p) yop(); };
+    $$(".tanlov", p).forEach(function (b) { b.onclick = function () {
+      tanl = b.getAttribute("data-x"); $(".xato-ogoh", p).textContent = "";
+      $$(".tanlov", p).forEach(function (y) { y.classList.toggle("tanlangan", y === b); y.setAttribute("aria-pressed", y === b); });
+    }; });
+    $("[data-y]", p).onclick = yop;
+    $("[data-s]", p).onclick = function () {
+      if (!tanl) { $(".xato-ogoh", p).textContent = xm(8); return; }
+      var tm = document.createElement("div"); tm.innerHTML = it.ar;
+      if (!U.qosh({ kurs: KURS, til: S.til || "uz", id: it.id || "", tur: tanl, asl: tm.textContent.slice(0, 300), tarjima: String(t(it.uz)).slice(0, 300), izoh: $("textarea", p).value.trim().slice(0, U.IZOH) })) return;
+      $(".varaq", p).innerHTML = '<div class="xabar-ikon">' + ik("circle-check") + '</div><h3 style="text-align:center">' + xm(9) + '</h3><button class="tugma">' + xm(10) + '</button>';
+      $(".tugma", p).onclick = yop;
+    };
+  }
+
   // --- Lug'at ---
   // ===== Alifbo: yodlanganlik foizi va harflar jadvali =====
   function harflarRoyxat() { return D.items.filter(function (x) { return x.harfnom; }).map(function (x) { return x.id; }); }
@@ -1932,6 +1961,7 @@
       f.className = "fikr-panel " + (ok ? "ok" : "yoq");
       f.innerHTML = '<b>' + (ok ? t("Toʻgʻri!") : t("Toʻgʻri javob:")) + '</b><div class="ar">' + q.ar + '</div><div>' + esc(t(q.uz)) + '</div>' +
         '<button class="tugma" id="davom">' + t("Davom etish") + '</button>';
+      f.insertBefore(el('<div class="xato-qator"></div>'), f.firstChild); xatoTugma($(".xato-qator", f), q);
       if ($("#tekshir")) $("#tekshir").style.display = "none";
       $("#davom").onclick = function () { n++; chizS(); };
     }
@@ -2151,6 +2181,7 @@
         var past = $("#past"); past.className = "dars-past " + (ok ? "togri" : "xato");
         past.innerHTML = '<div class="natija-sarlavha">' + ik(ok ? "circle-check" : "circle-x") + ' ' + t(ok ? "Barakalla!" : "Notoʻgʻri") + '</div>' +
           '<div class="natija-matn"><span class="ar">' + sv.x.ar + '</span> — ' + esc(t(sv.x.uz)) + '</div><button class="tugma" id="tekshir">' + t("Davom etish") + '</button>';
+        xatoTugma($(".natija-sarlavha", past), sv.x);
         $("#tekshir").onclick = function () { si++; savol(); };
       };
     }
@@ -2295,6 +2326,7 @@
           return '<button data-r="' + r + '" class="' + ((S.rang || "yashil") === r ? "on" : "") + '" style="background:' + RANGLAR[r] + '"></button>'; }).join("") + '</div>')) +
       guruh(t("Maʼlumotlar"),
         qator(t("Zaxira nusxa"), havola("zaxira-s", t("Saqlash / tiklash"))) +
+        qator(xm(11), '<small>' + xm(12).replace("{n}", TILBIL_XATO_UI.soni()) + '</small>') +
         (EN ? "" : qator(t("Ovozlarni tekshirish"), havola("ovoz-tek", t("Ochish"))))) +
       '<button class="havola pf-tozala" id="tozala">' + t("Taraqqiyotni oʻchirish") + '</button>' +
       '<div class="pf-versiya">TilBil · sinov versiyasi</div>' +
@@ -2945,6 +2977,7 @@
       if (qayta.sozlar) qayta.sozlar = aralash(qayta.sozlar);
       if (!L.sakrash && L.afsona == null) L.navbat.push(qayta);
     }
+    xatoTugma($(".natija-sarlavha", past), it);
     if ($("#nega")) $("#nega").onclick = function () { qollanmaOyna(unitKalit(it.id)); };
     $("#davom").onclick = function () {
       L.navbat.shift();

@@ -103,6 +103,11 @@ public class MainActivity extends Activity {
             i.putExtra(Intent.EXTRA_SUBJECT, sarlavha);
             runOnUiThread(() -> startActivity(Intent.createChooser(i, sarlavha)));
         }
+        /** Xato xabariga qoʻshiladigan ilova versiyasi. */
+        @JavascriptInterface
+        public String versiya() {
+            try { return getPackageManager().getPackageInfo(getPackageName(), 0).versionName; } catch (Exception e) { return ""; }
+        }
         @JavascriptInterface
         public void ranglar(final String fon, final boolean qora) {
             runOnUiThread(() -> {

@@ -1250,3 +1250,12 @@ html[dir=rtl] .ik.yonli{transform:scaleX(-1)}
 html[dir=rtl] .vz-bar span,html[dir=rtl] .cefr{direction:ltr;unicode-bidi:isolate}
 html[dir=rtl] body.kurs-en .mavzu-karta .nom .ar,html[dir=rtl] body.kurs-en .mavzu-bosh .ar{text-align:right}
 html[dir=rtl] .dr-chip b{direction:ltr;unicode-bidi:isolate}
+
+/* Xato haqida xabar */
+.xato-tugma{margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 10px;background:none;border:0;border-radius:12px;color:inherit;font:inherit;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px;flex:none;max-width:55%}
+.xato-tugma .ik,.natija-sarlavha .xato-tugma .ik{width:18px;height:18px;vertical-align:0;flex:none}
+.xato-qator{display:flex}
+.xato-oyna{max-height:92vh;overflow:auto;text-align:start}
+.xato-oyna .tanlov{width:100%;min-height:52px;padding:8px 12px;margin-bottom:8px;text-align:start}
+.xato-oyna textarea{font-family:inherit;font-size:15px}
+.xato-ogoh{color:var(--qizil-q);font-weight:700;font-size:14px;min-height:22px;margin-bottom:6px}
