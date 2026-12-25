@@ -11,12 +11,16 @@ J = lambda *p: json.load(open(os.path.join(D, *p), encoding="utf-8"))
 import contextlib, io
 with contextlib.redirect_stdout(io.StringIO()):
     import qurish as q
-ONA4 = ["uz", "tr", "ru", "en"]; ONA3 = ["kk", "ky", "tg"]; ONA = ONA4 + ONA3
+ONA4 = ["uz", "tr", "ru", "en"]; ONA3 = ["kk", "ky", "tg"]
+import importlib.util
+_s = importlib.util.spec_from_file_location("ona2_yasa", os.path.join(D, "ona2", "yasa.py")); Y2 = importlib.util.module_from_spec(_s); _s.loader.exec_module(Y2)
+YANGI = Y2.YANGI; ONAX = ONA3 + YANGI; ONA = ONA4 + ONAX   # ONAX: umumiy darslar bilan ishlaydigan ona tillari
+er = lambda d, t: d["en" if t in YANGI else "ru"]   # tarjimasi yoʻq boʻlsa
 RANG = ["#20B486", "#1CB0F6", "#CE82FF", "#FF9600", "#FF4B4B", "#2B70C9", "#00CD9C", "#E58A00", "#D9480F", "#7048E8"]
 qisqa = lambda s: re.sub(r"\s*[(（][^)）]*[)）]", "", s).strip()
 X = J("ilova_matn.json")     # boʻlim nomlari (tr), odam ismlari, daraja tavsiflari, umumiy yozuvlar
 QOSH = J("ona", "izoh.json") if os.path.exists(os.path.join(D, "ona", "izoh.json")) else {}   # kk/ky/tg qoida va harf izohlari
-O3 = {t: J("ona", t + ".json") for t in ONA3}; TN = J("ona", "til_nomi.json"); BOL = J("yangi", "bolak.json") if os.path.exists(os.path.join(D, "yangi", "bolak.json")) else {}
+O3 = {t: J("ona", t + ".json") for t in ONA3}; O3.update({t: Y2.umumiy(t, q) for t in YANGI}); QOSH.update({t: Y2.qoida(t) for t in YANGI}); TN = J("ona", "til_nomi.json"); BOL = J("yangi", "bolak.json") if os.path.exists(os.path.join(D, "yangi", "bolak.json")) else {}
 UM = {t: {} for t in ONA}    # umumiy tarjimalar
 def kiriting(T, k, v4): [T[t].__setitem__(k, v4[t]) for t in ONA4 if v4.get(t)]
 for n, u in enumerate(q.U, 1):
@@ -30,8 +34,9 @@ for n, m in enumerate(q.B2, 1):
     kiriting(UM, "b%d" % n, m["nom"])
     for b in ("lugat", "suhbat", "matn", "togri", "munozara", "yozma"):
         for g in m[b]: kiriting(UM, g["id"], g)
-for t in ONA3: UM[t].update(O3[t])
+for t in ONAX: UM[t].update(O3[t])
 for k, v in X["umumiy"].items(): [UM[t].__setitem__(k, v[t]) for t in ONA if t in v]
+for t in YANGI: UM[t].update(Y2.umumiy_yozuv(t))
 SUHBAT_JOY = {2: [1], 3: [2], 5: [3], 7: [4], 9: [5], 10: [6], 11: [7], 12: [8], 13: [9], 14: [14], 15: [16], 16: [10], 17: [11], 18: [15], 19: [12, 13], 20: [19], 21: [22], 22: [21], 23: [20], 25: [23], 26: [17], 27: [18], 28: [24]}
 EN_JOY = {2: [1], 3: [2], 5: [3], 7: [4], 9: [5], 10: [6], 11: [7], 12: [8], 13: [9], 15: [14], 16: [16], 17: [10], 18: [11], 19: [15], 20: [12, 13], 22: [22], 23: [21], 24: [20], 26: [23], 27: [17], 28: [18], 29: [19], 30: [24]}
 kj = lambda n: n if n is None else n + 2 if n <= 7 else n + 1
@@ -100,7 +105,7 @@ def qat(til, i, k, od, kalit, matn, g):
     return r
 OD = J("suhbat.json")["odamlar"]
 for a, o in OD.items():
-    kiriting(UM, "o_" + a, o["nom"]); [UM[t].__setitem__("o_" + a, X["odam"][a][t]) for t in ONA3]
+    kiriting(UM, "o_" + a, o["nom"]); [UM[t].__setitem__("o_" + a, X["odam"][a][t]) for t in ONA3]; [UM[t].__setitem__("o_" + a, Y2.N.ODAM[t][a]) for t in YANGI]
 CEFR = {c: "@c_" + c for c in ("A1", "A1+", "A2", "A2+", "B1", "B1+", "B2", "B2+")}
 def yoz(f, s):
     os.makedirs(os.path.dirname(f), exist_ok=True); open(f, "w", encoding="utf-8").write(s)
@@ -134,19 +139,20 @@ def umumiy_kurs(til, fayl):
                     k = "y_" + g["id"]
                     for t in ONA4:
                         if t in T: T[t][k] = g[t]
-                    for t in ONA3: T[t][k] = QOSH.get(t, {}).get(g["id"]) or (g["en"] if g.get("harf") else g["ru"])
+                    for t in ONAX:
+                        if t in T: T[t][k] = QOSH.get(t, {}).get(g["id"]) or (g["en"] if g.get("harf") else er(g, t))
                     e = band(til, g["id"], g["matn"], k, g); e["yoz"] = 1
                     if g.get("izoh"):
                         e["izoh"] = "@" + k + "i"
-                        for t in T: T[t][k + "i"] = g["izoh"][t] if t in g["izoh"] else QOSH.get(t, {}).get(g["id"] + "i") or g["izoh"]["ru"]
+                        for t in T: T[t][k + "i"] = g["izoh"][t] if t in g["izoh"] else QOSH.get(t, {}).get(g["id"] + "i") or er(g["izoh"], t)
                     if v["tur"] == "pinyin": e["ar"], e["oq"] = g["oq"], g["matn"]
                     L.append(e)
                 items += L
                 for a in range(0, len(L), 6 if len(L) % 6 != 1 else 7): dl.append([g["id"] for g in L[a:a + (6 if len(L) % 6 != 1 else 7)]])
-            for t in T: T[t]["y_" + v["id"]] = v["nom"].get(t) or QOSH.get(t, {}).get(v["id"]) or v["nom"]["ru"]
+            for t in T: T[t]["y_" + v["id"]] = v["nom"].get(t) or QOSH.get(t, {}).get(v["id"]) or er(v["nom"], t)
             units.append({"id": yid, "nom": "@y_" + v["id"], "rang": RANG[len(units) % 10], "ikon": "a-large-small", "cefr": "A1", "darslar": [a for a in dl if a]})
             if v["qoida"]:
-                for t in T: T[t]["yq_" + v["id"]] = v["qoida"].get(t) or QOSH.get(t, {}).get(v["id"] + "q") or v["qoida"]["ru"]
+                for t in T: T[t]["yq_" + v["id"]] = v["qoida"].get(t) or QOSH.get(t, {}).get(v["id"] + "q") or er(v["qoida"], t)
                 QL[yid] = {"sarlavha": "@y_" + v["id"], "qoidalar": [{"izoh": "@yq_" + v["id"], "misollar": []}]}
     top = {}
     for n, u in enumerate(q.U, 1):
@@ -166,6 +172,8 @@ def umumiy_kurs(til, fayl):
         units.append({"id": n, "nom": "@u%d" % n, "rang": RANG[len(units) % 10], "ikon": u["ikon"], "cefr": u["cefr"], "darslar": dl})
     for t in ONA3:
         for k, v in TN.get(til, {}).get(t, {}).items(): T[t][k] = v
+    for t in YANGI:
+        if t != til: T[t].update(Y2.N.toʻrt(t, til))
     if til == "en" or til == "ru":
         for t in ONA4:
             if t in T:
@@ -186,7 +194,7 @@ def umumiy_kurs(til, fayl):
     if K:
         for i, r in enumerate(K["qoidalar"], 1):
             j = r["joy"]; kal = {"b": "B2" if j[0] == "b" and q.B2[int(j[1:]) - 1]["cefr"] == "B2" else "B2+"}["b"] if j[0] == "b" else j; k = "q%d" % i
-            for t in T: T[t][k] = r["izoh"].get(t) or QOSH.get(t, {}).get("%s_q%d" % (til, i)) or r["izoh"]["ru"]
+            for t in T: T[t][k] = r["izoh"].get(t) or QOSH.get(t, {}).get("%s_q%d" % (til, i)) or er(r["izoh"], t)
             mis = []
             for a in r["misollar"]:
                 g = top.get(a) or top.get(qisqa(a))
@@ -236,7 +244,9 @@ for t in ONA: yoz(os.path.join(OUT, "t", t + ".js"), "window.TILBIL_TU=%s;\n" % 
 for til in ("uz", "de", "fr", "es", "it", "pt", "zh", "ja", "pl", "fa", "hi"):
     T, a, b = umumiy_kurs(til, "data.js"); tarjima_yoz(til, T); print(til, a, "band", b, "boʻlim")
 for til, joy in (("en", EN_JOY), ("tr", SUHBAT_JOY), ("ru", SUHBAT_JOY), ("ko", KO_JOY)):
-    T, a, b = oz_kurs(til, joy); T3, a3, b3 = umumiy_kurs(til, "umum.js"); T.update({t: T3[t] for t in ONA3}); tarjima_yoz(til, T); print(til, a, b, "| umumiy", a3, b3)
+    T, a, b = oz_kurs(til, joy); T3, a3, b3 = umumiy_kurs(til, "umum.js"); T.update({t: T3[t] for t in ONAX if t in T3}); tarjima_yoz(til, T); print(til, a, b, "| umumiy", a3, b3)
 for k, v in kam.items(): print("KAM", k, len(v), v[:4])
 hajm = sum(os.path.getsize(os.path.join(r, f)) for r, _, F in os.walk(OUT) for f in F); print("hajm %.1f MB" % (hajm / 1e6))
 import runpy; runpy.run_path(os.path.join(D, "ona", "arab_yasa.py"))   # kurs/ar/<kk|ky|tg>.js
+
+Y2.yoz_web({t: UM[t] for t in YANGI})   # kurs/ui, kurs/ar, kurs/nomlar.js

@@ -23,6 +23,7 @@
   // Kurslar oʻrtasida umumiy sozlamalar (til, mavzu, ovoz va h.k.)
   var UMUMIY = ["til", "alifbo", "ovoz", "qora", "rang", "effekt", "titroq", "yumshoq", "eslatma", "eslatmaVaqt", "eslatmaSorildi", "maqsad",
     "xp", "seriya", "oxirgiKun", "xpKun", "elmas", "muzlatgich", "muzKunlar", "yurak", "yurakVaqt", "tatil", "rozet", "avatar"]; // seriya, XP, olmos — hamma kurslar uchun bitta
+  var ONA2 = window.TILBIL_ONA2 || {}; // qoʻshimcha ona tillari (kurs/nomlar.js)
   function kursgaOt(k, til) {
     try {
       var bu = JSON.parse(localStorage.getItem(KALIT) || "{}"), kal = kalitNomi(k);
@@ -57,7 +58,7 @@
     try { localStorage.setItem(KALIT, JSON.stringify(S)); } catch (e) {}
     try { // eslatma va bosh ekran vidjeti uchun qisqa holat
       if (window.Android && Android.holat) Android.holat(JSON.stringify({ seriya: (S.oxirgiKun === bugun() || S.oxirgiKun === kecha()) ? S.seriya : 0,
-        oxirgiKun: S.oxirgiKun, xp: (S.xpKun || {})[bugun()] || 0, maqsad: S.maqsad || 20, tatil: !!(S.tatil && S.tatil.oxiri), til: ["kk", "ky", "tg"].indexOf(S.til) >= 0 ? "ru" : S.til || "uz" }));
+        oxirgiKun: S.oxirgiKun, xp: (S.xpKun || {})[bugun()] || 0, maqsad: S.maqsad || 20, tatil: !!(S.tatil && S.tatil.oxiri), til: ["kk", "ky", "tg"].indexOf(S.til) >= 0 ? "ru" : ONA2[S.til] ? "en" : S.til || "uz" }));
     } catch (e) {}
   }
 
@@ -135,7 +136,7 @@
   function t(s) {
     if (EN && EN_MATN[s]) s = EN_MATN[s];
     if (S.til && S.til !== "uz") {
-      var l = TR[S.til], z = S.til === "kk" || S.til === "ky" || S.til === "tg" ? TR.ru : null; if (!(l || z) || s == null) return s; l = l || {};
+      var l = TR[S.til], z = S.til === "kk" || S.til === "ky" || S.til === "tg" ? TR.ru : ONA2[S.til] ? TR.en : null; if (!(l || z) || s == null) return s; l = l || {};
       if (l[s] != null) return l[s];
       var q = String(s), tr = q.trim();
       if (tr !== q && l[tr] != null) return q.replace(tr, l[tr]);
@@ -148,14 +149,21 @@
   var TART = { en: { dars: "Lesson", suhbat: "Dialogue", "boʻlim": "Section", daraja: "Level" }, ru: { dars: "Урок", suhbat: "Диалог", "boʻlim": "Раздел", daraja: "Уровень" },
     tr: { dars: "Ders", suhbat: "Diyalog", "boʻlim": "Bölüm", daraja: "Seviye" },
     kk: { dars: "сабақ", suhbat: "диалог", "boʻlim": "бөлім", daraja: "деңгей" }, ky: { dars: "сабак", suhbat: "диалог", "boʻlim": "бөлүм", daraja: "деңгээл" }, tg: { dars: "Дарси", suhbat: "Муколамаи", "boʻlim": "Боби", daraja: "Сатҳи" } };
-  function tart(n, s) { if (S.til === "tr") return n + ". " + TART.tr[s]; if (S.til === "en" || S.til === "ru" || S.til === "tg") return TART[S.til][s] + " " + n; if (TART[S.til]) return n + "-" + TART[S.til][s]; return n + "-" + t(s); }
+  function tart(n, s) { if (ONA2[S.til]) return ONA2[S.til].tart[["dars", "suhbat", "boʻlim", "daraja"].indexOf(s)].replace("{n}", n); if (S.til === "tr") return n + ". " + TART.tr[s]; if (S.til === "en" || S.til === "ru" || S.til === "tg") return TART[S.til][s] + " " + n; if (TART[S.til]) return n + "-" + TART[S.til][s]; return n + "-" + t(s); }
   function oqT(s) {
     if (EN) return s || "";
     if (S.til === "ru") return rusOq(s || "");
     if (S.til === "tr") return turkOq(s || "");
     if (S.til === "en") return s || "";
     if (S.til === "kk" || S.til === "ky" || S.til === "tg") return ortaOq(s || "", S.til);
+    if (ONA2[S.til]) return lotinOq(s || "", S.til);
     return t(s || "");
+  }
+  // Yevropa tillari uchun arabcha oʻqilishi: gʻ, x, sh, j ni oʻsha til odatiga moslash
+  function lotinOq(s, til) {
+    var H = { es: { "gʻ": "gh", x: "j", j: "dj" }, pt: { "gʻ": "gh", sh: "ch", x: "kh", j: "dj", v: "w" }, fr: { "gʻ": "gh", sh: "ch", x: "kh", j: "dj", u: "ou", v: "w" }, de: { "gʻ": "gh", sh: "sch", x: "ch", j: "dsch", y: "j", v: "w" },
+      pl: { "gʻ": "gh", sh: "sz", x: "ch", j: "dż", y: "j", v: "ł", w: "ł" } }[til] || { "gʻ": "gh", x: "kh", v: "w" };
+    return String(s).replace(/gʻ|sh|[a-z]/gi, function (c) { var y = H[c.toLowerCase()]; return y == null ? c : c.charAt(0) === c.charAt(0).toLowerCase() ? y : y.charAt(0).toUpperCase() + y.slice(1); }).replace(/ououu?/g, "ouu");
   }
   // oʻqilishi turkcha harflar bilan: sh→ş, j→c, gʻ→ğ, x→ḫ, q→ḳ
   function turkOq(s) {
@@ -580,7 +588,7 @@
   var QOSHIMCHA = { "كما": "ikkalangizning", "كم": "sizning/sizlarning", "هما": "ikkalasining", "هم": "ularning", "ها": "uning (ayol)", "نا": "bizning", "ك": "sizning", "ه": "uning", "ي": "mening" };
   var OLDQOSH = { "و": "va", "ف": "va / soʻng", "ب": "bilan / -da", "ل": "uchun / -ga", "ك": "kabi", "ال": "aniqlik artikli" };
   var LUG = !EN && window.TILBIL_LUG || null;
-  function lugTop(x) { var i = LUG ? LUG.k[x] : null; if (i == null) return null; var m = LUG.m[i], h = {}; ["uz", "tr", "ru", "en", "kk", "ky", "tg"].forEach(function (l, k) { h[l] = m[k]; }); return { ar: "", oq: "", h: h }; }
+  function lugTop(x) { var i = LUG ? LUG.k[x] : null; if (i == null) return null; var m = LUG.m[i], h = {}; ["uz", "tr", "ru", "en", "kk", "ky", "tg"].forEach(function (l, k) { h[l] = m[k]; }); var L2 = window.TILBIL_LUGT; if (L2) h[L2.t] = L2.m[i]; return { ar: "", oq: "", h: h }; }
   // harakatga qarab farqlanadigan soʻzlar: مِن/مَن, كَتَب/كُتُب
   function lugHarakat(w) {
     var x = w.replace(/[؟،.!?«»:؛"']/g, "").replace(/[\u064B-\u0652]+$/, ""), r = lugTop(x), old = [], m;
@@ -800,7 +808,7 @@
   }
   // Ona tillari: [kod, oʻz nomi, «Men … bilaman», «Oʻrganaman»]
   var ONA = [["uz", "Oʻzbekcha", "Mening tilim", "Nimani oʻrganasiz?"], ["ru", "Русский", "Мой язык", "Что будете изучать?"], ["tr", "Türkçe", "Ana dilim", "Ne öğreneceksiniz?"], ["en", "English", "I speak", "What will you learn?"],
-    ["kk", "Қазақша", "Менің тілім", "Не үйренесіз?"], ["ky", "Кыргызча", "Менин тилим", "Эмнени үйрөнөсүз?"], ["tg", "Тоҷикӣ", "Забони ман", "Чиро меомӯзед?"]];
+    ["kk", "Қазақша", "Менің тілім", "Не үйренесіз?"], ["ky", "Кыргызча", "Менин тилим", "Эмнени үйрөнөсүз?"], ["tg", "Тоҷикӣ", "Забони ман", "Чиро меомӯзед?"]].concat(Object.keys(ONA2).map(function (k) { return [k].concat(ONA2[k].ona); }));
   // Oʻrganiladigan tillar: kod -> [belgi, nomlari (uz, ru, tr, en, kk, ky, tg)]
   var TILLAR = { ar: ["ع", "Arab tili", "Арабский", "Arapça", "Arabic", "Араб тілі", "Араб тили", "Арабӣ"], en: ["Aa", "Ingliz tili", "Английский", "İngilizce", "English", "Ағылшын тілі", "Англис тили", "Англисӣ"],
     tr: ["Ğğ", "Turk tili", "Турецкий", "Türkçe", "Turkish", "Түрік тілі", "Түрк тили", "Туркӣ"], ru: ["Яя", "Rus tili", "Русский", "Rusça", "Russian", "Орыс тілі", "Орус тили", "Русӣ"],
@@ -811,7 +819,7 @@
     uz: ["Oʻ", "Oʻzbek tili", "Узбекский", "Özbekçe", "Uzbek", "Өзбек тілі", "Өзбек тили", "Ӯзбекӣ"], pl: ["Łł", "Polyak tili", "Польский", "Lehçe", "Polish", "Поляк тілі", "Поляк тили", "Полякӣ"],
     fa: ["پ", "Fors tili", "Персидский", "Farsça", "Persian", "Парсы тілі", "Фарс тили", "Форсӣ"], hi: ["अ", "Hind tili", "Хинди", "Hintçe", "Hindi", "Хинди тілі", "Хинди тили", "Ҳиндӣ"] };
   function onaIdx(til) { for (var k = 0; k < ONA.length; k++) if (ONA[k][0] === til) return k; return 0; }
-  function kursNomi(k, til) { var i = [0, 1, 2, 3, 4, 5, 6][onaIdx(til || "uz")]; var n = TILLAR[k][1 + i]; return (til || "uz") === "uz" ? (S.alifbo === "kirill" ? kirill(n) : n) : n; }
+  function kursNomi(k, til) { if (ONA2[til]) return ONA2[til].kurs[k]; var i = [0, 1, 2, 3, 4, 5, 6][onaIdx(til || "uz")]; var n = TILLAR[k][1 + i]; return (til || "uz") === "uz" ? (S.alifbo === "kirill" ? kirill(n) : n) : n; }
   function kursBor(k, til) { return window.TILBIL_OCHIQ.indexOf(k) >= 0 && k !== til; }
   var tanOna = null; // tanlash oynasida vaqtincha belgilangan ona tili
   function kursKartalar() {
@@ -825,7 +833,7 @@
     $$("[data-ona]").forEach(function (b) { b.onclick = function () { tanOna = b.getAttribute("data-ona"); var y = el(kursKartalar()); $(".kurs-tanlov").replaceWith(y); kursKartaUlash(keyin); }; });
     $$(".kurs-karta").forEach(function (b) { b.onclick = function () {
       var k = b.getAttribute("data-kurs"), til = b.getAttribute("data-til");
-      if (k !== KURS || (EN && til !== S.til)) return kursgaOt(k, til);
+      if (k !== KURS || ((EN || ["uz", "ru", "tr", "en"].indexOf(til) < 0) && til !== S.til)) return kursgaOt(k, til);
       tanOna = null;
       tilQoy(til); keyin();
     }; });
@@ -1403,7 +1411,7 @@
     var ilk = i;
     var sarlavha = t(u.nom) + (d.d === 0 ? "" : ", " + tart(d.d + 1, "dars")) + t(": sakrash");
     var p = el('<div class="parda"><div class="varaq"><h3>' + ik("rocket") + ' ' + sarlavha + '</h3><p>' +
-      t("Oldingi darslarni bilsangiz, test topshirib «") + esc(t(u.nom)) + (S.til === "en" || S.til === "ru" || S.til === "tr" ? "» (" + tart(d.d + 1, "dars") + "). " : "» — " + (d.d + 1) + "-") + t("darsdan boshlang. 3 ta xato qilsangiz, test tugaydi.") +
+      t("Oldingi darslarni bilsangiz, test topshirib «") + esc(t(u.nom)) + (S.til === "en" || S.til === "ru" || S.til === "tr" || ONA2[S.til] ? "» (" + tart(d.d + 1, "dars") + "). " : "» — " + (d.d + 1) + "-") + t("darsdan boshlang. 3 ta xato qilsangiz, test tugaydi.") +
       '</p><button class="tugma kok" id="test">' + t("Testni boshlash") + '</button>' +
       '<button class="tugma oq" id="yoq">' + t("Bekor qilish") + '</button></div></div>');
     modalRoot.innerHTML = ""; modalRoot.appendChild(p);
@@ -1682,7 +1690,7 @@
 
   // ================= Hikoyalar (hikoya.js) =================
   var HK = !EN && window.TILBIL_HIKOYA || [];
-  function hTil(o) { var l = S.til || "uz"; return l === "uz" ? t(o.uz) : o[l] || o.uz; }
+  function hTil(o) { var l = S.til || "uz"; return l === "uz" ? t(o.uz) : o[l] || o.en || o.uz; }
   function hikoyalarEkran() {
     toxtat(); HGLOSS = {}; HOCHIQ = false;
     var html = '<div class="ekran mavzu"><div class="mavzu-bosh"><button class="yop" id="ortga">' + ik("arrow-left") + '</button><div><b>' + t("Hikoyalar") + '</b></div></div><div class="sahifa">' +
@@ -2270,7 +2278,7 @@
         qator(t("Dam olish rejimi"), havola("tatil-s", tatilFaol() ? t("Yoqiq") : t("Oʻchiq")))) +
       guruh(t("Til"),
         qator(t("Kurs"), havola("kurs-s", esc(kursNomi(KURS, S.til)))) +
-        (EN ? "" : qator(t("Ilova tili"), '<div class="almash til-almash">' + [["uz", "UZ"], ["en", "EN"], ["ru", "RU"], ["tr", "TR"]].concat(["kk", "ky", "tg"].indexOf(S.til) >= 0 ? [[S.til, S.til.toUpperCase()]] : []).map(function (x) {
+        (EN ? "" : qator(t("Ilova tili"), '<div class="almash til-almash">' + [["uz", "UZ"], ["en", "EN"], ["ru", "RU"], ["tr", "TR"]].concat(["uz", "en", "ru", "tr"].indexOf(S.til || "uz") < 0 ? [[S.til, S.til.toUpperCase()]] : []).map(function (x) {
           return '<button data-til="' + x[0] + '" class="' + ((S.til || "uz") === x[0] ? "on" : "") + '">' + x[1] + '</button>'; }).join("") + '</div>')) +
         (S.til && S.til !== "uz" ? "" : qator(t("Alifbo"), '<div class="almash"><button data-a="lotin" class="' + (S.alifbo === "lotin" ? "on" : "") +
           '">Lotin</button><button data-a="kirill" class="' + (S.alifbo === "kirill" ? "on" : "") + '">Кирилл</button></div>'))) +
