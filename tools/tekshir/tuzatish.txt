@@ -90,3 +90,382 @@ en|m:1668|This is my older sister, Sara.
 ru|m:1668|Это моя старшая сестра Сара.
 zh|m:2781|大舌颤音 r，舌尖颤动。
 # OQILDI: 2419-2797
+ko|m:2825|70은 «육십과 열», 80은 «네 개의 스물», 90은 «네 개의 스물과 열»이에요.
+zh|m:2870|c 在 e 和 i 前的发音接近汉语拼音的 q：ciao。che 和 chi 读 ke、ki。
+# OQILDI: 2798-2896
+# OQILDI: 2798-3008
+# OQILDI: 2798-3141, 3159-3312
+# OQILDI: 2798-3449
+# OQILDI: 0-223, 2798-3531
+# OQILDI: 0-379, 3808-4110
+zh|m:3824|用它，借助它
+# OQILDI: 380-957
+fr|m:544|celui-ci (masculin)
+fr|m:545|celle-ci (féminin)
+pl|m:465|Waw (ł / ū)
+# OQILDI: 958-1466
+de|m:1446|Ein tiefes „k“ vom hinteren Zungenrücken. Nicht „g“!
+ky|m:1371|менин жанымды оорутат
+# OQILDI: 1467-1607 (hammasi). ru ustuni: 0-1991
+# OQILDI ru: 1992-3034
+# OQILDI ru: 3035-4110 (hammasi). ui_ona, ui_yangi (kk ky tg) hammasi
+# OQILDI tr: arab kursi va ilova yozuvlari hammasi
+# Arabcha asl matn bilan solishtirish (soʻzlar 1260, gaplar 840)
+en|m:1175|rather, but instead
+ru|m:1175|а, скорее
+es|m:1175|sino, más bien
+pt|m:1175|mas sim, antes
+it|m:1175|bensì, anzi
+fr|m:1175|mais plutôt
+de|m:1175|sondern, vielmehr
+pl|m:1175|lecz, raczej
+hi|m:1175|बल्कि
+ko|m:1175|오히려
+ja|m:1175|むしろ
+zh|m:1175|而是
+fa|m:1175|بلکه
+kk|m:1175|қайта, керісінше
+ky|m:1175|тескерисинче, кайра
+tg|m:1175|балки
+en|m:1010|bill, invoice
+ru|m:1010|счёт (к оплате)
+es|m:1010|factura
+pt|m:1010|fatura
+it|m:1010|fattura
+fr|m:1010|facture
+de|m:1010|Rechnung
+pl|m:1010|rachunek, faktura
+hi|m:1010|बिल
+ko|m:1010|청구서
+ja|m:1010|請求書
+zh|m:1010|账单
+fa|m:1010|صورت‌حساب
+tg|m:1010|ҳисобнома
+en|m:1003|account
+ru|m:1003|счёт (в банке)
+es|m:1003|cuenta
+pt|m:1003|conta
+it|m:1003|conto
+fr|m:1003|compte
+de|m:1003|Konto
+pl|m:1003|konto
+hi|m:1003|खाता
+ko|m:1003|계좌
+ja|m:1003|口座
+zh|m:1003|账户
+fa|m:1003|حساب
+en|m:862|match, game
+ru|m:862|матч
+es|m:862|partido
+pt|m:862|partida, jogo
+it|m:862|partita
+fr|m:862|match
+de|m:862|Spiel, Match
+pl|m:862|mecz
+hi|m:862|मैच
+ja|m:862|試合
+kk|m:862|матч
+ky|m:862|матч
+en|m:774|enjoyable, fun
+ru|m:774|увлекательный
+es|m:774|divertido, ameno
+pt|m:774|divertido
+it|m:774|divertente
+fr|m:774|amusant, agréable
+de|m:774|unterhaltsam
+pl|m:774|zajmujący, przyjemny
+hi|m:774|मज़ेदार
+ja|m:774|楽しい
+fa|m:774|سرگرم‌کننده
+en|m:1375|small child
+ru|m:1375|маленький ребёнок
+es|m:1375|niño pequeño
+pt|m:1375|criança pequena
+it|m:1375|bambino piccolo
+fr|m:1375|petit enfant
+de|m:1375|kleines Kind
+pl|m:1375|małe dziecko
+hi|m:1375|छोटा बच्चा
+ko|m:1375|어린아이
+ja|m:1375|幼い子ども
+zh|m:1375|幼儿
+fa|m:1375|کودک خردسال
+kk|m:1375|кішкентай бала
+ky|m:1375|кичинекей бала
+en|m:1108|I will try
+ru|m:1108|я постараюсь
+es|m:1108|intentaré
+pt|m:1108|vou tentar
+it|m:1108|proverò
+fr|m:1108|j’essaierai
+de|m:1108|ich werde versuchen
+pl|m:1108|spróbuję
+hi|m:1108|मैं कोशिश करूँगा
+ko|m:1108|나는 노력할 거예요
+ja|m:1108|私は努力するつもりだ
+zh|m:1108|我会努力
+fa|m:1108|تلاش خواهم کرد
+tg|m:1108|кӯшиш хоҳам кард
+en|m:1142|I will open
+ru|m:1142|я открою
+es|m:1142|abriré
+pt|m:1142|vou abrir
+it|m:1142|aprirò
+fr|m:1142|j’ouvrirai
+de|m:1142|ich werde öffnen
+pl|m:1142|otworzę
+hi|m:1142|मैं खोलूँगा
+ko|m:1142|나는 열 거예요
+ja|m:1142|私は開けるつもりだ
+zh|m:1142|我会打开
+fa|m:1142|باز خواهم کرد
+tg|m:1142|хоҳам кушод
+en|m:1143|I will learn
+ru|m:1143|я научусь
+es|m:1143|aprenderé
+pt|m:1143|vou aprender
+it|m:1143|imparerò
+fr|m:1143|j’apprendrai
+de|m:1143|ich werde lernen
+pl|m:1143|nauczę się
+hi|m:1143|मैं सीखूँगा
+ko|m:1143|나는 배울 거예요
+ja|m:1143|私は学ぶつもりだ
+zh|m:1143|我会学习
+fa|m:1143|یاد خواهم گرفت
+tg|m:1143|хоҳам омӯхт
+en|m:1144|I will continue
+ru|m:1144|я продолжу
+es|m:1144|continuaré
+pt|m:1144|vou continuar
+it|m:1144|continuerò
+fr|m:1144|je continuerai
+de|m:1144|ich werde weitermachen
+pl|m:1144|będę kontynuować
+hi|m:1144|मैं जारी रखूँगा
+ko|m:1144|나는 계속할 거예요
+ja|m:1144|私は続けるつもりだ
+zh|m:1144|我会继续
+fa|m:1144|ادامه خواهم داد
+tg|m:1144|давом хоҳам дод
+en|m:1352|you will get used to it
+ru|m:1352|ты привыкнешь
+es|m:1352|te acostumbrarás a ello
+pt|m:1352|você vai se acostumar com isso
+it|m:1352|ti ci abituerai
+fr|m:1352|tu t’y habitueras
+de|m:1352|du wirst dich daran gewöhnen
+pl|m:1352|przyzwyczaisz się do tego
+hi|m:1352|तुम्हें इसकी आदत हो जाएगी
+ko|m:1352|당신은 그것에 익숙해질 거예요
+ja|m:1352|あなたはそれに慣れるだろう
+fa|m:1352|به آن عادت خواهی کرد
+tg|m:1352|одат хоҳӣ кард
+en|m:1227|in contrast
+ru|m:1227|напротив, зато
+es|m:1227|en cambio
+pt|m:1227|em contrapartida
+it|m:1227|invece, per contro
+fr|m:1227|en revanche
+de|m:1227|dagegen
+pl|m:1227|natomiast
+hi|m:1227|दूसरी ओर
+ko|m:1227|반면에
+ja|m:1227|一方
+zh|m:1227|相比之下
+fa|m:1227|در مقابل
+en|m:873|Sorry
+es|m:873|Lo siento
+pt|m:873|Desculpe
+it|m:873|Mi dispiace
+fr|m:873|Désolé
+de|m:873|Tut mir leid
+pl|m:873|Przepraszam
+ko|m:873|죄송해요
+ja|m:873|ごめんなさい
+zh|m:873|对不起
+en|m:1065|buyer
+es|m:1065|comprador
+pt|m:1065|comprador
+it|m:1065|acquirente
+fr|m:1065|acheteur
+de|m:1065|Käufer
+pl|m:1065|kupujący
+hi|m:1065|ख़रीदार
+ko|m:1065|구매자
+ja|m:1065|買い手
+zh|m:1065|买家
+fa|m:1065|خریدار
+en|m:871|with you, on you
+ru|m:871|с тобой, при тебе
+es|m:871|contigo
+pt|m:871|com você
+it|m:871|con te
+fr|m:871|avec toi, sur toi
+de|m:871|bei dir
+pl|m:871|przy tobie, z tobą
+ko|m:871|당신에게, 당신과 함께
+ja|m:871|あなたと一緒に、手元に
+zh|m:871|你身边，你带着
+fa|m:871|همراهت
+en|m:926|I review
+es|m:926|yo repaso
+pt|m:926|eu reviso
+it|m:926|ripasso
+fr|m:926|je révise
+ja|m:926|私は復習する
+zh|m:926|我复习
+fa|m:926|مرور می‌کنم
+ko|m:926|나는 복습해요
+en|m:1100|I study
+ru|m:1100|я готовлюсь к урокам
+es|m:1100|estudio
+pt|m:1100|eu estudo
+it|m:1100|studio
+fr|m:1100|j’étudie
+de|m:1100|ich lerne (für den Unterricht)
+pl|m:1100|uczę się
+hi|m:1100|मैं पढ़ाई करता हूँ
+ko|m:1100|나는 공부해요
+ja|m:1100|私は勉強する
+zh|m:1100|我复习功课
+fa|m:1100|درس می‌خوانم
+kk|m:1100|сабаққа дайындаламын
+ky|m:1100|сабакка даярданам
+tg|m:1100|ба дарс тайёр мешавам
+es|m:1212|sencillo, corriente
+it|m:1212|semplice, comune
+de|m:1212|einfach, gewöhnlich
+pl|m:1212|prosty, zwykły
+en|m:1908|Does this dress come in another colour?
+ru|m:1908|Есть это платье другого цвета?
+es|m:1908|¿Hay este vestido en otro color?
+pt|m:1908|Este vestido tem em outra cor?
+it|m:1908|C’è questo vestito in un altro colore?
+fr|m:1908|Cette robe existe-t-elle dans une autre couleur ?
+de|m:1908|Gibt es dieses Kleid in einer anderen Farbe?
+pl|m:1908|Czy ta sukienka jest w innym kolorze?
+hi|m:1908|क्या यह पोशाक दूसरे रंग में है?
+ko|m:1908|이 원피스 다른 색도 있어요?
+ja|m:1908|このワンピースはほかの色もありますか？
+zh|m:1908|这条裙子有别的颜色吗？
+fa|m:1908|این لباس رنگ دیگری هم دارد؟
+tg|m:1908|Ин либос ранги дигар дорад?
+en|m:2107|Can he get a bank card today?
+ru|m:2107|Он сможет получить банковскую карту сегодня?
+es|m:2107|¿Puede recibir él la tarjeta bancaria hoy?
+pt|m:2107|Ele pode receber o cartão hoje?
+it|m:2107|Può avere la carta bancaria oggi?
+fr|m:2107|Peut-il avoir une carte bancaire aujourd’hui ?
+de|m:2107|Kann er heute eine Bankkarte bekommen?
+pl|m:2107|Czy może dostać kartę jeszcze dziś?
+hi|m:2107|क्या इन्हें आज बैंक कार्ड मिल सकता है?
+fa|m:2107|امروز می‌تواند کارت بانکی بگیرد؟
+en|m:2199|I'll try to always smile, even on hard days.
+ru|m:2199|Я постараюсь всегда улыбаться, даже в трудные дни.
+es|m:2199|Intentaré sonreír siempre, incluso en los días difíciles.
+pt|m:2199|Vou tentar sempre sorrir, mesmo nos dias difíceis.
+it|m:2199|Cercherò di sorridere sempre, anche nei giorni difficili.
+fr|m:2199|J’essaierai de toujours sourire, même les jours difficiles.
+de|m:2199|Ich werde versuchen, immer zu lächeln, auch an schweren Tagen.
+pl|m:2199|Postaram się zawsze uśmiechać, nawet w trudne dni.
+hi|m:2199|मैं हमेशा मुस्कुराने की कोशिश करूँगा, कठिन दिनों में भी।
+ko|m:2199|저는 힘든 날에도 늘 웃으려고 노력할 거예요.
+ja|m:2199|私はつらい日でも、いつもほほえむようにします。
+zh|m:2199|我会努力一直微笑，哪怕在艰难的日子里。
+fa|m:2199|من تلاش خواهم کرد همیشه لبخند بزنم، حتی در روزهای سخت.
+tg|m:2199|Дар рӯзҳои душвор ҳам кӯшиш хоҳам кард, ки ҳамеша табассум кунам.
+en|m:2387|I'm going to work as a guide this summer.
+ru|m:2387|Летом я буду работать гидом.
+es|m:2387|En verano trabajaré de guía turística.
+pt|m:2387|No verão vou trabalhar como guia de turismo.
+it|m:2387|D’estate lavorerò come guida turistica.
+fr|m:2387|En été, je travaillerai comme guide touristique.
+de|m:2387|Im Sommer werde ich als Reiseleiterin arbeiten.
+pl|m:2387|Latem będę pracować jako przewodniczka.
+hi|m:2387|गर्मियों में मैं गाइड का काम करूँगी।
+ko|m:2387|저는 여름에 안내원으로 일할 거예요.
+ja|m:2387|私は夏にガイドをする予定です。
+zh|m:2387|夏天我要当导游。
+fa|m:2387|من تابستان راهنمای گردشگری خواهم بود.
+tg|m:2387|Тобистон ба сифати роҳбалад кор хоҳам кард.
+en|m:2390|What will you show them in Bukhara?
+ru|m:2390|Что ты покажешь им в Бухаре?
+es|m:2390|¿Qué les enseñarás en Bujará?
+pt|m:2390|O que você vai mostrar a eles em Bucara?
+it|m:2390|Che cosa mostrerai loro a Bukhara?
+fr|m:2390|Que leur montreras-tu à Boukhara ?
+de|m:2390|Was wirst du ihnen in Buchara zeigen?
+pl|m:2390|Co im pokażesz w Bucharze?
+hi|m:2390|बुख़ारा में तुम उन्हें क्या दिखाओगी?
+ko|m:2390|부하라에서 뭐를 보여 줄 거예요?
+ja|m:2390|ブハラでは何を見せる予定ですか？
+zh|m:2390|在布哈拉你要带他们看什么？
+fa|m:2390|در بخارا چه نشانشان خواهی داد؟
+tg|m:2390|Дар Бухоро ба онҳо чиҳоро нишон хоҳед дод?
+en|m:2408|I failed the exam; I feel like I've failed at everything.
+ru|m:2408|Я не сдал экзамен, чувствую, что во всём потерпел неудачу.
+pl|m:2408|Oblałem egzamin; czuję, że zawiodłem we wszystkim.
+ko|m:2408|시험에 떨어졌어요. 모든 것에 실패한 기분이에요.
+fa|m:2408|در امتحان رد شدم؛ حس می‌کنم در همه چیز شکست خورده‌ام.
+en|m:2232|Everyone has dreams, but dreaming alone isn't enough. We need to make a clear plan and divide a big goal into small steps. I will learn ten Arabic words every day, and in a year I'll know more than three thousand words.
+ru|m:2232|У каждого есть мечты, но одной мечты недостаточно. Нужно составить чёткий план и разбить большую цель на маленькие шаги. Я буду учить по десять арабских слов в день, и через год буду знать больше трёх тысяч слов.
+es|m:2232|Todos tenemos sueños, pero soñar no basta. Hay que hacer un plan claro y dividir el gran objetivo en pasos pequeños. Aprenderé diez palabras árabes cada día, y en un año sabré más de tres mil.
+pt|m:2232|Todo mundo tem sonhos, mas só sonhar não basta. É preciso fazer um plano claro e dividir o grande objetivo em pequenos passos. Vou aprender dez palavras árabes por dia, e em um ano saberei mais de três mil.
+it|m:2232|Tutti hanno sogni, ma sognare non basta. Bisogna fare un piano chiaro e dividere il grande obiettivo in piccoli passi. Imparerò dieci parole arabe al giorno, e in un anno ne saprò più di tremila.
+fr|m:2232|Tout le monde a des rêves, mais rêver ne suffit pas. Il faut faire un plan clair et diviser le grand but en petites étapes. J’apprendrai dix mots arabes par jour, et dans un an j’en connaîtrai plus de trois mille.
+de|m:2232|Jeder Mensch hat Träume, aber Träumen allein reicht nicht. Man muss einen klaren Plan machen und das große Ziel in kleine Schritte teilen. Ich werde jeden Tag zehn arabische Wörter lernen, und in einem Jahr kenne ich über dreitausend.
+pl|m:2232|Każdy ma marzenia, ale samo marzenie nie wystarczy. Trzeba zrobić jasny plan i podzielić wielki cel na małe kroki. Codziennie będę się uczyć dziesięciu arabskich słów, a za rok będę znać ponad trzy tysiące.
+hi|m:2232|सबके सपने होते हैं, पर सिर्फ़ सपना काफ़ी नहीं। हमें साफ़ योजना बनानी और बड़े लक्ष्य को छोटे क़दमों में बाँटना चाहिए। मैं हर दिन दस अरबी शब्द सीखूँगा, और एक साल में तीन हज़ार से ज़्यादा जान लूँगा।
+ko|m:2232|누구에게나 꿈이 있지만 꿈만으로는 충분하지 않아요. 분명한 계획을 세우고 큰 목표를 작은 단계로 나눠야 해요. 저는 매일 아랍어 단어 열 개를 배울 거예요. 일 년 후에는 삼천 개 넘게 알게 될 거예요.
+ja|m:2232|だれにでも夢がありますが、夢だけでは足りません。はっきりした計画を立て、大きな目標を小さなステップに分ける必要があります。私は毎日アラビア語の単語を十個覚えるつもりです。一年後には三千以上知っているでしょう。
+zh|m:2232|人人都有梦想，但光有梦想是不够的。我们需要制定清楚的计划，把大目标分成小步骤。我会每天学十个阿拉伯语单词，一年后就会三千多个。
+fa|m:2232|هر کسی آرزویی دارد، ولی آرزو به‌تنهایی کافی نیست. باید برنامه‌ی روشنی بریزیم و هدف بزرگ را به گام‌های کوچک تقسیم کنیم. من هر روز ده واژه‌ی عربی یاد خواهم گرفت و یک سال دیگر بیش از سه هزار واژه خواهم دانست.
+tg|m:2232|Ҳар инсон орзуҳо дорад, вале танҳо орзу кофӣ нест. Бояд нақшаи аниқ созем ва мақсади калонро ба қадамҳои хурд тақсим кунем. Ман ҳар рӯз даҳ калимаи арабӣ хоҳам омӯхт ва баъд аз як сол беш аз се ҳазор калима медонам.
+en|m:2280|Doctors say many modern diseases are linked to lifestyle. Sitting for long periods, lack of sleep and fast food weaken the body over time. In contrast, simple habits like walking, drinking water and regular sleep make a big difference.
+pt|m:2280|Os médicos dizem que muitas doenças modernas estão ligadas ao estilo de vida. Ficar sentado muito tempo, dormir pouco e comer fast-food enfraquecem o corpo com o tempo. Em contrapartida, hábitos simples como caminhar, beber água e dormir regularmente fazem uma grande diferença.
+it|m:2280|I medici dicono che molte malattie moderne sono legate allo stile di vita. Stare seduti a lungo, dormire poco e il fast food indeboliscono il corpo col tempo. Invece, abitudini semplici come camminare, bere acqua e dormire regolarmente fanno una grande differenza.
+fr|m:2280|Les médecins disent que beaucoup de maladies modernes sont liées au mode de vie. Rester longtemps assis, dormir peu et manger de la restauration rapide affaiblissent le corps avec le temps. En revanche, des habitudes simples comme marcher, boire de l’eau et dormir régulièrement font une grande différence.
+ja|m:2280|現代の病気の多くは生活習慣と関係があると医者は言います。長く座ること、睡眠不足、ファストフードは時間とともに体を弱くします。一方、歩くこと、水を飲むこと、規則正しく寝ることのような簡単な習慣が大きな違いを生みます。
+fa|m:2280|پزشکان می‌گویند بسیاری از بیماری‌های امروزی به شیوه‌ی زندگی مربوط است. نشستن طولانی، کمبود خواب و غذای آماده به‌مرور بدن را ضعیف می‌کند. در مقابل، عادت‌های ساده‌ای مانند پیاده‌روی، نوشیدن آب و خواب منظم تفاوت بزرگی ایجاد می‌کند.
+en|m:1495|«ʼindii» means «I have». «ikhwa» is the plural of «akh» (brother).
+en|m:1498|«wa» (and) is written joined to the next word.
+en|m:1501|A man says «mashghuul», a woman says «mashghuula».
+en|m:1503|This command is said to a man. To a woman: «idhhabii yamiinan».
+en|m:1504|«ilaa» means «to» (towards). A woman says «dhaahiba».
+ko|m:1495|«ʼindii»는 «나에게 있다»예요. «ikhwa»는 «akh»(형제)의 복수예요.
+ko|m:1498|«wa»(그리고)는 다음 단어에 붙여 써요.
+ko|m:1501|남자는 «mashghuul», 여자는 «mashghuula»라고 해요.
+ko|m:1503|이 명령형은 남자에게 써요. 여자에게는 «idhhabii yamiinan».
+ko|m:1504|«ilaa»는 «~로»예요. 여자는 «dhaahiba»라고 해요.
+ja|m:1495|「ʼindii」は「私は持っている」。「ikhwa」は「akh」（兄弟）の複数形です。
+ja|m:1498|「wa」（と）は次の語につなげて書きます。
+ja|m:1501|男性は「mashghuul」、女性は「mashghuula」と言います。
+ja|m:1503|この命令形は男性に使います。女性には「idhhabii yamiinan」。
+ja|m:1504|「ilaa」は「〜へ」。女性は「dhaahiba」と言います。
+zh|m:1495|ʼindii 意思是“我有”。ikhwa 是 akh（兄弟）的复数。
+zh|m:1498|wa（和）要与后面的词连写。
+zh|m:1501|男性说 mashghuul，女性说 mashghuula。
+zh|m:1503|这个命令式是对男性说的。对女性说 idhhabii yamiinan。
+zh|m:1504|ilaa 意思是“到，往”。女性说 dhaahiba。
+en|m:1490|For a masculine thing or person say «haadhaa», for a feminine one «haadhihi».
+en|m:1491|For a feminine thing or person say «haadhihi», for a masculine one «haadhaa».
+ko|m:1490|남성인 사람이나 물건에는 «haadhaa», 여성에는 «haadhihi»를 써요.
+ko|m:1491|여성인 사람이나 물건에는 «haadhihi», 남성에는 «haadhaa»를 써요.
+ja|m:1490|男性の人や物には「haadhaa」、女性には「haadhihi」。
+ja|m:1491|女性の人や物には「haadhihi」、男性には「haadhaa」。
+zh|m:1490|阳性的人或物用 haadhaa，阴性的用 haadhihi。
+zh|m:1491|阴性的人或物用 haadhihi，阳性的用 haadhaa。
+es|m:1490|Para lo masculino se dice «haadhaa»; para lo femenino, «haadhihi».
+es|m:1491|Para lo femenino se dice «haadhihi»; para lo masculino, «haadhaa».
+pt|m:1490|Para o masculino diz-se «haadhaa»; para o feminino, «haadhihi».
+pt|m:1491|Para o feminino diz-se «haadhihi»; para o masculino, «haadhaa».
+it|m:1490|Per il maschile si dice «haadhaa»; per il femminile «haadhihi».
+it|m:1491|Per il femminile si dice «haadhihi»; per il maschile «haadhaa».
+fr|m:1490|Pour le masculin, on dit « haadhaa » ; pour le féminin, « haadhihi ».
+fr|m:1491|Pour le féminin, on dit « haadhihi » ; pour le masculin, « haadhaa ».
+de|m:1490|Für Männliches sagt man „haadhaa“, für Weibliches „haadhihi“.
+de|m:1491|Für Weibliches sagt man „haadhihi“, für Männliches „haadhaa“.
+pl|m:1490|O rodzaju męskim mówi się „haadhaa”, o żeńskim „haadhihi”.
+pl|m:1491|O rodzaju żeńskim mówi się „haadhihi”, o męskim „haadhaa”.
+en|m:352|sabaah al-khayr

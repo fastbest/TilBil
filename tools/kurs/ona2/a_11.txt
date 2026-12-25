@@ -578,3 +578,5 @@
 4108|están situados|ficam, estão situados|si trovano|ils sont situés|sie liegen, befinden sich|leżą, znajdują się
 4109|unir, conectar|ligar, unir|collegare|relier|verbinden|łączyć
 4110|los acerca|aproxima-os|li avvicina|il les rapproche|bringt sie näher|zbliża ich
+4111|abre|abra|apri|ouvre|öffne|otwórz
+4112|ha (fatha: «a»)|ha (fatha: «a»)|ha (fatha: «a»)|ha (fatha : « a »)|ha (Fatha: „a“)|ha (fatha: „a”)

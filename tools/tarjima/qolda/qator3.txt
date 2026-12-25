@@ -38,7 +38,7 @@
 1962|I'd like to open a new account.|Я хочу открыть новый счёт.
 1963|Welcome. Do you have an ID card?|Добро пожаловать. У вас есть удостоверение личности?
 1964|Fill in this form and sign at the bottom.|Заполните эту анкету и распишитесь внизу.
-1965|Can I get a bank card today?|Можно получить банковскую карту сегодня?
+1965|Can he get a bank card today?|Он сможет получить банковскую карту сегодня?
 1966|Yes, it'll be ready in twenty minutes.|Да, через двадцать минут будет готова.
 1967|Can I use the app on my phone?|Можно пользоваться приложением на телефоне?
 1968|Of course, you can also make payments through it.|Конечно, через него можно и оплачивать.
@@ -144,7 +144,7 @@
 2091|A kind word opens hearts.|Доброе слово открывает сердца.
 2092|True. Sometimes we forget to say «thank you» and «please».|Верно. Иногда мы забываем говорить «спасибо» и «пожалуйста».
 2093|But these little words have a big effect.|А у этих маленьких слов большая сила.
-2094|I always try to smile, even on hard days.|Я всегда стараюсь улыбаться, даже в трудные дни.
+2094|I'll try to always smile, even on hard days.|Я постараюсь всегда улыбаться, даже в трудные дни.
 2096|Yesterday my teacher said to me: «You're an excellent student.»|Вчера учитель сказал мне: «Ты отличная студентка».
 2097|What lovely words! How did you feel?|Какие прекрасные слова! Что ты почувствовала?
 2098|I was very happy and studied with even more energy.|Я очень обрадовалась и стала учиться с ещё большим усердием.
@@ -184,7 +184,7 @@
 2140|Our dreams are beautiful; we'll make them come true through hard work.|Наши мечты прекрасны, и мы осуществим их трудом.
 2142|Everyone has dreams, but dreaming alone isn't enough.|У каждого есть мечты, но одной мечты недостаточно.
 2143|We need to make a clear plan and divide a big goal into small steps.|Нужно составить чёткий план и разбить большую цель на маленькие шаги.
-2144|I learn ten Arabic words every day, and in a year I'll know more than three thousand words.|Я учу по десять арабских слов в день, и через год буду знать больше трёх тысяч слов.
+2144|I will learn ten Arabic words every day, and in a year I'll know more than three thousand words.|Я буду учить по десять арабских слов в день, и через год буду знать больше трёх тысяч слов.
 2147|What do you think of distance learning, Jasur?|Что ты думаешь о дистанционном обучении, Джасур?
 2148|In my opinion it has many benefits: it saves time and money.|По-моему, у него много плюсов: оно экономит время и деньги.
 2149|But the student loses direct contact with the teacher and classmates.|Но студент теряет живое общение с преподавателем и однокурсниками.
@@ -240,7 +240,7 @@
 2212|Mental health is no less important than physical health.|Психическое здоровье не менее важно, чем физическое.
 2214|Doctors say many modern diseases are linked to lifestyle.|Врачи говорят, что многие современные болезни связаны с образом жизни.
 2215|Sitting for long periods, lack of sleep and fast food weaken the body over time.|Долгое сидение, недосып и фастфуд со временем ослабляют организм.
-2216|On the contrary, simple habits like walking, drinking water and regular sleep make a big difference.|Напротив, простые привычки — ходьба, питьё воды и регулярный сон — дают большую разницу.
+2216|In contrast, simple habits like walking, drinking water and regular sleep make a big difference.|Напротив, простые привычки — ходьба, питьё воды и регулярный сон — дают большую разницу.
 2219|Have you noticed that summers have become hotter than before?|Ты заметил, что лето стало жарче, чем раньше?
 2220|Yes, scientists say the reason is global warming.|Да, учёные говорят, что причина — глобальное потепление.
 2221|What causes it?|А что его вызывает?

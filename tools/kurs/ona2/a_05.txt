@@ -287,7 +287,7 @@
 1905|Es bonita, pero aquella es más bonita.|É bonita, mas aquela é mais bonita.|È bella, ma quella è più bella.|Elle est belle, mais celle-là est plus belle.|Es ist schön, aber das dort ist schöner.|Ładna, ale tamta jest ładniejsza.
 1906|¿Cuánto cuesta aquella camisa?|Quanto custa aquela camisa?|Quanto costa quella camicia?|Combien coûte cette chemise-là ?|Was kostet das Hemd dort?|Ile kosztuje tamta koszula?
 1907|Doscientos mil soms.|Duzentos mil soms.|Duecentomila som.|Deux cent mille soums.|Zweihunderttausend Soʻm.|Dwieście tysięcy sumów.
-1908|¿Hay esta camisa en otro color?|Esta camisa tem em outra cor?|C’è questa camicia in un altro colore?|Cette chemise existe-t-elle dans une autre couleur ?|Gibt es dieses Hemd in einer anderen Farbe?|Czy ta koszula jest w innym kolorze?
+1908|¿Hay este vestido en otro color?|Este vestido tem em outra cor?|C’è questo vestito in un altro colore?|Cette robe existe-t-elle dans une autre couleur ?|Gibt es dieses Kleid in einer anderen Farbe?|Czy ta sukienka jest w innym kolorze?
 1909|Sí, hay azul y verde.|Sim, tem azul e verde.|Sì, c’è blu e verde.|Oui, il y a du bleu et du vert.|Ja, in Blau und Grün.|Tak, jest niebieska i zielona.
 1910|La azul es más bonita que la verde.|A azul é mais bonita que a verde.|Quella blu è più bella di quella verde.|La bleue est plus belle que la verte.|Das blaue ist schöner als das grüne.|Niebieska jest ładniejsza niż zielona.
 1911|¿Puedo probármela?|Posso experimentar?|Posso provarla?|Puis-je l’essayer ?|Darf ich es anprobieren?|Czy mogę ją przymierzyć?

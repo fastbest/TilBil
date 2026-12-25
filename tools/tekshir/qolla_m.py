@@ -44,11 +44,15 @@ for (t,n),y in A.items():
         r[t]=y
     elif t in("kk","ky","tg"):
         e=X[t]["m:%d"%n]; c=["kk","ky","tg"].index(t); 
-        for f in F:
-            if "qolda" in f: continue
-            if f.endswith(t+".json"): 
-                if q(e) in F[f]: F[f]=F[f].replace(q(e),q(y)); topildi.add((t,n))
-            elif f.endswith(".txt") and e in F[f]: F[f]=F[f].replace(e,y); topildi.add((t,n))
+        for f in F: # faqat toʻliq katak mos kelsa (boʻlak almashtirish soʻz ichini buzadi)
+            if not re.fullmatch(r"arab\d\.txt",os.path.basename(f)): continue
+            L=F[f].split("\n")
+            for j,l in enumerate(L):
+                p=l.split(" | ")
+                if len(p) not in(3,4) or l[:1]=="#": continue
+                k=c+len(p)-3
+                if p[k].strip()==e and (len(p)==3 or p[0].strip() in uz): p[k]=y; L[j]=" | ".join(p); topildi.add((t,n))
+            F[f]="\n".join(L)
 if J!=J0: open(JF,"w",encoding="utf-8").write(J)
 ind=1 if "\n " in MT[:300] else None
 yangi=json.loads(MT); yangi["m"]=M

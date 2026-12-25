@@ -2768,3 +2768,5 @@ Borligingizga shukr qiling, sogʻligʻingizni asrang va yaxshi koʻrganlaringiz 
 Har kuni yangi narsa oʻrganing va xatolardan qoʻrqmang, ular — saboqlar.|Her gün yeni bir şey öğren ve hatalardan korkma, onlar birer derstir.
 Shu yergacha yetib kelganingizni va hozir arabcha oʻqiyotganingizni eslang.|Buraya kadar geldiğini ve şu an Arapça okuduğunu hatırla.
 Bu goʻzal yutuq emasmi?|Bu güzel bir başarı değil mi?
+och (ochmoq)|aç
+ha (fatha — «a»)|ha (fetha: «a»)

@@ -2849,7 +2849,7 @@
 },
 {
 "b": "ui",
-"en": "sabaah al-xayr",
+"en": "sabaah al-khayr",
 "ru": "сабах аль-хайр",
 "k": [
 "u:sabaah al-xayr"
@@ -6302,8 +6302,8 @@
 },
 {
 "b": "ar_data.uz",
-"en": "interesting",
-"ru": "интересный",
+"en": "enjoyable, fun",
+"ru": "увлекательный",
 "k": [
 "a:qiziqarli"
 ]
@@ -7021,8 +7021,8 @@
 },
 {
 "b": "ar_data.uz",
-"en": "competition",
-"ru": "соревнование",
+"en": "match, game",
+"ru": "матч",
 "k": [
 "a:musobaqa"
 ]
@@ -7093,8 +7093,8 @@
 },
 {
 "b": "ar_data.uz",
-"en": "next to you",
-"ru": "рядом с тобой",
+"en": "with you, on you",
+"ru": "с тобой, при тебе",
 "k": [
 "a:yoningda"
 ]
@@ -7109,7 +7109,7 @@
 },
 {
 "b": "ar_data.uz",
-"en": "Excuse me (sorry)",
+"en": "Sorry",
 "ru": "Извините",
 "k": [
 "a:Kechirasiz (uzr)"
@@ -7544,7 +7544,7 @@
 },
 {
 "b": "ar_data.uz",
-"en": "I repeat",
+"en": "I review",
 "ru": "я повторяю",
 "k": [
 "a:takrorlayman"
@@ -8170,8 +8170,8 @@
 },
 {
 "b": "ar_data.uz",
-"en": "account number",
-"ru": "номер счёта",
+"en": "account",
+"ru": "счёт (в банке)",
 "k": [
 "a:hisob raqam"
 ]
@@ -8227,8 +8227,8 @@
 },
 {
 "b": "ar_data.uz",
-"en": "payment account",
-"ru": "расчётный счёт",
+"en": "bill, invoice",
+"ru": "счёт (к оплате)",
 "k": [
 "a:toʻlov hisobi"
 ]
@@ -8672,7 +8672,7 @@
 },
 {
 "b": "ar_data.uz",
-"en": "customer",
+"en": "buyer",
 "ru": "покупатель",
 "k": [
 "a:xaridor"
@@ -8955,8 +8955,8 @@
 },
 {
 "b": "ar_data.uz",
-"en": "I prepare a lesson",
-"ru": "я готовлю урок",
+"en": "I study",
+"ru": "я готовлюсь к урокам",
 "k": [
 "a:dars tayyorlayman"
 ]
@@ -9019,8 +9019,8 @@
 },
 {
 "b": "ar_data.uz",
-"en": "I try",
-"ru": "я стараюсь",
+"en": "I will try",
+"ru": "я постараюсь",
 "k": [
 "a:harakat qilaman"
 ]
@@ -9292,24 +9292,24 @@
 },
 {
 "b": "ar_data.uz",
-"en": "I open",
-"ru": "я открываю",
+"en": "I will open",
+"ru": "я открою",
 "k": [
 "a:ochaman"
 ]
 },
 {
 "b": "ar_data.uz",
-"en": "I learn",
-"ru": "я изучаю",
+"en": "I will learn",
+"ru": "я научусь",
 "k": [
 "a:oʻrganaman"
 ]
 },
 {
 "b": "ar_data.uz",
-"en": "I continue",
-"ru": "я продолжаю",
+"en": "I will continue",
+"ru": "я продолжу",
 "k": [
 "a:davom ettiraman"
 ]
@@ -9559,8 +9559,8 @@
 },
 {
 "b": "ar_data.uz",
-"en": "perhaps",
-"ru": "возможно",
+"en": "rather, but instead",
+"ru": "а, скорее",
 "k": [
 "a:balki"
 ]
@@ -9976,8 +9976,8 @@
 },
 {
 "b": "ar_data.uz",
-"en": "on the contrary",
-"ru": "наоборот",
+"en": "in contrast",
+"ru": "напротив, зато",
 "k": [
 "a:aksincha"
 ]
@@ -10977,8 +10977,8 @@
 },
 {
 "b": "ar_data.uz",
-"en": "you get used to it",
-"ru": "ты привыкаешь",
+"en": "you will get used to it",
+"ru": "ты привыкнешь",
 "k": [
 "a:oʻrganib qolasan"
 ]
@@ -11162,8 +11162,8 @@
 },
 {
 "b": "ar_data.uz",
-"en": "baby",
-"ru": "младенец",
+"en": "small child",
+"ru": "маленький ребёнок",
 "k": [
 "a:goʻdak"
 ]
@@ -12084,7 +12084,7 @@
 },
 {
 "b": "ar_data.izoh",
-"en": "For a masculine thing or person say «haazaa», for a feminine one «haazihi».",
+"en": "For a masculine thing or person say «haadhaa», for a feminine one «haadhihi».",
 "ru": "О предмете или человеке мужского рода говорят «хáза», женского — «хáзихи».",
 "k": [
 "a:Erkak jinsidagi narsa yoki odamga «haazaa», ayol jinsidagiga «haazihi» deyiladi."
@@ -12092,7 +12092,7 @@
 },
 {
 "b": "ar_data.izoh",
-"en": "For a feminine thing or person say «haazihi», for a masculine one «haazaa».",
+"en": "For a feminine thing or person say «haadhihi», for a masculine one «haadhaa».",
 "ru": "О предмете или человеке женского рода говорят «хáзихи», мужского — «хáза».",
 "k": [
 "a:Ayol jinsidagi narsa yoki odamga «haazihi», erkak jinsidagiga «haazaa» deyiladi."
@@ -12124,7 +12124,7 @@
 },
 {
 "b": "ar_data.izoh",
-"en": "«ʼindii» means «I have». «ixva» is the plural of «ax» (brother).",
+"en": "«ʼindii» means «I have». «ikhwa» is the plural of «akh» (brother).",
 "ru": "«ʼиндӣ» — «у меня есть». «ихва» — множественное число от «ах» (брат).",
 "k": [
 "a:«ʼindii» — «menda bor». «ixva» — «ax» (aka) soʻzining koʻpligi."
@@ -12148,7 +12148,7 @@
 },
 {
 "b": "ar_data.izoh",
-"en": "«va» (and) is written joined to the next word.",
+"en": "«wa» (and) is written joined to the next word.",
 "ru": "Союз «ва» (и) пишется слитно со следующим словом.",
 "k": [
 "a:«va» — «va» bogʻlovchisi, keyingi soʻzga qoʻshib yoziladi."
@@ -12172,7 +12172,7 @@
 },
 {
 "b": "ar_data.izoh",
-"en": "A man says «mashgʻuul», a woman says «mashgʻuula».",
+"en": "A man says «mashghuul», a woman says «mashghuula».",
 "ru": "Мужчина говорит «машгӯль», женщина — «машгӯля».",
 "k": [
 "a:Erkak «mashgʻuul», ayol «mashgʻuula» deydi."
@@ -12188,7 +12188,7 @@
 },
 {
 "b": "ar_data.izoh",
-"en": "This command is said to a man. To a woman: «izhabii yamiinan».",
+"en": "This command is said to a man. To a woman: «idhhabii yamiinan».",
 "ru": "Это повеление обращено к мужчине. Женщине: «изхабӣ ямӣнан».",
 "k": [
 "a:Bu buyruq erkakka aytiladi. Ayolga: «izhabii yamiinan»."
@@ -12196,7 +12196,7 @@
 },
 {
 "b": "ar_data.izoh",
-"en": "«ilaa» means «to» (towards). A woman says «zaahiba».",
+"en": "«ilaa» means «to» (towards). A woman says «dhaahiba».",
 "ru": "«иля» значит «к» (по направлению). Женщина говорит «захиба».",
 "k": [
 "a:«ilaa» — «-ga» (tomon) degani. Ayol «zaahiba» deydi."
@@ -15430,8 +15430,8 @@
 },
 {
 "b": "ar_suhbat.uz",
-"en": "Does this shirt come in another colour?",
-"ru": "Есть эта рубашка другого цвета?",
+"en": "Does this dress come in another colour?",
+"ru": "Есть это платье другого цвета?",
 "k": [
 "a:Bu koʻylakning boshqa rangi bormi?"
 ]
@@ -17022,8 +17022,8 @@
 },
 {
 "b": "ar_suhbat.uz",
-"en": "Can I get a bank card today?",
-"ru": "Можно получить банковскую карту сегодня?",
+"en": "Can he get a bank card today?",
+"ru": "Он сможет получить банковскую карту сегодня?",
 "k": [
 "a:Bugun bank kartasini ola oladimi?"
 ]
@@ -17758,8 +17758,8 @@
 },
 {
 "b": "ar_suhbat.uz",
-"en": "I always try to smile, even on hard days.",
-"ru": "Я всегда стараюсь улыбаться, даже в трудные дни.",
+"en": "I'll try to always smile, even on hard days.",
+"ru": "Я постараюсь всегда улыбаться, даже в трудные дни.",
 "k": [
 "a:Qiyin kunlarda ham doim tabassum qilishga harakat qilaman."
 ]
@@ -18022,8 +18022,8 @@
 },
 {
 "b": "ar_suhbat.uz",
-"en": "Everyone has dreams, but dreaming alone isn't enough. We need to make a clear plan and divide a big goal into small steps. I learn ten Arabic words every day, and in a year I'll know more than three thousand words.",
-"ru": "У каждого есть мечты, но одной мечты недостаточно. Нужно составить чёткий план и разбить большую цель на маленькие шаги. Я учу по десять арабских слов в день, и через год буду знать больше трёх тысяч слов.",
+"en": "Everyone has dreams, but dreaming alone isn't enough. We need to make a clear plan and divide a big goal into small steps. I will learn ten Arabic words every day, and in a year I'll know more than three thousand words.",
+"ru": "У каждого есть мечты, но одной мечты недостаточно. Нужно составить чёткий план и разбить большую цель на маленькие шаги. Я буду учить по десять арабских слов в день, и через год буду знать больше трёх тысяч слов.",
 "k": [
 "a:Har bir insonning orzulari bor, lekin faqat orzu yetarli emas. Aniq reja tuzishimiz va katta maqsadni kichik qadamlarga boʻlishimiz kerak. Men har kuni oʻnta arabcha soʻz oʻrganaman va bir yildan keyin uch mingdan ortiq soʻzni bilaman."
 ]
@@ -18406,7 +18406,7 @@
 },
 {
 "b": "ar_suhbat.uz",
-"en": "Doctors say many modern diseases are linked to lifestyle. Sitting for long periods, lack of sleep and fast food weaken the body over time. On the contrary, simple habits like walking, drinking water and regular sleep make a big difference.",
+"en": "Doctors say many modern diseases are linked to lifestyle. Sitting for long periods, lack of sleep and fast food weaken the body over time. In contrast, simple habits like walking, drinking water and regular sleep make a big difference.",
 "ru": "Врачи говорят, что многие современные болезни связаны с образом жизни. Долгое сидение, недосып и фастфуд со временем ослабляют организм. Напротив, простые привычки — ходьба, питьё воды и регулярный сон — дают большую разницу.",
 "k": [
 "a:Shifokorlarning aytishicha, koʻplab zamonaviy kasalliklar turmush tarziga bogʻliq. Uzoq oʻtirish, uyqu yetishmasligi va fastfud vaqt oʻtib tanani zaiflashtiradi. Aksincha, piyoda yurish, suv ichish va muntazam uyqu kabi oddiy odatlar katta farq yaratadi."
@@ -19262,8 +19262,8 @@
 },
 {
 "b": "ar_suhbat.uz",
-"en": "In summer I work as a guide.",
-"ru": "Летом я работаю гидом.",
+"en": "I'm going to work as a guide this summer.",
+"ru": "Летом я буду работать гидом.",
 "k": [
 "a:Yozda gid boʻlib ishlayman."
 ]
@@ -19286,8 +19286,8 @@
 },
 {
 "b": "ar_suhbat.uz",
-"en": "What do you show them in Bukhara?",
-"ru": "Что ты им показываешь в Бухаре?",
+"en": "What will you show them in Bukhara?",
+"ru": "Что ты покажешь им в Бухаре?",
 "k": [
 "a:Buxoroda ularga nimalarni koʻrsatasiz?"
 ]
@@ -19430,8 +19430,8 @@
 },
 {
 "b": "ar_suhbat.uz",
-"en": "I failed the exam; I feel like I've lost at everything.",
-"ru": "Я не сдал экзамен, чувствую, будто проиграл во всём.",
+"en": "I failed the exam; I feel like I've failed at everything.",
+"ru": "Я не сдал экзамен, чувствую, что во всём потерпел неудачу.",
 "k": [
 "a:Imtihondan oʻtolmadim, hamma narsada yutqazgandek his qilyapman."
 ]
@@ -33141,6 +33141,22 @@
 "k": [
 "l:444"
 ]
+},
+{
+"b": "ar_data.uz",
+"en": "open",
+"ru": "открой",
+"k": [
+"a:och (ochmoq)"
+]
+},
+{
+"b": "ar_data.uz",
+"en": "ha (fatha — «a»)",
+"ru": "ха (фатха — «а»)",
+"k": [
+"a:ha (fatha — «a»)"
+]
 }
 ],
 "avto": {
@@ -33562,7 +33578,6 @@
 "a:koʻl": "15_22",
 "a:agar": "23_1",
 "a:mamlakat": "2_16",
-"a:och": "5_22",
 "a:dori": "16_10",
 "a:yoʻtal": "16_12",
 "a:qoshiq": "17_6",

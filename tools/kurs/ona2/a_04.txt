@@ -21,7 +21,7 @@
 1349|electrónico|eletrônico|elettronico|électronique|elektronisch|elektroniczny
 1350|yo renuncio, dejo|eu desisto, largo|rinuncio, smetto|je renonce, j’abandonne|ich gebe auf|rezygnuję, porzucam
 1351|tema, asunto|tema, assunto|argomento, tema|sujet, thème|Thema|temat
-1352|te acostumbras a ello|você se acostuma com isso|ti ci abitui|tu t’y habitues|du gewöhnst dich daran|przyzwyczajasz się do tego
+1352|te acostumbrarás a ello|você vai se acostumar com isso|ti ci abituerai|tu t’y habitueras|du wirst dich daran gewöhnen|przyzwyczaisz się do tego
 1353|de papel|de papel, impresso|di carta, cartaceo|en papier, imprimé|aus Papier|papierowy
 1354|olor|cheiro|odore|odeur|Geruch|zapach
 1355|papel|papel|carta|papier|Papier|papier
@@ -44,7 +44,7 @@
 1372|tú dedicas, reservas|você reserva, dedica|dedichi, riservi|tu consacres, tu réserves|du nimmst dir (Zeit), widmest|przeznaczasz
 1373|tú equilibras…|você equilibra…|concili, equilibri…|tu équilibres…|du bringst … ins Gleichgewicht|równoważysz…
 1374|mi marido|meu marido|mio marito|mon mari|mein Mann|mój mąż
-1375|bebé|bebê|neonato|bébé|Baby|niemowlę
+1375|niño pequeño|criança pequena|bambino piccolo|petit enfant|kleines Kind|małe dziecko
 1376|trampa|armadilha|trappola|piège|Falle|pułapka
 1377|sin parar, ininterrumpido|sem parar, ininterrupto|ininterrotto|ininterrompu|ununterbrochen|nieprzerwany
 1378|investigaciones, estudios|pesquisas, estudos|ricerche, studi|recherches, études scientifiques|Forschungen, Studien|badania (naukowe)
@@ -115,7 +115,7 @@
 1443|Una «z» sonora y gruesa.|Um «z» grosso.|Una «z» scura e sonora.|Un « z » épais.|Ein dumpfes, stimmhaftes „s“.|Grube „z”.
 1444|Un sonido que se hace apretando la garganta. No existe en español.|Um som feito apertando a garganta. Não existe em português.|Un suono che si fa stringendo la gola. In italiano non esiste.|Un son produit en serrant la gorge. Il n’existe pas en français.|Ein Laut, bei dem man die Kehle zusammenpresst. Im Deutschen gibt es ihn nicht.|Dźwięk powstający przez zaciśnięcie gardła. W polskim go nie ma.
 1445|Como la «r» francesa, desde el fondo de la garganta.|Como o «r» francês, do fundo da garganta.|Come la «r» francese, dal fondo della gola.|Comme le « r » français, du fond de la gorge.|Wie ein deutsches Zäpfchen-„r“, hinten im Rachen.|Jak francuskie „r”, z głębi gardła.
-1446|Una «k» profunda, con la parte de atrás de la lengua. ¡No es «g»!|Um «k» profundo, com a parte de trás da língua. Não é «g»!|Una «k» profonda, dal fondo della lingua. Non è «g»!|Un « k » profond, avec l’arrière de la langue. Ce n’est pas « g » !|Ein tiefes „k“ vom hinteren Zungenrand. Nicht „g“!|Głębokie „k” z tyłu języka. To nie „g”!
+1446|Una «k» profunda, con la parte de atrás de la lengua. ¡No es «g»!|Um «k» profundo, com a parte de trás da língua. Não é «g»!|Una «k» profonda, dal fondo della lingua. Non è «g»!|Un « k » profond, avec l’arrière de la langue. Ce n’est pas « g » !|Ein tiefes „k“ vom hinteren Zungenrücken. Nicht „g“!|Głębokie „k” z tyłu języka. To nie „g”!
 1447|Una «h» ligera, solo aire.|Um «h» leve, só ar.|Una «h» leggera, solo aria.|Un « h » léger, juste du souffle.|Ein leichtes „h“, nur gehaucht.|Lekkie „h”, sam oddech.
 1448|Consonante «w» o «ū» larga.|Consoante «w» ou «ū» longo.|Consonante «w» o «ū» lunga.|Consonne « w » ou « ou » long.|Konsonant „w“ (engl.) oder langes „ū“.|Spółgłoska „ł” lub długie „ū”.
 1449|Consonante «y» o «ī» larga.|Consoante «y» ou «ī» longo.|Consonante «y» o «ī» lunga.|Consonne « y » ou « ī » long.|Konsonant „j“ oder langes „ī“.|Spółgłoska „j” lub długie „ī”.
@@ -159,8 +159,8 @@
 1487|A una mujer: «anti»; a un hombre: «anta».|A uma mulher: «anti»; a um homem: «anta».|A una donna: «anti»; a un uomo: «anta».|À une femme : « anti » ; à un homme : « anta ».|Zu einer Frau: „anti“, zu einem Mann: „anta“.|Do kobiety: „anti”, do mężczyzny: „anta”.
 1488|A un hombre: «masmuka»; a una mujer: «masmuki».|A um homem: «masmuka»; a uma mulher: «masmuki».|A un uomo: «masmuka»; a una donna: «masmuki».|À un homme : « masmouka » ; à une femme : « masmouki ».|Zu einem Mann: „masmuka“, zu einer Frau: „masmuki“.|Do mężczyzny: „masmuka”, do kobiety: „masmuki”.
 1489|Un hombre dice «taalib»; una mujer, «taaliba».|Um homem diz «taalib»; uma mulher, «taaliba».|Un uomo dice «taalib»; una donna «taaliba».|Un homme dit « taalib » ; une femme, « taaliba ».|Ein Mann sagt „taalib“, eine Frau „taaliba“.|Mężczyzna mówi „taalib”, kobieta „taaliba”.
-1490|Para lo masculino se dice «haazaa»; para lo femenino, «haazihi».|Para o masculino diz-se «haazaa»; para o feminino, «haazihi».|Per il maschile si dice «haazaa»; per il femminile «haazihi».|Pour le masculin, on dit « haazaa » ; pour le féminin, « haazihi ».|Für Männliches sagt man „haazaa“, für Weibliches „haazihi“.|O rodzaju męskim mówi się „haazaa”, o żeńskim „haazihi”.
-1491|Para lo femenino se dice «haazihi»; para lo masculino, «haazaa».|Para o feminino diz-se «haazihi»; para o masculino, «haazaa».|Per il femminile si dice «haazihi»; per il maschile «haazaa».|Pour le féminin, on dit « haazihi » ; pour le masculin, « haazaa ».|Für Weibliches sagt man „haazihi“, für Männliches „haazaa“.|O rodzaju żeńskim mówi się „haazihi”, o męskim „haazaa”.
+1490|Para lo masculino se dice «haadhaa»; para lo femenino, «haadhihi».|Para o masculino diz-se «haadhaa»; para o feminino, «haadhihi».|Per il maschile si dice «haadhaa»; per il femminile «haadhihi».|Pour le masculin, on dit « haadhaa » ; pour le féminin, « haadhihi ».|Für Männliches sagt man „haadhaa“, für Weibliches „haadhihi“.|O rodzaju męskim mówi się „haadhaa”, o żeńskim „haadhihi”.
+1491|Para lo femenino se dice «haadhihi»; para lo masculino, «haadhaa».|Para o feminino diz-se «haadhihi»; para o masculino, «haadhaa».|Per il femminile si dice «haadhihi»; per il maschile «haadhaa».|Pour le féminin, on dit « haadhihi » ; pour le masculin, « haadhaa ».|Für Weibliches sagt man „haadhihi“, für Männliches „haadhaa“.|O rodzaju żeńskim mówi się „haadhihi”, o męskim „haadhaa”.
 1492|La terminación «-ii» significa «mi»: ab → abii (mi padre).|A terminação «-ii» significa «meu»: ab → abii (meu pai).|La desinenza «-ii» significa «mio»: ab → abii (mio padre).|La terminaison « -ii » signifie « mon » : ab → abii (mon père).|Die Endung „-ii“ bedeutet „mein“: ab → abii (mein Vater).|Końcówka „-ii” znaczy „mój”: ab → abii (mój ojciec).
 1493|La letra «ث» se dice con la lengua entre los dientes, como la «z» de España.|A letra «ث» é dita com a língua entre os dentes, como o «th» inglês.|La lettera «ث» si dice con la lingua tra i denti, come il «th» inglese.|La lettre « ث » se dit avec la langue entre les dents, comme le « th » anglais.|Der Buchstabe „ث“ wird mit der Zunge zwischen den Zähnen gesprochen, wie englisches „th“.|Literę „ث” wymawia się z językiem między zębami, jak angielskie „th”.
 1494|La letra «ث» se dice con la lengua entre los dientes.|A letra «ث» é dita com a língua entre os dentes.|La lettera «ث» si dice con la lingua tra i denti.|La lettre « ث » se dit avec la langue entre les dents.|Der Buchstabe „ث“ wird mit der Zunge zwischen den Zähnen gesprochen.|Literę „ث” wymawia się z językiem między zębami.

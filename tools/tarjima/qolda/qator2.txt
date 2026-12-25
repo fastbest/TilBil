@@ -109,7 +109,7 @@
 1661|It's nice, but that one is nicer.|Красивая, но та красивее.
 1662|How much is that shirt?|Сколько стоит та рубашка?
 1663|Two hundred thousand som.|Двести тысяч сумов.
-1665|Does this shirt come in another colour?|Есть эта рубашка другого цвета?
+1665|Does this dress come in another colour?|Есть это платье другого цвета?
 1666|Yes, there's blue and green.|Да, есть синяя и зелёная.
 1667|The blue one is nicer than the green.|Синяя красивее зелёной.
 1668|May I try it on?|Можно примерить?

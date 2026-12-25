@@ -101,7 +101,7 @@
 434|chess|шахматы
 435|I play|я играю
 436|step, move|шаг, ход
-437|interesting|интересный
+437|enjoyable, fun|увлекательный
 438|basketball|баскетбол
 439|he swims|он плавает
 440|swimming pool|бассейн
@@ -201,7 +201,7 @@
 534|since|с (какого-то времени)
 535|visit|посещение, визит
 536|he broke|он сломал
-537|competition|соревнование
+537|match, game|матч
 538|Get well soon|Скорее поправляйся
 539|a cold|простуда
 540|rest|отдохни
@@ -211,10 +211,10 @@
 544|we wish|мы желаем
 545|a long time|долго
 546|if|если
-547|next to you|рядом с тобой
+547|with you, on you|с тобой, при тебе
 548|language|язык
 549|card|карточка, удостоверение
-550|Excuse me (sorry)|Извините
+550|Sorry|Извините
 551|quietly|тихо
 552|I borrow|я беру на время
 553|second|второй
@@ -274,7 +274,7 @@
 607|I listen to…|я слушаю…
 608|official|официальный
 609|I memorise|я заучиваю
-610|I repeat|я повторяю
+610|I review|я повторяю
 611|I understand|я понимаю
 612|state, country|государство
 613|Don't be afraid|Не бойся

@@ -80,10 +80,10 @@
 2370|Does tourism have downsides too?|А у туризма есть минусы?
 2371|Prices may rise, and monuments may be damaged if they aren't well protected.|Цены могут вырасти, а памятники — пострадать, если их плохо охранять.
 2372|So we need responsible tourism.|Значит, нам нужен ответственный туризм.
-2374|In summer I work as a guide.|Летом я работаю гидом.
+2374|I'm going to work as a guide this summer.|Летом я буду работать гидом.
 2375|Wonderful! In which language?|Замечательно! На каком языке?
 2376|In Arabic and English. Many visitors come from Arab countries.|На арабском и английском. Много гостей приезжает из арабских стран.
-2377|What do you show them in Bukhara?|Что ты им показываешь в Бухаре?
+2377|What will you show them in Bukhara?|Что ты покажешь им в Бухаре?
 2378|The ancient fortress, the tall minaret and the craftsmen's bazaars.|Древнюю крепость, высокий минарет и базары ремесленников.
 2380|For centuries Uzbekistan was at the centre of the Great Silk Road connecting China with Europe, so its cities are full of historical monuments.|Веками Узбекистан был в центре Великого шёлкового пути, связывавшего Китай с Европой, поэтому его города полны исторических памятников.
 2381|Today tourism is an important source of income, but it's also a responsibility: we must preserve our heritage for future generations.|Сегодня туризм — важный источник дохода, но и ответственность: мы должны сохранить наследие для будущих поколений.
@@ -103,7 +103,7 @@
 2399|Time is the most precious thing we have: lost money can come back, but time never does.|Время — самое ценное, что у нас есть: потерянные деньги можно вернуть, а время — никогда.
 2400|Successful people don't have more hours than others, but they know how to use them: they set goals, order their priorities and say «no» to things that waste their time.|У успешных людей не больше часов, чем у других, но они умеют ими пользоваться: ставят цели, расставляют приоритеты и говорят «нет» тому, что отнимает время впустую.
 2403|Why are you sad, Sardor?|Почему ты грустишь, Сардор?
-2404|I failed the exam; I feel like I've lost at everything.|Я не сдал экзамен, чувствую, будто проиграл во всём.
+2404|I failed the exam; I feel like I've failed at everything.|Я не сдал экзамен, чувствую, что во всём потерпел неудачу.
 2405|One exam doesn't define your worth. Every successful person has stumbled many times.|Один экзамен не определяет твою ценность. Каждый успешный человек много раз спотыкался.
 2406|But I'm so tired.|Но я очень устал.
 2407|Then rest for a day, and start again with a better plan. I'm with you.|Тогда отдохни денёк и начни заново с планом получше. Я с тобой.

@@ -65,14 +65,14 @@
 698|commission, fee|комиссия
 699|service|услуга
 700|electricity|электричество
-701|account number|номер счёта
+701|account|счёт (в банке)
 702|ID card|удостоверение личности
 703|form|анкета, бланк
 704|sign|подпиши
 705|gets, will have|получает
 706|bank card|банковская карта
 707|ready|готовый
-708|payment account|расчётный счёт
+708|bill, invoice|счёт (к оплате)
 709|I transfer|я перевожу
 710|dollar|доллар
 711|exchange rate|курс валюты
@@ -131,7 +131,7 @@
 764|you return|ты возвращаешь
 765|you exchange|ты обмениваешь
 766|comment, review|комментарий, отзыв
-767|customer|покупатель
+767|buyer|покупатель
 768|in cash|наличными
 769|link|ссылка
 770|shopping|покупки
@@ -169,7 +169,7 @@
 802|Agreed|Договорились
 803|meeting, appointment|встреча
 804|we postpone|мы переносим
-805|I prepare a lesson|я готовлю урок
+805|I study|я готовлюсь к урокам
 806|morals, character|нравственность
 807|shows|показывает
 808|we apologise|мы извиняемся
@@ -178,7 +178,7 @@
 811|even; until|даже; до
 812|I noticed|я заметил
 813|politely|вежливо
-814|I try|я стараюсь
+814|I will try|я постараюсь
 815|I felt|я почувствовал
 816|throughout the whole…|в течение всего…
 817|boss, director|начальник, директор
@@ -216,9 +216,9 @@
 849|is held|проводится
 850|private, own|частный, собственный
 851|graduation|окончание учёбы
-852|I open|я открываю
-853|I learn|я изучаю
-854|I continue|я продолжаю
+852|I will open|я открою
+853|I will learn|я научусь
+854|I will continue|я продолжу
 855|master's degree|магистратура
 856|shop|магазин
 857|Good luck!|Удачи!
@@ -258,7 +258,7 @@
 891|I kept to|я соблюдал
 892|energy|энергия
 893|hope|надежда
-894|perhaps|возможно
+894|rather, but instead|а, скорее
 895|wastes|тратит впустую
 896|providing, saving|обеспечение, экономия
 897|society|общество

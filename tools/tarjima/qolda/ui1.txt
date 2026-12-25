@@ -68,7 +68,7 @@
 2637|Achievements|Достижения
 2639|Complete!|Готово!
 2640|All three quests done! Bonus: 1 streak freeze.|Все три задания выполнены! Бонус: 1 заморозка серии.
-2641|sabaah al-xayr|сабах аль-хайр
+2641|sabaah al-khayr|сабах аль-хайр
 2642|her (female)|её (жен.)
 2643|and / then|и / затем
 2644|with / in|с / в

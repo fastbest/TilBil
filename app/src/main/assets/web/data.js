@@ -786,7 +786,7 @@ window.TILBIL_DATA = {
    "id": "h_hh_a",
    "ar": "هَ",
    "oq": "ha",
-   "uz": "ha",
+   "uz": "ha (fatha — «a»)",
    "ses": "هَ، هَ، هَ",
    "tekshirma": true
   },
@@ -4193,7 +4193,7 @@ window.TILBIL_DATA = {
    "id": "w30_5",
    "ar": "اِفْتَحْ",
    "oq": "iftah",
-   "uz": "och"
+   "uz": "och (ochmoq)"
   },
   {
    "id": "w30_6",

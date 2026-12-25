@@ -27,21 +27,21 @@
 87|To a woman: «anti», to a man: «anta».|Женщине: «анти», мужчине: «анта».
 91|To a man: «masmuka», to a woman: «masmuki».|Мужчине: «масмука», женщине: «масмуки».
 96|A man says «taalib», a woman says «taaliba».|Мужчина говорит «тáлиб», женщина — «тáлиба».
-105|For a masculine thing or person say «haazaa», for a feminine one «haazihi».|О предмете или человеке мужского рода говорят «хáза», женского — «хáзихи».
-107|For a feminine thing or person say «haazihi», for a masculine one «haazaa».|О предмете или человеке женского рода говорят «хáзихи», мужского — «хáза».
+105|For a masculine thing or person say «haadhaa», for a feminine one «haadhihi».|О предмете или человеке мужского рода говорят «хáза», женского — «хáзихи».
+107|For a feminine thing or person say «haadhihi», for a masculine one «haadhaa».|О предмете или человеке женского рода говорят «хáзихи», мужского — «хáза».
 109|The ending «-ii» means «my»: ab → abii (my father).|Окончание «-ӣ» означает «мой»: аб → абӣ (мой отец).
 116|The letter «ث» is said with the tongue between the teeth, like English «th».|Буква «ث» произносится с языком между зубами, как английское «th».
 118|The letter «ث» is said with the tongue between the teeth.|Буква «ث» произносится с языком между зубами.
-128|«ʼindii» means «I have». «ixva» is the plural of «ax» (brother).|«ʼиндӣ» — «у меня есть». «ихва» — множественное число от «ах» (брат).
+128|«ʼindii» means «I have». «ikhwa» is the plural of «akh» (brother).|«ʼиндӣ» — «у меня есть». «ихва» — множественное число от «ах» (брат).
 137|To a man: «min fadlika», to a woman: «min fadliki».|Мужчине: «мин фадлика», женщине: «мин фадлики».
 140|A man says «jaaiʼ», a woman says «jaaiʼa».|Мужчина говорит «джáиʼ», женщина — «джáиʼа».
-145|«va» (and) is written joined to the next word.|Союз «ва» (и) пишется слитно со следующим словом.
+145|«wa» (and) is written joined to the next word.|Союз «ва» (и) пишется слитно со следующим словом.
 157|With feminine words the colour changes too: azraq → zarqaaʼ. «sayyaara» (car) is feminine.|С существительными женского рода цвет тоже меняется: азрак → зарка. «сайяра» (машина) — женского рода.
 161|The letter «غ» sounds like a French «r» from the throat.|Буква «غ» звучит как картавое «р» из горла.
-172|A man says «mashgʻuul», a woman says «mashgʻuula».|Мужчина говорит «машгӯль», женщина — «машгӯля».
+172|A man says «mashghuul», a woman says «mashghuula».|Мужчина говорит «машгӯль», женщина — «машгӯля».
 194|To a man: «ʼindaka», to a woman: «ʼindaki».|Мужчине: «ʼиндака», женщине: «ʼиндаки».
-208|This command is said to a man. To a woman: «izhabii yamiinan».|Это повеление обращено к мужчине. Женщине: «изхабӣ ямӣнан».
-210|«ilaa» means «to» (towards). A woman says «zaahiba».|«иля» значит «к» (по направлению). Женщина говорит «захиба».
+208|This command is said to a man. To a woman: «idhhabii yamiinan».|Это повеление обращено к мужчине. Женщине: «изхабӣ ямӣнан».
+210|«ilaa» means «to» (towards). A woman says «dhaahiba».|«иля» значит «к» (по направлению). Женщина говорит «захиба».
 1178|Alphabet 1|Алфавит 1
 1179|Alphabet 2|Алфавит 2
 1180|Alphabet 3|Алфавит 3

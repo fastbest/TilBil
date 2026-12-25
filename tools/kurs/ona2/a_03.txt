@@ -39,7 +39,7 @@
 923|escucho…|eu escuto…|ascolto…|j’écoute…|ich höre … zu|słucham…
 924|oficial|oficial|ufficiale|officiel|offiziell|oficjalny
 925|yo memorizo|eu memorizo|memorizzo|je mémorise|ich lerne auswendig|uczę się na pamięć
-926|yo repito|eu repito|ripeto|je répète|ich wiederhole|powtarzam
+926|yo repaso|eu reviso|ripasso|je révise|ich wiederhole|powtarzam
 927|yo entiendo|eu entendo|capisco|je comprends|ich verstehe|rozumiem
 928|estado, país|estado, país|stato, paese|État, pays|Staat, Land|państwo, kraj
 929|No tengas miedo|Não tenha medo|Non avere paura|N’aie pas peur|Hab keine Angst|Nie bój się
@@ -116,14 +116,14 @@
 1000|comisión, tarifa|taxa, comissão|commissione, tariffa|frais, commission|Gebühr|opłata, prowizja
 1001|servicio|serviço|servizio|service|Dienst, Service|usługa
 1002|electricidad|eletricidade|elettricità|électricité|Strom|prąd, elektryczność
-1003|número de cuenta|número da conta|numero di conto|numéro de compte|Kontonummer|numer konta
+1003|cuenta|conta|conto|compte|Konto|konto
 1004|documento de identidad|carteira de identidade|carta d’identità|carte d’identité|Personalausweis|dowód osobisty
 1005|formulario|formulário|modulo|formulaire|Formular|formularz
 1006|firma (tú)|assine|firma (tu)|signe|unterschreib|podpisz
 1007|obtiene|obtém|ottiene|il obtient|er bekommt|otrzymuje
 1008|tarjeta bancaria|cartão do banco|carta bancaria|carte bancaire|Bankkarte|karta bankowa
 1009|listo|pronto|pronto|prêt|fertig, bereit|gotowy
-1010|cuenta de pago|conta de pagamento|conto di pagamento|compte de paiement|Zahlungskonto|konto płatnicze
+1010|factura|fatura|fattura|facture|Rechnung|rachunek, faktura
 1011|yo transfiero|eu transfiro|trasferisco|je transfère|ich überweise|przelewam
 1012|dólar|dólar|dollaro|dollar|Dollar|dolar
 1013|tipo de cambio|taxa de câmbio|tasso di cambio|taux de change|Wechselkurs|kurs walut
@@ -178,7 +178,7 @@
 1062|tú devuelves|você devolve|restituisci|tu rends|du gibst zurück|zwracasz, oddajesz
 1063|tú cambias (algo)|você troca|cambi, scambi|tu échanges|du tauschst um|wymieniasz
 1064|comentario, reseña|comentário, avaliação|commento, recensione|commentaire, avis|Kommentar, Bewertung|komentarz, opinia
-1065|cliente|cliente|cliente|client|Kunde|klient
+1065|comprador|comprador|acquirente|acheteur|Käufer|kupujący
 1066|en efectivo|em dinheiro|in contanti|en espèces|bar, in bar|gotówką
 1067|enlace|link|link, collegamento|lien|Link|link
 1068|ir de compras|fazer compras|fare la spesa, shopping|les courses, shopping|Einkaufen|zakupy
@@ -213,7 +213,7 @@
 1097|De acuerdo, trato hecho|Combinado|D’accordo, affare fatto|Entendu, c’est convenu|Abgemacht|Umowa stoi
 1098|cita|compromisso, encontro|appuntamento|rendez-vous|Termin, Verabredung|spotkanie, termin
 1099|nosotros aplazamos|nós adiamos|rimandiamo|nous reportons|wir verschieben|przekładamy
-1100|preparo una lección|eu preparo uma aula|preparo una lezione|je prépare une leçon|ich bereite eine Lektion vor|przygotowuję lekcję
+1100|estudio|eu estudo|studio|j’étudie|ich lerne (für den Unterricht)|uczę się
 1101|moral, carácter|moral, caráter|morale, carattere|morale, caractère|Moral, Charakter|moralność, charakter
 1102|muestra|mostra|mostra (verbo)|il montre|zeigt|pokazuje
 1103|nos disculpamos|nós pedimos desculpas|ci scusiamo|nous nous excusons|wir entschuldigen uns|przepraszamy
@@ -221,7 +221,7 @@
 1105|incluso; hasta|até mesmo; até|persino; fino a|même ; jusqu’à|sogar; bis|nawet; aż do
 1106|yo noté|eu notei|ho notato|j’ai remarqué|ich bemerkte|zauważyłem
 1107|con cortesía|educadamente|con cortesia|poliment|höflich|uprzejmie
-1108|yo intento|eu tento|cerco di, provo|j’essaie|ich versuche|staram się, próbuję
+1108|intentaré|vou tentar|proverò|j’essaierai|ich werde versuchen|spróbuję
 1109|yo sentí|eu senti|ho provato, mi sono sentito|j’ai ressenti|ich fühlte|poczułem
 1110|a lo largo de todo…|ao longo de todo…|per tutto…|tout au long de…|während des ganzen …|przez cały…
 1111|jefe, director|chefe, diretor|capo, direttore|chef, directeur|Chef, Direktor|szef, dyrektor
@@ -255,9 +255,9 @@
 1139|se celebra, tiene lugar|é realizado|si tiene, ha luogo|il a lieu, se tient|findet statt|odbywa się
 1140|privado, propio|particular, próprio|privato, proprio|privé, personnel|privat, eigen|prywatny, własny
 1141|graduación|formatura|laurea, diploma|remise de diplôme|Abschluss|ukończenie studiów
-1142|yo abro|eu abro|apro|j’ouvre|ich öffne|otwieram
-1143|yo aprendo|eu aprendo|imparo|j’apprends|ich lerne|uczę się
-1144|yo continúo|eu continuo|continuo|je continue|ich mache weiter|kontynuuję
+1142|abriré|vou abrir|aprirò|j’ouvrirai|ich werde öffnen|otworzę
+1143|aprenderé|vou aprender|imparerò|j’apprendrai|ich werde lernen|nauczę się
+1144|continuaré|vou continuar|continuerò|je continuerai|ich werde weitermachen|będę kontynuować
 1145|máster|mestrado|laurea magistrale|master (diplôme)|Masterabschluss|studia magisterskie
 1146|¡Buena suerte!|Boa sorte!|Buona fortuna!|Bonne chance !|Viel Erfolg!|Powodzenia!
 1147|de todo corazón|de todo o coração|con tutto il cuore|de tout cœur|von ganzem Herzen|z całego serca
@@ -288,7 +288,7 @@
 1172|cumplí, me ceñí a|eu cumpri, segui|mi sono attenuto a|j’ai respecté, je m’en suis tenu à|ich hielt mich an|trzymałem się (czegoś)
 1173|energía|energia|energia|énergie|Energie|energia
 1174|esperanza|esperança|speranza|espoir|Hoffnung|nadzieja
-1175|quizás|talvez|forse|peut-être|vielleicht|być może
+1175|sino, más bien|mas sim, antes|bensì, anzi|mais plutôt|sondern, vielmehr|lecz, raczej
 1176|malgasta|desperdiça|spreca|il gaspille|verschwendet|marnuje
 1177|ahorro, provisión|economia, fornecimento|risparmio, fornitura|économie, fourniture|Einsparung, Bereitstellung|oszczędzanie, zapewnianie
 1178|sociedad|sociedade|società|société|Gesellschaft|społeczeństwo
@@ -325,7 +325,7 @@
 1209|de verdad|de verdade|davvero|vraiment|wirklich|naprawdę
 1210|votación|votação|votazione|vote|Abstimmung|głosowanie
 1211|de nivel mundial|de nível mundial|di livello mondiale|de niveau mondial|von Weltrang|światowej klasy
-1212|normal, corriente|comum, simples|normale, comune|ordinaire, simple|gewöhnlich|zwykły, zwyczajny
+1212|sencillo, corriente|comum, simples|semplice, comune|ordinaire, simple|einfach, gewöhnlich|prosty, zwykły
 1213|estrés|estresse|stress|stress|Stress|stres
 1214|naturaleza|natureza|natura|nature|Natur|przyroda, natura
 1215|falta, escasez|falta, escassez|mancanza, carenza|manque, pénurie|Mangel|brak, niedobór
@@ -340,7 +340,7 @@
 1224|enfermedades|doenças|malattie|maladies|Krankheiten|choroby
 1225|depende de…|depende de…|dipende da…|il dépend de…|hängt von … ab|zależy od…
 1226|debilita|enfraquece|indebolisce|il affaiblit|schwächt|osłabia
-1227|al contrario|ao contrário|al contrario|au contraire|im Gegenteil|przeciwnie
+1227|en cambio|em contrapartida|invece, per contro|en revanche|dagegen|natomiast
 1228|regular|regular|regolare|régulier|regelmäßig|regularny
 1229|yo siento|eu sinto|sento, provo|je ressens, je me sens|ich fühle|czuję
 1230|calentamiento global|aquecimento global|riscaldamento globale|réchauffement climatique|Erderwärmung|globalne ocieplenie

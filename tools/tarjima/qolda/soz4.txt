@@ -14,7 +14,7 @@
 947|depends on…|зависит от…
 948|lifestyle|образ жизни
 949|weakens|ослабляет
-950|on the contrary|наоборот
+950|in contrast|напротив, зато
 951|regular|регулярный
 952|I feel|я чувствую
 953|reason, cause|причина
@@ -149,7 +149,7 @@
 1082|electronic|электронный
 1083|I give up|я бросаю
 1084|topic|тема
-1085|you get used to it|ты привыкаешь
+1085|you will get used to it|ты привыкнешь
 1086|gradually|постепенно
 1087|paper (adj.)|бумажный
 1088|smell|запах
@@ -174,7 +174,7 @@
 1107|you set aside|ты выделяешь
 1108|you balance…|ты совмещаешь…
 1109|my husband|мой муж
-1110|baby|младенец
+1110|small child|маленький ребёнок
 1111|peace of mind|спокойствие
 1112|trap|ловушка
 1113|non-stop|непрерывный

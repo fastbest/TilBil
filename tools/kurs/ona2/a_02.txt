@@ -24,7 +24,7 @@
 462|Mim (m)|Mim (m)|Mim (m)|Mim (m)|Mim (m)|Mim (m)
 463|Nun (n)|Nun (n)|Nun (n)|Noun (n)|Nun (n)|Nun (n)
 464|Ha (h aspirada)|Ha (h aspirado)|Ha (h aspirata)|Ha (h expiré)|Ha (h)|Ha (h)
-465|Waw (w / ū)|Waw (w / ū)|Waw (w / ū)|Waw (w / ou)|Waw (w / ū)|Łał (ł / ū)
+465|Waw (w / ū)|Waw (w / ū)|Waw (w / ū)|Waw (w / ou)|Waw (w / ū)|Waw (ł / ū)
 466|Ya (y / ī)|Ya (y / ī)|Ya (y / ī)|Ya (y / ī)|Ya (j / ī)|Ja (j / ī)
 467|ba (fatha: «a»)|ba (fatha: «a»)|ba (fatha: «a»)|ba (fatha : « a »)|ba (Fatha: „a“)|ba (fatha: „a”)
 468|bi (kasra: «i»)|bi (kasra: «i»)|bi (kasra: «i»)|bi (kasra : « i »)|bi (Kasra: „i“)|bi (kasra: „i”)
@@ -103,8 +103,8 @@
 541|Sí, soy estudiante|Sim, sou estudante|Sì, sono uno studente|Oui, je suis étudiant|Ja, ich bin Student|Tak, jestem studentem
 542|No, soy de Uzbekistán|Não, sou do Uzbequistão|No, vengo dall’Uzbekistan|Non, je viens d’Ouzbékistan|Nein, ich komme aus Usbekistan|Nie, jestem z Uzbekistanu
 543|hermana|irmã|sorella|sœur|Schwester|siostra
-544|este (masculino)|este (masculino)|questo (maschile)|ceci (masculin)|dieser (männlich)|ten (męski)
-545|esta (femenino)|esta (feminino)|questa (femminile)|ceci (féminin)|diese (weiblich)|ta (żeński)
+544|este (masculino)|este (masculino)|questo (maschile)|celui-ci (masculin)|dieser (männlich)|ten (męski)
+545|esta (femenino)|esta (feminino)|questa (femminile)|celle-ci (féminin)|diese (weiblich)|ta (żeński)
 546|Este es mi padre|Este é meu pai|Questo è mio padre|C’est mon père|Das ist mein Vater|To jest mój ojciec
 547|Este es mi hermano|Este é meu irmão|Questo è mio fratello|C’est mon frère|Das ist mein Bruder|To jest mój brat
 548|Esta es mi hermana|Esta é minha irmã|Questa è mia sorella|C’est ma sœur|Das ist meine Schwester|To jest moja siostra
@@ -333,7 +333,7 @@
 771|ajedrez|xadrez|scacchi|échecs|Schach|szachy
 772|yo juego|eu jogo|gioco|je joue|ich spiele|gram
 773|paso, movimiento|passo, jogada|passo, mossa|pas, coup|Schritt, Zug|krok, ruch
-774|interesante|interessante|interessante|intéressant|interessant|ciekawy
+774|divertido, ameno|divertido|divertente|amusant, agréable|unterhaltsam|zajmujący, przyjemny
 775|baloncesto|basquete|pallacanestro|basket-ball|Basketball|koszykówka
 776|él nada|ele nada|nuota|il nage|er schwimmt|on pływa
 777|piscina|piscina|piscina|piscine|Schwimmbad|basen
@@ -421,7 +421,7 @@
 859|desde (tiempo)|desde, há|da (tempo)|depuis|seit|od (czasu)
 860|visita|visita|visita|visite|Besuch|wizyta
 861|él rompió|ele quebrou|ha rotto|il a cassé|er zerbrach|złamał, stłukł
-862|competición|competição|gara|compétition|Wettkampf|zawody
+862|partido|partida, jogo|partita|match|Spiel, Match|mecz
 863|Que te mejores pronto|Melhoras!|Guarisci presto|Bon rétablissement|Gute Besserung|Szybkiego powrotu do zdrowia
 864|resfriado|resfriado|raffreddore|rhume|Erkältung|przeziębienie
 865|descansa|descanse|riposati|repose-toi|ruh dich aus|odpocznij
@@ -430,9 +430,9 @@
 868|curación|cura|guarigione|guérison|Genesung|wyzdrowienie
 869|deseamos|desejamos|auguriamo|nous souhaitons|wir wünschen|życzymy
 870|mucho tiempo|muito tempo|a lungo|longtemps|lange (Zeit)|długo
-871|a tu lado|ao seu lado|accanto a te|à côté de toi|neben dir|obok ciebie
+871|contigo|com você|con te|avec toi, sur toi|bei dir|przy tobie, z tobą
 872|tarjeta, carné|cartão, carteirinha|tessera, carta|carte|Karte, Ausweis|karta, legitymacja
-873|Perdona|Com licença, desculpe|Scusami|Excuse-moi|Entschuldige|Przepraszam cię
+873|Lo siento|Desculpe|Mi dispiace|Désolé|Tut mir leid|Przepraszam
 874|en silencio|em silêncio, baixinho|in silenzio, piano|silencieusement|leise|cicho, po cichu
 875|tomo prestado|pego emprestado|prendo in prestito|j’emprunte|ich leihe mir aus|pożyczam (od kogoś)
 876|segundo|segundo|secondo|deuxième|zweiter|drugi
