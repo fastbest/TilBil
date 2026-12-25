@@ -47,7 +47,7 @@
 1972|Is there a commission?|Комиссия есть?
 1973|No, there's no commission. Here's your money and the receipt.|Нет, без комиссии. Вот деньги и квитанция.
 1974|Count the money before you leave.|Пересчитайте деньги, прежде чем уйти.
-1975|I've counted it, it's all correct.|Пересчитал, всё верно.
+1975|I've counted it, it's all correct.|Пересчитала, всё верно.
 1977|Today banks offer many services by phone.|Сегодня банки оказывают много услуг через телефон.
 1978|You can send money and pay for electricity and water without going to the bank.|Можно переводить деньги и платить за свет и воду, не заходя в банк.
 1979|But we must keep our password secret and never give it to anyone.|Но пароль нужно держать в секрете и никому его не сообщать.
@@ -145,9 +145,9 @@
 2092|True. Sometimes we forget to say «thank you» and «please».|Верно. Иногда мы забываем говорить «спасибо» и «пожалуйста».
 2093|But these little words have a big effect.|А у этих маленьких слов большая сила.
 2094|I always try to smile, even on hard days.|Я всегда стараюсь улыбаться, даже в трудные дни.
-2096|Yesterday my teacher said to me: «You're an excellent student.»|Вчера учитель сказал мне: «Ты отличный студент».
-2097|What lovely words! How did you feel?|Какие прекрасные слова! Что ты почувствовал?
-2098|I was very happy and studied with even more energy.|Я очень обрадовался и стал учиться с ещё большим усердием.
+2096|Yesterday my teacher said to me: «You're an excellent student.»|Вчера учитель сказал мне: «Ты отличная студентка».
+2097|What lovely words! How did you feel?|Какие прекрасные слова! Что ты почувствовала?
+2098|I was very happy and studied with even more energy.|Я очень обрадовалась и стала учиться с ещё большим усердием.
 2099|Sincere praise inspires a person.|Искренняя похвала вдохновляет человека.
 2100|And hurtful criticism upsets them. That's why we should choose our words.|А обидная критика расстраивает. Поэтому нужно выбирать слова.
 2102|Words have amazing power.|У слова удивительная сила.
@@ -248,7 +248,7 @@
 2223|Can one person change anything?|Может ли один человек что-то изменить?
 2224|Of course. We save electricity, plant trees and use public transport.|Конечно. Мы экономим электричество, сажаем деревья, пользуемся общественным транспортом.
 2225|If everyone does something small, the result will be big.|Если каждый сделает что-то маленькое, результат будет большим.
-2227|I heard most of the Aral Sea has dried up.|Я слышал, что большая часть Аральского моря высохла.
+2227|I heard most of the Aral Sea has dried up.|Я слышала, что большая часть Аральского моря высохла.
 2228|Yes, it's one of the biggest ecological disasters in the world.|Да, это одна из крупнейших экологических катастроф в мире.
 2229|What's the reason?|В чём причина?
 2230|The main reason is that large amounts of water from the two rivers were taken for farming.|Главная причина — забор больших объёмов воды двух рек для земледелия.
@@ -263,7 +263,7 @@
 2242|We move away from windows, hide under a sturdy table and don't use the lift.|Отходим от окон, прячемся под прочный стол и не пользуемся лифтом.
 2243|When the shaking stops, we go out into an open space.|Когда толчки прекратятся, выходим на открытое место.
 2244|We must teach these rules to our children.|Эти правила нужно объяснить нашим детям.
-2246|Did you see the news about the floods?|Ты видел новости о наводнениях?
+2246|Did you see the news about the floods?|Ты видела новости о наводнениях?
 2247|Yes, the scenes were painful. Thousands of people lost their homes.|Да, кадры были тяжёлыми. Тысячи людей лишились домов.
 2248|But volunteers helped them quickly.|Но волонтёры быстро им помогли.
 2249|That's what gives us hope: people working together in hard times.|Вот что даёт нам надежду: взаимопомощь людей в трудные времена.

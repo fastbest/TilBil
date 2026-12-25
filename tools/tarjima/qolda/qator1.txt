@@ -67,7 +67,7 @@
 1303|Is this your mother, Madina?|Это твоя мама, Мадина?
 1304|Yes, this is my mother. She's a teacher.|Да, это моя мама. Она учительница.
 1305|Who is this girl?|Кто эта девушка?
-1306|This is my older sister, Sora.|Это моя старшая сестра Сора.
+1306|This is my older sister, Sara.|Это моя старшая сестра Сара.
 1307|Where does your grandmother live?|Где живёт твоя бабушка?
 1308|My grandmother lives with us at home.|Бабушка живёт с нами дома.
 1309|My family is big. My father is an engineer, my mother is a teacher. I have two brothers and one sister. My grandfather and grandmother live with us. We love each other very much.|У меня большая семья. Отец инженер, мама учительница. У меня два брата и одна сестра. Дедушка и бабушка живут с нами. Мы очень любим друг друга.
@@ -232,8 +232,8 @@
 1495|No, two hours by car.|Нет, два часа на машине.
 1496|What will you do there?|Что ты там будешь делать?
 1497|I'll help my grandfather in the garden.|Помогать дедушке в саду.
-1499|Where were you during the holidays?|Где ты был на каникулах?
-1500|I was in Bukhara with my family.|Я был в Бухаре с семьёй.
+1499|Where were you during the holidays?|Где ты была на каникулах?
+1500|I was in Bukhara with my family.|Я была в Бухаре с семьёй.
 1501|How many days did you stay there?|Сколько дней вы там пробыли?
 1502|We stayed a whole week.|Целую неделю.
 1503|Was it hot?|Было жарко?

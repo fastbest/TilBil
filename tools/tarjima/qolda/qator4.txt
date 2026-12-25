@@ -94,7 +94,7 @@
 2388|What should I do about messages that interrupt my work?|А что делать с сообщениями, которые отвлекают от работы?
 2389|Turn off notifications and reply to messages only twice a day.|Отключи уведомления и отвечай на сообщения только два раза в день.
 2390|Simple advice, but it could change my whole day.|Простой совет, но он может изменить весь мой день.
-2392|How did you finish your research before the deadline?|Как ты закончил исследование раньше срока?
+2392|How did you finish your research before the deadline?|Как ты закончила исследование раньше срока?
 2393|I divided it into small parts and did one part every day.|Разбил его на маленькие части и каждый день делал одну.
 2394|And I leave everything to the last minute!|А я всё откладываю на последнюю минуту!
 2395|Procrastination is a habit, and it can be changed. Start with just five minutes.|Откладывание — привычка, и её можно изменить. Начни всего с пяти минут.
@@ -110,7 +110,7 @@
 2408|Thank you. Your words gave me back hope.|Спасибо. Твои слова вернули мне надежду.
 2410|What makes you happy in life, Nilufar?|Что делает тебя счастливой, Нилуфар?
 2411|Simple things: a cup of tea with my mother, a walk after the rain and a good book.|Простые вещи: чашка чая с мамой, прогулка после дождя и хорошая книга.
-2412|And I was always waiting for something big to be happy.|А я всегда ждал чего-то большого, чтобы быть счастливым.
+2412|And I was always waiting for something big to be happy.|А я всегда ждала чего-то большого, чтобы быть счастливой.
 2413|Happiness isn't a station we arrive at, but a way of travelling.|Счастье — не станция, до которой мы доезжаем, а способ путешествовать.
 2414|I'll learn to see the beauty in an ordinary day.|Научусь видеть красоту в обычном дне.
 2416|Dear reader, don't put your happiness off until tomorrow.|Дорогой читатель, не откладывай своё счастье на завтра.

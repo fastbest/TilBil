@@ -279,7 +279,7 @@
 1607|Conversación libre, debatir temas sociales y académicos.|Conversa livre, debater temas sociais e acadêmicos.|Conversazione libera, discutere temi sociali e accademici.|Conversation libre, débattre de sujets de société et d’études.|Freies Gespräch, gesellschaftliche und wissenschaftliche Themen diskutieren.|Swobodna rozmowa, debaty na tematy społeczne i naukowe.
 1608|Aziz|Aziz|Aziz|Aziz|Aziz|Aziz
 1609|Sardor|Sardor|Sardor|Sardor|Sardor|Sardor
-1610|Jasur|Jasur|Jasur|Jasur|Dschasur|Dżasur
+1610|Jasur|Jasur|Jasur|Jasur|Jasur|Dżasur
 1611|Madina|Madina|Madina|Madina|Madina|Madina
 1612|Zarina|Zarina|Zarina|Zarina|Zarina|Zarina
 1613|Nilufar|Nilufar|Nilufar|Niloufar|Nilufar|Nilufar
@@ -288,4 +288,4 @@
 1616|Soy Aziz. ¿Cómo te llamas?|Eu sou o Aziz. Como você se chama?|Sono Aziz. Come ti chiami?|Je suis Aziz. Comment t’appelles-tu ?|Ich bin Aziz. Wie heißt du?|Jestem Aziz. Jak masz na imię?
 1617|Me llamo Sardor.|Eu me chamo Sardor.|Mi chiamo Sardor.|Je m’appelle Sardor.|Ich heiße Sardor.|Mam na imię Sardor.
 1618|¿De dónde eres, Sardor?|De onde você é, Sardor?|Di dove sei, Sardor?|D’où viens-tu, Sardor ?|Woher kommst du, Sardor?|Skąd jesteś, Sardorze?
-1619|Soy de Andiyán. ¿Y tú?|Sou de Andijan. E você?|Vengo da Andijan. E tu?|Je viens d’Andijan. Et toi ?|Ich komme aus Andijon. Und du?|Jestem z Andiżanu. A ty?
+1619|Soy de Andiján. ¿Y tú?|Sou de Andijan. E você?|Vengo da Andijan. E tu?|Je viens d’Andijan. Et toi ?|Ich komme aus Andischan. Und du?|Jestem z Andiżanu. A ty?

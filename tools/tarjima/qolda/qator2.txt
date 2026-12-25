@@ -286,7 +286,7 @@
 1882|About two hours on the express train.|На скоростном поезде около двух часов.
 1883|Great. Here's the money.|Отлично. Вот деньги.
 1885|The train is twenty minutes late!|Поезд опаздывает на двадцать минут!
-1886|I heard in the announcement that it'll arrive soon.|Я слышал в объявлении, что он скоро прибудет.
+1886|I heard in the announcement that it'll arrive soon.|Я слышала в объявлении, что он скоро прибудет.
 1887|Let's sit in the waiting room, it's cold here.|Давайте посидим в зале ожидания, здесь холодно.
 1888|Where are our bags?|Где наши сумки?
 1889|Here, next to me. Don't worry.|Вот, рядом со мной. Не волнуйся.
