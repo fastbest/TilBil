@@ -10,7 +10,7 @@ def toliqmi(t):
     if not os.path.exists(f): return False
     T = json.load(open(f, encoding="utf-8"))
     for r in MANBA["m"]:
-        if t == "ar" and (r["b"].startswith("ar_") or r["b"] in ("hikoya", "hksoz", "lugat")): continue
+        if t == "ar" and not any(k[:2] in ("q:", "u:", "x:") for k in r["k"]) and (r["b"].startswith("ar_") or r["b"] in ("hikoya", "hksoz", "lugat")): continue
         for k in r["k"]:
             if k not in T and not k.startswith("q:%s_" % t): return False
     return t != "ar" or os.path.exists(os.path.join(D, "ar_umumiy.json"))

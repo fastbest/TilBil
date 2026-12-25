@@ -20,7 +20,7 @@ RANG = ["#20B486", "#1CB0F6", "#CE82FF", "#FF9600", "#FF4B4B", "#2B70C9", "#00CD
 qisqa = lambda s: re.sub(r"\s*[(（][^)）]*[)）]", "", s).strip()
 X = J("ilova_matn.json")     # boʻlim nomlari (tr), odam ismlari, daraja tavsiflari, umumiy yozuvlar
 QOSH = J("ona", "izoh.json") if os.path.exists(os.path.join(D, "ona", "izoh.json")) else {}   # kk/ky/tg qoida va harf izohlari
-O3 = {t: J("ona", t + ".json") for t in ONA3}; O3.update({t: Y2.umumiy(t, q) for t in YANGI}); QOSH.update({t: Y2.qoida(t) for t in YANGI}); TN = J("ona", "til_nomi.json"); BOL = J("yangi", "bolak.json") if os.path.exists(os.path.join(D, "yangi", "bolak.json")) else {}
+O3 = {t: J("ona", t + ".json") for t in ONA3}; O3.update({t: Y2.umumiy(t, q) for t in YANGI}); Y2.avto_qosh(O3); QOSH.update({t: Y2.qoida(t) for t in YANGI}); TN = J("ona", "til_nomi.json"); BOL = J("yangi", "bolak.json") if os.path.exists(os.path.join(D, "yangi", "bolak.json")) else {}
 UM = {t: {} for t in ONA}    # umumiy tarjimalar
 def kiriting(T, k, v4): [T[t].__setitem__(k, v4[t]) for t in ONA4 if v4.get(t)]
 for n, u in enumerate(q.U, 1):

@@ -277,7 +277,7 @@
   var DARAJALAR = [["0", "Pre-A1", "sprout", "Harflar va oʻqish"], ["A1", "A1", "a-large-small", "Birinchi soʻz va gaplar"], ["A2", "A2", "message-circle", "Kundalik suhbatlar"],
     ["B1", "B1", "messages-square", "Erkin suhbat va matnlar"], ["B2+", "B2", "graduation-cap", "Munozara va murakkab mavzular"]];
   function drGuruh(c) { c = String(c || ""); return c.indexOf("Pre") === 0 ? "0" : c.indexOf("A1") === 0 ? "A1" : c.indexOf("A2") === 0 ? "A2" : c.indexOf("B1") === 0 ? "B1" : "B2+"; }
-  function drNomi(g) { return g === "0" ? "Pre-A1" : g; }
+  function drNomi(g) { return g === "0" ? "Pre-A1" : document.documentElement.dir === "rtl" ? g + "\u200E" : g; }
   function darajaBoshi(g) { for (var k = 0; k < DARSLAR.length; k++) if (drGuruh(D.units[DARSLAR[k].u].cefr) === g) return k; return -1; }
   function joriyDaraja() { var j = joriyIndeks(); return j >= DARSLAR.length ? "B2+" : drGuruh(D.units[DARSLAR[j].u].cefr); }
   function darajaOzgartir(g) {
@@ -504,7 +504,7 @@
     V.royxat.forEach(function (v, i) {
       var vm = vazifaMatn(v), h = vazifaHolat(v), tayyor = h >= v.n;
       html += '<div class="vazifa' + (tayyor ? " tayyor" : "") + '"><span class="vz-ikon">' + ik(vm.ikon) + '</span><div class="vz-matn"><b>' + esc(vm.matn) + '</b>' +
-        '<div class="vz-bar"><i style="width:' + Math.round(100 * h / v.n) + '%"></i><span>' + h + " / " + v.n + '</span></div></div>' +
+        '<div class="vz-bar"><i style="width:' + Math.round(100 * h / v.n) + '%"></i><span>' + '\u200E' + h + " / " + v.n + '</span></div></div>' +
         (v.ochildi ? '<span class="vz-sandiq ochilgan">' + ik("check") + '</span>' :
           '<button class="vz-sandiq' + (tayyor ? " tayyor" : "") + '" data-v="' + i + '"' + (tayyor ? "" : " disabled") + '>' + ik("gift") + '</button>') + '</div>';
     });
@@ -758,12 +758,13 @@
     document.documentElement.classList.toggle("qora", !!S.qora);
     try { if (window.Android && Android.ranglar) Android.ranglar(S.qora ? "#131F24" : "#FFFFFF", !!S.qora); } catch (e) {}
   }
+  function tilYon(til) { var h = document.documentElement; h.lang = til; h.dir = til === "fa" || til === "ar" ? "rtl" : "ltr"; }
   function chiz() {
     mavzuQoy();
     seriyaTekshir();
     yurakTikla();
     modalRoot.innerHTML = "";
-    document.documentElement.lang = S.til || "uz";
+    tilYon(S.til || "uz");
     if (!S.kirgan) return kirishEkran(0);
     if (S.muzXabar) { var nm = S.muzXabar; S.muzXabar = 0; saqla(); setTimeout(function () { xabar("snowflake", t("Seriya saqlandi!"), nm + t(" kun dars qilmadingiz, lekin seriya muzlatgichi seriyangizni saqlab qoldi.")); }, 300); }
     else if (S.yoqotilgan && !S.yoqotilganKorildi && kunFarq(bugun(), S.yoqotilgan.muddat) >= 0) { S.yoqotilganKorildi = true; saqla();
@@ -804,7 +805,7 @@
   // --- Kirish (onboarding) ---
   function tilQoy(til) {
     S.til = til; if (til !== "uz") S.alifbo = "lotin"; saqla();
-    document.documentElement.lang = til;
+    tilYon(til);
   }
   // Ona tillari: [kod, oʻz nomi, «Men … bilaman», «Oʻrganaman»]
   var ONA = [["uz", "Oʻzbekcha", "Mening tilim", "Nimani oʻrganasiz?"], ["ru", "Русский", "Мой язык", "Что будете изучать?"], ["tr", "Türkçe", "Ana dilim", "Ne öğreneceksiniz?"], ["en", "English", "I speak", "What will you learn?"],

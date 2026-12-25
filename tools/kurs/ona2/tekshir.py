@@ -6,7 +6,7 @@ HARF={"es":"a-záéíóúüñ","pt":"a-záàâãçéêíóôõúü","it":"a-zà�
 YOZ={"zh":"[\u4e00-\u9fff]","ja":"[\u3040-\u30ff\u4e00-\u9fff]","ko":"[\uac00-\ud7a3]","hi":"[\u0900-\u097f]","fa":"[\u0600-\u06ff]","ar":"[\u0600-\u06ff]"}
 T={t:{} for g in G.values() for t in g}; x=0
 def kerak(t,r): # shu til uchun kerakmi
-    if t=="ar" and (r["b"].startswith("ar_") or r["b"] in("hikoya","hksoz","lugat")): return False
+    if t=="ar" and not any(k[:2] in("q:","u:","x:") for k in r["k"]) and (r["b"].startswith("ar_") or r["b"] in("hikoya","hksoz","lugat")): return False
     return not all(re.match("q:%s_"%t,k) for k in r["k"])
 for g,TL in G.items():
     for f in sorted(glob.glob(os.path.join(D,g+"_*.txt"))):
