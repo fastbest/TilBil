@@ -1,0 +1,445 @@
+# n|es|pt|it|fr|de|pl
+886|turistas|turistas|turisti|touristes|Touristen|turyści
+887|número, cantidad|número, quantidade|numero, quantità|nombre, quantité|Anzahl|liczba, ilość
+888|unos, aproximadamente|cerca de|circa, più o meno|environ|ungefähr|około, mniej więcej
+889|capital|capital|capitale|capitale|Hauptstadt|stolica
+890|región, provincia|região, província|regione, provincia|région, province|Region, Provinz|region, obwód
+891|millón|milhão|milione|million|Million|milion
+892|situado|localizado|situato|situé|gelegen|położony
+893|Asia Central|Ásia Central|Asia centrale|Asie centrale|Zentralasien|Azja Środkowa
+894|famoso por…|famoso por…|famoso per…|célèbre pour…|bekannt für …|słynny z…
+895|sandía|melancia|anguria|pastèque|Wassermelone|arbuz
+896|uvas|uvas|uva|raisin|Trauben|winogrona
+897|granada|romã|melagrana|grenade|Granatapfel|granat
+898|generosidad|generosidade|generosità|générosité|Großzügigkeit|hojność
+899|conocido|conhecido|noto|connu|bekannt|znany
+900|sueño|sono|sonno|sommeil|Schlaf|sen
+901|salud|saúde|salute|santé|Gesundheit|zdrowie
+902|no (no es)|não (não é)|non (non è)|ne… pas (n’est pas)|nicht (ist nicht)|nie (nie jest)
+903|miel|mel|miele|miel|Honig|miód
+904|para…|para que…|per…, affinché…|afin de…|um … zu|żeby…
+905|¿Qué te duele?|O que você está sentindo?|Che disturbi hai?|De quoi souffres-tu ?|Was für Beschwerden hast du?|Co ci dolega?
+906|dolor de cabeza|dor de cabeça|mal di testa|mal de tête|Kopfschmerzen|ból głowy
+907|boca|boca|bocca|bouche|Mund|usta
+908|peligroso, grave|perigoso, grave|pericoloso, grave|dangereux, grave|gefährlich, ernst|niebezpieczny, poważny
+909|receta médica|receita médica|ricetta medica|ordonnance|Rezept (vom Arzt)|recepta
+910|nos quedamos|nós ficamos|restiamo|nous restons|wir bleiben|zostajemy
+911|por qué|por que|perché|pourquoi|warum|dlaczego
+912|ya (con el pasado)|já (com o passado)|già (con il passato)|déjà (avec le passé)|bereits (mit Vergangenheit)|już (z czasem przeszłym)
+913|noticias|notícias|notizie|nouvelles, actualités|Nachrichten|wiadomości
+914|idiomas|línguas|lingue|langues|Sprachen|języki
+915|empresa|empresa|azienda|entreprise|Firma|firma
+916|dialecto hablado|dialeto falado|dialetto parlato|dialecte parlé|gesprochener Dialekt|dialekt mówiony
+917|suficiente|suficiente|sufficiente|suffisant|genügend|wystarczający
+918|él habla|ele fala|parla|il parle|er spricht|on mówi
+919|futuro|futuro|futuro|avenir|Zukunft|przyszłość
+920|reglas, gramática|regras, gramática|regole, grammatica|règles, grammaire|Regeln, Grammatik|reguły, gramatyka
+921|más fácil|mais fácil|più facile|plus facile|leichter, einfacher|łatwiejszy
+922|errores|erros|errori|fautes, erreurs|Fehler|błędy
+923|escucho…|eu escuto…|ascolto…|j’écoute…|ich höre … zu|słucham…
+924|oficial|oficial|ufficiale|officiel|offiziell|oficjalny
+925|yo memorizo|eu memorizo|memorizzo|je mémorise|ich lerne auswendig|uczę się na pamięć
+926|yo repito|eu repito|ripeto|je répète|ich wiederhole|powtarzam
+927|yo entiendo|eu entendo|capisco|je comprends|ich verstehe|rozumiem
+928|estado, país|estado, país|stato, paese|État, pays|Staat, Land|państwo, kraj
+929|No tengas miedo|Não tenha medo|Non avere paura|N’aie pas peur|Hab keine Angst|Nie bój się
+930|problema|problema|problema|problème|Problem|problem
+931|Tienes razón|Você tem razão|Hai ragione|Tu as raison|Du hast recht|Masz rację
+932|se volvió, llegó a ser|tornou-se|è diventato|il est devenu|er wurde|stał się
+933|corto|curto|corto|court|kurz|krótki
+934|atasco|engarrafamento|ingorgo|embouteillage|Stau|korek (uliczny)
+935|uso|uso|uso|utilisation|Benutzung|używanie
+936|transporte|transporte|trasporto|transport|Verkehr, Transport|transport
+937|reunión|reunião|riunione|réunion|Besprechung|zebranie
+938|empezó|começou|è iniziato|il a commencé|es begann|zaczęło się
+939|atascado|emperrado, preso|bloccato, incastrato|coincé, bloqué|verstopft, festgefahren|zablokowany, zakorkowany
+940|accidente|acidente|incidente|accident|Unfall|wypadek
+941|puente|ponte|ponte|pont|Brücke|most
+942|No te preocupes|Não se preocupe|Non preoccuparti|Ne t’inquiète pas|Mach dir keine Sorgen|Nie martw się
+943|a causa de…|por causa de…|a causa di…|à cause de…|wegen …|z powodu…
+944|mapa|mapa|mappa|carte (géographique)|Landkarte|mapa
+945|solución|solução|soluzione|solution|Lösung|rozwiązanie
+946|sala de espera|sala de espera|sala d’attesa|salle d’attente|Wartesaal|poczekalnia
+947|rápido|rápido|veloce|rapide|schnell|szybki
+948|vuelta (ida y vuelta)|volta (ida e volta)|ritorno (andata e ritorno)|retour (aller-retour)|Rückfahrt (hin und zurück)|powrót (w obie strony)
+949|viaje, vuelo|viagem, voo|viaggio, volo|voyage, vol|Reise, Flug|podróż, lot
+950|sale, parte|parte, sai|parte|il part|fährt ab|odjeżdża
+951|dura (tiempo)|leva (tempo), dura|dura, richiede (tempo)|il dure, il prend (du temps)|dauert|trwa, zajmuje (czas)
+952|importe, suma|valor, quantia|importo, somma|somme, montant|Betrag, Summe|kwota, suma
+953|llegó|chegou|è arrivato|il est arrivé (à destination)|er kam an|przybył
+954|moderno|moderno|moderno|moderne|modern|nowoczesny
+955|cafetería|cafeteria|caffè, bar|café (lieu)|Café|kawiarnia
+956|andén|plataforma|binario|quai|Bahnsteig|peron
+957|anuncio, aviso|anúncio, aviso|annuncio|annonce|Durchsage, Anzeige|ogłoszenie
+958|por fin|finalmente|finalmente|enfin|endlich|wreszcie
+959|taquilla de billetes|bilheteria|biglietteria|guichet|Fahrkartenschalter|kasa biletowa
+960|pasajero|passageiro|passeggero|passager|Passagier|pasażer
+961|hora prevista|horário previsto|orario previsto|heure prévue|planmäßige Zeit|planowany czas
+962|vagón|vagão|vagone|wagon|Waggon|wagon
+963|nosotros llegamos|nós chegamos|arriviamo|nous arrivons|wir kommen an|przyjeżdżamy
+964|asiento|assento|posto a sedere|siège, place|Sitzplatz|siedzenie, miejsce
+965|campo|campo|campo|champ|Feld|pole
+966|yo viajé|eu viajei|ho viaggiato|j’ai voyagé|ich reiste|podróżowałem
+967|pasado, último|passado|passato, scorso|passé, dernier|vergangen, letzter|miniony, zeszły
+968|yo hablé, conversé|eu conversei|ho parlato, conversato|j’ai discuté|ich unterhielt mich|porozmawiałem
+969|anciano|idoso|anziano|âgé|betagt|starszy, w podeszłym wieku
+970|¡Buen viaje!|Boa viagem!|Buon viaggio!|Bon voyage !|Gute Reise!|Szczęśliwej podróży!
+971|puerta (de embarque)|portão (de embarque)|porta, gate|porte (d’embarquement)|Tor, Flugsteig|brama, bramka
+972|medio de transporte|meio de transporte|mezzo di trasporto|moyen de transport|Verkehrsmittel|środek transportu
+973|seguro|seguro|sicuro|sûr|sicher|bezpieczny
+974|cinturón de seguridad|cinto de segurança|cintura di sicurezza|ceinture de sécurité|Sicherheitsgurt|pas bezpieczeństwa
+975|menos|menos|meno|moins|weniger|mniej
+976|equipaje de mano|bagagem de mão|bagaglio a mano|bagage à main|Handgepäck|bagaż podręczny
+977|peso|peso|peso|poids|Gewicht|waga
+978|asustado|com medo|spaventato|effrayé, qui a peur|ängstlich|przestraszony
+979|despega|decola|decolla|il décolle|hebt ab|startuje (samolot)
+980|puesta de sol|pôr do sol|tramonto|coucher de soleil|Sonnenuntergang|zachód słońca
+981|control, inspección|verificação, inspeção|controllo, ispezione|contrôle, inspection|Kontrolle, Prüfung|kontrola, badanie
+982|instrucciones|instruções|istruzioni|consignes, instructions|Anweisungen|instrukcje
+983|azafata|aeromoça|assistente di volo|hôtesse de l’air|Flugbegleiterin|stewardesa
+984|durante|durante|durante, per|pendant|während, … lang|przez, w ciągu
+985|nosotros enviamos|nós enviamos|inviamo|nous envoyons|wir senden|wysyłamy
+986|reserva|reserva|prenotazione|réservation|Reservierung|rezerwacja
+987|para dos personas|para duas pessoas|per due persone|pour deux personnes|für zwei Personen|dla dwóch osób
+988|incluido en el precio|incluído no preço|incluso nel prezzo|compris dans le prix|im Preis inbegriffen|wliczone w cenę
+989|aire acondicionado|ar-condicionado|condizionatore|climatiseur|Klimaanlage|klimatyzator
+990|técnico|técnico|tecnico|technicien|Techniker|technik
+991|inmediatamente|imediatamente|subito|immédiatement|sofort|natychmiast
+992|yo necesito|eu preciso|ho bisogno|j’ai besoin|ich brauche|potrzebuję
+993|toalla|toalha|asciugamano|serviette|Handtuch|ręcznik
+994|extra, adicional|extra, adicional|in più, supplementare|supplémentaire|zusätzlich|dodatkowy
+995|De acuerdo, bien|Está bem|Va bene|D’accord, bien|In Ordnung|Dobrze, w porządku
+996|nos vamos|nós partimos|partiamo|nous partons|wir reisen ab|wyjeżdżamy
+997|empleado|funcionário|impiegato|employé|Angestellter|pracownik
+998|a través de|através de|attraverso, tramite|par, via|durch, über|przez, za pośrednictwem
+999|yo puedo|eu posso|posso|je peux|ich kann|mogę
+1000|comisión, tarifa|taxa, comissão|commissione, tariffa|frais, commission|Gebühr|opłata, prowizja
+1001|servicio|serviço|servizio|service|Dienst, Service|usługa
+1002|electricidad|eletricidade|elettricità|électricité|Strom|prąd, elektryczność
+1003|número de cuenta|número da conta|numero di conto|numéro de compte|Kontonummer|numer konta
+1004|documento de identidad|carteira de identidade|carta d’identità|carte d’identité|Personalausweis|dowód osobisty
+1005|formulario|formulário|modulo|formulaire|Formular|formularz
+1006|firma (tú)|assine|firma (tu)|signe|unterschreib|podpisz
+1007|obtiene|obtém|ottiene|il obtient|er bekommt|otrzymuje
+1008|tarjeta bancaria|cartão do banco|carta bancaria|carte bancaire|Bankkarte|karta bankowa
+1009|listo|pronto|pronto|prêt|fertig, bereit|gotowy
+1010|cuenta de pago|conta de pagamento|conto di pagamento|compte de paiement|Zahlungskonto|konto płatnicze
+1011|yo transfiero|eu transfiro|trasferisco|je transfère|ich überweise|przelewam
+1012|dólar|dólar|dollaro|dollar|Dollar|dolar
+1013|tipo de cambio|taxa de câmbio|tasso di cambio|taux de change|Wechselkurs|kurs walut
+1014|recibo|recibo|ricevuta|reçu|Quittung|pokwitowanie
+1015|yo espero (deseo)|eu espero (desejo)|spero|j’espère|ich hoffe|mam nadzieję
+1016|otra|outra|altra|autre (féminin)|andere (weiblich)|inna
+1017|entrevista de trabajo|entrevista de emprego|colloquio di lavoro|entretien d’embauche|Vorstellungsgespräch|rozmowa o pracę
+1018|economía|economia|economia|économie|Wirtschaft|ekonomia
+1019|inglés (idioma)|inglês (língua)|inglese (lingua)|anglais (langue)|Englisch|angielski
+1020|claro, evidente|claro, evidente|chiaro, evidente|clair, évident|klar, deutlich|jasny, wyraźny
+1021|yo me gradué|eu me formei|mi sono laureato|j’ai obtenu mon diplôme|ich schloss mein Studium ab|ukończyłem studia
+1022|facultad|faculdade|facoltà|faculté|Fakultät|wydział
+1023|contable|contador|contabile|comptable|Buchhalter|księgowy
+1024|yo me desarrollo|eu me desenvolvo|mi sviluppo, cresco|je progresse, je me développe|ich entwickle mich|rozwijam się
+1025|ruso (idioma)|russo (língua)|russo (lingua)|russe (langue)|Russisch|rosyjski
+1026|en el plazo de, durante|dentro de, durante|entro, durante|en l’espace de, durant|innerhalb von, während|w ciągu, podczas
+1027|nervioso|nervoso|nervoso, emozionato|nerveux, ému|aufgeregt, nervös|zdenerwowany
+1028|trabajador, aplicado|esforçado|diligente|travailleur, appliqué|fleißig|pracowity
+1029|currículum|currículo|curriculum|CV|Lebenslauf|CV, życiorys
+1030|tú te preparas|você se prepara|ti prepari|tu te prépares|du bereitest dich vor|przygotowujesz się
+1031|en el extranjero|no exterior|all’estero|à l’étranger|im Ausland|za granicą
+1032|oportunidad|oportunidade|opportunità|occasion, chance|Gelegenheit, Chance|okazja, szansa
+1033|parte|parte|parte|partie|Teil|część
+1034|países, estados|países, estados|paesi, stati|pays, États|Länder, Staaten|kraje, państwa
+1035|último|último|ultimo|dernier|letzter|ostatni
+1036|se abrió|abriu-se|si è aperto|il s’est ouvert|es öffnete sich|otworzył się
+1037|hacia; unos|em direção a; cerca de|verso; circa|vers ; environ|in Richtung; etwa|w stronę; około
+1038|la mayoría de|a maioria de|la maggior parte di|la plupart de|die meisten|większość
+1039|maravilloso|maravilhoso|meraviglioso|merveilleux|wunderbar|wspaniały
+1040|textiles|têxteis|tessuti, tessile|textile|Textilien|tekstylia
+1041|cansado, agotador|cansativo|faticoso|fatigant|ermüdend|męczący
+1042|industria|indústria|industria|industrie|Industrie|przemysł
+1043|nosotros producimos|nós produzimos|produciamo|nous produisons|wir produzieren|produkujemy
+1044|cuero|couro|pelle, cuoio|cuir|Leder|skóra (materiał)
+1045|local|local|locale|local|lokal, einheimisch|lokalny
+1046|nosotros vendemos|nós vendemos|vendiamo|nous vendons|wir verkaufen|sprzedajemy
+1047|productos|produtos|prodotti|produits|Produkte|produkty
+1048|nosotros exportamos|nós exportamos|esportiamo|nous exportons|wir exportieren|eksportujemy
+1049|producción|produção|produzione|production|Produktion|produkcja
+1050|telas|tecidos|stoffe|tissus|Stoffe|tkaniny
+1051|famoso|famoso|famoso|célèbre|berühmt|sławny
+1052|compra|compra|acquisto|achat|Kauf|zakup
+1053|sitio web|site|sito web|site web|Website|strona internetowa
+1054|permite|permite|permette|il permet|er erlaubt|pozwala
+1055|recepción, recogida|recebimento, retirada|ricezione, ritiro|réception, retrait|Empfang, Abholung|odbiór
+1056|pago|pagamento|pagamento|paiement|Zahlung|płatność
+1057|vida|vida|vita|vie|Leben|życie
+1058|ahorra|economiza|fa risparmiare|il économise|spart|oszczędza
+1059|precios|preços|prezzi|prix (pluriel)|Preise|ceny
+1060|entrega, reparto|entrega|consegna|livraison|Lieferung|dostawa
+1061|yo confío|eu confio|mi fido|je fais confiance|ich vertraue|ufam
+1062|tú devuelves|você devolve|restituisci|tu rends|du gibst zurück|zwracasz, oddajesz
+1063|tú cambias (algo)|você troca|cambi, scambi|tu échanges|du tauschst um|wymieniasz
+1064|comentario, reseña|comentário, avaliação|commento, recensione|commentaire, avis|Kommentar, Bewertung|komentarz, opinia
+1065|cliente|cliente|cliente|client|Kunde|klient
+1066|en efectivo|em dinheiro|in contanti|en espèces|bar, in bar|gotówką
+1067|enlace|link|link, collegamento|lien|Link|link
+1068|ir de compras|fazer compras|fare la spesa, shopping|les courses, shopping|Einkaufen|zakupy
+1069|diario|diário|quotidiano|quotidien|täglich|codzienny
+1070|comparación|comparação|confronto|comparaison|Vergleich|porównanie
+1071|fácilmente|facilmente|facilmente|facilement|leicht, mühelos|łatwo
+1072|condiciones|condições|condizioni|conditions|Bedingungen|warunki
+1073|Si me permites|Se me permite|Se permetti|Si tu permets|Wenn du erlaubst|Jeśli pozwolisz
+1074|queja|reclamação|reclamo|plainte, réclamation|Beschwerde|skarga
+1075|reparación|conserto|riparazione|réparation|Reparatur|naprawa
+1076|no llegó|não chegou|non è arrivato|il n’est pas arrivé|es kam nicht an|nie dotarł
+1077|cortesía, buenos modales|educação, cortesia|educazione, cortesia|politesse, bonnes manières|Höflichkeit, Anstand|uprzejmość, dobre wychowanie
+1078|condición, estado|condição, estado|condizione, stato|état, condition|Zustand|stan
+1079|lo cambiaremos|nós trocamos|sostituiamo|nous remplaçons|wir ersetzen|wymienimy
+1080|yo me disculpo|eu peço desculpas|mi scuso|je m’excuse|ich entschuldige mich|przepraszam
+1081|a cargo de…|por conta de…|a spese di…|aux frais de…|auf Kosten von …|na koszt…
+1082|comprensión|compreensão|comprensione|compréhension|Verständnis|zrozumienie
+1083|nosotros explicamos|nós explicamos|spieghiamo|nous expliquons|wir erklären|wyjaśniamy
+1084|conservamos…|guardamos…|conserviamo…|nous gardons…|wir bewahren …|zachowujemy…
+1085|documentos|documentos|documenti|documents|Dokumente|dokumenty
+1086|gritos|gritos|grida|cris|Geschrei|krzyk
+1087|resuelve|resolve|risolve|il résout|löst|rozwiązuje
+1088|palabras, habla|palavras, fala|discorso, parole|paroles, propos|Rede, Worte|mowa, słowa
+1089|yo seré, estaré|eu serei, estarei|sarò|je serai|ich werde sein|będę
+1090|los demás|os outros|gli altri|les autres|die anderen|inni
+1091|nos encontramos|nós nos encontramos|ci incontriamo|nous nous rencontrons|wir treffen uns|spotykamy się
+1092|proyecto|projeto|progetto|projet|Projekt|projekt
+1093|participación|participação|partecipazione|participation|Teilnahme|udział
+1094|libre (no ocupado)|livre (desocupado)|libero (non occupato)|libre (pas occupé)|frei (nicht beschäftigt)|wolny (niezajęty)
+1095|nosotros hablamos|nós conversamos|parliamo|nous parlons|wir sprechen miteinander|rozmawiamy
+1096|Bien, vale|Tudo bem|Bene, d’accordo|Bon, d’accord|Gut, okay|Dobra, okej
+1097|De acuerdo, trato hecho|Combinado|D’accordo, affare fatto|Entendu, c’est convenu|Abgemacht|Umowa stoi
+1098|cita|compromisso, encontro|appuntamento|rendez-vous|Termin, Verabredung|spotkanie, termin
+1099|nosotros aplazamos|nós adiamos|rimandiamo|nous reportons|wir verschieben|przekładamy
+1100|preparo una lección|eu preparo uma aula|preparo una lezione|je prépare une leçon|ich bereite eine Lektion vor|przygotowuję lekcję
+1101|moral, carácter|moral, caráter|morale, carattere|morale, caractère|Moral, Charakter|moralność, charakter
+1102|muestra|mostra|mostra (verbo)|il montre|zeigt|pokazuje
+1103|nos disculpamos|nós pedimos desculpas|ci scusiamo|nous nous excusons|wir entschuldigen uns|przepraszamy
+1104|por eso|por isso|perciò|c’est pourquoi|deshalb|dlatego
+1105|incluso; hasta|até mesmo; até|persino; fino a|même ; jusqu’à|sogar; bis|nawet; aż do
+1106|yo noté|eu notei|ho notato|j’ai remarqué|ich bemerkte|zauważyłem
+1107|con cortesía|educadamente|con cortesia|poliment|höflich|uprzejmie
+1108|yo intento|eu tento|cerco di, provo|j’essaie|ich versuche|staram się, próbuję
+1109|yo sentí|eu senti|ho provato, mi sono sentito|j’ai ressenti|ich fühlte|poczułem
+1110|a lo largo de todo…|ao longo de todo…|per tutto…|tout au long de…|während des ganzen …|przez cały…
+1111|jefe, director|chefe, diretor|capo, direttore|chef, directeur|Chef, Direktor|szef, dyrektor
+1112|se calmó|acalmou-se|si è calmato|il s’est calmé|er beruhigte sich|uspokoił się
+1113|corazón|coração|cuore|cœur|Herz|serce
+1114|nosotros olvidamos|nós esquecemos|dimentichiamo|nous oublions|wir vergessen|zapominamy
+1115|efecto, huella|efeito, marca|effetto, traccia|effet, trace|Wirkung, Spur|wpływ, ślad
+1116|yo sonrío|eu sorrio|sorrido|je souris|ich lächle|uśmiecham się
+1117|yo me alegré|eu fiquei contente|sono stato contento|je me suis réjoui|ich freute mich|ucieszyłem się
+1118|elogio|elogio|lode, elogio|éloge, compliment|Lob|pochwała
+1119|sincero, honesto|sincero, honesto|sincero, onesto|sincère, honnête|aufrichtig, ehrlich|szczery, uczciwy
+1120|anima, alienta|incentiva, encoraja|incoraggia|il encourage|ermutigt|zachęca
+1121|fuerza|força|forza|force|Kraft, Stärke|siła
+1122|inteligente|inteligente|intelligente|intelligent|klug|mądry, bystry
+1123|celebración|comemoração|festa, celebrazione|fête, célébration|Feier|uroczystość
+1124|ellos ofrecen|eles oferecem|offrono, presentano|ils offrent, ils présentent|sie überreichen|wręczają, przedstawiają
+1125|algunos de ellos|alguns deles|alcuni di loro|certains d’entre eux|einige von ihnen|niektórzy z nich
+1126|invitación|convite|invito|invitation|Einladung|zaproszenie
+1127|exactamente|exatamente|esattamente|exactement|genau|dokładnie
+1128|regalamos|nós damos (de presente)|regaliamo|nous offrons (un cadeau)|wir schenken|dajemy w prezencie
+1129|los novios|os noivos|gli sposi|les mariés|das Brautpaar|para młoda
+1130|aparato|aparelho|apparecchio|appareil|Gerät|urządzenie
+1131|decoración|decoração|decorazione|décoration|Dekoration, Schmuck|dekoracja, ozdoba
+1132|novia (en la boda)|noiva|sposa|mariée|Braut|panna młoda
+1133|tradicional|tradicional|tradizionale|traditionnel|traditionell|tradycyjny
+1134|costumbres|costumes|usanze|coutumes|Bräuche|obyczaje
+1135|preparación|preparação|preparazione|préparation|Vorbereitung|przygotowanie
+1136|se reúnen|reúnem-se|si riuniscono|ils se rassemblent|sie versammeln sich|zbierają się
+1137|parientes|parentes|parenti|proches, parents|Verwandte|krewni
+1138|caldero|caldeirão|calderone|chaudron|Kessel|kocioł
+1139|se celebra, tiene lugar|é realizado|si tiene, ha luogo|il a lieu, se tient|findet statt|odbywa się
+1140|privado, propio|particular, próprio|privato, proprio|privé, personnel|privat, eigen|prywatny, własny
+1141|graduación|formatura|laurea, diploma|remise de diplôme|Abschluss|ukończenie studiów
+1142|yo abro|eu abro|apro|j’ouvre|ich öffne|otwieram
+1143|yo aprendo|eu aprendo|imparo|j’apprends|ich lerne|uczę się
+1144|yo continúo|eu continuo|continuo|je continue|ich mache weiter|kontynuuję
+1145|máster|mestrado|laurea magistrale|master (diplôme)|Masterabschluss|studia magisterskie
+1146|¡Buena suerte!|Boa sorte!|Buona fortuna!|Bonne chance !|Viel Erfolg!|Powodzenia!
+1147|de todo corazón|de todo o coração|con tutto il cuore|de tout cœur|von ganzem Herzen|z całego serca
+1148|clínica|clínica|clinica|clinique|Klinik|klinika
+1149|(marca de futuro)|(marca de futuro)|(particella del futuro)|(marque du futur)|werden (Zukunft)|(partykuła czasu przyszłego)
+1150|nosotros logramos|nós alcançamos|realizziamo, raggiungiamo|nous réalisons, atteignons|wir erreichen, verwirklichen|osiągamy
+1151|plan|plano|piano, progetto|plan|Plan|plan
+1152|claro, preciso|claro, preciso|chiaro, preciso|clair, précis|klar, bestimmt|jasny, precyzyjny
+1153|pasos|passos|passi|étapes, pas (pluriel)|Schritte|kroki
+1154|solo, a solas|sozinho|da solo|seul|allein|sam, w pojedynkę
+1155|entre|entre|tra, fra|parmi, entre|zwischen, unter|między, wśród
+1156|pueblos|aldeias|villaggi|villages|Dörfer|wsie
+1157|yo veo; opino|eu vejo; acho|vedo; ritengo|je vois ; je trouve|ich sehe; ich finde|widzę; uważam
+1158|necesitado de…|precisando de…|bisognoso di…|qui a besoin de…|auf … angewiesen|potrzebujący…
+1159|yo creo|eu acredito|credo|je crois|ich glaube|wierzę, sądzę
+1160|organización, orden|organização, ordem|organizzazione, ordine|organisation, ordre|Organisation, Ordnung|organizacja, porządek
+1161|constancia, continuidad|continuidade, constância|continuità, costanza|continuité, constance|Beständigkeit|ciągłość, wytrwałość
+1162|confía en…, se apoya en…|conta com…, apoia-se em…|fa affidamento su…|il compte sur…|verlässt sich auf …|polega na…
+1163|ventajas, beneficios|vantagens, benefícios|vantaggi, benefici|avantages, bienfaits|Vorteile|korzyści, zalety
+1164|pierde|perde|perde|il perd|verliert|traci
+1165|directo, en vivo|direto, ao vivo|diretto, dal vivo|direct, en direct|direkt, live|bezpośredni, na żywo
+1166|compañeros|colegas|colleghi, compagni|collègues, camarades|Kollegen, Mitschüler|koledzy
+1167|fuerza de voluntad|força de vontade|forza di volontà|volonté|Willenskraft|siła woli
+1168|estoy de acuerdo con…|concordo com…|sono d’accordo con…|je suis d’accord avec…|ich stimme … zu|zgadzam się z…
+1169|diseño|design, projeto|design, progettazione|conception, design|Design, Entwurf|projekt, projektowanie
+1170|aburrimiento|tédio|noia|ennui|Langeweile|nuda
+1171|continuo, constante|contínuo, constante|continuo, costante|continu, constant|stetig, beständig|ciągły, stały
+1172|cumplí, me ceñí a|eu cumpri, segui|mi sono attenuto a|j’ai respecté, je m’en suis tenu à|ich hielt mich an|trzymałem się (czegoś)
+1173|energía|energia|energia|énergie|Energie|energia
+1174|esperanza|esperança|speranza|espoir|Hoffnung|nadzieja
+1175|quizás|talvez|forse|peut-être|vielleicht|być może
+1176|malgasta|desperdiça|spreca|il gaspille|verschwendet|marnuje
+1177|ahorro, provisión|economia, fornecimento|risparmio, fornitura|économie, fourniture|Einsparung, Bereitstellung|oszczędzanie, zapewnianie
+1178|sociedad|sociedade|società|société|Gesellschaft|społeczeństwo
+1179|generalización|generalização|generalizzazione|généralisation|Verallgemeinerung|uogólnianie
+1180|acusación|acusação|accusa|accusation|Beschuldigung|obwinianie
+1181|club|clube|club, circolo|club|Klub, Verein|klub
+1182|programación|programação|programmazione|programmation|Programmieren|programowanie
+1183|bloguero|blogueiro|blogger|blogueur|Blogger|bloger
+1184|contenido|conteúdo|contenuto|contenu|Inhalt|treść
+1185|me preocupo|eu me preocupo|mi preoccupo|je m’inquiète|ich mache mir Sorgen|martwię się
+1186|por, en favor de|em prol de, por|per, a favore di|pour, en faveur de|für, zugunsten von|dla, na rzecz
+1187|fama|fama|fama|célébrité|Ruhm|sława
+1188|base, fundamento|base, fundamento|base, fondamento|base, fondement|Grundlage|podstawa
+1189|apoyo, pilar|apoio, pilar|sostegno, pilastro|soutien, pilier|Stütze, Pfeiler|wsparcie, filar
+1190|maravillas|maravilhas|meraviglie|merveilles|Wunder|cuda
+1191|muralla|muralha|cinta muraria|muraille|Festungsmauer|mur obronny
+1192|grandioso|grandioso|grandioso|grandiose, grand|großartig|wielki, wspaniały
+1193|lista|lista|lista|liste|Liste|lista
+1194|fue construido|foi construído|è stato costruito|il a été construit|wurde gebaut|został zbudowany
+1195|científicos|cientistas|scienziati|savants, scientifiques|Wissenschaftler|naukowcy
+1196|él eligió|ele escolheu|ha scelto|il a choisi|er wählte|wybrał
+1197|edificios|prédios, edifícios|edifici|bâtiments|Gebäude|budynki
+1198|tallado|esculpido|scolpito|sculpté, taillé|gemeißelt|wyrzeźbiony, wykuty
+1199|rocas|rochas|rocce|rochers|Felsen|skały
+1200|merece la pena|vale a pena|ne vale la pena|ça vaut la peine|es lohnt sich|warto
+1201|pirámides|pirâmides|piramidi|pyramides|Pyramiden|piramidy
+1202|tumbas|túmulos|tombe|tombeaux|Gräber|grobowce
+1203|reyes|reis|re (plurale)|rois|Könige|królowie
+1204|piedras|pedras|pietre|pierres|Steine|kamienie
+1205|enorme|enorme|enorme|énorme|riesig|ogromny
+1206|todavía, sigue|ainda, continua|ancora, tuttora|toujours, encore|immer noch|wciąż, nadal
+1207|teoría|teoria|teoria|théorie|Theorie|teoria
+1208|diferente|diferente|diverso|différent|verschieden, anders|różny, inny
+1209|de verdad|de verdade|davvero|vraiment|wirklich|naprawdę
+1210|votación|votação|votazione|vote|Abstimmung|głosowanie
+1211|de nivel mundial|de nível mundial|di livello mondiale|de niveau mondial|von Weltrang|światowej klasy
+1212|normal, corriente|comum, simples|normale, comune|ordinaire, simple|gewöhnlich|zwykły, zwyczajny
+1213|estrés|estresse|stress|stress|Stress|stres
+1214|naturaleza|natureza|natura|nature|Natur|przyroda, natura
+1215|falta, escasez|falta, escassez|mancanza, carenza|manque, pénurie|Mangel|brak, niedobór
+1216|análisis médicos|exames médicos|analisi mediche|analyses médicales|Laboruntersuchungen|badania laboratoryjne
+1217|aumentó|aumentou|è aumentato|il a augmenté|nahm zu|wzrosło
+1218|te aconsejo|eu aconselho você|ti consiglio|je te conseille|ich rate dir|radzę ci
+1219|reduce|reduza|riduci|réduis|reduziere|ogranicz, zmniejsz
+1220|influye en…|influencia…|influisce su…|il influe sur…|beeinflusst …|wpływa na…
+1221|yo alivio|eu alivio|allevio|je soulage, j’allège|ich lindere|łagodzę, zmniejszam
+1222|psicológico, mental|psicológico, mental|psicologico, mentale|psychologique, mental|psychisch, seelisch|psychiczny
+1223|importancia|importância|importanza|importance|Bedeutung, Wichtigkeit|znaczenie, ważność
+1224|enfermedades|doenças|malattie|maladies|Krankheiten|choroby
+1225|depende de…|depende de…|dipende da…|il dépend de…|hängt von … ab|zależy od…
+1226|debilita|enfraquece|indebolisce|il affaiblit|schwächt|osłabia
+1227|al contrario|ao contrário|al contrario|au contraire|im Gegenteil|przeciwnie
+1228|regular|regular|regolare|régulier|regelmäßig|regularny
+1229|yo siento|eu sinto|sento, provo|je ressens, je me sens|ich fühle|czuję
+1230|calentamiento global|aquecimento global|riscaldamento globale|réchauffement climatique|Erderwärmung|globalne ocieplenie
+1231|gases|gases|gas (plurale)|gaz|Gase|gazy
+1232|nosotros usamos|nós usamos|usiamo|nous utilisons|wir benutzen|używamy
+1233|catástrofes|catástrofes|catastrofi|catastrophes|Katastrophen|katastrofy, klęski
+1234|agricultura|agricultura|agricoltura|agriculture|Landwirtschaft|rolnictwo
+1235|subida, ascenso|aumento, elevação|aumento, innalzamento|hausse, montée|Anstieg|wzrost, podniesienie się
+1236|causa, provoca|causa, provoca|causa, provoca|il cause, il provoque|verursacht|powoduje
+1237|tala, corte|corte, derrubada|taglio, abbattimento|coupe, abattage|Fällen, Abholzen|wycinanie, wyrąb
+1238|bosques|florestas|foreste, boschi|forêts|Wälder|lasy
+1239|individuo|indivíduo|individuo|individu|Einzelner|jednostka
+1240|cambia|muda|cambia|il change|verändert|zmienia
+1241|se secó|secou|si è prosciugato|il s’est asséché|trocknete aus|wyschło
+1242|ecológico|ecológico|ecologico|écologique|ökologisch|ekologiczny
+1243|principal|principal|principale|principal|hauptsächlich, Haupt-|główny
+1244|aguas|águas|acque|eaux|Gewässer|wody
+1245|cantidad|quantidade|quantità|quantité|Menge|ilość
+1246|tiene éxito|tem sucesso|ha successo|il réussit|hat Erfolg|odnosi sukces
+1247|la Tierra|a Terra|la Terra|la Terre|die Erde|Ziemia
+1248|deshielo, derretimiento|derretimento|scioglimento|fonte|Schmelzen|topnienie
+1249|hielo|gelo|ghiaccio|glace|Eis|lód
+1250|nivel|nível|livello|niveau|Niveau, Stand|poziom
+1251|zona, región|área, região|zona, area|zone, région|Gebiet|obszar, teren
+1252|coopera|coopera|collabora|il coopère|arbeitet zusammen|współpracuje
+1253|ventanas|janelas|finestre|fenêtres|Fenster (Mehrzahl)|okna
+1254|cooperación|cooperação|collaborazione|coopération|Zusammenarbeit|współpraca
+1255|tembló|tremeu|ha tremato|il a tremblé|bebte|zatrząsł się
+1256|ligero, leve|leve|leggero, lieve|léger|leicht, schwach|lekki
+1257|nos alejamos de…|nós nos afastamos de…|ci allontaniamo da…|nous nous éloignons de…|wir entfernen uns von …|oddalamy się od…
+1258|nos escondemos|nós nos escondemos|ci nascondiamo|nous nous cachons|wir verstecken uns|chowamy się
+1259|se detiene, cesa|para, cessa|si ferma, cessa|il s’arrête, il cesse|hört auf|ustaje, zatrzymuje się
+1260|abierto|aberto|aperto|ouvert|offen|otwarty
+1261|yo vi, miré|eu assisti|ho guardato|j’ai regardé|ich sah mir an|obejrzałem
+1262|escenas, imágenes|cenas, imagens|scene, immagini|scènes, images|Szenen, Bilder|sceny, ujęcia
+1263|doloroso|doloroso|doloroso|douloureux|schmerzhaft|bolesny
+1264|ellos perdieron|eles perderam|hanno perso|ils ont perdu|sie verloren|stracili
+1265|voluntario|voluntário|volontario|bénévole|Freiwilliger|wolontariusz
+1266|rápidamente|rapidamente|rapidamente|rapidement|schnell, zügig|szybko
+1267|nosotros donamos|nós doamos|doniamo|nous faisons un don|wir spenden|ofiarujemy, wpłacamy datek
+1268|afectado, damnificado|afetado, atingido|colpito, danneggiato|touché, sinistré|betroffen|poszkodowany
+1269|volcán|vulcão|vulcano|volcan|Vulkan|wulkan
+1270|prevención|prevenção|prevenzione|prévention|Verhinderung, Vorbeugung|zapobieganie
+1271|reducción|redução|riduzione|réduction, diminution|Verringerung|zmniejszanie, ograniczanie
+1272|daños|danos|danni|dégâts|Schäden|szkody
+1273|alerta temprana|alerta precoce|allerta precoce|alerte précoce|Frühwarnung|wczesne ostrzeganie
+1274|entrenamiento, simulacro|treinamento|addestramento, esercitazione|entraînement, formation|Training, Schulung|trening, szkolenie
+1275|salva|salva|salva|il sauve|rettet|ratuje
+1276|todos, todo ello|todos, tudo isso|tutti, tutto quanto|tous, tout cela|alle, alles davon|wszyscy, wszystko
+1277|aparte de, excepto|além de, exceto|oltre a, tranne|à part, sauf|außer|oprócz, poza
+1278|regla, norma|regra, norma|regola, norma|règle, principe|Regel|reguła, zasada
+1279|relaciones|relações|relazioni|relations|Beziehungen|relacje, stosunki
+1280|yo veo, miro|eu assisto|guardo|je regarde|ich schaue an|oglądam
+1281|vídeos|vídeos|video|vidéos|Videoclips|filmiki
+1282|aplicaciones|aplicativos|applicazioni|applications|Apps|aplikacje
+1283|diseñado|projetado, criado|progettato|conçu|entworfen, gestaltet|zaprojektowany
+1284|yo niego|eu nego|nego|je nie|ich leugne|zaprzeczam
+1285|exceso, derroche|excesso, exagero|eccesso, esagerazione|excès, abus|Übermaß|przesada, nadmiar
+1286|perjudica|prejudica|nuoce, danneggia|il nuit|schadet|szkodzi
+1287|concentración|concentração|concentrazione|concentration|Konzentration|koncentracja
+1288|yo fijo, limito|eu defino, limito|fisso, stabilisco|je fixe, je limite|ich lege fest|ustalam, wyznaczam
+1289|extendido, difundido|difundido, comum|diffuso|répandu|verbreitet|rozpowszechniony
+1290|mesa servida|mesa posta|tavola apparecchiata|table à manger|gedeckter Tisch|stół do posiłku
+1291|sabio|sábio|saggio|sage|weise|mądry, roztropny
+1292|imita|imita|imita|il imite|ahmt nach|naśladuje
+1293|Sin duda|Sem dúvida|Senza dubbio|Sans aucun doute|Ohne Zweifel|Bez wątpienia
+1294|facilitó|facilitou|ha facilitato|il a facilité|erleichterte|ułatwił
+1295|causa daño|causa dano|fa male, causa danni|il cause du tort|fügt Schaden zu|wyrządza szkodę
+1296|cuello|pescoço|collo|cou|Hals, Nacken|szyja, kark
+1297|mensaje|mensagem|messaggio|message|Nachricht (an jemanden)|wiadomość (do kogoś)
+1298|privacidad|privacidade|privacy|vie privée|Privatsphäre|prywatność
+1299|noticia|notícia|notizia|nouvelle, information|Neuigkeit|wieść, nowina
+1300|se difunde|espalha-se|si diffonde|il se propage|verbreitet sich|rozprzestrzenia się
+1301|grupo|grupo|gruppo|groupe|Gruppe|grupa
+1302|yo publico|eu publico|pubblico|je publie|ich veröffentliche|publikuję
+1303|no…, distinto de|não…, diferente de|non…, diverso da|non…, autre que|un-, nicht …|nie-, inny niż
+1304|yo comparto|eu compartilho|condivido|je partage|ich teile|udostępniam, dzielę się
+1305|me aseguro|eu me certifico|mi assicuro|je m’assure|ich vergewissere mich|upewniam się
+1306|de oro, dorado|de ouro, dourado|d’oro, dorato|en or, doré|golden|złoty
+1307|foto, imagen|foto, imagem|foto, immagine|photo, image|Foto, Bild|zdjęcie, obraz
+1308|tú borras|você apaga|cancelli|tu supprimes|du löschst|usuwasz
+1309|cuidadoso, prudente|cuidadoso, cauteloso|attento, prudente|prudent, attentif|vorsichtig|ostrożny
+1310|modales, normas de cortesía|boas maneiras, etiqueta|buone maniere, galateo|règles de politesse|Umgangsformen|zasady dobrego wychowania
+1311|reuniones, encuentros|reuniões, encontros|riunioni, incontri|réunions, assemblées|Zusammenkünfte|zebrania, spotkania
+1312|educado|educado, cortês|educato|bien élevé, poli|wohlerzogen, höflich|dobrze wychowany
+1313|discusión, debate|discussão, debate|discussione, dibattito|discussion|Diskussion|dyskusja
+1314|no (hacer)…|não (fazer)…|non (fare)…|ne pas…|nicht zu …|żeby nie…
+1315|tareas|tarefas|compiti|tâches|Aufgaben|zadania
+1316|traducción|tradução|traduzione|traduction|Übersetzung|tłumaczenie
+1317|aprende|aprende|impara|il apprend|lernt|uczy się
+1318|manera, método|maneira, método|modo, metodo|manière, méthode|Art, Methode|sposób, metoda
+1319|él entró|ele entrou|è entrato|il est entré|er trat ein|wszedł
+1320|tarea|tarefa|compito|tâche|Aufgabe|zadanie
+1321|yo usé|eu usei|ho usato|j’ai utilisé|ich benutzte|użyłem
+1322|yo corregí|eu corrigi|ho corretto|j’ai corrigé|ich korrigierte|poprawiłem
+1323|yo mismo|eu mesmo|io stesso|moi-même|ich selbst|ja sam
+1324|estilo|estilo|stile|style|Stil|styl
+1325|máquina|máquina|macchina|machine|Maschine|maszyna
+1326|puestos de trabajo|empregos|posti di lavoro|emplois|Arbeitsplätze|miejsca pracy
+1327|yo pienso|eu penso|penso|je pense|ich denke|myślę
+1328|constantemente|constantemente|costantemente|constamment|ständig|stale, nieustannie
+1329|no (negación del futuro)|não (negação do futuro)|non (negazione del futuro)|ne… pas (négation du futur)|wird nicht (Verneinung der Zukunft)|nie (przeczenie przyszłości)

@@ -1,0 +1,580 @@
+# n|es|pt|it|fr|de|pl
+3532|¿Dónde está la llave?|Onde está a chave?|Dov’è la chiave?|Où est la clé ?|Wo ist der Schlüssel?|Gdzie jest klucz?
+3533|Karim salió de casa y cerró la puerta.|Karim saiu de casa e fechou a porta.|Karim è uscito di casa e ha chiuso la porta.|Karim est sorti de la maison et a fermé la porte.|Karim ging aus dem Haus und schloss die Tür.|Karim wyszedł z domu i zamknął drzwi.
+3534|Buscó la llave en el bolsillo, pero no la encontró.|Procurou a chave no bolso, mas não encontrou.|Ha cercato la chiave in tasca, ma non l’ha trovata.|Il a cherché la clé dans sa poche, mais ne l’a pas trouvée.|Er suchte den Schlüssel in der Tasche, fand ihn aber nicht.|Szukał klucza w kieszeni, ale go nie znalazł.
+3535|Buscó en la mochila y tampoco la encontró allí.|Procurou na mochila e também não encontrou lá.|Ha cercato nella borsa e non l’ha trovata nemmeno lì.|Il a cherché dans le sac et ne l’a pas trouvée là non plus.|Er suchte im Rucksack und fand ihn dort auch nicht.|Szukał w torbie i tam też go nie znalazł.
+3536|Miró la puerta y se rio: ¡la llave estaba en la puerta!|Olhou para a porta e riu: a chave estava na porta!|Ha guardato la porta e ha riso: la chiave era nella porta!|Il a regardé la porte et a ri : la clé était dans la porte !|Er schaute zur Tür und lachte: Der Schlüssel steckte in der Tür!|Spojrzał na drzwi i się roześmiał: klucz był w drzwiach!
+3537|Tomó la llave y se fue al trabajo.|Pegou a chave e foi para o trabalho.|Ha preso la chiave ed è andato al lavoro.|Il a pris la clé et est parti au travail.|Er nahm den Schlüssel und ging zur Arbeit.|Wziął klucz i poszedł do pracy.
+3538|bolsillo|bolso|tasca|poche|Hosentasche|kieszeń
+3539|buscó|procurou|ha cercato|il a cherché|er suchte|szukał
+3540|cerró|fechou|ha chiuso|il a fermé|er schloss|zamknął
+3541|¿Dónde estaba la llave?|Onde estava a chave?|Dov’era la chiave?|Où était la clé ?|Wo war der Schlüssel?|Gdzie był klucz?
+3542|¿Adónde fue Karim?|Para onde Karim foi?|Dove è andato Karim?|Où est allé Karim ?|Wohin ging Karim?|Dokąd poszedł Karim?
+3543|El café frío|O café frio|Il caffè freddo|Le café froid|Der kalte Kaffee|Zimna kawa
+3544|Salma está en la oficina. Bebe café todas las mañanas.|Salma está no escritório. Ela toma café toda manhã.|Salma è in ufficio. Beve il caffè ogni mattina.|Salma est au bureau. Elle boit du café chaque matin.|Salma ist im Büro. Sie trinkt jeden Morgen Kaffee.|Salma jest w biurze. Każdego ranka pije kawę.
+3545|Hoy tiene mucho trabajo.|Hoje ela tem muito trabalho.|Oggi ha molto lavoro.|Aujourd’hui, elle a beaucoup de travail.|Heute hat sie viel Arbeit.|Dziś ma dużo pracy.
+3546|Escribe una carta y luego escribe otra.|Ela escreve uma carta e depois escreve outra.|Scrive una lettera, poi ne scrive un’altra.|Elle écrit une lettre, puis une autre.|Sie schreibt einen Brief, dann noch einen.|Pisze list, potem pisze następny.
+3547|Una hora después bebe el café. ¡El café está muy frío!|Uma hora depois ela toma o café. O café está muito frio!|Un’ora dopo beve il caffè. Il caffè è freddissimo!|Une heure plus tard, elle boit le café. Le café est très froid !|Eine Stunde später trinkt sie den Kaffee. Der Kaffee ist ganz kalt!|Godzinę później pije kawę. Kawa jest bardzo zimna!
+3548|Salma se ríe y dice: «Hoy tomo café con hielo».|Salma ri e diz: «Hoje eu tomo café gelado.»|Salma ride e dice: «Oggi bevo il caffè ghiacciato.»|Salma rit et dit : « Aujourd’hui, je bois un café glacé. »|Salma lacht und sagt: „Heute trinke ich Eiskaffee.“|Salma śmieje się i mówi: „Dziś piję kawę mrożoną”.
+3549|oficina, escritorio|escritório, escrivaninha|ufficio, scrivania|bureau|Büro, Schreibtisch|biuro, biurko
+3550|con hielo|gelado|ghiacciato|glacé|eisgekühlt|mrożony
+3551|¿Qué bebe Salma todas las mañanas?|O que Salma bebe toda manhã?|Che cosa beve Salma ogni mattina?|Que boit Salma chaque matin ?|Was trinkt Salma jeden Morgen?|Co Salma pije każdego ranka?
+3552|¿Por qué está frío el café?|Por que o café está frio?|Perché il caffè è freddo?|Pourquoi le café est-il froid ?|Warum ist der Kaffee kalt?|Dlaczego kawa jest zimna?
+3553|El paraguas|O guarda-chuva|L’ombrello|Le parapluie|Der Regenschirm|Parasol
+3554|El cielo está despejado, pero la madre de Omar dice: «¡Llévate el paraguas!».|O céu está limpo, mas a mãe de Omar diz: «Leve o guarda-chuva!»|Il cielo è sereno, ma la mamma di Omar dice: «Prendi l’ombrello!»|Le ciel est clair, mais la mère d’Omar dit : « Prends le parapluie ! »|Der Himmel ist klar, aber Omars Mutter sagt: „Nimm den Schirm mit!“|Niebo jest czyste, ale mama Omara mówi: „Weź parasol!”.
+3555|Omar dice: «No, mamá, hace buen tiempo».|Omar diz: «Não, mãe, o tempo está bom.»|Omar dice: «No, mamma, il tempo è bello.»|Omar dit : « Non, maman, il fait beau. »|Omar sagt: „Nein, Mama, das Wetter ist schön.“|Omar mówi: „Nie, mamo, jest ładna pogoda”.
+3556|Omar sale de la escuela y está lloviendo.|Omar sai da escola, e está chovendo.|Omar esce da scuola e piove.|Omar sort de l’école, et il pleut.|Omar kommt aus der Schule, und es regnet.|Omar wychodzi ze szkoły, a pada deszcz.
+3557|Su madre está delante de la escuela con dos paraguas en la mano.|A mãe dele está na frente da escola com dois guarda-chuvas na mão.|Sua mamma è davanti alla scuola con due ombrelli in mano.|Sa mère est devant l’école avec deux parapluies à la main.|Seine Mutter steht vor der Schule mit zwei Schirmen in der Hand.|Jego mama stoi przed szkołą z dwoma parasolami w ręku.
+3558|Omar dice: «¡Gracias, mamá! Mañana me llevaré el paraguas».|Omar diz: «Obrigado, mãe! Amanhã vou levar o guarda-chuva.»|Omar dice: «Grazie, mamma! Domani prendo l’ombrello.»|Omar dit : « Merci, maman ! Demain, je prendrai le parapluie. »|Omar sagt: „Danke, Mama! Morgen nehme ich den Schirm mit.“|Omar mówi: „Dziękuję, mamo! Jutro wezmę parasol”.
+3559|despejado, claro|limpo, claro|sereno, limpido|clair|klar|czysty, pogodny
+3560|baja, cae|desce, cai|scende, cade|il descend, il tombe|fällt, kommt herunter|spada, schodzi
+3561|¿Cómo está el cielo por la mañana?|Como está o céu de manhã?|Com’è il cielo la mattina?|Comment est le ciel le matin ?|Wie ist der Himmel am Morgen?|Jakie jest niebo rano?
+3562|¿Dónde está la madre de Omar?|Onde está a mãe de Omar?|Dov’è la mamma di Omar?|Où est la mère d’Omar ?|Wo ist Omars Mutter?|Gdzie jest mama Omara?
+3563|Zapatos nuevos|Sapatos novos|Scarpe nuove|Des chaussures neuves|Neue Schuhe|Nowe buty
+3564|Este es Ahmad y estos son sus zapatos. Los zapatos son viejos.|Este é Ahmad, e estes são os sapatos dele. Os sapatos são velhos.|Questo è Ahmad e queste sono le sue scarpe. Le scarpe sono vecchie.|Voici Ahmad, et voici ses chaussures. Les chaussures sont vieilles.|Das ist Ahmad, und das sind seine Schuhe. Die Schuhe sind alt.|To jest Ahmad, a to jego buty. Buty są stare.
+3565|Ahmad va al mercado con su padre.|Ahmad vai ao mercado com o pai.|Ahmad va al mercato con suo padre.|Ahmad va au marché avec son père.|Ahmad geht mit seinem Vater auf den Markt.|Ahmad idzie z ojcem na targ.
+3566|En la tienda hay unos zapatos azules bonitos, pero son pequeños.|Na loja há um par azul bonito, mas é pequeno.|Nel negozio c’è un bel paio blu, ma è piccolo.|Dans la boutique, il y a une belle paire bleue, mais elle est petite.|Im Laden gibt es ein schönes blaues Paar, aber es ist zu klein.|W sklepie jest ładna niebieska para, ale mała.
+3567|El vendedor dice: «Tengo unos grandes, y son rojos».|O vendedor diz: «Tenho um par grande, e é vermelho.»|Il venditore dice: «Ne ho un paio grande, ed è rosso.»|Le vendeur dit : « J’ai une grande paire, et elle est rouge. »|Der Verkäufer sagt: „Ich habe ein großes Paar, und es ist rot.“|Sprzedawca mówi: „Mam dużą parę, czerwoną”.
+3568|Ahmad se pone los zapatos rojos y dice: «¡Estos son más bonitos!».|Ahmad calça os sapatos vermelhos e diz: «Estes são mais bonitos!»|Ahmad mette le scarpe rosse e dice: «Queste sono più belle!»|Ahmad met les chaussures rouges et dit : « Celles-ci sont plus belles ! »|Ahmad zieht die roten Schuhe an und sagt: „Die sind schöner!“|Ahmad wkłada czerwone buty i mówi: „Te są ładniejsze!”.
+3569|zapatos|sapatos|scarpe|chaussures|Schuhe|buty
+3570|tienda|loja|negozio|boutique|Laden|sklep
+3571|vendedor|vendedor|venditore|vendeur|Verkäufer|sprzedawca
+3572|se pone (ropa)|veste, calça|indossa, si mette|il met, il porte|zieht an|wkłada, nosi
+3573|¿Con quién va Ahmad al mercado?|Com quem Ahmad vai ao mercado?|Con chi va al mercato Ahmad?|Avec qui Ahmad va-t-il au marché ?|Mit wem geht Ahmad auf den Markt?|Z kim Ahmad idzie na targ?
+3574|¿De qué color son los zapatos nuevos?|De que cor são os sapatos novos?|Di che colore sono le scarpe nuove?|De quelle couleur sont les chaussures neuves ?|Welche Farbe haben die neuen Schuhe?|Jakiego koloru są nowe buty?
+3575|El autobús número siete|O ônibus número sete|L’autobus numero sette|Le bus numéro sept|Bus Nummer sieben|Autobus numer siedem
+3576|Yusuf quiere ir a la biblioteca.|Yusuf quer ir à biblioteca.|Yusuf vuole andare in biblioteca.|Yusuf veut aller à la bibliothèque.|Yusuf möchte zur Bibliothek.|Jusuf chce pojechać do biblioteki.
+3577|Sube al autobús número nueve.|Ele entra no ônibus número nove.|Sale sull’autobus numero nove.|Il monte dans le bus numéro neuf.|Er steigt in den Bus Nummer neun.|Wsiada do autobusu numer dziewięć.
+3578|Mira por la ventanilla: ¿dónde está la biblioteca? ¡Esta es la estación de tren!|Ele olha pela janela: onde está a biblioteca? Esta é a estação de trem!|Guarda dal finestrino: dov’è la biblioteca? Questa è la stazione dei treni!|Il regarde par la fenêtre : où est la bibliothèque ? C’est la gare !|Er schaut aus dem Fenster: Wo ist die Bibliothek? Das ist der Bahnhof!|Patrzy przez okno: gdzie jest biblioteka? To dworzec kolejowy!
+3579|El conductor dice: «Toma el autobús número siete».|O motorista diz: «Pegue o ônibus número sete.»|L’autista dice: «Prendi l’autobus numero sette.»|Le chauffeur dit : « Prends le bus numéro sept. »|Der Fahrer sagt: „Nimm den Bus Nummer sieben.“|Kierowca mówi: „Jedź autobusem numer siedem”.
+3580|Yusuf se ríe y dice: «¡Hoy he conocido toda la ciudad!».|Yusuf ri e diz: «Hoje conheci a cidade inteira!»|Yusuf ride e dice: «Oggi ho conosciuto tutta la città!»|Yusuf rit et dit : « Aujourd’hui, j’ai découvert toute la ville ! »|Yusuf lacht und sagt: „Heute habe ich die ganze Stadt kennengelernt!“|Jusuf śmieje się i mówi: „Dziś poznałem całe miasto!”.
+3581|estación, parada|estação, parada|stazione, fermata|station, arrêt|Station, Haltestelle|stacja, przystanek
+3582|número|número|numero|numéro|Nummer|numer
+3583|¿Qué autobús va a la biblioteca?|Que ônibus vai para a biblioteca?|Quale autobus va in biblioteca?|Quel bus va à la bibliothèque ?|Welcher Bus fährt zur Bibliothek?|Który autobus jedzie do biblioteki?
+3584|¿Qué vio Yusuf por la ventanilla?|O que Yusuf viu pela janela?|Che cosa ha visto Yusuf dal finestrino?|Qu’a vu Yusuf par la fenêtre ?|Was sah Yusuf aus dem Fenster?|Co Jusuf zobaczył przez okno?
+3585|¿Dónde está mi teléfono?|Onde está o meu telefone?|Dov’è il mio telefono?|Où est mon téléphone ?|Wo ist mein Telefon?|Gdzie jest mój telefon?
+3586|Sami volvió del mercado con muchas bolsas.|Sami voltou do mercado com muitas sacolas.|Sami è tornato dal mercato con molte borse.|Sami est revenu du marché avec beaucoup de sacs.|Sami kam mit vielen Tüten vom Markt zurück.|Sami wrócił z targu z wieloma torbami.
+3587|Puso las verduras y la leche en la nevera y se sentó a descansar.|Pôs os legumes e o leite na geladeira e sentou-se para descansar.|Ha messo la verdura e il latte in frigo, poi si è seduto a riposare.|Il a mis les légumes et le lait au réfrigérateur, puis s’est assis pour se reposer.|Er legte Gemüse und Milch in den Kühlschrank und setzte sich, um sich auszuruhen.|Włożył warzywa i mleko do lodówki, po czym usiadł odpocząć.
+3588|Quiso llamar a su hermano, pero no encontró el teléfono.|Quis ligar para o irmão, mas não achou o telefone.|Voleva chiamare suo fratello, ma non trovava il telefono.|Il a voulu appeler son frère, mais n’a pas trouvé son téléphone.|Er wollte seinen Bruder anrufen, fand aber sein Telefon nicht.|Chciał zadzwonić do brata, ale nie znalazł telefonu.
+3589|Buscó debajo de la cama, en el escritorio y en el coche.|Procurou debaixo da cama, na escrivaninha e no carro.|Ha cercato sotto il letto, sulla scrivania e in macchina.|Il a cherché sous le lit, sur le bureau et dans la voiture.|Er suchte unter dem Bett, auf dem Schreibtisch und im Auto.|Szukał pod łóżkiem, na biurku i w samochodzie.
+3590|Su mujer dijo: «Te llamo ahora. ¡Escucha bien!».|A esposa dele disse: «Vou ligar para você agora. Ouça bem!»|Sua moglie ha detto: «Ti chiamo adesso. Ascolta bene!»|Sa femme a dit : « Je t’appelle maintenant. Écoute bien ! »|Seine Frau sagte: „Ich rufe dich jetzt an. Hör gut zu!“|Żona powiedziała: „Zadzwonię teraz do ciebie. Słuchaj uważnie!”.
+3591|Sonó el teléfono, y el sonido venía de la cocina.|O telefone tocou, e o som vinha da cozinha.|Il telefono ha squillato, e il suono veniva dalla cucina.|Le téléphone a sonné, et le son venait de la cuisine.|Das Telefon klingelte, und der Ton kam aus der Küche.|Telefon zadzwonił, a dźwięk dochodził z kuchni.
+3592|¡Sami abrió la nevera y encontró el teléfono entre las verduras!|Sami abriu a geladeira e achou o telefone entre os legumes!|Sami ha aperto il frigo e ha trovato il telefono tra la verdura!|Sami a ouvert le réfrigérateur et a trouvé le téléphone parmi les légumes !|Sami öffnete den Kühlschrank und fand das Telefon zwischen dem Gemüse!|Sami otworzył lodówkę i znalazł telefon wśród warzyw!
+3593|bolsa|sacola|borsa, sacchetto|sac|Tüte|torba, siatka
+3594|llamó por teléfono|ligou, telefonou|ha telefonato|il a téléphoné|er rief an|zadzwonił (do kogoś)
+3595|sonó|tocou (telefone)|ha squillato|il a sonné|es klingelte|zadzwonił (dzwonek)
+3596|¿A quién quería llamar Sami?|Para quem Sami queria ligar?|Chi voleva chiamare Sami?|Qui Sami voulait-il appeler ?|Wen wollte Sami anrufen?|Do kogo Sami chciał zadzwonić?
+3597|¿De dónde venía el sonido?|De onde vinha o som?|Da dove veniva il suono?|D’où venait le son ?|Woher kam der Ton?|Skąd dochodził dźwięk?
+3598|El vecino nuevo|O novo vizinho|Il nuovo vicino|Le nouveau voisin|Der neue Nachbar|Nowy sąsiad
+3599|Un hombre nuevo se mudó al piso de enfrente.|Um homem novo mudou-se para o apartamento da frente.|Un uomo nuovo è andato ad abitare nell’appartamento di fronte.|Un nouvel homme a emménagé dans l’appartement d’en face.|Ein neuer Mann zog in die Wohnung gegenüber.|Do mieszkania naprzeciwko wprowadził się nowy mężczyzna.
+3600|Huda oía cada noche un fuerte ruido en su piso.|Toda noite Huda ouvia um barulho alto no apartamento dele.|Ogni notte Huda sentiva un forte rumore dal suo appartamento.|Chaque nuit, Huda entendait un grand bruit dans son appartement.|Jede Nacht hörte Huda lauten Lärm aus seiner Wohnung.|Co noc Huda słyszała głośny hałas z jego mieszkania.
+3601|Huda se enfadó y por la tarde llamó a su puerta.|Huda ficou brava e à noitinha bateu à porta dele.|Huda si è arrabbiata e la sera ha bussato alla sua porta.|Huda s’est fâchée et a frappé à sa porte le soir.|Huda wurde wütend und klopfte abends an seine Tür.|Huda się zdenerwowała i wieczorem zapukała do jego drzwi.
+3602|El vecino abrió con un martillo en la mano.|O vizinho abriu a porta com um martelo na mão.|Il vicino ha aperto la porta con un martello in mano.|Le voisin a ouvert, un marteau à la main.|Der Nachbar öffnete mit einem Hammer in der Hand.|Sąsiad otworzył drzwi z młotkiem w ręku.
+3603|Dijo: «¡Perdón por el ruido! Soy carpintero y hago regalos para los vecinos».|Ele disse: «Desculpe o barulho! Sou carpinteiro e estou fazendo presentes para os vizinhos.»|Ha detto: «Scusi per il rumore! Sono un falegname e preparo regali per i vicini.»|Il a dit : « Désolé pour le bruit ! Je suis menuisier et je fabrique des cadeaux pour les voisins. »|Er sagte: „Entschuldigung für den Lärm! Ich bin Tischler und mache Geschenke für die Nachbarn.“|Powiedział: „Przepraszam za hałas! Jestem stolarzem i robię prezenty dla sąsiadów”.
+3604|Entonces le dio una bonita estantería para libros.|Então deu a ela uma bonita estante de livros.|Poi le ha dato una bella libreria.|Puis il lui a donné une belle étagère à livres.|Dann gab er ihr ein schönes Bücherregal.|Potem dał jej piękną półkę na książki.
+3605|Huda sintió vergüenza y dijo: «Venga a tomar el té con nosotros».|Huda ficou com vergonha e disse: «Venha tomar chá conosco.»|Huda si è vergognata e ha detto: «Venga a bere il tè da noi.»|Huda a eu honte et a dit : « Venez donc prendre le thé avec nous. »|Huda schämte sich und sagte: „Bitte kommen Sie zum Tee zu uns.“|Hudzie zrobiło się wstyd i powiedziała: „Proszę przyjść do nas na herbatę”.
+3606|piso, apartamento|apartamento|appartamento|appartement|Wohnung|mieszkanie
+3607|martillo|martelo|martello|marteau|Hammer|młotek
+3608|carpintero|carpinteiro|falegname|menuisier|Tischler|stolarz
+3609|llamó a la puerta|bateu à porta|ha bussato|il a frappé|er klopfte|zapukał
+3610|¿Cuál es la profesión del vecino?|Qual é a profissão do vizinho?|Qual è il mestiere del vicino?|Quel est le métier du voisin ?|Was ist der Nachbar von Beruf?|Jaki zawód ma sąsiad?
+3611|¿Qué le dio el vecino a Huda?|O que o vizinho deu a Huda?|Che cosa ha dato il vicino a Huda?|Qu’a donné le voisin à Huda ?|Was gab der Nachbar Huda?|Co sąsiad dał Hudzie?
+3612|¿Sal o azúcar?|Sal ou açúcar?|Sale o zucchero?|Sel ou sucre ?|Salz oder Zucker?|Sól czy cukier?
+3613|El viernes papá dijo: «Hoy hago yo la tarta».|Na sexta-feira papai disse: «Hoje eu faço o bolo.»|Venerdì papà ha detto: «Oggi la torta la faccio io.»|Vendredi, papa a dit : « Aujourd’hui, c’est moi qui fais le gâteau. »|Am Freitag sagte Papa: „Heute mache ich den Kuchen.“|W piątek tata powiedział: „Dziś ja robię ciasto”.
+3614|Puso la harina, los huevos y la leche en un bol grande.|Pôs a farinha, os ovos e o leite numa tigela grande.|Ha messo la farina, le uova e il latte in una grande ciotola.|Il a mis la farine, les œufs et le lait dans un grand saladier.|Er gab Mehl, Eier und Milch in eine große Schüssel.|Włożył mąkę, jajka i mleko do dużej miski.
+3615|En el estante había dos cajas blancas parecidas.|Na prateleira havia duas caixas brancas parecidas.|Sullo scaffale c’erano due scatole bianche simili.|Sur l’étagère, il y avait deux boîtes blanches semblables.|Auf dem Regal standen zwei ähnliche weiße Dosen.|Na półce stały dwa podobne białe pudełka.
+3616|Papá tomó una y echó tres cucharadas.|Papai pegou uma e colocou três colheradas dela.|Papà ne ha presa una e ne ha messi tre cucchiai.|Papa en a pris une et a mis trois cuillerées de son contenu.|Papa nahm eine und gab drei Löffel davon hinein.|Tata wziął jedno i wsypał z niego trzy łyżki.
+3617|Una hora después la familia comió la tarta y todos se callaron.|Uma hora depois a família comeu o bolo, e todos ficaram em silêncio.|Un’ora dopo la famiglia ha mangiato la torta e tutti sono rimasti zitti.|Une heure plus tard, la famille a mangé le gâteau, et tout le monde s’est tu.|Eine Stunde später aß die Familie den Kuchen, und alle verstummten.|Godzinę później rodzina zjadła ciasto i wszyscy zamilkli.
+3618|Su hija dijo: «¡Papá, es la primera tarta salada de mi vida!».|A filha dele disse: «Pai, este é o primeiro bolo salgado da minha vida!»|Sua figlia ha detto: «Papà, è la prima torta salata della mia vita!»|Sa fille a dit : « Papa, c’est le premier gâteau salé de ma vie ! »|Seine Tochter sagte: „Papa, das ist der erste salzige Kuchen meines Lebens!“|Córka powiedziała: „Tato, to pierwsze słone ciasto w moim życiu!”.
+3619|Todos se rieron, y papá escribió «Sal» en la caja.|Todos riram, e papai escreveu «Sal» na caixa.|Tutti hanno riso, e papà ha scritto «Sale» sulla scatola.|Tout le monde a ri, et papa a écrit « Sel » sur la boîte.|Alle lachten, und Papa schrieb „Salz“ auf die Dose.|Wszyscy się roześmiali, a tata napisał na pudełku „Sól”.
+3620|harina|farinha|farina|farine|Mehl|mąka
+3621|caja, bote|caixa, lata|scatola, barattolo|boîte|Dose, Schachtel|pudełko, puszka
+3622|¿Quién hizo la tarta?|Quem fez o bolo?|Chi ha fatto la torta?|Qui a fait le gâteau ?|Wer hat den Kuchen gemacht?|Kto zrobił ciasto?
+3623|¿Cómo estaba la tarta?|Como estava o bolo?|Com’era la torta?|Comment était le gâteau ?|Wie war der Kuchen?|Jakie było ciasto?
+3624|Demasiado pronto|Cedo demais|Troppo presto|Trop tôt|Zu früh|Za wcześnie
+3625|Nadia tenía cita con el dentista a las nueve.|Nadia tinha uma consulta no dentista às nove.|Nadia aveva un appuntamento dal dentista alle nove.|Nadia avait rendez-vous chez le dentiste à neuf heures.|Nadia hatte um neun Uhr einen Zahnarzttermin.|Nadia miała wizytę u dentysty o dziewiątej.
+3626|Se despertó tarde y no desayunó.|Acordou tarde e não tomou café da manhã.|Si è svegliata tardi e non ha fatto colazione.|Elle s’est réveillée tard et n’a pas pris de petit-déjeuner.|Sie wachte spät auf und frühstückte nicht.|Obudziła się późno i nie zjadła śniadania.
+3627|Subió a un taxi y dijo: «¡Rápido, por favor!».|Entrou num táxi e disse: «Rápido, por favor!»|È salita su un taxi e ha detto: «Presto, per favore!»|Elle est montée dans un taxi et a dit : « Vite, s’il vous plaît ! »|Sie stieg in ein Taxi und sagte: „Schnell, bitte!“|Wsiadła do taksówki i powiedziała: „Proszę szybko!”.
+3628|Llegó a la clínica exactamente a las nueve.|Chegou à clínica exatamente às nove.|È arrivata alla clinica alle nove in punto.|Elle est arrivée à la clinique à neuf heures pile.|Sie kam genau um neun in der Praxis an.|Dotarła do kliniki dokładnie o dziewiątej.
+3629|La recepcionista miró la pantalla y sonrió.|A recepcionista olhou para a tela e sorriu.|L’impiegata ha guardato lo schermo e ha sorriso.|La secrétaire a regardé l’écran et a souri.|Die Empfangsdame schaute auf den Bildschirm und lächelte.|Recepcjonistka spojrzała na ekran i się uśmiechnęła.
+3630|Dijo: «Hola, Nadia. ¡Su cita es mañana, no hoy!».|Ela disse: «Olá, Nadia. Sua consulta é amanhã, não hoje!»|Ha detto: «Buongiorno, Nadia. Il Suo appuntamento è domani, non oggi!»|Elle a dit : « Bonjour, Nadia. Votre rendez-vous est demain, pas aujourd’hui ! »|Sie sagte: „Guten Tag, Nadia. Ihr Termin ist morgen, nicht heute!“|Powiedziała: „Dzień dobry, Nadio. Wizyta jest jutro, nie dziś!”.
+3631|Nadia salió y dijo: «Bueno, ahora desayunaré sin prisa».|Nadia saiu e disse: «Bom, agora vou tomar café sem pressa.»|Nadia è uscita e ha detto: «Bene, adesso faccio colazione senza fretta.»|Nadia est sortie et a dit : « Bon, maintenant je déjeune sans me presser. »|Nadia ging hinaus und sagte: „Gut, jetzt frühstücke ich in Ruhe.“|Nadia wyszła i powiedziała: „Dobrze, teraz zjem śniadanie bez pośpiechu”.
+3632|cita|consulta, compromisso|appuntamento|rendez-vous|Termin|wizyta, termin
+3633|que llega tarde|atrasado|in ritardo|en retard|verspätet|spóźniony
+3634|sin prisa|sem pressa|senza fretta|sans se presser|in Ruhe, ohne Eile|bez pośpiechu
+3635|¿Cuándo es la cita de Nadia?|Quando é a consulta de Nadia?|Quando è l’appuntamento di Nadia?|Quand est le rendez-vous de Nadia ?|Wann ist Nadias Termin?|Kiedy Nadia ma wizytę?
+3636|¿Cómo llegó Nadia a la clínica?|Como Nadia chegou à clínica?|Come è arrivata Nadia alla clinica?|Comment Nadia est-elle allée à la clinique ?|Wie kam Nadia zur Praxis?|Jak Nadia dotarła do kliniki?
+3637|Una foto en un libro|Uma foto num livro|Una foto in un libro|Une photo dans un livre|Ein Foto in einem Buch|Zdjęcie w książce
+3638|Layla compró barato un libro viejo en el mercado.|Layla comprou barato um livro velho no mercado.|Layla ha comprato a poco prezzo un vecchio libro al mercato.|Layla a acheté pas cher un vieux livre au marché.|Layla kaufte auf dem Markt billig ein altes Buch.|Lajla kupiła tanio na targu starą książkę.
+3639|En casa encontró una foto antigua entre las páginas.|Em casa achou uma foto antiga entre as páginas.|A casa ha trovato una vecchia foto tra le pagine.|À la maison, elle a trouvé une vieille photo entre les pages.|Zu Hause fand sie zwischen den Seiten ein altes Foto.|W domu między stronami znalazła stare zdjęcie.
+3640|En la foto había una casita y, detrás, un nombre y un número de teléfono.|Na foto havia uma casinha e, no verso, um nome e um número de telefone.|Nella foto c’era una casetta e, dietro, un nome e un numero di telefono.|Sur la photo, il y avait une petite maison et, au dos, un nom et un numéro de téléphone.|Auf dem Foto war ein kleines Haus, und auf der Rückseite standen ein Name und eine Telefonnummer.|Na zdjęciu był mały dom, a z tyłu imię i numer telefonu.
+3641|Layla llamó al número y contestó una anciana.|Layla ligou para o número, e uma idosa atendeu.|Layla ha chiamato il numero e ha risposto un’anziana.|Layla a appelé le numéro, et une vieille dame a répondu.|Layla rief die Nummer an, und eine alte Frau meldete sich.|Lajla zadzwoniła pod ten numer i odebrała starsza kobieta.
+3642|La mujer dijo: «¡Es la casa de mi infancia! Busqué esta foto durante años».|A mulher disse: «É a casa da minha infância! Procurei esta foto por anos.»|La donna ha detto: «È la casa della mia infanzia! Ho cercato questa foto per anni.»|La femme a dit : « C’est la maison de mon enfance ! J’ai cherché cette photo pendant des années. »|Die Frau sagte: „Das ist das Haus meiner Kindheit! Ich habe dieses Foto jahrelang gesucht.“|Kobieta powiedziała: „To dom mojego dzieciństwa! Szukałam tego zdjęcia latami”.
+3643|Layla la visitó y le dio la foto.|Layla a visitou e lhe deu a foto.|Layla è andata a trovarla e le ha dato la foto.|Layla lui a rendu visite et lui a donné la photo.|Layla besuchte sie und gab ihr das Foto.|Lajla odwiedziła ją i dała jej zdjęcie.
+3644|Desde aquel día fueron amigas.|Desde aquele dia elas ficaram amigas.|Da quel giorno sono diventate amiche.|Depuis ce jour, elles sont devenues amies.|Seit diesem Tag waren sie Freundinnen.|Od tego dnia zostały przyjaciółkami.
+3645|foto, imagen|foto, imagem|foto, immagine|photo, image|Foto, Bild|zdjęcie, obraz
+3646|página|página|pagina|page|Seite (im Buch)|strona (w książce)
+3647|anciana|idosa|anziana|vieille dame|alte Frau|starsza kobieta
+3648|infancia|infância|infanzia|enfance|Kindheit|dzieciństwo
+3649|él visitó|visitou|ha visitato|il a rendu visite|er besuchte|odwiedził
+3650|¿Qué encontró Layla en el libro?|O que Layla achou no livro?|Che cosa ha trovato Layla nel libro?|Qu’a trouvé Layla dans le livre ?|Was fand Layla in dem Buch?|Co Lajla znalazła w książce?
+3651|¿Qué hay en la foto?|O que há na foto?|Che cosa c’è nella foto?|Qu’y a-t-il sur la photo ?|Was ist auf dem Foto?|Co jest na zdjęciu?
+3652|El primer día de trabajo|O primeiro dia de trabalho|Il primo giorno di lavoro|Le premier jour de travail|Der erste Arbeitstag|Pierwszy dzień w pracy
+3653|Majid llegó a la empresa media hora antes, porque era su primer día.|Majid chegou à empresa meia hora antes, porque era seu primeiro dia.|Majid è arrivato in azienda mezz’ora prima, perché era il suo primo giorno.|Majid est arrivé à l’entreprise une demi-heure en avance, car c’était son premier jour.|Madschid kam eine halbe Stunde früher in die Firma, denn es war sein erster Tag.|Madżid przyszedł do firmy pół godziny wcześniej, bo to był jego pierwszy dzień.
+3654|En el ascensor vio a un hombre con cajas pesadas y lo ayudó.|No elevador viu um homem carregando caixas pesadas e o ajudou.|In ascensore ha visto un uomo che portava scatole pesanti e lo ha aiutato.|Dans l’ascenseur, il a vu un homme portant de lourdes boîtes et l’a aidé.|Im Aufzug sah er einen Mann mit schweren Kisten und half ihm.|W windzie zobaczył mężczyznę z ciężkimi pudłami i mu pomógł.
+3655|El hombre le preguntó: «¿Eres un empleado nuevo?».|O homem lhe perguntou: «Você é um funcionário novo?»|L’uomo gli ha chiesto: «Sei un nuovo impiegato?»|L’homme lui a demandé : « Es-tu un nouvel employé ? »|Der Mann fragte ihn: „Bist du ein neuer Mitarbeiter?“|Mężczyzna zapytał: „Jesteś nowym pracownikiem?”.
+3656|Majid dijo: «Sí, y tengo un poco de miedo del director. He oído que es muy severo».|Majid disse: «Sim, e estou com um pouco de medo do diretor. Ouvi dizer que ele é muito severo.»|Majid ha detto: «Sì, e ho un po’ paura del direttore. Ho sentito che è molto severo.»|Majid a dit : « Oui, et j’ai un peu peur du directeur. J’ai entendu qu’il est très sévère. »|Madschid sagte: „Ja, und ich habe ein bisschen Angst vor dem Direktor. Ich habe gehört, er ist sehr streng.“|Madżid powiedział: „Tak, i trochę boję się dyrektora. Słyszałem, że jest bardzo surowy”.
+3657|Una hora después llamaron a los nuevos empleados a la sala de reuniones.|Uma hora depois os novos funcionários foram chamados à sala de reuniões.|Un’ora dopo i nuovi impiegati sono stati chiamati nella sala riunioni.|Une heure plus tard, les nouveaux employés ont été appelés dans la salle de réunion.|Eine Stunde später wurden die neuen Mitarbeiter in den Besprechungsraum gerufen.|Godzinę później nowych pracowników wezwano do sali zebrań.
+3658|Entró el director, y Majid se puso rojo: ¡era el hombre de las cajas!|O diretor entrou, e o rosto de Majid ficou vermelho: era o homem das caixas!|È entrato il direttore e Majid è diventato rosso: era l’uomo delle scatole!|Le directeur est entré, et le visage de Majid est devenu rouge : c’était l’homme aux boîtes !|Der Direktor kam herein, und Madschid wurde rot: Es war der Mann mit den Kisten!|Wszedł dyrektor, a Madżid poczerwieniał: to był mężczyzna z pudłami!
+3659|El director dijo sonriendo: «Soy severo de verdad, pero no olvido a quien ayuda a los demás».|O diretor disse sorrindo: «Sou severo mesmo, mas não esqueço quem ajuda os outros.»|Il direttore ha detto sorridendo: «Sono davvero severo, ma non dimentico chi aiuta gli altri.»|Le directeur a dit en souriant : « Je suis vraiment sévère, mais je n’oublie pas ceux qui aident les autres. »|Der Direktor sagte lächelnd: „Ich bin wirklich streng, aber wer anderen hilft, den vergesse ich nicht.“|Dyrektor powiedział z uśmiechem: „Naprawdę jestem surowy, ale nie zapominam tych, którzy pomagają innym”.
+3660|caja, cofre|caixa, baú|scatola, cassa|boîte, caisse|Kiste|pudło, skrzynia
+3661|severo|severo|severo|sévère|streng|surowy
+3662|se puso rojo|ficou vermelho|è diventato rosso|il est devenu rouge|er wurde rot|poczerwieniał
+3663|¿Por qué tenía miedo Majid?|Por que Majid estava com medo?|Perché Majid aveva paura?|Pourquoi Majid avait-il peur ?|Warum hatte Madschid Angst?|Dlaczego Madżid się bał?
+3664|¿Quién era el hombre del ascensor?|Quem era o homem do elevador?|Chi era l’uomo nell’ascensore?|Qui était l’homme de l’ascenseur ?|Wer war der Mann im Aufzug?|Kim był mężczyzna w windzie?
+3665|Dos zapatos izquierdos|Dois sapatos esquerdos|Due scarpe sinistre|Deux chaussures gauches|Zwei linke Schuhe|Dwa lewe buty
+3666|El tío Hasan tiene una pequeña zapatería en el centro.|O tio Hasan tem uma pequena loja de sapatos no centro da cidade.|Zio Hasan ha un piccolo negozio di scarpe in centro.|L’oncle Hasan a une petite boutique de chaussures au centre-ville.|Onkel Hasan hat einen kleinen Schuhladen im Stadtzentrum.|Wujek Hasan ma mały sklep z butami w centrum miasta.
+3667|Un día de mucha gente vendió unos zapatos negros a un hombre con mucha prisa.|Num dia movimentado vendeu sapatos pretos a um homem com muita pressa.|Un giorno affollato ha venduto delle scarpe nere a un uomo che aveva molta fretta.|Un jour d’affluence, il a vendu des chaussures noires à un homme très pressé.|An einem vollen Tag verkaufte er schwarze Schuhe an einen Mann, der es sehr eilig hatte.|W tłoczny dzień sprzedał czarne buty mężczyźnie, który bardzo się spieszył.
+3668|Por la noche, al ordenar las cajas, encontró dos zapatos derechos.|À noite, ao arrumar as caixas, achou dois sapatos direitos.|La sera, riordinando le scatole, ha trovato due scarpe destre.|Le soir, en rangeant les boîtes, il a trouvé deux chaussures droites.|Als er abends die Schachteln ordnete, fand er zwei rechte Schuhe.|Wieczorem, układając pudełka, znalazł dwa prawe buty.
+3669|Comprendió que el hombre se había llevado dos zapatos izquierdos, pero no sabía ni su nombre ni su dirección.|Percebeu que o homem levara dois sapatos esquerdos, mas não sabia nem o nome nem o endereço dele.|Ha capito che l’uomo aveva preso due scarpe sinistre, ma non sapeva né il suo nome né il suo indirizzo.|Il a compris que l’homme avait pris deux chaussures gauches, mais il ne connaissait ni son nom ni son adresse.|Ihm wurde klar, dass der Mann zwei linke Schuhe mitgenommen hatte, aber er kannte weder Namen noch Adresse.|Zrozumiał, że mężczyzna zabrał dwa lewe buty, ale nie znał ani jego nazwiska, ani adresu.
+3670|Colgó un papel en la puerta: «¡Se busca cliente con dos pies izquierdos!».|Pendurou um papel na porta: «Procura-se cliente com dois pés esquerdos!»|Ha appeso un foglio alla porta: «Cerco un cliente con due piedi sinistri!»|Il a accroché un papier à la porte : « Cherche client avec deux pieds gauches ! »|Er hängte einen Zettel an die Tür: „Kunde mit zwei linken Füßen gesucht!“|Powiesił na drzwiach kartkę: „Szukam klienta z dwiema lewymi stopami!”.
+3671|Los que pasaban se reían y hacían fotos del papel, y la imagen se difundió por toda la ciudad.|Quem passava ria e tirava fotos do papel, e a imagem se espalhou pela cidade toda.|I passanti ridevano e fotografavano il foglio, e l’immagine si è diffusa in tutta la città.|Les passants riaient et photographiaient le papier, et l’image a fait le tour de la ville.|Passanten lachten und fotografierten den Zettel, und das Bild verbreitete sich in der ganzen Stadt.|Przechodnie śmiali się i robili zdjęcia kartki, a obrazek obiegł całe miasto.
+3672|Al día siguiente volvió el hombre riéndose, y con él diez clientes nuevos.|No dia seguinte o homem voltou rindo, com dez novos clientes.|Il giorno dopo l’uomo è tornato ridendo, con dieci nuovi clienti.|Le lendemain, l’homme est revenu en riant, avec dix nouveaux clients.|Am nächsten Tag kam der Mann lachend zurück, mit zehn neuen Kunden.|Następnego dnia mężczyzna wrócił ze śmiechem, a z nim dziesięciu nowych klientów.
+3673|uno del par|um do par|uno del paio|un de la paire|einer vom Paar|jeden z pary
+3674|cliente|cliente|cliente|client|Kunde|klient
+3675|con prisa|com pressa|di fretta|pressé|in Eile|spieszący się
+3676|dirección|endereço|indirizzo|adresse|Adresse|adres
+3677|se difundió|espalhou-se|si è diffuso|il s’est répandu|verbreitete sich|rozeszło się
+3678|¿Qué encontró Hasan por la noche?|O que Hasan achou à noite?|Che cosa ha trovato Hasan la sera?|Qu’a trouvé Hasan le soir ?|Was fand Hasan am Abend?|Co Hasan znalazł wieczorem?
+3679|¿Cómo buscó Hasan al hombre?|Como Hasan procurou o homem?|Come ha cercato l’uomo Hasan?|Comment Hasan a-t-il cherché l’homme ?|Wie suchte Hasan den Mann?|Jak Hasan szukał mężczyzny?
+3680|Un día sin internet|Um dia sem internet|Un giorno senza internet|Un jour sans Internet|Ein Tag ohne Internet|Dzień bez internetu
+3681|El sábado por la mañana se cortó internet en casa de Rami.|No sábado de manhã a internet caiu na casa de Rami.|Sabato mattina internet è saltato a casa di Rami.|Samedi matin, Internet a été coupé chez Rami.|Am Samstagmorgen fiel bei Rami das Internet aus.|W sobotę rano w domu Ramiego zniknął internet.
+3682|Rami le dijo a su hermana Dina: «¡Es el peor día de mi vida!».|Rami disse à irmã Dina: «Este é o pior dia da minha vida!»|Rami ha detto a sua sorella Dina: «È il giorno peggiore della mia vita!»|Rami a dit à sa sœur Dina : « C’est le pire jour de ma vie ! »|Rami sagte zu seiner Schwester Dina: „Das ist der schlimmste Tag meines Lebens!“|Rami powiedział do siostry Diny: „To najgorszy dzień mojego życia!”.
+3683|Al principio miraban el teléfono cada dos minutos y luego se aburrieron.|No começo olhavam os telefones a cada dois minutos, depois se cansaram.|All’inizio guardavano i telefoni ogni due minuti, poi si sono annoiati.|Au début, ils regardaient leurs téléphones toutes les deux minutes, puis ils se sont lassés.|Zuerst schauten sie alle zwei Minuten auf ihre Handys, dann wurde es ihnen langweilig.|Najpierw co dwie minuty patrzyli w telefony, potem im się znudziło.
+3684|El abuelo sacó una caja vieja con los juegos de su infancia.|O avô tirou uma caixa velha com jogos da sua infância.|Il nonno ha tirato fuori una vecchia scatola con i giochi della sua infanzia.|Le grand-père a sorti une vieille boîte avec les jeux de son enfance.|Großvater holte eine alte Kiste mit Spielen aus seiner Kindheit hervor.|Dziadek wyjął stare pudło z grami ze swojego dzieciństwa.
+3685|Los tres jugaron durante horas, y el abuelo les contó historias divertidas.|Os três jogaram por horas, e o avô contou histórias engraçadas.|Tutti e tre hanno giocato per ore, e il nonno ha raccontato storie divertenti.|Tous les trois ont joué pendant des heures, et le grand-père leur a raconté des histoires drôles.|Die drei spielten stundenlang, und Großvater erzählte ihnen lustige Geschichten.|We trójkę grali godzinami, a dziadek opowiadał im śmieszne historie.
+3686|Por la noche volvió internet, pero nadie se dio cuenta.|À noite a internet voltou, mas ninguém notou.|La sera internet è tornato, ma nessuno se n’è accorto.|Le soir, Internet est revenu, mais personne ne l’a remarqué.|Abends war das Internet wieder da, aber niemand bemerkte es.|Wieczorem internet wrócił, ale nikt tego nie zauważył.
+3687|Antes de dormir Rami preguntó: «Abuelo, ¿apagamos internet también el próximo sábado?».|Antes de dormir Rami perguntou: «Vovô, vamos desligar a internet no próximo sábado também?»|Prima di dormire Rami ha chiesto: «Nonno, spegniamo internet anche sabato prossimo?»|Avant de dormir, Rami a demandé : « Papi, on coupe aussi Internet samedi prochain ? »|Vor dem Schlafen fragte Rami: „Opa, schalten wir nächsten Samstag auch das Internet aus?“|Przed snem Rami zapytał: „Dziadku, w następną sobotę też wyłączymy internet?”.
+3688|se cortó|caiu, foi cortado|si è interrotto|il a été coupé|fiel aus, brach ab|przerwało się
+3689|él contó|contou|ha raccontato|il a raconté|er erzählte|opowiedział
+3690|notó, se dio cuenta|notou|ha notato|il a remarqué|er bemerkte|zauważył
+3691|¿Qué había en la caja?|O que havia na caixa?|Che cosa c’era nella scatola?|Qu’y avait-il dans la boîte ?|Was war in der Kiste?|Co było w pudle?
+3692|¿Cuándo volvió internet?|Quando a internet voltou?|Quando è tornato internet?|Quand Internet est-il revenu ?|Wann kam das Internet zurück?|Kiedy wrócił internet?
+3693|El reloj de mi abuelo|O relógio do meu avô|L’orologio di mio nonno|La montre de mon grand-père|Die Uhr meines Großvaters|Zegarek mojego dziadka
+3694|Mi abuelo me regaló su viejo reloj cuando aprobé el examen.|Meu avô me deu seu relógio velho quando passei na prova.|Mio nonno mi ha dato il suo vecchio orologio quando ho superato l’esame.|Mon grand-père m’a donné sa vieille montre quand j’ai réussi l’examen.|Mein Großvater schenkte mir seine alte Uhr, als ich die Prüfung bestand.|Dziadek dał mi swój stary zegarek, gdy zdałem egzamin.
+3695|El reloj estaba parado, así que lo llevé al relojero.|O relógio estava parado, então o levei ao relojoeiro.|L’orologio era fermo, così l’ho portato dall’orologiaio.|La montre était arrêtée, alors je l’ai portée chez l’horloger.|Die Uhr stand still, also brachte ich sie zum Uhrmacher.|Zegarek nie chodził, więc zaniosłem go do zegarmistrza.
+3696|El relojero lo examinó y dijo: «El reloj está bien, pero alguien lo paró a propósito».|O relojoeiro examinou e disse: «O relógio está bom, mas alguém o parou de propósito.»|L’orologiaio lo ha esaminato e ha detto: «L’orologio funziona, ma qualcuno l’ha fermato apposta.»|L’horloger l’a examinée et a dit : « La montre marche, mais quelqu’un l’a arrêtée exprès. »|Der Uhrmacher untersuchte sie und sagte: „Die Uhr ist in Ordnung, aber jemand hat sie absichtlich angehalten.“|Zegarmistrz obejrzał go i powiedział: „Zegarek jest sprawny, ale ktoś celowo go zatrzymał”.
+3697|Le pregunté el motivo a mi abuelo. Calló un momento y luego sonrió.|Perguntei o motivo ao meu avô. Ele ficou em silêncio um momento e depois sorriu.|Ho chiesto a mio nonno il motivo. È rimasto zitto un momento, poi ha sorriso.|J’ai demandé la raison à mon grand-père. Il s’est tu un instant, puis a souri.|Ich fragte meinen Großvater nach dem Grund. Er schwieg einen Moment, dann lächelte er.|Zapytałem dziadka o powód. Chwilę milczał, a potem się uśmiechnął.
+3698|Dijo: «Lo paré en el momento en que naciste».|Ele disse: «Eu o parei no momento em que você nasceu.»|Ha detto: «L’ho fermato nel momento in cui sei nato.»|Il a dit : « Je l’ai arrêtée au moment où tu es né. »|Er sagte: „Ich habe sie in dem Moment angehalten, als du geboren wurdest.“|Powiedział: „Zatrzymałem go w chwili, gdy się urodziłeś”.
+3699|«Quería recordar el minuto más feliz de mi vida».|«Eu queria lembrar o minuto mais feliz da minha vida.»|«Volevo ricordare il minuto più felice della mia vita.»|« Je voulais me rappeler la minute la plus heureuse de ma vie. »|„Ich wollte mich an die glücklichste Minute meines Lebens erinnern.“|„Chciałem zapamiętać najszczęśliwszą minutę mojego życia”.
+3700|«Ahora ponlo en marcha tú, porque ha empezado tu tiempo».|«Agora ligue-o você mesmo, pois o seu tempo começou.»|«Adesso fallo ripartire tu, perché è iniziato il tuo tempo.»|« Maintenant, remets-la en marche toi-même, car ton temps a commencé. »|„Jetzt setz du sie in Gang, denn deine Zeit hat begonnen.“|„Teraz ty go uruchom, bo zaczął się twój czas”.
+3701|parado|parado|fermo|arrêté|stehen geblieben|zatrzymany
+3702|reparador, relojero|consertador, relojoeiro|riparatore|réparateur|Reparateur|naprawiający, serwisant
+3703|a propósito|de propósito|apposta|exprès|absichtlich|celowo
+3704|momento, instante|momento, instante|momento, istante|instant|Augenblick|chwila
+3705|puso en marcha|ligou, pôs para funcionar|ha avviato, ha acceso|il a mis en marche|er schaltete ein|uruchomił, włączył
+3706|¿Cuándo le dio el abuelo el reloj a su nieto?|Quando o avô deu o relógio ao neto?|Quando il nonno ha dato l’orologio al nipote?|Quand le grand-père a-t-il donné la montre à son petit-fils ?|Wann schenkte der Großvater seinem Enkel die Uhr?|Kiedy dziadek dał zegarek wnukowi?
+3707|¿Por qué paró el abuelo el reloj?|Por que o avô parou o relógio?|Perché il nonno ha fermato l’orologio?|Pourquoi le grand-père a-t-il arrêté la montre ?|Warum hielt der Großvater die Uhr an?|Dlaczego dziadek zatrzymał zegarek?
+3708|Una carta al futuro|Uma carta para o futuro|Una lettera al futuro|Une lettre au futur|Ein Brief an die Zukunft|List do przyszłości
+3709|El maestro pidió a sus alumnos que se escribieran una carta para dentro de diez años.|O professor pediu aos alunos que escrevessem cartas para si mesmos daqui a dez anos.|L’insegnante ha chiesto agli alunni di scrivere lettere a sé stessi tra dieci anni.|Le professeur a demandé à ses élèves d’écrire une lettre à eux-mêmes dans dix ans.|Der Lehrer bat seine Schüler, Briefe an sich selbst in zehn Jahren zu schreiben.|Nauczyciel poprosił uczniów, by napisali listy do samych siebie za dziesięć lat.
+3710|Maryam escribió: «Quiero ser ingeniera y construir una escuela en mi pueblo».|Maryam escreveu: «Quero ser engenheira e construir uma escola na minha aldeia.»|Maryam ha scritto: «Voglio diventare ingegnere e costruire una scuola nel mio villaggio.»|Maryam a écrit : « Je veux être ingénieure et construire une école dans mon village. »|Maryam schrieb: „Ich will Ingenieurin werden und in meinem Dorf eine Schule bauen.“|Mariam napisała: „Chcę być inżynierem i zbudować szkołę w mojej wsi”.
+3711|El maestro juntó las cartas en una caja y la cerró bien.|O professor juntou as cartas numa caixa e a fechou bem.|L’insegnante ha raccolto le lettere in una scatola e l’ha chiusa bene.|Le professeur a rassemblé les lettres dans une boîte et l’a bien fermée.|Der Lehrer sammelte die Briefe in einer Kiste und verschloss sie fest.|Nauczyciel zebrał listy do pudła i mocno je zamknął.
+3712|Pasaron los años, y Maryam olvidó la carta por completo.|Os anos passaram, e Maryam esqueceu a carta completamente.|Sono passati gli anni e Maryam ha dimenticato del tutto la lettera.|Les années ont passé, et Maryam a complètement oublié la lettre.|Jahre vergingen, und Maryam vergaß den Brief völlig.|Minęły lata i Mariam zupełnie zapomniała o liście.
+3713|Estudió ingeniería, pero se cansó y pensó en dejar su trabajo.|Ela estudou engenharia, mas se cansou e pensou em largar o trabalho.|Ha studiato ingegneria, ma si è stancata e ha pensato di lasciare il lavoro.|Elle a étudié l’ingénierie, mais elle s’est fatiguée et a pensé à quitter son travail.|Sie studierte Ingenieurwesen, wurde aber müde und dachte daran, ihre Arbeit aufzugeben.|Ukończyła inżynierię, ale się zmęczyła i myślała o rzuceniu pracy.
+3714|Aquella semana le llegó una carta y reconoció su propia letra en el sobre.|Naquela semana uma carta chegou a ela, e ela reconheceu a própria letra no envelope.|Quella settimana le è arrivata una lettera e sulla busta ha riconosciuto la propria scrittura.|Cette semaine-là, une lettre lui est parvenue, et elle a reconnu sa propre écriture sur l’enveloppe.|In jener Woche erreichte sie ein Brief, und auf dem Umschlag erkannte sie ihre eigene Handschrift.|W tamtym tygodniu dostała list i na kopercie poznała własne pismo.
+3715|En la última línea ponía: «Si te cansas, descansa, pero no te detengas».|Na última linha estava escrito: «Se você se cansar, descanse, mas não pare.»|Nell’ultima riga c’era scritto: «Se ti stanchi, riposa, ma non fermarti.»|La dernière ligne disait : « Si tu es fatiguée, repose-toi, mais ne t’arrête pas. »|In der letzten Zeile stand: „Wenn du müde wirst, ruh dich aus, aber bleib nicht stehen.“|W ostatnim wierszu było: „Jeśli się zmęczysz, odpocznij, ale się nie zatrzymuj”.
+3716|ingeniera|engenheira|ingegnere (donna)|ingénieure|Ingenieurin|inżynier (kobieta)
+3717|letra, línea|letra, linha|scrittura, linea|écriture, ligne|Handschrift, Linie|pismo, linia
+3718|sobre|envelope|busta|enveloppe|Umschlag|koperta
+3719|él olvidó|esqueceu|ha dimenticato|il a oublié|er vergaß|zapomniał
+3720|¿Qué quería construir Maryam?|O que Maryam queria construir?|Che cosa voleva costruire Maryam?|Que voulait construire Maryam ?|Was wollte Maryam bauen?|Co Mariam chciała zbudować?
+3721|¿Cómo reconoció Maryam la carta?|Como Maryam reconheceu a carta?|Come ha riconosciuto la lettera Maryam?|Comment Maryam a-t-elle reconnu la lettre ?|Woran erkannte Maryam den Brief?|Jak Mariam poznała list?
+3722|Un café sin reloj|Um café sem relógio|Un caffè senza orologio|Un café sans horloge|Ein Café ohne Uhr|Kawiarnia bez zegara
+3723|En uno de los barrios antiguos hay un pequeño café sin reloj.|Num dos bairros antigos há um pequeno café sem relógio.|In uno dei vecchi quartieri c’è un piccolo caffè senza orologio.|Dans l’un des vieux quartiers, il y a un petit café sans horloge.|In einem der alten Viertel gibt es ein kleines Café ohne Uhr.|W jednej ze starych dzielnic jest mała kawiarnia bez zegara.
+3724|En la entrada hay una cesta que dice: «Deja aquí tu teléfono y toma el café gratis».|Na entrada há uma cesta que diz: «Deixe seu telefone aqui e tome seu café de graça.»|All’ingresso c’è un cestino con la scritta: «Lascia qui il telefono e bevi il caffè gratis.»|À l’entrée, un panier porte ces mots : « Laisse ton téléphone ici et bois ton café gratuitement. »|Am Eingang steht ein Korb mit der Aufschrift: „Lass dein Handy hier und trink deinen Kaffee umsonst.“|Przy wejściu stoi kosz z napisem: „Zostaw tu telefon i wypij kawę za darmo”.
+3725|La gente pensaba que el dueño perdería su dinero en un mes.|As pessoas achavam que o dono perderia seu dinheiro em um mês.|La gente pensava che il proprietario avrebbe perso i suoi soldi in un mese.|Les gens pensaient que le propriétaire perdrait son argent en un mois.|Die Leute dachten, der Besitzer würde in einem Monat sein Geld verlieren.|Ludzie myśleli, że właściciel w miesiąc straci pieniądze.
+3726|Entró un periodista para escribir un artículo sobre el lugar y dejó el teléfono de mala gana.|Um jornalista entrou para escrever um artigo sobre o lugar e deixou o telefone a contragosto.|È entrato un giornalista per scrivere un articolo sul posto e ha lasciato il telefono malvolentieri.|Un journaliste est entré pour écrire un article sur le lieu et a laissé son téléphone à contrecœur.|Ein Journalist kam herein, um einen Artikel über den Ort zu schreiben, und gab sein Handy widerwillig ab.|Wszedł dziennikarz, by napisać artykuł o tym miejscu, i niechętnie zostawił telefon.
+3727|En los primeros minutos llevaba la mano una y otra vez al bolsillo vacío.|Nos primeiros minutos levava a mão várias vezes ao bolso vazio.|Nei primi minuti metteva di continuo la mano nella tasca vuota.|Les premières minutes, il portait sans cesse la main à sa poche vide.|In den ersten Minuten griff er immer wieder in seine leere Tasche.|W pierwszych minutach raz po raz sięgał do pustej kieszeni.
+3728|Después empezó a oír lo que había a su alrededor: risas, conversaciones y el sonido de las cucharas.|Depois começou a ouvir o que havia ao redor: risos, discussões e o som das colheres.|Poi ha cominciato a sentire ciò che aveva intorno: risate, discussioni e il suono dei cucchiaini.|Puis il a commencé à entendre ce qui l’entourait : des rires, des discussions et le bruit des cuillères.|Dann begann er zu hören, was um ihn war: Lachen, Gespräche und das Klirren der Löffel.|Potem zaczął słyszeć to, co wokół: śmiech, dyskusje i brzęk łyżeczek.
+3729|Habló con un desconocido y descubrió que habían estudiado en la misma escuela.|Conversou com um estranho e descobriu que tinham estudado na mesma escola.|Ha parlato con uno sconosciuto e ha scoperto che avevano studiato nella stessa scuola.|Il a parlé avec un inconnu et a découvert qu’ils avaient étudié dans la même école.|Er sprach mit einem Fremden und stellte fest, dass sie auf derselben Schule gewesen waren.|Porozmawiał z nieznajomym i odkrył, że chodzili do tej samej szkoły.
+3730|Al salir, se sorprendió de que hubieran pasado tres horas.|Ao sair, ficou surpreso porque três horas tinham passado.|Quando è uscito, si è stupito che fossero passate tre ore.|En sortant, il a été surpris que trois heures soient passées.|Als er ging, wunderte er sich, dass drei Stunden vergangen waren.|Gdy wychodził, zdziwił się, że minęły trzy godziny.
+3731|Le preguntó al dueño: «Entonces, ¿cómo ganas dinero?».|Perguntou ao dono: «Então como você lucra?»|Ha chiesto al proprietario: «Allora come guadagni?»|Il a demandé au propriétaire : « Alors, comment gagnes-tu de l’argent ? »|Er fragte den Besitzer: „Und wie verdienst du dann Geld?“|Zapytał właściciela: „Jak więc na tym zarabiasz?”.
+3732|Contestó sonriendo: «El café es gratis, ¡pero todos piden un dulce!».|Ele respondeu sorrindo: «O café é de graça, mas todo mundo pede sobremesa!»|Ha risposto sorridendo: «Il caffè è gratis, ma tutti ordinano il dolce!»|Il a répondu en souriant : « Le café est gratuit, mais tout le monde commande un dessert ! »|Er antwortete lächelnd: „Der Kaffee ist umsonst, aber alle bestellen Kuchen!“|Odpowiedział z uśmiechem: „Kawa jest za darmo, ale wszyscy zamawiają deser!”.
+3733|gratis|de graça|gratis|gratuitement|umsonst|za darmo
+3734|dueño|dono|proprietario|propriétaire|Besitzer|właściciel
+3735|periodista|jornalista|giornalista|journaliste|Journalist|dziennikarz
+3736|de mala gana|a contragosto|malvolentieri|à contrecœur|widerwillig|niechętnie
+3737|él perdió (dinero)|perdeu, teve prejuízo|ha perso|il a perdu|er verlor|stracił
+3738|ganó, obtuvo beneficio|lucrou|ha guadagnato|il a fait un bénéfice|er machte Gewinn|zarobił, zyskał
+3739|¿Cuándo toma el cliente café gratis?|Quando o cliente toma café de graça?|Quando il cliente beve il caffè gratis?|Quand le client boit-il un café gratuit ?|Wann trinkt ein Gast umsonst Kaffee?|Kiedy klient pije kawę za darmo?
+3740|¿Cómo gana dinero el dueño?|Como o dono lucra?|Come guadagna il proprietario?|Comment le propriétaire gagne-t-il de l’argent ?|Womit verdient der Besitzer Geld?|Na czym zarabia właściciel?
+3741|El beneficio de la honradez|O lucro da honestidade|Il guadagno dell’onestà|Le bénéfice de l’honnêteté|Der Gewinn der Ehrlichkeit|Zysk z uczciwości
+3742|Tariq vendía telas al por mayor, y su negocio pasaba por momentos difíciles.|Tariq vendia tecidos no atacado, e seu negócio passava por tempos difíceis.|Tariq vendeva stoffe all’ingrosso e la sua attività attraversava tempi difficili.|Tariq vendait des tissus en gros, et son commerce traversait une période difficile.|Tariq verkaufte Stoffe im Großhandel, und sein Geschäft durchlebte schwere Zeiten.|Tarik sprzedawał tkaniny hurtowo, a jego firma przeżywała trudne chwile.
+3743|Un día recibió un envío de la fábrica y encontró el doble de lo que había pedido.|Um dia recebeu uma remessa da fábrica e encontrou o dobro da quantidade pedida.|Un giorno ha ricevuto una spedizione dalla fabbrica e vi ha trovato il doppio della quantità ordinata.|Un jour, il a reçu une livraison de l’usine et y a trouvé le double de la quantité commandée.|Eines Tages bekam er eine Lieferung aus der Fabrik und fand darin die doppelte bestellte Menge.|Pewnego dnia dostał z fabryki dostawę i znalazł w niej dwa razy więcej, niż zamówił.
+3744|Su socio le dijo: «¡Es nuestra oportunidad! El error es suyo y nadie lo sabrá».|Seu sócio lhe disse: «É a nossa chance! O erro é deles, e ninguém vai saber.»|Il suo socio gli ha detto: «È la nostra occasione! L’errore è loro e nessuno lo saprà.»|Son associé lui a dit : « C’est notre chance ! L’erreur est la leur, et personne ne le saura. »|Sein Partner sagte zu ihm: „Das ist unsere Chance! Der Fehler liegt bei ihnen, und niemand wird es erfahren.“|Wspólnik powiedział mu: „To nasza szansa! Błąd jest po ich stronie i nikt się nie dowie”.
+3745|Tariq no durmió aquella noche, porque necesitaba de verdad el dinero.|Tariq não dormiu naquela noite, pois realmente precisava do dinheiro.|Tariq quella notte non ha dormito, perché aveva davvero bisogno di soldi.|Tariq n’a pas dormi cette nuit-là, car il avait vraiment besoin d’argent.|Tariq schlief in jener Nacht nicht, denn er brauchte das Geld wirklich.|Tarik nie spał tej nocy, bo naprawdę potrzebował pieniędzy.
+3746|Por la mañana llamó a la fábrica y les contó el error.|De manhã ligou para a fábrica e contou sobre o erro.|La mattina ha chiamato la fabbrica e li ha informati dell’errore.|Le matin, il a appelé l’usine et a signalé l’erreur.|Am Morgen rief er die Fabrik an und meldete den Fehler.|Rano zadzwonił do fabryki i powiedział o błędzie.
+3747|El director le dio las gracias y envió un camión para recoger la mercancía de más.|O diretor agradeceu e enviou um caminhão para buscar a mercadoria a mais.|Il direttore l’ha ringraziato e ha mandato un camion a riprendere la merce in più.|Le directeur l’a remercié et a envoyé un camion reprendre la marchandise en trop.|Der Direktor dankte ihm und schickte einen Lastwagen, um die überzählige Ware abzuholen.|Dyrektor podziękował mu i wysłał ciężarówkę po nadmiarowy towar.
+3748|Su socio se enfadó y dijo: «Así nunca te harás rico».|O sócio ficou bravo e disse: «Assim você nunca vai ficar rico.»|Il socio si è arrabbiato e ha detto: «Così non diventerai mai ricco.»|Son associé s’est fâché et a dit : « Tu ne deviendras jamais riche de cette façon. »|Sein Partner wurde wütend und sagte: „So wirst du nie reich.“|Wspólnik się zezłościł i powiedział: „W ten sposób nigdy się nie wzbogacisz”.
+3749|Un mes después la fábrica necesitó un representante de confianza en la ciudad.|Um mês depois a fábrica precisou de um representante de confiança na cidade.|Un mese dopo la fabbrica aveva bisogno in città di un rappresentante di fiducia.|Un mois plus tard, l’usine a eu besoin d’un représentant de confiance dans la ville.|Einen Monat später brauchte die Fabrik einen vertrauenswürdigen Vertreter in der Stadt.|Miesiąc później fabryka potrzebowała w mieście zaufanego przedstawiciela.
+3750|El director no lo pensó mucho: el primer número al que llamó fue el de Tariq.|O diretor não pensou muito: o número de Tariq foi o primeiro para o qual ligou.|Il direttore non ci ha pensato a lungo: il primo numero che ha chiamato è stato quello di Tariq.|Le directeur n’a pas réfléchi longtemps : le premier numéro qu’il a appelé était celui de Tariq.|Der Direktor überlegte nicht lange: Die erste Nummer, die er wählte, war die von Tariq.|Dyrektor nie myślał długo: pierwszy numer, pod który zadzwonił, należał do Tarika.
+3751|envío, cargamento|remessa, carga|spedizione, carico|livraison, cargaison|Lieferung, Ladung|dostawa, ładunek
+3752|socio|sócio|socio|associé|Partner|wspólnik
+3753|oportunidad|oportunidade, chance|occasione|occasion, chance|Gelegenheit, Chance|okazja, szansa
+3754|él confió|confiou|si è fidato|il a fait confiance|er vertraute|zaufał
+3755|¿Cuál era el error en el envío?|Qual era o erro na remessa?|Qual era l’errore nella spedizione?|Quelle était l’erreur dans la livraison ?|Was war der Fehler in der Lieferung?|Jaki błąd był w dostawie?
+3756|¿Por qué llamó el director a Tariq un mes después?|Por que o diretor ligou para Tariq um mês depois?|Perché il direttore ha chiamato Tariq un mese dopo?|Pourquoi le directeur a-t-il appelé Tariq un mois plus tard ?|Warum rief der Direktor Tariq einen Monat später an?|Dlaczego dyrektor zadzwonił do Tarika miesiąc później?
+3757|La intérprete|A intérprete|L’interprete|L’interprète|Die Dolmetscherin|Tłumaczka
+3758|Dos hombres de negocios se sentaron a firmar un contrato importante y entre ellos estaba una intérprete llamada Reem.|Dois homens de negócios sentaram-se para assinar um contrato importante, e entre eles havia uma intérprete chamada Reem.|Due uomini d’affari si sono seduti per firmare un contratto importante, e tra loro c’era un’interprete di nome Reem.|Deux hommes d’affaires se sont assis pour signer un contrat important, et entre eux se trouvait une interprète nommée Reem.|Zwei Geschäftsmänner setzten sich, um einen wichtigen Vertrag zu unterschreiben, und zwischen ihnen saß eine Dolmetscherin namens Reem.|Dwaj biznesmeni usiedli, by podpisać ważną umowę, a między nimi była tłumaczka o imieniu Rim.
+3759|Los dos eran testarudos y no entendían el idioma del otro.|Os dois eram teimosos e não entendiam a língua do outro.|Erano entrambi testardi e nessuno capiva la lingua dell’altro.|Chacun était têtu et ne comprenait pas la langue de l’autre.|Beide waren stur, und keiner verstand die Sprache des anderen.|Obaj byli uparci i nie rozumieli swoich języków.
+3760|El primero dijo enfadado: «¡Su precio es ridículo!».|O primeiro disse com raiva: «O preço dele é ridículo!»|Il primo ha detto arrabbiato: «Il suo prezzo è ridicolo!»|Le premier a dit avec colère : « Son prix est ridicule ! »|Der erste sagte wütend: „Sein Preis ist lächerlich!“|Pierwszy powiedział ze złością: „Jego cena jest śmieszna!”.
+3761|Reem tradujo: «Dice que el precio es más alto de lo que esperaba».|Reem traduziu: «Ele diz que o preço é mais alto do que esperava.»|Reem ha tradotto: «Dice che il prezzo è più alto di quanto si aspettasse.»|Reem a traduit : « Il dit que le prix est plus élevé que prévu. »|Reem übersetzte: „Er sagt, der Preis ist höher, als er erwartet hat.“|Rim przetłumaczyła: „Mówi, że cena jest wyższa, niż się spodziewał”.
+3762|El segundo contestó: «¡Entonces que busque a otro!».|O segundo respondeu: «Então que procure outro!»|Il secondo ha risposto: «Allora cerchi qualcun altro!»|Le second a répondu : « Alors, qu’il cherche quelqu’un d’autre ! »|Der zweite antwortete: „Dann soll er sich einen anderen suchen!“|Drugi odpowiedział: „To niech szuka kogoś innego!”.
+3763|Ella tradujo: «Dice que está dispuesto a escuchar su propuesta».|Ela traduziu: «Ele diz que está pronto para ouvir sua proposta.»|Lei ha tradotto: «Dice che è pronto ad ascoltare la Sua proposta.»|Elle a traduit : « Il dit qu’il est prêt à écouter votre proposition. »|Sie übersetzte: „Er sagt, er ist bereit, sich Ihren Vorschlag anzuhören.“|Przetłumaczyła: „Mówi, że jest gotów wysłuchać pańskiej propozycji”.
+3764|Poco a poco los dos se calmaron, y dos horas después firmaron el contrato y se dieron la mano.|Aos poucos os dois se acalmaram, e duas horas depois assinaram o contrato e apertaram as mãos.|A poco a poco i due si sono calmati, e due ore dopo hanno firmato il contratto e si sono stretti la mano.|Peu à peu, les deux hommes se sont calmés, et deux heures plus tard ils ont signé le contrat et se sont serré la main.|Nach und nach beruhigten sich die beiden, und zwei Stunden später unterschrieben sie den Vertrag und gaben sich die Hand.|Powoli obaj się uspokoili, a dwie godziny później podpisali umowę i podali sobie ręce.
+3765|Uno de ellos le dijo a Reem: «¡Mi socio es un hombre muy educado!».|Um deles disse a Reem: «Meu parceiro é um homem muito educado!»|Uno di loro ha detto a Reem: «Il mio socio è un uomo molto educato!»|L’un d’eux a dit à Reem : « Mon partenaire est un homme très poli ! »|Einer von ihnen sagte zu Reem: „Mein Partner ist ein sehr höflicher Mann!“|Jeden z nich powiedział do Rim: „Mój partner to bardzo uprzejmy człowiek!”.
+3766|Reem sonrió y se dijo: «No solo traduzco palabras, construyo puentes».|Reem sorriu e disse a si mesma: «Eu não traduzo só palavras, eu construo pontes.»|Reem ha sorriso e si è detta: «Io non traduco solo parole, costruisco ponti.»|Reem a souri et s’est dit : « Je ne traduis pas seulement des mots, je construis des ponts. »|Reem lächelte und sagte sich: „Ich übersetze nicht nur Wörter, ich baue Brücken.“|Rim uśmiechnęła się i pomyślała: „Ja nie tylko tłumaczę słowa, ja buduję mosty”.
+3767|testarudo|teimoso|testardo|têtu|stur|uparty
+3768|ridículo|ridículo|ridicolo|ridicule|lächerlich|śmieszny, absurdalny
+3769|propuesta|proposta|proposta|proposition|Vorschlag|propozycja
+3770|él firmó|assinou|ha firmato|il a signé|er unterschrieb|podpisał
+3771|educado|educado|educato|poli|höflich|uprzejmy
+3772|¿Qué dijo en realidad el primer hombre sobre el precio?|O que o primeiro homem realmente disse sobre o preço?|Che cosa ha detto davvero il primo uomo sul prezzo?|Qu’a vraiment dit le premier homme à propos du prix ?|Was sagte der erste Mann wirklich über den Preis?|Co pierwszy mężczyzna naprawdę powiedział o cenie?
+3773|¿Por qué salió bien la reunión?|Por que a reunião deu certo?|Perché l’incontro è riuscito?|Pourquoi la rencontre a-t-elle réussi ?|Warum gelang das Treffen?|Dlaczego spotkanie się udało?
+3774|Un puente de madera|Uma ponte de madeira|Un ponte di legno|Un pont de bois|Eine Holzbrücke|Drewniany most
+3775|Dos pueblos estaban en las dos orillas de un río, y solo los unía un viejo puente de madera.|Duas aldeias ficavam nas duas margens de um rio, ligadas só por uma velha ponte de madeira.|Due villaggi stavano sulle due rive di un fiume, uniti solo da un vecchio ponte di legno.|Deux villages se trouvaient sur les deux rives d’une même rivière, reliés seulement par un vieux pont de bois.|Zwei Dörfer lagen an den beiden Ufern eines Flusses, verbunden nur durch eine alte Holzbrücke.|Dwie wsie leżały na dwóch brzegach jednej rzeki, a łączył je tylko stary drewniany most.
+3776|Sus habitantes discutieron por el agua del río, dejaron de visitarse y descuidaron el puente.|Os moradores brigaram pela água do rio, pararam de se visitar e abandonaram a ponte.|Gli abitanti hanno litigato per l’acqua del fiume, così hanno smesso di farsi visita e hanno trascurato il ponte.|Leurs habitants se sont disputés pour l’eau de la rivière ; ils ont cessé de se rendre visite et ont négligé le pont.|Ihre Bewohner stritten um das Flusswasser, besuchten einander nicht mehr und vernachlässigten die Brücke.|Mieszkańcy pokłócili się o wodę z rzeki, przestali się odwiedzać i zaniedbali most.
+3777|En un invierno duro la riada se llevó la mitad del puente.|Num inverno rigoroso a enchente levou metade da ponte.|In un inverno rigido la piena ha portato via metà del ponte.|Lors d’un hiver rude, la crue a emporté la moitié du pont.|In einem harten Winter riss die Flut die halbe Brücke fort.|Pewnej surowej zimy powódź zabrała połowę mostu.
+3778|La escuela estaba en el primer pueblo y la clínica, en el segundo.|A escola ficava na primeira aldeia, e a clínica, na segunda.|La scuola era nel primo villaggio e la clinica nel secondo.|L’école était dans le premier village, et la clinique dans le second.|Die Schule war im ersten Dorf und die Klinik im zweiten.|Szkoła była w pierwszej wsi, a przychodnia w drugiej.
+3779|Así, los niños del segundo se quedaron sin escuela y los enfermos del primero, sin médico.|Assim, as crianças da segunda ficaram sem escola, e os doentes da primeira, sem médico.|Così i bambini del secondo sono rimasti senza scuola e i malati del primo senza medico.|Les enfants du second se sont donc retrouvés sans école, et les malades du premier sans médecin.|So blieben die Kinder des zweiten ohne Schule und die Kranken des ersten ohne Arzt.|Dzieci z drugiej zostały więc bez szkoły, a chorzy z pierwszej bez lekarza.
+3780|Una mañana la gente vio a un carpintero del primer pueblo reparando solo el puente.|Certa manhã as pessoas viram um carpinteiro da primeira aldeia consertando a ponte sozinho.|Una mattina la gente ha visto un falegname del primo villaggio che riparava il ponte da solo.|Un matin, les gens ont vu un menuisier du premier village réparer le pont tout seul.|Eines Morgens sahen die Leute, wie ein Tischler aus dem ersten Dorf allein die Brücke reparierte.|Pewnego ranka ludzie zobaczyli, jak stolarz z pierwszej wsi sam naprawia most.
+3781|Al día siguiente otro carpintero empezó a trabajar desde la orilla opuesta.|No dia seguinte outro carpinteiro começou a trabalhar da margem oposta.|Il giorno dopo un altro falegname ha cominciato a lavorare dalla riva opposta.|Le lendemain, un autre menuisier s’est mis à travailler depuis la rive opposée.|Am nächsten Tag begann ein anderer Tischler am gegenüberliegenden Ufer zu arbeiten.|Następnego dnia inny stolarz zaczął pracę z przeciwnego brzegu.
+3782|No se hablaban, pero cada tabla los acercaba un paso.|Eles não conversavam, mas cada tábua os aproximava um passo.|Non si parlavano, ma ogni asse li avvicinava di un passo.|Ils ne se parlaient pas, mais chaque planche les rapprochait d’un pas.|Sie sprachen nicht miteinander, aber jedes Brett brachte sie einen Schritt näher.|Nie rozmawiali, ale każda deska zbliżała ich o krok.
+3783|Cuando se encontraron en el medio, la gente de los dos pueblos llevaba madera detrás de ellos.|Quando se encontraram no meio, o povo das duas aldeias carregava madeira atrás deles.|Quando si sono incontrati a metà, la gente dei due villaggi portava il legno dietro di loro.|Quand ils se sont rejoints au milieu, les gens des deux villages portaient du bois derrière eux.|Als sie sich in der Mitte trafen, trugen die Leute beider Dörfer hinter ihnen das Holz.|Gdy spotkali się pośrodku, ludzie z obu wsi nieśli za nimi drewno.
+3784|orilla|margem (do rio)|riva|rive|Ufer|brzeg
+3785|riada, inundación|enchente|piena, alluvione|crue|Flut|powódź
+3786|tabla|tábua|asse, tavola|planche|Brett|deska
+3787|descuidó|abandonou, descuidou|ha trascurato|il a négligé|er vernachlässigte|zaniedbał
+3788|¿Por qué discutieron los dos pueblos?|Por que os moradores das duas aldeias brigaram?|Per che cosa hanno litigato i due villaggi?|À propos de quoi les deux villages se sont-ils disputés ?|Worüber stritten die Leute der beiden Dörfer?|O co pokłócili się mieszkańcy obu wsi?
+3789|¿Quién empezó a reparar el puente?|Quem começou a consertar a ponte?|Chi ha cominciato a riparare il ponte?|Qui a commencé à réparer le pont ?|Wer begann, die Brücke zu reparieren?|Kto zaczął naprawiać most?
+3790|La foto que no se hizo|A foto que não foi tirada|La foto mai scattata|La photo qui n’a pas été prise|Das Foto, das nie gemacht wurde|Zdjęcie, którego nie zrobiono
+3791|El fotógrafo Nabil viajó a la montaña para hacer una foto para un concurso.|O fotógrafo Nabil viajou às montanhas para tirar uma foto para um concurso.|Il fotografo Nabil è andato in montagna per fare una foto per un concorso.|Le photographe Nabil est parti à la montagne prendre une photo pour un concours.|Der Fotograf Nabil reiste in die Berge, um ein Foto für einen Wettbewerb zu machen.|Fotograf Nabil pojechał w góry, by zrobić zdjęcie na konkurs.
+3792|Esperó tres días la salida del sol, pero la niebla lo cubría todo.|Esperou três dias pelo nascer do sol, mas a neblina cobria tudo.|Ha aspettato l’alba per tre giorni, ma la nebbia copriva tutto.|Il a attendu le lever du soleil trois jours, mais le brouillard couvrait tout.|Drei Tage wartete er auf den Sonnenaufgang, aber der Nebel bedeckte alles.|Trzy dni czekał na wschód słońca, ale wszystko zakrywała mgła.
+3793|El cuarto día la niebla se levantó y apareció una vista como nunca había visto.|No quarto dia a neblina se abriu, e apareceu uma vista como ele nunca tinha visto.|Il quarto giorno la nebbia si è diradata ed è apparso un panorama mai visto prima.|Le quatrième jour, le brouillard s’est levé, et une vue comme il n’en avait jamais vu est apparue.|Am vierten Tag lichtete sich der Nebel, und es erschien eine Aussicht, wie er sie noch nie gesehen hatte.|Czwartego dnia mgła się rozeszła i ukazał się widok, jakiego nigdy nie widział.
+3794|Mientras preparaba la cámara, oyó una voz que pedía ayuda.|Enquanto preparava a câmera, ouviu uma voz pedindo ajuda.|Mentre preparava la macchina fotografica, ha sentito una voce chiedere aiuto.|Alors qu’il préparait l’appareil, il a entendu une voix appeler à l’aide.|Während er die Kamera vorbereitete, hörte er eine Stimme um Hilfe rufen.|Gdy przygotowywał aparat, usłyszał głos wołający o pomoc.
+3795|Uno de los montañeros se había caído y se había herido la pierna.|Um dos alpinistas tinha caído e machucado a perna.|Uno degli alpinisti era caduto e si era ferito a una gamba.|L’un des alpinistes était tombé et s’était blessé à la jambe.|Einer der Bergsteiger war gestürzt und hatte sich am Bein verletzt.|Jeden ze wspinaczy upadł i zranił się w nogę.
+3796|Nabil dudó un momento, luego dejó la cámara y corrió hacia él.|Nabil hesitou um momento, depois deixou a câmera e correu até ele.|Nabil ha esitato un momento, poi ha lasciato la macchina fotografica ed è corso da lui.|Nabil a hésité un instant, puis a laissé son appareil et s’est précipité vers lui.|Nabil zögerte einen Moment, dann ließ er die Kamera stehen und eilte zu ihm.|Nabil zawahał się przez chwilę, po czym zostawił aparat i pobiegł do niego.
+3797|Lo llevó hasta el pueblo y, cuando miró atrás, la niebla había vuelto.|Carregou-o até a aldeia e, quando olhou para trás, a neblina tinha voltado.|L’ha portato al villaggio e, quando si è voltato, la nebbia era tornata.|Il l’a porté jusqu’au village et, quand il s’est retourné, le brouillard était revenu.|Er trug ihn ins Dorf, und als er zurückblickte, war der Nebel wieder da.|Zaniósł go do wsi, a gdy się obejrzał, mgła wróciła.
+3798|Envió al concurso un marco vacío y debajo escribió la historia de aquella mañana.|Enviou ao concurso uma moldura vazia e escreveu embaixo a história daquela manhã.|Ha mandato al concorso una cornice vuota e sotto ha scritto la storia di quella mattina.|Il a envoyé au concours un cadre vide et a écrit dessous l’histoire de ce matin-là.|Er schickte einen leeren Rahmen zum Wettbewerb und schrieb darunter die Geschichte jenes Morgens.|Wysłał na konkurs pustą ramkę, a pod nią opisał historię tamtego ranka.
+3799|No ganó el premio, pero le llegó una carta del montañero: «Yo soy tu foto más bonita».|Não ganhou o prêmio, mas chegou uma carta do alpinista: «Eu sou a sua foto mais bonita.»|Non ha vinto il premio, ma è arrivata una lettera dall’alpinista: «Io sono la tua foto più bella.»|Il n’a pas gagné le prix, mais une lettre de l’alpiniste est arrivée : « Je suis ta plus belle photo. »|Er gewann den Preis nicht, aber es kam ein Brief vom Bergsteiger: „Ich bin dein schönstes Foto.“|Nie wygrał nagrody, ale przyszedł list od wspinacza: „To ja jestem twoim najpiękniejszym zdjęciem”.
+3800|fotógrafo|fotógrafo|fotografo|photographe|Fotograf|fotograf
+3801|concurso|concurso|concorso|concours|Wettbewerb|konkurs
+3802|niebla|neblina|nebbia|brouillard|Nebel|mgła
+3803|vista, paisaje|vista, paisagem|panorama, veduta|vue, paysage|Aussicht|widok
+3804|dudó|hesitou|ha esitato|il a hésité|er zögerte|zawahał się
+3805|él ganó|ganhou, venceu|ha vinto|il a gagné|er gewann|wygrał
+3806|¿Por qué no hizo Nabil la foto?|Por que Nabil não tirou a foto?|Perché Nabil non ha fatto la foto?|Pourquoi Nabil n’a-t-il pas pris la photo ?|Warum machte Nabil das Foto nicht?|Dlaczego Nabil nie zrobił zdjęcia?
+3807|¿Qué envió Nabil al concurso?|O que Nabil enviou ao concurso?|Che cosa ha mandato Nabil al concorso?|Qu’a envoyé Nabil au concours ?|Was schickte Nabil zum Wettbewerb?|Co Nabil wysłał na konkurs?
+3808|nombre de persona|nome de pessoa|nome di persona|prénom, nom de personne|Personenname|imię osoby
+3809|de, desde|de, desde|da, di|de, depuis|von, aus|z, od
+3810|quién, quien|quem|chi|qui, celui qui|wer|kto, ten kto
+3811|de él, de ello, de ellos|dele, disso, deles|da esso, di loro|de lui, d’eux|davon, von ihnen|z niego, z nich
+3812|que lo que, de lo que|do que, daquilo que|di quanto, da ciò che|que ce que, de ce que|als was, wovon|niż to, z tego co
+3813|a, hacia|para, a|a, verso|à, vers|zu, nach|do, ku
+3814|a él, hacia él|para ele, até ele|a lui, verso di lui|vers lui|zu ihm|do niego
+3815|en él, en ello|nele, nela|in esso, in essa|dans lui, y|darin|w nim, w niej
+3816|sobre él, sobre ella|sobre ele, sobre ela|su di esso|sur lui, dessus|darauf|na nim, na niej
+3817|sobre, de|sobre, de|di, riguardo a|de, à propos de|über, von|o, od
+3818|con|com|con|avec|mit|z, razem z
+3819|con él|com ele|con lui|avec lui|mit ihm|z nim
+3820|con nosotros|conosco|con noi|avec nous|mit uns|z nami
+3821|a él, suyo|para ele, dele|a lui, suo|à lui, son|ihm, sein|jemu, jego
+3822|a los dos, a ellos dos|aos dois, deles dois|a loro due|à eux deux|ihnen beiden|im obojgu
+3823|a ti, tuyo|para você, seu|a te, tuo|à toi, ton|dir, dein|tobie, twój
+3824|con él, con ello|com ele, com isso|con esso, per mezzo di esso|avec lui, par cela|damit, mit ihm|nim, z tym
+3825|contigo, a ti|com você|con te, a te|avec toi, à toi|mit dir, dich|z tobą, do ciebie
+3826|solo, excepto|só, exceto|solo, tranne|seulement, sauf|nur, außer|tylko, oprócz
+3827|no|não|no, non|non, ne… pas|nein, nicht|nie
+3828|no (en pasado)|não (no passado)|non (al passato)|ne… pas (au passé)|nicht (Vergangenheit)|nie (przeszłość)
+3829|no (en futuro)|não (no futuro)|non (al futuro)|ne… pas (au futur)|wird nicht (Zukunft)|nie (przyszłość)
+3830|ya, había (acción acabada)|já, tinha (ação concluída)|già, aveva (azione conclusa)|déjà (action accomplie)|bereits, hatte|już (czynność zakończona)
+3831|pues, porque|pois, porque|poiché, infatti|car, en effet|denn, nämlich|bo, gdyż
+3832|(pregunta de sí o no)|(pergunta de sim ou não)|(domanda sì/no)|(question oui/non)|(Ja/Nein-Frage)|(pytanie tak/nie)
+3833|qué; lo que|o que; aquilo que|che cosa; ciò che|quoi ; ce que|was; das, was|co; to co
+3834|cómo|como (de que modo)|come|comment|wie|jak
+3835|cuándo|quando|quando|quand|wann|kiedy
+3836|eh, oye (llamada)|ó, ei (chamamento)|ehi, o (richiamo)|ô, hé (appel)|o, he (Anrede)|hej, o (zwrot do kogoś)
+3837|que (conjunción)|que (conjunção)|che (congiunzione)|que (conjonction)|dass|że, żeby
+3838|sino, más bien|mas sim, aliás|ma, anzi|mais plutôt|sondern, vielmehr|lecz, raczej
+3839|si, cuando|se, quando|se, quando|si, quand|wenn, falls|jeśli, gdy
+3840|mientras|enquanto|mentre|tandis que|während|podczas gdy
+3841|en, junto a|em, junto a|presso|chez, auprès de|bei|przy, u
+3842|él tiene, ella tiene|ele tem, ela tem|lui ha, lei ha|il a, elle a|er hat, sie hat|on ma, ona ma
+3843|yo tengo|eu tenho|io ho|j’ai|ich habe|ja mam
+3844|antes de|antes de|prima di|avant|vor, bevor|przed, zanim
+3845|entre|entre|tra, fra|entre|zwischen|między
+3846|encima de|acima de|sopra|au-dessus de|über, auf|nad, na
+3847|detrás de|atrás de|dietro|derrière|hinter|za
+3848|ese, aquel, aquella|aquele, aquela|quello, quella|ce… -là, cette… -là|jener, jene|tamten, tamta
+3849|que, el cual|que, o qual|che, il quale|qui, lequel|der, welcher|który, która
+3850|cada, todo|cada, todo|ogni, tutto|chaque, tout|jeder, alle|każdy, cały
+3851|todos|todos|tutti|tous|alle|wszyscy
+3852|alguien, uno de|alguém, um de|qualcuno, uno di|quelqu’un, un de|jemand, einer von|ktoś, jeden z
+3853|uno de los dos|um dos dois|uno dei due|l’un des deux|einer der beiden|jeden z dwóch
+3854|otra|outra|un’altra|une autre|eine andere|inna, następna
+3855|distinto de, no|diferente de, não|diverso da, non|autre que, non|anders als, nicht|inny niż, nie-
+3856|mismo|mesmo|stesso|même|selbst, derselbe|ten sam, sam
+3857|ellos mismos|eles mesmos|sé stessi|eux-mêmes|sich selbst|oni sami, siebie
+3858|solo, a solas|sozinho|da solo|seul|allein|sam
+3859|como, parecido a|como, parecido com|come, simile a|comme, pareil à|wie, ähnlich|jak, podobny do
+3860|un (día)|um (dia)|un (giorno)|un (jour)|eines (Tages)|pewnego (dnia)
+3861|completamente, en punto|completamente, em ponto|completamente, in punto|complètement, pile|völlig, genau|zupełnie, dokładnie
+3862|de verdad|de verdade|davvero|vraiment|wirklich|naprawdę
+3863|nunca, jamás|nunca, jamais|mai|jamais|nie, niemals|nigdy
+3864|una y otra vez|várias vezes|di continuo, più volte|sans cesse, à plusieurs reprises|immer wieder|raz po raz
+3865|mucho, muchos|muito, muitos|molto, molti|beaucoup|viel, viele|dużo, wiele
+3866|gracias|obrigado|grazie|merci|danke|dziękuję
+3867|perdón, disculpe|desculpe|scusi|pardon, désolé|Entschuldigung|przepraszam
+3868|hola, bienvenido|olá, bem-vindo|salve, benvenuto|bonjour, bienvenue|hallo, willkommen|cześć, witamy
+3869|(min fadlik) por favor|(min fadlik) por favor|(min fadlik) per favore|(min fadlik) s’il te plaît|(min fadlik) bitte|(min fadlik) proszę
+3870|calma, sin prisa|calma, sem pressa|calma, lentezza|calme, lenteur|Ruhe, Gemächlichkeit|powolność, spokój
+3871|desgana|má vontade|malavoglia|réticence|Widerwille|niechęć
+3872|ahora|agora|adesso|maintenant|jetzt|teraz
+3873|hoy; día|hoje; dia|oggi; giorno|aujourd’hui ; jour|heute; Tag|dziś; dzień
+3874|días|dias|giorni|jours|Tage|dni
+3875|años|anos|anni|années|Jahre|lata
+3876|hora, reloj|hora, relógio|ora, orologio|heure, montre|Stunde, Uhr|godzina, zegar
+3877|horas, relojes|horas, relógios|ore, orologi|heures, montres|Stunden, Uhren|godziny, zegary
+3878|hora, reloj (de alguien)|hora, relógio (de alguém)|ora, orologio (di qualcuno)|heure, montre (de quelqu’un)|Stunde, Uhr (von jemandem)|godzina, zegarek (czyjś)
+3879|dos horas|duas horas|due ore|deux heures|zwei Stunden|dwie godziny
+3880|dos minutos|dois minutos|due minuti|deux minutes|zwei Minuten|dwie minuty
+3881|minutos|minutos|minuti|minutes|Minuten|minuty
+3882|el doble|o dobro|il doppio|le double|das Doppelte|dwa razy więcej
+3883|primero|primeiro|primo|premier|erster|pierwszy
+3884|primera|primeira|prima|première|erste|pierwsza
+3885|segundo, segunda|segundo, segunda|secondo, seconda|deuxième|zweiter, zweite|drugi, druga
+3886|cuarto|quarto|quarto|quatrième|vierter|czwarty
+3887|nueve, noveno|nove, nono|nove, nono|neuf, neuvième|neun, neunter|dziewięć, dziewiąty
+3888|próximo|próximo|prossimo|prochain|nächster, kommender|następny, przyszły
+3889|siguiente|seguinte|seguente|suivant|folgender|kolejny
+3890|o (en preguntas)|ou (em perguntas)|o (nelle domande)|ou (dans une question)|oder (in Fragen)|czy, albo (w pytaniu)
+3891|madre|mãe|madre|mère|Mutter|matka
+3892|hija|filha|figlia|fille (de quelqu’un)|Tochter|córka
+3893|esposa|esposa|moglie|femme, épouse|Ehefrau|żona
+3894|nieto|neto|nipote (di nonno)|petit-fils|Enkel|wnuk
+3895|tío|tio|zio|oncle|Onkel|wujek
+3896|hombre|homem|uomo|homme|Mann|mężczyzna
+3897|dos hombres|dois homens|due uomini|deux hommes|zwei Männer|dwaj mężczyźni
+3898|gente, habitantes|povo, moradores|gente, abitanti|gens, habitants|Leute, Bewohner|ludzie, mieszkańcy
+3899|transeúntes|quem passa, transeuntes|passanti|passants|Passanten|przechodnie
+3900|dos amigos, dos amigas|dois amigos, duas amigas|due amici, due amiche|deux amis, deux amies|zwei Freunde, zwei Freundinnen|dwoje przyjaciół
+3901|vecinos|vizinhos|vicini di casa|voisins|Nachbarn|sąsiedzi
+3902|alumnos|alunos|alunni|élèves|Schüler|uczniowie
+3903|enfermos, pacientes|doentes, pacientes|malati, pazienti|malades, patients|Kranke, Patienten|chorzy, pacjenci
+3904|director|diretor|direttore|directeur|Direktor|dyrektor
+3905|empleada, empleados|funcionária, funcionários|impiegata, impiegati|employée, employés|Angestellte|pracownica, pracownicy
+3906|negocios|negócios|affari|affaires|Geschäfte|interesy, biznes
+3907|cocinero|cozinheiro|cuoco|cuisinier|Koch|kucharz
+3908|representante|representante|rappresentante|représentant|Vertreter|przedstawiciel
+3909|montañero(s)|alpinista(s)|alpinista, alpinisti|alpiniste(s)|Bergsteiger|wspinacz(e)
+3910|intérprete, traductora|intérprete, tradutora|interprete, traduttrice|interprète, traductrice|Dolmetscherin|tłumaczka
+3911|clientes|clientes|clienti|clients|Kunden|klienci
+3912|dos pueblos|duas aldeias|due villaggi|deux villages|zwei Dörfer|dwie wsie
+3913|barrios|bairros|quartieri|quartiers|Stadtviertel|dzielnice
+3914|fábrica|fábrica|fabbrica|usine|Fabrik|fabryka
+3915|café, cafetería|café, cafeteria|caffè (locale)|café (lieu)|Café|kawiarnia
+3916|sala|sala|sala|salle|Saal, Raum|sala
+3917|cesta|cesta|cestino|panier|Korb|kosz
+3918|bol, recipiente|tigela, recipiente|ciotola, recipiente|bol, récipient|Schüssel, Gefäß|miska, naczynie
+3919|(sayyarat ujra) taxi; tarifa|(sayyarat ujra) táxi; tarifa|(sayyarat ujra) taxi; tariffa|(sayyarat ujra) taxi ; tarif|(sayyarat ujra) Taxi; Fahrgeld|(sayyarat ujra) taksówka; opłata
+3920|camión|caminhão|camion|camion|Lastwagen|ciężarówka
+3921|teléfonos|telefones|telefoni|téléphones|Telefone|telefony
+3922|sus dos teléfonos|os dois telefones deles|i loro due telefoni|leurs deux téléphones|ihre zwei Handys|ich dwa telefony
+3923|huevos|ovos|uova|œufs|Eier|jajka
+3924|dulce, postre|doce, sobremesa|dolce, dessert|dessert, douceur|Süßes, Nachtisch|deser, słodkości
+3925|cucharas|colheres|cucchiai|cuillères|Löffel|łyżki
+3926|bolsas|sacolas|sacchetti, borse|sacs|Tüten|torby, siatki
+3927|cajas|caixas|scatole|boîtes|Schachteln|pudełka
+3928|dos cajas|duas caixas|due scatole|deux boîtes|zwei Dosen|dwa pudełka
+3929|cajas, cofres|caixas, baús|casse, scatole|caisses, boîtes|Kisten|skrzynie, pudła
+3930|papel, hoja|papel, folha|foglio, carta|papier, feuille|Papier, Zettel|papier, kartka
+3931|papeles, hojas|papéis, folhas|fogli, carte|papiers, feuilles|Papiere, Blätter|papiery, kartki
+3932|páginas|páginas|pagine|pages|Seiten (im Buch)|strony (w książce)
+3933|línea, renglón|linha (de texto)|riga|ligne (de texte)|Zeile|wiersz, linijka
+3934|artículo|artigo|articolo|article|Artikel|artykuł
+3935|cartas|cartas|lettere (da spedire)|lettres (courrier)|Briefe|listy
+3936|historia, cuento|história, conto|storia, racconto|histoire, récit|Geschichte|historia, opowieść
+3937|historias, cuentos|histórias, contos|storie, racconti|histoires, récits|Geschichten|historie, opowieści
+3938|voz, sonido|voz, som|voce, suono|voix, son|Stimme, Geräusch|głos, dźwięk
+3939|risas|risos|risate|rires|Gelächter|śmiech
+3940|conversaciones, debates|discussões|discussioni|discussions|Gespräche, Diskussionen|dyskusje
+3941|juegos|jogos|giochi|jeux|Spiele|gry
+3942|marco|moldura|cornice|cadre|Rahmen|ramka
+3943|máquina, aparato|máquina, aparelho|macchina, apparecchio|machine, appareil|Maschine, Gerät|maszyna, urządzenie
+3944|fotografía|fotografia|fotografia (il fotografare)|photographie|Fotografieren|fotografowanie
+3945|premio|prêmio|premio|prix, récompense|Preis (Auszeichnung)|nagroda
+3946|madera, de madera|madeira, de madeira|legno, di legno|bois, en bois|Holz, aus Holz|drewno, drewniany
+3947|puentes|pontes|ponti|ponts|Brücken|mosty
+3948|cantidad|quantidade|quantità|quantité|Menge|ilość
+3949|comercio|comércio|commercio|commerce|Handel|handel
+3950|circunstancias|circunstâncias|circostanze|circonstances|Umstände|okoliczności
+3951|manera, camino|maneira, caminho|modo, via|manière, voie|Weise, Weg|sposób, droga
+3952|error|erro|errore|erreur|Fehler|błąd
+3953|verdad|verdade|verità|vérité|Wahrheit|prawda
+3954|causa, motivo|causa, motivo|causa, motivo|raison, cause|Grund|powód, przyczyna
+3955|necesidad|necessidade|bisogno|besoin|Bedarf, Not|potrzeba
+3956|amabilidad|gentileza|gentilezza|gentillesse|Freundlichkeit|życzliwość
+3957|ayuda|ajuda|aiuto|aide|Hilfe|pomoc
+3958|profesión|profissão|mestiere, professione|métier|Beruf|zawód
+3959|ingeniería|engenharia|ingegneria|ingénierie|Ingenieurwesen|inżynieria
+3960|reunión|reunião|riunione, incontro|réunion|Treffen, Sitzung|spotkanie, zebranie
+3961|salida, salir|saída, sair|uscita, uscire|sortie|Hinausgehen|wyjście
+3962|visitas|visitas|visite|visites|Besuche|wizyty
+3963|dejar|deixar, largar|lasciare|quitter, laisser|verlassen, aufgeben|zostawić, porzucić
+3964|venta|venda|vendita|vente|Verkauf|sprzedaż
+3965|recuperar|recuperar, pegar de volta|riprendere|récupérer|zurücknehmen|odzyskanie, odbiór
+3966|firma (de un documento)|assinatura|firma (di un documento)|signature|Unterzeichnung|podpisanie
+3967|escuchar (con atención)|escuta|ascolto|écoute|Zuhören|słuchanie
+3968|salida del sol|nascer do sol|alba|lever du soleil|Sonnenaufgang|wschód słońca
+3969|montaña(s)|montanha(s)|montagna, montagne|montagne(s)|Berg, Berge|góra, góry
+3970|cosa, algo|coisa, algo|cosa, qualcosa|chose, quelque chose|Ding, etwas|rzecz, coś
+3971|pierna|perna|gamba|jambe|Bein|noga
+3972|dos pies|dois pés|due piedi|deux pieds|zwei Füße|dwie stopy
+3973|dientes|dentes|denti|dents|Zähne|zęby
+3974|dos paraguas|dois guarda-chuvas|due ombrelli|deux parapluies|zwei Schirme|dwa parasole
+3975|dos zapatos sueltos|dois pés de sapato|due scarpe spaiate|deux chaussures seules|zwei einzelne Schuhe|dwa pojedyncze buty
+3976|derechos (dos)|direitos (dois)|destre (due)|droites (deux)|rechte (zwei)|prawe (dwa)
+3977|izquierdos (dos)|esquerdos (dois)|sinistre (due)|gauches (deux)|linke (zwei)|lewe (dwa)
+3978|dos orillas|duas margens|due rive|deux rives|zwei Ufer|dwa brzegi
+3979|paso|passo|passo|pas|Schritt|krok
+3980|viejo|velho|vecchio|vieux|alt|stary
+3981|bonito|bonito|bello|beau|schön|piękny, ładny
+3982|más bonito, el más bonito|mais bonito, o mais bonito|più bello, il più bello|plus beau, le plus beau|schöner, schönster|ładniejszy, najpiękniejszy
+3983|bueno, bien|bom, bem|buono, bene|bon, bien|gut|dobry, dobrze
+3984|el peor|o pior|il peggiore|le pire|der schlimmste|najgorszy
+3985|el más feliz|o mais feliz|il più felice|le plus heureux|der glücklichste|najszczęśliwszy
+3986|más alto|mais alto|più alto|plus élevé|höher|wyższy
+3987|alto, fuerte (sonido)|alto (som, altura)|alto, forte (suono)|haut, fort (son)|hoch, laut|wysoki, głośny
+3988|bajo|baixo|basso|bas|niedrig|niski
+3989|largo|longo|lungo|long|lang|długi
+3990|duro, riguroso|rigoroso, duro|rigido, duro|rude|hart, streng|surowy, ciężki
+3991|blancas (dos)|brancas (duas)|bianche (due)|blanches (deux)|weiße (zwei)|białe (dwa)
+3992|parecidos|parecidos|simili|semblables|ähnlich|podobne
+3993|vacío|vazio|vuoto|vide|leer|pusty
+3994|rico|rico|ricco|riche|reich|bogaty
+3995|desconocido, extraño|estranho, desconhecido|sconosciuto, strano|inconnu, étrange|Fremder, seltsam|obcy, dziwny
+3996|sonriendo|sorrindo|sorridendo|en souriant|lächelnd|uśmiechając się
+3997|riendo|rindo|ridendo|en riant|lachend|śmiejąc się
+3998|divertido, gracioso|engraçado|divertente|drôle|lustig|śmieszny, zabawny
+3999|tarde|tarde, atrasado|tardi, in ritardo|tard, en retard|spät, verspätet|późno, spóźniony
+4000|en buen estado|em bom estado|funzionante, a posto|en bon état|in Ordnung, heil|sprawny, cały
+4001|gratuito|gratuito|gratuito|gratuit|kostenlos|darmowy
+4002|pedido, solicitado|pedido, solicitado|richiesto, ordinato|demandé, commandé|verlangt, bestellt|zamówiony, żądany
+4003|sobrante, de más|a mais, extra|in più, in eccesso|en trop|überzählig|nadmiarowy, dodatkowy
+4004|opuesto, de enfrente|oposto, da frente|opposto, di fronte|opposé, d’en face|gegenüberliegend|przeciwny, naprzeciwko
+4005|decir|dizer|dire|dire|sagen|mówić, powiedzieć
+4006|ser, estar (pasado)|ser, estar (passado)|essere (passato)|être (passé)|sein (war)|być (był)
+4007|no es|não é|non è|n’est pas|ist nicht|nie jest
+4008|sacar|tirar para fora|tirare fuori|sortir (quelque chose)|herausholen|wyjąć
+4009|volver|voltar|tornare|revenir|zurückkehren|wracać
+4010|llegar|chegar|arrivare|arriver|ankommen|przybyć, dotrzeć
+4011|viajar|viajar|viaggiare|voyager|reisen|podróżować
+4012|subir a (un vehículo)|entrar (num veículo), montar|salire (su un mezzo)|monter (dans un véhicule)|einsteigen, fahren|wsiadać, jechać
+4013|sentarse|sentar-se|sedersi|s’asseoir|sitzen, sich setzen|siadać, siedzieć
+4014|vivir, instalarse|morar, instalar-se|abitare, stabilirsi|habiter, s’installer|wohnen, sich niederlassen|mieszkać, osiedlić się
+4015|mirar|olhar|guardare|regarder|schauen|patrzeć
+4016|ver|ver|vedere|voir|sehen|widzieć
+4017|oír, escuchar|ouvir|sentire, ascoltare|entendre, écouter|hören|słyszeć, słuchać
+4018|reír|rir|ridere|rire|lachen|śmiać się
+4019|sonreír|sorrir|sorridere|sourire|lächeln|uśmiechać się
+4020|tomar, coger|pegar, tomar|prendere|prendre|nehmen|brać, wziąć
+4021|lo tomé, lo llevé|eu o peguei, o levei|l’ho preso, l’ho portato|je l’ai pris, je l’ai porté|ich nahm es, brachte es|wziąłem go, zaniosłem
+4022|yo tomo, tomaré|eu pego, levarei|prendo, prenderò|je prends, je prendrai|ich nehme|biorę, wezmę
+4023|poner|pôr, colocar|mettere|mettre|legen, stellen|kłaść, położyć
+4024|encontrar|achar, encontrar|trovare|trouver|finden|znaleźć
+4025|hay, se encuentra|há, existe|c’è, si trova|il y a|es gibt|jest, znajduje się
+4026|buscar|procurar|cercare|chercher|suchen|szukać
+4027|abrir|abrir|aprire|ouvrir|öffnen|otwierać
+4028|llamar a la puerta|bater à porta|bussare|frapper à la porte|klopfen|pukać
+4029|comer|comer|mangiare|manger|essen|jeść
+4030|tomar (una comida)|tomar (uma refeição)|consumare (un pasto)|prendre (un repas)|(eine Mahlzeit) einnehmen|spożywać (posiłek)
+4031|escrito|escrito|scritto|écrit|geschrieben|napisane
+4032|estudiar|estudar|studiare|étudier|studieren, lernen|uczyć się, studiować
+4033|ponerse, vestir|vestir, calçar|indossare|mettre, porter|anziehen, tragen|zakładać, nosić
+4034|querer|querer|volere|vouloir|wollen|chcieć
+4035|pedir|pedir|chiedere, ordinare|demander, commander|verlangen, bestellen|prosić, zamawiać
+4036|preguntar|perguntar|domandare|poser une question|fragen|pytać
+4037|contestar|responder|rispondere|répondre|antworten|odpowiadać
+4038|dar|dar|dare|donner|geben|dawać
+4039|enviar|enviar|mandare|envoyer|schicken|wysyłać
+4040|informar|informar|informare|informer|mitteilen, informieren|zawiadomić, informować
+4041|poseer, tener|possuir|possedere|posséder|besitzen|posiadać
+4042|recibir|receber|ricevere|recevoir|bekommen, erhalten|otrzymać
+4043|necesitar|precisar|avere bisogno|avoir besoin|brauchen|potrzebować
+4044|perderá|vai perder|perderà|il perdra|wird verlieren|straci
+4045|ganar (dinero)|lucrar, ganhar|guadagnare|faire un bénéfice|Gewinn machen|zarabiać
+4046|confiar|confiar|fidarsi|faire confiance|vertrauen|ufać
+4047|hacer, fabricar|fazer, fabricar|fare, produrre|faire, fabriquer|machen, herstellen|robić, wytwarzać
+4048|construir|construir|costruire|construire|bauen|budować
+4049|reparar|consertar|riparare|réparer|reparieren|naprawiać
+4050|devolver|devolver|restituire|rendre|zurückgeben|zwracać, oddawać
+4051|preparar|preparar|preparare|préparer|vorbereiten|przygotowywać
+4052|ordenar|arrumar|riordinare|ranger|ordnen|układać, porządkować
+4053|reunir, juntar|juntar, recolher|raccogliere|rassembler|sammeln|zbierać
+4054|colgar|pendurar|appendere|accrocher|aufhängen|wieszać
+4055|hicieron fotos|tiraram fotos|hanno fotografato|ils ont photographié|sie fotografierten|sfotografowali
+4056|hacer (una foto)|tirar (uma foto)|scattare (una foto)|prendre (une photo)|(ein Foto) machen|robić (zdjęcie)
+4057|difundirse|espalhar-se|diffondersi|se répandre|sich verbreiten|rozprzestrzeniać się
+4058|llevar, cargar|carregar|portare|porter|tragen|nieść
+4059|ayudar|ajudar|aiutare|aider|helfen|pomagać
+4060|saber, conocer|saber, conhecer|sapere, conoscere|savoir, connaître|wissen, kennen|wiedzieć, znać
+4061|suponer|supor, achar|supporre|supposer, croire|vermuten, meinen|przypuszczać, sądzić
+4062|pensar|pensar|pensare|penser, réfléchir|denken, überlegen|myśleć
+4063|olvidar|esquecer|dimenticare|oublier|vergessen|zapominać
+4064|descubrir|descobrir|scoprire|découvrir|entdecken|odkryć
+4065|esperar, prever|esperar, prever|aspettarsi|s’attendre à|erwarten|spodziewać się
+4066|notar, darse cuenta|notar, perceber|notare, accorgersi|remarquer|bemerken|zauważać
+4067|empezar|começar|cominciare|commencer|beginnen|zaczynać
+4068|jugar|jogar, brincar|giocare|jouer|spielen|grać, bawić się
+4069|hablar, conversar|falar, conversar|parlare, conversare|parler, discuter|sprechen, reden|mówić, rozmawiać
+4070|traducir|traduzir|tradurre|traduire|übersetzen|tłumaczyć
+4071|callar|calar-se|tacere|se taire|schweigen|milczeć
+4072|calmarse|acalmar-se|calmarsi|se calmer|sich beruhigen|uspokoić się
+4073|enfadarse|ficar bravo|arrabbiarsi|se fâcher|wütend werden|rozgniewać się
+4074|sentir vergüenza|ficar com vergonha|vergognarsi|avoir honte|sich schämen|zawstydzić się
+4075|cansarse|cansar-se|stancarsi|se fatiguer|müde werden|zmęczyć się
+4076|sintieron|sentiram|hanno sentito, provato|ils ont ressenti|sie fühlten|poczuli
+4077|despertarse|acordar|svegliarsi|se réveiller|aufwachen|obudzić się
+4078|pararse, detenerse|parar|fermarsi|s’arrêter|stehen bleiben, anhalten|zatrzymać się
+4079|parar (algo)|parar, deter (algo)|fermare (qualcosa)|arrêter (quelque chose)|(etwas) anhalten|zatrzymać (coś)
+4080|ponlo en marcha|ligue-o, faça-o funcionar|fallo partire, accendilo|mets-la en marche|setz sie in Gang|uruchom go
+4081|darse prisa; más rápido|apressar-se; mais rápido|affrettarsi; più veloce|se dépêcher ; plus vite|sich beeilen; schneller|pospieszyć się; szybciej
+4082|dejar|deixar|lasciare|laisser|lassen, zurücklassen|zostawiać
+4083|descuidaron|abandonaram, descuidaram|hanno trascurato|ils ont négligé|sie vernachlässigten|zaniedbali
+4084|discrepar, discutir|discordar, brigar|essere in disaccordo, litigare|être en désaccord|streiten, uneinig sein|pokłócić się, nie zgadzać
+4085|cortamos|nós cortamos, desligamos|stacchiamo, interrompiamo|nous coupons|wir unterbrechen|wyłączamy, przerywamy
+4086|tener éxito, aprobar|ter sucesso, passar|riuscire, superare|réussir|Erfolg haben, bestehen|odnieść sukces, zdać
+4087|ganar, vencer|ganhar, vencer|vincere|gagner, vaincre|gewinnen, siegen|wygrać, zwyciężyć
+4088|llegar a ser|tornar-se|diventare|devenir|werden|stawać się
+4089|llegaron a ser|tornaram-se|sono diventati|ils sont devenus|sie wurden|stali się
+4090|quedarse|ficar, permanecer|restare|rester|bleiben|zostać, pozostać
+4091|aparecer|aparecer|apparire|apparaître|erscheinen|pojawić się
+4092|disiparse|dissipar-se|diradarsi|se dissiper|sich auflösen|rozproszyć się
+4093|cubrir|cobrir|coprire|couvrir|bedecken|zakrywać
+4094|caerse|cair|cadere|tomber|fallen|upaść
+4095|resultó herido|foi ferido|è rimasto ferito|il a été blessé|wurde verletzt|został zraniony
+4096|arrastrar, llevarse|arrastar, levar|travolgere, portare via|emporter, balayer|fortreißen|porwać, zmyć
+4097|pasar|passar|passare|passer|vorbeigehen, vergehen|mijać, przechodzić
+4098|extenderse, alargar|estender-se|allungarsi, stendersi|s’étendre, se tendre|sich ausstrecken|sięgać, wyciągać się
+4099|se sorprendió|ficou surpreso|si è sorpreso|il a été surpris|war überrascht|zdziwił się
+4100|nació|nasceu|è nato|il est né|wurde geboren|urodził się
+4101|fue invitado|foi convidado|è stato invitato|il a été invité|wurde eingeladen|został zaproszony
+4102|ella visitó|ela visitou|lei ha visitato|elle a rendu visite|sie besuchte|odwiedziła
+4103|examinar|examinar|esaminare|examiner|untersuchen|zbadać, obejrzeć
+4104|volverse, mirar atrás|virar-se|voltarsi|se retourner|sich umdrehen|obejrzeć się
+4105|se encontraron|encontraram-se|si sono incontrati|ils se sont rencontrés|sie trafen sich|spotkali się
+4106|se dieron la mano|apertaram as mãos|si sono stretti la mano|ils se sont serré la main|sie gaben sich die Hand|podali sobie ręce
+4107|firmaron|assinaram|hanno firmato|ils ont signé|sie unterschrieben|podpisali
+4108|están situados|ficam, estão situados|si trovano|ils sont situés|sie liegen, befinden sich|leżą, znajdują się
+4109|unir, conectar|ligar, unir|collegare|relier|verbinden|łączyć
+4110|los acerca|aproxima-os|li avvicina|il les rapproche|bringt sie näher|zbliża ich

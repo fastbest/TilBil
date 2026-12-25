@@ -1,16 +1,16 @@
 # TilBil dil seti planı
 
-24 Aralık 2026
+25 Aralık 2026
 
 **Hedef:** Duolingo'nun ana dil setini TilBil'de de sunmak ve Orta Asya dillerini eklemek. Farkımız: Özbekçe, Kazakça, Kırgızca ve Tacikçe konuşanlar.
 
-**Kapsam:** 7 konuşulan dil, 16 öğrenilen dil, 108 kurs.
+**Kapsam:** 19 konuşulan dil, 16 öğrenilen dil, 288 kurs.
 
 | Durum | Kurs sayısı |
 |---|---|
 | Ana uygulamada açık | 4 |
-| Yalnızca deneme uygulamasında (TilBil Sinov), sessiz | 104 |
-| **Toplam** | **108** |
+| Yalnızca deneme uygulamasında (TilBil Sinov), sessiz | 284 |
+| **Toplam** | **288** |
 
 ## 1. Kurs tablosu
 
@@ -37,6 +37,8 @@
 | Farsça | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 |
 | Hintçe | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 | 📝 |
 
+**Yeni 12 ana dil** (İspanyolca, Portekizce, İtalyanca, Fransızca, Almanca, Lehçe, Hintçe, Korece, Japonca, Çince, Farsça, Arapça): tablodaki 16 dilin hepsi bu dillerden de öğrenilebilir, kendi dili hariç. Hepsi 📝 durumunda, toplam 180 kurs. Farsça ve Arapçada ekranlar sağdan sola dizilir. Arapça kurs ve 20 hikâye, Arapça dışındaki 11 yeni dile çevrildi.
+
 Metinler A1'den B2+'ya kadar yazıldı. Dili iyi bilen biri henüz okumadı.
 
 Kazakça, Kırgızca ve Tacikçede dil bilgisi notları, harf dersi açıklamaları ve Arapça kursun çevirisi tamamlandı.
@@ -54,7 +56,7 @@ Kazakça, Kırgızca ve Tacikçede dil bilgisi notları, harf dersi açıklamala
 
 ## 3. Maliyetin kuralı
 
-**Ses, öğrenilen dile bağlıdır; konuşulan dile bağlı değildir.** Almanca sesler bir kez üretilir, Özbekçe, Türkçe, Rusça ve İngilizce konuşanların dördü de aynı sesi dinler. Yani 108 kurs için 108 değil, 16 ses seti gerekir.
+**Ses, öğrenilen dile bağlıdır; konuşulan dile bağlı değildir.** Almanca sesler bir kez üretilir, Özbekçe, Türkçe, Rusça ve İngilizce konuşanların dördü de aynı sesi dinler. Yani 288 kurs için 108 değil, 16 ses seti gerekir.
 
 ### Seslendirilecek karakterler
 

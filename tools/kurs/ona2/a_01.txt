@@ -1,0 +1,441 @@
+# n|es|pt|it|fr|de|pl
+0|Escritura y pronunciación|Escrita e pronúncia|Scrittura e pronuncia|Écriture et prononciation|Schrift und Aussprache|Pismo i wymowa
+1|¿Cómo se dice esto?|Como se diz isto?|Come si dice?|Comment dit-on ça ?|Wie sagt man das?|Jak to powiedzieć?
+2|¡Estoy aprendiendo un idioma con TilBil!|Estou aprendendo um idioma com o TilBil!|Sto imparando una lingua con TilBil!|J’apprends une langue avec TilBil !|Ich lerne eine Sprache mit TilBil!|Uczę się języka z TilBil!
+3|¡He terminado una lección en TilBil!|Terminei uma lição no TilBil!|Ho finito una lezione su TilBil!|J’ai terminé une leçon sur TilBil !|Ich habe eine Lektion in TilBil abgeschlossen!|Ukończyłem lekcję w TilBil!
+4|Tu turno: dilo tú|Sua vez: diga você|Tocca a te: dillo tu|À toi : dis-le toi-même|Du bist dran: Sag es selbst|Twoja kolej: powiedz to sam
+5|Lee el diálogo y consigue más del 60 % en el ejercicio para abrir la siguiente lección.|Leia o diálogo e faça mais de 60% no exercício para abrir a próxima lição.|Leggi il dialogo, poi supera il 60% nell’esercizio per aprire la lezione successiva.|Lis le dialogue, puis obtiens plus de 60 % à l’exercice pour ouvrir la leçon suivante.|Lies den Dialog und erreiche in der Übung über 60 %, um die nächste Lektion zu öffnen.|Przeczytaj dialog, a potem zdobądź ponad 60% w ćwiczeniu, aby otworzyć następną lekcję.
+6|Lee y practica. Toca una palabra para ver su traducción.|Leia e pratique. Toque numa palavra para ver a tradução.|Leggi ed esercitati. Tocca una parola per vederne la traduzione.|Lis et exerce-toi. Touche un mot pour voir sa traduction.|Lies und übe. Tippe auf ein Wort, um die Übersetzung zu sehen.|Czytaj i ćwicz. Dotknij słowa, aby zobaczyć tłumaczenie.
+7|Debate y escribe|Discuta e escreva|Discuti e scrivi|Discute et écris|Diskutiere und schreibe|Dyskutuj i pisz
+8|¿Es verdad según el texto?|Isto é verdade segundo o texto?|È vero secondo il testo?|Est-ce vrai d’après le texte ?|Stimmt das laut Text?|Czy to prawda według tekstu?
+9|Verdadero|Verdadeiro|Vero|Vrai|Richtig|Prawda
+10|Forma la frase|Monte a frase|Componi la frase|Construis la phrase|Bilde den Satz|Ułóż zdanie
+11|Cuentos|Histórias|Racconti|Histoires|Geschichten|Opowiadania
+12|20 cuentos cortos, de fácil a difícil|20 histórias curtas, da fácil à difícil|20 racconti brevi, dal facile al difficile|20 histoires courtes, de la plus facile à la plus difficile|20 kurze Geschichten, von leicht bis schwer|20 krótkich opowiadań, od łatwych do trudnych
+13|Lee el cuento y toca una palabra para ver su traducción. Después responde a las preguntas.|Leia a história e toque numa palavra para ver a tradução. Depois responda às perguntas.|Leggi il racconto e tocca una parola per vederne la traduzione. Poi rispondi alle domande.|Lis l’histoire et touche un mot pour voir sa traduction. Réponds ensuite aux questions.|Lies die Geschichte und tippe auf ein Wort, um die Übersetzung zu sehen. Beantworte dann die Fragen.|Przeczytaj opowiadanie i dotknij słowa, aby zobaczyć tłumaczenie. Potem odpowiedz na pytania.
+14|Palabras nuevas|Palavras novas|Parole nuove|Nouveaux mots|Neue Wörter|Nowe słowa
+15|Ir a las preguntas|Ir para as perguntas|Vai alle domande|Passer aux questions|Zu den Fragen|Przejdź do pytań
+16|Responde a la pregunta|Responda à pergunta|Rispondi alla domanda|Réponds à la question|Beantworte die Frage|Odpowiedz na pytanie
+17|¿Es verdad según el cuento?|Isto é verdade segundo a história?|È vero secondo il racconto?|Est-ce vrai d’après l’histoire ?|Stimmt das laut der Geschichte?|Czy to prawda według opowiadania?
+18|¿Qué pasó primero? Toca las frases en orden|O que aconteceu primeiro? Toque nas frases em ordem|Che cosa è successo prima? Tocca le frasi in ordine|Que s’est-il passé d’abord ? Touche les phrases dans l’ordre|Was geschah zuerst? Tippe die Sätze der Reihe nach an|Co stało się najpierw? Dotykaj zdań po kolei
+19|¡Cuento terminado!|História concluída!|Racconto finito!|Histoire terminée !|Geschichte geschafft!|Opowiadanie ukończone!
+20|Siguiente cuento|Próxima história|Racconto successivo|Histoire suivante|Nächste Geschichte|Następne opowiadanie
+21|El cuento dice:|A história diz:|Il racconto dice:|L’histoire dit :|In der Geschichte steht:|W opowiadaniu napisano:
+22|Mostrar u ocultar la traducción|Mostrar ou ocultar a tradução|Mostra o nascondi la traduzione|Afficher ou masquer la traduction|Übersetzung ein- oder ausblenden|Pokaż lub ukryj tłumaczenie
+23|Comprobaremos lo que sabes de las lecciones anteriores con un test corto: 12 preguntas y hasta 3 errores. Si apruebas, empezarás desde este nivel.|Vamos ver o que você sabe das lições anteriores com um teste curto: 12 perguntas, até 3 erros permitidos. Se passar, você começa deste nível.|Verificheremo ciò che sai delle lezioni precedenti con un breve test: 12 domande, fino a 3 errori ammessi. Se lo superi, inizierai da questo livello.|Nous vérifierons ce que tu sais des leçons précédentes avec un petit test : 12 questions, 3 erreurs maximum. Si tu réussis, tu commenceras à ce niveau.|Wir prüfen dein Wissen aus den früheren Lektionen mit einem kurzen Test: 12 Fragen, höchstens 3 Fehler. Wenn du bestehst, startest du auf dieser Stufe.|Sprawdzimy krótkim testem, co wiesz z wcześniejszych lekcji: 12 pytań, najwyżej 3 błędy. Jeśli zdasz, zaczniesz od tego poziomu.
+24|¿Subir al nivel {n}?|Subir para o nível {n}?|Passare al livello {n}?|Passer au niveau {n} ?|Auf Stufe {n} aufsteigen?|Przejść na poziom {n}?
+25|Solo mirar|Só olhar|Solo uno sguardo|Juste regarder|Nur ansehen|Tylko zajrzeć
+26|Ahora estás en este nivel|Você está neste nível agora|Ora sei a questo livello|Tu es à ce niveau maintenant|Du bist jetzt auf dieser Stufe|Jesteś teraz na tym poziomie
+27|Continúa desde tu lección actual en el mapa.|Continue da sua lição atual no mapa.|Continua dalla lezione attuale sulla mappa.|Continue à partir de ta leçon actuelle sur la carte.|Mach auf der Karte bei deiner aktuellen Lektion weiter.|Kontynuuj od bieżącej lekcji na mapie.
+28|¿Empezar otra vez desde el nivel {n}?|Recomeçar do nível {n}?|Ricominciare dal livello {n}?|Recommencer au niveau {n} ?|Ab Stufe {n} neu beginnen?|Zacząć ponownie od poziomu {n}?
+29|Las lecciones a partir de este nivel se volverán a abrir. Tus XP, gemas, racha y logros se conservan.|As lições a partir deste nível serão reabertas. Seus XP, gemas, sequência e conquistas são mantidos.|Le lezioni da questo livello in poi verranno riaperte. XP, gemme, serie e obiettivi restano.|Les leçons à partir de ce niveau seront rouvertes. Tes XP, gemmes, série et succès sont conservés.|Die Lektionen ab dieser Stufe werden wieder geöffnet. XP, Edelsteine, Serie und Erfolge bleiben erhalten.|Lekcje od tego poziomu zostaną otwarte ponownie. Twoje XP, klejnoty, seria i osiągnięcia zostają.
+30|Sí, empezar aquí|Sim, começar aqui|Sì, inizia da qui|Oui, commencer ici|Ja, hier beginnen|Tak, zacznij tutaj
+31|Cambiar mi nivel|Mudar meu nível|Cambia il mio livello|Changer mon niveau|Meine Stufe ändern|Zmień mój poziom
+32|Subes de nivel aprobando un test corto. Si eliges un nivel más bajo, empiezas de nuevo desde ahí.|Você sobe de nível ao passar num teste curto. Se escolher um nível mais baixo, recomeça dali.|Sali di livello superando un breve test. Se scegli un livello più basso, ricominci da lì.|Tu montes de niveau en réussissant un petit test. Si tu choisis un niveau plus bas, tu recommences à partir de là.|Du steigst auf, indem du einen kurzen Test bestehst. Wählst du eine niedrigere Stufe, beginnst du dort neu.|Awansujesz, zdając krótki test. Jeśli wybierzesz niższy poziom, zaczniesz od niego.
+33|actual|atual|attuale|actuel|aktuell|obecny
+34|Primeras palabras y frases|Primeiras palavras e frases|Prime parole e frasi|Premiers mots et phrases|Erste Wörter und Sätze|Pierwsze słowa i zdania
+35|Conversaciones cotidianas|Conversas do dia a dia|Conversazioni quotidiane|Conversations du quotidien|Alltagsgespräche|Codzienne rozmowy
+36|Conversación libre y textos|Conversa livre e textos|Conversazione libera e testi|Conversation libre et textes|Freies Gespräch und Texte|Swobodna rozmowa i teksty
+37|Debate y temas complejos|Discussão e temas complexos|Discussione e temi complessi|Débat et sujets complexes|Diskussion und komplexe Themen|Dyskusja i złożone tematy
+38|¿Las lecciones se están volviendo difíciles?|As lições estão ficando difíceis?|Le lezioni stanno diventando difficili?|Les leçons deviennent un peu difficiles ?|Werden die Lektionen etwas schwer?|Lekcje robią się trochę trudne?
+39|Repasa las palabras anteriores y las próximas lecciones serán más fáciles.|Revise as palavras anteriores e as próximas lições ficarão mais fáceis.|Ripassa le parole precedenti e le prossime lezioni saranno più facili.|Révise les mots précédents et les prochaines leçons seront plus faciles.|Wiederhole die früheren Wörter, dann werden die nächsten Lektionen leichter.|Powtórz wcześniejsze słowa, a następne lekcje będą łatwiejsze.
+40|Repaso|Revisão|Ripasso|Révision|Wiederholung|Powtórka
+41|repasar|revisar|ripassa|réviser|wiederholen|powtórz
+42|Elegir nivel|Escolher nível|Scegli il livello|Choisir le niveau|Stufe wählen|Wybierz poziom
+43|Completa primero algunas lecciones.|Complete algumas lições primeiro.|Completa prima alcune lezioni.|Termine d’abord quelques leçons.|Schließe zuerst ein paar Lektionen ab.|Najpierw ukończ kilka lekcji.
+44|Sin corazones|Sem corações|Cuori finiti|Plus de cœurs|Keine Herzen mehr|Brak serc
+45|Alfabeto|Alfabeto|Alfabeto|Alphabet|Alphabet|Alfabet
+46|Los niveles siguen el Marco Común Europeo (MCER): A1–A2 principiante, B1–B2 intermedio.|Os níveis seguem o Quadro Europeu Comum (QECR): A1–A2 iniciante, B1–B2 intermediário.|I livelli seguono il Quadro comune europeo (QCER): A1–A2 principiante, B1–B2 intermedio.|Les niveaux suivent le Cadre européen commun (CECR) : A1–A2 débutant, B1–B2 intermédiaire.|Die Stufen folgen dem Gemeinsamen Europäischen Referenzrahmen (GER): A1–A2 Anfänger, B1–B2 Mittelstufe.|Poziomy są zgodne z Europejskim Systemem Opisu Kształcenia Językowego (CEFR): A1–A2 początkujący, B1–B2 średnio zaawansowany.
+47|Gana {n} XP|Ganhe {n} XP|Ottieni {n} XP|Gagne {n} XP|Sammle {n} XP|Zdobądź {n} XP
+48|Lecciones por terminar: {n}|Lições a terminar: {n}|Lezioni da finire: {n}|Leçons à terminer : {n}|Lektionen zu schaffen: {n}|Lekcje do ukończenia: {n}
+49|Completa 1 práctica de diálogo|Complete 1 prática de diálogo|Completa 1 esercizio sui dialoghi|Termine 1 exercice de dialogue|Schließe 1 Dialogübung ab|Ukończ 1 ćwiczenie z dialogiem
+50|Acierta 5 respuestas seguidas {n} veces|Acerte 5 respostas seguidas {n} vezes|Dai 5 risposte giuste di fila {n} volte|Donne 5 bonnes réponses d’affilée {n} fois|Gib {n}-mal 5 richtige Antworten in Folge|Udziel 5 poprawnych odpowiedzi z rzędu {n} razy
+51|Completa 1 lección de repaso|Complete 1 lição de revisão|Completa 1 lezione di ripasso|Termine 1 leçon de révision|Schließe 1 Wiederholungslektion ab|Ukończ 1 lekcję powtórkową
+52|Lecciones con más del 90 % de aciertos: {n}|Lições com mais de 90% de acerto: {n}|Lezioni con oltre il 90% di risposte giuste: {n}|Leçons avec plus de 90 % de réussite : {n}|Lektionen mit über 90 % Genauigkeit: {n}|Lekcje z ponad 90% poprawności: {n}
+53|Termina 1 lección sin errores|Termine 1 lição sem erros|Finisci 1 lezione senza errori|Termine 1 leçon sans faute|Schaffe 1 Lektion ohne Fehler|Ukończ 1 lekcję bez błędów
+54|¡Cofre abierto!|Baú aberto!|Forziere aperto!|Coffre ouvert !|Truhe geöffnet!|Skrzynia otwarta!
+55|Racha de {n} días|Sequência de {n} dias|Serie di {n} giorni|Série de {n} jours|{n}-Tage-Serie|Seria: {n} dni
+56|Palabras y frases: {n}|Palavras e frases: {n}|Parole e frasi: {n}|Mots et expressions : {n}|Wörter und Wendungen: {n}|Słowa i zwroty: {n}
+57|Lecciones: {n}|Lições: {n}|Lezioni: {n}|Leçons : {n}|Lektionen: {n}|Lekcje: {n}
+58|Diálogos: {n}|Diálogos: {n}|Dialoghi: {n}|Dialogues : {n}|Dialoge: {n}|Dialogi: {n}
+59|Lecciones sin errores: {n}|Lições sem erros: {n}|Lezioni senza errori: {n}|Leçons sans faute : {n}|Lektionen ohne Fehler: {n}|Lekcje bez błędów: {n}
+60|Secciones legendarias: {n}|Seções lendárias: {n}|Sezioni leggendarie: {n}|Sections légendaires : {n}|Legendäre Abschnitte: {n}|Legendarne działy: {n}
+61|¡Nuevo logro!|Nova conquista!|Nuovo obiettivo raggiunto!|Nouveau succès !|Neuer Erfolg!|Nowe osiągnięcie!
+62|Conserva tu racha aunque te saltes un día. Máximo 2.|Mantém sua sequência mesmo se você pular um dia. No máximo 2.|Mantiene la tua serie anche se salti un giorno. Massimo 2.|Garde ta série même si tu sautes un jour. 2 au maximum.|Bewahrt deine Serie, auch wenn du einen Tag auslässt. Höchstens 2.|Zachowuje serię, nawet gdy opuścisz dzień. Maksymalnie 2.
+63|Recuperar corazones|Recuperar corações|Ricarica i cuori|Recharger les cœurs|Herzen auffüllen|Odnów serca
+64|Todos los corazones se recuperan al instante.|Todos os corações voltam na hora.|Tutti i cuori tornano subito.|Tous les cœurs sont rendus tout de suite.|Alle Herzen werden sofort aufgefüllt.|Wszystkie serca wracają od razu.
+65|Recuperar racha|Recuperar sequência|Recupera la serie|Récupérer la série|Serie wiederherstellen|Przywróć serię
+66|Devuelve tu racha perdida hace poco.|Traz de volta a sequência perdida há pouco.|Ripristina la serie persa di recente.|Rétablit ta série perdue récemment.|Holt deine kürzlich verlorene Serie zurück.|Przywraca niedawno utraconą serię.
+67|Tienda|Loja|Negozio|Boutique|Shop|Sklep
+68|Tienes|Você tem|Hai|Tu as|Du hast|Masz
+69|Las gemas se ganan con lecciones, misiones y logros. No se pueden comprar.|As gemas são ganhas com lições, missões e conquistas. Não podem ser compradas.|Le gemme si ottengono con lezioni, missioni e obiettivi. Non si possono comprare.|Les gemmes se gagnent avec les leçons, les quêtes et les succès. Elles ne s’achètent pas.|Edelsteine gibt es für Lektionen, Aufgaben und Erfolge. Man kann sie nicht kaufen.|Klejnoty zdobywa się za lekcje, zadania i osiągnięcia. Nie można ich kupić.
+70|no hace falta|não precisa|non serve|pas nécessaire|nicht nötig|niepotrzebne
+71|Cerrar|Fechar|Chiudi|Fermer|Schließen|Zamknij
+72|Modo vacaciones|Modo férias|Modalità vacanza|Mode vacances|Urlaubsmodus|Tryb urlopowy
+73|Congela tu racha durante viajes o días ocupados. No la perderás aunque no estudies esos días.|Congele sua sequência em viagens ou dias corridos. Ela não se perde mesmo sem estudar nesses dias.|Congela la serie durante viaggi o giorni impegnati. Non la perderai anche se non studi in quei giorni.|Gèle ta série pour les voyages ou les jours chargés. Tu ne la perdras pas, même sans étudier ces jours-là.|Friere deine Serie bei Reisen oder an vollen Tagen ein. Sie geht nicht verloren, auch wenn du an diesen Tagen nicht lernst.|Zamroź serię na czas podróży lub zajętych dni. Nie stracisz jej, nawet jeśli nie będziesz się wtedy uczyć.
+74|Desactivar|Desativar|Disattiva|Désactiver|Ausschalten|Wyłącz
+75|Misiones diarias|Missões diárias|Missioni del giorno|Quêtes du jour|Tagesaufgaben|Codzienne zadania
+76|3 misiones nuevas cada día. ¡Complétalas y abre el cofre!|3 missões novas por dia. Complete-as e abra o baú!|3 nuove missioni ogni giorno. Completale e apri il forziere!|3 nouvelles quêtes par jour. Termine-les et ouvre le coffre !|Jeden Tag 3 neue Aufgaben. Erledige sie und öffne die Truhe!|Codziennie 3 nowe zadania. Wykonaj je i otwórz skrzynię!
+77|Abrir el cofre grande|Abrir o baú grande|Apri il forziere grande|Ouvrir le grand coffre|Große Truhe öffnen|Otwórz dużą skrzynię
+78|El cofre grande de hoy ya está abierto. ¡Vuelve mañana!|O baú grande de hoje já foi aberto. Volte amanhã!|Il forziere grande di oggi è già aperto. Torna domani!|Le grand coffre du jour est ouvert. Reviens demain !|Die große Truhe für heute ist offen. Komm morgen wieder!|Dzisiejsza duża skrzynia jest otwarta. Wróć jutro!
+79|Protección de racha|Proteção da sequência|Protezione della serie|Protection de la série|Serienschutz|Ochrona serii
+80|Congelar|Congelar|Congela|Gel|Einfrieren|Zamrożenie
+81|Activado|Ligado|Attivo|Activé|An|Wł.
+82|Desactivado|Desligado|Disattivato|Désactivé|Aus|Wył.
+83|Vacaciones|Férias|Vacanza|Vacances|Urlaub|Urlop
+84|Logros|Conquistas|Obiettivi|Succès|Erfolge|Osiągnięcia
+85|¡Completado!|Concluído!|Completato!|Terminé !|Geschafft!|Gotowe!
+86|Entendido|Entendi|Ho capito|Compris|Verstanden|Rozumiem
+87|Más tarde|Mais tarde|Più tardi|Plus tard|Später|Później
+88|Cancelar|Cancelar|Annulla|Annuler|Abbrechen|Anuluj
+89|Continuar|Continuar|Continua|Continuer|Weiter|Dalej
+90|Empezar el test|Começar o teste|Inizia il test|Commencer le test|Test starten|Rozpocznij test
+91|¡Genial!|Ótimo!|Ottimo!|Super !|Super!|Świetnie!
+92|¡Bien hecho!|Muito bem!|Ben fatto!|Bien joué !|Gut gemacht!|Dobra robota!
+93|¡Excelente!|Excelente!|Eccellente!|Excellent !|Ausgezeichnet!|Doskonale!
+94|¡Muy bien!|Muito bom!|Molto bene!|Très bien !|Sehr gut!|Bardzo dobrze!
+95|Comprobar|Verificar|Controlla|Vérifier|Prüfen|Sprawdź
+96|¡Correcto!|Correto!|Giusto!|Correct !|Richtig!|Dobrze!
+97|Respuesta correcta:|Resposta correta:|Risposta corretta:|Bonne réponse :|Richtige Antwort:|Poprawna odpowiedź:
+98|Incorrecto|Incorreto|Sbagliato|Incorrect|Falsch|Źle
+99|Estadísticas|Estatísticas|Statistiche|Statistiques|Statistik|Statystyki
+100|Compartir|Compartilhar|Condividi|Partager|Teilen|Udostępnij
+101|Sin errores|Sem erros|Nessun errore|Aucune erreur|Keine Fehler|Brak błędów
+102|No hay palabras para repasar|Nenhuma palavra para revisar|Nessuna parola da ripassare|Aucun mot à réviser|Keine Wörter zum Wiederholen|Brak słów do powtórki
+103|¡Genial! Ahora no hay errores que corregir.|Ótimo! Não há erros para corrigir agora.|Ottimo! Al momento non ci sono errori da correggere.|Super ! Aucune erreur à corriger pour l’instant.|Super! Im Moment gibt es keine Fehler zu üben.|Świetnie! Teraz nie ma błędów do poprawy.
+104|Un corazón nuevo llega en|Um novo coração chega em|Un nuovo cuore arriva tra|Un nouveau cœur arrive dans|Ein neues Herz kommt in|Nowe serce pojawi się za
+105|minutos.|minutos.|minuti.|minutes.|Minuten.|min.
+106|O haz una práctica de repaso para ganar 1 corazón.|Ou faça uma revisão para ganhar 1 coração.|Oppure fai un ripasso per ottenere 1 cuore.|Ou fais une révision pour gagner 1 cœur.|Oder mach eine Wiederholung, um 1 Herz zu bekommen.|Albo zrób powtórkę, aby dostać 1 serce.
+107|Repasa y gana un corazón|Revise e ganhe um coração|Ripassa e ottieni un cuore|Réviser pour gagner un cœur|Wiederholen und ein Herz verdienen|Powtórz i zdobądź serce
+108|¿Salir de la lección?|Sair da lição?|Uscire dalla lezione?|Quitter la leçon ?|Lektion verlassen?|Wyjść z lekcji?
+109|Tu progreso en esta lección no se guardará.|Seu progresso nesta lição não será salvo.|I progressi di questa lezione non verranno salvati.|Ta progression dans cette leçon ne sera pas enregistrée.|Dein Fortschritt in dieser Lektion wird nicht gespeichert.|Postęp w tej lekcji nie zostanie zapisany.
+110|Seguir en la lección|Ficar na lição|Resta nella lezione|Rester dans la leçon|In der Lektion bleiben|Zostań w lekcji
+111|Salir|Sair|Esci|Quitter|Verlassen|Wyjdź
+112|Ya lo sé, saltar|Já sei, pular|Lo so già, salta|Je le sais, passer|Kenne ich – überspringen|Znam to, pomiń
+113|Escucha y elige la correcta|Ouça e escolha a certa|Ascolta e scegli quella giusta|Écoute et choisis la bonne réponse|Hör zu und wähle das Richtige|Posłuchaj i wybierz właściwe
+114|Déjame intentarlo|Quero tentar|Provo io|J’essaie|Ich versuche es|Spróbuję sam
+115|Mi voz|Minha voz|La mia voce|Ma voix|Meine Stimme|Mój głos
+116|Parar|Parar|Ferma|Arrêter|Stopp|Stop
+117|PRONUNCIACIÓN|PRONÚNCIA|PRONUNCIA|PRONONCIATION|AUSSPRACHE|WYMOWA
+118|PALABRA NUEVA|PALAVRA NOVA|PAROLA NUOVA|NOUVEAU MOT|NEUES WORT|NOWE SŁOWO
+119|¡seguidas!|seguidas!|di fila!|d’affilée !|in Folge!|z rzędu!
+120|Encuentra las parejas|Encontre os pares|Trova le coppie|Trouve les paires|Finde die Paare|Znajdź pary
+121|¿Por qué? Ver la regla|Por quê? Ver a regra|Perché? Vedi la regola|Pourquoi ? Voir la règle|Warum? Zur Regel|Dlaczego? Zobacz regułę
+122|Test terminado|Teste encerrado|Test finito|Test terminé|Test beendet|Koniec testu
+123|Has cometido 2 errores. Repasa las lecciones e inténtalo de nuevo. ¡Seguro que lo consigues!|Você cometeu 2 erros. Revise as lições e tente de novo. Você vai conseguir!|Hai fatto 2 errori. Ripassa le lezioni e riprova: ce la farai di sicuro!|Tu as fait 2 erreurs. Révise les leçons et réessaie, tu vas y arriver !|Du hast 2 Fehler gemacht. Wiederhole die Lektionen und versuch es noch einmal – du schaffst das!|Popełniłeś 2 błędy. Powtórz lekcje i spróbuj ponownie, na pewno się uda!
+124|Inicio|Início|Home|Accueil|Startseite|Strona główna
+125|Test terminado|Teste encerrado|Test finito|Test terminé|Test beendet|Koniec testu
+126|Has cometido 3 errores. Haz las lecciones en orden o inténtalo más tarde.|Você cometeu 3 erros. Faça as lições em ordem ou tente mais tarde.|Hai fatto 3 errori. Fai le lezioni in ordine o riprova più tardi.|Tu as fait 3 erreurs. Suis les leçons dans l’ordre ou réessaie plus tard.|Du hast 3 Fehler gemacht. Mach die Lektionen der Reihe nach oder versuch es später noch einmal.|Popełniłeś 3 błędy. Przerób lekcje po kolei albo spróbuj później.
+127|Lección sin terminar. Los corazones vuelven con el tiempo o repasando.|Lição não concluída. Os corações voltam com o tempo ou com revisões.|Lezione non finita. I cuori tornano col tempo o con il ripasso.|Leçon non terminée. Les cœurs reviennent avec le temps ou grâce aux révisions.|Lektion nicht beendet. Herzen füllen sich mit der Zeit oder durch Wiederholen auf.|Lekcja nieukończona. Serca wracają z czasem lub dzięki powtórkom.
+128|¡Parece que ya conoces esta sección!|Parece que você já conhece esta seção!|Sembra che tu conosca già questa sezione!|On dirait que tu connais déjà cette section !|Diesen Abschnitt kennst du wohl schon!|Wygląda na to, że znasz już ten dział!
+129|Aprueba un test y pasa a la siguiente sección.|Passe num teste e avance para a próxima seção.|Supera un test e passa alla sezione successiva.|Réussis un test et passe à la section suivante.|Bestehe einen Test und geh zum nächsten Abschnitt.|Zdaj test i przejdź do następnego działu.
+130|Avanzar|Avançar|Salta avanti|Avancer|Vorspringen|Przeskocz
+131|¡Nivel legendario!|Nível lendário!|Livello leggendario!|Niveau légendaire !|Legendäre Stufe!|Legendarny poziom!
+132|¡Test aprobado!|Teste aprovado!|Test superato!|Test réussi !|Test bestanden!|Test zdany!
+133|¡Repaso terminado!|Revisão concluída!|Ripasso finito!|Révision terminée !|Wiederholung geschafft!|Powtórka ukończona!
+134|¡Lección perfecta!|Lição perfeita!|Lezione perfetta!|Leçon parfaite !|Perfekte Lektion!|Idealna lekcja!
+135|¡Lección completada!|Lição concluída!|Lezione completata!|Leçon terminée !|Lektion abgeschlossen!|Lekcja ukończona!
+136|¡0 errores!|0 erros!|0 errori!|0 erreur !|0 Fehler!|0 błędów!
+137|+1 corazón ganado|+1 coração ganho|+1 cuore ottenuto|+1 cœur gagné|+1 Herz erhalten|+1 serce
+138|Total|Total|Totale|Total|Gesamt|Razem
+139|Precisión|Precisão|Precisione|Précision|Genauigkeit|Poprawność
+140|Gemas|Gemas|Gemme|Gemmes|Edelsteine|Klejnoty
+141|gemas|gemas|gemme|gemmes|Edelsteine|klejnotów
+142|¡Meta diaria alcanzada!|Meta diária alcançada!|Obiettivo del giorno raggiunto!|Objectif du jour atteint !|Tagesziel erreicht!|Cel dnia osiągnięty!
+143|días seguidos. ¡Gran resultado!|dias seguidos! Ótimo resultado.|giorni di fila! Ottimo risultato.|jours d’affilée ! Très beau résultat.|Tage in Folge! Tolles Ergebnis.|dni z rzędu! Świetny wynik.
+144|¡Tu racha diaria continúa! Vuelve mañana.|Sua sequência diária continua! Volte amanhã.|La tua serie continua! Torna domani.|Ta série continue ! Reviens demain.|Deine Tagesserie geht weiter! Komm morgen wieder.|Twoja seria trwa! Wróć jutro.
+145|días seguidos!|dias seguidos!|giorni di fila!|jours d’affilée !|Tage in Folge!|dni z rzędu!
+146|días seguidos|dias seguidos|giorni di fila|jours d’affilée|Tage in Folge|dni z rzędu
+147|día|dia|giorno|jour|Tag|dzień
+148|diálogo|diálogo|dialogo|dialogue|Dialog|dialog
+149|Reglas|Regras|Regole|Règles|Regeln|Reguły
+150|Aprendizaje|Aprendizado|Apprendimento|Apprentissage|Lernen|Nauka
+151|Sonido y recordatorios|Som e lembretes|Suoni e promemoria|Son et rappels|Ton und Erinnerungen|Dźwięk i przypomnienia
+152|Tema|Tema|Tema|Thème|Design|Motyw
+153|Mi nivel|Meu nível|Il mio livello|Mon niveau|Meine Stufe|Mój poziom
+154|Curso|Curso|Corso|Cours|Kurs|Kurs
+155|Elige un curso|Escolha um curso|Scegli un corso|Choisis un cours|Wähle einen Kurs|Wybierz kurs
+156|El progreso se guarda por separado en cada curso.|O progresso é salvo separadamente em cada curso.|I progressi vengono salvati separatamente per ogni corso.|La progression est enregistrée séparément pour chaque cours.|Der Fortschritt wird für jeden Kurs getrennt gespeichert.|Postęp jest zapisywany osobno dla każdego kursu.
+157|Juego del tirachinas|Jogo do estilingue|Gioco della fionda|Jeu du lance-pierre|Schleuderspiel|Gra w procę
+158|Aún no hay suficientes palabras|Ainda não há palavras suficientes|Non ci sono ancora abbastanza parole|Pas encore assez de mots|Noch nicht genug Wörter|Jeszcze za mało słów
+159|¡Fin del juego!|Fim de jogo!|Partita finita!|Partie terminée !|Spiel vorbei!|Koniec gry!
+160|correcto, acertado|correto, certo|giusto, corretto|correct, juste|richtig, korrekt|poprawny, właściwy
+161|récord|recorde|record|record|Bestwert|rekord
+162|Récord|Recorde|Record|Record|Rekord|Rekord
+163|¡Nuevo récord!|Novo recorde!|Nuovo record!|Nouveau record !|Neuer Rekord!|Nowy rekord!
+164|Jugar otra vez|Jogar de novo|Gioca ancora|Rejouer|Noch einmal spielen|Zagraj jeszcze raz
+165|Tu progreso en este juego no se guardará.|Seu progresso neste jogo não será salvo.|I progressi di questa partita non verranno salvati.|Ta progression dans ce jeu ne sera pas enregistrée.|Dein Fortschritt in diesem Spiel wird nicht gespeichert.|Postęp w tej grze nie zostanie zapisany.
+166|Seguir jugando|Continuar jogando|Continua a giocare|Continuer à jouer|Weiterspielen|Graj dalej
+167|Mejora también fuera de las lecciones: cada práctica da XP.|Melhore também fora das lições: cada prática dá XP.|Migliora anche fuori dalle lezioni: ogni esercizio dà XP.|Progresse aussi en dehors des leçons : chaque exercice rapporte des XP.|Werde auch außerhalb der Lektionen besser – jede Übung bringt XP.|Doskonal się także poza lekcjami – każde ćwiczenie daje XP.
+168|Dispara con el tirachinas a la palabra que oyes|Acerte com o estilingue a palavra que ouvir|Colpisci con la fionda la parola che senti|Vise avec le lance-pierre le mot que tu entends|Triff mit der Schleuder das Wort, das du hörst|Traf z procy w słowo, które słyszysz
+169|Refresca las palabras que estás olvidando|Relembre as palavras que está esquecendo|Rinfresca le parole che stai dimenticando|Rafraîchis les mots que tu oublies|Frische Wörter auf, die du gerade vergisst|Odśwież słowa, które zapominasz
+170|Trabaja las palabras que fallaste|Pratique as palavras que errou|Lavora sulle parole che hai sbagliato|Travaille les mots que tu as ratés|Übe die Wörter, die du falsch hattest|Popracuj nad słowami, w których był błąd
+171|Mis errores|Meus erros|I miei errori|Mes erreurs|Meine Fehler|Moje błędy
+172|Escucha la palabra y acierta con el tirachinas al cartel correcto|Ouça a palavra e acerte a placa certa com o estilingue|Ascolta la parola e colpisci il cartello giusto con la fionda|Écoute le mot et touche le bon panneau avec le lance-pierre|Hör das Wort und triff mit der Schleuder das richtige Schild|Posłuchaj słowa i traf z procy we właściwą tabliczkę
+173|Toca la pantalla, tira de la piedra hacia atrás y suelta|Toque na tela, puxe a pedra para trás e solte|Tocca lo schermo, tira indietro il sasso e lascia andare|Touche l’écran, tire la pierre en arrière et lâche|Berühre den Bildschirm, zieh den Stein zurück und lass los|Dotknij ekranu, odciągnij kamień i puść
+174|Signos vocálicos|Sinais de vogais|Segni vocalici|Signes de voyelles|Vokalzeichen|Znaki samogłosek
+175|¿Por qué?|Por quê?|Perché?|Pourquoi ?|Warum?|Dlaczego?
+176|Traducción de la frase:|Tradução da frase:|Traduzione della frase:|Traduction de la phrase :|Übersetzung des Satzes:|Tłumaczenie zdania:
+177|Guía|Guia|Guida|Guide|Leitfaden|Przewodnik
+178|El test legendario está bloqueado|O teste lendário está bloqueado|Il test leggendario è bloccato|Le test légendaire est verrouillé|Der legendäre Test ist gesperrt|Legendarny test jest zablokowany
+179|Termina primero todas las lecciones de la sección «|Termine primeiro todas as lições da seção «|Finisci prima tutte le lezioni della sezione «|Termine d’abord toutes les leçons de la section «|Schließe zuerst alle Lektionen dieses Abschnitts ab: «|Najpierw ukończ wszystkie lekcje działu «
+180|».|».|».|».|».|».
+181|Test legendario|Teste lendário|Test leggendario|Test légendaire|Legendärer Test|Legendarny test
+182|15 preguntas difíciles, sin introducciones ni pistas. Con 2 errores termina el test. No se gastan corazones.|15 perguntas difíceis, sem introduções nem dicas. Com 2 erros o teste acaba. Não gasta corações.|15 domande difficili, senza introduzioni né suggerimenti. Con 2 errori il test finisce. Non si usano cuori.|15 questions difficiles, sans introduction ni indice. 2 erreurs et le test s’arrête. Aucun cœur n’est utilisé.|15 schwere Fragen, ohne Einführung und Hinweise. Bei 2 Fehlern endet der Test. Herzen werden nicht verbraucht.|15 trudnych pytań, bez wstępów i podpowiedzi. Po 2 błędach test się kończy. Serca nie są zużywane.
+183|¡Esta sección ya es legendaria!|Esta seção já é lendária!|Questa sezione è già leggendaria!|Cette section est déjà légendaire !|Dieser Abschnitt ist schon legendär!|Ten dział jest już legendarny!
+184|Premio: 40 XP, 30 gemas y una sección dorada.|Prêmio: 40 XP, 30 gemas e uma seção dourada.|Premio: 40 XP, 30 gemme e una sezione dorata.|Récompense : 40 XP, 30 gemmes et une section dorée.|Belohnung: 40 XP, 30 Edelsteine und ein goldener Abschnitt.|Nagroda: 40 XP, 30 klejnotów i złoty dział.
+185|Empezar|Começar|Inizia|Commencer|Start|Zacznij
+186|Copia de seguridad|Backup|Backup|Sauvegarde|Sicherung|Kopia zapasowa
+187|Compartir / copiar el código|Compartilhar / copiar o código|Condividi / copia il codice|Partager / copier le code|Code teilen / kopieren|Udostępnij / skopiuj kod
+188|Restaurar progreso|Restaurar progresso|Ripristina i progressi|Restaurer la progression|Fortschritt wiederherstellen|Przywróć postęp
+189|Copiado|Copiado|Copiato|Copié|Kopiert|Skopiowano
+190|¡Racha salvada!|Sequência salva!|Serie salvata!|Série sauvée !|Serie gerettet!|Seria uratowana!
+191|Racha perdida|Sequência perdida|Serie persa|Série perdue|Serie verloren|Seria utracona
+192|Ir a la tienda|Ir para a loja|Vai al negozio|Aller à la boutique|Zum Shop|Do sklepu
+193|Lecciones|Lições|Lezioni|Leçons|Lektionen|Lekcje
+194|Diálogos|Diálogos|Dialoghi|Dialogues|Dialoge|Dialogi
+195|Misiones|Missões|Missioni|Quêtes|Aufgaben|Zadania
+196|Palabras|Palavras|Parole|Mots|Wörter|Słowa
+197|Perfil|Perfil|Profilo|Profil|Profil|Profil
+198|Práctica|Prática|Pratica|Pratique|Üben|Ćwiczenia
+199|¡Aprende idiomas jugando y sin internet!|Aprenda idiomas brincando, sem internet!|Impara le lingue giocando, senza internet!|Apprends les langues en jouant, hors ligne !|Lerne Sprachen spielerisch und offline!|Ucz się języków przez zabawę, offline!
+200|¿Cuál es tu meta diaria?|Qual é a sua meta diária?|Qual è il tuo obiettivo giornaliero?|Quel est ton objectif quotidien ?|Was ist dein Tagesziel?|Jaki jest twój cel dzienny?
+201|Relajada|Leve|Leggero|Tranquille|Locker|Lekki
+202|Normal|Normal|Normale|Normal|Normal|Zwykły
+203|Seria|Séria|Serio|Sérieux|Ernsthaft|Poważny
+204|Intensa|Intensa|Intenso|Intensif|Intensiv|Intensywny
+205|5 minutos|5 minutos|5 minuti|5 minutes|5 Minuten|5 minut
+206|10 minutos|10 minutos|10 minuti|10 minutes|10 Minuten|10 minut
+207|15 minutos|15 minutos|15 minuti|15 minutes|15 Minuten|15 minut
+208|20+ minutos|20+ minutos|20+ minuti|20+ minutes|20+ Minuten|20+ minut
+209|Meta diaria|Meta diária|Obiettivo giornaliero|Objectif du jour|Tagesziel|Cel dzienny
+210|¡La meta de hoy está cumplida! Genial.|A meta de hoje está cumprida! Ótimo.|Obiettivo di oggi raggiunto! Ottimo.|L’objectif du jour est atteint ! Super.|Das heutige Ziel ist geschafft! Super.|Dzisiejszy cel osiągnięty! Świetnie.
+211|Gana|Ganhe|Ottieni|Gagne encore|Sammle heute noch|Zdobądź dziś jeszcze
+212|XP más hoy.|XP a mais hoje.|XP in più oggi.|XP aujourd’hui.|XP.|XP.
+213|¿Te recordamos las lecciones?|Quer ser lembrado das lições?|Vuoi un promemoria per le lezioni?|On te rappelle tes leçons ?|Sollen wir dich an die Lektionen erinnern?|Przypominać ci o lekcjach?
+214|Elige una hora y te lo recordaremos justo entonces.|Escolha um horário e lembraremos você exatamente nele.|Scegli un orario e te lo ricorderemo proprio allora.|Choisis une heure et nous te le rappellerons à ce moment-là.|Wähle eine Uhrzeit, dann erinnern wir dich genau dann.|Wybierz godzinę, a przypomnimy ci dokładnie wtedy.
+215|recordármelo|me lembrar|ricordamelo|me le rappeler|erinnere mich|przypomnij mi
+216|¡Hora de la lección!|Hora da lição!|È ora della lezione!|C’est l’heure de la leçon !|Zeit für die Lektion!|Czas na lekcję!
+217|Dedica hoy 5 minutos y aprende unas palabras nuevas.|Tire 5 minutos hoje e aprenda algumas palavras novas.|Prenditi 5 minuti oggi e impara qualche parola nuova.|Prends 5 minutes aujourd’hui et apprends quelques nouveaux mots.|Nimm dir heute 5 Minuten und lerne ein paar neue Wörter.|Poświęć dziś 5 minut i naucz się kilku nowych słów.
+218|¡Muy pronto!|Em breve!|Presto!|Bientôt !|Demnächst!|Wkrótce!
+219|Elige una opción|Escolha uma opção|Scegli un’opzione|Choisis une réponse|Wähle eine Option|Wybierz jedną opcję
+220|Refuerza las palabras de esta sección|Reforce as palavras desta seção|Rafforza le parole di questa sezione|Renforce les mots de cette section|Festige die Wörter dieses Abschnitts|Utrwal słowa z tego działu
+221|Aún no hay palabras|Ainda não há palavras|Ancora nessuna parola|Pas encore de mots|Noch keine Wörter|Nie ma jeszcze słów
+222|Completa primero las lecciones de esta sección.|Complete primeiro as lições desta seção.|Completa prima le lezioni di questa sezione.|Termine d’abord les leçons de cette section.|Schließe zuerst die Lektionen dieses Abschnitts ab.|Najpierw ukończ lekcje tego działu.
+223|El cofre sigue cerrado|O baú ainda está fechado|Il forziere è ancora chiuso|Le coffre est encore verrouillé|Die Truhe ist noch verschlossen|Skrzynia jest jeszcze zamknięta
+224|Termina las lecciones antes del cofre: ¡dentro hay gemas!|Termine as lições antes do baú: há gemas dentro!|Finisci le lezioni prima del forziere: dentro ci sono gemme!|Termine les leçons avant le coffre : il contient des gemmes !|Schließe die Lektionen vor der Truhe ab – darin sind Edelsteine!|Ukończ lekcje przed skrzynią – w środku są klejnoty!
+225|Cofre abierto|Baú aberto|Forziere aperto|Coffre ouvert|Truhe geöffnet|Skrzynia otwarta
+226|Ya has abierto este cofre.|Você já abriu este baú.|Hai già aperto questo forziere.|Tu as déjà ouvert ce coffre.|Diese Truhe hast du schon geöffnet.|Ta skrzynia jest już otwarta.
+227|Legendario|Lendário|Leggendario|Légendaire|Legendär|Legendarny
+228|¡Legendario!|Lendário!|Leggendario!|Légendaire !|Legendär!|Legendarnie!
+229|Test de la sección|Teste da seção|Test della sezione|Test de la section|Abschnittstest|Test działu
+230|Bloqueado|Bloqueado|Bloccato|Verrouillé|Gesperrt|Zablokowane
+231|Palabras nuevas:|Palavras novas:|Parole nuove:|Nouveaux mots :|Neue Wörter:|Nowe słowa:
+232|Premio|Prêmio|Premio|Récompense|Belohnung|Nagroda
+233|Cofre|Baú|Forziere|Coffre|Truhe|Skrzynia
+234|Abierto|Aberto|Aperto|Ouvert|Geöffnet|Otwarte
+235|Abrir|Abrir|Apri|Ouvrir|Öffnen|Otwórz
+236|¡Has terminado todas las lecciones y diálogos! Pronto habrá secciones nuevas.|Você terminou todas as lições e diálogos! Em breve haverá novas seções.|Hai finito tutte le lezioni e i dialoghi! Presto arriveranno nuove sezioni.|Tu as terminé toutes les leçons et tous les dialogues ! De nouvelles sections arrivent bientôt.|Du hast alle Lektionen und Dialoge geschafft! Neue Abschnitte kommen bald.|Ukończyłeś wszystkie lekcje i dialogi! Wkrótce nowe działy.
+237|Esta práctica sigue bloqueada|Esta prática ainda está bloqueada|Questo esercizio è ancora bloccato|Cet exercice est encore verrouillé|Diese Übung ist noch gesperrt|To ćwiczenie jest jeszcze zablokowane
+238|Termina primero las lecciones anteriores.|Termine primeiro as lições anteriores.|Finisci prima le lezioni precedenti.|Termine d’abord les leçons précédentes.|Schließe zuerst die vorherigen Lektionen ab.|Najpierw ukończ poprzednie lekcje.
+239|Ya hiciste esta práctica; puedes repetirla.|Você já fez esta prática; pode repeti-la.|Hai già fatto questo esercizio: puoi ripeterlo.|Tu as déjà fait cet exercice ; tu peux le refaire.|Diese Übung hast du schon gemacht – du kannst sie wiederholen.|To ćwiczenie jest już zrobione – możesz je powtórzyć.
+240|Este diálogo sigue bloqueado|Este diálogo ainda está bloqueado|Questo dialogo è ancora bloccato|Ce dialogue est encore verrouillé|Dieser Dialog ist noch gesperrt|Ten dialog jest jeszcze zablokowany
+241|Termina primero las lecciones y los diálogos anteriores.|Termine primeiro as lições e os diálogos anteriores.|Finisci prima le lezioni e i dialoghi precedenti.|Termine d’abord les leçons et les dialogues précédents.|Schließe zuerst die vorherigen Lektionen und Dialoge ab.|Najpierw ukończ poprzednie lekcje i dialogi.
+242|Abrir de todos modos|Abrir mesmo assim|Apri comunque|Ouvrir quand même|Trotzdem öffnen|Otwórz mimo to
+243|Escucha primero el diálogo|Ouça o diálogo primeiro|Ascolta prima il dialogo|Écoute d’abord le dialogue|Hör zuerst den Dialog|Najpierw posłuchaj dialogu
+244|Antes de esta lección está el diálogo «|Antes desta lição há o diálogo «|Prima di questa lezione c’è il dialogo «|Avant cette leçon, il y a le dialogue «|Vor dieser Lektion kommt der Dialog «|Przed tą lekcją jest dialog «
+245|». Escúchalo y haz su práctica.|». Ouça-o e faça a prática.|». Ascoltalo e fai l’esercizio.|». Écoute-le et fais l’exercice.|». Hör ihn an und mach die Übung.|». Posłuchaj go i zrób ćwiczenie.
+246|Abrir el diálogo|Abrir o diálogo|Apri il dialogo|Ouvrir le dialogue|Dialog öffnen|Otwórz dialog
+247|Has terminado esta lección. ¡Repásala para ganar más XP!|Você terminou esta lição. Revise-a para ganhar mais XP!|Hai finito questa lezione. Ripassala per ottenere altri XP!|Tu as terminé cette leçon. Révise-la pour gagner plus d’XP !|Diese Lektion ist geschafft. Wiederhole sie für mehr XP!|Ta lekcja jest ukończona. Powtórz ją, aby zdobyć więcej XP!
+248|Leer la guía|Ler o guia|Leggi la guida|Lire le guide|Leitfaden lesen|Przeczytaj przewodnik
+249|: avanzar|: avançar|: salta avanti|: avancer|: vorspringen|: przeskocz
+250|Si conoces las lecciones anteriores, aprueba un test y empieza «|Se você já sabe as lições anteriores, passe num teste e comece «|Se conosci le lezioni precedenti, supera un test e inizia «|Si tu connais les leçons précédentes, réussis un test et commence «|Wenn du die früheren Lektionen kennst, bestehe einen Test und beginne mit «|Jeśli znasz wcześniejsze lekcje, zdaj test i zacznij «
+251|Con 3 errores termina el test.|Com 3 erros o teste acaba.|Con 3 errori il test finisce.|3 erreurs et le test s’arrête.|Bei 3 Fehlern endet der Test.|Po 3 błędach test się kończy.
+252|palabra|palavra|parola|mot|Wort|słowo
+253|expresiones y frases|expressões e frases|espressioni e frasi|expressions et phrases|Wendungen und Sätze|zwroty i zdania
+254|palabras y expresiones|palavras e expressões|parole ed espressioni|mots et expressions|Wörter und Wendungen|słowa i zwroty
+255|lecciones|lições|lezioni|leçons|Lektionen|lekcji
+256|lecciones hechas|lições feitas|lezioni fatte|leçons faites|Lektionen geschafft|ukończonych lekcji
+257|Aún no has aprendido palabras. ¡Empieza la primera lección!|Nenhuma palavra aprendida ainda. Comece a primeira lição!|Non hai ancora imparato parole. Inizia la prima lezione!|Aucun mot appris pour l’instant. Commence la première leçon !|Noch keine Wörter gelernt. Starte die erste Lektion!|Nie znasz jeszcze żadnych słów. Zacznij pierwszą lekcję!
+258|Papel|Papel|Ruolo|Rôle|Rolle|Rola
+259|Texto de lectura|Texto para leitura|Testo da leggere|Texte à lire|Lesetext|Tekst do czytania
+260|Practicar|Praticar|Esercitati|S’exercer|Üben|Ćwicz
+261|Siguiente tema|Próximo tema|Argomento successivo|Sujet suivant|Nächstes Thema|Następny temat
+262|¿Qué significa esta frase del texto?|O que significa esta frase do texto?|Che cosa significa questa frase del testo?|Que veut dire cette phrase du texte ?|Was bedeutet dieser Satz aus dem Text?|Co znaczy to zdanie z tekstu?
+263|Del texto de lectura|Do texto de leitura|Dal testo|Extrait du texte|Aus dem Lesetext|Z tekstu do czytania
+264|Continúa el diálogo: ¿qué respuesta encaja?|Continue o diálogo: qual resposta combina?|Continua il dialogo: quale risposta va bene?|Continue le dialogue : quelle réponse convient ?|Setze den Dialog fort: Welche Antwort passt?|Kontynuuj dialog: która odpowiedź pasuje?
+265|Práctica terminada|Prática concluída|Esercizio finito|Exercice terminé|Übung beendet|Ćwiczenie ukończone
+266|Otra vez|De novo|Ancora|Encore|Noch einmal|Jeszcze raz
+267|¿Qué papel harás?|Que papel você vai fazer?|Quale ruolo farai?|Quel rôle vas-tu jouer ?|Welche Rolle spielst du?|Którą rolę zagrasz?
+268|Tú dices las frases de la persona que elijas; la app dice el resto.|Você diz as falas da pessoa escolhida; o app diz o resto.|Tu dici le battute della persona scelta, l’app dice il resto.|Tu dis les répliques de la personne choisie ; l’application dit le reste.|Du sprichst die Sätze der gewählten Person, die App den Rest.|Mówisz kwestie wybranej osoby, a aplikacja resztę.
+269|Juego de roles|Encenação|Gioco di ruolo|Jeu de rôle|Rollenspiel|Odgrywanie ról
+270|¡Bien hecho! El diálogo ha terminado.|Muito bem! O diálogo acabou.|Ben fatto! Il dialogo è finito.|Bien joué ! Le dialogue est terminé.|Gut gemacht! Der Dialog ist zu Ende.|Dobra robota! Dialog się skończył.
+271|Repetir|Repetir|Ripeti|Rejouer|Noch einmal spielen|Zagraj ponownie
+272|Volver al tema|Voltar ao tema|Torna all’argomento|Retour au sujet|Zurück zum Thema|Wróć do tematu
+273|Escucha…|Ouça…|Ascolta…|Écoute…|Hör zu …|Słuchaj…
+274|Mostrar la respuesta|Mostrar a resposta|Mostra la risposta|Afficher la réponse|Antwort zeigen|Pokaż odpowiedź
+275|Pronunciación correcta…|Pronúncia correta…|Pronuncia corretta…|Prononciation correcte…|Richtige Aussprache …|Poprawna wymowa…
+276|racha más larga|maior sequência|serie più lunga|plus longue série|längste Serie|najdłuższa seria
+277|días activos (30 días)|dias ativos (30 dias)|giorni attivi (30 giorni)|jours actifs (30 jours)|aktive Tage (30 Tage)|aktywne dni (30 dni)
+278|XP (30 días)|XP (30 dias)|XP (30 giorni)|XP (30 jours)|XP (30 Tage)|XP (30 dni)
+279|más XP en un día|mais XP num dia|più XP in un giorno|plus d’XP en un jour|meiste XP an einem Tag|najwięcej XP jednego dnia
+280|práctica de diálogos|prática de diálogos|esercizi sui dialoghi|exercices de dialogue|Dialogübungen|ćwiczenia z dialogami
+281|palabras bien aprendidas|palavras bem aprendidas|parole ben imparate|mots bien appris|sichere Wörter|dobrze znane słowa
+282|Últimas 5 semanas|Últimas 5 semanas|Ultime 5 settimane|5 dernières semaines|Letzte 5 Wochen|Ostatnie 5 tygodni
+283|sin lecciones|sem lições|nessuna lezione|pas de leçon|keine Lektionen|brak lekcji
+284|meta cumplida|meta cumprida|obiettivo raggiunto|objectif atteint|Ziel erreicht|cel osiągnięty
+285|Esta semana|Esta semana|Questa settimana|Cette semaine|Diese Woche|Ten tydzień
+286|Compartir el resultado|Compartilhar o resultado|Condividi il risultato|Partager le résultat|Ergebnis teilen|Udostępnij wynik
+287|Sonido|Som|Suono|Son|Ton|Dźwięk
+288|Efectos de sonido|Efeitos sonoros|Effetti sonori|Effets sonores|Soundeffekte|Efekty dźwiękowe
+289|Vibración|Vibração|Vibrazione|Vibration|Vibration|Wibracja
+290|Modo suave|Modo suave|Modalità leggera|Mode doux|Sanfter Modus|Tryb łagodny
+291|Los errores no quitan corazones|Os erros não tiram corações|Gli errori non tolgono cuori|Les erreurs n’enlèvent pas de cœurs|Fehler kosten keine Herzen|Błędy nie odbierają serc
+292|Recordatorio diario|Lembrete diário|Promemoria giornaliero|Rappel quotidien|Tägliche Erinnerung|Codzienne przypomnienie
+293|Guardar / restaurar|Salvar / restaurar|Salva / ripristina|Enregistrer / restaurer|Speichern / wiederherstellen|Zapisz / przywróć
+294|Apariencia|Aparência|Aspetto|Apparence|Aussehen|Wygląd
+295|Color principal|Cor principal|Colore principale|Couleur principale|Hauptfarbe|Kolor główny
+296|Idioma|Idioma|Lingua|Langue|Sprache|Język
+297|Borrar el progreso|Zerar o progresso|Azzera i progressi|Réinitialiser la progression|Fortschritt zurücksetzen|Wyzeruj postęp
+298|¿Seguro?|Tem certeza?|Sicuro?|Tu es sûr ?|Bist du sicher?|Na pewno?
+299|Se borrarán todos los XP, tu racha y las lecciones completadas.|Todos os XP, sua sequência e as lições concluídas serão apagados.|Tutti gli XP, la serie e le lezioni completate verranno eliminati.|Tous les XP, ta série et les leçons terminées seront supprimés.|Alle XP, deine Serie und die abgeschlossenen Lektionen werden gelöscht.|Wszystkie XP, seria i ukończone lekcje zostaną usunięte.
+300|Sí, borrar|Sim, apagar|Sì, elimina|Oui, supprimer|Ja, löschen|Tak, usuń
+301|Añadido a tus palabras:|Adicionado às suas palavras:|Aggiunto alle tue parole:|Ajouté à tes mots :|Zu deinen Wörtern hinzugefügt:|Dodano do twoich słów:
+302|Test de nivel|Teste de nível|Test di livello|Test de niveau|Einstufungstest|Test poziomujący
+303|Nivel:|Nível:|Livello:|Niveau :|Stufe:|Poziom:
+304|Principiante|Iniciante|Principiante|Débutant|Anfänger|Początkujący
+305|Tabla de letras|Tabela de letras|Tabella delle lettere|Tableau des lettres|Buchstabentabelle|Tabela liter
+306|¿Cómo se lee esto?|Como se lê isto?|Come si legge?|Comment cela se lit-il ?|Wie liest man das?|Jak to się czyta?
+307|¿Qué número es este?|Que número é este?|Che numero è?|Quel est ce nombre ?|Welche Zahl ist das?|Jaka to liczba?
+308|Algunas partes de la letra no se trazaron. Sigue toda la forma gris.|Algumas partes da letra não foram traçadas. Siga toda a forma cinza.|Alcune parti della lettera non sono state tracciate. Segui tutta la forma grigia.|Certaines parties de la lettre n’ont pas été tracées. Suis toute la forme grise.|Einige Teile des Buchstabens fehlen noch. Folge der ganzen grauen Form.|Niektóre części litery nie zostały obrysowane. Podążaj za całym szarym kształtem.
+309|{n} letras memorizadas|{n} letras memorizadas|{n} lettere memorizzate|{n} lettres mémorisées|{n} Buchstaben gelernt|Zapamiętane litery: {n}
+310|¿Practicamos?|Vamos praticar?|Ci esercitiamo?|On s’exerce ?|Wollen wir üben?|Poćwiczymy?
+311|memorizado|memorizado|memorizzato|mémorisé|gelernt|zapamiętane
+312|aprendiendo|aprendendo|in corso|en cours|am Lernen|w trakcie nauki
+313|aún no|ainda não|non ancora|pas encore|noch nicht|jeszcze nie
+314|EN DIRECTO|NO AR|IN ONDA|À L’ANTENNE|AUF SENDUNG|NA ANTENIE
+315|Programa {n}|Programa {n}|Puntata {n}|Émission {n}|Sendung {n}|Audycja {n}
+316|Programa anterior|Programa anterior|Puntata precedente|Émission précédente|Vorherige Sendung|Poprzednia audycja
+317|Programa siguiente|Próximo programa|Puntata successiva|Émission suivante|Nächste Sendung|Następna audycja
+318|Diálogos de tu nivel, uno tras otro|Diálogos do seu nível, um após o outro|Dialoghi del tuo livello, uno dopo l’altro|Des dialogues à ton niveau, l’un après l’autre|Dialoge auf deiner Stufe, einer nach dem anderen|Dialogi na twoim poziomie, jeden po drugim
+319|Sin texto: solo escucha. Después vienen las preguntas|Sem texto: só ouça. Depois vêm as perguntas|Niente testo: ascolta e basta. Poi arrivano le domande|Pas de texte : écoute seulement. Les questions viennent après|Kein Text – nur zuhören. Danach kommen Fragen|Bez tekstu – tylko słuchaj. Potem będą pytania
+320|Radio|Rádio|Radio|Radio|Radio|Radio
+321|frases|frases|frasi|phrases|Sätze|zdań
+322|Puedes escuchar otra vez|Você pode ouvir de novo|Puoi riascoltare|Tu peux réécouter|Du kannst noch einmal hören|Możesz posłuchać ponownie
+323|¿Qué frase has oído?|Que frase você ouviu?|Quale frase hai sentito?|Quelle phrase as-tu entendue ?|Welchen Satz hast du gehört?|Które zdanie słyszałeś?
+324|¿Qué significa esta frase?|O que significa esta frase?|Che cosa significa questa frase?|Que veut dire cette phrase ?|Was bedeutet dieser Satz?|Co znaczy to zdanie?
+325|¿Quién lo dijo?|Quem disse isto?|Chi l’ha detto?|Qui a dit ça ?|Wer hat das gesagt?|Kto to powiedział?
+326|¡Programa de radio terminado!|Programa de rádio concluído!|Puntata finita!|Émission terminée !|Radiosendung geschafft!|Audycja ukończona!
+327|{n} preguntas respondidas correctamente|{n} perguntas respondidas corretamente|{n} risposte corrette|{n} questions réussies|{n} Fragen richtig beantwortet|Poprawne odpowiedzi: {n}
+328|Escuchar otra vez|Ouvir de novo|Riascolta|Réécouter|Noch einmal hören|Posłuchaj ponownie
+329|Toca la radio para escuchar otra vez|Toque no rádio para ouvir de novo|Tocca la radio per riascoltare|Touche la radio pour réécouter|Tippe auf das Radio, um noch einmal zu hören|Dotknij radia, aby posłuchać ponownie
+330|Revisar el audio|Verificar o áudio|Controlla l’audio|Vérifier l’audio|Audio prüfen|Sprawdź nagrania
+331|Toca para escuchar. Si suena mal, toca ✕.|Toque para ouvir. Se soar errado, toque em ✕.|Tocca per ascoltare. Se suona male, tocca ✕.|Touche pour écouter. Si le son est mauvais, touche ✕.|Tippe zum Hören. Klingt es falsch, tippe auf ✕.|Dotknij, aby posłuchać. Jeśli brzmi źle, dotknij ✕.
+332|Palabras|Palavras|Parole|Mots|Wörter|Słowa
+333|Números|Números|Numeri|Nombres|Zahlen|Liczby
+334|Versiones nuevas|Novas versões|Nuove versioni|Nouvelles versions|Neue Versionen|Nowe wersje
+335|Escucha cada una y elige la mejor.|Ouça cada uma e escolha a melhor.|Ascolta ognuna e scegli la migliore.|Écoute chacune et choisis la meilleure.|Hör dir alle an und wähle die beste.|Posłuchaj każdej i wybierz najlepszą.
+336|Todo el audio|Todo o áudio|Tutto l’audio|Tout l’audio|Alle Aufnahmen|Wszystkie nagrania
+337|Enviar resultados|Enviar resultados|Invia i risultati|Envoyer les résultats|Ergebnis senden|Wyślij wyniki
+338|Letras y lectura|Letras e leitura|Lettere e lettura|Lettres et lecture|Buchstaben und Lesen|Litery i czytanie
+339|Inglés|Inglês|Inglese|Anglais|Englisch|Angielski
+340|Ruso|Russo|Russo|Russe|Russisch|Rosyjski
+341|Coreano|Coreano|Coreano|Coréen|Koreanisch|Koreański
+342|Turco|Turco|Turco|Turc|Türkisch|Turecki
+343|Juego|Jogo|Gioco|Jeu|Spiel|Gra
+344|Tirachinas de letras|Estilingue de letras|Fionda delle lettere|Lance-pierre des lettres|Buchstabenschleuder|Proca literowa
+345|28 letras: oye el nombre de la letra y dispara a la correcta|28 letras: ouça o nome da letra e acerte a certa|28 lettere: ascolta il nome della lettera e colpisci quella giusta|28 lettres : écoute le nom de la lettre et vise la bonne|28 Buchstaben: Hör den Namen und triff den richtigen|28 liter: usłysz nazwę litery i traf we właściwą
+346|Muy pronto|Em breve|Presto|Bientôt|Demnächst|Wkrótce
+347|Lento|Devagar|Lento|Lent|Langsam|Wolno
+348|sección|seção|sezione|section|Abschnitt|dział
+349|Tiempo|Tempo|Tempo|Temps|Zeit|Czas
+350|El modo vacaciones está activado:|O modo férias está ligado:|La modalità vacanza è attiva:|Le mode vacances est activé :|Der Urlaubsmodus ist an:|Tryb urlopowy jest włączony:
+351|tu racha está congelada hasta entonces.|sua sequência está congelada até lá.|la tua serie è congelata fino ad allora.|ta série est gelée jusque-là.|bis dahin ist deine Serie eingefroren.|do tego czasu seria jest zamrożona.
+352|sabah al-jair|sabah al-khair|sabah al-khayr|sabah al-khayr|sabah al-chair|sabah al-chajr
+353|de ella|dela|di lei|à elle|ihr (weiblich)|jej (żeń.)
+354|y / luego|e / então|e / poi|et / puis|und / dann|i / potem
+355|con / en|com / em|con / in|avec / dans|mit / in|z / w
+356|para / a|para / a|per / a|pour / à|für / zu|dla / do
+357|artículo definido|artigo definido|articolo determinativo|article défini|bestimmter Artikel|przedimek określony
+358|Tu progreso se guarda sin conexión, solo en este teléfono. Si cambias de teléfono, guarda el código de abajo (por ejemplo, envíalo a «Mensajes guardados» de Telegram).|Seu progresso fica salvo offline, só neste celular. Se trocar de celular, guarde o código abaixo (por exemplo, envie-o para «Mensagens salvas» no Telegram).|I tuoi progressi sono salvati offline, solo su questo telefono. Se cambi telefono, salva il codice qui sotto (per esempio inviandolo ai «Messaggi salvati» di Telegram).|Ta progression est enregistrée hors ligne, uniquement sur ce téléphone. Si tu changes de téléphone, garde le code ci-dessous (par exemple dans les « Messages enregistrés » de Telegram).|Dein Fortschritt wird offline nur auf diesem Handy gespeichert. Wenn du das Handy wechselst, bewahre den Code unten auf (zum Beispiel in „Gespeichertes“ bei Telegram).|Postęp jest zapisany offline, tylko na tym telefonie. Przy zmianie telefonu zachowaj poniższy kod (na przykład wyślij go do „Zapisanych wiadomości” w Telegramie).
+359|Copia de seguridad de TilBil|Backup do TilBil|Backup di TilBil|Sauvegarde TilBil|TilBil-Sicherung|Kopia zapasowa TilBil
+360|Pega aquí el código para restaurar|Cole o código aqui para restaurar|Incolla qui il codice per ripristinare|Colle le code ici pour restaurer|Code zum Wiederherstellen hier einfügen|Wklej tutaj kod, aby przywrócić
+361|Código copiado. Guárdalo en un lugar seguro.|Código copiado. Guarde-o num lugar seguro.|Codice copiato. Conservalo in un posto sicuro.|Code copié. Garde-le en lieu sûr.|Code kopiert. Bewahre ihn sicher auf.|Kod skopiowany. Przechowuj go w bezpiecznym miejscu.
+362|¿Restaurar?|Restaurar?|Ripristinare?|Restaurer ?|Wiederherstellen?|Przywrócić?
+363|Tu progreso actual se sustituirá por el del código:|Seu progresso atual será substituído pelo do código:|I progressi attuali verranno sostituiti con quelli del codice:|Ta progression actuelle sera remplacée par celle du code :|Dein aktueller Fortschritt wird durch den im Code ersetzt:|Obecny postęp zostanie zastąpiony tym z kodu:
+364|lecciones.|lições.|lezioni.|leçons.|Lektionen.|lekcji.
+365|Sí, restaurar|Sim, restaurar|Sì, ripristina|Oui, restaurer|Ja, wiederherstellen|Tak, przywróć
+366|Código no válido|Código inválido|Codice non valido|Code invalide|Ungültiger Code|Nieprawidłowy kod
+367|Pega el código completo sin cambios.|Cole o código completo sem alterações.|Incolla il codice completo senza modifiche.|Colle le code complet sans le modifier.|Füge den vollständigen Code unverändert ein.|Wklej cały kod bez zmian.
+368|días de racha perdidos. Puedes recuperarla por 100 gemas en 2 días.|dias de sequência perdidos. Você pode recuperá-la por 100 gemas em até 2 dias.|giorni di serie persi. Puoi recuperarla per 100 gemme entro 2 giorni.|jours de série perdus. Tu peux la récupérer pour 100 gemmes sous 2 jours.|Tage Serie verloren. Du kannst sie innerhalb von 2 Tagen für 100 Edelsteine zurückholen.|dni serii utracone. Możesz ją odzyskać za 100 klejnotów w ciągu 2 dni.
+369|Uzbeko|Uzbeque|Uzbeco|Ouzbek|Usbekisch|Uzbecki
+370|¿Cuál es tu lengua materna?|Qual é a sua língua materna?|Qual è la tua lingua madre?|Quelle est ta langue maternelle ?|Was ist deine Muttersprache?|Jaki jest twój język ojczysty?
+371|¿Qué idioma quieres aprender?|Que idioma você quer aprender?|Quale lingua vuoi imparare?|Quelle langue veux-tu apprendre ?|Welche Sprache möchtest du lernen?|Jakiego języka chcesz się uczyć?
+372|¿Cuánto árabe sabes?|Quanto você sabe de árabe?|Quanto conosci l’arabo?|Quel est ton niveau en arabe ?|Wie gut kannst du Arabisch?|Jak dobrze znasz arabski?
+373|No sé nada|Não sei nada|Non lo conosco affatto|Je ne le connais pas du tout|Ich kann es gar nicht|Nie znam go wcale
+374|Empezaremos con las letras (Pre-A1)|Vamos começar pelas letras (Pre-A1)|Inizieremo dalle lettere (Pre-A1)|Nous commencerons par les lettres (Pre-A1)|Wir beginnen mit den Buchstaben (Pre-A1)|Zaczniemy od liter (Pre-A1)
+375|Conozco las letras y sé leer|Conheço as letras e sei ler|Conosco le lettere e so leggere|Je connais les lettres et je sais lire|Ich kenne die Buchstaben und kann lesen|Znam litery i umiem czytać
+376|Empezaremos con las primeras palabras (A1)|Vamos começar pelas primeiras palavras (A1)|Inizieremo dalle prime parole (A1)|Nous commencerons par les premiers mots (A1)|Wir beginnen mit den ersten Wörtern (A1)|Zaczniemy od pierwszych słów (A1)
+377|Sé palabras y frases sencillas|Sei palavras e frases simples|Conosco parole e frasi semplici|Je connais des mots et des phrases simples|Ich kann einfache Wörter und Sätze|Znam proste słowa i zdania
+378|Un test corto y seguimos desde A1+|Um teste curto e continuamos do A1+|Un breve test, poi continuiamo da A1+|Un petit test, puis nous continuerons à partir de A1+|Ein kurzer Test, dann geht es ab A1+ weiter|Krótki test, potem kontynuujemy od A1+
+379|Puedo mantener una conversación|Consigo conversar|So sostenere una conversazione|Je peux tenir une conversation|Ich kann ein Gespräch führen|Potrafię prowadzić rozmowę
+380|Un test corto y pasamos a los diálogos (A2)|Um teste curto e vamos aos diálogos (A2)|Un breve test, poi i dialoghi (A2)|Un petit test, puis les dialogues (A2)|Ein kurzer Test, dann die Dialoge (A2)|Krótki test, potem dialogi (A2)
+381|¿Qué alfabeto usamos?|Que alfabeto vamos usar?|Quale alfabeto usiamo?|Quel alphabet utiliser ?|Welches Alphabet sollen wir verwenden?|Jakiego alfabetu użyć?
+382|Elige tu nivel y adaptaremos las lecciones.|Escolha seu nível e ajustaremos as lições.|Scegli il tuo livello e adatteremo le lezioni.|Choisis ton niveau et nous adapterons les leçons.|Wähle deine Stufe, dann passen wir die Lektionen an.|Wybierz poziom, a dopasujemy lekcje.
+383|¡El tablero está listo!|O quadro está pronto!|La lavagna è pronta!|Le tableau est prêt !|Die Tafel ist bereit!|Tablica gotowa!
+384|Vamos, una lección: unas pocas palabras nuevas. ¡Solo 5 minutos!|Vamos, uma lição: algumas palavras novas. Só 5 minutos!|Dai, una lezione: qualche parola nuova. Solo 5 minuti!|Allez, une leçon : quelques nouveaux mots. Juste 5 minutes !|Komm, eine Lektion – ein paar neue Wörter. Nur 5 Minuten!|No dalej, jedna lekcja – kilka nowych słów. Tylko 5 minut!
+385|¡Salva tu racha!|Salve sua sequência!|Salva la tua serie!|Sauve ta série !|Rette deine Serie!|Uratuj swoją serię!
+386|Aún no has hecho la lección de hoy. Bastan 5 minutos.|Você ainda não fez a lição de hoje. Bastam 5 minutos.|Non hai ancora fatto la lezione di oggi. Bastano 5 minuti.|Tu n’as pas encore fait la leçon du jour. 5 minutes suffisent.|Du hast die heutige Lektion noch nicht gemacht. 5 Minuten reichen.|Dzisiejsza lekcja jeszcze czeka. Wystarczy 5 minut.
+387|12 preguntas. Tras 3 errores termina el test y empiezas en el punto adecuado para ti.|12 perguntas. Após 3 erros o teste acaba e você começa no ponto certo para você.|12 domande. Dopo 3 errori il test finisce e inizi dal punto giusto per te.|12 questions. Après 3 erreurs, le test s’arrête et tu commences au bon endroit pour toi.|12 Fragen. Nach 3 Fehlern endet der Test und du beginnst an der passenden Stelle.|12 pytań. Po 3 błędach test się kończy i zaczynasz od miejsca odpowiedniego dla ciebie.
+388|Práctica de pronunciación|Prática de pronúncia|Esercizio di pronuncia|Exercice de prononciation|Ausspracheübung|Ćwiczenie wymowy
+389|Escucha las palabras y dilas tú|Ouça as palavras e diga-as você|Ascolta le parole e dille tu|Écoute les mots et dis-les toi-même|Hör die Wörter und sprich sie selbst|Posłuchaj słów i powiedz je sam
+390|Práctica de escucha|Prática de escuta|Esercizio di ascolto|Exercice d’écoute|Hörübung|Ćwiczenie ze słuchu
+391|Solo el oído: escucha y encuentra|Só de ouvido: ouça e encontre|Solo orecchie: ascolta e trova|À l’oreille : écoute et trouve|Nur mit den Ohren: hören und finden|Tylko słuch: posłuchaj i znajdź
+392|Escuchar|Ouvir|Ascolta|Écouter|Anhören|Słuchaj
+393|Escucha, mira y repite. Toca una frase para oírla.|Ouça, olhe e repita. Toque numa frase para ouvi-la.|Ascolta, guarda e ripeti. Tocca una frase per sentirla.|Écoute, regarde et répète. Touche une phrase pour l’entendre.|Hören, ansehen, nachsprechen. Tippe auf einen Satz, um ihn zu hören.|Słuchaj, patrz i powtarzaj. Dotknij zdania, aby je usłyszeć.
+394|Radio TilBil|Rádio TilBil|Radio TilBil|Radio TilBil|TilBil-Radio|Radio TilBil
+395|Sin signos vocálicos|Sem sinais de vogais|Senza segni vocalici|Sans signes de voyelles|Ohne Vokalzeichen|Bez znaków samogłosek
+396|A partir del nivel B1, prueba a leer textos sin signos vocálicos: así se escriben los periódicos y libros árabes. Toca el botón «حـ».|A partir do nível B1, tente ler textos sem sinais de vogais: é assim que jornais e livros árabes são escritos. Toque no botão «حـ».|Dal livello B1 prova a leggere testi senza segni vocalici: così sono scritti giornali e libri arabi. Tocca il pulsante «حـ».|À partir du niveau B1, essaie de lire des textes sans signes de voyelles : c’est ainsi que sont écrits les journaux et les livres arabes. Touche le bouton « حـ ».|Versuche ab Stufe B1, Texte ohne Vokalzeichen zu lesen – so sind arabische Zeitungen und Bücher geschrieben. Tippe auf «حـ».|Od poziomu B1 próbuj czytać teksty bez znaków samogłosek – tak pisane są arabskie gazety i książki. Dotknij przycisku «حـ».
+397|Escucha el diálogo y consigue más del 60 % en la práctica: se abrirá la siguiente lección.|Ouça o diálogo e faça mais de 60% na prática: a próxima lição é liberada.|Ascolta il dialogo, poi supera il 60% nell’esercizio: si sblocca la lezione successiva.|Écoute le dialogue, puis obtiens plus de 60 % à l’exercice : la leçon suivante s’ouvre.|Hör den Dialog und erreiche in der Übung über 60 % – dann öffnet sich die nächste Lektion.|Posłuchaj dialogu, a potem zdobądź ponad 60% w ćwiczeniu – otworzy się następna lekcja.
+398|Elige la traducción de lo que has oído|Escolha a tradução do que ouviu|Scegli la traduzione di ciò che hai sentito|Choisis la traduction de ce que tu as entendu|Wähle die Übersetzung des Gehörten|Wybierz tłumaczenie tego, co słyszałeś
+399|Tu turno: di esto en árabe|Sua vez: diga isto em árabe|Tocca a te: dillo in arabo|À toi : dis cela en arabe|Du bist dran: Sag das auf Arabisch|Twoja kolej: powiedz to po arabsku
+400|La radio está vacía|O rádio está vazio|La radio è vuota|La radio est vide|Das Radio ist leer|Radio jest puste
+401|Abre primero algunos diálogos: la radio se hace con los que has abierto.|Abra alguns diálogos primeiro: o rádio é feito com os que você abriu.|Apri prima qualche dialogo: la radio è fatta con quelli che hai aperto.|Ouvre d’abord quelques dialogues : la radio est faite de ceux que tu as ouverts.|Öffne zuerst ein paar Dialoge – das Radio besteht aus den geöffneten.|Najpierw otwórz kilka dialogów – radio składa się z tych otwartych.
+402|Mostrar traducción|Mostrar tradução|Mostra traduzione|Afficher la traduction|Übersetzung zeigen|Pokaż tłumaczenie
+403|¡Estoy aprendiendo árabe con la app TilBil!|Estou aprendendo árabe com o app TilBil!|Sto imparando l’arabo con l’app TilBil!|J’apprends l’arabe avec l’application TilBil !|Ich lerne Arabisch mit der TilBil-App!|Uczę się arabskiego z aplikacją TilBil!
+404|¡He terminado una lección de árabe en TilBil!|Terminei uma lição de árabe no TilBil!|Ho finito una lezione di arabo su TilBil!|J’ai terminé une leçon d’arabe sur TilBil !|Ich habe eine Arabischlektion in TilBil abgeschlossen!|Ukończyłem lekcję arabskiego w TilBil!
+405|Idioma de la app|Idioma do app|Lingua dell’app|Langue de l’application|App-Sprache|Język aplikacji
+406|Solo funciona en la app de Android|Funciona só no app Android|Funziona solo nell’app Android|Fonctionne seulement dans l’application Android|Funktioniert nur in der Android-App|Działa tylko w aplikacji na Androida
+407|Escucha primero y toca «Déjame intentarlo». Oirás tu voz y el original, uno tras otro.|Ouça primeiro e toque em «Quero tentar». Sua voz e o original tocarão em seguida.|Prima ascolta, poi tocca «Provo io». Sentirai la tua voce e l’originale, una dopo l’altra.|Écoute d’abord, puis touche « J’essaie ». Tu entendras ta voix puis l’original.|Hör zuerst zu und tippe dann auf „Ich versuche es“. Deine Stimme und das Original werden nacheinander abgespielt.|Najpierw posłuchaj, potem dotknij „Spróbuję sam”. Usłyszysz kolejno swój głos i oryginał.
+408|¿Qué letra es esta?|Que letra é esta?|Che lettera è?|Quelle est cette lettre ?|Welcher Buchstabe ist das?|Jaka to litera?
+409|¿Cómo se dice en árabe?|Como se diz em árabe?|Come si dice in arabo?|Comment dit-on en arabe ?|Wie sagt man das auf Arabisch?|Jak to powiedzieć po arabsku?
+410|Traduce al árabe|Traduza para o árabe|Traduci in arabo|Traduis en arabe|Übersetze ins Arabische|Przetłumacz na arabski
+411|¿A qué letra pertenece esta forma?|A que letra pertence esta forma?|A quale lettera appartiene questa forma?|À quelle lettre appartient cette forme ?|Zu welchem Buchstaben gehört diese Form?|Do której litery należy ta forma?
+412|Aislada|Isolada|Isolata|Isolée|Einzeln|Osobno
+413|Al principio de la palabra|No início da palavra|All’inizio della parola|Au début du mot|Am Wortanfang|Na początku słowa
+414|En medio de la palabra|No meio da palavra|In mezzo alla parola|Au milieu du mot|In der Wortmitte|W środku słowa
+415|Al final de la palabra|No fim da palavra|Alla fine della parola|À la fin du mot|Am Wortende|Na końcu słowa
+416|Esta letra no se une a la siguiente.|Esta letra não se liga à seguinte.|Questa lettera non si lega a quella successiva.|Cette lettre ne se lie pas à la suivante.|Dieser Buchstabe verbindet sich nicht mit dem folgenden.|Ta litera nie łączy się z następną.
+417|Escribe en árabe lo que oyes|Digite em árabe o que você ouve|Scrivi in arabo ciò che senti|Écris en arabe ce que tu entends|Schreib auf Arabisch, was du hörst|Napisz po arabsku to, co słyszysz
+418|Escríbelo en árabe|Escreva em árabe|Scrivilo in arabo|Écris-le en arabe|Schreib es auf Arabisch|Napisz to po arabsku
+419|Los signos vocálicos (fatha, kasra, damma) no son obligatorios|Os sinais de vogais (fatha, kasra, damma) não são obrigatórios|I segni vocalici (fatha, kasra, damma) non sono obbligatori|Les signes de voyelles (fatha, kasra, damma) ne sont pas obligatoires|Vokalzeichen (Fatha, Kasra, Damma) sind nicht nötig|Znaki samogłosek (fatha, kasra, damma) nie są wymagane
+420|espacio|espaço|spazio|espace|Leerzeichen|spacja
+421|Traza la letra con el dedo|Trace a letra com o dedo|Traccia la lettera con il dito|Trace la lettre avec le doigt|Zeichne den Buchstaben mit dem Finger nach|Obrysuj literę palcem
+422|Ahora no puedo dibujar|Não posso desenhar agora|Ora non posso disegnare|Je ne peux pas dessiner maintenant|Ich kann gerade nicht zeichnen|Nie mogę teraz rysować
+423|¡Genial! La letra está bien dibujada.|Ótimo! A letra foi desenhada corretamente.|Ottimo! La lettera è disegnata bene.|Super ! La lettre est bien dessinée.|Super! Der Buchstabe ist richtig gezeichnet.|Świetnie! Litera narysowana poprawnie.
+424|Cubre más la forma gris de la letra.|Cubra mais a forma cinza da letra.|Copri di più la forma grigia della lettera.|Couvre davantage la forme grise de la lettre.|Decke mehr von der grauen Buchstabenform ab.|Zakryj większą część szarego kształtu litery.
+425|La línea se salió de la letra. Sigue el trazo gris.|A linha saiu da letra. Siga o traço cinza.|La linea è uscita dalla lettera. Segui la traccia grigia.|Le trait est sorti de la lettre. Suis le tracé gris.|Die Linie ging über den Buchstaben hinaus. Folge der grauen Spur.|Linia wyszła poza literę. Podążaj za szarym śladem.
+426|Grabar otra vez|Gravar de novo|Registra di nuovo|Réenregistrer|Neu aufnehmen|Nagraj ponownie
+427|Sin permiso para el micrófono|Sem permissão para o microfone|Nessun permesso per il microfono|Pas d’accès au micro|Keine Mikrofonberechtigung|Brak dostępu do mikrofonu
+428|Permite el acceso al micrófono para grabar tu pronunciación.|Permita o acesso ao microfone para gravar sua pronúncia.|Consenti l’accesso al microfono per registrare la tua pronuncia.|Autorise l’accès au micro pour enregistrer ta prononciation.|Erlaube den Mikrofonzugriff, um deine Aussprache aufzunehmen.|Zezwól na dostęp do mikrofonu, aby nagrać wymowę.
+429|Increíble|Incrível|Fantastico|Formidable|Fantastisch|Niesamowicie
+430|Debate|Discussão|Discussione|Débat|Diskussion|Dyskusja
+431|Expresión libre|Expressão livre|Espressione libera|Expression libre|Freier Ausdruck|Swobodna wypowiedź
+432|Frases cotidianas sencillas.|Frases simples do dia a dia.|Semplici frasi di ogni giorno.|Phrases simples du quotidien.|Einfache Alltagssätze.|Proste codzienne zwroty.
+433|Preguntas y respuestas sencillas.|Perguntas e respostas simples.|Domande e risposte semplici.|Questions et réponses simples.|Einfache Fragen und Antworten.|Proste pytania i odpowiedzi.
+434|Costumbres, pasado y planes.|Hábitos, passado e planos.|Abitudini, passato e progetti.|Habitudes, passé et projets.|Gewohnheiten, Vergangenheit und Pläne.|Zwyczaje, przeszłość i plany.
+435|Salud, restaurantes, trabajo y viajes.|Saúde, restaurantes, trabalho e viagens.|Salute, ristoranti, lavoro e viaggi.|Santé, restaurants, travail et voyages.|Gesundheit, Restaurants, Arbeit und Reisen.|Zdrowie, restauracje, praca i podróże.
+436|Experiencias, opiniones, condiciones y sentimientos.|Experiências, opiniões, condições e sentimentos.|Esperienze, opinioni, condizioni e sentimenti.|Expériences, opinions, conditions et sentiments.|Erfahrungen, Meinungen, Bedingungen und Gefühle.|Doświadczenia, opinie, warunki i uczucia.
+437|Entrevistas de trabajo, tecnología, comercio y cultura.|Entrevistas de emprego, tecnologia, comércio e cultura.|Colloqui di lavoro, tecnologia, commercio e cultura.|Entretiens d’embauche, technologie, commerce et culture.|Vorstellungsgespräche, Technik, Handel und Kultur.|Rozmowy o pracę, technologia, handel i kultura.
+438|Debatir temas complejos.|Discutir temas complexos.|Discutere di temi complessi.|Discuter de sujets complexes.|Über komplexe Themen diskutieren.|Dyskusje na złożone tematy.
+439|Expresar ideas con libertad y precisión.|Expressar ideias com liberdade e precisão.|Esprimere idee con libertà e precisione.|Exprimer des idées librement et avec précision.|Gedanken frei und genau ausdrücken.|Swobodne i precyzyjne wyrażanie myśli.

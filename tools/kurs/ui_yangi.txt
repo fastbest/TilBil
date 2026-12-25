@@ -10,3 +10,15 @@ Muhokama va yozish | Обсуждение и письмо | Tartışma ve yazma 
 Matnga koʻra bu toʻgʻrimi? | Верно ли это по тексту? | Metne göre bu doğru mu? | Is this true according to the text? | Мәтін бойынша бұл дұрыс па? | Текст боюнча бул туурабы? | Мувофиқи матн ин дуруст аст?
 Toʻgʻri | Верно | Doğru | True | Дұрыс | Туура | Дуруст
 Gapni tuzing | Составьте предложение | Cümleyi kurun | Build the sentence | Сөйлем құраңыз | Сүйлөм түзүңүз | Ҷумла созед
+Hikoyalar | Рассказы | Hikâyeler | Stories | Әңгімелер | Аңгемелер | Ҳикояҳо
+20 ta qisqa hikoya: osondan qiyinga | 20 коротких рассказов: от простого к сложному | 20 kısa hikâye: kolaydan zora | 20 short stories, from easy to hard | 20 қысқа әңгіме: оңайдан қиынға | 20 кыска аңгеме: оңойдон кыйынга | 20 ҳикояи кӯтоҳ: аз осон ба душвор
+Hikoyani oʻqing, soʻzni bossangiz tarjimasi chiqadi. Keyin savollarga javob bering. | Читайте рассказ: нажмите на слово, чтобы увидеть перевод. Затем ответьте на вопросы. | Hikâyeyi okuyun, kelimeye dokununca çevirisi çıkar. Sonra soruları cevaplayın. | Read the story and tap a word to see its translation. Then answer the questions. | Әңгімені оқыңыз, сөзді бассаңыз, аудармасы шығады. Содан кейін сұрақтарға жауап беріңіз. | Аңгемени окуңуз, сөздү бассаңыз, котормосу чыгат. Анан суроолорго жооп бериңиз. | Ҳикояро хонед, калимаро пахш кунед, тарҷумааш мебарояд. Баъд ба саволҳо ҷавоб диҳед.
+Yangi soʻzlar | Новые слова | Yeni kelimeler | New words | Жаңа сөздер | Жаңы сөздөр | Калимаҳои нав
+Savollarga oʻtish | К вопросам | Sorulara geç | Go to the questions | Сұрақтарға өту | Суроолорго өтүү | Ба саволҳо гузаштан
+Savolga javob bering | Ответьте на вопрос | Soruyu cevaplayın | Answer the question | Сұраққа жауап беріңіз | Суроого жооп бериңиз | Ба савол ҷавоб диҳед
+Hikoyaga koʻra bu toʻgʻrimi? | Верно ли это по рассказу? | Hikâyeye göre bu doğru mu? | Is this true according to the story? | Әңгіме бойынша бұл дұрыс па? | Аңгеме боюнча бул туурабы? | Мувофиқи ҳикоя ин дуруст аст?
+Avval nima boʻldi? Gaplarni tartib bilan bosing | Что было сначала? Нажимайте предложения по порядку | Önce ne oldu? Cümlelere sırayla dokunun | What happened first? Tap the sentences in order | Алдымен не болды? Сөйлемдерді ретімен басыңыз | Адегенде эмне болду? Сүйлөмдөрдү ирети менен басыңыз | Аввал чӣ шуд? Ҷумлаҳоро бо навбат пахш кунед
+Hikoya tugadi! | Рассказ окончен! | Hikâye bitti! | Story complete! | Әңгіме аяқталды! | Аңгеме бүттү! | Ҳикоя тамом шуд!
+Keyingi hikoya | Следующий рассказ | Sonraki hikâye | Next story | Келесі әңгіме | Кийинки аңгеме | Ҳикояи оянда
+Hikoyada shunday yozilgan: | В рассказе сказано: | Hikâyede şöyle yazıyor: | The story says: | Әңгімеде былай жазылған: | Аңгемеде мындай жазылган: | Дар ҳикоя чунин навишта шудааст:
+Tarjimani koʻrsatish yoki yashirish | Показать или скрыть перевод | Çeviriyi göster veya gizle | Show or hide the translation | Аударманы көрсету немесе жасыру | Котормону көрсөтүү же жашыруу | Нишон додан ё пинҳон кардани тарҷума

@@ -1,0 +1,446 @@
+# shakllar (harakatsiz; مِن / مَن bundan mustasno) | uz | tr | ru | en | kk | ky | tg
+كَرِيم سلمي عُمَر احمد يوسف سامي هُدَى ناديه ليلي ماجد حَسَن رامي دينا مريم طارق ريم نَبِيل | ism (kishi nomi) | kişi adı | имя человека | a person's name | кісі есімі | кишинин ысымы | номи шахс
+مِن | -dan | -den, -dan | из, от, с | from, of | -дан, -ден | -дан, -ден | аз
+مَن | kim, kimki | kim, kimse | кто, тот кто | who, whoever | кім | ким | кӣ, касе ки
+منه منها منهما | undan, ulardan | ondan, onlardan | от него, от неё, из них | from it, of them | одан, олардан | андан, алардан | аз он, аз онҳо
+مما | ...dan (nimadanki) | -dığından | чем, из того что | than what, from what | ...нен, ...ден | ...дан | аз он чи
+الي | -ga, sari | -e, -a (doğru) | к, в | to | -ға, -ге | -га, -ге | ба, ба сӯи
+اليه | unga, uning oldiga | ona, ona doğru | к нему | to him | оған | ага | ба ӯ
+في | -da, ichida | -de, içinde | в | in | -да, ішінде | -да, ичинде | дар
+فيه فيها | unda, ichida | onda, içinde | в нём, в ней | in it | онда, ішінде | анда, ичинде | дар он
+علي | ustida, -ga | üstünde, -e | на | on | үстінде | үстүндө | дар рӯи, бар
+عليها عليه | uning ustida | onun üstünde | на нём, на ней | on it | оның үстінде | анын үстүндө | дар рӯи он
+عن | haqida, -dan | hakkında, -den | о, от | about, from | туралы, -дан | тууралуу, -дан | дар бораи, аз
+مع | bilan | ile, birlikte | с, вместе с | with | бірге, -мен | менен, бирге | бо, ҳамроҳи
+معه | u bilan, yonida | onunla, yanında | с ним | with him | онымен, қасында | аны менен, жанында | бо ӯ
+معنا | biz bilan | bizimle | с нами | with us | бізбен | биз менен | бо мо
+له | unga, uning | ona, onun | ему, у него | to him, his | оған, оның | ага, анын | ба ӯ, аз они ӯ
+لهما | ularga (ikkoviga) | o ikisine | им двоим | to the two of them | екеуіне | экөөнө | ба ҳардуяшон
+لك | senga, sening | sana, senin | тебе, твой | to you, yours | саған, сенің | сага, сенин | ба ту, аз они ту
+به بها | u bilan, unga | onunla, ona | им, ей, с ним | with it, by it | онымен | аны менен | бо он
+بك | sen bilan, senga | seninle, sana | с тобой, тебе | with you | сенімен, саған | сени менен, сага | бо ту
+بلا | -siz | -siz, olmadan | без | without | -сыз, -сіз | -сыз, -сиз | бе
+سوي | faqat, -dan boshqa | yalnızca, -den başka | кроме, лишь | only, except | тек, -дан басқа | гана, -дан башка | ба ҷуз, танҳо
+لا | yoʻq, emas | hayır, -me, -ma | нет, не | no, not | жоқ, емес | жок, эмес | не, на
+لم | ...madi (oʻtgan inkor) | -medi (geçmiş olumsuz) | не (в прошлом) | did not | ...мады, ...меді | ...ган жок | на- (дар гузашта)
+لن | hech ...maydi (kelasi inkor) | -meyecek (gelecek olumsuz) | не (в будущем) | will not | ...майды (келер шақ) | ...байт (келер чак) | на- (дар оянда)
+قد | (tugagan ish belgisi) | (bitmiş iş belirtir) | уже (завершённость) | already, had | (аяқталған іс белгісі) | (бүткөн иштин белгиси) | (нишонаи кори анҷомёфта)
+فقد | chunki, darhaqiqat | çünkü, gerçekten | ведь, потому что | for, indeed | өйткені, шынында | анткени, чындап эле | зеро, дар ҳақиқат
+هل | ...mi? (soʻroq) | mı, mi? | ли? | (yes/no question) | ма, ме? | -бы, -би? | оё?
+ما ماذا | nima; nimaki | ne; şey | что; то что | what | не | эмне | чӣ
+لماذا | nega | neden, niçin | почему | why | неге | эмнеге | чаро
+كيف | qanday | nasıl | как | how | қалай, қандай | кандай, кантип | чӣ тавр
+متي | qachon | ne zaman | когда | when | қашан | качан | кай
+اين | qayerda | nerede | где | where | қайда | кайда | куҷо
+يا | ey (murojaat) | ey, hey (seslenme) | о! (обращение) | O, hey (address) | әй (қаратпа) | эй (кайрылуу) | эй (муроҷиат)
+ان انه انها انهما | ...ki, ekani | ki, olduğu(nu) | что (союз) | that | деп, екенін | деп, экенин | ки, ки ӯ
+لان لانه لانها | chunki | çünkü | потому что | because | өйткені | анткени | зеро, чунки
+لكن لكنه لكنها لكني | lekin | ama, fakat | но | but | бірақ | бирок | аммо
+بل | balki, aksincha | aksine, bilakis | а, напротив | but rather | керісінше | тескерисинче | балки
+اذا | agar | eğer, -ince | если | if, when | егер | эгер | агар
+اذن | unda, demak | öyleyse | тогда, значит | then, so | онда, демек | анда, демек | пас
+ثم | keyin, soʻng | sonra | потом | then | содан кейін | анан | баъд
+بينما | ...ayotganda | -iken, -irken | в то время как | while | ...жатқанда | ...жатканда | ҳангоме ки
+عندما | ...ganda | -diğinde | когда | when | ...ғанда | ...ганда | вақте ки
+عند | -da, oldida | -de, yanında | у, при | at, by | жанында, -да | жанында, -да | дар назди
+عنده عندها | unda (bor) | onda (var) | у него, у неё | he has, she has | онда (бар) | анда (бар) | ӯ дорад
+عندي | menda (bor) | bende (var) | у меня | I have | менде (бар) | менде (бар) | ман дорам
+بعد | keyin | sonra | после | after | кейін | кийин | пас аз
+قبل | oldin | önce | до, перед | before | бұрын, дейін | мурун, чейин | пеш аз
+بين | orasida | arasında | между | between | арасында | арасында | дар байни
+تحت | tagida | altında | под | under | астында | астында | дар таги
+فوق | ustida, tepasida | üstünde | над, на | above, on | үстінде | үстүндө | дар болои
+خلف | orqasida | arkasında | за, позади | behind | артында | артында | дар паси
+امام | oldida | önünde | перед | in front of | алдында | алдында | дар пеши
+حول | atrofida | çevresinde | вокруг | around | айналасында | айланасында | дар атрофи
+خلال | ichida, davomida | içinde, boyunca | в течение | within, during | ішінде | ичинде | дар давоми
+هذا هذه | bu | bu | это, этот | this | бұл | бул | ин
+ذلك تلك | oʻsha, u | o, şu | тот, та | that | сол, ана | ошол, тигил | он
+التي الذي | qaysiki, ...gan | ki o, -en | который, которая | which, who | қайсы, ...ған | кайсы, ...ган | ки, он ки
+هو | u (erkak) | o (erkek) | он | he | ол (ер) | ал (эркек) | ӯ (мард)
+هي | u (ayol) | o (kadın) | она | she | ол (әйел) | ал (аял) | ӯ (зан)
+انا | men | ben | я | I | мен | мен | ман
+انت | sen | sen | ты | you | сен | сен | ту
+كل كلها | har, hamma, butun | her, bütün | каждый, весь | every, all | әр, бүкіл | ар, бүт | ҳар, тамоми
+جميع جميعا | hamma | herkes, bütün | все | everyone, all | бәрі | баары | ҳама
+احد احدا | bir kishi, birortasi | biri, kimse | кто-то, один из | someone, one of | біреу, біреуі | бирөө, бири | касе, яке аз
+احدهما | ikkovidan biri | ikisinden biri | один из двух | one of the two | екеуінің бірі | экөөнүн бири | яке аз ҳарду
+آخَر | boshqa | başka | другой | other, another | басқа | башка | дигар
+اخري | boshqa, yana bir | başka, bir daha | другая, ещё одна | another | басқа, тағы бір | башка, дагы бир | дигар, боз як
+اخرين | boshqalar | başkaları | другие | others | басқалар | башкалар | дигарон
+غير | boshqa, emas | başka, değil | другой, не | other than, not | басқа | башка | ғайр аз, дигар
+نفس | oʻzi, xuddi shu | kendisi, aynı | сам, тот же | same, self | өзі, дәл сол | өзү, ошол эле | худ, ҳамон
+انفس | oʻzlari | kendileri | сами, себя | themselves | өздері | өздөрү | худашон
+وحده وحدها | yolgʻiz oʻzi | tek başına | один, в одиночку | alone | жалғыз өзі | жалгыз өзү | танҳо
+مثل مثله | oʻxshash, kabi | gibi, benzeri | подобный, как | like, similar | сияқты, ұқсас | сыяктуу, окшош | монанди
+ذات | bir (kuni) | bir (gün) | однажды | one (day) | бір (күні) | бир (күнү) | як (рӯз)
+فقط | faqat | sadece | только | only | тек, ғана | гана | танҳо
+ايضا | ham | de, da, ayrıca | тоже | also, too | да, де | да, де | ҳам, низ
+جدا | juda | çok | очень | very | өте | абдан | хеле
+تماما | butunlay, roppa-rosa | tamamen, tam | совсем, ровно | completely, exactly | мүлде, дәл | таптакыр, так | тамоман, расо
+فعلا | haqiqatan | gerçekten | действительно | really | шынымен | чын эле | воқеан
+ابدا | hech qachon, aslo | asla | никогда | never, ever | ешқашан | эч качан | ҳаргиз
+مرارا | qayta-qayta | defalarca | много раз | again and again | қайта-қайта | кайра-кайра | борҳо
+قليلا قليل | biroz, oz | biraz, az | немного | a little | біраз, аз | бир аз | каме
+كثير كثيره كثيرا | koʻp | çok | много | much, many | көп | көп | бисёр
+اكثر | koʻproq | daha çok | больше | more | көбірек | көбүрөөк | бештар
+نعم | ha | evet | да | yes | иә | ооба | бале
+شكرا | rahmat | teşekkürler | спасибо | thank you | рақмет | рахмат | раҳмат
+اسف | uzr soʻrayman | özür dilerim | извините | sorry | кешіріңіз | кечириңиз | бубахшед
+تفضل | marhamat | buyurun | пожалуйста, прошу | please, here you are | келіңіз, мархабат | кел, марахабат | марҳамат
+اهلا | xush kelibsiz | hoş geldiniz | добро пожаловать | hello, welcome | қош келдіңіз | кош келиңиз | хуш омадед
+فضلك | (min fadlik) iltimos | (min fadlik) lütfen | (мин фадлик) пожалуйста | (min fadlik) please | (мин фадлик) өтінемін | (мин фадлик) суранам | (мин фазлик) лутфан
+مهل | shoshmaslik | acele etmeme | неспешность | slowness, ease | асықпау | шашпоо | оҳистагӣ
+مضض | istamaslik | isteksizlik | неохота | reluctance | құлықсыздық | каалабоо | бемайлӣ
+هنا | bu yerda | burada | здесь | here | осында | ушул жерде | ин ҷо
+الان | hozir, endi | şimdi | сейчас, теперь | now | қазір, енді | азыр, эми | ҳозир, акнун
+اليوم | bugun; kun | bugün; gün | сегодня; день | today; day | бүгін; күн | бүгүн; күн | имрӯз; рӯз
+يوم يوما | kun | gün | день | day | күн | күн | рӯз
+ايام | kunlar | günler | дни | days | күндер | күндөр | рӯзҳо
+غدا | ertaga | yarın | завтра | tomorrow | ертең | эртең | пагоҳ, фардо
+صباح صباحا | ertalab, tong | sabah | утро | morning | таң, таңертең | таң, эртең менен | саҳар, субҳ
+مساء | kechqurun | akşam | вечер | evening | кеш | кеч | бегоҳӣ
+ليله | kecha, tun | gece | ночь | night | түн | түн | шаб
+اسبوع | hafta | hafta | неделя | week | апта | жума, апта | ҳафта
+شهر | oy | ay | месяц | month | ай | ай | моҳ
+سنوات سنين | yillar | yıllar | годы | years | жылдар | жылдар | солҳо
+شتاء | qish | kış | зима | winter | қыс | кыш | зимистон
+سبت | shanba | cumartesi | суббота | Saturday | сенбі | ишемби | шанбе
+جمعه | juma | cuma | пятница | Friday | жұма | жума | ҷумъа
+ساعه | soat | saat | час, часы | hour, watch, clock | сағат | саат | соат
+ساعات | soatlar | saatler | часы | hours, watches | сағаттар | сааттар | соатҳо
+ساعت | soat | saat | час, часы | hour, watch | сағат | саат | соат
+ساعتين | ikki soat | iki saat | два часа | two hours | екі сағат | эки саат | ду соат
+دقيقه | daqiqa | dakika | минута | minute | минут | мүнөт | дақиқа
+دقيقتين | ikki daqiqa | iki dakika | две минуты | two minutes | екі минут | эки мүнөт | ду дақиқа
+دقائق | daqiqalar | dakikalar | минуты | minutes | минуттар | мүнөттөр | дақиқаҳо
+وقت | vaqt | zaman, vakit | время | time | уақыт | убакыт | вақт
+بدايه | boshlanish | başlangıç | начало | beginning | басы | башы | оғоз
+منتصف | oʻrta | orta | середина | middle | ортасы | ортосу | миёна
+نصف | yarim | yarım | половина | half | жарты | жарым | ним, нисф
+ضعف | ikki baravar | iki katı | вдвое больше | double | екі есе | эки эсе | ду баробар
+واحد واحده | bitta, bir | bir, bir tane | один | one | бір | бир | як
+اول | birinchi, dastlabki | ilk, birinci | первый | first | алғашқы, бірінші | биринчи | аввал, якум
+اولي | birinchi | birinci, ilk | первая | first | бірінші | биринчи | аввал, якум
+ثاني ثانيه | ikkinchi | ikinci | второй, вторая | second | екінші | экинчи | дуюм
+ثلاث ثلاثه | uch | üç | три | three | үш | үч | се
+رابع | toʻrtinchi | dördüncü | четвёртый | fourth | төртінші | төртүнчү | чорум
+خمسه | besh | beş | пять | five | бес | беш | панҷ
+سبعه | yetti | yedi | семь | seven | жеті | жети | ҳафт
+تسعه تاسعه | toʻqqiz, toʻqqizinchi | dokuz, dokuzuncu | девять, девятый | nine, ninth | тоғыз, тоғызыншы | тогуз, тогузунчу | нӯҳ, нӯҳум
+عشر عشره | oʻn | on | десять | ten | он | он | даҳ
+اخير | oxirgi | son | последний | last | соңғы | акыркы | охирин
+قادم | kelasi | gelecek | следующий, будущий | next, coming | келесі | кийинки | оянда
+تالي | keyingi | ertesi, sonraki | следующий | following, next | келесі | кийинки | баъдӣ
+اب ابي | ota | baba | отец | father | әке | ата | падар
+أَم | yoki (savolda) | yoksa, veya | или (в вопросе) | or (in a question) | ма, әлде | же, белем | ё (дар савол)
+أُم امي امه | ona | anne | мать | mother | ана | апа, эне | модар
+اخي اخ | aka-uka | erkek kardeş | брат | brother | аға, іні | ага, ини | бародар
+اخت | opa-singil | kız kardeş | сестра | sister | әпке, қарындас | эже, карындаш | хоҳар
+ابنت ابْنَة | qiz (farzand) | kız (evlat) | дочь | daughter | қыз (бала) | кыз (бала) | духтар
+زوجت زوجه | xotin | eş (kadın) | жена | wife | әйелі | аялы | зан, ҳамсар
+حفيد | nabira | torun | внук | grandson | немере | небере | набера
+جدي جد | bobo | dede | дедушка | grandfather | ата | чоң ата | бобо
+عم | amaki | amca | дядя | uncle | аға | аба, аке | амак
+عائله | oila | aile | семья | family | отбасы | үй-бүлө | оила
+اطفال | bolalar | çocuklar | дети | children | балалар | балдар | кӯдакон
+رجل رجلا | erkak kishi | adam | мужчина, человек | man | ер кісі | эркек киши | мард
+رجلان رجلين | ikki kishi | iki adam | двое мужчин | two men | екі кісі | эки киши | ду мард
+امراه مراه | ayol | kadın | женщина | woman | әйел | аял | зан
+ناس | odamlar | insanlar | люди | people | адамдар, жұрт | адамдар, эл | мардум
+اهل | ahli, aholi | halk, ahali | жители | people, residents | тұрғындар | эл, тургундар | аҳолӣ
+ماره | oʻtkinchilar | yoldan geçenler | прохожие | passers-by | өткен-кеткендер | өткөндөр | роҳгузарон
+صديق | doʻst | arkadaş | друг | friend | дос | дос | дӯст
+صديقان صديقتين | ikki doʻst | iki arkadaş | двое друзей | two friends | екі дос | эки дос | ду дӯст
+جيران | qoʻshnilar | komşular | соседи | neighbours | көршілер | кошуналар | ҳамсояҳо
+معلم | oʻqituvchi | öğretmen | учитель | teacher | мұғалім | мугалим | муаллим
+طلاب | oʻquvchilar | öğrenciler | ученики | students | оқушылар | окуучулар | шогирдон
+طبيب | shifokor | doktor | врач | doctor | дәрігер | доктур | духтур
+مرضي | bemorlar | hastalar | больные | patients, the sick | науқастар | оорулуулар | беморон
+مدير | direktor, rahbar | müdür | директор | manager | директор | директор | мудир, директор
+موظفه موظفون | xodima, xodimlar | çalışan(lar) | сотрудница, сотрудники | employee(s) | қызметкер(лер) | кызматкер(лер) | корманд(он)
+اعمال | ishlar, biznes | işler, iş dünyası | дела, бизнес | business | істер, бизнес | иштер, бизнес | корҳо, тиҷорат
+طباخ | oshpaz | aşçı | повар | cook | аспаз | ашпоз | ошпаз
+وكيل | vakil | temsilci | представитель | agent | өкіл | өкүл | намоянда
+متسلق متسلقين | alpinist(lar) | dağcı(lar) | альпинист(ы) | climber(s) | альпинист(ер) | альпинист(тер) | кӯҳнавард(он)
+مترجمه | tarjimon (ayol) | tercüman (kadın) | переводчица | interpreter (woman) | аудармашы (әйел) | котормочу (аял) | тарҷумон (зан)
+زبائن | xaridorlar | müşteriler | покупатели | customers | сатып алушылар | кардарлар | харидорон
+بيت | uy | ev | дом | house, home | үй | үй | хона
+مدرسه | maktab | okul | школа | school | мектеп | мектеп | мактаб
+مدينه | shahar | şehir | город | city | қала | шаар | шаҳр
+قريت | qishloq | köy | деревня | village | ауыл | айыл | деҳа
+قريتان قريتين | ikki qishloq | iki köy | две деревни | two villages | екі ауыл | эки айыл | ду деҳа
+احياء | mahallalar | mahalleler | кварталы | neighbourhoods | махаллалар | конуштар | маҳаллаҳо
+مكان | joy | yer | место | place | жер, орын | жер, орун | ҷой
+وسط | oʻrta, markaz | orta, merkez | центр, середина | centre, middle | орталық | борбор, ортосу | марказ, миёна
+مصنع | fabrika, zavod | fabrika | фабрика, завод | factory | фабрика, зауыт | фабрика, завод | фабрика, корхона
+مستشفي | kasalxona | hastane | больница | hospital | аурухана | оорукана | беморхона
+مطعم | restoran, oshxona | restoran | ресторан | restaurant | мейрамхана | ресторан | тарабхона
+مقهي | qahvaxona | kahvehane, kafe | кофейня, кафе | café | кофехана | кофекана | қаҳвахона
+مطبخ | oshxona | mutfak | кухня | kitchen | ас үй | ашкана | ошхона
+قاعه | zal | salon | зал | hall | зал | зал | толор
+مدخل | kirish joyi | giriş | вход | entrance | кіреберіс | кире бериш | даромадгоҳ
+سرير | karavot | yatak | кровать | bed | төсек | керебет | кат
+كرسيا كرسي | stul | sandalye | стул | chair | орындық | отургуч | курсӣ
+سله | savat | sepet | корзина | basket | себет | себет | сабад
+وعاء | idish | kap | посуда, миска | bowl | ыдыс | идиш | зарф
+سياره | mashina | araba | машина | car | көлік, машина | унаа, машина | мошин
+اجره | (sayyoratu ujra) taksi; haq | (seyyâretü ücra) taksi; ücret | (сайярату уджра) такси; плата | (sayyarat ujra) taxi; fare | такси; ақы | такси; акы | такси; музд
+شاحنه | yuk mashinasi | kamyon | грузовик | truck | жүк көлігі | жүк ташуучу унаа | мошини боркаш
+قطار | poyezd | tren | поезд | train | пойыз | поезд | қатор, поезд
+انترنت | internet | internet | интернет | internet | интернет | интернет | интернет
+هواتف | telefonlar | telefonlar | телефоны | phones | телефондар | телефондор | телефонҳо
+هاتفيهما | ikkovining telefoni | ikisinin telefonları | их телефоны | their two phones | екеуінің телефондары | экөөнүн телефондору | телефонҳои ҳардуяшон
+ملابس | kiyim | giysi | одежда | clothes | киім | кийим | либос
+نقود | pul | para | деньги | money | ақша | акча | пул
+مال | pul, mol-mulk | para, mal | деньги | money | ақша | акча | пул
+ثمن | narx | fiyat | цена | price | баға | баа | нарх
+سعر | narx | fiyat | цена | price | баға | баа | нарх
+شاي | choy | çay | чай | tea | шай | чай | чой
+حليب | sut | süt | молоко | milk | сүт | сүт | шир
+بيض | tuxum | yumurta | яйца | eggs | жұмыртқа | жумуртка | тухм
+حلوي حلوه | shirinlik, shirin | tatlı | сладости, сладкий | dessert, sweet | тәтті | таттуу | ширинӣ, ширин
+مالحه مالح | shoʻr | tuzlu | солёный | salty | тұзды | туздуу | шӯр
+ماء | suv | su | вода | water | су | суу | об
+ملاعق | qoshiqlar | kaşıklar | ложки | spoons | қасықтар | кашыктар | қошуқҳо
+اكياس | xaltalar | poşetler | пакеты | bags | пакеттер | баштыктар | халтаҳо
+علب | qutilar | kutular | коробки | boxes | қораптар | кутулар | қуттиҳо
+علبتان | ikki quti | iki kutu | две банки, коробки | two boxes | екі қорап | эки куту | ду қуттӣ
+صناديق | qutilar, sandiqlar | kutular, sandıklar | коробки, сундуки | boxes | қораптар, сандықтар | кутулар, сандыктар | қуттиҳо, сандуқҳо
+صندوق صندوقا | quti, sandiq | kutu, sandık | коробка, сундук | box | қорап, сандық | куту, сандык | қуттӣ, сандуқ
+كتاب كتابا | kitob | kitap | книга | book | кітап | китеп | китоб
+كُتُب | kitoblar | kitaplar | книги | books | кітаптар | китептер | китобҳо
+ورقه ورق | qogʻoz | kâğıt | бумага, листок | paper | қағаз | кагаз | қоғаз
+اوراق | qogʻozlar, hujjatlar | kâğıtlar, belgeler | бумаги, документы | papers | қағаздар, құжаттар | кагаздар | қоғазҳо, ҳуҷҷатҳо
+صفحات | sahifalar | sayfalar | страницы | pages | беттер | барактар | саҳифаҳо
+سطر | satr | satır | строка | line | жол | сап | сатр
+كلمات | soʻzlar | kelimeler | слова | words | сөздер | сөздөр | калимаҳо
+لغه | til | dil | язык | language | тіл | тил | забон
+اسم | ism | isim | имя | name | есім, ат | ат, ысым | ном
+مقالا مقال مقالات | maqola | yazı, makale | статья | article | мақала | макала | мақола
+رسائل | xatlar | mektuplar | письма | letters | хаттар | каттар | мактубҳо
+قصه | hikoya, voqea | hikâye | история, рассказ | story | әңгіме, оқиға | окуя, аңгеме | қисса
+قصصا قصص | hikoyalar | hikâyeler | рассказы, истории | stories | әңгімелер | окуялар | қиссаҳо
+صوت صوتا | ovoz, tovush | ses | голос, звук | voice, sound | дауыс, дыбыс | үн, добуш | овоз, садо
+ضحكات | kulgilar | kahkahalar | смех | laughter | күлкі | күлкү | хандаҳо
+نقاشات | bahslar | tartışmalar | споры, обсуждения | discussions | пікірталастар | талкуулар | баҳсҳо
+العاب | oʻyinlar | oyunlar | игры | games | ойындар | оюндар | бозиҳо
+هدايا | sovgʻalar | hediyeler | подарки | gifts | сыйлықтар | белектер | туҳфаҳо
+رفا | javon, tokcha | raf | полка | shelf | сөре | текче | раф
+اطارا اطار | ramka | çerçeve | рамка | frame | жақтау | алкак | чорчӯба
+اله الت | asbob, apparat | alet, makine | аппарат, прибор | machine, device | аппарат, құрал | аппарат, шайман | аппарат, асбоб
+تصوير | suratga olish | fotoğraf çekme | съёмка | photography | суретке түсіру | сүрөткө тартуу | суратгирӣ
+جائزه | mukofot | ödül | приз, награда | prize | жүлде | байге, сыйлык | ҷоиза
+خشب خشبي اخشاب | yogʻoch | ahşap, kereste | дерево, деревянный | wood, wooden | ағаш | жыгач | чӯб, чӯбин
+جسور | koʻpriklar | köprüler | мосты | bridges | көпірлер | көпүрөлөр | пулҳо
+اقمشه | matolar | kumaşlar | ткани | fabrics | маталар | кездемелер | матоъҳо
+احذيه | poyabzallar | ayakkabılar | обувь | shoes | аяқ киімдер | бут кийимдер | пойафзолҳо
+كميه | miqdor | miktar | количество | quantity | мөлшер | өлчөм, саны | миқдор
+تجارت تجاره | savdo | ticaret | торговля | trade, business | сауда | соода | тиҷорат
+ظروف | sharoit | koşullar | условия, обстоятельства | circumstances | жағдай | шарттар, абал | шароит
+طريقه | usul, yoʻl | yol, yöntem | способ, путь | way | жол, тәсіл | жол, ыкма | роҳ, усул
+خطا خطؤ | xato | hata | ошибка | mistake | қате | ката | хато
+حقيقه | haqiqat | gerçek | правда | truth | шындық | чындык | ҳақиқат
+سبب | sabab | sebep | причина | reason | себеп | себеп | сабаб
+حاجه | ehtiyoj | ihtiyaç | нужда, потребность | need | қажеттілік | муктаждык | эҳтиёҷ
+لطف | muloyimlik | nezaket | вежливость, мягкость | kindness | сыпайылық | сылыктык | лутф, нармӣ
+مساعده | yordam | yardım | помощь | help | көмек | жардам | кӯмак
+مهنه | kasb | meslek | профессия | profession | мамандық | кесип | касб
+هندسه | muhandislik | mühendislik | инженерное дело | engineering | инженерия | инженердик | муҳандисӣ
+حيات | hayot | hayat | жизнь | life | өмір | өмүр | ҳаёт, умр
+نوم | uyqu | uyku | сон | sleep | ұйқы | уйку | хоб
+اجتماع اجتماعات | majlis, uchrashuv | toplantı | собрание, встреча | meeting | жиналыс | жыйын | маҷлис
+خروج | chiqish | çıkış | выход | going out | шығу | чыгуу | баромадан
+زيارات | bordi-keldi, tashriflar | ziyaretler | визиты | visits | барыс-келіс | барыш-келиш | рафтуомад
+ترك | tashlab ketish; tashlamoq | bırakmak | оставить, бросить | to leave | тастау, қалдыру | таштоо, калтыруу | гузоштан, мондан
+بيع | sotish | satış | продажа | selling | сату | сатуу | фурӯш
+اصلاح | tuzatish | onarım | ремонт | repair | жөндеу | оңдоо | таъмир
+استعاده | qaytarib olish | geri alma | возврат | taking back | қайтарып алу | кайтарып алуу | баргардондан
+توقيع | imzolash | imzalama | подписание | signing | қол қою | кол коюу | имзо кардан
+استماع | tinglash | dinleme | слушание | listening | тыңдау | угуу | гӯш кардан
+مشيا | piyoda | yürüyerek | пешком | on foot | жаяу | жөө | пиёда
+شروق | chiqish (quyosh) | (güneşin) doğuşu | восход | sunrise | (күннің) шығуы | (күндүн) чыгышы | тулӯъ
+شمس | quyosh | güneş | солнце | sun | күн | күн | офтоб
+جو | havo | hava | погода | weather | ауа райы | аба ырайы | ҳаво
+جبل جبال | togʻ, togʻlar | dağ, dağlar | гора, горы | mountain(s) | тау, таулар | тоо, тоолор | кӯҳ, кӯҳҳо
+شيء شيئا | narsa | şey | вещь, что-то | thing | нәрсе | нерсе | чиз
+يد | qoʻl | el | рука | hand | қол | кол | даст
+وجه | yuz | yüz | лицо | face | бет | бет | рӯй
+ساق | oyoq, boldir | bacak | нога, голень | leg | аяқ, балтыр | бут | пой, соқ
+قدمان | ikki oyoq | iki ayak | две ноги | two feet | екі аяқ | эки бут | ду пой
+اسنان | tishlar | dişler | зубы | teeth | тістер | тиштер | дандонҳо
+مظلتان | ikki soyabon | iki şemsiye | два зонта | two umbrellas | екі қолшатыр | эки кол чатыр | ду чатр
+فردتين فردتان | ikki poy | iki tek (ayakkabı) | две штуки (от пар) | two single shoes | екі сыңар | эки сыңар | ду пой (аз ҷуфт)
+يمنيين | oʻng (ikkita) | sağ (iki) | правые | right (two) | оң | оң | рост
+يسريان يسريين | chap (ikkita) | sol (iki) | левые | left (two) | сол | сол | чап
+ضفتي | ikki qirgʻoq | iki kıyı | два берега | two banks | екі жаға | эки жээк | ду соҳил
+خطوه | qadam | adım | шаг | step | қадам | кадам | қадам
+جديد جديده جدد | yangi | yeni | новый | new | жаңа | жаңы | нав
+قديم قديمه قديما قديمان | eski | eski | старый | old | ескі | эски | кӯҳна
+كبير كبيره | katta | büyük | большой | big | үлкен | чоң | калон
+صغير صغيره صغيرا | kichik | küçük | маленький | small | кішкентай, шағын | кичинекей | хурд
+جميل جميله جميلا | chiroyli | güzel | красивый | beautiful, nice | әдемі | кооз | зебо
+اجمل | chiroyliroq, eng chiroyli | daha güzel, en güzel | красивее, самый красивый | nicer, most beautiful | әдемірек, ең әдемі | коозураак, эң кооз | зеботар, зеботарин
+جيد جيدا | yaxshi | iyi | хорошо, хороший | good, well | жақсы | жакшы | хуб
+اسوا | eng yomon | en kötü | худший | worst | ең жаман | эң жаман | бадтарин
+اسعد | eng baxtli | en mutlu | самый счастливый | happiest | ең бақытты | эң бактылуу | хушбахттарин
+سعيده سعيد | baxtli | mutlu | счастливый | happy | бақытты | бактылуу | хушбахт
+اعلي | balandroq | daha yüksek | выше | higher | жоғарырақ | жогорураак | баландтар
+عاليا عال | baland | yüksek | громкий, высокий | loud, high | қатты, биік | катуу, бийик | баланд
+منخفضا منخفض | past | düşük | низкий | low | төмен | төмөн | паст
+طويله طويلا طويل | uzun, uzoq | uzun | длинный, долгий | long | ұзақ, ұзын | узун, көпкө | дароз, дуру дароз
+ثقيله ثقيل | ogʻir | ağır | тяжёлый | heavy | ауыр | оор | вазнин
+صعبه صعب | qiyin | zor | трудный | difficult | қиын | кыйын | душвор
+قاس | qattiq, shafqatsiz | sert | суровый | harsh | қатал | катаал | сахт
+احمر | qizil | kırmızı | красный | red | қызыл | кызыл | сурх
+ازرق | koʻk | mavi | синий | blue | көк | көк | кабуд
+اسود سوداء | qora | siyah | чёрный | black | қара | кара | сиёҳ
+بيضاوان | ikkita oq | iki beyaz | две белые | two white | екі ақ | эки ак | ду сафед
+متشابهتان | bir-biriga oʻxshash | birbirine benzer | похожие | similar | ұқсас | окшош | ба ҳам монанд
+صافيه | ochiq, tiniq | açık, berrak | ясный | clear | ашық | ачык | соф
+بارده | sovuq | soğuk | холодный | cold | суық | муздак | хунук
+مثلجه | muzli | buzlu | со льдом | iced | мұзды | муз кошулган | яхдор
+فارغ فارغه فارغا | boʻsh | boş | пустой | empty | бос | бош | холӣ
+غنيا غني | boy | zengin | богатый | rich | бай | бай | бой
+غريب | notanish, gʻalati | yabancı, garip | незнакомый, странный | stranger, strange | бейтаныс, оғаш | бейтааныш, кызык | ношинос, аҷиб
+غاضبا غاضب | jahli chiqqan | öfkeli | сердитый | angry | ашулы | ачуулуу | хашмгин
+خائف خائفا | qoʻrqqan | korkan | испуганный | afraid | қорыққан | корккон | тарсида
+مبتسما | jilmayib | gülümseyerek | улыбаясь | smiling | жымиып | жылмайып | табассумкунон
+ضاحكا | kulib | gülerek | смеясь | laughing | күліп | күлүп | хандакунон
+مضحكه | kulgili | komik | смешной | funny | күлкілі | күлкүлүү | хандаовар
+مستعد | tayyor | hazır | готовый | ready | дайын | даяр | омода
+مستعجلا | shoshayotgan | acelesi olan | спешащий | in a hurry | асығыс | шашкан | саросема
+متاخره متاخرا | kech, kechikkan | geç kalan | поздно, опоздавший | late | кешіккен | кечиккен | дер
+متوقفه | toʻxtab qolgan | durmuş | остановившийся | stopped | тоқтап тұрған | токтоп калган | аз кор монда
+سليمه | soz, butun | sağlam | исправный | in good order | дұрыс, бүтін | соо, бүтүн | бутун, солим
+مجانيه | bepul | bedava | бесплатный | free | тегін | бекер | ройгон
+مهم | muhim | önemli | важный | important | маңызды | маанилүү | муҳим
+عنيدا | qaysar | inatçı | упрямый | stubborn | қыңыр | өжөр | якрав
+مناسب | mos, munosib | uygun | подходящий | suitable | лайықты | ылайыктуу | муносиб
+مطلوب | soʻralgan, kerakli | istenen | требуемый, заказанный | requested | сұралған, керекті | суралган, керектүү | дархостшуда
+زائده | ortiqcha | fazla | лишний | extra | артық | ашыкча | зиёдатӣ
+مقابله | roʻparadagi | karşıdaki | противоположный | opposite | қарсыдағы | каршыдагы | рӯ ба рӯ
+قال قالت يقول تقول | aytmoq, demoq | söylemek, demek | говорить, сказать | to say | айту, деу | айтуу, деш | гуфтан
+كان كانت يكن اكون | edi, boʻlmoq | idi, olmak | был, быть | was, to be | еді, болу | эле, болуу | буд, будан
+ليس | emas | değil | не (является) | is not | емес | эмес | нест
+خرج خرجت يخرج | chiqmoq | çıkmak | выходить | to go out | шығу | чыгуу | баромадан
+اخرج | chiqarmoq | çıkarmak | достать, вынуть | to take out | шығару | чыгаруу | баровардан
+دخل | kirmoq | girmek | входить | to enter | кіру | кирүү | даромадан
+ذهب ذهبت يذهب اذهب | bormoq, ketmoq | gitmek | идти, ехать | to go | бару, кету | баруу, кетүү | рафтан
+رجع عاد | qaytmoq | dönmek | возвращаться | to return | қайту, оралу | кайтуу | баргаштан
+وصل وصلت وصلته وصلتها | yetib kelmoq | varmak, ulaşmak | приходить, прибывать | to arrive, reach | жету, келу | жетүү, келүү | расидан
+جاء ياتي | kelmoq | gelmek | приходить | to come | келу | келүү | омадан
+سافر | safar qilmoq | seyahat etmek | путешествовать, уезжать | to travel | сапарға шығу | сапарга чыгуу | сафар кардан
+ركبت يركب اركب | minmoq, oʻtirmoq (transportga) | binmek | садиться (в транспорт) | to get on, ride | міну, отыру (көлікке) | минүү, отуруу (унаага) | савор шудан
+جلس | oʻtirmoq | oturmak | сидеть, сесть | to sit | отыру | отуруу | нишастан
+سكن | yashamoq, joylashmoq | oturmak, yerleşmek | жить, поселиться | to live, settle | тұру, қоныстану | жашоо, көчүп келүү | зистан
+نظر نظرت نظرا ينظر | qaramoq | bakmak | смотреть | to look | қарау | кароо | нигоҳ кардан
+رَأَى ير | koʻrmoq | görmek | видеть | to see | көру | көрүү | дидан
+سمع سمعت يسمع تسمع اسمع | eshitmoq | duymak, dinlemek | слышать, слушать | to hear | есту | угуу | шунидан
+ضحك يضحك تضحك | kulmoq | gülmek | смеяться | to laugh | күлу | күлүү | хандидан
+ابتسم ابتسمت | jilmaymoq | gülümsemek | улыбаться | to smile | жымию | жылмаюу | табассум кардан
+اخذ اخذت | olmoq | almak | брать | to take | алу | алуу | гирифтан
+اخذتها | uni oldim (olib bordim) | onu aldım (götürdüm) | я взял, отнёс её | I took it | оны алып бардым | аны алып бардым | онро гирифта бурдам
+آخُذ | olaman | alırım | возьму | I take | аламын | алам | мегирам
+وضع | qoʻymoq, solmoq | koymak | класть | to put | қою, салу | коюу, салуу | мондан, андохтан
+وجد وجدت يجد | topmoq | bulmak | находить | to find | табу | табуу | ёфтан
+توجد | mavjud, bor | vardır, bulunur | имеется, есть | there is | бар | бар | вуҷуд дорад
+بحثت ابحث يبحث فليبحث | qidirmoq | aramak | искать | to search | іздеу | издөө | ҷустан
+فتح | ochmoq | açmak | открывать | to open | ашу | ачуу | кушодан
+طرقت | taqillatmoq | (kapı) çalmak | стучать | to knock | қағу | кагуу | кӯфтан
+شربت يشرب تشرب اشرب | ichmoq | içmek | пить | to drink | ішу | ичүү | нӯшидан
+اكلت | yemoq | yemek | есть, кушать | to eat | жеу | жеш, тамактануу | хӯрдан
+تناولت اتناول تتناول | tanovul qilmoq (yemoq) | yemek (öğün) | принимать пищу | to have (a meal) | тамақ ішу | тамактануу | хӯрдан, тановул кардан
+كَتَب كتبت يكتب يكتبوا تكتب | yozmoq | yazmak | писать | to write | жазу | жазуу | навиштан
+كُتِب | yozilgan | yazıldı, yazılı | написано | was written | жазылған | жазылган | навишта шуд
+درست درسا | oʻqimoq (taʼlim) | okumak, öğrenim görmek | учиться, изучать | to study | оқу | окуу | таҳсил кардан
+يلبس | kiymoq | giymek | надевать | to wear | кию | кийүү | пӯшидан
+اراد ارادت اردت يريد اريد | xohlamoq | istemek | хотеть | to want | қалау | каалоо | хостан
+طلب طلبها يطلب يطلبون | soʻramoq, buyurtma qilmoq | istemek, sipariş etmek | просить, заказывать | to ask for, order | сұрау, тапсырыс беру | суроо, буйрутма кылуу | хостан, фармоиш додан
+سال سالت ساله | soʻramoq | sormak | спрашивать | to ask | сұрау | суроо | пурсидан
+اجاب اجابت رد | javob bermoq | cevap vermek | отвечать | to answer | жауап беру | жооп берүү | ҷавоб додан
+اعطي اعطاني اعطاها اعطتها يعطيه | bermoq | vermek | давать, дарить | to give | беру | берүү | додан
+ارسل | yubormoq | göndermek | отправлять | to send | жіберу | жиберүү | фиристодан
+اخبر | xabar bermoq | haber vermek | сообщать | to inform | хабарлау | кабарлоо | хабар додан
+شكر | minnatdorlik bildirmoq | teşekkür etmek | благодарить | to thank | рақмет айту | ыраазычылык айтуу | ташаккур гуфтан
+اتصل اتصلت يتصل ساتصل | qoʻngʻiroq qilmoq | aramak (telefonla) | звонить | to call | қоңырау шалу | чалуу | занг задан
+اشترت اشتري | sotib olmoq | satın almak | покупать | to buy | сатып алу | сатып алуу | харидан
+باع يبيع | sotmoq | satmak | продавать | to sell | сату | сатуу | фурӯхтан
+يملك | egalik qilmoq | sahip olmak | владеть | to own | иелену | ээ болуу | соҳиб будан
+استلم | qabul qilib olmoq | teslim almak | получать | to receive | қабылдап алу | кабыл алуу | қабул кардан
+احتاج | muhtoj boʻlmoq | ihtiyaç duymak | нуждаться | to need | мұқтаж болу | муктаж болуу | эҳтиёҷ доштан
+سيخسر | yoʻqotadi | kaybedecek | потеряет | will lose | айырылады | жоготот | аз даст медиҳад
+تربح يربح | foyda koʻrmoq | kazanmak, kâr etmek | зарабатывать | to make a profit | пайда табу | пайда табуу | фоида дидан
+يثق | ishonmoq | güvenmek | доверять | to trust | сену | ишенүү | бовар кардан
+صنع اصنع | yasamoq, tayyorlamoq | yapmak | делать | to make | жасау | жасоо | сохтан
+ابني تبني | qurmoq | inşa etmek | строить | to build | салу, құру | куруу | сохтан, бино кардан
+يصلح | tuzatmoq | onarmak | чинить | to repair | жөндеу | оңдоо | таъмир кардан
+يعيد | qaytarmoq | geri vermek | возвращать | to return (something) | қайтару | кайтаруу | баргардондан
+يجهز | tayyorlamoq | hazırlamak | готовить | to prepare | дайындау | даярдоо | омода кардан
+رتب | tartiblamoq | düzenlemek | приводить в порядок | to arrange | реттеу, жинау | иретке келтирүү | ба тартиб овардан
+جمع | yigʻmoq | toplamak | собирать | to collect | жинау | чогултуу | ҷамъ кардан
+علق | osmoq | asmak | вешать | to hang | ілу | илүү | овехтан
+صوروا | suratga olishdi | fotoğraf çektiler | сфотографировали | took photos | суретке түсірді | сүрөткө тартышты | сурат гирифтанд
+يلتقط تلتقط | (surat) olmoq | (fotoğraf) çekmek | делать (снимок) | to take (a photo) | (сурет) түсіру | (сүрөт) тартуу | (сурат) гирифтан
+التقط | (surat) olmoq | (fotoğraf) çekmek | делать (снимок) | to take (a photo) | (сурет) түсіру | (сүрөт) тартуу | (сурат) гирифтан
+انتشرت | tarqalmoq | yayılmak | распространяться | to spread | тарау | тароо | паҳн шудан
+حمل يحمل يحملون | koʻtarmoq, tashimoq | taşımak | нести, носить | to carry | көтеру, тасу | көтөрүү, ташуу | бардоштан, кашондан
+ساعد يساعد | yordam bermoq | yardım etmek | помогать | to help | көмектесу | жардам берүү | ёрӣ додан
+عرف عرفت يعرف | bilmoq, tanimoq | bilmek, tanımak | знать, узнать | to know, recognise | білу, тану | билүү, таануу | донистан, шинохтан
+فهم يفهم | tushunmoq | anlamak | понимать | to understand | түсіну | түшүнүү | фаҳмидан
+ظن | deb oʻylamoq | sanmak | полагать, думать | to think, suppose | деп ойлау | деп ойлоо | гумон кардан
+فكرت يفكر | oʻylamoq | düşünmek | думать | to think | ойлау | ойлонуу | фикр кардан
+تذكرت اتذكر يتذكر | eslamoq | hatırlamak | помнить, вспоминать | to remember | еске алу | эстөө | ба ёд овардан
+انسي نسيت | unutmoq | unutmak | забывать | to forget | ұмыту | унутуу | фаромӯш кардан
+اكتشف | kashf qilmoq, bilib qolmoq | keşfetmek | обнаружить | to discover | ашу, біліп қалу | табуу, билип калуу | кашф кардан
+توقع | kutmoq (oldindan) | beklemek, tahmin etmek | ожидать | to expect | күту, болжау | күтүү, болжоо | интизор доштан
+يلاحظ | sezmoq | fark etmek | замечать | to notice | байқау | байкоо | пай бурдан
+انتظر | kutmoq | beklemek | ждать | to wait | күту | күтүү | интизор шудан
+بدا | boshlamoq | başlamak | начинать | to begin | бастау | баштоо | сар кардан
+يعمل | ishlamoq | çalışmak | работать | to work | жұмыс істеу | иштөө | кор кардан
+لعب | oʻynamoq | oynamak | играть | to play | ойнау | ойноо | бозӣ кардан
+تحدث يتكلما | gaplashmoq | konuşmak | говорить, беседовать | to talk | сөйлесу | сүйлөшүү | гап задан
+ترجمت اترجم | tarjima qilmoq | çevirmek (dil) | переводить | to translate | аудару | которуу | тарҷума кардан
+سكت | jim qolmoq | susmak | молчать | to be silent | үндемеу | унчукпоо | хомӯш мондан
+هدا | tinchlanmoq | sakinleşmek | успокоиться | to calm down | тынышталу | тынчтануу | ором шудан
+غضب غضبت | jahli chiqmoq | kızmak | рассердиться | to get angry | ашулану | ачуулануу | хашмгин шудан
+خجلت | uyalmoq | utanmak | смутиться | to feel embarrassed | ұялу | уялуу | хиҷолат кашидан
+تعبت | charchamoq | yorulmak | устать | to get tired | шаршау | чарчоо | хаста шудан
+شَعَرَا | his qilishdi | hissettiler | почувствовали | they felt | сезді | сезишти | ҳис карданд
+نام ينم | uxlamoq | uyumak | спать | to sleep | ұйықтау | уктоо | хобидан
+استيقظت | uygʻonmoq | uyanmak | проснуться | to wake up | ояну | ойгонуу | бедор шудан
+يستريح استريحي | dam olmoq | dinlenmek | отдыхать | to rest | демалу | эс алуу | дам гирифтан
+توقفوا تتوقفي | toʻxtamoq | durmak | останавливаться | to stop | тоқтау | токтоо | бозистодан
+اوقف اوقفها اوقفتها | toʻxtatmoq | durdurmak | остановить | to stop (something) | тоқтату | токтотуу | боздоштан
+شغلها | uni yurgiz | onu çalıştır | заведи, включи | start it | оны іске қос | аны иштет | онро ба кор андоз
+اسرع | shoshilmoq; tezroq | acele etmek; daha hızlı | спешить; быстрее | to hurry; faster | асығу; тезірек | шашуу; тезирээк | шитофтан; тезтар
+اترك | qoldirmoq | bırakmak | оставлять | to leave | қалдыру | калтыруу | мондан, гузоштан
+اهملوا | qaramay qoʻyishdi | ihmal ettiler | забросили | they neglected | қарамай қойды | карабай коюшту | беаҳамият гузоштанд
+اختلف | kelishmay qolmoq | anlaşmazlığa düşmek | поссориться, разойтись | to disagree | келіспеу, таласу | келише албоо | ихтилоф кардан
+نقطع | uzamiz | keseriz | отключаем | we cut off | үземіз, өшіреміз | өчүрөбүз | хомӯш мекунем
+نجح نجحت | muvaffaqiyat qozonmoq | başarmak, geçmek | добиться успеха, сдать | to succeed, pass | табысқа жету, өту | ийгиликке жетүү, өтүү | муваффақ шудан
+يفز | yutmoq, gʻolib boʻlmoq | kazanmak | выиграть | to win | жеңу, ұту | жеңүү, утуу | ғолиб омадан, бурдан
+يشارك | qatnashmoq | katılmak | участвовать | to take part | қатысу | катышуу | иштирок кардан
+تصبح | boʻlib qolmoq | olmak | становиться | to become | болу | болуп калуу | шудан
+صارتا | boʻlib qolishdi | oldular | стали | they became | болып кетті | болуп калышты | шуданд
+بقي | qolmoq | kalmak | оставаться | to remain | қалу | калуу | мондан
+ظهر | paydo boʻlmoq | ortaya çıkmak | появиться | to appear | пайда болу | пайда болуу | намоён шудан
+انقشع | tarqalmoq (tuman) | dağılmak (sis) | рассеяться | to clear away | сейілу | тароо (туман) | пароканда шудан
+يغطي | qoplamoq | örtmek | покрывать | to cover | жабу, басу | каптоо, жабуу | пӯшондан
+سقط سقطت | yiqilmoq, tushmoq | düşmek | упасть | to fall | құлау | жыгылуу | афтодан
+اصيبت | shikastlandi | yaralandı | повреждена | was injured | жарақаттанды | жаракат алды | осеб дид
+جرف | oqizib ketmoq | sürükleyip götürmek | снести, смыть | to sweep away | ағызып кету | агызып кетүү | шуста бурдан
+مرت تمر مضت | oʻtmoq | geçmek | проходить | to pass | өту | өтүү | гузаштан
+مد | uzatmoq | uzatmak | протянуть | to stretch out | созу | сунуу | дароз кардан
+فوجئ | hayron qoldi | şaşırdı | был удивлён | was surprised | таңғалды | таң калды | ҳайрон шуд
+وُلِد ولدت | tugʻildi | doğdu | родился | was born | туды | төрөлдү | таваллуд шуд
+دعي | chaqirildi | çağrıldı | был приглашён | was invited | шақырылды | чакырылды | даъват шуд
+زارت زارتها | yoʻqlab bordi | ziyaret etti | навестила | visited | қонаққа барды | барып көрдү | ба дидан рафт
+فحص فحصها | tekshirmoq | incelemek | осмотреть | to examine | тексеру | текшерүү | санҷидан
+التفت | oʻgirilib qaramoq | dönüp bakmak | обернуться | to turn round | бұрылып қарау | кылчаюу | ба қафо нигаристан
+التقيا | uchrashishdi | buluştular | встретились | they met | кездесті | жолугушту | вохӯрданд
+تصافحا | qoʻl berishishdi | el sıkıştılar | пожали руки | they shook hands | қол алысты | кол алышты | даст фишурданд
+وقعا | imzolashdi | imzaladılar | подписали | they signed | қол қойды | кол коюшту | имзо карданд
+تقعان | joylashgan | bulunuyorlar | расположены | they lie, are located | орналасқан | жайгашкан | воқеъанд
+يربط | bogʻlamoq | bağlamak | связывать | to connect | байланыстыру | байланыштыруу | пайвастан
+يقربهما | ikkovini yaqinlashtiradi | ikisini yaklaştırır | сближает их | brings them closer | екеуін жақындатады | экөөнү жакындатат | ҳардуро наздик мекунад

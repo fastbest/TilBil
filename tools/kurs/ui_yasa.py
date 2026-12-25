@@ -12,5 +12,6 @@ for f, til in (("ui_yangi.txt", ["ru", "tr", "en", "kk", "ky", "tg"]), ("ui_ona.
         for t, v in zip(til, p[1:]):
             T[t][p[0]] = v
             if t in ("kk", "ky", "tg") and re.search("[a-zA-Zʻ]", re.sub(r"\{n\}|XP|CEFR|TilBil|[AB]\d", "", v)): print("harf", t, v)
+import runpy; _n = runpy.run_path(os.path.join(D, "ona2", "nomlar.py")); T["en"].update(zip(_n["UI3"], _n["UI3T"]["en"]))   # inglizchasi tushib qolgan 3 yozuv
 open(os.path.join(W, "ui.js"), "w", encoding="utf-8").write("/* tools/kurs/ui_yasa.py */\n(function () { var T = window.TILBIL_TARJIMA = window.TILBIL_TARJIMA || {}, X = %s; for (var l in X) { T[l] = T[l] || {}; for (var k in X[l]) T[l][k] = X[l][k]; } })();\n" % json.dumps(T, ensure_ascii=False, separators=(",", ":")))
 print({t: len(v) for t, v in T.items()})

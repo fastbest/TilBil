@@ -1,0 +1,472 @@
+# n|es|pt|it|fr|de|pl
+3061|trazo horizontal 一|traço horizontal 一|tratto orizzontale 一|trait horizontal 一|waagerechter Strich 一|kreska pozioma 一
+3062|Se escribe de izquierda a derecha.|Escreve-se da esquerda para a direita.|Si scrive da sinistra a destra.|S’écrit de gauche à droite.|Von links nach rechts geschrieben.|Pisze się od lewej do prawej.
+3063|trazo vertical 丨|traço vertical 丨|tratto verticale 丨|trait vertical 丨|senkrechter Strich 丨|kreska pionowa 丨
+3064|Se escribe de arriba abajo.|Escreve-se de cima para baixo.|Si scrive dall’alto in basso.|S’écrit de haut en bas.|Von oben nach unten geschrieben.|Pisze się z góry na dół.
+3065|trazo que cae a la izquierda 丿|traço caindo para a esquerda 丿|tratto discendente a sinistra 丿|trait descendant à gauche 丿|nach links fallender Strich 丿|kreska opadająca w lewo 丿
+3066|trazo que cae a la derecha ㇏|traço caindo para a direita ㇏|tratto discendente a destra ㇏|trait descendant à droite ㇏|nach rechts fallender Strich ㇏|kreska opadająca w prawo ㇏
+3067|punto 丶|ponto 丶|punto 丶|point 丶|Punkt 丶|kropka 丶
+3068|trazo ascendente ㇀|traço ascendente ㇀|tratto ascendente ㇀|trait montant ㇀|steigender Strich ㇀|kreska wznosząca ㇀
+3069|trazo que gira 𠃍|traço que vira 𠃍|tratto che piega 𠃍|trait tournant 𠃍|abknickender Strich 𠃍|kreska załamana 𠃍
+3070|trazo con gancho 亅|traço com gancho 亅|tratto con uncino 亅|trait à crochet 亅|Strich mit Haken 亅|kreska z haczykiem 亅
+3071|Caracteres 1: números|Caracteres 1: números|Caratteri 1: numeri|Caractères 1 : nombres|Zeichen 1: Zahlen|Znaki 1: liczby
+3072|cien|cem|cento|cent|hundert|sto
+3073|diez mil|dez mil|diecimila|dix mille|zehntausend|dziesięć tysięcy
+3074|Los números grandes se cuentan en decenas de millar.|Números grandes são contados em dezenas de milhar.|I numeri grandi si contano a decine di migliaia.|Les grands nombres se comptent par dizaines de mille.|Große Zahlen zählt man in Zehntausendern.|Duże liczby liczy się w dziesiątkach tysięcy.
+3075|dos (de algo)|dois (de algo)|due (di qualcosa)|deux (de quelque chose)|zwei (Stück)|dwa (sztuki)
+3076|Para contar cosas se usa 两, no 二: 两个.|Para contar coisas usa-se 两, não 二: 两个.|Per contare le cose si usa 两, non 二: 两个.|Pour compter des choses, on utilise 两, pas 二 : 两个.|Beim Zählen von Dingen benutzt man 两, nicht 二: 两个.|Licząc rzeczy, używa się 两, nie 二: 两个.
+3077|doce|doze|dodici|douze|zwölf|dwanaście
+3078|10 + 2.|10 + 2.|10 + 2.|10 + 2.|10 + 2.|10 + 2.
+3079|2 × 10.|2 × 10.|2 × 10.|2 × 10.|2 × 10.|2 × 10.
+3080|yuan (hablado); trozo|yuan (falado); pedaço|yuan (parlato); pezzo|yuan (oral) ; morceau|Yuan (gesprochen); Stück|yuan (potocznie); kawałek
+3081|Caracteres 2: del dibujo al signo|Caracteres 2: do desenho ao sinal|Caratteri 2: dal disegno al segno|Caractères 2 : du dessin au signe|Zeichen 2: vom Bild zum Zeichen|Znaki 2: od obrazka do znaku
+3082|Los caracteres más antiguos empezaron como dibujos. También sirven como partes de otros caracteres.|Os caracteres mais antigos começaram como desenhos. Também servem como partes de outros caracteres.|I caratteri più antichi sono nati come disegni. Servono anche come parti di altri caratteri.|Les plus anciens caractères étaient des dessins. Ils servent aussi d’éléments dans d’autres caractères.|Die ältesten Zeichen waren einst Bilder. Sie dienen auch als Teile anderer Zeichen.|Najstarsze znaki były kiedyś obrazkami. Są też częściami innych znaków.
+3083|sol; día|sol; dia|sole; giorno|soleil ; jour|Sonne; Tag|słońce; dzień
+3084|fuego|fogo|fuoco|feu|Feuer|ogień
+3085|árbol, madera|árvore, madeira|albero, legno|arbre, bois|Baum, Holz|drzewo, drewno
+3086|tierra|terra|terra|terre|Erde|ziemia, gleba
+3087|Hoy «ojo» es 眼睛; 目 aparece sobre todo en palabras compuestas.|Hoje «olho» é 眼睛; 目 aparece sobretudo em palavras compostas.|Oggi «occhio» è 眼睛; 目 compare soprattutto nei composti.|Aujourd’hui, « œil » se dit 眼睛 ; 目 apparaît surtout dans des composés.|Heute heißt „Auge“ 眼睛; 目 kommt meist in Zusammensetzungen vor.|Dziś „oko” to 眼睛; 目 występuje głównie w złożeniach.
+3088|coche, vehículo|carro, veículo|auto, veicolo|voiture, véhicule|Auto, Fahrzeug|samochód, pojazd
+3089|arboleda|bosque pequeno|boschetto|petit bois|Wäldchen|zagajnik
+3090|Dos árboles (木).|Duas árvores (木).|Due alberi (木).|Deux arbres (木).|Zwei Bäume (木).|Dwa drzewa (木).
+3091|bosque espeso|mata fechada|foresta fitta|forêt dense|dichter Wald|gęsty las
+3092|Tres árboles (木). «Bosque» se dice 森林.|Três árvores (木). «Floresta» é 森林.|Tre alberi (木). «Foresta» si dice 森林.|Trois arbres (木). « Forêt » se dit 森林.|Drei Bäume (木). „Wald“ heißt 森林.|Trzy drzewa (木). „Las” to 森林.
+3093|brillante, claro|claro, brilhante|luminoso|lumineux|hell|jasny
+3094|Sol (日) + luna (月).|Sol (日) + lua (月).|Sole (日) + luna (月).|Soleil (日) + lune (月).|Sonne (日) + Mond (月).|Słońce (日) + księżyc (月).
+3095|descansar|descansar|riposare|se reposer|sich ausruhen|odpoczywać
+3096|Una persona (亻) junto a un árbol (木).|Uma pessoa (亻) junto a uma árvore (木).|Una persona (亻) accanto a un albero (木).|Une personne (亻) près d’un arbre (木).|Ein Mensch (亻) an einem Baum (木).|Człowiek (亻) przy drzewie (木).
+3097|Campo (田) + fuerza (力).|Campo (田) + força (力).|Campo (田) + forza (力).|Champ (田) + force (力).|Feld (田) + Kraft (力).|Pole (田) + siła (力).
+3098|Caracteres 3: radicales|Caracteres 3: radicais|Caratteri 3: radicali|Caractères 3 : les clés|Zeichen 3: Radikale|Znaki 3: klucze
+3099|La mayoría de los caracteres tiene dos partes: el radical da una idea del significado y la otra, del sonido. Por ejemplo, 妈: 女 (mujer) + 马 (mǎ).|A maioria dos caracteres tem duas partes: o radical sugere o sentido e a outra, o som. Por exemplo 妈: 女 (mulher) + 马 (mǎ).|La maggior parte dei caratteri ha due parti: il radicale suggerisce il significato, l’altra il suono. Per esempio 妈: 女 (donna) + 马 (mǎ).|La plupart des caractères ont deux parties : la clé suggère le sens, l’autre le son. Par exemple 妈 : 女 (femme) + 马 (mǎ).|Die meisten Zeichen haben zwei Teile: Der Radikal deutet die Bedeutung an, der andere den Klang. Zum Beispiel 妈: 女 (Frau) + 马 (mǎ).|Większość znaków ma dwie części: klucz podpowiada znaczenie, druga część – brzmienie. Na przykład 妈: 女 (kobieta) + 马 (mǎ).
+3100|Radical 亻: persona.|Radical 亻: pessoa.|Radicale 亻: persona.|Clé 亻 : personne.|Radikal 亻: Mensch.|Klucz 亻: człowiek.
+3101|vivir, residir|morar|abitare|habiter|wohnen|mieszkać
+3102|Radical 女: mujer. Suena igual que 他.|Radical 女: mulher. Soa igual a 他.|Radicale 女: donna. Si pronuncia come 他.|Clé 女 : femme. Se prononce comme 他.|Radikal 女: Frau. Klingt genauso wie 他.|Klucz 女: kobieta. Brzmi tak samo jak 他.
+3103|Mujer (女) + niño (子).|Mulher (女) + criança (子).|Donna (女) + bambino (子).|Femme (女) + enfant (子).|Frau (女) + Kind (子).|Kobieta (女) + dziecko (子).
+3104|Radical 氵: agua.|Radical 氵: água.|Radicale 氵: acqua.|Clé 氵 : eau.|Radikal 氵: Wasser.|Klucz 氵: woda.
+3105|lavar|lavar|lavare|laver|waschen|myć, prać
+3106|Radical 冫: hielo. Dos trazos, no tres.|Radical 冫: gelo. Dois traços, não três.|Radicale 冫: ghiaccio. Due tratti, non tre.|Clé 冫 : glace. Deux traits, pas trois.|Radikal 冫: Eis. Zwei Striche, nicht drei.|Klucz 冫: lód. Dwie kreski, nie trzy.
+3107|hablar|falar|parlare|parler|sprechen|mówić
+3108|Radical 讠: habla.|Radical 讠: fala.|Radicale 讠: parola.|Clé 讠 : parole.|Radikal 讠: Sprache.|Klucz 讠: mowa.
+3109|idioma|língua, idioma|lingua|langue|Sprache|język
+3110|por favor|por favor|per favore|s’il vous plaît|bitte|proszę
+3111|Radical 讠; 青 (qīng) da el sonido.|Radical 讠; 青 (qīng) dá o som.|Radicale 讠; 青 (qīng) dà il suono.|Clé 讠 ; 青 (qīng) donne le son.|Radikal 讠; 青 (qīng) gibt den Klang.|Klucz 讠; 青 (qīng) podaje brzmienie.
+3112|golpear; llamar por teléfono|bater; telefonar|colpire; telefonare|frapper ; téléphoner|schlagen; telefonieren|uderzać; telefonować
+3113|Radical 扌: mano.|Radical 扌: mão.|Radicale 扌: mano.|Clé 扌 : main.|Radikal 扌: Hand.|Klucz 扌: ręka.
+3114|buscar|procurar|cercare|chercher|suchen|szukać
+3115|ocupado|ocupado|occupato|occupé|beschäftigt|zajęty
+3116|Radical 忄: corazón.|Radical 忄: coração.|Radicale 忄: cuore.|Clé 忄 : cœur.|Radikal 忄: Herz.|Klucz 忄: serce.
+3117|Radical 心 abajo: corazón.|Radical 心 embaixo: coração.|Radicale 心 in basso: cuore.|Clé 心 en bas : cœur.|Radikal 心 unten: Herz.|Klucz 心 na dole: serce.
+3118|flor|flor|fiore|fleur|Blume|kwiat
+3119|Radical 艹: hierba; 化 (huà) da el sonido.|Radical 艹: erva; 化 (huà) dá o som.|Radicale 艹: erba; 化 (huà) dà il suono.|Clé 艹 : herbe ; 化 (huà) donne le son.|Radikal 艹: Gras; 化 (huà) gibt den Klang.|Klucz 艹: trawa; 化 (huà) podaje brzmienie.
+3120|Radical 艹: hierba.|Radical 艹: erva.|Radicale 艹: erba.|Clé 艹 : herbe.|Radikal 艹: Gras.|Klucz 艹: trawa.
+3121|Radical 饣: comida; 反 (fǎn) da el sonido.|Radical 饣: comida; 反 (fǎn) dá o som.|Radicale 饣: cibo; 反 (fǎn) dà il suono.|Clé 饣 : nourriture ; 反 (fǎn) donne le son.|Radikal 饣: Essen; 反 (fǎn) gibt den Klang.|Klucz 饣: jedzenie; 反 (fǎn) podaje brzmienie.
+3122|Radical 钅: metal.|Radical 钅: metal.|Radicale 钅: metallo.|Clé 钅 : métal.|Radikal 钅: Metall.|Klucz 钅: metal.
+3123|Radical 辶: caminar; 元 (yuán) da el sonido.|Radical 辶: andar; 元 (yuán) dá o som.|Radicale 辶: camminare; 元 (yuán) dà il suono.|Clé 辶 : marche ; 元 (yuán) donne le son.|Radikal 辶: gehen; 元 (yuán) gibt den Klang.|Klucz 辶: chodzenie; 元 (yuán) podaje brzmienie.
+3124|Marco 囗: una frontera.|Moldura 囗: uma fronteira.|Cornice 囗: un confine.|Cadre 囗 : une frontière.|Rahmen 囗: eine Grenze.|Ramka 囗: granica.
+3125|Caracteres 4: tiempo y lugar|Caracteres 4: tempo e lugar|Caratteri 4: tempo e luogo|Caractères 4 : temps et lieu|Zeichen 4: Zeit und Ort|Znaki 4: czas i miejsce
+3126|天 significa «día»: 今天 hoy, 明天 mañana, 昨天 ayer.|天 significa «dia»: 今天 hoje, 明天 amanhã, 昨天 ontem.|天 significa «giorno»: 今天 oggi, 明天 domani, 昨天 ieri.|天 signifie « jour » : 今天 aujourd’hui, 明天 demain, 昨天 hier.|天 bedeutet „Tag“: 今天 heute, 明天 morgen, 昨天 gestern.|天 znaczy „dzień”: 今天 dziś, 明天 jutro, 昨天 wczoraj.
+3127|Los días de la semana van numerados: 星期一 (1), 星期二 (2) … 星期六 (6).|Os dias da semana são numerados: 星期一 (1), 星期二 (2) … 星期六 (6).|I giorni della settimana sono numerati: 星期一 (1), 星期二 (2) … 星期六 (6).|Les jours de la semaine sont numérotés : 星期一 (1), 星期二 (2) … 星期六 (6).|Wochentage sind nummeriert: 星期一 (1), 星期二 (2) … 星期六 (6).|Dni tygodnia są numerowane: 星期一 (1), 星期二 (2) … 星期六 (6).
+3128|arriba, sobre|em cima, sobre|su, sopra|en haut, sur|oben, auf|na górze, na
+3129|abajo, debajo|embaixo, debaixo|giù, sotto|en bas, sous|unten, unter|na dole, pod
+3130|fuera|fora|fuori|dehors|draußen|na zewnątrz
+3131|sur|sul|sud|sud|Süden|południe (kierunek)
+3132|norte|norte|nord|nord|Norden|północ (kierunek)
+3133|China|China|Cina|Chine|China|Chiny
+3134|Literalmente «país del centro».|Literalmente «país do meio».|Alla lettera «paese di mezzo».|Littéralement « pays du milieu ».|Wörtlich „Land der Mitte“.|Dosłownie „państwo środka”.
+3135|Pekín|Pequim|Pechino|Pékin|Peking|Pekin
+3136|Literalmente «capital del norte».|Literalmente «capital do norte».|Alla lettera «capitale del nord».|Littéralement « capitale du nord ».|Wörtlich „nördliche Hauptstadt“.|Dosłownie „północna stolica”.
+3137|estación de tren|estação de trem|stazione ferroviaria|gare|Bahnhof|dworzec kolejowy
+3138|火 fuego + 车 vehículo = tren.|火 fogo + 车 veículo = trem.|火 fuoco + 车 veicolo = treno.|火 feu + 车 véhicule = train.|火 Feuer + 车 Fahrzeug = Zug.|火 ogień + 车 pojazd = pociąg.
+3139|entrada|entrada|ingresso|entrée|Eingang|wejście
+3140|salida|saída|uscita|sortie|Ausgang|wyjście
+3141|Caracteres 5: acciones y cualidades|Caracteres 5: ações e qualidades|Caratteri 5: azioni e qualità|Caractères 5 : actions et qualités|Zeichen 5: Handlungen und Eigenschaften|Znaki 5: czynności i cechy
+3142|Los verbos chinos no cambian con la persona ni el tiempo: 我吃, 你吃, 他吃.|Os verbos chineses não mudam com pessoa nem tempo: 我吃, 你吃, 他吃.|I verbi cinesi non cambiano per persona o tempo: 我吃, 你吃, 他吃.|Les verbes chinois ne changent ni selon la personne ni selon le temps : 我吃, 你吃, 他吃.|Chinesische Verben ändern sich nicht nach Person oder Zeit: 我吃, 你吃, 他吃.|Chińskie czasowniki nie zmieniają się przez osoby ani czasy: 我吃, 你吃, 他吃.
+3143|tener|ter|avere|avoir|haben|mieć
+3144|venir|vir|venire|venir|kommen|przychodzić
+3145|escribir|escrever|scrivere|écrire|schreiben|pisać
+3146|leer|ler|leggere|lire|lesen|czytać
+3147|sentarse|sentar|sedersi|s’asseoir|sitzen|siedzieć
+3148|estudiar|estudar|studiare|étudier|lernen|uczyć się
+3149|trabajar; trabajo|trabalhar; trabalho|lavorare; lavoro|travailler ; travail|arbeiten; Arbeit|pracować; praca
+3150|pocos|poucos|pochi|peu nombreux|wenige|nieliczny, mało
+3151|lento|lento|lento|lent|langsam|wolny, powolny
+3152|adulto|adulto|adulto|adulte|Erwachsener|dorosły
+3153|大 grande + 人 persona.|大 grande + 人 pessoa.|大 grande + 人 persona.|大 grand + 人 personne.|大 groß + 人 Mensch.|大 duży + 人 człowiek.
+3154|大 grande + 学 estudio.|大 grande + 学 estudo.|大 grande + 学 studio.|大 grand + 学 étude.|大 groß + 学 Lernen.|大 duży + 学 nauka.
+3155|电 electricidad + 话 habla.|电 eletricidade + 话 fala.|电 elettricità + 话 parola.|电 électricité + 话 parole.|电 Strom + 话 Rede.|电 prąd + 话 mowa.
+3156|电 electricidad + 脑 cerebro.|电 eletricidade + 脑 cérebro.|电 elettricità + 脑 cervello.|电 électricité + 脑 cerveau.|电 Strom + 脑 Gehirn.|电 prąd + 脑 mózg.
+3157|teléfono móvil|celular|cellulare|téléphone portable|Handy|telefon komórkowy
+3158|手 mano + 机 máquina.|手 mão + 机 máquina.|手 mano + 机 macchina.|手 main + 机 machine.|手 Hand + 机 Maschine.|手 ręka + 机 maszyna.
+3159|El japonés usa tres escrituras: hiragana (terminaciones), katakana (palabras extranjeras) y kanji (significados).|O japonês usa três escritas: hiragana (terminações), katakana (palavras estrangeiras) e kanji (significados).|Il giapponese usa tre scritture: hiragana (desinenze), katakana (parole straniere) e kanji (significati).|Le japonais a trois écritures : hiragana (terminaisons), katakana (mots étrangers) et kanji (sens).|Japanisch hat drei Schriften: Hiragana (Endungen), Katakana (Fremdwörter) und Kanji (Bedeutungen).|Japoński ma trzy pisma: hiraganę (końcówki), katakanę (słowa obce) i kanji (znaczenia).
+3160|A は B です significa «A es B»; は se lee «wa». La pregunta añade か y la negación usa ではありません.|A は B です significa «A é B»; は lê-se «wa». Perguntas levam か, negações usam ではありません.|A は B です significa «A è B»; は si legge «wa». Le domande aggiungono か, la negazione è ではありません.|A は B です signifie « A est B » ; は se lit « wa ». On ajoute か pour une question, ではありません pour nier.|A は B です bedeutet „A ist B“; は liest man „wa“. Fragen enden auf か, verneint wird mit ではありません.|A は B です znaczy „A to B”; は czyta się „wa”. Pytanie dodaje か, przeczenie to ではありません.
+3161|います es para seres vivos y あります, para cosas.|います é para seres vivos, あります para objetos.|います per gli esseri viventi, あります per gli oggetti.|います pour les êtres vivants, あります pour les objets.|います für Lebewesen, あります für Dinge.|います dla istot żywych, あります dla przedmiotów.
+3162|Para contar hace falta un clasificador: 二人 (personas), 二枚 (cosas planas), 二回 (veces).|Para contar é preciso um classificador: 二人 (pessoas), 二枚 (coisas planas), 二回 (vezes).|Per contare serve un classificatore: 二人 (persone), 二枚 (cose piatte), 二回 (volte).|Pour compter, il faut un classificateur : 二人 (personnes), 二枚 (objets plats), 二回 (fois).|Zum Zählen braucht man ein Zählwort: 二人 (Personen), 二枚 (flache Dinge), 二回 (Male).|Do liczenia potrzebny jest klasyfikator: 二人 (ludzie), 二枚 (rzeczy płaskie), 二回 (razy).
+3163|Con querer y gustar, la cosa lleva が: お茶がほしい, コーヒーが好き.|Com querer e gostar, a coisa leva が: お茶がほしい, コーヒーが好き.|Con volere e piacere la cosa prende が: お茶がほしい, コーヒーが好き.|Avec vouloir et aimer, la chose prend が : お茶がほしい, コーヒーが好き.|Bei Wollen und Mögen steht die Sache mit が: お茶がほしい, コーヒーが好き.|Przy chceniu i lubieniu rzecz dostaje が: お茶がほしい, コーヒーが好き.
+3164|Hay adjetivos en い (新しい) y en な (きれい).|Há adjetivos em い (新しい) e em な (きれい).|Ci sono aggettivi in い (新しい) e in な (きれい).|Il y a des adjectifs en い (新しい) et en な (きれい).|Es gibt い-Adjektive (新しい) und な-Adjektive (きれい).|Są przymiotniki na い (新しい) i na な (きれい).
+3165|El verbo va al final. を marca el objeto, に el tiempo y で el medio: バスで.|O verbo vem no fim. を marca o objeto, に o tempo, で o meio: バスで.|Il verbo va alla fine. を segna l’oggetto, に il tempo, で il mezzo: バスで.|Le verbe vient en dernier. を marque l’objet, に le temps, で le moyen : バスで.|Das Verb steht am Ende. を markiert das Objekt, に die Zeit, で das Mittel: バスで.|Czasownik stoi na końcu. を oznacza dopełnienie, に czas, で środek: バスで.
+3166|て + います es una acción en curso.|て + います é uma ação em andamento.|て + います è un’azione in corso.|て + います : une action en cours.|て + います ist eine laufende Handlung.|て + います to czynność w toku.
+3167|El pasado: -ました; negativo -ませんでした.|O passado: -ました; negativo -ませんでした.|Il passato: -ました, negativo -ませんでした.|Le passé : -ました, négatif -ませんでした.|Vergangenheit: -ました, verneint -ませんでした.|Czas przeszły: -ました, przeczenie -ませんでした.
+3168|Invitaciones: -ませんか «¿no quieres...?», -ましょう «vamos a».|Convites: -ませんか «não quer...?», -ましょう «vamos».|Inviti: -ませんか «non vuoi...?», -ましょう «facciamo».|Invitations : -ませんか « tu ne veux pas... ? », -ましょう « faisons ».|Einladungen: -ませんか „möchtest du nicht ...?“, -ましょう „lass uns“.|Zaproszenia: -ませんか „może byś...?”, -ましょう „zróbmy”.
+3169|Comparación: A は B より ...; «el más» es 一番.|Comparação: A は B より ...; «o mais» é 一番.|Confronto: A は B より ...; «il più» è 一番.|Comparaison : A は B より ... ; « le plus » se dit 一番.|Vergleich: A は B より ...; „am meisten“ ist 一番.|Porównanie: A は B より ...; „naj-” to 一番.
+3170|-てください es una petición; -たほうがいい, un consejo.|-てください é um pedido; -たほうがいい, um conselho.|-てください è una richiesta, -たほうがいい un consiglio.|-てください est une demande, -たほうがいい un conseil.|-てください ist eine Bitte, -たほうがいい ein Rat.|-てください to prośba, -たほうがいい – rada.
+3171|-なければなりません significa «tener que».|-なければなりません significa «ter que».|-なければなりません significa «dovere».|-なければなりません signifie « devoir ».|-なければなりません bedeutet „müssen“.|-なければなりません znaczy „musieć”.
+3172|-たことがあります es una experiencia pasada.|-たことがあります é uma experiência passada.|-たことがあります è un’esperienza passata.|-たことがあります : une expérience passée.|-たことがあります ist eine frühere Erfahrung.|-たことがあります to doświadczenie z przeszłości.
+3173|Condición: -ば, -たら, -なら significan «si»; -たら es la más común.|Condição: -ば, -たら, -なら significam «se»; -たら é a mais comum.|Condizione: -ば, -たら, -なら significano «se»; -たら è la più comune.|Condition : -ば, -たら, -なら signifient « si » ; -たら est la plus courante.|Bedingung: -ば, -たら, -なら bedeuten „wenn“; -たら ist am häufigsten.|Warunek: -ば, -たら, -なら znaczą „jeśli”; najczęstsze jest -たら.
+3174|と言いました significa «dijo que»; -そうです, «he oído que».|と言いました significa «disse que»; -そうです, «ouvi dizer que».|と言いました significa «ha detto che», -そうです «ho sentito che».|と言いました signifie « a dit que », -そうです « il paraît que ».|と言いました bedeutet „sagte, dass“, -そうです „ich habe gehört, dass“.|と言いました znaczy „powiedział, że”, -そうです – „podobno”.
+3175|A ではなく B significa «no A, sino B». ため expresa la causa.|A ではなく B significa «não A, mas B». ため dá a causa.|A ではなく B significa «non A ma B». ため esprime la causa.|A ではなく B signifie « pas A mais B ». ため donne la cause.|A ではなく B bedeutet „nicht A, sondern B“. ため nennt den Grund.|A ではなく B znaczy „nie A, lecz B”. ため podaje przyczynę.
+3176|-ずに significa «sin hacer»: やめずに.|-ずに significa «sem fazer»: やめずに.|-ずに significa «senza fare»: やめずに.|-ずに signifie « sans faire » : やめずに.|-ずに bedeutet „ohne zu tun“: やめずに.|-ずに znaczy „bez robienia czegoś”: やめずに.
+3177|La pasiva: -れる / -られる: 選ばれました, fue elegido.|A passiva: -れる / -られる: 選ばれました, foi escolhido.|Il passivo: -れる / -られる: 選ばれました, è stato scelto.|Le passif : -れる / -られる : 選ばれました, a été choisi.|Das Passiv: -れる / -られる: 選ばれました – wurde gewählt.|Strona bierna: -れる / -られる: 選ばれました – został wybrany.
+3178|によると significa «según»; ことができる, «poder hacer».|によると significa «segundo»; ことができる, «poder fazer».|によると significa «secondo», ことができる «poter fare».|によると signifie « selon », ことができる « pouvoir faire ».|によると bedeutet „laut“, ことができる „können“.|によると znaczy „według”, ことができる – „móc zrobić”.
+3179|-ておく es hacer algo de antemano; べき, «debería».|-ておく é fazer algo com antecedência; べき, «deveria».|-ておく è fare in anticipo, べき «si dovrebbe».|-ておく : faire à l’avance ; べき : « on devrait ».|-ておく heißt „im Voraus tun“, べき „sollte“.|-ておく to zrobić coś zawczasu, べき – „powinno się”.
+3180|-ば ... ほど significa «cuanto más ..., más ...».|-ば ... ほど significa «quanto mais ..., mais ...».|-ば ... ほど significa «più ..., più ...».|-ば ... ほど signifie « plus ..., plus ... ».|-ば ... ほど bedeutet „je mehr ..., desto mehr ...“.|-ば ... ほど znaczy „im więcej ..., tym więcej ...”.
+3181|だけでなく ... も significa «no solo ... sino también ...».|だけでなく ... も significa «não só ... mas também ...».|だけでなく ... も significa «non solo ... ma anche ...».|だけでなく ... も signifie « non seulement ... mais aussi ... ».|だけでなく ... も bedeutet „nicht nur ..., sondern auch ...“.|だけでなく ... も znaczy „nie tylko ..., ale też ...”.
+3182|さえ significa «incluso»; ものです expresa una verdad general.|さえ significa «até mesmo»; ものです expressa uma verdade geral.|さえ significa «perfino»; ものです esprime una verità generale.|さえ signifie « même » ; ものです énonce une vérité générale.|さえ bedeutet „sogar“; ものです drückt eine allgemeine Wahrheit aus.|さえ znaczy „nawet”; ものです wyraża prawdę ogólną.
+3183|Hiragana 1|Hiragana 1|Hiragana 1|Hiragana 1|Hiragana 1|Hiragana 1
+3184|El hiragana se usa para palabras japonesas propias. Cada signo es una sílaba: a, ka, sa.|O hiragana é usado para palavras japonesas nativas. Cada sinal é uma sílaba: a, ka, sa.|Lo hiragana si usa per le parole giapponesi originarie. Ogni segno è una sillaba: a, ka, sa.|Les hiragana servent aux mots japonais d’origine. Chaque signe est une syllabe : a, ka, sa.|Hiragana dient für echt japanische Wörter. Jedes Zeichen ist eine Silbe: a, ka, sa.|Hiragana służy do słów rodzimych. Każdy znak to sylaba: a, ka, sa.
+3185|Los labios no se redondean.|Os lábios não se arredondam.|Le labbra non si arrotondano.|Les lèvres ne s’arrondissent pas.|Die Lippen werden nicht gerundet.|Warg się nie zaokrągla.
+3186|Se lee «shi», no «si».|Lê-se «shi», não «si».|Si legge «shi», non «si».|Se lit « chi », pas « si ».|Gelesen „schi“, nicht „si“.|Czyta się „śi”, nie „si”.
+3187|Al final de la frase la «u» casi no se oye.|No fim da frase o «u» quase não se ouve.|A fine frase la «u» quasi non si sente.|En fin de phrase, le « u » est presque muet.|Am Satzende ist das „u“ fast stumm.|Na końcu zdania „u” prawie nie słychać.
+3188|arriba, encima|em cima, acima|sopra, su|dessus, haut|oben, über|góra, nad
+3189|azul|azul|blu|bleu|blau|niebieski
+3190|estación|estação|stazione|gare|Bahnhof|stacja
+3191|paraguas|guarda-chuva|ombrello|parapluie|Regenschirm|parasol
+3192|cara|rosto|viso|visage|Gesicht|twarz
+3193|sushi|sushi|sushi|sushi|Sushi|sushi
+3194|asiento|assento|posto a sedere|siège|Sitzplatz|miejsce siedzące
+3195|ahí|aí|lì|là|dort|tam
+3196|Hiragana 2|Hiragana 2|Hiragana 2|Hiragana 2|Hiragana 2|Hiragana 2
+3197|Se lee «chi», no «ti».|Lê-se «tchi», não «ti».|Si legge «ci», non «ti».|Se lit « tchi », pas « ti ».|Gelesen „tschi“, nicht „ti“.|Czyta się „ći”, nie „ti”.
+3198|«ts» es un solo sonido: tsu.|«ts» é um só som: tsu.|«ts» è un solo suono: tsu.|« ts » est un seul son : tsou.|„ts“ ist ein Laut: tsu.|„ts” to jeden dźwięk: cu.
+3199|Un sonido entre «f» y «h».|Um som entre «f» e «h».|Un suono tra «f» e «h».|Un son entre « f » et « h ».|Ein Laut zwischen „f“ und „h“.|Dźwięk między „f” a „h”.
+3200|escritorio|escrivaninha|scrivania|bureau (meuble)|Schreibtisch|biurko
+3201|estrella|estrela|stella|étoile|Stern|gwiazda
+3202|caja|caixa|scatola|boîte|Schachtel|pudełko
+3203|perro|cachorro|cane|chien|Hund|pies
+3204|barco|navio|nave|bateau|Schiff|statek
+3205|alto; caro|alto; caro|alto; caro|haut ; cher|hoch; teuer|wysoki; drogi
+3206|Hiragana 3|Hiragana 3|Hiragana 3|Hiragana 3|Hiragana 3|Hiragana 3
+3207|La «r» es un solo toque ligero, como en «cara».|O «r» é um toque leve, como em «cara».|La «r» è un solo tocco leggero, vicino alla «l».|Le « r » est une seule frappe légère, proche du « l ».|Das „r“ ist ein einziger leichter Schlag, nahe am „l“.|„r” to jedno lekkie uderzenie, bliskie „l”.
+3208|Se lee «o» y solo se usa como partícula.|Lê-se «o» e só é usado como partícula.|Si legge «o» e si usa solo come particella.|Se lit « o » et ne sert que de particule.|Gelesen „o“, nur als Partikel benutzt.|Czyta się „o”, używane tylko jako partykuła.
+3209|La «n» final. Ante b, p, m suena «m».|O «n» final. Antes de b, p, m soa «m».|La «n» finale. Davanti a b, p, m suona «m».|Le « n » final. Devant b, p, m, il sonne « m ».|Das End-„n“. Vor b, p, m klingt es wie „m“.|Końcowe „n”. Przed b, p, m brzmi jak „m”.
+3210|bosque|floresta|bosco|forêt|Wald|las
+3211|Japón|Japão|Giappone|Japon|Japan|Japonia
+3212|oreja|orelha|orecchio|oreille|Ohr|ucho
+3213|ciudad pequeña, barrio|cidade pequena, bairro|cittadina, quartiere|petite ville, quartier|Kleinstadt, Viertel|miasteczko, dzielnica
+3214|flor de cerezo|flor de cerejeira|fiore di ciliegio|fleur de cerisier|Kirschblüte|kwiat wiśni
+3215|Hiragana 4|Hiragana 4|Hiragana 4|Hiragana 4|Hiragana 4|Hiragana 4
+3216|Dos rayitas (゛) hacen sonoro el sonido: ka → ga. Un circulito (゜) convierte «h» en «p»: ha → pa.|Dois tracinhos (゛) tornam o som sonoro: ka → ga. Um pequeno círculo (゜) transforma «h» em «p»: ha → pa.|Due trattini (゛) rendono sonoro il suono: ka → ga. Un cerchietto (゜) trasforma «h» in «p»: ha → pa.|Deux petits traits (゛) rendent le son sonore : ka → ga. Un petit rond (゜) change « h » en « p » : ha → pa.|Zwei Striche (゛) machen den Laut stimmhaft: ka → ga. Ein kleiner Kreis (゜) macht aus „h“ ein „p“: ha → pa.|Dwie kreseczki (゛) udźwięczniają: ka → ga. Kółeczko (゜) zmienia „h” w „p”: ha → pa.
+3217|Se lee como じ; es raro.|Lê-se como じ; é raro.|Si legge come じ; è raro.|Se lit comme じ ; rare.|Gelesen wie じ; selten.|Czyta się jak じ; rzadkie.
+3218|Se lee como ず; es raro.|Lê-se como ず; é raro.|Si legge come ず; è raro.|Se lit comme ず ; rare.|Gelesen wie ず; selten.|Czyta się jak ず; rzadkie.
+3219|comida|comida|cibo|nourriture|Essen|jedzenie
+3220|lápiz|lápis|matita|crayon|Bleistift|ołówek
+3221|Hiragana 5|Hiragana 5|Hiragana 5|Hiragana 5|Hiragana 5|Hiragana 5
+3222|Las pequeñas ゃ, ゅ, ょ se unen al signo anterior en una sílaba: き + ゃ = kya.|Os pequenos ゃ, ゅ, ょ se juntam ao sinal anterior numa sílaba: き + ゃ = kya.|Le piccole ゃ, ゅ, ょ si uniscono al segno precedente in una sillaba: き + ゃ = kya.|Les petits ゃ, ゅ, ょ se joignent au signe précédent en une syllabe : き + ゃ = kya.|Kleine ゃ, ゅ, ょ bilden mit dem Zeichen davor eine Silbe: き + ゃ = kya.|Małe ゃ, ゅ, ょ łączą się z poprzednim znakiem w jedną sylabę: き + ゃ = kya.
+3223|foto|foto|foto|photo|Foto|zdjęcie
+3224|el año pasado|ano passado|l’anno scorso|l’année dernière|letztes Jahr|zeszły rok
+3225|diccionario|dicionário|dizionario|dictionnaire|Wörterbuch|słownik
+3226|La pequeña っ duplica la consonante siguiente: ki-t-te.|O pequeno っ dobra a consoante seguinte: ki-t-te.|La piccola っ raddoppia la consonante seguente: ki-t-te.|Le petit っ double la consonne suivante : ki-t-te.|Kleines っ verdoppelt den nächsten Konsonanten: ki-t-te.|Małe っ podwaja następną spółgłoskę: ki-t-te.
+3227|revista|revista|rivista|magazine|Zeitschrift|czasopismo
+3228|«ou» se lee como una «o» larga.|«ou» lê-se como «o» longo.|«ou» si legge come «o» lunga.|« ou » se lit comme un « o » long.|„ou“ liest man als langes „o“.|„ou” czyta się jak długie „o”.
+3229|«ei» se lee como una «e» larga.|«ei» lê-se como «e» longo.|«ei» si legge come «e» lunga.|« ei » se lit comme un « é » long.|„ei“ liest man als langes „e“.|„ei” czyta się jak długie „e”.
+3230|La partícula は se lee «wa».|A partícula は lê-se «wa».|La particella は si legge «wa».|La particule は se lit « wa ».|Die Partikel は liest man „wa“.|Partykułę は czyta się „wa”.
+3231|Voy a la estación.|Vou para a estação.|Vado alla stazione.|Je vais à la gare.|Ich gehe zum Bahnhof.|Idę na stację.
+3232|La partícula へ se lee «e».|A partícula へ lê-se «e».|La particella へ si legge «e».|La particule へ se lit « é ».|Die Partikel へ liest man „e“.|Partykułę へ czyta się „e”.
+3233|Bebo agua.|Eu bebo água.|Bevo acqua.|Je bois de l’eau.|Ich trinke Wasser.|Piję wodę.
+3234|Katakana 1|Katakana 1|Katakana 1|Katakana 1|Katakana 1|Katakana 1
+3235|El katakana se usa para préstamos y nombres extranjeros. Los sonidos son los mismos que en hiragana.|O katakana é usado para empréstimos e nomes estrangeiros. Os sons são os mesmos do hiragana.|Il katakana si usa per i prestiti e i nomi stranieri. I suoni sono gli stessi dello hiragana.|Les katakana servent aux emprunts et aux noms étrangers. Les sons sont ceux des hiragana.|Katakana dient für Lehnwörter und fremde Namen. Die Laute sind dieselben wie in Hiragana.|Katakana służy do zapożyczeń i obcych nazw. Dźwięki są te same co w hiraganie.
+3236|Los trazos cortos se alinean a la izquierda. No lo confundas con ツ.|Os traços curtos se alinham à esquerda. Não confunda com ツ.|I trattini corti sono allineati a sinistra. Non confonderlo con ツ.|Les petits traits s’alignent à gauche. Ne le confonds pas avec ツ.|Die kurzen Striche stehen links untereinander. Nicht mit ツ verwechseln.|Krótkie kreski są wyrównane z lewej. Nie myl z ツ.
+3237|helado|sorvete|gelato|glace (dessert)|Speiseeis|lody
+3238|cacao|chocolate quente|cacao|cacao|Kakao|kakao
+3239|kiwi|kiwi|kiwi|kiwi|Kiwi|kiwi
+3240|tarta|bolo|torta|gâteau|Kuchen|ciasto
+3241|El signo ー alarga la vocal.|O sinal ー alonga a vogal.|Il segno ー allunga la vocale.|Le signe ー allonge la voyelle.|Das Zeichen ー macht den Vokal lang.|Znak ー wydłuża samogłoskę.
+3242|esquí|esqui|sci|ski|Skifahren|narciarstwo
+3243|salsa|molho|salsa|sauce|Soße|sos
+3244|Katakana 2|Katakana 2|Katakana 2|Katakana 2|Katakana 2|Katakana 2
+3245|Los trazos cortos se alinean arriba. No lo confundas con シ.|Os traços curtos se alinham em cima. Não confunda com シ.|I trattini corti sono allineati in alto. Non confonderlo con シ.|Les petits traits s’alignent en haut. Ne le confonds pas avec シ.|Die kurzen Striche stehen oben nebeneinander. Nicht mit シ verwechseln.|Krótkie kreski są wyrównane u góry. Nie myl z シ.
+3246|examen, test|teste, prova|test, esame|test|Test|test
+3247|cuchillo|faca|coltello|couteau|Messer|nóż
+3248|jersey|suéter|maglione|pull|Pullover|sweter
+3249|corbata|gravata|cravatta|cravate|Krawatte|krawat
+3250|Katakana 3|Katakana 3|Katakana 3|Katakana 3|Katakana 3|Katakana 3
+3251|Casi no aparece en la escritura moderna.|Quase não aparece na escrita moderna.|Quasi mai usato nella scrittura moderna.|Presque absent de l’écriture moderne.|Kommt heute kaum noch vor.|Dziś prawie się nie pojawia.
+3252|No lo confundas con ソ: el trazo largo de ン se escribe hacia arriba.|Não confunda com ソ: o traço longo de ン é escrito para cima.|Non confonderlo con ソ: il tratto lungo di ン si scrive verso l’alto.|Ne le confonds pas avec ソ : le long trait de ン s’écrit vers le haut.|Nicht mit ソ verwechseln: Der lange Strich von ン geht nach oben.|Nie myl z ソ: długą kreskę ン pisze się ku górze.
+3253|hotel|hotel|albergo|hôtel|Hotel|hotel
+3254|baño, aseo|banheiro|bagno, toilette|toilettes|Toilette|toaleta
+3255|cámara|câmera|macchina fotografica|appareil photo|Kamera|aparat fotograficzny
+3256|ramen|lámen|ramen|ramen|Ramen|ramen
+3257|correo electrónico|e-mail|e-mail|e-mail|E-Mail|e-mail
+3258|limón|limão|limone|citron|Zitrone|cytryna
+3259|Katakana 4|Katakana 4|Katakana 4|Katakana 4|Katakana 4|Katakana 4
+3260|trabajo a tiempo parcial|trabalho de meio período|lavoro part-time|petit boulot|Nebenjob|praca dorywcza
+3261|Katakana 5|Katakana 5|Katakana 5|Katakana 5|Katakana 5|Katakana 5
+3262|Las pequeñas ャ, ュ, ョ y ッ funcionan como en hiragana. ァ, ィ, ェ, ォ escriben sonidos extranjeros: ファ = fa.|Os pequenos ャ, ュ, ョ e ッ funcionam como no hiragana. ァ, ィ, ェ, ォ escrevem sons estrangeiros: ファ = fa.|Le piccole ャ, ュ, ョ e ッ funzionano come nello hiragana. ァ, ィ, ェ, ォ scrivono suoni stranieri: ファ = fa.|Les petits ャ, ュ, ョ et ッ marchent comme en hiragana. ァ, ィ, ェ, ォ notent des sons étrangers : ファ = fa.|Kleine ャ, ュ, ョ und ッ funktionieren wie in Hiragana. ァ, ィ, ェ, ォ schreiben fremde Laute: ファ = fa.|Małe ャ, ュ, ョ i ッ działają jak w hiraganie. ァ, ィ, ェ, ォ zapisują obce dźwięki: ファ = fa.
+3263|menú|cardápio|menù|menu|Speisekarte|menu
+3264|chocolate|chocolate|cioccolato|chocolat|Schokolade|czekolada
+3265|internet|internet|internet|Internet|Internet|internet
+3266|tenedor|garfo|forchetta|fourchette|Gabel|widelec
+3267|sofá|sofá|divano|canapé|Sofa|sofa
+3268|fiesta|festa|festa|fête|Party|przyjęcie
+3269|comprobación|verificação|controllo|vérification|Kontrolle|sprawdzenie
+3270|Turquía|Turquia|Turchia|Turquie|Türkei|Turcja
+3271|Kanji 1: números|Kanji 1: números|Kanji 1: numeri|Kanji 1 : nombres|Kanji 1: Zahlen|Kanji 1: liczby
+3272|Un kanji lleva significado. La mayoría tiene dos lecturas: la japonesa, casi siempre cuando va solo, y la de origen chino en palabras compuestas.|Um kanji traz significado. A maioria tem duas leituras: em geral a japonesa quando sozinho e a de origem chinesa em compostos.|Un kanji porta un significato. La maggior parte ha due letture: di solito quella giapponese da solo e quella di origine cinese nei composti.|Un kanji porte un sens. La plupart ont deux lectures : en général la japonaise seul, et celle d’origine chinoise dans les composés.|Ein Kanji trägt Bedeutung. Die meisten haben zwei Lesungen: allein meist die japanische, in Zusammensetzungen die chinesische.|Kanji niesie znaczenie. Większość ma dwa czytania: samodzielnie zwykle japońskie, a w złożeniach pochodzenia chińskiego.
+3273|También se lee «shi».|Também se lê «shi».|Si legge anche «shi».|Se lit aussi « chi ».|Auch „schi“ gelesen.|Czyta się też „śi”.
+3274|También se lee «shichi».|Também se lê «shichi».|Si legge anche «shichi».|Se lit aussi « chitchi ».|Auch „schitschi“ gelesen.|Czyta się też „śići”.
+3275|También se lee «ku»: 九時 (kuji).|Também se lê «ku»: 九時 (kuji).|Si legge anche «ku»: 九時 (kuji).|Se lit aussi « kou » : 九時 (kuji).|Auch „ku“ gelesen: 九時 (kuji).|Czyta się też „ku”: 九時 (kuji).
+3276|万 = 10 000. Los números grandes se cuentan con esta unidad.|万 = 10.000. Números grandes são contados com esta unidade.|万 = 10.000. I numeri grandi si contano con questa unità.|万 = 10 000. Les grands nombres se comptent avec cette unité.|万 = 10.000. Große Zahlen zählt man in dieser Einheit.|万 = 10 000. Duże liczby liczy się w tych jednostkach.
+3277|mil yenes|mil ienes|mille yen|mille yens|tausend Yen|tysiąc jenów
+3278|trescientos|trezentos|trecento|trois cents|dreihundert|trzysta
+3279|Aquí «hyaku» pasa a «byaku».|Aqui «hyaku» vira «byaku».|Qui «hyaku» diventa «byaku».|Ici, « hyaku » devient « byaku ».|Hier wird „hyaku“ zu „byaku“.|Tu „hyaku” zmienia się w „byaku”.
+3280|uno (una cosa)|um (uma coisa)|uno (una cosa)|un (une chose)|eins (ein Ding)|jeden (rzecz)
+3281|dos (cosas)|dois (coisas)|due (cose)|deux (choses)|zwei (Dinge)|dwa (rzeczy)
+3282|una persona; solo|uma pessoa; sozinho|una persona; da solo|une personne ; seul|eine Person; allein|jedna osoba; sam
+3283|dos personas|duas pessoas|due persone|deux personnes|zwei Personen|dwie osoby
+3284|Kanji 2: tiempo|Kanji 2: tempo|Kanji 2: tempo|Kanji 2 : temps|Kanji 2: Zeit|Kanji 2: czas
+3285|luna|lua|luna|lune|Mond|księżyc
+3286|金 significa oro, metal, dinero.|金 significa ouro, metal, dinheiro.|金 significa oro, metallo, denaro.|金 signifie or, métal, argent.|金 bedeutet Gold, Metall, Geld.|金 znaczy złoto, metal, pieniądze.
+3287|Los días de la semana llevan el nombre de la luna, el fuego, el agua, la madera, el metal, la tierra y el sol.|Os dias da semana têm nomes da lua, fogo, água, madeira, metal, terra e sol.|I giorni prendono nome da luna, fuoco, acqua, legno, metallo, terra e sole.|Les jours portent le nom de la lune, du feu, de l’eau, du bois, du métal, de la terre et du soleil.|Die Wochentage heißen nach Mond, Feuer, Wasser, Holz, Metall, Erde und Sonne.|Dni tygodnia noszą nazwy księżyca, ognia, wody, drewna, metalu, ziemi i słońca.
+3288|Lectura especial, no la suma de sus signos.|Leitura especial, não a soma dos sinais.|Lettura speciale, non la somma dei segni.|Lecture spéciale, pas la somme des signes.|Eine besondere Lesung, nicht die Summe der Zeichen.|Czytanie specjalne, nie suma znaków.
+3289|este año|este ano|quest’anno|cette année|dieses Jahr|ten rok
+3290|tiempo; hora|tempo; hora|tempo; ora|temps ; heure|Zeit; Stunde|czas; godzina
+3291|la una|uma hora|l’una|une heure (à l’horloge)|ein Uhr|godzina pierwsza
+3292|cinco minutos|cinco minutos|cinque minuti|cinq minutes|fünf Minuten|pięć minut
+3293|un año|um ano|un anno|un an|ein Jahr|jeden rok
+3294|Kanji 3: naturaleza y personas|Kanji 3: natureza e pessoas|Kanji 3: natura e persone|Kanji 3 : nature et personnes|Kanji 3: Natur und Menschen|Kanji 3: przyroda i ludzie
+3295|Viene de un dibujo de tres picos.|Vem do desenho de três picos.|Viene dal disegno di tre cime.|Vient du dessin de trois sommets.|Stammt von einem Bild mit drei Gipfeln.|Pochodzi od rysunku trzech szczytów.
+3296|Tres árboles (木) = bosque.|Três árvores (木) = floresta.|Tre alberi (木) = bosco.|Trois arbres (木) = forêt.|Drei Bäume (木) = Wald.|Trzy drzewa (木) = las.
+3297|arrozal|arrozal|risaia|rizière|Reisfeld|pole ryżowe
+3298|男 = campo (田) + fuerza (力).|男 = campo (田) + força (力).|男 = campo (田) + forza (力).|男 = champ (田) + force (力).|男 = Feld (田) + Kraft (力).|男 = pole (田) + siła (力).
+3299|mi padre|meu pai|mio padre|mon père|mein Vater|mój ojciec
+3300|Para el propio padre. El de otra persona: お父さん.|Para o próprio pai. O de outra pessoa: お父さん.|Per il proprio padre. Quello di altri: お父さん.|Pour son propre père. Celui d’un autre : お父さん.|Für den eigenen Vater. Der Vater anderer: お父さん.|O własnym ojcu. O cudzym: お父さん.
+3301|mi madre|minha mãe|mia madre|ma mère|meine Mutter|moja matka
+3302|mano|mão|mano|main|Hand|ręka
+3303|pie, pierna|pé, perna|piede, gamba|pied, jambe|Fuß, Bein|stopa, noga
+3304|Kanji 4: lugar y dirección|Kanji 4: lugar e direção|Kanji 4: luogo e direzione|Kanji 4 : lieu et direction|Kanji 4: Ort und Richtung|Kanji 4: miejsce i kierunek
+3305|parte de arriba|parte de cima|parte alta|haut|oberer Teil|góra (część)
+3306|parte de abajo|parte de baixo|parte bassa|bas|unterer Teil|dół (część)
+3307|delante|frente|davanti|devant|vorne|przód
+3308|detrás|atrás|dietro|derrière|hinten|tył
+3309|Tokio|Tóquio|Tokyo|Tokyo|Tokio|Tokio
+3310|Literalmente «capital del este».|Literalmente «capital do leste».|Alla lettera «capitale dell’est».|Littéralement « capitale de l’est ».|Wörtlich „östliche Hauptstadt“.|Dosłownie „wschodnia stolica”.
+3311|Un cartel que verás a menudo.|Uma placa que você verá muito.|Un cartello che vedrai spesso.|Un panneau que tu verras souvent.|Ein Schild, das du oft sehen wirst.|Napis, który często zobaczysz.
+3312|Kanji 5: verbos|Kanji 5: verbos|Kanji 5: verbi|Kanji 5 : verbes|Kanji 5: Verben|Kanji 5: czasowniki
+3313|La raíz del verbo se escribe en kanji y la terminación, en hiragana: 食べる → 食べます.|O radical do verbo é escrito em kanji e a terminação em hiragana: 食べる → 食べます.|La radice del verbo si scrive in kanji e la desinenza in hiragana: 食べる → 食べます.|Le radical du verbe s’écrit en kanji et la terminaison en hiragana : 食べる → 食べます.|Der Verbstamm steht in Kanji, die wechselnde Endung in Hiragana: 食べる → 食べます.|Rdzeń czasownika pisze się w kanji, a końcówkę w hiraganie: 食べる → 食べます.
+3314|ver|ver|vedere|voir|sehen|widzieć
+3315|escuchar; preguntar|ouvir; perguntar|ascoltare; chiedere|écouter ; demander|hören; fragen|słuchać; pytać
+3316|聞 = una oreja (耳) dentro de una puerta (門).|聞 = uma orelha (耳) dentro de um portão (門).|聞 = un orecchio (耳) dentro una porta (門).|聞 = une oreille (耳) dans une porte (門).|聞 = ein Ohr (耳) in einem Tor (門).|聞 = ucho (耳) w bramie (門).
+3317|休 = una persona (人) junto a un árbol (木).|休 = uma pessoa (人) junto a uma árvore (木).|休 = una persona (人) accanto a un albero (木).|休 = une personne (人) près d’un arbre (木).|休 = ein Mensch (人) an einem Baum (木).|休 = człowiek (人) przy drzewie (木).
+3318|encontrarse|encontrar-se|incontrare|rencontrer|treffen|spotykać
+3319|salir|sair|uscire|sortir|hinausgehen|wychodzić
+3320|entrar|entrar|entrare|entrer|eintreten|wchodzić
+3321|estar de pie|ficar em pé|stare in piedi|être debout|stehen|stać
+3322|usar|usar|usare|utiliser|benutzen|używać
+3323|entender|entender|capire|comprendre|verstehen|rozumieć
+3324|Kanji 6: adjetivos y palabras|Kanji 6: adjetivos e palavras|Kanji 6: aggettivi e parole|Kanji 6 : adjectifs et mots|Kanji 6: Adjektive und Wörter|Kanji 6: przymiotniki i słowa
+3325|明 = sol (日) + luna (月).|明 = sol (日) + lua (月).|明 = sole (日) + luna (月).|明 = soleil (日) + lune (月).|明 = Sonne (日) + Mond (月).|明 = słońce (日) + księżyc (月).
+3326|tren|trem|treno|train|Zug|pociąg
+3327|estudiante|estudante|studente|étudiant|Student|student
+3328|lengua japonesa|língua japonesa|lingua giapponese|langue japonaise|japanische Sprache|język japoński
+3329|lengua inglesa|língua inglesa|lingua inglese|langue anglaise|englische Sprache|język angielski
+3330|Siz es el «usted» y sen, para personas cercanas. Assalomu alaykum sirve para todos.|Siz é formal, sen é para pessoas próximas. Assalomu alaykum serve para todos.|Siz è il «Lei», sen si usa con le persone vicine. Assalomu alaykum va bene con tutti.|Siz est le « vous », sen s’emploie entre proches. Assalomu alaykum convient à tous.|Siz ist das höfliche „Sie“, sen für Nahestehende. Assalomu alaykum passt bei allen.|Siz to forma grzecznościowa, sen – do bliskich. Assalomu alaykum pasuje do każdego.
+3331|En lugar de «ser» se añade una terminación personal: talaba-man «soy estudiante», talaba-siz «usted es estudiante».|Em vez de «ser» acrescenta-se uma terminação pessoal: talaba-man «sou estudante», talaba-siz «o senhor é estudante».|Invece di «essere» si aggiunge una desinenza personale: talaba-man «sono studente», talaba-siz «Lei è studente».|Au lieu de « être », on ajoute une terminaison : talaba-man « je suis étudiant », talaba-siz « vous êtes étudiant ».|Statt „sein“ hängt man eine Personalendung an: talaba-man „ich bin Student“, talaba-siz „Sie sind Student“.|Zamiast „być” dodaje się końcówkę osobową: talaba-man „jestem studentem”, talaba-siz „jest pan studentem”.
+3332|Terminaciones posesivas: -im (mi), -ing (tu), -ingiz (su, de usted), -i/-si (su, de él o ella).|Terminações possessivas: -im (meu), -ing (teu), -ingiz (seu, formal), -i/-si (dele, dela).|Desinenze possessive: -im (mio), -ing (tuo), -ingiz (Suo), -i/-si (suo, di lui o lei).|Terminaisons possessives : -im (mon), -ing (ton), -ingiz (votre), -i/-si (son, sa).|Besitzendungen: -im (mein), -ing (dein), -ingiz (Ihr), -i/-si (sein, ihr).|Końcówki dzierżawcze: -im (mój), -ing (twój), -ingiz (pana/pani), -i/-si (jego, jej).
+3333|La terminación del objeto es siempre -ni: qahva-ni «el café».|A terminação do objeto é sempre -ni: qahva-ni «o café».|La desinenza dell’oggetto è sempre -ni: qahva-ni «il caffè».|La terminaison de l’objet est toujours -ni : qahva-ni « le café ».|Die Objektendung ist immer -ni: qahva-ni „den Kaffee“.|Końcówka dopełnienia to zawsze -ni: qahva-ni „kawę”.
+3334|Negación: emas con nombres y -ma- dentro del verbo.|Negação: emas com nomes e -ma- dentro do verbo.|Negazione: emas con i nomi, -ma- dentro il verbo.|Négation : emas avec les noms, -ma- dans le verbe.|Verneinung: emas bei Nomen, -ma- im Verb.|Przeczenie: emas przy rzeczownikach, -ma- wewnątrz czasownika.
+3335|«A» una hora es -da: sakkizda «a las ocho». Yarim es «y media».|«Às» tantas horas é -da: sakkizda «às oito». Yarim é «e meia».|«Alle» un’ora è -da: sakkizda «alle otto». Yarim è «e mezza».|« À » une heure se dit -da : sakkizda « à huit heures ». Yarim est « et demie ».|„Um“ eine Uhrzeit ist -da: sakkizda „um acht“. Yarim ist „halb (nach)“.|„O” godzinie to -da: sakkizda „o ósmej”. Yarim to „i pół”.
+3336|Terminaciones de lugar: -da (dónde), -ga (adónde), -dan (de dónde).|Terminações de lugar: -da (onde), -ga (para onde), -dan (de onde).|Desinenze di luogo: -da (dove), -ga (verso dove), -dan (da dove).|Terminaisons de lieu : -da (où), -ga (vers où), -dan (d’où).|Ortsendungen: -da (wo), -ga (wohin), -dan (woher).|Końcówki miejsca: -da (gdzie), -ga (dokąd), -dan (skąd).
+3337|La terminación de pregunta -mi se escribe unida a la palabra: bormi? «¿hay?»|A terminação de pergunta -mi se escreve junto à palavra: bormi? «tem?»|La desinenza interrogativa -mi si scrive attaccata: bormi? «c’è?»|La terminaison interrogative -mi s’écrit collée au mot : bormi? « y a-t-il ? »|Die Fragendung -mi wird angehängt: bormi? „gibt es?“|Końcówkę pytającą -mi pisze się łącznie: bormi? „czy jest?”
+3338|Una sola forma para la costumbre y el futuro: -a/-y + persona: ichaman «bebo; beberé».|Uma só forma para hábito e futuro: -a/-y + pessoa: ichaman «bebo; beberei».|Una sola forma per abitudine e futuro: -a/-y + persona: ichaman «bevo; berrò».|Une seule forme pour l’habitude et le futur : -a/-y + personne : ichaman « je bois ; je boirai ».|Eine Form für Gewohnheit und Zukunft: -a/-y + Person: ichaman „ich trinke; ich werde trinken“.|Jedna forma dla zwyczaju i przyszłości: -a/-y + osoba: ichaman „piję; będę pić”.
+3339|Una acción de ahora: -yap- + persona: ishlayapman «estoy trabajando».|Uma ação de agora: -yap- + pessoa: ishlayapman «estou trabalhando».|Un’azione in corso: -yap- + persona: ishlayapman «sto lavorando».|Une action en cours : -yap- + personne : ishlayapman « je suis en train de travailler ».|Eine Handlung jetzt: -yap- + Person: ishlayapman „ich arbeite gerade“.|Czynność trwająca teraz: -yap- + osoba: ishlayapman „właśnie pracuję”.
+3340|El pasado: -di + -m, -ng, -k, -ngiz: qoldim «me quedé», bordik «fuimos».|O passado: -di + -m, -ng, -k, -ngiz: qoldim «fiquei», bordik «fomos».|Il passato: -di + -m, -ng, -k, -ngiz: qoldim «sono rimasto», bordik «siamo andati».|Le passé : -di + -m, -ng, -k, -ngiz : qoldim « je suis resté », bordik « nous sommes allés ».|Vergangenheit: -di + -m, -ng, -k, -ngiz: qoldim „ich blieb“, bordik „wir gingen“.|Czas przeszły: -di + -m, -ng, -k, -ngiz: qoldim „zostałem”, bordik „poszliśmy”.
+3341|-aylik es una propuesta: uchrashaylik «quedemos».|-aylik é uma proposta: uchrashaylik «vamos nos encontrar».|-aylik è una proposta: uchrashaylik «incontriamoci».|-aylik est une proposition : uchrashaylik « retrouvons-nous ».|-aylik heißt „lass uns“: uchrashaylik „treffen wir uns“.|-aylik to propozycja: uchrashaylik „spotkajmy się”.
+3342|Comparación: -roq «más», eng «el más», -dan «que».|Comparação: -roq «mais», eng «o mais», -dan «que».|Confronto: -roq «più», eng «il più», -dan «di».|Comparaison : -roq « plus », eng « le plus », -dan « que ».|Vergleich: -roq für „-er“, eng „am meisten“, -dan „als“.|Porównanie: -roq „bardziej”, eng „najbardziej”, -dan „niż”.
+3343|«Poder»: verbo + -a/-y + ol-: gapira olaman «puedo hablar».|«Poder»: verbo + -a/-y + ol-: gapira olaman «consigo falar».|«Potere»: verbo + -a/-y + ol-: gapira olaman «so parlare».|« Pouvoir » : verbe + -a/-y + ol- : gapira olaman « je peux parler ».|„Können“: Verb + -a/-y + ol-: gapira olaman „ich kann sprechen“.|„Móc”: czasownik + -a/-y + ol-: gapira olaman „umiem mówić”.
+3344|«Tener que»: verbo + -ish + posesivo + kerak: ketishim kerak «tengo que irme».|«Ter que»: verbo + -ish + possessivo + kerak: ketishim kerak «tenho que ir».|«Dovere»: verbo + -ish + possessivo + kerak: ketishim kerak «devo andare».|« Devoir » : verbe + -ish + possessif + kerak : ketishim kerak « je dois partir ».|„Müssen“: Verb + -ish + Besitzendung + kerak: ketishim kerak „ich muss gehen“.|„Musieć”: czasownik + -ish + końcówka dzierżawcza + kerak: ketishim kerak „muszę iść”.
+3345|Experiencia: -gan + persona: borganman «he estado».|Experiência: -gan + pessoa: borganman «já estive».|Esperienza: -gan + persona: borganman «ci sono stato».|Expérience : -gan + personne : borganman « j’y suis déjà allé ».|Erfahrung: -gan + Person: borganman „ich war schon dort“.|Doświadczenie: -gan + osoba: borganman „byłem tam”.
+3346|Condición: -sa: boʻlsa «si hay». En la irreal, el verbo principal lleva -ardim: olardim «compraría».|Condição: -sa: boʻlsa «se houver». Na irreal, o verbo principal leva -ardim: olardim «eu compraria».|Condizione: -sa: boʻlsa «se c’è». In quella irreale il verbo principale prende -ardim: olardim «comprerei».|Condition : -sa : boʻlsa « s’il y a ». Dans l’irréel, le verbe principal prend -ardim : olardim « j’achèterais ».|Bedingung: -sa: boʻlsa „wenn es gibt“. Irreal bekommt das Hauptverb -ardim: olardim „ich würde kaufen“.|Warunek: -sa: boʻlsa „jeśli jest”. W nierealnym czasownik główny ma -ardim: olardim „kupiłbym”.
+3347|Estilo indirecto: -ish + posesivo + -ni: kelishini aytdi «dijo que vendría».|Discurso indireto: -ish + possessivo + -ni: kelishini aytdi «disse que viria».|Discorso indiretto: -ish + possessivo + -ni: kelishini aytdi «ha detto che sarebbe venuto».|Discours indirect : -ish + possessif + -ni : kelishini aytdi « il a dit qu’il viendrait ».|Indirekte Rede: -ish + Besitzendung + -ni: kelishini aytdi „er sagte, dass er kommt“.|Mowa zależna: -ish + końcówka dzierżawcza + -ni: kelishini aytdi „powiedział, że przyjdzie”.
+3348|-dan beri + presente: la acción todavía continúa.|-dan beri + presente: a ação ainda continua.|-dan beri + presente: l’azione continua ancora.|-dan beri + présent : l’action dure encore.|-dan beri + Präsens: Die Handlung dauert noch an.|-dan beri + czas teraźniejszy: czynność wciąż trwa.
+3349|La pasiva: -il/-in: tortiladi «se sirve».|A passiva: -il/-in: tortiladi «é servido».|Il passivo: -il/-in: tortiladi «viene servito».|Le passif : -il/-in : tortiladi « est servi ».|Das Passiv: -il/-in: tortiladi „wird serviert“.|Strona bierna: -il/-in: tortiladi „jest podawany”.
+3350|-gani uchun expresa la causa: «porque».|-gani uchun dá a causa: «porque».|-gani uchun esprime la causa: «perché».|-gani uchun donne la cause : « parce que ».|-gani uchun nennt den Grund: „weil“.|-gani uchun podaje przyczynę: „ponieważ”.
+3351|En el estilo escrito se usa -moqda para lo que está ocurriendo: koʻtarilmoqda «está subiendo».|Na escrita usa-se -moqda para o que está acontecendo: koʻtarilmoqda «está subindo».|Nello scritto si usa -moqda per ciò che sta accadendo: koʻtarilmoqda «sta salendo».|À l’écrit, -moqda indique une action en cours : koʻtarilmoqda « est en train de monter ».|Schriftlich steht -moqda für laufende Handlungen: koʻtarilmoqda „steigt gerade“.|W piśmie -moqda oznacza czynność w toku: koʻtarilmoqda „podnosi się”.
+3352|Qanchalik ..., shunchalik ... significa «cuanto más ..., más ...».|Qanchalik ..., shunchalik ... significa «quanto mais ..., mais ...».|Qanchalik ..., shunchalik ... significa «più ..., più ...».|Qanchalik ..., shunchalik ... signifie « plus ..., plus ... ».|Qanchalik ..., shunchalik ... bedeutet „je mehr ..., desto mehr ...“.|Qanchalik ..., shunchalik ... znaczy „im więcej ..., tym więcej ...”.
+3353|Nafaqat ..., balki ... ham significa «no solo ... sino también ...».|Nafaqat ..., balki ... ham significa «não só ... mas também ...».|Nafaqat ..., balki ... ham significa «non solo ... ma anche ...».|Nafaqat ..., balki ... ham signifie « non seulement ... mais aussi ... ».|Nafaqat ..., balki ... ham bedeutet „nicht nur ..., sondern auch ...“.|Nafaqat ..., balki ... ham znaczy „nie tylko ..., ale też ...”.
+3354|Sonidos|Sons|Suoni|Les sons|Laute|Dźwięki
+3355|En el alfabeto latino uzbeko las palabras se leen casi como se escriben. El acento suele ir en la última sílaba.|No alfabeto latino uzbeque as palavras são lidas quase como se escrevem. O acento costuma cair na última sílaba.|Nell’alfabeto latino uzbeco le parole si leggono quasi come si scrivono. L’accento cade di solito sull’ultima sillaba.|Dans l’alphabet latin ouzbek, les mots se lisent presque comme ils s’écrivent. L’accent tombe en général sur la dernière syllabe.|Im usbekischen lateinischen Alphabet liest man fast wie geschrieben. Die Betonung liegt meist auf der letzten Silbe.|W uzbeckim alfabecie łacińskim słowa czyta się prawie tak, jak się pisze. Akcent pada zwykle na ostatnią sylabę.
+3356|fuego; hierba|fogo; erva|fuoco; erba|feu ; herbe|Feuer; Gras|ogień; trawa
+3357|Oʻ: como la «o» cerrada, casi «u».|Oʻ: como o «ô» de «avô».|Oʻ: come la «o» chiusa di «sole».|Oʻ : comme « eau ».|Oʻ: wie das geschlossene „o“ in „Ofen“.|Oʻ: zamknięte „o”, bliskie „u”.
+3358|La o simple es abierta, casi una «a».|O o simples é aberto, como em «avó».|La o semplice è aperta, come in «cosa».|Le o simple est ouvert, comme dans « port ».|Einfaches o ist offen, wie in „Koch“.|Zwykłe o jest otwarte, bliskie „a”.
+3359|Gʻ: un sonido sonoro de garganta, como la «r» francesa.|Gʻ: um som sonoro da garganta, como o «r» francês.|Gʻ: un suono sonoro di gola, come la «r» francese.|Gʻ : un son sonore de la gorge, comme le « r » français.|Gʻ: ein stimmhafter Rachenlaut, wie das Zäpfchen-„r“.|Gʻ: dźwięczny dźwięk gardłowy, jak francuskie „r”.
+3360|Q: una «k» hecha muy atrás en la garganta.|Q: um «k» feito bem atrás na garganta.|Q: una «k» fatta in fondo alla gola.|Q : un « k » prononcé au fond de la gorge.|Q: ein „k“ weit hinten im Rachen.|Q: „k” wymawiane głęboko w gardle.
+3361|X: como la «j» española.|X: um «rr» raspado.|X: come «ch» nel tedesco «Bach».|X : comme la « jota » espagnole.|X: wie „ch“ in „Bach“.|X: jak polskie „ch”.
+3362|H: una «h» aspirada suave.|H: um «h» aspirado, como em «hot».|H: una «h» aspirata.|H : un « h » expiré.|H: wie in „Haus“.|H: lekkie, wydychane „h”.
+3363|Sh: el sonido para pedir silencio.|Sh: como o «ch» de «chave».|Sh: come «sc» in «scena».|Sh : comme « ch » dans « chat ».|Sh: wie „sch“ in „Schule“.|Sh: jak „sz”.
+3364|Ch: como en «chico».|Ch: como «tch» em «tchau».|Ch: come «c» in «ciao».|Ch : comme « tch » dans « match ».|Ch: wie „tsch“ in „Deutsch“.|Ch: jak „cz”.
+3365|J: como «dj», una «y» fuerte.|J: como «dj» em «adjetivo».|J: come «g» in «giro».|J : comme « dj » dans « djembé ».|J: wie „dsch“ in „Dschungel“.|J: jak „dż”.
+3366|Ng: como en «tango».|Ng: como em «manga», nasal.|Ng: come in «fango».|Ng : comme dans « ping ».|Ng: wie in „singen“.|Ng: jak „n” w „bank”.
+3367|arte|arte|arte|art|Kunst|sztuka
+3368|El signo (ʼ) indica una pausa corta.|O sinal (ʼ) indica uma pausa curta.|Il segno (ʼ) indica una breve pausa.|Le signe (ʼ) marque un bref arrêt.|Das Zeichen (ʼ) steht für eine kurze Pause.|Znak (ʼ) oznacza krótką przerwę.
+3369|El persa se escribe de derecha a izquierda. Las vocales breves no se escriben, así que aprende también la lectura.|O persa é escrito da direita para a esquerda. As vogais curtas não são escritas, então aprenda também a leitura.|Il persiano si scrive da destra a sinistra. Le vocali brevi non si scrivono, quindi impara anche la lettura.|Le persan s’écrit de droite à gauche. Les voyelles brèves ne s’écrivent pas : apprends aussi la lecture.|Persisch schreibt man von rechts nach links. Kurze Vokale werden nicht geschrieben – lerne die Lesung mit.|Perski pisze się od prawej do lewej. Krótkich samogłosek się nie zapisuje, więc ucz się też wymowy.
+3370|«Ser»: hastam, hasti, ast, hastim, hastid, hastand. Negativo: nistam.|«Ser»: hastam, hasti, ast, hastim, hastid, hastand. Negativo: nistam.|«Essere»: hastam, hasti, ast, hastim, hastid, hastand. Negativo: nistam.|« Être » : hastam, hasti, ast, hastim, hastid, hastand. Négatif : nistam.|„Sein“: hastam, hasti, ast, hastim, hastid, hastand. Verneint: nistam.|„Być”: hastam, hasti, ast, hastim, hastid, hastand. Przeczenie: nistam.
+3371|Ezafe: la palabra que describe va detrás y se une con -e: barâdar-e bozorg.|Ezafe: a palavra que descreve vem depois e se liga com -e: barâdar-e bozorg.|Ezafe: la parola che descrive segue il nome e si unisce con -e: barâdar-e bozorg.|Ezafé : le mot qui décrit suit le nom et s’y relie par -e : barâdar-e bozorg.|Ezafe: Das beschreibende Wort folgt und wird mit -e verbunden: barâdar-e bozorg.|Ezafe: wyraz opisujący stoi po rzeczowniku i łączy się przez -e: barâdar-e bozorg.
+3372|Tras un número el nombre queda en singular. Los números se unen con -o-: bist-o panj.|Depois de um número o substantivo fica no singular. Os números se ligam com -o-: bist-o panj.|Dopo un numero il nome resta singolare. I numeri si uniscono con -o-: bist-o panj.|Après un nombre, le nom reste au singulier. Les nombres se relient par -o- : bist-o panj.|Nach einer Zahl bleibt das Nomen im Singular. Zahlen verbindet man mit -o-: bist-o panj.|Po liczbie rzeczownik jest w liczbie pojedynczej. Liczby łączy -o-: bist-o panj.
+3373|La terminación del verbo muestra la persona, así que no hace falta pronombre: mikhâham es «quiero».|A terminação do verbo mostra a pessoa, então o pronome não é preciso: mikhâham é «quero».|La desinenza del verbo indica la persona, quindi il pronome non serve: mikhâham è «voglio».|La terminaison du verbe indique la personne, le pronom est inutile : mikhâham « je veux ».|Die Verbendung zeigt die Person, ein Pronomen ist unnötig: mikhâham ist „ich will“.|Końcówka czasownika wskazuje osobę, zaimek jest zbędny: mikhâham to „chcę”.
+3374|El persa no tiene género: u es «él» y «ella».|O persa não tem gênero: u é «ele» e «ela».|Il persiano non ha genere: u è «lui» e «lei».|Le persan n’a pas de genre : u veut dire « il » et « elle ».|Persisch kennt kein Geschlecht: u ist „er“ und „sie“.|W perskim nie ma rodzaju: u to „on” i „ona”.
+3375|Los días se forman con números: yekshanbe es 1, doshanbe 2, seshanbe 3.|Os dias são formados com números: yekshanbe é 1, doshanbe 2, seshanbe 3.|I giorni si formano con i numeri: yekshanbe è 1, doshanbe 2, seshanbe 3.|Les jours sont formés avec des nombres : yekshanbe 1, doshanbe 2, seshanbe 3.|Wochentage bildet man mit Zahlen: yekshanbe ist 1, doshanbe 2, seshanbe 3.|Nazwy dni tworzy się z liczb: yekshanbe to 1, doshanbe 2, seshanbe 3.
+3376|Lugar: dar es «en», ru-ye «sobre», zir-e «debajo de».|Lugar: dar é «em», ru-ye «sobre», zir-e «debaixo de».|Luogo: dar è «in», ru-ye «su», zir-e «sotto».|Lieu : dar « dans », ru-ye « sur », zir-e « sous ».|Ort: dar ist „in“, ru-ye „auf“, zir-e „unter“.|Miejsce: dar to „w”, ru-ye „na”, zir-e „pod”.
+3377|Tras el objeto definido va râ.|Depois do objeto definido vem râ.|Dopo l’oggetto determinato c’è râ.|L’objet défini est suivi de râ.|Nach einem bestimmten Objekt steht râ.|Po określonym dopełnieniu stoi râ.
+3378|El presente: mi- + raíz + persona: mi-rav-am. Negativo: nemi-.|O presente: mi- + radical + pessoa: mi-rav-am. Negativo: nemi-.|Il presente: mi- + radice + persona: mi-rav-am. Negativo: nemi-.|Le présent : mi- + radical + personne : mi-rav-am. Négatif : nemi-.|Die Gegenwart: mi- + Stamm + Person: mi-rav-am. Verneint: nemi-.|Czas teraźniejszy: mi- + rdzeń + osoba: mi-rav-am. Przeczenie: nemi-.
+3379|Una acción de ahora: dâram + presente: dâram kâr mikonam.|Uma ação de agora: dâram + presente: dâram kâr mikonam.|Un’azione in corso: dâram + presente: dâram kâr mikonam.|Une action en cours : dâram + présent : dâram kâr mikonam.|Eine Handlung jetzt: dâram + Präsens: dâram kâr mikonam.|Czynność trwająca teraz: dâram + czas teraźniejszy: dâram kâr mikonam.
+3380|El pasado: raíz de pasado + persona: raft-am, raft-i, raft, raft-im.|O passado: radical do passado + pessoa: raft-am, raft-i, raft, raft-im.|Il passato: radice del passato + persona: raft-am, raft-i, raft, raft-im.|Le passé : radical du passé + personne : raft-am, raft-i, raft, raft-im.|Die Vergangenheit: Vergangenheitsstamm + Person: raft-am, raft-i, raft, raft-im.|Czas przeszły: rdzeń przeszły + osoba: raft-am, raft-i, raft, raft-im.
+3381|El futuro formal es khâham + raíz. Al hablar basta el presente.|O futuro formal é khâham + radical. Na fala basta o presente.|Il futuro formale è khâham + radice. Nel parlato basta il presente.|Le futur soutenu : khâham + radical. À l’oral, le présent suffit.|Die formelle Zukunft ist khâham + Stamm. Gesprochen genügt die Gegenwart.|Oficjalny czas przyszły to khâham + rdzeń. W mowie wystarcza teraźniejszy.
+3382|Comparación: -tar «más», -tarin «el más», az «que».|Comparação: -tar «mais», -tarin «o mais», az «que».|Confronto: -tar «più», -tarin «il più», az «di».|Comparaison : -tar « plus », -tarin « le plus », az « que ».|Vergleich: -tar für „-er“, -tarin für „am -sten“, az für „als“.|Porównanie: -tar „bardziej”, -tarin „najbardziej”, az „niż”.
+3383|Tras bâyad y mitavânam el verbo lleva be-: bâyad beravam.|Depois de bâyad e mitavânam o verbo leva be-: bâyad beravam.|Dopo bâyad e mitavânam il verbo prende be-: bâyad beravam.|Après bâyad et mitavânam, le verbe prend be- : bâyad beravam.|Nach bâyad und mitavânam bekommt das Verb be-: bâyad beravam.|Po bâyad i mitavânam czasownik dostaje be-: bâyad beravam.
+3384|Experiencia: rafte-am «he ido». Una acción anterior: rafte budam «había ido».|Experiência: rafte-am «já fui». Uma ação anterior: rafte budam «eu tinha ido».|Esperienza: rafte-am «ci sono andato». Un’azione precedente: rafte budam «ero andato».|Expérience : rafte-am « j’y suis allé ». Action antérieure : rafte budam « j’étais allé ».|Erfahrung: rafte-am „ich war schon“. Frühere Handlung: rafte budam „ich war gegangen“.|Doświadczenie: rafte-am „byłem już”. Czynność wcześniejsza: rafte budam „poszedłem wcześniej”.
+3385|Condición irreal: agar + pasado y mi- + pasado en la oración principal.|Condição irreal: agar + passado e mi- + passado na oração principal.|Condizione irreale: agar + passato, poi mi- + passato nella principale.|Condition irréelle : agar + passé, puis mi- + passé dans la principale.|Irreale Bedingung: agar + Vergangenheit, im Hauptsatz mi- + Vergangenheit.|Warunek nierealny: agar + czas przeszły, w zdaniu głównym mi- + czas przeszły.
+3386|Duración: ... ast ke + presente significa «hace ... que».|Duração: ... ast ke + presente significa «faz ... que».|Durata: ... ast ke + presente significa «è da ... che».|Durée : ... ast ke + présent signifie « cela fait ... que ».|Dauer: ... ast ke + Präsens bedeutet „es ist ... her, dass / seit“.|Czas trwania: ... ast ke + czas teraźniejszy znaczy „od ... (robić coś)”.
+3387|Ke introduce una oración de relativo: kasi ke es «alguien que».|Ke introduz uma oração relativa: kasi ke é «alguém que».|Ke introduce una relativa: kasi ke è «qualcuno che».|Ke introduit une relative : kasi ke « quelqu’un qui ».|Ke leitet einen Relativsatz ein: kasi ke ist „jemand, der“.|Ke wprowadza zdanie względne: kasi ke to „ktoś, kto”.
+3388|La pasiva usa shodan: entekhâb shod «fue elegido».|A passiva usa shodan: entekhâb shod «foi escolhido».|Il passivo usa shodan: entekhâb shod «è stato scelto».|Le passif utilise shodan : entekhâb shod « a été choisi ».|Das Passiv bildet man mit shodan: entekhâb shod „wurde gewählt“.|Strona bierna używa shodan: entekhâb shod „został wybrany”.
+3389|Ham ..., ham ... significa «tanto ... como ...».|Ham ..., ham ... significa «tanto ... quanto ...».|Ham ..., ham ... significa «sia ... sia ...».|Ham ..., ham ... signifie « à la fois ... et ... ».|Ham ..., ham ... bedeutet „sowohl ... als auch ...“.|Ham ..., ham ... znaczy „i ..., i ...”.
+3390|Har che ... significa «cuanto más ..., más ...».|Har che ... significa «quanto mais ..., mais ...».|Har che ... significa «più ..., più ...».|Har che ... signifie « plus ..., plus ... ».|Har che ... bedeutet „je mehr ..., desto mehr ...“.|Har che ... znaczy „im więcej ..., tym więcej ...”.
+3391|Na tanhâ ..., balke ... ham significa «no solo ... sino también ...».|Na tanhâ ..., balke ... ham significa «não só ... mas também ...».|Na tanhâ ..., balke ... ham significa «non solo ... ma anche ...».|Na tanhâ ..., balke ... ham signifie « non seulement ... mais aussi ... ».|Na tanhâ ..., balke ... ham bedeutet „nicht nur ..., sondern auch ...“.|Na tanhâ ..., balke ... ham znaczy „nie tylko ..., ale też ...”.
+3392|Ya'ni significa «es decir».|Ya'ni significa «ou seja».|Ya'ni significa «cioè».|Ya'ni signifie « c’est-à-dire ».|Ya'ni bedeutet „das heißt“.|Ya'ni znaczy „to znaczy”.
+3393|Letras 1|Letras 1|Lettere 1|Lettres 1|Buchstaben 1|Litery 1
+3394|El alfabeto persa es el árabe más cuatro letras: پ چ ژ گ. Se escribe de derecha a izquierda y la letra cambia de forma según su lugar en la palabra.|O alfabeto persa é o árabe mais quatro letras: پ چ ژ گ. É escrito da direita para a esquerda, e a letra muda de forma conforme o lugar na palavra.|L’alfabeto persiano è quello arabo più quattro lettere: پ چ ژ گ. Si scrive da destra a sinistra e la lettera cambia forma secondo la posizione.|L’alphabet persan est l’alphabet arabe plus quatre lettres : پ چ ژ گ. Il s’écrit de droite à gauche, et la lettre change de forme selon sa place.|Das persische Alphabet ist das arabische plus vier Buchstaben: پ چ ژ گ. Man schreibt von rechts nach links, und die Form hängt von der Stellung im Wort ab.|Alfabet perski to arabski plus cztery litery: پ چ ژ گ. Pisze się od prawej do lewej, a kształt litery zależy od miejsca w słowie.
+3395|آ es una «a» larga, algo cercana a la «o».|آ é um «a» longo, próximo do «ó».|آ è una «a» lunga, vicina alla «o».|آ est un « a » long, proche du « o ».|آ ist ein langes, dunkles „a“.|آ to długie, ciemne „a”, bliskie „o”.
+3396|papá|papai|papà|papa|Papa|tata
+3397|ب es b, ا es â.|ب é b, ا é â.|ب è b, ا è â.|ب = b, ا = â.|ب ist b, ا ist â.|ب to b, ا to â.
+3398|pie|pé|piede|pied|Fuß|stopa
+3399|پ es p. No existe en el alfabeto árabe.|پ é p. Não existe no alfabeto árabe.|پ è p. Non c’è nell’alfabeto arabo.|پ = p. Elle n’existe pas dans l’alphabet arabe.|پ ist p. Im arabischen Alphabet gibt es ihn nicht.|پ to p. Nie ma jej w alfabecie arabskim.
+3400|mora (de morera)|amora|gelso|mûre (de mûrier)|Maulbeere|morwa
+3401|ت es t, و es u.|ت é t, و é u.|ت è t, و è u.|ت = t, و = ou.|ت ist t, و ist u.|ت to t, و to u.
+3402|ن es n.|ن é n.|ن è n.|ن = n.|ن ist n.|ن to n.
+3403|ج es como «dj».|ج é «dj».|ج è «g» di «giro».|ج = dj.|ج ist dsch.|ج to dż.
+3404|چ es ch, ی es y o i.|چ é «tch», ی é y ou i.|چ è «c» di «ciao», ی è y o i.|چ = tch, ی = y ou i.|چ ist tsch, ی ist j oder i.|چ to cz, ی to j lub i.
+3405|خ es como la «j» española.|خ é um «rr» raspado.|خ è «ch» come nel tedesco «Bach».|خ = kh, comme la « jota » espagnole.|خ ist „ch“ wie in „Bach“.|خ to „ch”.
+3406|estado, condición|estado, condição|stato, condizione|état|Zustand|stan
+3407|ح es h.|ح é h aspirado.|ح è h aspirata.|ح = h.|ح ist h.|ح to h.
+3408|humo|fumaça|fumo|fumée|Rauch|dym
+3409|د es d.|د é d.|د è d.|د = d.|د ist d.|د to d.
+3410|puerta; en|porta; em|porta; in|porte ; dans|Tür; in|drzwi; w
+3411|ر es r. La «a» breve no se escribe.|ر é r. O «a» curto não é escrito.|ر è r. La «a» breve non si scrive.|ر = r. Le « a » bref ne s’écrit pas.|ر ist r. Das kurze „a“ wird nicht geschrieben.|ر to r. Krótkiego „a” się nie zapisuje.
+3412|ز es z sonora.|ز é z.|ز è «s» di «rosa».|ز = z.|ز ist weiches s.|ز to z.
+3413|rocío|orvalho|rugiada|rosée|Tau|rosa (poranna)
+3414|ژ es como la «j» francesa.|ژ é como o «j» de «já».|ژ è come la «j» francese.|ژ = j, comme dans « jour ».|ژ klingt wie „g“ in „Garage“.|ژ to „ż”.
+3415|Letras 2|Letras 2|Lettere 2|Lettres 2|Buchstaben 2|Litery 2
+3416|س es s.|س é s.|س è s.|س = s.|س ist scharfes s.|س to s.
+3417|ش es sh.|ش é «ch».|ش è «sc».|ش = ch.|ش ist sch.|ش to sz.
+3418|ص también se lee s.|ص também se lê s.|Anche ص si legge s.|ص se lit aussi s.|ص liest man auch s.|ص też czyta się s.
+3419|daño|dano|danno|tort, dommage|Schaden|szkoda, krzywda
+3420|ض también se lee z.|ض também se lê z.|Anche ض si legge z.|ض se lit aussi z.|ض liest man auch als weiches s.|ض też czyta się z.
+3421|oro|ouro|oro|or|Gold|złoto
+3422|ط también se lee t.|ط também se lê t.|Anche ط si legge t.|ط se lit aussi t.|ط liest man auch t.|ط też czyta się t.
+3423|ظ también se lee z.|ظ também se lê z.|Anche ظ si legge z.|ظ se lit aussi z.|ظ liest man auch als weiches s.|ظ też czyta się z.
+3424|ع es muda al principio y una pausa corta en medio.|ع é mudo no início e uma pausa curta no meio.|ع è muta all’inizio e una breve pausa in mezzo.|ع est muet au début et un bref arrêt au milieu.|ع ist am Anfang stumm, in der Mitte eine kurze Pause.|ع na początku jest nieme, w środku to krótka przerwa.
+3425|غ y ق suenan igual: una «g» profunda de garganta.|غ e ق soam igual: um «g» fundo da garganta.|غ e ق suonano uguali: una «g» profonda di gola.|غ et ق se prononcent pareil : un « g » profond de la gorge.|غ und ق klingen gleich: ein tiefes „g“ im Rachen.|غ i ق brzmią tak samo: głębokie gardłowe „g”.
+3426|ف es f.|ف é f.|ف è f.|ف = f.|ف ist f.|ف to f.
+3427|terrón de azúcar|cubo de açúcar|zolletta di zucchero|morceau de sucre|Zuckerwürfel|kostka cukru
+3428|ق es gh.|ق é gh.|ق è gh.|ق = gh.|ق ist gh.|ق to gh.
+3429|ک es k.|ک é k.|ک è k.|ک = k.|ک ist k.|ک to k.
+3430|گ es g.|گ é g.|گ è g.|گ = g.|گ ist g.|گ to g.
+3431|labio|lábio|labbro|lèvre|Lippe|warga
+3432|ل es l.|ل é l.|ل è l.|ل = l.|ل ist l.|ل to l.
+3433|م es m, ه es h.|م é m, ه é h.|م è m, ه è h.|م = m, ه = h.|م ist m, ه ist h.|م to m, ه to h.
+3434|La ه final suele leerse «e».|O ه final costuma ser lido «e».|La ه finale di solito si legge «e».|Le ه final se lit d’habitude « é ».|Ein End-ه liest man meist „e“.|Końcowe ه zwykle czyta się „e”.
+3435|خوا se lee «khâ»: aquí la و es muda.|خوا lê-se «khâ»: aqui o و é mudo.|خوا si legge «khâ»: qui la و è muta.|خوا se lit « khâ » : le و est muet ici.|خوا liest man „châ“: Das و ist hier stumm.|خوا czyta się „châ”: و jest tu nieme.
+3436|El hindi se escribe de izquierda a derecha en devanagari. Las letras cuelgan de una línea y la frase termina en «।».|O hindi é escrito da esquerda para a direita em devanágari. As letras pendem de uma linha, e a frase termina com «।».|L’hindi si scrive da sinistra a destra in devanagari. Le lettere pendono da una linea e la frase finisce con «।».|Le hindi s’écrit de gauche à droite en devanagari. Les lettres pendent d’une ligne et la phrase finit par « । ».|Hindi schreibt man von links nach rechts in Devanagari. Die Buchstaben hängen an einer Linie, der Satz endet mit „।“.|Hindi pisze się od lewej do prawej pismem dewanagari. Litery wiszą na kresce, a zdanie kończy „।”.
+3437|Āp es el «usted» y tum, para personas cercanas. El verbo cambia: maĩ hū̃, tum ho, āp haĩ.|Āp é formal, tum é para pessoas próximas. O verbo muda: maĩ hū̃, tum ho, āp haĩ.|Āp è il «Lei», tum per le persone vicine. Il verbo cambia: maĩ hū̃, tum ho, āp haĩ.|Āp est le « vous », tum s’emploie entre proches. Le verbe change : maĩ hū̃, tum ho, āp haĩ.|Āp ist das höfliche „Sie“, tum für Nahestehende. Das Verb ändert sich: maĩ hū̃, tum ho, āp haĩ.|Āp to forma grzecznościowa, tum – do bliskich. Czasownik się zmienia: maĩ hū̃, tum ho, āp haĩ.
+3438|Hay dos géneros. El posesivo concuerda con el nombre: merā bhāī, merī mā̃.|Há dois gêneros. O possessivo concorda com o substantivo: merā bhāī, merī mā̃.|Ci sono due generi. Il possessivo concorda con il nome: merā bhāī, merī mā̃.|Il y a deux genres. Le possessif s’accorde avec le nom : merā bhāī, merī mā̃.|Es gibt zwei Geschlechter. Das Possessivwort richtet sich nach dem Nomen: merā bhāī, merī mā̃.|Są dwa rodzaje. Zaimek dzierżawczy zgadza się z rzeczownikiem: merā bhāī, merī mā̃.
+3439|«Necesito / quiero» es mujhe ... cāhie; «me gusta», mujhe ... pasand hai, literalmente «a mí».|«Preciso / quero» é mujhe ... cāhie; «gosto» é mujhe ... pasand hai, literalmente «a mim».|«Mi serve / voglio» è mujhe ... cāhie; «mi piace» è mujhe ... pasand hai, alla lettera «a me».|« Il me faut / je veux » : mujhe ... cāhie ; « j’aime » : mujhe ... pasand hai, littéralement « à moi ».|„Ich brauche / will“ ist mujhe ... cāhie, „ich mag“ mujhe ... pasand hai, wörtlich „mir“.|„Potrzebuję / chcę” to mujhe ... cāhie, „lubię” to mujhe ... pasand hai, dosłownie „mnie”.
+3440|El verbo va siempre al final: yah kitāb hai, literalmente «esto libro es».|O verbo vem sempre no fim: yah kitāb hai, literalmente «isto livro é».|Il verbo va sempre alla fine: yah kitāb hai, alla lettera «questo libro è».|Le verbe vient toujours en dernier : yah kitāb hai, littéralement « ceci livre est ».|Das Verb steht immer am Ende: yah kitāb hai, wörtlich „dies Buch ist“.|Czasownik stoi zawsze na końcu: yah kitāb hai, dosłownie „to książka jest”.
+3441|Kal es «ayer» y también «mañana»; el tiempo del verbo lo aclara.|Kal é «ontem» e também «amanhã»; o tempo do verbo mostra qual.|Kal è sia «ieri» sia «domani»: lo chiarisce il tempo del verbo.|Kal veut dire « hier » et « demain » ; le temps du verbe l’indique.|Kal ist „gestern“ und „morgen“; die Verbzeit zeigt, was gemeint ist.|Kal to „wczoraj” i „jutro”; rozstrzyga czas czasownika.
+3442|Las posposiciones van detrás del nombre: mez par «en la mesa», bag ke andar «dentro de la bolsa».|As posposições vêm depois do substantivo: mez par «na mesa», bag ke andar «dentro da bolsa».|Le posposizioni seguono il nome: mez par «sul tavolo», bag ke andar «dentro la borsa».|Les postpositions suivent le nom : mez par « sur la table », bag ke andar « dans le sac ».|Postpositionen folgen dem Nomen: mez par „auf dem Tisch“, bag ke andar „in der Tasche“.|Poimki stoją po rzeczowniku: mez par „na stole”, bag ke andar „w torbie”.
+3443|Kyā al principio hace una pregunta de sí o no. Dentro de la frase significa «qué».|Kyā no início faz pergunta de sim ou não. Dentro da frase significa «o quê».|Kyā all’inizio fa una domanda sì/no. Dentro la frase significa «che cosa».|Kyā au début fait une question oui/non. Dans la phrase, il signifie « quoi ».|Kyā am Anfang macht eine Ja/Nein-Frage. Im Satz bedeutet kyā „was“.|Kyā na początku tworzy pytanie tak/nie. Wewnątrz zdania znaczy „co”.
+3444|Costumbres: un hombre dice -tā hū̃ y una mujer, -tī hū̃: maĩ jātā hū̃, maĩ jātī hū̃.|Hábitos: um homem diz -tā hū̃, uma mulher -tī hū̃: maĩ jātā hū̃, maĩ jātī hū̃.|Abitudini: un uomo dice -tā hū̃, una donna -tī hū̃: maĩ jātā hū̃, maĩ jātī hū̃.|Habitudes : un homme dit -tā hū̃, une femme -tī hū̃ : maĩ jātā hū̃, maĩ jātī hū̃.|Gewohnheiten: Ein Mann sagt -tā hū̃, eine Frau -tī hū̃: maĩ jātā hū̃, maĩ jātī hū̃.|Zwyczaje: mężczyzna mówi -tā hū̃, kobieta -tī hū̃: maĩ jātā hū̃, maĩ jātī hū̃.
+3445|Una acción de ahora: raíz + rahā/rahī hū̃.|Uma ação de agora: radical + rahā/rahī hū̃.|Un’azione in corso: radice + rahā/rahī hū̃.|Une action en cours : radical + rahā/rahī hū̃.|Eine Handlung jetzt: Stamm + rahā/rahī hū̃.|Czynność trwająca teraz: rdzeń + rahā/rahī hū̃.
+3446|En pasado el sujeto de un verbo transitivo lleva ne y el verbo concuerda con el objeto: maĩne film dekhī.|No passado o sujeito de verbo transitivo leva ne, e o verbo concorda com o objeto: maĩne film dekhī.|Al passato il soggetto di un verbo transitivo prende ne e il verbo concorda con l’oggetto: maĩne film dekhī.|Au passé, le sujet d’un verbe transitif prend ne et le verbe s’accorde avec l’objet : maĩne film dekhī.|In der Vergangenheit bekommt das Subjekt transitiver Verben ne, und das Verb richtet sich nach dem Objekt: maĩne film dekhī.|W czasie przeszłym podmiot czasownika przechodniego dostaje ne, a czasownik zgadza się z dopełnieniem: maĩne film dekhī.
+3447|El futuro: un hombre dice -ū̃gā y una mujer, -ū̃gī: jāū̃gā, jāū̃gī.|O futuro: um homem diz -ū̃gā, uma mulher -ū̃gī: jāū̃gā, jāū̃gī.|Il futuro: un uomo dice -ū̃gā, una donna -ū̃gī: jāū̃gā, jāū̃gī.|Le futur : un homme dit -ū̃gā, une femme -ū̃gī : jāū̃gā, jāū̃gī.|Die Zukunft: Ein Mann sagt -ū̃gā, eine Frau -ū̃gī: jāū̃gā, jāū̃gī.|Czas przyszły: mężczyzna mówi -ū̃gā, kobieta -ū̃gī: jāū̃gā, jāū̃gī.
+3448|Comparación: ... se es «que ...»; sabse, «el más de todos».|Comparação: ... se é «do que ...»; sabse, «o mais de todos».|Confronto: ... se è «di ...», sabse «più di tutti».|Comparaison : ... se « que ... », sabse « le plus de tous ».|Vergleich: ... se ist „als ...“, sabse „am meisten“.|Porównanie: ... se to „niż ...”, sabse „najbardziej”.
+3449|«Poder»: raíz + saktā. «Tener que»: verbo + hai o cāhie.|«Poder»: radical + saktā. «Ter que»: verbo + hai ou cāhie.|«Potere»: radice + saktā. «Dovere»: verbo + hai o cāhie.|« Pouvoir » : radical + saktā. « Devoir » : verbe + hai ou cāhie.|„Können“: Stamm + saktā. „Müssen“: Verb + hai oder cāhie.|„Móc”: rdzeń + saktā. „Musieć”: czasownik + hai lub cāhie.
+3450|Una costumbre pasada: -tā thā: rahtā thā «vivía».|Um hábito passado: -tā thā: rahtā thā «morava».|Un’abitudine passata: -tā thā: rahtā thā «abitava».|Une habitude passée : -tā thā : rahtā thā « habitait ».|Eine frühere Gewohnheit: -tā thā: rahtā thā „wohnte früher“.|Zwyczaj z przeszłości: -tā thā: rahtā thā „mieszkał”.
+3451|Condición: agar ..., to .... En la irreal los dos verbos llevan -tā: hote ... kharīdtā.|Condição: agar ..., to .... Na irreal os dois verbos levam -tā: hote ... kharīdtā.|Condizione: agar ..., to .... In quella irreale entrambi i verbi prendono -tā: hote ... kharīdtā.|Condition : agar ..., to .... Dans l’irréel, les deux verbes prennent -tā : hote ... kharīdtā.|Bedingung: agar ..., to .... Irreal bekommen beide Verben -tā: hote ... kharīdtā.|Warunek: agar ..., to .... W nierealnym oba czasowniki mają -tā: hote ... kharīdtā.
+3452|Ki significa «que» e introduce una oración.|Ki significa «que» e introduz uma oração.|Ki significa «che» e introduce una frase.|Ki signifie « que » et introduit une proposition.|Ki bedeutet „dass“ und leitet einen Satz ein.|Ki znaczy „że” i wprowadza zdanie.
+3453|Duración: ... se + forma continua: pā̃c sāl se «desde hace cinco años».|Duração: ... se + forma contínua: pā̃c sāl se «há cinco anos».|Durata: ... se + forma continua: pā̃c sāl se «da cinque anni».|Durée : ... se + forme continue : pā̃c sāl se « depuis cinq ans ».|Dauer: ... se + Verlaufsform: pā̃c sāl se „seit fünf Jahren“.|Czas trwania: ... se + forma ciągła: pā̃c sāl se „od pięciu lat”.
+3454|La pasiva: participio pasado + jānā: pilāī jātī hai.|A passiva: particípio passado + jānā: pilāī jātī hai.|Il passivo: participio passato + jānā: pilāī jātī hai.|Le passif : participe passé + jānā : pilāī jātī hai.|Das Passiv: Partizip + jānā: pilāī jātī hai.|Strona bierna: imiesłów przeszły + jānā: pilāī jātī hai.
+3455|Vālā significa «el que, el de»: rahne vālõ «los que viven».|Vālā significa «aquele que, o de»: rahne vālõ «os que moram».|Vālā significa «quello che, quello con»: rahne vālõ «quelli che abitano».|Vālā signifie « celui qui, celui avec » : rahne vālõ « ceux qui habitent ».|Vālā bedeutet „derjenige, der / mit“: rahne vālõ „die Wohnenden“.|Vālā znaczy „ten, który; ten z”: rahne vālõ „ci, którzy mieszkają”.
+3456|Raíz + pānā significa «conseguir»: nahī̃ choṛ pātī «no consigue dejar».|Radical + pānā significa «conseguir»: nahī̃ choṛ pātī «não consegue largar».|Radice + pānā significa «riuscire a»: nahī̃ choṛ pātī «non riesce a lasciare».|Radical + pānā signifie « arriver à » : nahī̃ choṛ pātī « n’arrive pas à quitter ».|Stamm + pānā bedeutet „es schaffen“: nahī̃ choṛ pātī „schafft es nicht zu verlassen“.|Rdzeń + pānā znaczy „zdołać”: nahī̃ choṛ pātī „nie może porzucić”.
+3457|Jis ..., us ... es «el que ..., ese ...»; la oración de relativo va primero.|Jis ..., us ... é «aquele que ..., esse ...»; a oração relativa vem primeiro.|Jis ..., us ... è «quello che ..., quello ...»; la relativa viene prima.|Jis ..., us ... : « celui qui ..., celui-là ... » ; la relative vient d’abord.|Jis ..., us ... ist „welcher ..., der ...“; der Relativsatz steht vorn.|Jis ..., us ... to „który ..., ten ...”; zdanie względne stoi pierwsze.
+3458|Jitnī ..., utnī ... significa «cuanto más ..., más ...».|Jitnī ..., utnī ... significa «quanto mais ..., mais ...».|Jitnī ..., utnī ... significa «più ..., più ...».|Jitnī ..., utnī ... signifie « plus ..., plus ... ».|Jitnī ..., utnī ... bedeutet „je mehr ..., desto mehr ...“.|Jitnī ..., utnī ... znaczy „im więcej ..., tym więcej ...”.
+3459|Na keval ..., balki ... bhī significa «no solo ... sino también ...».|Na keval ..., balki ... bhī significa «não só ... mas também ...».|Na keval ..., balki ... bhī significa «non solo ... ma anche ...».|Na keval ..., balki ... bhī signifie « non seulement ... mais aussi ... ».|Na keval ..., balki ... bhī bedeutet „nicht nur ..., sondern auch ...“.|Na keval ..., balki ... bhī znaczy „nie tylko ..., ale też ...”.
+3460|Vocales|Vogais|Vocali|Voyelles|Vokale|Samogłoski
+3461|La vocal es una letra completa al principio de palabra y un signo (matra) tras una consonante: आ es ā, का es kā. La consonante sin signo lleva una «a» breve: क es ka.|A vogal é uma letra inteira no início da palavra e um sinal (matra) depois da consoante: आ é ā, का é kā. A consoante sem sinal tem um «a» curto: क é ka.|La vocale è una lettera intera a inizio parola e un segno (matra) dopo una consonante: आ è ā, का è kā. La consonante senza segno ha una «a» breve: क è ka.|La voyelle est une lettre entière en début de mot et un signe (matra) après une consonne : आ = ā, का = kā. Une consonne sans signe a un « a » bref : क = ka.|Ein Vokal ist am Wortanfang ein ganzer Buchstabe, nach einem Konsonanten ein Zeichen (Matra): आ ist ā, का ist kā. Ein Konsonant ohne Zeichen hat ein kurzes „a“: क ist ka.|Samogłoska na początku słowa to pełna litera, a po spółgłosce znak (matra): आ to ā, का to kā. Spółgłoska bez znaku ma krótkie „a”: क to ka.
+3462|ahora|agora|adesso|maintenant|jetzt|teraz
+3463|अ es una «a» breve.|अ é um «a» curto.|अ è una «a» breve.|अ est un « a » bref.|अ ist ein kurzes „a“.|अ to krótkie „a”.
+3464|mango|manga (fruta)|mango|mangue|Mango|mango
+3465|आ o ा es una «aa» larga.|आ ou ा é um «aa» longo.|आ o ा è una «aa» lunga.|आ ou ा est un « aa » long.|आ oder ा ist ein langes „aa“.|आ lub ा to długie „aa”.
+3466|por aquí|por aqui|da questa parte|par ici|hierher|tędy
+3467|इ o ि es una «i» breve. ि se escribe antes de la consonante, pero se lee después.|इ ou ि é um «i» curto. ि é escrito antes da consoante, mas lido depois.|इ o ि è una «i» breve. ि si scrive prima della consonante ma si legge dopo.|इ ou ि est un « i » bref. ि s’écrit avant la consonne mais se lit après.|इ oder ि ist ein kurzes „i“. ि schreibt man vor dem Konsonanten, liest es aber danach.|इ lub ि to krótkie „i”. ि pisze się przed spółgłoską, a czyta po niej.
+3468|ladrillo|tijolo|mattone|brique|Ziegelstein|cegła
+3469|ई o ी es una «ii» larga.|ई ou ी é um «ii» longo.|ई o ी è una «ii» lunga.|ई ou ी est un « ii » long.|ई oder ी ist ein langes „ii“.|ई lub ी to długie „ii”.
+3470|उ o ु es una «u» breve.|उ ou ु é um «u» curto.|उ o ु è una «u» breve.|उ ou ु est un « ou » bref.|उ oder ु ist ein kurzes „u“.|उ lub ु to krótkie „u”.
+3471|lana|lã|lana|laine|Wolle|wełna
+3472|ऊ o ू es una «uu» larga.|ऊ ou ू é um «uu» longo.|ऊ o ू è una «uu» lunga.|ऊ ou ू est un « ou » long.|ऊ oder ू ist ein langes „uu“.|ऊ lub ू to długie „uu”.
+3473|ए o े es una «e» larga.|ए ou े é um «ê» longo.|ए o े è una «e» lunga e chiusa.|ए ou े est un « é » long.|ए oder े ist ein langes „e“.|ए lub े to długie „e”.
+3474|gafas|óculos|occhiali|lunettes|Brille|okulary
+3475|ऐ o ै es una «e» muy abierta.|ऐ ou ै é um «é» bem aberto.|ऐ o ै è una «e» molto aperta.|ऐ ou ै est un « è » ouvert.|ऐ oder ै ist ein offenes „ä“.|ऐ lub ै to szerokie „e”.
+3476|ओ o ो es una «o» larga.|ओ ou ो é um «ô» longo.|ओ o ो è una «o» lunga e chiusa.|ओ ou ो est un « o » long fermé.|ओ oder ो ist ein langes „o“.|ओ lub ो to długie „o”.
+3477|y (conjunción)|e (conjunção)|e (congiunzione)|et|und|i (spójnik)
+3478|औ o ौ es una «o» muy abierta.|औ ou ौ é um «ó» bem aberto.|औ o ौ è una «o» molto aperta.|औ ou ौ est un « o » ouvert.|औ oder ौ ist ein offenes „o“.|औ lub ौ to szerokie „o”.
+3479|ँ hace nasal la vocal.|ँ torna a vogal nasal.|ँ rende nasale la vocale.|ँ rend la voyelle nasale.|ँ macht den Vokal nasal.|ँ unosawia samogłoskę.
+3480|Consonantes 1|Consoantes 1|Consonanti 1|Consonnes 1|Konsonanten 1|Spółgłoski 1
+3481|Muchas consonantes van en pares, simple y aspirada: क es k, ख es kh con un soplo de aire.|Muitas consoantes vêm em pares, simples e aspirada: क é k, ख é kh com um sopro.|Molte consonanti sono a coppie, semplice e aspirata: क è k, ख è kh con un soffio.|Beaucoup de consonnes vont par paires, simple et aspirée : क = k, ख = kh avec un souffle.|Viele Konsonanten gibt es paarweise, einfach und behaucht: क ist k, ख ist kh mit Lufthauch.|Wiele spółgłosek tworzy pary, zwykłą i przydechową: क to k, ख to kh z przydechem.
+3482|ayer; mañana|ontem; amanhã|ieri; domani|hier ; demain|gestern; morgen|wczoraj; jutro
+3483|क es k.|क é k.|क è k.|क = k.|क ist k.|क to k.
+3484|ख es kh.|ख é kh.|ख è kh.|ख = kh.|ख ist kh.|ख to kh.
+3485|caliente|quente|caldo|chaud|heiß|gorący
+3486|ग es g.|ग é g.|ग è g.|ग = g.|ग ist g.|ग to g.
+3487|घ es gh.|घ é gh.|घ è gh.|घ = gh.|घ ist gh.|घ to gh.
+3488|च es ch.|च é «tch».|च è «c» di «ciao».|च = tch.|च ist tsch.|च to cz.
+3489|techo, azotea|teto, terraço|tetto, soffitto|toit, plafond|Dach, Decke|dach, sufit
+3490|छ es una ch aspirada.|छ é um «tch» aspirado.|छ è una «c» di «ciao» aspirata.|छ est un tch aspiré.|छ ist ein behauchtes tsch.|छ to cz z przydechem.
+3491|ज es «dj».|ज é «dj».|ज è «g» di «giro».|ज = dj.|ज ist dsch.|ज to dż.
+3492|झ es una «dj» aspirada.|झ é um «dj» aspirado.|झ è una «g» di «giro» aspirata.|झ est un dj aspiré.|झ ist ein behauchtes dsch.|झ to dż z przydechem.
+3493|tomate|tomate|pomodoro|tomate|Tomate|pomidor
+3494|ट es una t con la lengua hacia atrás.|ट é um t com a língua para trás.|ट è una t con la lingua all’indietro.|ट est un t avec la langue recourbée.|ट ist ein t mit zurückgebogener Zunge.|ट to t z językiem odgiętym do tyłu.
+3495|ठ es una ṭ aspirada.|ठ é um ṭ aspirado.|ठ è una ṭ aspirata.|ठ est un ṭ aspiré.|ठ ist ein behauchtes ṭ.|ठ to ṭ z przydechem.
+3496|correo, cartas|correio, correspondência|posta|courrier|Post|poczta
+3497|ड es una d con la lengua hacia atrás.|ड é um d com a língua para trás.|ड è una d con la lingua all’indietro.|ड est un d avec la langue recourbée.|ड ist ein d mit zurückgebogener Zunge.|ड to d z językiem odgiętym do tyłu.
+3498|tambor|tambor|tamburo|tambour|Trommel|bęben
+3499|ढ es una ḍ aspirada.|ढ é um ḍ aspirado.|ढ è una ḍ aspirata.|ढ est un ḍ aspiré.|ढ ist ein behauchtes ḍ.|ढ to ḍ z przydechem.
+3500|ड़ es una r de un solo golpe.|ड़ é um r de um só toque.|ड़ è una r con un solo colpo di lingua.|ड़ est un r battu une fois.|ड़ ist ein einmal geschlagenes r.|ड़ to r z jednym uderzeniem języka.
+3501|त es una t con la lengua en los dientes.|त é um t com a língua nos dentes.|त è una t con la lingua contro i denti.|त est un t, la langue contre les dents.|त ist ein t an den Zähnen.|त to t przy zębach.
+3502|fuente, bandeja|travessa|vassoio|plateau|Platte, Tablett|taca, talerz
+3503|थ es una t aspirada.|थ é um t aspirado.|थ è una t aspirata.|थ est un t aspiré.|थ ist ein behauchtes t.|थ to t z przydechem.
+3504|द es d.|द é d.|द è d.|द = d.|द ist d.|द to d.
+3505|luz del sol|luz do sol|luce del sole|soleil, lumière du soleil|Sonnenschein|słońce, światło słoneczne
+3506|ध es una d aspirada.|ध é um d aspirado.|ध è una d aspirata.|ध est un d aspiré.|ध ist ein behauchtes d.|ध to d z przydechem.
+3507|न es n.|न é n.|न è n.|न = n.|न ist n.|न to n.
+3508|Consonantes 2|Consoantes 2|Consonanti 2|Consonnes 2|Konsonanten 2|Spółgłoski 2
+3509|प es p.|प é p.|प è p.|प = p.|प ist p.|प to p.
+3510|fruta|fruta|frutto|fruit|Frucht, Obst|owoc
+3511|फ es una p aspirada; फ़ es f.|फ é um p aspirado; फ़ é f.|फ è una p aspirata, फ़ è f.|फ est un p aspiré, फ़ = f.|फ ist ein behauchtes p, फ़ ist f.|फ to p z przydechem, फ़ to f.
+3512|autobús; basta|ônibus; basta|autobus; basta|bus ; assez|Bus; genug|autobus; dość
+3513|ब es b.|ब é b.|ब è b.|ब = b.|ब ist b.|ब to b.
+3514|भ es una b aspirada.|भ é um b aspirado.|भ è una b aspirata.|भ est un b aspiré.|भ ist ein behauchtes b.|भ to b z przydechem.
+3515|म es m.|म é m.|म è m.|म = m.|म ist m.|म to m.
+3516|este, esto|este, isto|questo|ceci, ce|dieser, dies|ten, to
+3517|य es y. Al hablar suena «ye».|य é y. Na fala soa «yê».|य è y. Nel parlato suona «ye».|य = y. À l’oral, on entend « yé ».|य ist j. Gesprochen klingt es wie „je“.|य to j. W mowie brzmi „je”.
+3518|र es r.|र é r.|र è r.|र = r.|र ist r.|र to r.
+3519|ल es l.|ल é l.|ल è l.|ल = l.|ल ist l.|ल to l.
+3520|él, ella; aquello|ele, ela; aquilo|lui, lei; quello|il, elle ; cela|er, sie; jenes|on, ona; tamto
+3521|व es v. Al hablar suena «vo».|व é v. Na fala soa «vô».|व è v. Nel parlato suona «vo».|व = v. À l’oral, on entend « vo ».|व ist w. Gesprochen klingt es wie „wo“.|व to w. W mowie brzmi „wo”.
+3522|श y ष son sh.|श e ष são «ch».|श e ष sono «sc».|श et ष = ch.|श und ष sind sch.|श i ष to sz.
+3523|स es s.|स é s.|स è s.|स = s.|स ist scharfes s.|स to s.
+3524|ह es h.|ह é h aspirado.|ह è h aspirata.|ह = h expiré.|ह ist h.|ह to h.
+3525|suelo, tierra|chão, terra|terra, suolo|sol, terre|Boden, Erde|ziemia, grunt
+3526|Un punto debajo cambia el sonido: ज es dj, ज़ es z.|Um ponto embaixo muda o som: ज é dj, ज़ é z.|Un punto sotto cambia il suono: ज è «g» di «giro», ज़ è z.|Un point dessous change le son : ज = dj, ज़ = z.|Ein Punkt darunter ändert den Laut: ज ist dsch, ज़ ist weiches s.|Kropka pod spodem zmienia dźwięk: ज to dż, ज़ to z.
+3527|Una consonante sin vocal se une a la siguiente: च् + चा = च्चा.|Uma consoante sem vogal se junta à seguinte: च् + चा = च्चा.|Una consonante senza vocale si unisce alla seguente: च् + चा = च्चा.|Une consonne sans voyelle se joint à la suivante : च् + चा = च्चा.|Ein Konsonant ohne Vokal verbindet sich mit dem nächsten: च् + चा = च्चा.|Spółgłoska bez samogłoski łączy się z następną: च् + चा = च्चा.
+3528|carta|carta|lettera (da spedire)|lettre (courrier)|Brief|list
+3529|त् + र = त्र.|त् + र = त्र.|त् + र = त्र.|त् + र = त्र.|त् + र = त्र.|त् + र = त्र.
+3530|calor, verano|calor, verão|caldo, estate|chaleur, été|Hitze, Sommer|upał, lato
+3531|El gancho de arriba (र्) es una r que se lee antes de la consonante.|O gancho em cima (र्) é um r lido antes da consoante.|L’uncino in alto (र्) è una r letta prima della consonante.|Le crochet du haut (र्) est un r lu avant la consonne.|Der Haken oben (र्) ist ein r, das vor dem Konsonanten gelesen wird.|Haczyk u góry (र्) to r czytane przed spółgłoską.
