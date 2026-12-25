@@ -1,0 +1,19 @@
+hi|4_27|आपकी उम्र कितनी है?
+pl|4_27|Ile ma pan lat?
+pl|2_8|Jak ma pan na imię?
+pl|8_26|Gdzie pan mieszka?
+pl|10_27|Dokąd pan idzie?
+pl|12_22|Dokąd idziesz?
+zh|13_11|我累坏了。
+pl|18_13|mogę to zrobić
+pl|18_14|nie mogę tego zrobić
+# qoʻlda qilindi: ko 19_15 세 밤 묵을 거예요.
+# OQILDI: umumiy darslar 1_1 .. u15_3 (19 til)
+uz|b2_4_s3|Men ham urinib koʻrdim, lekin telefonni qoʻldan qoʻya olmadim.
+fr|b2_6_s6|L'ascenseur est dangereux : si le courant est coupé, tu restes bloquée.
+fa|b2_5_t1|یخچال‌های طبیعی در حال آب شدن‌اند.
+fa|b2_5_m3|در نتیجه یخچال‌های طبیعی آب می‌شوند و خشکسالی و سیل بیشتر می‌شود.
+# OQILDI: b2_6_s8 gacha
+pl|b2_5_s1|Pamiętasz tegoroczne upały? Nigdy czegoś takiego nie widziałem.
+# OQILDI: b2_11_m1 gacha
+# OQILDI: umumiy darslar HAMMASI (1460 x 19)

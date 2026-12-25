@@ -278,7 +278,7 @@
       "ru": "Как вас зовут?",
       "en": "What is your name?",
       "id": "pl_2_8",
-      "matn": "Jak masz na imię?"
+      "matn": "Jak ma pan na imię?"
      },
      {
       "uz": "Mening ismim Ali.",
@@ -860,7 +860,7 @@
       "ru": "Сколько вам лет?",
       "en": "How old are you?",
       "id": "pl_4_27",
-      "matn": "Ile masz lat?"
+      "matn": "Ile ma pan lat?"
      },
      {
       "uz": "Oʻttiz yoshdaman.",
@@ -1908,7 +1908,7 @@
       "ru": "Где вы живёте?",
       "en": "Where do you live?",
       "id": "pl_8_26",
-      "matn": "Gdzie mieszkasz?"
+      "matn": "Gdzie pan mieszka?"
      },
      {
       "uz": "Toshkentda yashayman.",
@@ -2424,7 +2424,7 @@
       "ru": "Куда вы идёте?",
       "en": "Where are you going?",
       "id": "pl_10_27",
-      "matn": "Dokąd idziesz?"
+      "matn": "Dokąd pan idzie?"
      },
      {
       "uz": "Aeroportga, iltimos.",
@@ -2864,7 +2864,7 @@
       "ru": "Куда ты идёшь?",
       "en": "Where are you going?",
       "id": "pl_12_22",
-      "matn": "Dokąd jedziesz?"
+      "matn": "Dokąd idziesz?"
      },
      {
       "uz": "Yomgʻir yogʻyapti.",
@@ -4062,7 +4062,7 @@
       "ru": "я могу сделать",
       "en": "I can do it",
       "id": "pl_18_13",
-      "matn": "Umiem to zrobić."
+      "matn": "mogę to zrobić"
      },
      {
       "uz": "qila olmayman",
@@ -4070,7 +4070,7 @@
       "ru": "я не могу сделать",
       "en": "I can't do it",
       "id": "pl_18_14",
-      "matn": "Nie umiem tego zrobić."
+      "matn": "nie mogę tego zrobić"
      },
      {
       "uz": "Polyakcha gapira olaman.",
@@ -9924,7 +9924,7 @@
      "k": "m"
     },
     {
-     "uz": "Men ham urinib koʻrdim, lekin telefonni qoʻydan qoʻya olmadim.",
+     "uz": "Men ham urinib koʻrdim, lekin telefonni qoʻldan qoʻya olmadim.",
      "tr": "Ben de denedim ama telefonu elimden bırakamadım.",
      "ru": "Я тоже пробовала, но не могла оторваться от телефона.",
      "en": "I tried too, but I couldn't put my phone down.",
@@ -10186,7 +10186,7 @@
      "ru": "Помнишь жару этим летом? Такой я ещё не видел.",
      "en": "Remember the heat this summer? I've never seen anything like it.",
      "id": "pl_b2_5_s1",
-     "matn": "Pamiętasz tegoroczne upały? Nigdy czegoś takiego nie widziałam.",
+     "matn": "Pamiętasz tegoroczne upały? Nigdy czegoś takiego nie widziałem.",
      "k": "a"
     },
     {

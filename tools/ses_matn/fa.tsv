@@ -1094,7 +1094,7 @@ fa_b2_3_s7	erkak	B2	suhbat	تصورش بدون ماشین‌های امروزی 
 fa_b2_3_s8	erkak	B2	suhbat	بله. آنجا که می‌ایستی، نیروی کار انسان را حس می‌کنی.		Ha. U yerda turib, inson mehnatining kuchini his qilasan.
 fa_b2_4_s1	ayol	B2	suhbat	مدینه، چهره‌ات می‌درخشد! رازت چیست؟		Madina, yuzingizdan nur yogʻilyapti! Siringiz nima?
 fa_b2_4_s2	ayol	B2	suhbat	رازی نیست. سه ماه است که زود می‌خوابم.		Hech qanday sir yoʻq. Uch oydan beri erta yotaman.
-fa_b2_4_s3	ayol	B2	suhbat	من هم امتحان کردم، اما نمی‌توانم تلفن را کنار بگذارم.		Men ham urinib koʻrdim, lekin telefonni qoʻydan qoʻya olmadim.
+fa_b2_4_s3	ayol	B2	suhbat	من هم امتحان کردم، اما نمی‌توانم تلفن را کنار بگذارم.		Men ham urinib koʻrdim, lekin telefonni qoʻldan qoʻya olmadim.
 fa_b2_4_s4	ayol	B2	suhbat	آن را در اتاق دیگری بگذار. همین به من کمک کرد.		Uni boshqa xonada qoldiring. Menga shu yordam berdi.
 fa_b2_4_s5	ayol	B2	suhbat	غذا خوردنت را هم عوض کردی؟		Ovqatni ham oʻzgartirdingizmi?
 fa_b2_4_s6	ayol	B2	suhbat	هیچ چیز را کاملاً ممنوع نکردم. فقط شیرینی کمتر می‌خورم.		Hech narsani butunlay taqiqlamadim, faqat shirinlikni kamaytirdim.
@@ -1154,7 +1154,7 @@ fa_b2_4_m4	erkak	B2	matn	تغییرهای ناگهانی دوام نمی‌آو�
 fa_b2_4_m5	erkak	B2	matn	از این رو بهتر است هر بار تنها یک عادت را تغییر دهیم.		Shu sababli bir vaqtda faqat bitta odatni oʻzgartirgan maʼqul.
 fa_b2_5_m1	erkak	B2	matn	به گفته دانشمندان، میانگین دمای زمین کم‌کم بالا می‌رود.		Olimlarning aytishicha, Yer yuzidagi oʻrtacha harorat asta-sekin koʻtarilmoqda.
 fa_b2_5_m2	erkak	B2	matn	علت اصلی آن گازهایی است که از سوختن نفت، گاز و زغال‌سنگ به وجود می‌آید.		Buning asosiy sababi — neft, gaz va koʻmir yoqilganda chiqadigan gazlar.
-fa_b2_5_m3	erkak	B2	matn	در نتیجه یخچال‌ها آب می‌شوند و خشکسالی و سیل بیشتر می‌شود.		Natijada muzliklar erimoqda, qurgʻoqchilik va suv toshqinlari koʻpaymoqda.
+fa_b2_5_m3	erkak	B2	matn	در نتیجه یخچال‌های طبیعی آب می‌شوند و خشکسالی و سیل بیشتر می‌شود.		Natijada muzliklar erimoqda, qurgʻoqchilik va suv toshqinlari koʻpaymoqda.
 fa_b2_5_m4	erkak	B2	matn	متوقف کردن کامل تغییر دشوار است، اما می‌توان آن را کند کرد.		Oʻzgarishni butunlay toʻxtatish qiyin, lekin uni sekinlashtirish mumkin.
 fa_b2_5_m5	erkak	B2	matn	برای این کار هم دولت‌ها و هم مردم عادی باید مسئولیت را تقسیم کنند.		Buning uchun hukumatlar ham, oddiy odamlar ham masʼuliyatni boʻlishishi kerak.
 fa_b2_6_m1	erkak	B2	matn	نمی‌توانیم جلوی بلایای طبیعی را بگیریم، اما می‌توانیم برای آنها آماده شویم.		Tabiiy ofatlarni toʻxtata olmaymiz, ammo ularga tayyorlana olamiz.
@@ -1188,7 +1188,7 @@ fa_b2_4_t1	erkak	B2	mashq	سلامتی فقط به بدن بستگی دارد.		
 fa_b2_4_t2	erkak	B2	mashq	خواب کافی مهم است.		Yetarli uxlash muhim.
 fa_b2_4_t3	erkak	B2	mashq	باید همه عادت‌ها را یکباره عوض کرد.		Hamma odatni birdaniga oʻzgartirish kerak.
 fa_b2_4_d1	erkak	B2	mashq	دوست داری کدام عادتت را تغییر دهی؟		Qaysi odatingizni oʻzgartirmoqchisiz?
-fa_b2_5_t1	erkak	B2	mashq	یخچال‌ها در حال آب شدن‌اند.		Muzliklar erimoqda.
+fa_b2_5_t1	erkak	B2	mashq	یخچال‌های طبیعی در حال آب شدن‌اند.		Muzliklar erimoqda.
 fa_b2_5_t2	erkak	B2	mashq	تغییر اقلیم را نمی‌توان کند کرد.		Iqlim oʻzgarishini sekinlashtirib boʻlmaydi.
 fa_b2_5_t3	erkak	B2	mashq	تنها دولت‌ها مسئول‌اند.		Faqat hukumatlar masʼul.
 fa_b2_5_d1	erkak	B2	mashq	آب و هوای شهرت چه تغییری کرده است؟		Shahringizda ob-havo qanday oʻzgardi?

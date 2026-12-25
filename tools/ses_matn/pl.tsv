@@ -26,7 +26,7 @@ pl_2_4	erkak	A1	ibora	on, ona, ono		u
 pl_2_5	erkak	A1	ibora	my		biz
 pl_2_6	erkak	A1	ibora	oni, one		ular
 pl_2_7	erkak	A1	ibora	imię		ism
-pl_2_8	erkak	A1	ibora	Jak masz na imię?		Ismingiz nima?
+pl_2_8	erkak	A1	ibora	Jak ma pan na imię?		Ismingiz nima?
 pl_2_9	erkak	A1	ibora	Mam na imię Ali.		Mening ismim Ali.
 pl_2_10	erkak	A1	ibora	Jestem Ayşe.		Men Oyshaman.
 pl_2_11	erkak	A1	ibora	Miło mi pana poznać.		Tanishganimdan xursandman.
@@ -93,7 +93,7 @@ pl_4_23	erkak	A1	ibora	jedenaście		oʻn bir
 pl_4_24	erkak	A1	ibora	dwadzieścia pięć		yigirma besh
 pl_4_25	erkak	A1	ibora	ile		nechta, necha
 pl_4_26	erkak	A1	ibora	wiek		yosh
-pl_4_27	erkak	A1	ibora	Ile masz lat?		Necha yoshdasiz?
+pl_4_27	erkak	A1	ibora	Ile ma pan lat?		Necha yoshdasiz?
 pl_4_28	erkak	A1	ibora	Mam trzydzieści lat.		Oʻttiz yoshdaman.
 pl_4_29	erkak	A1	ibora	numer telefonu		telefon raqami
 pl_4_30	erkak	A1	ibora	Jaki jest pana numer telefonu?		Telefon raqamingiz necha?
@@ -213,7 +213,7 @@ pl_8_22	erkak	A1	ibora	w środku		ichida
 pl_8_23	erkak	A1	ibora	Torba jest pod stołem.		Sumka stolning ostida.
 pl_8_24	erkak	A1	ibora	Klucz jest w torbie.		Kalit sumkaning ichida.
 pl_8_25	erkak	A1	ibora	mieszkam		yashayman
-pl_8_26	erkak	A1	ibora	Gdzie mieszkasz?		Qayerda yashaysiz?
+pl_8_26	erkak	A1	ibora	Gdzie pan mieszka?		Qayerda yashaysiz?
 pl_8_27	erkak	A1	ibora	Mieszkam w Taszkencie.		Toshkentda yashayman.
 pl_8_28	erkak	A1	ibora	piętro		qavat
 pl_8_29	erkak	A1	ibora	Moje mieszkanie jest na trzecim piętrze.		Uyim uchinchi qavatda.
@@ -272,7 +272,7 @@ pl_10_23	erkak	A1	ibora	Czy to daleko?		Uzoqmi?
 pl_10_24	erkak	A1	ibora	Nie, to bardzo blisko.		Yoʻq, juda yaqin.
 pl_10_25	erkak	A1	ibora	idę		ketyapman, boryapman
 pl_10_26	erkak	A1	ibora	Idę do szkoły.		Maktabga ketyapman.
-pl_10_27	erkak	A1	ibora	Dokąd idziesz?		Qayerga ketyapsiz?
+pl_10_27	erkak	A1	ibora	Dokąd pan idzie?		Qayerga ketyapsiz?
 pl_10_28	erkak	A1	ibora	Na lotnisko, proszę.		Aeroportga, iltimos.
 pl_10_29	erkak	A1	ibora	bilet		chipta
 pl_10_30	erkak	A1	ibora	Poproszę dwa bilety.		Ikkita chipta, iltimos.
@@ -418,7 +418,7 @@ pl_12_18	erkak	A2	ibora	Nie słyszę cię.		Ovozing eshitilmayapti.
 pl_12_19	erkak	A2	ibora	Szukam mojego klucza.		Kalitimni qidiryapman.
 pl_12_20	erkak	A2	ibora	Uczę się polskiego.		Polyak tilini oʻrganyapman.
 pl_12_21	erkak	A2	ibora	Jestem teraz zajęty.		Hozir bandman.
-pl_12_22	erkak	A2	ibora	Dokąd jedziesz?		Qayerga ketyapsan?
+pl_12_22	erkak	A2	ibora	Dokąd idziesz?		Qayerga ketyapsan?
 pl_12_23	erkak	A2	ibora	Pada deszcz.		Yomgʻir yogʻyapti.
 pl_12_24	erkak	A2	ibora	Nie rozumiem cię.		Seni tushunmayapman.
 pl_13_1	erkak	A2	ibora	przyszedłem		keldim
@@ -553,8 +553,8 @@ pl_18_9	erkak	A2	ibora	Pracuję w fabryce.		Zavodda ishlayman.
 pl_18_10	erkak	A2	ibora	Naprawiam telefony.		Telefon tuzataman.
 pl_18_11	erkak	A2	ibora	Szukam pracy.		Ish qidiryapman.
 pl_18_12	erkak	A2	ibora	Mam dzisiaj wolne.		Bugun dam olish kunim.
-pl_18_13	erkak	A2	ibora	Umiem to zrobić.		qila olaman
-pl_18_14	erkak	A2	ibora	Nie umiem tego zrobić.		qila olmayman
+pl_18_13	erkak	A2	ibora	mogę to zrobić		qila olaman
+pl_18_14	erkak	A2	ibora	nie mogę tego zrobić		qila olmayman
 pl_18_15	erkak	A2	ibora	Umiem mówić po polsku.		Polyakcha gapira olaman.
 pl_18_16	erkak	A2	ibora	Czy umiesz prowadzić samochód?		Mashina hayday olasanmi?
 pl_18_17	erkak	A2	ibora	Muszę iść.		Ketishim kerak.
@@ -1079,13 +1079,13 @@ pl_b2_3_s7	erkak	B2	suhbat	Trudno to sobie wyobrazić bez dzisiejszych maszyn.		
 pl_b2_3_s8	erkak	B2	suhbat	Tak. Kiedy tam stoisz, czujesz siłę ludzkiej pracy.		Ha. U yerda turib, inson mehnatining kuchini his qilasan.
 pl_b2_4_s1	ayol	B2	suhbat	Madina, promieniejesz! Jaki jest twój sekret?		Madina, yuzingizdan nur yogʻilyapti! Siringiz nima?
 pl_b2_4_s2	ayol	B2	suhbat	Nie ma sekretu. Od trzech miesięcy wcześnie chodzę spać.		Hech qanday sir yoʻq. Uch oydan beri erta yotaman.
-pl_b2_4_s3	ayol	B2	suhbat	Ja też próbowałam, ale nie potrafię odłożyć telefonu.		Men ham urinib koʻrdim, lekin telefonni qoʻydan qoʻya olmadim.
+pl_b2_4_s3	ayol	B2	suhbat	Ja też próbowałam, ale nie potrafię odłożyć telefonu.		Men ham urinib koʻrdim, lekin telefonni qoʻldan qoʻya olmadim.
 pl_b2_4_s4	ayol	B2	suhbat	Zostaw go w innym pokoju. Mnie właśnie to pomogło.		Uni boshqa xonada qoldiring. Menga shu yordam berdi.
 pl_b2_4_s5	ayol	B2	suhbat	Czy zmieniłaś też sposób odżywiania?		Ovqatni ham oʻzgartirdingizmi?
 pl_b2_4_s6	ayol	B2	suhbat	Niczego sobie całkiem nie zabroniłam. Po prostu jem mniej słodyczy.		Hech narsani butunlay taqiqlamadim, faqat shirinlikni kamaytirdim.
 pl_b2_4_s7	ayol	B2	suhbat	A jeśli nie mam czasu na siłownię?		Sport zaliga vaqt topa olmasam-chi?
 pl_b2_4_s8	ayol	B2	suhbat	Zamiast windy wybierz schody. Wystarczy zacząć od małych rzeczy.		Lift oʻrniga zinadan chiqing. Kichik qadamdan boshlash kifoya.
-pl_b2_5_s1	erkak	B2	suhbat	Pamiętasz tegoroczne upały? Nigdy czegoś takiego nie widziałam.		Bu yozgi issiq esingizdami? Bunaqasini hech koʻrmaganman.
+pl_b2_5_s1	erkak	B2	suhbat	Pamiętasz tegoroczne upały? Nigdy czegoś takiego nie widziałem.		Bu yozgi issiq esingizdami? Bunaqasini hech koʻrmaganman.
 pl_b2_5_s2	ayol	B2	suhbat	Tak. Plony mojego wujka spadły o połowę.		Ha. Amakimning dalasida hosil yarmiga kamaydi.
 pl_b2_5_s3	erkak	B2	suhbat	Czy to był po prostu gorący rok, czy klimat się zmienia?		Bu shunchaki issiq yil edimi yoki iqlim oʻzgaryaptimi?
 pl_b2_5_s4	ayol	B2	suhbat	Jeden rok niczego nie dowodzi, ale dziesięciolecia pokazują to wyraźnie.		Bitta yil hech narsani isbotlamaydi, lekin oʻn yilliklar buni aniq koʻrsatyapti.
