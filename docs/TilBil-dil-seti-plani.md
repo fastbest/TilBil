@@ -56,7 +56,7 @@ Kazakça, Kırgızca ve Tacikçede dil bilgisi notları, harf dersi açıklamala
 
 ## 3. Maliyetin kuralı
 
-**Ses, öğrenilen dile bağlıdır; konuşulan dile bağlı değildir.** Almanca sesler bir kez üretilir, Özbekçe, Türkçe, Rusça ve İngilizce konuşanların dördü de aynı sesi dinler. Yani 288 kurs için 108 değil, 16 ses seti gerekir.
+**Ses, öğrenilen dile bağlıdır; konuşulan dile bağlı değildir.** Almanca sesler bir kez üretilir, Özbekçe, Türkçe, Rusça ve İngilizce konuşanların dördü de aynı sesi dinler. Yani 288 kurs için 288 değil, 16 ses seti gerekir.
 
 ### Seslendirilecek karakterler
 
