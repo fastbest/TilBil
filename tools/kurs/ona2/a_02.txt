@@ -1,0 +1,447 @@
+# n|es|pt|it|fr|de|pl
+440|Alif (a)|Alif (a)|Alif (a)|Alif (a)|Alif (a)|Alif (a)
+441|Ba (b)|Ba (b)|Ba (b)|Ba (b)|Ba (b)|Ba (b)
+442|Ta (t)|Ta (t)|Ta (t)|Ta (t)|Ta (t)|Ta (t)
+443|Tha (z de «zapato»)|Tha (th inglês)|Tha (th inglese)|Tha (th anglais)|Tha (engl. th)|Sa (ang. th)
+444|Yim (y / dj)|Jim (dj)|Gim (g di «giro»)|Jim (dj)|Dschim (dsch)|Dżim (dż)
+445|Ja (j)|Kha (rr aspirado)|Kha (ch di «Bach»)|Kha (kh)|Cha (ch in „Bach“)|Cha (ch)
+446|Dal (d)|Dal (d)|Dal (d)|Dal (d)|Dal (d)|Dal (d)
+447|Dhal (d de «nada»)|Dhal (th de «this»)|Dhal (th di «this»)|Dhal (th de « this »)|Dhal (th in „this“)|Zal (th w „this”)
+448|Ra (r)|Ra (r)|Ra (r)|Ra (r roulé)|Ra (gerolltes r)|Ra (r)
+449|Zay (z sonora)|Zay (z)|Zay (s di «rosa»)|Zay (z)|Zay (weiches s)|Zaj (z)
+450|Sin (s)|Sin (s)|Sin (s)|Sin (s)|Sin (scharfes s)|Sin (s)
+451|Shin (sh)|Shin (ch)|Shin (sc di «sci»)|Chin (ch)|Schin (sch)|Szin (sz)
+452|Sad (s enfática)|Sad (s enfático)|Sad (s enfatica)|Sad (s emphatique)|Sad (dumpfes s)|Sad (twarde s)
+453|Dad (d enfática)|Dad (d enfático)|Dad (d enfatica)|Dad (d emphatique)|Dad (dumpfes d)|Dad (twarde d)
+454|Ta (t enfática)|Ta (t enfático)|Ta (t enfatica)|Ta (t emphatique)|Ta (dumpfes t)|Ta (twarde t)
+455|Za (z enfática)|Za (z enfático)|Za (z enfatica)|Za (z emphatique)|Za (dumpfes z)|Za (twarde z)
+456|Ayn (ʼ)|Ayn (ʼ)|Ayn (ʼ)|Ayn (ʼ)|Ain (ʼ)|Ajn (ʼ)
+457|Ghayn (g suave)|Ghayn (gh)|Ghayn (r francese)|Ghayn (r parisien)|Ghain (Zäpfchen-r)|Ghajn (gh)
+458|Fa (f)|Fa (f)|Fa (f)|Fa (f)|Fa (f)|Fa (f)
+459|Qaf (q)|Qaf (q)|Qaf (q)|Qaf (q)|Qaf (q)|Kaf (q, głębokie k)
+460|Kaf (k)|Kaf (k)|Kaf (k)|Kaf (k)|Kaf (k)|Kaf (k)
+461|Lam (l)|Lam (l)|Lam (l)|Lam (l)|Lam (l)|Lam (l)
+462|Mim (m)|Mim (m)|Mim (m)|Mim (m)|Mim (m)|Mim (m)
+463|Nun (n)|Nun (n)|Nun (n)|Noun (n)|Nun (n)|Nun (n)
+464|Ha (h aspirada)|Ha (h aspirado)|Ha (h aspirata)|Ha (h expiré)|Ha (h)|Ha (h)
+465|Waw (w / ū)|Waw (w / ū)|Waw (w / ū)|Waw (w / ou)|Waw (w / ū)|Łał (ł / ū)
+466|Ya (y / ī)|Ya (y / ī)|Ya (y / ī)|Ya (y / ī)|Ya (j / ī)|Ja (j / ī)
+467|ba (fatha: «a»)|ba (fatha: «a»)|ba (fatha: «a»)|ba (fatha : « a »)|ba (Fatha: „a“)|ba (fatha: „a”)
+468|bi (kasra: «i»)|bi (kasra: «i»)|bi (kasra: «i»)|bi (kasra : « i »)|bi (Kasra: „i“)|bi (kasra: „i”)
+469|bu (damma: «u»)|bu (damma: «u»)|bu (damma: «u»)|bou (damma : « ou »)|bu (Damma: „u“)|bu (damma: „u”)
+470|bolígrafo|caneta|penna|stylo|Stift|długopis
+471|niña, hija|menina, filha|bambina, figlia|fille|Mädchen, Tochter|dziewczynka, córka
+472|flor, rosa|flor, rosa|fiore, rosa|fleur, rose|Blume, Rose|kwiat, róża
+473|padre|pai|padre|père|Vater|ojciec
+474|hermano|irmão|fratello|frère|Bruder|brat
+475|corona|coroa|corona|couronne|Krone|korona
+476|buscó|procurou|ha cercato|il a cherché|er suchte|szukał
+477|se mantuvo firme|manteve-se firme|è rimasto saldo|il a tenu bon|er blieb standhaft|wytrwał
+478|estudió|estudou|ha studiato|il a étudié|er lernte|uczył się
+479|salió|saiu|è uscito|il est sorti|er ging hinaus|wyszedł
+480|bebió|bebeu|ha bevuto|il a bu|er trank|wypił
+481|tuvo paciencia|teve paciência|ha avuto pazienza|il a patienté|er war geduldig|był cierpliwy
+482|vigiló|vigiou|ha sorvegliato|il a gardé|er bewachte|strzegł
+483|abrió|abriu|ha aperto|il a ouvert|er öffnete|otworzył
+484|cocinó|cozinhou|ha cucinato|il a cuisiné|er kochte|ugotował
+485|supo, reconoció|soube, reconheceu|ha saputo, ha riconosciuto|il a su, il a reconnu|er wusste, er erkannte|wiedział, rozpoznał
+486|plantó (un árbol)|plantou (uma árvore)|ha piantato (un albero)|il a planté (un arbre)|er pflanzte (einen Baum)|zasadził (drzewo)
+487|se cayó|caiu|è caduto|il est tombé|er fiel|upadł
+488|escribió|escreveu|ha scritto|il a écrit|er schrieb|napisał
+489|se fue|foi embora|è andato|il est allé|er ging|poszedł
+490|se sentó|sentou-se|si è seduto|il s’est assis|er setzte sich|usiadł
+491|niño|menino|bambino|garçon|Junge|chłopiec
+492|baa (larga)|baa (longo)|baa (lunga)|baa (long)|baa (lang)|baa (długie)
+493|bii (larga)|bii (longo)|bii (lunga)|bii (long)|bii (lang)|bii (długie)
+494|buu (larga)|buu (longo)|buu (lunga)|bouu (long)|buu (lang)|buu (długie)
+495|naa (larga)|naa (longo)|naa (lunga)|naa (long)|naa (lang)|naa (długie)
+496|nii (larga)|nii (longo)|nii (lunga)|nii (long)|nii (lang)|nii (długie)
+497|nuu (larga)|nuu (longo)|nuu (lunga)|nouu (long)|nuu (lang)|nuu (długie)
+498|bun (tanwin)|bun (tanwin)|bun (tanwin)|boun (tanwin)|bun (Tanwin)|bun (tanwin)
+499|bin (tanwin)|bin (tanwin)|bin (tanwin)|bin (tanwin)|bin (Tanwin)|bin (tanwin)
+500|ban (tanwin)|ban (tanwin)|ban (tanwin)|ban (tanwin)|ban (Tanwin)|ban (tanwin)
+501|la puerta («al-»)|a porta («al-»)|la porta («al-»)|la porte (« al- »)|die Tür („al-“)|drzwi („al-”)
+502|la luna|a lua|la luna|la lune|der Mond|księżyc
+503|el sol («al-»)|o sol («al-»)|il sole («al-»)|le soleil (« al- »)|die Sonne („al-“)|słońce („al-”)
+504|luz|luz|luce|lumière|Licht|światło
+505|cero (0)|zero (0)|zero (0)|zéro (0)|null (0)|zero (0)
+506|once (11)|onze (11)|undici (11)|onze (11)|elf (11)|jedenaście (11)
+507|doce (12)|doze (12)|dodici (12)|douze (12)|zwölf (12)|dwanaście (12)
+508|trece (13)|treze (13)|tredici (13)|treize (13)|dreizehn (13)|trzynaście (13)
+509|catorce (14)|quatorze (14)|quattordici (14)|quatorze (14)|vierzehn (14)|czternaście (14)
+510|quince (15)|quinze (15)|quindici (15)|quinze (15)|fünfzehn (15)|piętnaście (15)
+511|dieciséis (16)|dezesseis (16)|sedici (16)|seize (16)|sechzehn (16)|szesnaście (16)
+512|diecisiete (17)|dezessete (17)|diciassette (17)|dix-sept (17)|siebzehn (17)|siedemnaście (17)
+513|dieciocho (18)|dezoito (18)|diciotto (18)|dix-huit (18)|achtzehn (18)|osiemnaście (18)
+514|diecinueve (19)|dezenove (19)|diciannove (19)|dix-neuf (19)|neunzehn (19)|dziewiętnaście (19)
+515|cincuenta (50)|cinquenta (50)|cinquanta (50)|cinquante (50)|fünfzig (50)|pięćdziesiąt (50)
+516|sesenta (60)|sessenta (60)|sessanta (60)|soixante (60)|sechzig (60)|sześćdziesiąt (60)
+517|setenta (70)|setenta (70)|settanta (70)|soixante-dix (70)|siebzig (70)|siedemdziesiąt (70)
+518|ochenta (80)|oitenta (80)|ottanta (80)|quatre-vingts (80)|achtzig (80)|osiemdziesiąt (80)
+519|noventa (90)|noventa (90)|novanta (90)|quatre-vingt-dix (90)|neunzig (90)|dziewięćdziesiąt (90)
+520|cien (100)|cem (100)|cento (100)|cent (100)|hundert (100)|sto (100)
+521|mil (1000)|mil (1000)|mille (1000)|mille (1000)|tausend (1000)|tysiąc (1000)
+522|La paz sea contigo (hola)|A paz esteja com você (olá)|La pace sia con te (salve)|Que la paix soit sur toi (bonjour)|Friede sei mit dir (Hallo)|Pokój z tobą (dzień dobry)
+523|Y contigo sea la paz|E com você esteja a paz|E con te sia la pace|Et sur toi la paix|Und mit dir sei Friede|I z tobą pokój
+524|Hola|Oi|Ciao|Salut|Hallo|Cześć
+525|¿Cómo estás?|Como vai?|Come stai?|Comment vas-tu ?|Wie geht es dir?|Jak się masz?
+526|Estoy bien|Estou bem|Sto bene|Je vais bien|Mir geht es gut|U mnie dobrze
+527|Alabado sea Dios|Louvado seja Deus|Sia lodato Dio|Louange à Dieu|Gott sei gelobt|Chwała Bogu
+528|De nada|De nada|Prego, di niente|De rien|Keine Ursache|Nie ma za co
+529|Adiós, que te vaya bien|Tchau, fique bem|Arrivederci, stammi bene|Au revoir, porte-toi bien|Auf Wiedersehen, mach’s gut|Do widzenia, trzymaj się
+530|Hola, ¿cómo estás?|Oi, como vai?|Ciao, come stai?|Salut, comment vas-tu ?|Hallo, wie geht es dir?|Cześć, jak się masz?
+531|Estoy bien, gracias|Estou bem, obrigado|Sto bene, grazie|Je vais bien, merci|Mir geht es gut, danke|U mnie dobrze, dziękuję
+532|Buenos días, Ahmad|Bom dia, Ahmad|Buongiorno, Ahmad|Bonjour, Ahmad|Guten Morgen, Ahmad|Dzień dobry, Ahmadzie
+533|tú (hombre)|você (homem)|tu (maschile)|toi (homme)|du (zu einem Mann)|ty (do mężczyzny)
+534|tú (mujer)|você (mulher)|tu (femminile)|toi (femme)|du (zu einer Frau)|ty (do kobiety)
+535|¿Cómo te llamas?|Como você se chama?|Come ti chiami?|Comment t’appelles-tu ?|Wie heißt du?|Jak masz na imię?
+536|Me llamo Ahmad|Eu me chamo Ahmad|Mi chiamo Ahmad|Je m’appelle Ahmad|Ich heiße Ahmad|Mam na imię Ahmad
+537|¿De dónde eres?|De onde você é?|Di dove sei?|D’où viens-tu ?|Woher kommst du?|Skąd jesteś?
+538|Soy de Uzbekistán|Sou do Uzbequistão|Vengo dall’Uzbekistan|Je viens d’Ouzbékistan|Ich komme aus Usbekistan|Jestem z Uzbekistanu
+539|Soy estudiante|Sou estudante|Sono uno studente|Je suis étudiant|Ich bin Student|Jestem studentem
+540|Encantado de conocerte|Prazer em conhecer você|Piacere di conoscerti|Enchanté de te connaître|Freut mich, dich kennenzulernen|Miło cię poznać
+541|Sí, soy estudiante|Sim, sou estudante|Sì, sono uno studente|Oui, je suis étudiant|Ja, ich bin Student|Tak, jestem studentem
+542|No, soy de Uzbekistán|Não, sou do Uzbequistão|No, vengo dall’Uzbekistan|Non, je viens d’Ouzbékistan|Nein, ich komme aus Usbekistan|Nie, jestem z Uzbekistanu
+543|hermana|irmã|sorella|sœur|Schwester|siostra
+544|este (masculino)|este (masculino)|questo (maschile)|ceci (masculin)|dieser (männlich)|ten (męski)
+545|esta (femenino)|esta (feminino)|questa (femminile)|ceci (féminin)|diese (weiblich)|ta (żeński)
+546|Este es mi padre|Este é meu pai|Questo è mio padre|C’est mon père|Das ist mein Vater|To jest mój ojciec
+547|Este es mi hermano|Este é meu irmão|Questo è mio fratello|C’est mon frère|Das ist mein Bruder|To jest mój brat
+548|Esta es mi hermana|Esta é minha irmã|Questa è mia sorella|C’est ma sœur|Das ist meine Schwester|To jest moja siostra
+549|Esta es mi hija|Esta é minha filha|Questa è mia figlia|C’est ma fille|Das ist meine Tochter|To jest moja córka
+550|uno (1)|um (1)|uno (1)|un (1)|eins (1)|jeden (1)
+551|dos (2)|dois (2)|due (2)|deux (2)|zwei (2)|dwa (2)
+552|tres (3)|três (3)|tre (3)|trois (3)|drei (3)|trzy (3)
+553|cuatro (4)|quatro (4)|quattro (4)|quatre (4)|vier (4)|cztery (4)
+554|cinco (5)|cinco (5)|cinque (5)|cinq (5)|fünf (5)|pięć (5)
+555|seis (6)|seis (6)|sei (6)|six (6)|sechs (6)|sześć (6)
+556|siete (7)|sete (7)|sette (7)|sept (7)|sieben (7)|siedem (7)
+557|ocho (8)|oito (8)|otto (8)|huit (8)|acht (8)|osiem (8)
+558|nueve (9)|nove (9)|nove (9)|neuf (9)|neun (9)|dziewięć (9)
+559|diez (10)|dez (10)|dieci (10)|dix (10)|zehn (10)|dziesięć (10)
+560|¿cuántos?|quantos?|quanti?|combien ?|wie viele?|ile?
+561|Tengo tres hermanos|Tenho três irmãos|Ho tre fratelli|J’ai trois frères|Ich habe drei Brüder|Mam trzech braci
+562|manzana(s)|maçã(s)|mela, mele|pomme(s)|Apfel, Äpfel|jabłko, jabłka
+563|quiero|quero|voglio|je veux|ich möchte|chcę
+564|Quiero agua|Quero água|Voglio dell’acqua|Je veux de l’eau|Ich möchte Wasser|Chcę wody
+565|Tengo hambre|Estou com fome|Ho fame|J’ai faim|Ich habe Hunger|Jestem głodny
+566|Tengo sed|Estou com sede|Ho sete|J’ai soif|Ich habe Durst|Chce mi się pić
+567|Té, por favor|Chá, por favor|Un tè, per favore|Un thé, s’il te plaît|Tee, bitte|Herbatę, proszę
+568|La comida está deliciosa|A comida está deliciosa|Il cibo è delizioso|Le repas est délicieux|Das Essen ist lecker|Jedzenie jest pyszne
+569|Quiero pan y té|Quero pão e chá|Voglio pane e tè|Je veux du pain et du thé|Ich möchte Brot und Tee|Chcę chleba i herbaty
+570|color|cor|colore|couleur|Farbe|kolor
+571|¿De qué color es?|De que cor é?|Di che colore è?|De quelle couleur est-ce ?|Welche Farbe hat es?|Jakiego to jest koloru?
+572|La puerta es blanca|A porta é branca|La porta è bianca|La porte est blanche|Die Tür ist weiß|Drzwi są białe
+573|El libro es rojo|O livro é vermelho|Il libro è rosso|Le livre est rouge|Das Buch ist rot|Książka jest czerwona
+574|El coche es azul|O carro é azul|La macchina è blu|La voiture est bleue|Das Auto ist blau|Samochód jest niebieski
+575|La manzana es verde|A maçã é verde|La mela è verde|La pomme est verte|Der Apfel ist grün|Jabłko jest zielone
+576|por la mañana|de manhã|di mattina|le matin|am Morgen|rano
+577|por la tarde-noche|à noitinha|di sera|le soir|am Abend|wieczorem
+578|¿cuándo?|quando?|quando?|quand ?|wann?|kiedy?
+579|Son las tres|São três horas|Sono le tre|Il est trois heures|Es ist drei Uhr|Jest trzecia
+580|Hoy estoy ocupado|Hoje estou ocupado|Oggi sono occupato|Je suis occupé aujourd’hui|Ich bin heute beschäftigt|Jestem dziś zajęty
+581|casa|casa|casa|maison|Haus|dom
+582|¿dónde?|onde?|dove?|où ?|wo?|gdzie?
+583|en, dentro de|em, dentro de|in|dans|in|w
+584|sobre, encima de|sobre, em cima de|su|sur|auf|na
+585|¿Dónde está el libro?|Onde está o livro?|Dov’è il libro?|Où est le livre ?|Wo ist das Buch?|Gdzie jest książka?
+586|Mi madre está en la cocina|Minha mãe está na cozinha|Mia madre è in cucina|Ma mère est dans la cuisine|Meine Mutter ist in der Küche|Moja mama jest w kuchni
+587|Esta es mi casa|Esta é minha casa|Questa è casa mia|C’est ma maison|Das ist mein Haus|To jest mój dom
+588|mercado|mercado, feira|mercato|marché|Markt|targ
+589|muy|muito|molto|très|sehr|bardzo
+590|Esto es muy caro|Isto é muito caro|Questo è molto caro|C’est très cher|Das ist sehr teuer|To jest bardzo drogie
+591|¿Tienes leche?|Você tem leite?|Hai del latte?|As-tu du lait ?|Hast du Milch?|Czy masz mleko?
+592|No, no tengo|Não, não tenho|No, non ne ho|Non, je n’en ai pas|Nein, ich habe keine|Nie, nie mam
+593|Quiero comprar pan|Quero comprar pão|Voglio comprare del pane|Je veux acheter du pain|Ich möchte Brot kaufen|Chcę kupić chleb
+594|camino, vía|caminho, estrada|strada, via|route, chemin|Straße, Weg|droga
+595|derecha|direita|destra|droite|rechts|prawo
+596|izquierda|esquerda|sinistra|gauche|links|lewo
+597|¿Dónde está la mezquita?|Onde fica a mesquita?|Dov’è la moschea?|Où est la mosquée ?|Wo ist die Moschee?|Gdzie jest meczet?
+598|La mezquita está cerca|A mesquita fica perto|La moschea è vicina|La mosquée est proche|Die Moschee ist in der Nähe|Meczet jest blisko
+599|Ve a la derecha|Vá para a direita|Vai a destra|Va à droite|Geh nach rechts|Idź w prawo
+600|Voy a la escuela|Vou para a escola|Vado a scuola|Je vais à l’école|Ich gehe zur Schule|Idę do szkoły
+601|él|ele|lui|il|er|on
+602|también|também|anche|aussi|auch|też
+603|estudiante (mujer)|estudante (mulher)|studentessa|étudiante|Studentin|studentka
+604|El honor es mío|A honra é minha|L’onore è mio|Tout l’honneur est pour moi|Die Ehre ist ganz meinerseits|To dla mnie zaszczyt
+605|qué|o quê|che cosa|quoi|was|co
+606|ese, aquel (masculino)|aquele (masculino)|quello (maschile)|celui-là (masculin)|jener (männlich)|tamten (męski)
+607|esa, aquella (femenino)|aquela (feminino)|quella (femminile)|celle-là (féminin)|jene (weiblich)|tamta (żeński)
+608|aula|sala de aula|aula|salle de classe|Klassenzimmer|klasa
+609|pizarra|quadro, lousa|lavagna|tableau|Tafel|tablica
+610|regla|régua|righello|règle|Lineal|linijka
+611|(partícula interrogativa) ¿acaso…?|(partícula interrogativa) será que…?|(particella interrogativa) forse…?|(particule interrogative) est-ce que… ?|(Fragepartikel) ob …?|(partykuła pytająca) czy…?
+612|cada, todo|cada, todo|ogni, tutto|chaque, tout|jeder, alle|każdy, wszystko
+613|qué (con verbos)|o que (com verbos)|che cosa (con i verbi)|que (avec un verbe)|was (bei Verben)|co (z czasownikami)
+614|trabajo|trabalho|lavoro|travail|Arbeit|praca
+615|él trabaja|ele trabalha|lavora|il travaille|er arbeitet|on pracuje
+616|importante|importante|importante|important|wichtig|ważny
+617|fábrica|fábrica|fabbrica|usine|Fabrik|fabryka
+618|panadería|padaria|panificio|boulangerie|Bäckerei|piekarnia
+619|conductor|motorista|autista|chauffeur|Fahrer|kierowca
+620|enfermera|enfermeira|infermiera|infirmière|Krankenschwester|pielęgniarka
+621|carpintero|carpinteiro|falegname|menuisier|Tischler|stolarz
+622|hombre|homem|uomo|homme|Mann|mężczyzna
+623|mujer|mulher|donna|femme|Frau|kobieta
+624|ella|ela|lei|elle|sie|ona
+625|mucho|muito, bastante|tanto, molto|beaucoup|viel|dużo
+626|quién|quem|chi|qui|wer|kto
+627|profesora|professora|insegnante (donna)|enseignante|Lehrerin|nauczycielka
+628|él vive|ele mora|abita|il habite|er wohnt|on mieszka
+629|veinte (20)|vinte (20)|venti (20)|vingt (20)|zwanzig (20)|dwadzieścia (20)
+630|treinta (30)|trinta (30)|trenta (30)|trente (30)|dreißig (30)|trzydzieści (30)
+631|cuarenta (40)|quarenta (40)|quaranta (40)|quarante (40)|vierzig (40)|czterdzieści (40)
+632|edad, vida|idade, vida|età, vita|âge, vie|Alter, Leben|wiek, życie
+633|¿Cuántos años tienes?|Quantos anos você tem?|Quanti anni hai?|Quel âge as-tu ?|Wie alt bist du?|Ile masz lat?
+634|número|número|numero|numéro|Nummer|numer
+635|el primero|o primeiro|il primo|le premier|der erste|pierwszy
+636|empieza|começa|inizia|il commence|es beginnt|zaczyna się
+637|no (negación del pasado)|não (negação do passado)|non (negazione del passato)|ne… pas (négation du passé)|nicht (Verneinung der Vergangenheit)|nie (przeczenie przeszłości)
+638|costumbre, hábito|hábito, costume|abitudine, usanza|habitude, coutume|Gewohnheit, Brauch|zwyczaj, obyczaj
+639|siéntate|sente-se|siediti|assieds-toi|setz dich|usiądź
+640|entra|entre|entra|entre|komm herein|wejdź
+641|cuando (al hacer algo)|quando (ao fazer algo)|quando, mentre|lorsque|wenn, während|kiedy, gdy
+642|él viene|ele vem|viene|il vient|er kommt|on przychodzi
+643|hospitalidad|hospitalidade|ospitalità|hospitalité|Gastfreundschaft|gościnność
+644|Benditas sean tus manos (gracias por la comida)|Abençoadas sejam suas mãos (obrigado pela comida)|Benedette le tue mani (grazie per il cibo)|Bénies soient tes mains (merci pour le repas)|Gesegnet seien deine Hände (danke für das Essen)|Niech będą zdrowe twoje ręce (dzięki za jedzenie)
+645|No hace falta|Não precisa|Non serve|Pas besoin|Nicht nötig|Nie trzeba
+646|me gusta, amo|gosto, amo|mi piace, amo|j’aime|ich mag, ich liebe|lubię, kocham
+647|regalo|presente|regalo|cadeau|Geschenk|prezent
+648|abrigo|casaco|cappotto|manteau|Mantel|płaszcz
+649|cómodo|confortável|comodo|confortable|bequem|wygodny
+650|teléfono|telefone|telefono|téléphone|Telefon|telefon
+651|cargador|carregador|caricatore|chargeur|Ladegerät|ładowarka
+652|televisor|televisão|televisore|télévision|Fernseher|telewizor
+653|sin|sem|senza|sans|ohne|bez
+654|ordenador|computador|computer|ordinateur|Computer|komputer
+655|nevera|geladeira|frigorifero|réfrigérateur|Kühlschrank|lodówka
+656|lavadora|máquina de lavar|lavatrice|machine à laver|Waschmaschine|pralka
+657|auriculares|fones de ouvido|cuffie|écouteurs|Kopfhörer|słuchawki
+658|entonces|então, nesse caso|allora, dunque|alors, donc|dann, also|więc, w takim razie
+659|mitad|metade|metà|moitié|Hälfte|połowa
+660|vamos, venga|vamos, vamos lá|dai, andiamo|allez, on y va|los, gehen wir|chodź, chodźmy
+661|yo duermo|eu durmo|dormo|je dors|ich schlafe|śpię
+662|me despierto|eu acordo|mi sveglio|je me réveille|ich wache auf|budzę się
+663|por la noche|à noite|di notte|la nuit|in der Nacht|w nocy
+664|después de|depois de|dopo|après|nach|po
+665|luego|em seguida|poi|ensuite|danach|potem
+666|yo leo|eu leio|leggo|je lis|ich lese|czytam
+667|universidad|universidade|università|université|Universität|uniwersytet
+668|yo cocino|eu cozinho|cucino|je cuisine|ich koche|gotuję
+669|yo vuelvo|eu volto|ritorno|je reviens|ich kehre zurück|wracam
+670|yo lavo|eu lavo|lavo|je lave|ich wasche|myję
+671|yo limpio|eu limpo|pulisco|je nettoie|ich putze|sprzątam
+672|bonito|bonito|bello|beau|schön|piękny
+673|jardín|jardim|giardino|jardin|Garten|ogród
+674|delante de|na frente de|davanti a|devant|vor (Ort)|przed (miejsce)
+675|amplio|espaçoso|spazioso|spacieux|geräumig|przestronny
+676|Masha’Allah (expresa admiración)|Masha’Allah (expressa admiração)|Masha’Allah (esprime ammirazione)|Macha’Allah (exprime l’admiration)|Maschallah (drückt Bewunderung aus)|Maszallah (wyraża podziw)
+677|toma, aquí tienes|por favor, aqui está|prego, ecco a te|tiens, je t’en prie|bitte, hier hast du|proszę, oto
+678|mil|mil|mille|mille|tausend|tysiąc
+679|fruta|frutas|frutta|fruits|Obst|owoce
+680|verduras|legumes|verdura|légumes|Gemüse|warzywa
+681|kilogramo|quilograma|chilogrammo|kilogramme|Kilogramm|kilogram
+682|descuento|desconto|sconto|réduction|Rabatt|zniżka
+683|Muchas gracias|Muito obrigado|Grazie mille|Merci beaucoup|Vielen Dank|Dziękuję bardzo
+684|una hogaza de pan|um pão|una pagnotta|un pain|ein Laib Brot|bochenek chleba
+685|nosotros compramos|nós compramos|compriamo|nous achetons|wir kaufen|kupujemy
+686|junto a, en casa de|junto a, na casa de|presso, vicino a|chez, près de|bei|u, przy
+687|parada, estación|parada, estação|fermata, stazione|arrêt, station|Haltestelle, Station|przystanek, stacja
+688|todo recto|sempre em frente|sempre dritto|tout droit|geradeaus|prosto
+689|toma, coge|pegue|prendi|prends|nimm|weź
+690|metro|metrô|metropolitana|métro|U-Bahn|metro
+691|yo camino|eu caminho|cammino|je marche|ich gehe zu Fuß|chodzę
+692|a pie|a pé|a piedi|à pied|zu Fuß|pieszo
+693|gente|pessoas|gente|gens|Leute|ludzie
+694|viejo, antiguo|velho, antigo|vecchio, antico|vieux, ancien|alt, uralt|stary, dawny
+695|yo visité|eu visitei|ho visitato|j’ai visité|ich besuchte|odwiedziłem
+696|yo vi|eu vi|ho visto|j’ai vu|ich sah|widziałem
+697|centro, medio|centro, meio|centro, mezzo|centre, milieu|Zentrum, Mitte|centrum, środek
+698|museo|museu|museo|musée|Museum|muzeum
+699|generoso|generoso|generoso|généreux|großzügig|hojny
+700|era, estaba|era, estava|era|était|war|był
+701|pueblo|aldeia|villaggio|village|Dorf|wieś
+702|vacaciones|férias|vacanza|vacances|Urlaub, Ferien|wakacje, urlop
+703|largo|comprido|lungo|long|lang|długi
+704|yo viajo|eu viajo|viaggio|je voyage|ich reise|podróżuję
+705|caluroso|quente|caldo|chaud|heiß|gorący
+706|aire|ar|aria|air|Luft|powietrze
+707|limpio|limpo|pulito|propre|sauber|czysty
+708|huerto de frutales|pomar|frutteto|verger|Obstgarten|sad
+709|nosotros jugamos|nós jogamos|giochiamo|nous jouons|wir spielen|gramy, bawimy się
+710|yo prefiero|eu prefiro|preferisco|je préfère|ich bevorzuge|wolę
+711|idea|ideia|idea|idée|Idee|pomysł
+712|restaurante|restaurante|ristorante|restaurant|Restaurant|restauracja
+713|bueno|bom|buono|bon|gut|dobry
+714|nos sentamos|nós nos sentamos|ci sediamo|nous nous asseyons|wir sitzen|siedzimy
+715|¿No es así?|Não é?|Non è vero?|N’est-ce pas ?|Nicht wahr?|Czyż nie?
+716|Sí, claro (a una pregunta negativa)|Sim, claro (a uma pergunta negativa)|Sì, certo (a una domanda negativa)|Si, bien sûr (à une question négative)|Doch, natürlich (auf eine verneinte Frage)|Ależ tak (na pytanie z przeczeniem)
+717|postre, dulces|sobremesa, doces|dolce, dolci|dessert, sucreries|Nachtisch, Süßes|deser, słodycze
+718|zumo|suco|succo|jus|Saft|sok
+719|azúcar|açúcar|zucchero|sucre|Zucker|cukier
+720|pescado, pez|peixe|pesce|poisson|Fisch|ryba
+721|ensalada|salada|insalata|salade|Salat|sałatka
+722|excelente|excelente|ottimo|excellent|ausgezeichnet|doskonały
+723|que, el cual (relativo)|que, o qual (relativo)|che, il quale (relativo)|qui, que (relatif)|der, welcher (Relativpronomen)|który (względny)
+724|cuál (de los dos)|qual (dos dois)|quale (dei due)|lequel (des deux)|welcher (von beiden)|który (z dwóch)
+725|redondo|redondo|rotondo|rond|rund|okrągły
+726|adecuado|adequado|adatto|convenable|passend|odpowiedni
+727|cuadrado|quadrado|quadrato|carré|Quadrat|kwadrat
+728|más barato|mais barato|più economico|moins cher|billiger|tańszy
+729|más pequeño|menor|più piccolo|plus petit|kleiner|mniejszy
+730|rectángulo|retângulo|rettangolo|rectangle|Rechteck|prostokąt
+731|triángulo|triângulo|triangolo|triangle|Dreieck|trójkąt
+732|círculo|círculo|cerchio|cercle|Kreis|koło
+733|longitud|comprimento|lunghezza|longueur|Länge|długość
+734|anchura|largura|larghezza|largeur|Breite|szerokość
+735|metro (medida)|metro (medida)|metro (misura)|mètre|Meter|metr
+736|sobre, acerca de|sobre, a respeito de|su, riguardo a|à propos de|über (Thema)|o (na temat)
+737|niños|crianças|bambini|enfants|Kinder|dzieci
+738|un poco|um pouco|un po’|un peu|ein bisschen|trochę
+739|piso, planta|andar|piano (di un edificio)|étage|Stockwerk|piętro
+740|apartamento|apartamento|appartamento|appartement|Wohnung|mieszkanie
+741|yo sé|eu sei|so|je sais|ich weiß|wiem
+742|en alquiler|para alugar|in affitto|à louer|zu vermieten|do wynajęcia
+743|ascensor|elevador|ascensore|ascenseur|Aufzug|winda
+744|edificio de viviendas|prédio de apartamentos|palazzo|immeuble|Wohnhaus|blok mieszkalny
+745|Busco…|Procuro…|Cerco…|Je cherche…|Ich suche …|Szukam…
+746|estrecho|estreito|stretto|étroit|eng|wąski
+747|escalera|escada|scale|escalier|Treppe|schody
+748|cosa|coisa|cosa|chose|Ding, Sache|rzecz
+749|en cuanto a…|quanto a…|quanto a…|quant à…|was … betrifft|co do…
+750|vez|vez|volta|fois|Mal|raz
+751|árbol|árvore|albero|arbre|Baum|drzewo
+752|juntos|juntos|insieme|ensemble|zusammen|razem
+753|descanso, ocio|descanso, lazer|riposo, svago|repos, loisirs|Erholung, Freizeit|odpoczynek
+754|yo fui|eu fui|sono andato|je suis allé|ich ging|poszedłem
+755|fútbol|futebol|calcio|football|Fußball|piłka nożna
+756|próximo|próximo, que vem|prossimo|prochain|nächster, kommender|następny, przyszły
+757|nosotros salimos|nós saímos|usciamo|nous sortons|wir gehen aus|wychodzimy
+758|yo hice|eu fiz|ho fatto|j’ai fait|ich machte|zrobiłem
+759|yo me quedé|eu fiquei|sono rimasto|je suis resté|ich blieb|zostałem
+760|amigos|amigos|amici|amis|Freunde|przyjaciele
+761|tía|tia|zia|tante|Tante|ciocia
+762|albaricoque|damasco|albicocca|abricot|Aprikose|morela
+763|difícil|difícil|difficile|difficile|schwierig|trudny
+764|útil|útil|utile|utile|nützlich|pożyteczny
+765|No pasa nada|Não faz mal|Non fa niente|Ce n’est pas grave|Macht nichts|Nic nie szkodzi
+766|gol; objetivo|gol; objetivo|gol; obiettivo|but ; objectif|Tor; Ziel|gol; cel
+767|Bien hecho|Muito bem, parabéns|Bravo|Bravo|Gut gemacht|Brawo
+768|deporte|esporte|sport|sport|Sport|sport
+769|cuerpo|corpo|corpo|corps|Körper|ciało
+770|contra|contra|contro|contre|gegen|przeciwko
+771|ajedrez|xadrez|scacchi|échecs|Schach|szachy
+772|yo juego|eu jogo|gioco|je joue|ich spiele|gram
+773|paso, movimiento|passo, jogada|passo, mossa|pas, coup|Schritt, Zug|krok, ruch
+774|interesante|interessante|interessante|intéressant|interessant|ciekawy
+775|baloncesto|basquete|pallacanestro|basket-ball|Basketball|koszykówka
+776|él nada|ele nada|nuota|il nage|er schwimmt|on pływa
+777|piscina|piscina|piscina|piscine|Schwimmbad|basen
+778|más|mais|più|plus, davantage|mehr|więcej
+779|ser humano|ser humano|essere umano|être humain|Mensch|człowiek
+780|cuál, qué|qual|quale|quel|welcher|jaki, który
+781|libros|livros|libri|livres|Bücher|książki
+782|caminata|caminhada|camminata|marche|Gehen|chodzenie
+783|leer libros|leitura de livros|leggere libri|lecture de livres|Bücher lesen|czytanie książek
+784|historia|história|storia|histoire|Geschichte|historia
+785|afición|hobby|hobby|loisir|Hobby|hobby
+786|caligrafía|caligrafia|calligrafia|calligraphie|Kalligrafie|kaligrafia
+787|bicicleta|bicicleta|bicicletta|vélo|Fahrrad|rower
+788|tiempo libre|tempo livre|tempo libero|temps libre|freie Zeit|czas wolny
+789|yo planto|eu planto|pianto|je plante|ich pflanze|sadzę
+790|flores|flores|fiori|fleurs|Blumen|kwiaty
+791|cocinar|cozinhar|cucinare|la cuisine|das Kochen|gotowanie
+792|sello de correos|selo postal|francobollo|timbre-poste|Briefmarke|znaczek pocztowy
+793|antes de|antes de|prima di|avant|vor (Zeit)|przed (czas)
+794|más bonito|mais bonito|più bello|plus beau|schöner|piękniejszy
+795|posible|possível|possibile|possible|möglich|możliwe
+796|por supuesto|claro, com certeza|certamente|bien sûr|natürlich|oczywiście
+797|otro|outro|altro|autre|anderer|inny
+798|algodón|algodão|cotone|coton|Baumwolle|bawełna
+799|yo compré|eu comprei|ho comprato|j’ai acheté|ich kaufte|kupiłem
+800|principio|começo|inizio|début|Anfang|początek
+801|talla|tamanho|taglia|taille|Größe|rozmiar
+802|me lo pruebo|vou provar|lo provo|je l’essaie|ich probiere es an|przymierzę to
+803|probador|provador|camerino|cabine d’essayage|Umkleidekabine|przymierzalnia
+804|estudios|estudos|studio, studi|études|Studium|nauka, studia
+805|nosotros volvimos|nós voltamos|siamo tornati|nous sommes revenus|wir kehrten zurück|wróciliśmy
+806|contento|contente|contento|content|froh|zadowolony
+807|más largo|mais comprido|più lungo|plus long|länger|dłuższy
+808|desierto|deserto|deserto|désert|Wüste|pustynia
+809|puede, es capaz|pode, é capaz|può, è capace|il peut, il est capable|er kann|może, potrafi
+810|fuerte|forte|forte|fort|stark|silny
+811|animal|animal|animale|animal|Tier|zwierzę
+812|elefante|elefante|elefante|éléphant|Elefant|słoń
+813|jirafa|girafa|giraffa|girafe|Giraffe|żyrafa
+814|pesado|pesado|pesante|lourd|schwer (Gewicht)|ciężki
+815|vaca|vaca|mucca|vache|Kuh|krowa
+816|ovejas|ovelhas|pecore|moutons|Schafe|owce
+817|gato|gato|gatto|chat|Katze|kot
+818|pájaros|pássaros|uccelli|oiseaux|Vögel|ptaki
+819|camello|camelo|cammello|chameau|Kamel|wielbłąd
+820|paciente (que tiene paciencia)|paciente (que tem paciência)|paziente (che ha pazienza)|patient (qui a de la patience)|geduldig|cierpliwy
+821|lleva, transporta|carrega, transporta|porta, trasporta|il porte, il transporte|trägt, transportiert|nosi, przewozi
+822|hay que, necesario|é preciso, necessário|bisogna, necessario|il faut, nécessaire|muss, nötig|trzeba, konieczne
+823|yo oí|eu ouvi|ho sentito|j’ai entendu|ich hörte|słyszałem
+824|temperatura|temperatura|temperatura|température|Temperatur|temperatura
+825|ropa|roupas|vestiti|vêtements|Kleidung|ubrania
+826|cielo|céu|cielo|ciel|Himmel|niebo
+827|nublado|nublado|nuvoloso|nuageux|bewölkt|pochmurny
+828|resbaladizo|escorregadio|scivoloso|glissant|rutschig|śliski
+829|templado|ameno|mite|doux, tempéré|mild|łagodny
+830|estaciones del año|estações do ano|stagioni dell’anno|saisons de l’année|Jahreszeiten|pory roku
+831|hojas|folhas|foglie|feuilles|Blätter|liście
+832|Está lloviendo|Está chovendo|Piove|Il pleut|Es regnet|Pada deszcz
+833|ciudades|cidades|città (plurale)|villes|Städte|miasta
+834|mundo|mundo|mondo|monde|Welt|świat
+835|avión|avião|aereo|avion|Flugzeug|samolot
+836|opinión|opinião|opinione|opinion|Meinung|opinia
+837|más rápido|mais rápido|più veloce|plus rapide|schneller|szybszy
+838|más antiguo|mais antigo|più antico|plus ancien|älter (Bauwerk, Stadt)|starszy (dawniejszy)
+839|más alto|mais alto|più alto|plus haut|höher|wyższy
+840|tranquilo|tranquilo, calmo|tranquillo|calme, tranquille|ruhig, still|spokojny, cichy
+841|más fuerte|mais forte|più forte|plus fort|stärker|silniejszy
+842|océano|oceano|oceano|océan|Ozean|ocean
+843|lugar|lugar|luogo|lieu|Ort|miejsce
+844|él dijo|ele disse|ha detto|il a dit|er sagte|powiedział
+845|alto, elevado|alto, elevado|alto, elevato|haut, élevé|hoch|wysoki
+846|protegemos…|protegemos…|proteggiamo…|nous protégeons…|wir schützen …|chronimy…
+847|mira|olhe|guarda|regarde|schau|popatrz
+848|vista, paisaje|vista, paisagem|vista, paesaggio|vue, paysage|Aussicht, Landschaft|widok, krajobraz
+849|más puro, más claro|mais puro, mais claro|più puro, più limpido|plus pur, plus clair|reiner, klarer|czystszy, klarowniejszy
+850|más agradable|mais agradável|più piacevole|plus agréable|angenehmer|przyjemniejszy
+851|hábil|habilidoso|abile|habile|geschickt|zręczny
+852|nosotros visitamos|nós visitamos|abbiamo visitato|nous avons visité|wir besuchten|odwiedziliśmy
+853|puro, transparente|puro, transparente|limpido|limpide|klar, durchsichtig|przejrzysty
+854|alrededor de|ao redor de|intorno a|autour de|um … herum|wokół
+855|patria, país|pátria, país|patria, paese|patrie, pays|Heimat, Land|ojczyzna, kraj
+856|¡Qué bonito es esto!|Como isto é bonito!|Che bello!|Que c’est beau !|Wie schön das ist!|Jakie to piękne!
+857|ocurrió|aconteceu|è successo|il est arrivé, c’est arrivé|es passierte|zdarzyło się
+858|enfermo|doente|malato|malade|krank|chory
+859|desde (tiempo)|desde, há|da (tempo)|depuis|seit|od (czasu)
+860|visita|visita|visita|visite|Besuch|wizyta
+861|él rompió|ele quebrou|ha rotto|il a cassé|er zerbrach|złamał, stłukł
+862|competición|competição|gara|compétition|Wettkampf|zawody
+863|Que te mejores pronto|Melhoras!|Guarisci presto|Bon rétablissement|Gute Besserung|Szybkiego powrotu do zdrowia
+864|resfriado|resfriado|raffreddore|rhume|Erkältung|przeziębienie
+865|descansa|descanse|riposati|repose-toi|ruh dich aus|odpocznij
+866|naranja|laranja|arancia|orange|Orange|pomarańcza
+867|mejor|melhor|meglio, migliore|mieux, meilleur|besser|lepszy, lepiej
+868|curación|cura|guarigione|guérison|Genesung|wyzdrowienie
+869|deseamos|desejamos|auguriamo|nous souhaitons|wir wünschen|życzymy
+870|mucho tiempo|muito tempo|a lungo|longtemps|lange (Zeit)|długo
+871|a tu lado|ao seu lado|accanto a te|à côté de toi|neben dir|obok ciebie
+872|tarjeta, carné|cartão, carteirinha|tessera, carta|carte|Karte, Ausweis|karta, legitymacja
+873|Perdona|Com licença, desculpe|Scusami|Excuse-moi|Entschuldige|Przepraszam cię
+874|en silencio|em silêncio, baixinho|in silenzio, piano|silencieusement|leise|cicho, po cichu
+875|tomo prestado|pego emprestado|prendo in prestito|j’emprunte|ich leihe mir aus|pożyczam (od kogoś)
+876|segundo|segundo|secondo|deuxième|zweiter|drugi
+877|tercero|terceiro|terzo|troisième|dritter|trzeci
+878|ciencia, saber|ciência, saber|scienza, sapere|science, savoir|Wissenschaft, Wissen|nauka, wiedza
+879|estante|prateleira|scaffale|étagère|Regal|półka
+880|Baja la voz|Fale mais baixo|Abbassa la voce|Baisse la voix|Sprich leiser|Mów ciszej
+881|multa|multa|multa|amende|Strafe, Bußgeld|grzywna, kara
+882|llegamos tarde|nós nos atrasamos|abbiamo fatto tardi|nous étions en retard|wir kamen zu spät|spóźniliśmy się
+883|como|como, igual a|come|comme|wie, ähnlich wie|jak, podobny do
+884|población|população|popolazione|population|Bevölkerung|ludność
+885|el más famoso|o mais famoso|il più famoso|le plus célèbre|der berühmteste|najsłynniejszy

@@ -1,0 +1,291 @@
+# n|es|pt|it|fr|de|pl
+1330|pierde (un juego)|perde (um jogo)|perde (una gara)|il perd (un jeu)|verliert (ein Spiel)|przegrywa
+1331|deberes|lições de casa|compiti a casa|devoirs|Hausaufgaben|prace domowe
+1332|copia|copia|copia|il copie|schreibt ab, kopiert|odpisuje, kopiuje
+1333|diferencia|diferença|differenza|différence|Unterschied|różnica
+1334|lado|lado|lato|côté|Seite|strona
+1335|duda, vacilación|dúvida, hesitação|dubbio, esitazione|hésitation, doute|Zweifel, Zögern|wahanie, wątpliwość
+1336|ventajas, puntos fuertes|vantagens, pontos fortes|pregi, vantaggi|avantages, atouts|Vorzüge|zalety, atuty
+1337|desventajas, defectos|desvantagens, defeitos|svantaggi, difetti|inconvénients, défauts|Nachteile|wady
+1338|se mudó|mudou-se|si è trasferito|il a déménagé|er zog um|przeprowadził się
+1339|Echo de menos…|Sinto falta de…|Mi manca…|… me manque|Ich vermisse …|Tęsknię za…
+1340|los que… (plural)|aqueles que… (plural)|quelli che… (plurale)|ceux qui… (pluriel)|diejenigen, die … (Mehrzahl)|ci, którzy… (l. mn.)
+1341|sabe, conoce|sabe, conhece|sa, conosce|il sait, il connaît|weiß, kennt|wie, zna
+1342|visito a menudo|eu visito regularmente|visito regolarmente|je visite régulièrement|ich besuche regelmäßig|regularnie odwiedzam
+1343|raíces|raízes|radici|racines|Wurzeln|korzenie
+1344|en busca de…|em busca de…|alla ricerca di…|à la recherche de…|auf der Suche nach …|w poszukiwaniu…
+1345|especialistas|especialistas|specialisti|spécialistes|Fachleute|specjaliści
+1346|desarrollo|desenvolvimento|sviluppo|développement|Entwicklung|rozwijanie
+1347|el más adecuado|o mais adequado|il più adatto|le plus approprié|der passendste|najodpowiedniejszy
+1348|yo empiezo|eu começo|comincio|je commence|ich beginne|zaczynam
+1349|electrónico|eletrônico|elettronico|électronique|elektronisch|elektroniczny
+1350|yo renuncio, dejo|eu desisto, largo|rinuncio, smetto|je renonce, j’abandonne|ich gebe auf|rezygnuję, porzucam
+1351|tema, asunto|tema, assunto|argomento, tema|sujet, thème|Thema|temat
+1352|te acostumbras a ello|você se acostuma com isso|ti ci abitui|tu t’y habitues|du gewöhnst dich daran|przyzwyczajasz się do tego
+1353|de papel|de papel, impresso|di carta, cartaceo|en papier, imprimé|aus Papier|papierowy
+1354|olor|cheiro|odore|odeur|Geruch|zapach
+1355|papel|papel|carta|papier|Papier|papier
+1356|más ligero|mais leve|più leggero|plus léger|leichter (Gewicht)|lżejszy
+1357|de audio|em áudio|audio|audio|Hör-, Audio-|audio, dźwiękowy
+1358|perdido, desperdiciado|perdido, desperdiçado|perso, sprecato|perdu, gaspillé|verloren, vergeudet|stracony, zmarnowany
+1359|medio, herramienta|meio, ferramenta|mezzo, strumento|moyen, outil|Mittel, Werkzeug|środek, narzędzie
+1360|alimento|alimento|nutrimento|nourriture|Nahrung|pożywienie
+1361|mente, razón|mente, razão|mente, ragione|esprit, raison|Verstand|umysł, rozum
+1362|amplía|amplia|amplia, allarga|il élargit|erweitert|poszerza
+1363|enriquece|enriquece|arricchisce|il enrichit|bereichert|wzbogaca
+1364|antiguamente|antigamente|una volta, anticamente|autrefois|früher, in alten Zeiten|dawniej, za dawnych czasów
+1365|compañero de charla|companheiro de conversa|compagno di conversazione|compagnon de conversation|Gesprächspartner|towarzysz rozmowy
+1366|tiempo, época|tempo, época|tempo, epoca|temps, époque|Zeit, Epoche|czas, epoka
+1367|prueba, intenta|tente, experimente|prova|essaie|versuch|spróbuj
+1368|dormido|dormindo|addormentato|endormi|schlafend|śpiący
+1369|yo proporciono, garantizo|eu forneço, garanto|fornisco, assicuro|je fournis, j’assure|ich sorge für, stelle bereit|zapewniam
+1370|regalos|presentes|regali|cadeaux|Geschenke|prezenty
+1371|me duele, me apena|isso me dói|mi fa male, mi addolora|cela me fait mal|es schmerzt mich|boli mnie to
+1372|tú dedicas, reservas|você reserva, dedica|dedichi, riservi|tu consacres, tu réserves|du nimmst dir (Zeit), widmest|przeznaczasz
+1373|tú equilibras…|você equilibra…|concili, equilibri…|tu équilibres…|du bringst … ins Gleichgewicht|równoważysz…
+1374|mi marido|meu marido|mio marito|mon mari|mein Mann|mój mąż
+1375|bebé|bebê|neonato|bébé|Baby|niemowlę
+1376|trampa|armadilha|trappola|piège|Falle|pułapka
+1377|sin parar, ininterrumpido|sem parar, ininterrupto|ininterrotto|ininterrompu|ununterbrochen|nieprzerwany
+1378|investigaciones, estudios|pesquisas, estudos|ricerche, studi|recherches, études scientifiques|Forschungen, Studien|badania (naukowe)
+1379|indica…, señala…|indica…, aponta para…|indica…|il indique…|weist auf … hin|wskazuje na…
+1380|familiar (de la familia)|familiar (da família)|familiare (della famiglia)|familial|Familien-, familiär|rodzinny
+1381|causas, razones|causas, razões|cause, motivi|causes, raisons|Gründe, Ursachen|przyczyny, powody
+1382|lujo|luxo|lusso|luxe|Luxus|luksus
+1383|necesidad|necessidade|necessità|nécessité|Notwendigkeit|konieczność
+1384|turismo|turismo|turismo|tourisme|Tourismus|turystyka
+1385|histórico|histórico|storico|historique|historisch|historyczny
+1386|seda|seda|seta|soie|Seide|jedwab
+1387|monumentos, ruinas|monumentos, ruínas|monumenti|monuments|Denkmäler|zabytki
+1388|creció, aumentó|cresceu, aumentou|è cresciuto, è aumentato|il a augmenté, il s’est accru|stieg an, wurde mehr|zwiększyło się
+1389|varios|vários|diversi, parecchi|plusieurs|mehrere|kilka
+1390|facilitar|facilitação|facilitazione|facilitation|Erleichterung|ułatwianie
+1391|visado|visto|visto|visa|Visum|wiza
+1392|mejora|melhoria|miglioramento|amélioration|Verbesserung|poprawa, ulepszanie
+1393|atrae|atrai|attrae|il attire|zieht an|przyciąga
+1394|aspectos negativos|aspectos negativos|aspetti negativi|aspects négatifs|Schattenseiten|ujemne strony
+1395|sube, se eleva|sobe, eleva-se|sale, si alza|il monte, il s’élève|steigt|podnosi się, rośnie
+1396|responsable|responsável|responsabile|responsable|verantwortlich|odpowiedzialny
+1397|guía|guia (pessoa)|guida (persona)|guide (personne)|Reiseleiter|przewodnik
+1398|visitantes|visitantes|visitatori|visiteurs|Besucher|odwiedzający
+1399|minarete, torre|minarete, torre|minareto, torre|minaret, tour|Minarett, Turm|minaret, wieża
+1400|artesano|artesão|artigiano|artisan|Handwerker|rzemieślnik
+1401|él unió, conectó|ele ligou, conectou|ha collegato|il a relié|er verband|połączył
+1402|siglos|séculos|secoli|siècles|Jahrhunderte|wieki
+1403|generaciones|gerações|generazioni|générations|Generationen|pokolenia
+1404|nosotros protegemos|nós protegemos|proteggiamo|nous protégeons|wir schützen|chronimy
+1405|más difícil|mais difícil|più difficile|plus difficile|schwieriger|trudniejszy
+1406|vuelve, regresa|volta, regressa|ritorna|il revient|kehrt zurück|wraca, powraca
+1407|según…|segundo…, conforme…|secondo…|selon…|laut …, gemäß …|według…, zgodnie z…
+1408|cierra|feche|chiudi|ferme|schließ, mach zu|zamknij
+1409|notificaciones|notificações|notifiche|notifications|Benachrichtigungen|powiadomienia
+1410|dos veces|duas vezes|due volte|deux fois|zweimal|dwa razy
+1411|yo terminé|eu terminei|ho finito|j’ai fini|ich beendete|skończyłem
+1412|partes, piezas|partes, peças|parti|parties|Teile|części
+1413|yo cumplí, logré|eu realizei, concluí|ho realizzato, ho compiuto|j’ai accompli|ich erledigte, erreichte|wykonałem, osiągnąłem
+1414|yo aplazo|eu adio|rimando|je remets à plus tard|ich schiebe auf|odkładam
+1415|procrastinación|procrastinação|procrastinazione|procrastination|Aufschieberei|odkładanie na później
+1416|se vuelve más fácil|fica mais fácil|diventa più facile|il devient plus facile|wird leichter|staje się łatwiejsze
+1417|lo más valioso|o mais precioso|il più prezioso|le plus précieux|das Kostbarste|najcenniejszy
+1418|nosotros poseemos|nós possuímos|possediamo|nous possédons|wir besitzen|posiadamy
+1419|se perdió|perdeu-se|è andato perso|il s’est perdu|ging verloren|przepadł, zgubił się
+1420|personas de éxito|pessoas de sucesso|persone di successo|gens qui réussissent|erfolgreiche Menschen|ludzie sukcesu
+1421|ellos fijan, determinan|eles definem, determinam|fissano, determinano|ils fixent, ils déterminent|sie legen fest|wyznaczają, określają
+1422|yo fracasé|eu fracassei|ho fallito|j’ai échoué|ich scheiterte|poniosłem porażkę
+1423|valor|valor|valore|valeur|Wert|wartość
+1424|exitoso|bem-sucedido|di successo, riuscito|qui réussit, réussi|erfolgreich|odnoszący sukcesy, udany
+1425|él tropezó|ele tropeçou|è inciampato|il a trébuché|er stolperte|potknął się
+1426|estoy cansado|estou cansado|sono stanco|je suis fatigué|ich bin müde|jestem zmęczony
+1427|lo hizo de nuevo|fez de novo|l’ha rifatto|il l’a refait|er machte es noch einmal|zrobił to ponownie
+1428|yo espero (a alguien)|eu espero (alguém)|aspetto|j’attends|ich warte|czekam
+1429|belleza|beleza|bellezza|beauté|Schönheit|piękno
+1430|lector|leitor|lettore|lecteur|Leser|czytelnik
+1431|cuida…, conserva…|cuide de…, conserve…|abbi cura di…, conserva…|prends soin de…, préserve…|pass auf … auf, bewahre …|dbaj o…, zachowuj…
+1432|No lo aplaces|Não adie isso|Non rimandarlo|Ne le remets pas à plus tard|Schieb es nicht auf|Nie odkładaj tego
+1433|recuerda|lembre-se|ricorda|souviens-toi|denk daran, merk dir|pamiętaj
+1434|logro|conquista, realização|successo, conquista|réussite, accomplissement|Leistung, Errungenschaft|osiągnięcie
+1435|Una «a» larga y también soporte de la hamza.|Um «a» longo e também suporte da hamza.|Una «a» lunga e anche sostegno della hamza.|Un « a » long et aussi un support pour la hamza.|Ein langes „a“ und zugleich Träger des Hamza.|Długie „a” oraz podpórka dla hamzy.
+1436|Como la «z» de «zapato» en España: la punta de la lengua entre los dientes.|Como o «th» do inglês «think»: a ponta da língua entre os dentes.|Come «th» nell’inglese «think»: la punta della lingua tra i denti.|Comme « th » dans l’anglais « think » : le bout de la langue entre les dents.|Wie „th“ im englischen „think“: die Zungenspitze zwischen den Zähnen.|Jak „th” w angielskim „think”: czubek języka między zębami.
+1437|Una «h» fuerte desde la garganta, sin raspar.|Um «h» forte da garganta, sem raspar.|Una «h» forte dalla gola, senza raschiare.|Un « h » fort venu de la gorge, sans racler.|Ein kräftiges „h“ aus dem Rachen, ohne zu kratzen.|Mocne „h” z gardła, bez chrypienia.
+1438|Como la «j» española en «jamón».|Como o «rr» de «carro», mais raspado.|Come «ch» nel tedesco «Bach».|Comme la « jota » espagnole ou « ch » dans « Bach ».|Wie „ch“ in „Bach“.|Jak polskie „ch” w „chleb”, tylko mocniejsze.
+1439|Como la «d» suave de «nada».|Como o «th» do inglês «this».|Come «th» nell’inglese «this».|Comme « th » dans l’anglais « this ».|Wie „th“ im englischen „this“.|Jak „th” w angielskim „this”.
+1440|Una «s» gruesa, dicha con la boca llena.|Um «s» grosso, dito com a boca cheia.|Una «s» scura, detta a bocca piena.|Un « s » épais, prononcé la bouche pleine.|Ein dumpfes „s“, mit vollem Mund gesprochen.|Grube „s”, mówione pełnymi ustami.
+1441|Una «d» gruesa. Es una letra propia del árabe.|Um «d» grosso. Letra própria do árabe.|Una «d» scura. È una lettera tipica dell’arabo.|Un « d » épais. Une lettre propre à l’arabe.|Ein dumpfes „d“. Ein typisch arabischer Buchstabe.|Grube „d”. Litera charakterystyczna dla arabskiego.
+1442|Una «t» gruesa.|Um «t» grosso.|Una «t» scura.|Un « t » épais.|Ein dumpfes „t“.|Grube „t”.
+1443|Una «z» sonora y gruesa.|Um «z» grosso.|Una «z» scura e sonora.|Un « z » épais.|Ein dumpfes, stimmhaftes „s“.|Grube „z”.
+1444|Un sonido que se hace apretando la garganta. No existe en español.|Um som feito apertando a garganta. Não existe em português.|Un suono che si fa stringendo la gola. In italiano non esiste.|Un son produit en serrant la gorge. Il n’existe pas en français.|Ein Laut, bei dem man die Kehle zusammenpresst. Im Deutschen gibt es ihn nicht.|Dźwięk powstający przez zaciśnięcie gardła. W polskim go nie ma.
+1445|Como la «r» francesa, desde el fondo de la garganta.|Como o «r» francês, do fundo da garganta.|Come la «r» francese, dal fondo della gola.|Comme le « r » français, du fond de la gorge.|Wie ein deutsches Zäpfchen-„r“, hinten im Rachen.|Jak francuskie „r”, z głębi gardła.
+1446|Una «k» profunda, con la parte de atrás de la lengua. ¡No es «g»!|Um «k» profundo, com a parte de trás da língua. Não é «g»!|Una «k» profonda, dal fondo della lingua. Non è «g»!|Un « k » profond, avec l’arrière de la langue. Ce n’est pas « g » !|Ein tiefes „k“ vom hinteren Zungenrand. Nicht „g“!|Głębokie „k” z tyłu języka. To nie „g”!
+1447|Una «h» ligera, solo aire.|Um «h» leve, só ar.|Una «h» leggera, solo aria.|Un « h » léger, juste du souffle.|Ein leichtes „h“, nur gehaucht.|Lekkie „h”, sam oddech.
+1448|Consonante «w» o «ū» larga.|Consoante «w» ou «ū» longo.|Consonante «w» o «ū» lunga.|Consonne « w » ou « ou » long.|Konsonant „w“ (engl.) oder langes „ū“.|Spółgłoska „ł” lub długie „ū”.
+1449|Consonante «y» o «ī» larga.|Consoante «y» ou «ī» longo.|Consonante «y» o «ī» lunga.|Consonne « y » ou « ī » long.|Konsonant „j“ oder langes „ī“.|Spółgłoska „j” lub długie „ī”.
+1450|Una línea inclinada sobre la letra: fatha, se lee «a».|Um traço inclinado acima da letra: fatha, lê-se «a».|Una lineetta obliqua sopra la lettera: fatha, si legge «a».|Un trait oblique au-dessus de la lettre : fatha, se lit « a ».|Ein schräger Strich über dem Buchstaben – Fatha, gelesen „a“.|Ukośna kreska nad literą – fatha, czyta się „a”.
+1451|Una línea debajo de la letra: kasra, se lee «i».|Um traço abaixo da letra: kasra, lê-se «i».|Una lineetta sotto la lettera: kasra, si legge «i».|Un trait sous la lettre : kasra, se lit « i ».|Ein Strich unter dem Buchstaben – Kasra, gelesen „i“.|Kreska pod literą – kasra, czyta się „i”.
+1452|Una pequeña waw sobre la letra: damma, se lee «u».|Um pequeno waw acima da letra: damma, lê-se «u».|Una piccola waw sopra la lettera: damma, si legge «u».|Un petit waw au-dessus de la lettre : damma, se lit « ou ».|Ein kleines Waw über dem Buchstaben – Damma, gelesen „u“.|Małe waw nad literą – damma, czyta się „u”.
+1453|Dos signos al final: tanwin, se lee «-un».|Dois sinais no fim: tanwin, lê-se «-un».|Due segni alla fine: tanwin, si legge «-un».|Deux signes à la fin : tanwin, se lit « -oun ».|Zwei Zeichen am Ende – Tanwin, gelesen „-un“.|Dwa znaki na końcu – tanwin, czyta się „-un”.
+1454|Un circulito sobre la letra: sukun, sin vocal.|Um pequeno círculo acima da letra: sukun, sem vogal.|Un cerchietto sopra la lettera: sukun, nessuna vocale.|Un petit cercle au-dessus de la lettre : soukoun, pas de voyelle.|Ein kleiner Kreis über dem Buchstaben – Sukun: kein Vokal.|Małe kółko nad literą – sukun: brak samogłoski.
+1455|Un signo parecido a una «w» sobre la letra: shadda, la letra se duplica.|Um sinal parecido com «w» acima da letra: shadda, a letra é dobrada.|Un segno simile a una «w» sopra la lettera: shadda, la lettera è doppia.|Un signe en forme de « w » au-dessus de la lettre : chadda, la lettre est doublée.|Ein „w“-ähnliches Zeichen über dem Buchstaben – Schadda: der Buchstabe wird verdoppelt.|Znak podobny do „w” nad literą – szadda: litera jest podwojona.
+1456|La «aa» larga se escribe con alif.|O «aa» longo escreve-se com alif.|La «aa» lunga si scrive con alif.|Le « aa » long s’écrit avec alif.|Das lange „aa“ wird mit Alif geschrieben.|Długie „aa” zapisuje się z alif.
+1457|La damma doble al final de la palabra (ـٌ) es tanwin y se lee «-un».|A damma dupla no fim da palavra (ـٌ) é tanwin e lê-se «-un».|La doppia damma a fine parola (ـٌ) è tanwin e si legge «-un».|La double damma en fin de mot (ـٌ) est un tanwin, lu « -oun ».|Das doppelte Damma am Wortende (ـٌ) ist Tanwin, gelesen „-un“.|Podwójna damma na końcu słowa (ـٌ) to tanwin, czytany „-un”.
+1458|Una ا tras una letra con vocal alarga la vocal: تَا, «taa».|Um ا depois de uma letra com vogal alonga a vogal: تَا, «taa».|Una ا dopo una lettera vocalizzata allunga la vocale: تَا, «taa».|Un ا après une lettre voyellée allonge la voyelle : تَا, « taa ».|Ein ا nach einem Buchstaben mit Vokal verlängert den Vokal: تَا – „taa“.|Litera ا po literze z samogłoską wydłuża ją: تَا – „taa”.
+1459|Las tres letras llevan fatha: ba-ḥa-tha.|As três letras têm fatha: ba-ḥa-tha.|Tutte e tre le lettere hanno fatha: ba-ḥa-tha.|Les trois lettres portent une fatha : ba-ḥa-tha.|Alle drei Buchstaben haben Fatha: ba-ḥa-tha.|Wszystkie trzy litery mają fathę: ba-ḥa-tha.
+1460|La letra del medio lleva kasra: sha-ri-ba.|A letra do meio tem kasra: sha-ri-ba.|La lettera centrale ha kasra: sha-ri-ba.|La lettre du milieu porte une kasra : cha-ri-ba.|Der mittlere Buchstabe hat Kasra: scha-ri-ba.|Środkowa litera ma kasrę: sza-ri-ba.
+1461|ا tras fatha: la «a» es larga, baa.|ا depois de fatha: o «a» é longo, baa.|ا dopo fatha: la «a» è lunga, baa.|ا après une fatha : le « a » est long, baa.|ا nach Fatha – das „a“ ist lang: baa.|ا po fathcie – „a” jest długie: baa.
+1462|ي tras kasra: la «i» es larga, bii.|ي depois de kasra: o «i» é longo, bii.|ي dopo kasra: la «i» è lunga, bii.|ي après une kasra : le « i » est long, bii.|ي nach Kasra – das „i“ ist lang: bii.|ي po kasrze – „i” jest długie: bii.
+1463|و tras damma: la «u» es larga, buu.|و depois de damma: o «u» é longo, buu.|و dopo damma: la «u» è lunga, buu.|و après une damma : le « ou » est long, bouu.|و nach Damma – das „u“ ist lang: buu.|و po dammie – „u” jest długie: buu.
+1464|Damma doble: «-un».|Damma dupla: «-un».|Doppia damma: «-un».|Double damma : « -oun ».|Doppeltes Damma – „-un“.|Podwójna damma – „-un”.
+1465|Kasra doble: «-in».|Kasra dupla: «-in».|Doppia kasra: «-in».|Double kasra : « -in ».|Doppeltes Kasra – „-in“.|Podwójna kasra – „-in”.
+1466|Fatha doble: «-an». Detrás suele escribirse una ا, pero no se pronuncia.|Fatha dupla: «-an». Depois costuma-se escrever um ا, mas ele não é pronunciado.|Doppia fatha: «-an». Di solito dopo si scrive una ا, ma non si pronuncia.|Double fatha : « -an ». On écrit souvent un ا après, mais il ne se prononce pas.|Doppeltes Fatha – „-an“. Danach steht meist ein ا, das aber nicht gesprochen wird.|Podwójna fatha – „-an”. Zwykle pisze się po niej ا, ale się go nie wymawia.
+1467|ال «al-» es el artículo definido. ب es una letra lunar, así que la ل se pronuncia: al-baab.|ال «al-» é o artigo definido. ب é uma letra lunar, por isso o ل é pronunciado: al-baab.|ال «al-» è l’articolo determinativo. ب è una lettera lunare, quindi la ل si pronuncia: al-baab.|ال « al- » est l’article défini. ب est une lettre lunaire, donc le ل se prononce : al-baab.|ال „al-“ ist der bestimmte Artikel. ب ist ein Mondbuchstabe, also wird das ل gesprochen: al-baab.|ال „al-” to przedimek określony. ب jest literą księżycową, więc ل się wymawia: al-baab.
+1468|ق es una letra lunar: la ل se oye claramente.|ق é uma letra lunar: o ل se ouve claramente.|ق è una lettera lunare: la ل si sente chiaramente.|ق est une lettre lunaire : le ل s’entend clairement.|ق ist ein Mondbuchstabe: Das ل ist deutlich zu hören.|ق to litera księżycowa: ل słychać wyraźnie.
+1469|ش es una letra solar: la ل no se pronuncia y la ش se duplica.|ش é uma letra solar: o ل é mudo e o ش é dobrado.|ش è una lettera solare: la ل è muta e la ش è doppia.|ش est une lettre solaire : le ل est muet et le ش est doublé.|ش ist ein Sonnenbuchstabe: Das ل ist stumm und das ش verdoppelt.|ش to litera słoneczna: ل jest nieme, a ش podwojone.
+1470|ن es una letra solar: «an-nuur».|ن é uma letra solar: «an-nuur».|ن è una lettera solare: «an-nuur».|ن est une lettre solaire : « an-nouur ».|ن ist ein Sonnenbuchstabe: „an-nuur“.|ن to litera słoneczna: „an-nuur”.
+1471|La ة final es ta marbuta. En pausa suena «h»; si sigues leyendo, suena «t».|O ة no fim da palavra é ta marbuta. Na pausa soa «h»; se continuar, lê-se «t».|La ة finale è ta marbuta. In pausa suona «h»; se continui, si legge «t».|Le ة final est un ta marbouta. À la pause il sonne « h » ; si l’on continue, il se lit « t ».|ة am Wortende ist Ta marbuta. Bei einer Pause klingt es wie „h“, beim Weiterlesen wie „t“.|ة na końcu słowa to ta marbuta. Przy pauzie brzmi jak „h”, a przy dalszym czytaniu jak „t”.
+1472|El cero árabe es un punto pequeño: ٠|O zero árabe é um pontinho: ٠|Lo zero arabo è un puntino: ٠|Le zéro arabe est un petit point : ٠|Die arabische Null ist ein kleiner Punkt: ٠|Arabskie zero to mała kropka: ٠
+1473|Los números se leen de izquierda a derecha: ١٢ = 12.|Os números são lidos da esquerda para a direita: ١٢ = 12.|I numeri si leggono da sinistra a destra: ١٢ = 12.|Les nombres se lisent de gauche à droite : ١٢ = 12.|Zahlen liest man von links nach rechts: ١٢ = 12.|Liczby czyta się od lewej do prawej: ١٢ = 12.
+1474|No confundas ٢ (2) y ٣ (3): ٣ tiene dos dientecitos arriba.|Não confunda ٢ (2) e ٣ (3): ٣ tem dois dentinhos em cima.|Non confondere ٢ (2) e ٣ (3): ٣ ha due dentini in alto.|Ne confonds pas ٢ (2) et ٣ (3) : ٣ a deux petites dents en haut.|Verwechsle ٢ (2) und ٣ (3) nicht: ٣ hat oben zwei kleine Zacken.|Nie myl ٢ (2) i ٣ (3): ٣ ma u góry dwa ząbki.
+1475|٤ (4) y ٦ (6) se parecen: ٤ tiene dos curvas.|٤ (4) e ٦ (6) são parecidos: ٤ tem duas curvas.|٤ (4) e ٦ (6) si somigliano: ٤ ha due curve.|٤ (4) et ٦ (6) se ressemblent : ٤ a deux courbes.|٤ (4) und ٦ (6) sehen ähnlich aus – ٤ hat zwei Bögen.|٤ (4) i ٦ (6) są podobne – ٤ ma dwa łuki.
+1476|٥ (cinco) parece un circulito. No lo confundas con ٠ (cero).|٥ (cinco) parece um pequeno círculo. Não confunda com ٠ (zero).|٥ (cinque) sembra un cerchietto. Non confonderlo con ٠ (zero).|٥ (cinq) ressemble à un petit cercle. Ne le confonds pas avec ٠ (zéro).|٥ (fünf) sieht wie ein kleiner Kreis aus. Nicht mit ٠ (null) verwechseln.|٥ (pięć) wygląda jak kółko. Nie myl go z ٠ (zerem).
+1477|٦ no es un ٧ al revés: su parte de arriba se dobla a la izquierda.|٦ não é um ٧ de cabeça para baixo: o topo dobra para a esquerda.|٦ non è un ٧ rovesciato: in alto piega a sinistra.|٦ n’est pas un ٧ à l’envers : le haut tourne vers la gauche.|٦ ist kein umgedrehtes ٧: Oben biegt es nach links ab.|٦ to nie odwrócone ٧: jego góra skręca w lewo.
+1478|٧ se parece a la letra V.|٧ parece a letra V.|٧ sembra la lettera V.|٧ ressemble à la lettre V.|٧ sieht aus wie der Buchstabe V.|٧ wygląda jak litera V.
+1479|٨ es un ٧ al revés (abierto por abajo).|٨ é um ٧ de cabeça para baixo (aberto embaixo).|٨ è un ٧ capovolto (aperto in basso).|٨ est un ٧ renversé (ouvert vers le bas).|٨ ist ein umgedrehtes ٧ (unten offen).|٨ to odwrócone ٧ (otwarte u dołu).
+1480|Los números de dos cifras también van de izquierda a derecha: ١٠ = 10.|Números de dois dígitos também vão da esquerda para a direita: ١٠ = 10.|Anche i numeri a due cifre vanno da sinistra a destra: ١٠ = 10.|Les nombres à deux chiffres vont aussi de gauche à droite : ١٠ = 10.|Auch zweistellige Zahlen gehen von links nach rechts: ١٠ = 10.|Liczby dwucyfrowe też czyta się od lewej do prawej: ١٠ = 10.
+1481|11–19: unidad + عَشَرَ (diez).|11–19: unidade + عَشَرَ (dez).|11–19: unità + عَشَرَ (dieci).|11–19 : unité + عَشَرَ (dix).|11–19: Einer + عَشَرَ (zehn).|11–19: jedności + عَشَرَ (dziesięć).
+1482|مِائَة: la ا escrita no se pronuncia, «miʼa».|مِائَة: o ا escrito é mudo, «miʼa».|مِائَة: la ا scritta è muta, «miʼa».|مِائَة : le ا écrit est muet, « miʼa ».|مِائَة – das geschriebene ا ist stumm: „miʼa“.|مِائَة – zapisane ا jest nieme: „miʼa”.
+1483|El saludo más común. Se responde «wa ʼalaykumu-s-salaam».|O cumprimento mais comum. A resposta é «wa ʼalaykumu-s-salaam».|Il saluto più comune. Si risponde «wa ʼalaykumu-s-salaam».|La salutation la plus courante. On répond « wa ʼalaykoumou-s-salaam ».|Der häufigste Gruß. Die Antwort ist „wa ʼalaykumu-s-salaam“.|Najczęstsze powitanie. Odpowiedź brzmi „wa ʼalaykumu-s-salaam”.
+1484|A un hombre: «kayfa haaluka»; a una mujer: «kayfa haaluki».|A um homem: «kayfa haaluka»; a uma mulher: «kayfa haaluki».|A un uomo: «kayfa haaluka»; a una donna: «kayfa haaluki».|À un homme : « kayfa haalouka » ; à une femme : « kayfa haalouki ».|Zu einem Mann: „kayfa haaluka“, zu einer Frau: „kayfa haaluki“.|Do mężczyzny: „kayfa haaluka”, do kobiety: „kayfa haaluki”.
+1485|«yaa» se usa para llamar a alguien: va delante del nombre.|«yaa» serve para chamar alguém: vem antes do nome.|«yaa» serve per chiamare qualcuno: va prima del nome.|« yaa » sert à interpeller quelqu’un : il se place avant le nom.|„yaa“ ist ein Anredewort: Es steht vor dem Namen.|„yaa” służy do zwracania się do kogoś: stoi przed imieniem.
+1486|A un hombre: «anta»; a una mujer: «anti».|A um homem: «anta»; a uma mulher: «anti».|A un uomo: «anta»; a una donna: «anti».|À un homme : « anta » ; à une femme : « anti ».|Zu einem Mann: „anta“, zu einer Frau: „anti“.|Do mężczyzny: „anta”, do kobiety: „anti”.
+1487|A una mujer: «anti»; a un hombre: «anta».|A uma mulher: «anti»; a um homem: «anta».|A una donna: «anti»; a un uomo: «anta».|À une femme : « anti » ; à un homme : « anta ».|Zu einer Frau: „anti“, zu einem Mann: „anta“.|Do kobiety: „anti”, do mężczyzny: „anta”.
+1488|A un hombre: «masmuka»; a una mujer: «masmuki».|A um homem: «masmuka»; a uma mulher: «masmuki».|A un uomo: «masmuka»; a una donna: «masmuki».|À un homme : « masmouka » ; à une femme : « masmouki ».|Zu einem Mann: „masmuka“, zu einer Frau: „masmuki“.|Do mężczyzny: „masmuka”, do kobiety: „masmuki”.
+1489|Un hombre dice «taalib»; una mujer, «taaliba».|Um homem diz «taalib»; uma mulher, «taaliba».|Un uomo dice «taalib»; una donna «taaliba».|Un homme dit « taalib » ; une femme, « taaliba ».|Ein Mann sagt „taalib“, eine Frau „taaliba“.|Mężczyzna mówi „taalib”, kobieta „taaliba”.
+1490|Para lo masculino se dice «haazaa»; para lo femenino, «haazihi».|Para o masculino diz-se «haazaa»; para o feminino, «haazihi».|Per il maschile si dice «haazaa»; per il femminile «haazihi».|Pour le masculin, on dit « haazaa » ; pour le féminin, « haazihi ».|Für Männliches sagt man „haazaa“, für Weibliches „haazihi“.|O rodzaju męskim mówi się „haazaa”, o żeńskim „haazihi”.
+1491|Para lo femenino se dice «haazihi»; para lo masculino, «haazaa».|Para o feminino diz-se «haazihi»; para o masculino, «haazaa».|Per il femminile si dice «haazihi»; per il maschile «haazaa».|Pour le féminin, on dit « haazihi » ; pour le masculin, « haazaa ».|Für Weibliches sagt man „haazihi“, für Männliches „haazaa“.|O rodzaju żeńskim mówi się „haazihi”, o męskim „haazaa”.
+1492|La terminación «-ii» significa «mi»: ab → abii (mi padre).|A terminação «-ii» significa «meu»: ab → abii (meu pai).|La desinenza «-ii» significa «mio»: ab → abii (mio padre).|La terminaison « -ii » signifie « mon » : ab → abii (mon père).|Die Endung „-ii“ bedeutet „mein“: ab → abii (mein Vater).|Końcówka „-ii” znaczy „mój”: ab → abii (mój ojciec).
+1493|La letra «ث» se dice con la lengua entre los dientes, como la «z» de España.|A letra «ث» é dita com a língua entre os dentes, como o «th» inglês.|La lettera «ث» si dice con la lingua tra i denti, come il «th» inglese.|La lettre « ث » se dit avec la langue entre les dents, comme le « th » anglais.|Der Buchstabe „ث“ wird mit der Zunge zwischen den Zähnen gesprochen, wie englisches „th“.|Literę „ث” wymawia się z językiem między zębami, jak angielskie „th”.
+1494|La letra «ث» se dice con la lengua entre los dientes.|A letra «ث» é dita com a língua entre os dentes.|La lettera «ث» si dice con la lingua tra i denti.|La lettre « ث » se dit avec la langue entre les dents.|Der Buchstabe „ث“ wird mit der Zunge zwischen den Zähnen gesprochen.|Literę „ث” wymawia się z językiem między zębami.
+1495|«ʼindii» significa «tengo». «ikhwa» es el plural de «akh» (hermano).|«ʼindii» significa «eu tenho». «ikhwa» é o plural de «akh» (irmão).|«ʼindii» significa «ho». «ikhwa» è il plurale di «akh» (fratello).|« ʼindii » signifie « j’ai ». « ikhwa » est le pluriel de « akh » (frère).|„ʼindii“ bedeutet „ich habe“. „ikhwa“ ist die Mehrzahl von „akh“ (Bruder).|„ʼindii” znaczy „mam”. „ikhwa” to liczba mnoga od „akh” (brat).
+1496|A un hombre: «min fadlika»; a una mujer: «min fadliki».|A um homem: «min fadlika»; a uma mulher: «min fadliki».|A un uomo: «min fadlika»; a una donna: «min fadliki».|À un homme : « min fadlika » ; à une femme : « min fadliki ».|Zu einem Mann: „min fadlika“, zu einer Frau: „min fadliki“.|Do mężczyzny: „min fadlika”, do kobiety: „min fadliki”.
+1497|Un hombre dice «jaaiʼ»; una mujer, «jaaiʼa».|Um homem diz «jaaiʼ»; uma mulher, «jaaiʼa».|Un uomo dice «jaaiʼ»; una donna «jaaiʼa».|Un homme dit « jaaiʼ » ; une femme, « jaaiʼa ».|Ein Mann sagt „dschaaiʼ“, eine Frau „dschaaiʼa“.|Mężczyzna mówi „dżaaiʼ”, kobieta „dżaaiʼa”.
+1498|«wa» (y) se escribe unido a la palabra siguiente.|«wa» (e) escreve-se junto à palavra seguinte.|«wa» (e) si scrive attaccato alla parola successiva.|« wa » (et) s’écrit collé au mot suivant.|„wa“ (und) wird mit dem nächsten Wort zusammengeschrieben.|„wa” (i) pisze się łącznie z następnym słowem.
+1499|Con palabras femeninas el color también cambia: azraq → zarqaaʼ. «sayyaara» (coche) es femenino.|Com palavras femininas a cor também muda: azraq → zarqaaʼ. «sayyaara» (carro) é feminino.|Con le parole femminili cambia anche il colore: azraq → zarqaaʼ. «sayyaara» (macchina) è femminile.|Avec un mot féminin, la couleur change aussi : azraq → zarqaaʼ. « sayyaara » (voiture) est féminin.|Bei weiblichen Wörtern ändert sich auch die Farbe: azraq → zarqaaʼ. „sayyaara“ (Auto) ist weiblich.|Przy słowach żeńskich zmienia się też kolor: azraq → zarqaaʼ. „sayyaara” (samochód) jest rodzaju żeńskiego.
+1500|La letra «غ» suena como la «r» francesa, desde la garganta.|A letra «غ» soa como o «r» francês, da garganta.|La lettera «غ» suona come la «r» francese, dalla gola.|La lettre « غ » sonne comme le « r » français, dans la gorge.|Der Buchstabe „غ“ klingt wie ein deutsches „r“ aus dem Rachen.|Litera „غ” brzmi jak francuskie „r” z gardła.
+1501|Un hombre dice «mashghuul»; una mujer, «mashghuula».|Um homem diz «mashghuul»; uma mulher, «mashghuula».|Un uomo dice «mashghuul»; una donna «mashghuula».|Un homme dit « machghouul » ; une femme, « machghouula ».|Ein Mann sagt „maschghuul“, eine Frau „maschghuula“.|Mężczyzna mówi „maszghuul”, kobieta „maszghuula”.
+1502|A un hombre: «ʼindaka»; a una mujer: «ʼindaki».|A um homem: «ʼindaka»; a uma mulher: «ʼindaki».|A un uomo: «ʼindaka»; a una donna: «ʼindaki».|À un homme : « ʼindaka » ; à une femme : « ʼindaki ».|Zu einem Mann: „ʼindaka“, zu einer Frau: „ʼindaki“.|Do mężczyzny: „ʼindaka”, do kobiety: „ʼindaki”.
+1503|Esta orden se dice a un hombre. A una mujer: «idhhabii yamiinan».|Esta ordem é dita a um homem. A uma mulher: «idhhabii yamiinan».|Questo imperativo si dice a un uomo. A una donna: «idhhabii yamiinan».|Cet ordre s’adresse à un homme. À une femme : « idhhabii yamiinan ».|Diese Aufforderung gilt einem Mann. Zu einer Frau: „idhhabii yamiinan“.|Tak mówi się do mężczyzny. Do kobiety: „idhhabii yamiinan”.
+1504|«ilaa» significa «a, hacia». Una mujer dice «dhaahiba».|«ilaa» significa «para, a». Uma mulher diz «dhaahiba».|«ilaa» significa «a, verso». Una donna dice «dhaahiba».|« ilaa » signifie « à, vers ». Une femme dit « dhaahiba ».|„ilaa“ bedeutet „zu, nach“. Eine Frau sagt „dhaahiba“.|„ilaa” znaczy „do”. Kobieta mówi „dhaahiba”.
+1505|Las decenas terminan en -uuna: ʼishruuna (20), thalaathuuna (30).|As dezenas terminam em -uuna: ʼishruuna (20), thalaathuuna (30).|Le decine finiscono in -uuna: ʼishruuna (20), thalaathuuna (30).|Les dizaines se terminent par -ouuna : ʼichrouuna (20), thalaathouuna (30).|Die Zehner enden auf -uuna: ʼischruuna (20), thalaathuuna (30).|Dziesiątki kończą się na -uuna: ʼiszruuna (20), thalaathuuna (30).
+1506|ma|ma|ma|ma|ma|ma
+1507|mi|mi|mi|mi|mi|mi
+1508|mu|mu|mu|mou|mu|mu
+1509|ka|ka|ka|ka|ka|ka
+1510|ki|ki|ki|ki|ki|ki
+1511|ku|ku|ku|kou|ku|ku
+1512|ta|ta|ta|ta|ta|ta
+1513|tha|tha|tha|tha|tha|tha
+1514|dja|dja|gia|dja|dscha|dża
+1515|ḥa|ḥa|ḥa|ḥa|ḥa|ḥa
+1516|ja|kha|kha|kha|cha|cha
+1517|ti|ti|ti|ti|ti|ti
+1518|thu|thu|thu|thou|thu|thu
+1519|dji|dji|gi|dji|dschi|dżi
+1520|ḥu|ḥu|ḥu|ḥou|ḥu|ḥu
+1521|ji|khi|khi|khi|chi|chi
+1522|da|da|da|da|da|da
+1523|dha|dha|dha|dha|dha|dha
+1524|ra|ra|ra|ra|ra|ra
+1525|za|za|za|za|za|za
+1526|sa|sa|sa|sa|sa|sa
+1527|sha|sha|scia|cha|scha|sza
+1528|ṣa|ṣa|ṣa|ṣa|ṣa|ṣa
+1529|du|du|du|dou|du|du
+1530|dhi|dhi|dhi|dhi|dhi|dhi
+1531|ru|ru|ru|rou|ru|ru
+1532|zi|zi|zi|zi|zi|zi
+1533|su|su|su|sou|su|su
+1534|shi|shi|sci|chi|schi|szi
+1535|ṣu|ṣu|ṣu|ṣou|ṣu|ṣu
+1536|ḍa|ḍa|ḍa|ḍa|ḍa|ḍa
+1537|ṭa|ṭa|ṭa|ṭa|ṭa|ṭa
+1538|ẓa|ẓa|ẓa|ẓa|ẓa|ẓa
+1539|ʼa|ʼa|ʼa|ʼa|ʼa|ʼa
+1540|gha|gha|gha|gha|gha|gha
+1541|fa|fa|fa|fa|fa|fa
+1542|qa|qa|qa|qa|qa|qa
+1543|ḍi|ḍi|ḍi|ḍi|ḍi|ḍi
+1544|ṭu|ṭu|ṭu|ṭou|ṭu|ṭu
+1545|ẓu|ẓu|ẓu|ẓou|ẓu|ẓu
+1546|ʼi|ʼi|ʼi|ʼi|ʼi|ʼi
+1547|ghu|ghu|ghu|ghou|ghu|ghu
+1548|fi|fi|fi|fi|fi|fi
+1549|qu|qu|qu|qou|qu|qu
+1550|la|la|la|la|la|la
+1551|na|na|na|na|na|na
+1552|wa|wa|wa|wa|wa|ła
+1553|ya|ya|ya|ya|ja|ja
+1554|li|li|li|li|li|li
+1555|nu|nu|nu|nou|nu|nu
+1556|hu|hu|hu|hou|hu|hu
+1557|baa|baa|baa|baa|baa|baa
+1558|bii|bii|bii|bii|bii|bii
+1559|buu|buu|buu|bouu|buu|buu
+1560|cuaderno|caderno|quaderno|cahier|Heft|zeszyt
+1561|solo, solamente|só, somente|solo, soltanto|seulement|nur|tylko
+1562|forma|forma|forma|forme|Form|kształt
+1563|grado|grau|grado|degré|Grad|stopień
+1564|viaje, excursión|viagem, passeio|viaggio, gita|voyage, excursion|Reise, Ausflug|podróż, wycieczka
+1565|paciencia|paciência|pazienza|patience|Geduld|cierpliwość
+1566|horario|horário, cronograma|orario, programma|emploi du temps|Zeitplan, Stundenplan|plan, rozkład
+1567|causa, razón|causa, razão|causa, motivo|cause, raison|Grund, Ursache|przyczyna, powód
+1568|fortaleza|fortaleza|fortezza|forteresse|Festung|twierdza
+1569|momento, instante|momento, instante|momento, istante|moment, instant|Moment, Augenblick|chwila, moment
+1570|Alfabeto 1|Alfabeto 1|Alfabeto 1|Alphabet 1|Alphabet 1|Alfabet 1
+1571|Alfabeto 2|Alfabeto 2|Alfabeto 2|Alphabet 2|Alphabet 2|Alfabet 2
+1572|Alfabeto 3|Alfabeto 3|Alfabeto 3|Alphabet 3|Alphabet 3|Alfabet 3
+1573|Alfabeto 4|Alfabeto 4|Alfabeto 4|Alphabet 4|Alphabet 4|Alfabet 4
+1574|Saludos|Cumprimentos|Saluti|Salutations|Begrüßungen|Powitania
+1575|Presentaciones|Apresentações|Presentazioni|Présentations|Kennenlernen|Poznajmy się
+1576|Números|Números|Numeri|Nombres|Zahlen|Liczby
+1577|Comida y bebida|Comida e bebida|Cibo e bevande|Nourriture et boissons|Essen und Trinken|Jedzenie i napoje
+1578|Colores|Cores|Colori|Couleurs|Farben|Kolory
+1579|En casa|Em casa|In casa|À la maison|Zu Hause|W domu
+1580|De camino|No caminho|Per strada|En chemin|Unterwegs|W drodze
+1581|Vida cotidiana|Dia a dia|Vita quotidiana|Vie quotidienne|Alltag|Życie codzienne
+1582|El mundo que nos rodea|O mundo ao nosso redor|Il mondo intorno a noi|Le monde autour de nous|Die Welt um uns herum|Świat wokół nas
+1583|Viajes y trabajo|Viagens e trabalho|Viaggi e lavoro|Voyages et travail|Reisen und Arbeit|Podróże i praca
+1584|Vida y sociedad|Vida e sociedade|Vita e società|Vie et société|Leben und Gesellschaft|Życie i społeczeństwo
+1585|Debate|Discussão|Discussione|Débat|Diskussion|Dyskusja
+1586|Opinión libre|Opinião livre|Opinione libera|Opinion libre|Freie Meinung|Swobodna opinia
+1587|Fatha, kasra, damma, tanwin, sukun, shadda|Fatha, kasra, damma, tanwin, sukun, shadda|Fatha, kasra, damma, tanwin, sukun, shadda|Fatha, kasra, damma, tanwin, soukoun, chadda|Fatha, Kasra, Damma, Tanwin, Sukun, Schadda|Fatha, kasra, damma, tanwin, sukun, szadda
+1588|Saludar y preguntar cómo está alguien|Cumprimentar e perguntar como a pessoa está|Salutare e chiedere come va|Saluer et demander des nouvelles|Grüßen und nach dem Befinden fragen|Witanie się i pytanie o samopoczucie
+1589|Presentarse|Apresentar-se|Presentarsi|Se présenter|Sich vorstellen|Przedstawianie się
+1590|Miembros de la familia|Membros da família|Membri della famiglia|Membres de la famille|Familienmitglieder|Członkowie rodziny
+1591|Contar del 1 al 10|Contar de 1 a 10|Contare da 1 a 10|Compter de 1 à 10|Von 1 bis 10 zählen|Liczenie od 1 do 10
+1592|Pedir comida y bebida|Pedir comida e bebida|Chiedere cibo e bevande|Demander à manger et à boire|Um Essen und Getränke bitten|Proszenie o jedzenie i napoje
+1593|Nombrar los colores|Dizer as cores|Dire i colori|Nommer les couleurs|Farben nennen|Nazywanie kolorów
+1594|Días y horas|Dias e horas|Giorni e ore|Jours et heures|Tage und Uhrzeit|Dni i godziny
+1595|La casa y las habitaciones|A casa e os cômodos|La casa e le stanze|La maison et les pièces|Haus und Zimmer|Dom i pokoje
+1596|Comprar en el mercado|Comprar no mercado|Fare la spesa al mercato|Acheter au marché|Einkaufen auf dem Markt|Zakupy na targu
+1597|Preguntar por lugares y direcciones|Perguntar por lugares e direções|Chiedere luoghi e indicazioni|Demander un lieu et son chemin|Nach Orten und dem Weg fragen|Pytanie o miejsca i drogę
+1598|Palabras de los diálogos y conversaciones|Palavras dos diálogos e conversas|Parole dei dialoghi e conversazioni|Mots des dialogues et conversations|Dialogwörter und Gespräche|Słowa z dialogów i rozmowy
+1599|Letras y sonidos: empezar a leer en árabe.|Letras e sons: começar a ler em árabe.|Lettere e suoni: iniziare a leggere l’arabo.|Lettres et sons : commencer à lire l’arabe.|Buchstaben und Laute: Arabisch lesen lernen.|Litery i dźwięki: początki czytania po arabsku.
+1600|Frases cotidianas sencillas: saludos, presentaciones, familia, objetos.|Frases simples do dia a dia: cumprimentos, apresentações, família, objetos.|Semplici frasi quotidiane: saluti, presentazioni, famiglia, oggetti.|Phrases simples du quotidien : salutations, présentations, famille, objets.|Einfache Alltagssätze: Begrüßung, Vorstellung, Familie, Gegenstände.|Proste codzienne zwroty: powitania, przedstawianie się, rodzina, przedmioty.
+1601|Números, hora, mercado, pedir indicaciones: preguntas y respuestas sencillas.|Números, horas, mercado, pedir direções: perguntas e respostas simples.|Numeri, ora, mercato, chiedere la strada: domande e risposte semplici.|Nombres, heure, marché, demander son chemin : questions et réponses simples.|Zahlen, Uhrzeit, Markt, nach dem Weg fragen: einfache Fragen und Antworten.|Liczby, czas, targ, pytanie o drogę: proste pytania i odpowiedzi.
+1602|Temas cotidianos: comida, vivienda, compras, aficiones; hablar del pasado.|Temas do dia a dia: comida, moradia, compras, hobbies; falar do passado.|Temi quotidiani: cibo, casa, acquisti, hobby; parlare del passato.|Sujets quotidiens : repas, logement, achats, loisirs ; parler du passé.|Alltagsthemen: Essen, Wohnen, Einkaufen, Hobbys; über Vergangenes sprechen.|Codzienne tematy: jedzenie, mieszkanie, zakupy, hobby; mówienie o przeszłości.
+1603|Comparar, expresar sorpresa, tiempo, salud; entender textos cortos.|Comparar, expressar surpresa, clima, saúde; entender textos curtos.|Confrontare, esprimere sorpresa, tempo, salute; capire testi brevi.|Comparer, exprimer la surprise, météo, santé ; comprendre des textes courts.|Vergleichen, Überraschung ausdrücken, Wetter, Gesundheit; kurze Texte verstehen.|Porównywanie, wyrażanie zdziwienia, pogoda, zdrowie; rozumienie krótkich tekstów.
+1604|Entender la idea principal en temas conocidos, comunicarse de viaje.|Entender a ideia principal em temas conhecidos, comunicar-se em viagens.|Capire l’idea principale su temi noti, comunicare in viaggio.|Comprendre l’idée principale sur des sujets familiers, communiquer en voyage.|Den Kern vertrauter Themen verstehen, sich auf Reisen verständigen.|Rozumienie głównej myśli na znane tematy, porozumiewanie się w podróży.
+1605|Textos y conversaciones más largos, contar una historia.|Textos e conversas mais longos, contar uma história.|Testi e conversazioni più lunghi, raccontare una storia.|Textes et conversations plus longs, raconter une histoire.|Längere Texte und Gespräche, eine Geschichte erzählen.|Dłuższe teksty i rozmowy, opowiadanie historii.
+1606|Textos complejos, debate, argumentar tu opinión.|Textos complexos, discussão, argumentar sua opinião.|Testi complessi, discussione, motivare la propria opinione.|Textes complexes, débat, justifier son opinion.|Komplexe Texte, Diskussion, die eigene Meinung begründen.|Złożone teksty, dyskusja, uzasadnianie opinii.
+1607|Conversación libre, debatir temas sociales y académicos.|Conversa livre, debater temas sociais e acadêmicos.|Conversazione libera, discutere temi sociali e accademici.|Conversation libre, débattre de sujets de société et d’études.|Freies Gespräch, gesellschaftliche und wissenschaftliche Themen diskutieren.|Swobodna rozmowa, debaty na tematy społeczne i naukowe.
+1608|Aziz|Aziz|Aziz|Aziz|Aziz|Aziz
+1609|Sardor|Sardor|Sardor|Sardor|Sardor|Sardor
+1610|Jasur|Jasur|Jasur|Jasur|Dschasur|Dżasur
+1611|Madina|Madina|Madina|Madina|Madina|Madina
+1612|Zarina|Zarina|Zarina|Zarina|Zarina|Zarina
+1613|Nilufar|Nilufar|Nilufar|Niloufar|Nilufar|Nilufar
+1614|Hola (la paz sea contigo).|Olá (a paz esteja com você).|Salve (la pace sia con te).|Bonjour (que la paix soit sur toi).|Hallo (Friede sei mit dir).|Dzień dobry (pokój z tobą).
+1615|Y contigo la paz.|E com você a paz.|E con te la pace.|Et sur toi la paix.|Und mit dir sei Friede.|I z tobą pokój.
+1616|Soy Aziz. ¿Cómo te llamas?|Eu sou o Aziz. Como você se chama?|Sono Aziz. Come ti chiami?|Je suis Aziz. Comment t’appelles-tu ?|Ich bin Aziz. Wie heißt du?|Jestem Aziz. Jak masz na imię?
+1617|Me llamo Sardor.|Eu me chamo Sardor.|Mi chiamo Sardor.|Je m’appelle Sardor.|Ich heiße Sardor.|Mam na imię Sardor.
+1618|¿De dónde eres, Sardor?|De onde você é, Sardor?|Di dove sei, Sardor?|D’où viens-tu, Sardor ?|Woher kommst du, Sardor?|Skąd jesteś, Sardorze?
+1619|Soy de Andiyán. ¿Y tú?|Sou de Andijan. E você?|Vengo da Andijan. E tu?|Je viens d’Andijan. Et toi ?|Ich komme aus Andijon. Und du?|Jestem z Andiżanu. A ty?
